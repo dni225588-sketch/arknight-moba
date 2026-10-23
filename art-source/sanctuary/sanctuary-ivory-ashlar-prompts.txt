@@ -1,0 +1,20 @@
+Tool: built-in image_gen.imagegen (no CLI/API key).
+Output: sanctuary-ivory-ashlar-albedo-v1.png, actual native output 1254 x 1254 pixels. Requested approximately 2048, actual built-in output retained without artificial upscaling.
+Generation then one targeted masonry-layout edit. Original sources remain in CODEX_HOME/generated_images.
+
+INITIAL PROMPT
+Use case: stylized-concept
+Asset type: production-ready tileable albedo texture for the playable high-ground floor of a polished top-down MOBA.
+Primary request: a square, seamless architectural paving material: sacred ivory-white fine limestone with the faintest pale marble mineral veining, closely cut elegant rectangular ashlar slabs laid in an orderly offset masonry pattern. The feeling is a luminous white sanctuary courtyard, refined and serene, with real material craftsmanship.
+Composition/framing: perfectly orthographic straight down; the image is only the flat surface material, filling every pixel edge to edge. Target approximately 2048 by 2048 pixels. At most 5 to 7 stone courses across the image so joints remain legible at game-camera distance. Match stone row spacing and stagger at opposite edges for seamless repeat horizontally and vertically.
+Materials/textures: milky ivory and subtly cool alabaster, quiet fine mineral grain and sparse delicate grey veins, slender light warm-grey mortar joints, microscopic eased edges and gentle wear. The surface is clean and intact with extremely restrained natural color variation. No high-contrast unique stains or conspicuous repeated focal marks. Physically plausible high-end game material, crisp joint detail, not rough rubble, not photogrammetry debris.
+Lighting/mood: neutral diffuse unlit base color / albedo only; bright but absolutely not overexposed. No directional lighting, cast shadow, perspective, vignette, gloss reflection, or scene shading baked into the texture.
+Constraints: true square edge-to-edge seamless repeat, level uniform exposure, no bevelled display board, no scene or room, no 3D raised object, no gold ornamental border, no symbols, no people, no writing, no logos, no watermark. The final is a usable material texture, not a concept illustration.
+
+FINAL EDIT PROMPT
+Use case: precise-object-edit
+Asset type: seamless repeatable game-floor limestone albedo.
+Edit target: this ivory-white stone paving material. Preserve the same refined milky limestone material, subtle mineral veins, sharp slender light grey joints and gentle restrained wear, neutral diffuse albedo exposure and perfectly top-down orthographic camera.
+Change only the masonry layout to make its tiling mathematically repeatable: EXACTLY FOUR EQUAL-HEIGHT stone courses from top edge to bottom edge (joints at image y=0%,25%,50%,75%,100%). Each row contains TWO EQUAL-WIDTH rectangular slabs. Rows 1 and 3 have vertical mortar joints at x=0%,50%,100%; rows 2 and 4 are staggered with joints at x=25%,75%. The top edge and bottom edge are both the center of the same THIN HORIZONTAL MORTAR JOINT, no cut stone faces at these edges. Keep left and right edges compatible with repeating the material sideways. No border, no central medallion or ornament, no text, no room or raised object, no baked directional shadow. EXACT SQUARE, uniform brightness, edge-to-edge actual floor texture.
+
+QA: four regular horizontal courses; narrow joints; ivory limestone with fine mineral texture. No perspective, scene elements, text, logo or strong illumination gradient. Edges are geometrically repeat-compatible; generated mineral pattern is not guaranteed pixel-exact seamless. Use runtime seam masking if a sharp repeat becomes visible.

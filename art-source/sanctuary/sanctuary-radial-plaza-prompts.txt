@@ -1,0 +1,21 @@
+Tool: built-in image_gen.imagegen (no CLI/API key).
+Output: sanctuary-radial-plaza-albedo-v1.png, actual native output 1254 x 1254 pixels. Requested approximately 2048, actual built-in output retained without artificial upscaling.
+Generation then one targeted plain-margin edit. Original sources remain in CODEX_HOME/generated_images.
+
+INITIAL PROMPT
+Use case: stylized-concept
+Asset type: production-ready square top-down ground albedo texture for the central high-ground plaza of a polished MOBA, to place flat on a floor plane.
+Primary request: an original sacred white sanctuary courtyard pavement medallion, a quiet architectural material rather than a scene. Ivory-white fine limestone and subtle pale marble cut into clean radial slabs. In the exact center, a restrained original geometric circular rosette made from 12 tapered sun-ray leaves around a small empty circle, enclosed by two delicate concentric rings. Shallow dove-grey stone inlays with very small accents of muted champagne-gold metal, and four axial fine lines leading toward low-key pointed-arch and arcade geometries near the four sides. Fresh original architecture-inspired pattern, no existing franchise or religious logo.
+Composition/framing: perfectly orthographic straight down, square around 2048 by 2048 pixels, completely flat and edge-to-edge. The circular medallion is about 42% of image width; ornamental side patterns remain within the central 78% of the square, leaving an uninterrupted margin of plain ivory paving at all four outer edges (at least 10% width) for natural blending into adjacent floor. Plenty of elegant undecorated ivory surface between center and sides. Strict rotationally balanced geometry; it should read as precise inlaid courtyard stonework from the game camera.
+Style/medium: highly crafted realistic architectural game surface, fine dense natural mineral detail but quiet overall contrast. Same milky-ivory, pale cool alabaster, soft grey and sparse desaturated champagne palette as luminous white Mediterranean sanctuary architecture. Elegant, clean, sacred atmosphere, not opulent baroque.
+Lighting/materials: neutral diffuse unlit albedo, evenly exposed, detailed slender joints and subtle wear only. No cast shadows, reflected lighting, glossy highlights, depth shading, perspective distortion, vignette or bloom. Stone is bright enough to read white without clipped whites.
+Constraints: floor material only, no interior or exterior scene, no stairs, no altar, no walls, no columns or 3D objects. No people, no characters, no letters, no numbers, no text, no cross, no logo, no watermark. No colorful gems, no thick dark border, no full gold fill. The outer plain border must remain low-contrast and free of ornaments.
+
+FINAL EDIT PROMPT
+Use case: precise-object-edit
+Asset type: flat top-down game-floor albedo.
+Edit target: the referenced square ivory courtyard pavement texture.
+Change only the layout margin: uniformly reduce the entire existing central rosette, surrounding radial masonry, and all four pointed-arch ornaments to fit wholly inside the CENTRAL 74% WIDTH AND HEIGHT of the square. Extend the surrounding ivory-white limestone pavement naturally outward so there is a continuous 13%-wide QUIET PLAIN IVORY margin on ALL FOUR SIDES. No ornament may touch the image edges. Keep the graceful original rosette and the four arch patterns intact; preserve the ivory / cool pale grey / muted champagne-gold palette and the excellent subtle mineral stone detail. The composition remains perfectly centered, orthographic and exactly square, around 2048x2048 pixels. The outer margin should be large mostly plain slabs with extremely delicate joins, nothing raised, no hard frame. Maintain even diffuse albedo exposure, crisp original linework and low contrast.
+Invariants: original floor material only, original geometric design language, no new design elements, no perspective, no room scene, no border decoration at outer edges, no text, no logos, no watermark, no cast shadow or bloom.
+
+QA: centered original radial rosette, pale grey stone and muted champagne inlays, four restrained pointed-arch motifs. Plain ivory margin around all four sides, orthographic flat material, no symbols taken from the reference game's logos. Intended as one plaza decal/ground plane rather than a repeated tile.

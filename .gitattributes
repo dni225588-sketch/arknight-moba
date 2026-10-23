@@ -8,3 +8,5 @@
 .gitattributes text eol=lf
 # Preserve every byte of the verified game baseline, including line endings.
 game/** -text
+# Native-source provenance and reproducible art builds include raw file bytes.
+art-source/** -text

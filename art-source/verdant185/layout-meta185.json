@@ -1,0 +1,364 @@
+{
+  "version": 1,
+  "id": "sanctuary-forest-185",
+  "sourceId": "summoners-rift-14-1",
+  "sourceMapSHA256": "f40386820c716f9e8912b5d699665214b216c46e3292b346669d940ab99c18d5",
+  "factor": 1.15,
+  "half": 147.2,
+  "baseTranslations": {
+    "A": {
+      "x": -19.2,
+      "z": -19.2
+    },
+    "E": {
+      "x": 19.2,
+      "z": 19.2
+    }
+  },
+  "wallPolicy": "rigid-interior-groups-fixed-depth-perimeter",
+  "roadTransverseScale": 1,
+  "riverTransverseScale": 1,
+  "gameplayDimensionsUnchanged": true,
+  "generatedFromImmutableSnapshot": true,
+  "laneLengths": [
+    {
+      "id": "top",
+      "before": 323.18976306,
+      "after": 389.49911661
+    },
+    {
+      "id": "mid",
+      "before": 206.07668752,
+      "after": 260.3779239
+    },
+    {
+      "id": "bot",
+      "before": 325.41558213,
+      "after": 391.26614475
+    }
+  ],
+  "baseAreas": [
+    {
+      "id": "sr-base-000",
+      "before": 7024.58963866,
+      "after": 7024.58963866
+    },
+    {
+      "id": "sr-base-001",
+      "before": 6849.37346511,
+      "after": 6849.37346511
+    }
+  ],
+  "pitEntrances": [
+    {
+      "wall": "sr-wall-025",
+      "before": 6.732067067228079,
+      "after": 9.23206706722808,
+      "anchors": [
+        {
+          "x": 51.10902504,
+          "z": -49.79995225
+        },
+        {
+          "x": 55.41878935,
+          "z": -54.97166943
+        }
+      ]
+    },
+    {
+      "wall": "sr-wall-038",
+      "before": 6.73206705954587,
+      "after": 9.23206705954587,
+      "anchors": [
+        {
+          "x": -50.74992404,
+          "z": 50.68398967
+        },
+        {
+          "x": -55.05968835,
+          "z": 55.85570684
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "walls": 94,
+    "camps": 12,
+    "brushes": 39,
+    "solids": 8434
+  },
+  "anchors": {
+    "bases": [
+      {
+        "x": -118.60040404,
+        "z": -120.46222222,
+        "id": "nexus-61bfb0f6",
+        "sourceId28": "61bfb0f6",
+        "label28": "HQ_T1",
+        "sourceConfidence28": "official-client-14.1",
+        "note28": "LoL X=1551.0, Z=1659.0"
+      },
+      {
+        "x": 119.35892256,
+        "z": 119.49683502,
+        "id": "nexus-deaeef13",
+        "sourceId28": "deaeef13",
+        "label28": "HQ_T2",
+        "sourceConfidence28": "official-client-14.1",
+        "note28": "LoL X=13243.0, Z=13235.0"
+      }
+    ],
+    "fountains": [
+      {
+        "x": -135.13013226,
+        "z": -134.65869442,
+        "id": "fountain-3d96eb14",
+        "sourceId28": "3d96eb14",
+        "label28": "__Spawn_T1",
+        "sourceConfidence28": "official-client-14.1",
+        "note28": "LoL X=394.0, Z=461.0",
+        "team": "A",
+        "radius": 7.7,
+        "shape166": "terrace",
+        "angle166": 0.7350360597466543
+      },
+      {
+        "x": 134.89916552,
+        "z": 134.86439484,
+        "id": "fountain-97923a1c",
+        "sourceId28": "97923a1c",
+        "label28": "__Spawn_T2",
+        "sourceConfidence28": "official-client-14.1",
+        "note28": "LoL X=14340.0, Z=14391.0",
+        "team": "E",
+        "radius": 7.7,
+        "shape166": "terrace",
+        "angle166": -2.3599073624246802
+      }
+    ],
+    "camps": [
+      {
+        "x": 9.43773443,
+        "z": -71.43931166,
+        "id": "camp-891aff36",
+        "sourceId28": "891aff36",
+        "label28": "OrderBlueBuff",
+        "sourceConfidence28": "official-camp-config-14.1",
+        "note28": "营地配置点：LoL X=3821.488525390625, Z=7901.05419921875; /{cae3fc60}/items/{891aff36}/transform/3",
+        "kind": "blue",
+        "team": "A",
+        "name": "蓝BUFF",
+        "label": "蓝BUFF",
+        "open": 0,
+        "pitRadius": 4,
+        "sourceUncertainty28": "多怪营地使用配置中的营地级位置；单只怪物定位器另存于reference28，不等同于营地标记。"
+      },
+      {
+        "x": -94.16835017,
+        "z": 19.13104378,
+        "id": "camp-5cdd5185",
+        "sourceId28": "5cdd5185",
+        "label28": "OrderGolems1",
+        "sourceConfidence28": "official-camp-config-14.1",
+        "note28": "营地配置点：LoL X=8390.0, Z=2675.0; /{01cf53fe}/sequences/{b68a82eb}/blocks/33/{7633e7cf}/value",
+        "kind": "golem",
+        "team": "A",
+        "name": "石甲虫",
+        "label": "石甲虫",
+        "open": 0,
+        "pitRadius": 4,
+        "sourceUncertainty28": "多怪营地使用配置中的营地级位置；单只怪物定位器另存于reference28，不等同于营地标记。"
+      },
+      {
+        "x": 20.34005388,
+        "z": -105.35697896,
+        "id": "camp-ace88a17",
+        "sourceId28": "ace88a17",
+        "label28": "OrderGromp",
+        "sourceConfidence28": "official-camp-config-14.1",
+        "note28": "营地配置点：LoL X=2110.6279296875, Z=8450.984375; /{cae3fc60}/items/{ace88a17}/transform/3",
+        "kind": "gromp",
+        "team": "A",
+        "name": "魔沼蛙",
+        "label": "魔沼蛙",
+        "open": 0,
+        "pitRadius": 4,
+        "sourceUncertainty28": "多怪营地使用配置中的营地级位置；单只怪物定位器另存于reference28，不等同于营地标记。"
+      },
+      {
+        "x": -67.50013089,
+        "z": 6.74531145,
+        "id": "camp-4696e989",
+        "sourceId28": "4696e989",
+        "label28": "OrderRedBuff",
+        "sourceConfidence28": "official-camp-config-14.1",
+        "note28": "营地配置点：LoL X=7765.244140625, Z=4020.18701171875; /{cae3fc60}/items/{4696e989}/transform/3",
+        "kind": "red",
+        "team": "A",
+        "name": "红BUFF",
+        "label": "红BUFF",
+        "open": 0,
+        "pitRadius": 4,
+        "sourceUncertainty28": "多怪营地使用配置中的营地级位置；单只怪物定位器另存于reference28，不等同于营地标记。"
+      },
+      {
+        "x": -39.7093064,
+        "z": -9.04016161,
+        "id": "camp-d713eb85",
+        "sourceId28": "d713eb85",
+        "label28": "OrderVultures1",
+        "sourceConfidence28": "official-camp-config-14.1",
+        "note28": "营地配置点：LoL X=6969.0, Z=5422.0; /{01cf53fe}/sequences/{b68a82eb}/blocks/31/{7633e7cf}/value",
+        "kind": "raptor",
+        "team": "A",
+        "name": "锋喙鸟",
+        "label": "锋喙鸟",
+        "open": 0,
+        "pitRadius": 4,
+        "sourceUncertainty28": "多怪营地使用配置中的营地级位置；单只怪物定位器另存于reference28，不等同于营地标记。"
+      },
+      {
+        "x": -18.99722559,
+        "z": -71.59867571,
+        "id": "camp-9d98b2ce",
+        "sourceId28": "9d98b2ce",
+        "label28": "OrderWolves1",
+        "sourceConfidence28": "official-camp-config-14.1",
+        "note28": "营地配置点：LoL X=3813.449951171875, Z=6466.75; /{01cf53fe}/sequences/{b68a82eb}/blocks/29/{7633e7cf}/value",
+        "kind": "wolf",
+        "team": "A",
+        "name": "三狼",
+        "label": "三狼",
+        "open": 0,
+        "pitRadius": 4,
+        "sourceUncertainty28": "多怪营地使用配置中的营地级位置；单只怪物定位器另存于reference28，不等同于营地标记。"
+      },
+      {
+        "x": -8.60710143,
+        "z": 71.50308923,
+        "id": "camp-b537d1ba",
+        "sourceId28": "b537d1ba",
+        "label28": "ChaosBlueBuff",
+        "sourceConfidence28": "official-camp-config-14.1",
+        "note28": "营地配置点：LoL X=11031.728515625, Z=6990.84423828125; /{cae3fc60}/items/{b537d1ba}/transform/3",
+        "kind": "blue",
+        "team": "E",
+        "name": "蓝BUFF",
+        "label": "蓝BUFF",
+        "open": 0,
+        "pitRadius": 4,
+        "sourceUncertainty28": "多怪营地使用配置中的营地级位置；单只怪物定位器另存于reference28，不等同于营地标记。"
+      },
+      {
+        "x": 94.64414815,
+        "z": -19.34911785,
+        "id": "camp-6bd59008",
+        "sourceId28": "6bd59008",
+        "label28": "ChaosGolems1",
+        "sourceConfidence28": "official-camp-config-14.1",
+        "note28": "营地配置点：LoL X=6449.0, Z=12199.0; /{01cf53fe}/sequences/{b68a82eb}/blocks/34/{7633e7cf}/value",
+        "kind": "golem",
+        "team": "E",
+        "name": "石甲虫",
+        "label": "石甲虫",
+        "open": 0,
+        "pitRadius": 4,
+        "sourceUncertainty28": "多怪营地使用配置中的营地级位置；单只怪物定位器另存于reference28，不等同于营地标记。"
+      },
+      {
+        "x": -19.44856187,
+        "z": 104.64837374,
+        "id": "camp-6bf0d0f4",
+        "sourceId28": "6bf0d0f4",
+        "label28": "ChaosGromp",
+        "sourceConfidence28": "official-camp-config-14.1",
+        "note28": "营地配置点：LoL X=12703.62890625, Z=6443.98388671875; /{cae3fc60}/items/{6bf0d0f4}/transform/3",
+        "kind": "gromp",
+        "team": "E",
+        "name": "魔沼蛙",
+        "label": "魔沼蛙",
+        "open": 0,
+        "pitRadius": 4,
+        "sourceUncertainty28": "多怪营地使用配置中的营地级位置；单只怪物定位器另存于reference28，不等同于营地标记。"
+      },
+      {
+        "x": 68.90242425,
+        "z": -6.40604209,
+        "id": "camp-b2ed1a34",
+        "sourceId28": "b2ed1a34",
+        "label28": "ChaosRedBuff",
+        "sourceConfidence28": "official-camp-config-14.1",
+        "note28": "营地配置点：LoL X=7101.869140625, Z=10900.546875; /{cae3fc60}/items/{b2ed1a34}/transform/3",
+        "kind": "red",
+        "team": "E",
+        "name": "红BUFF",
+        "label": "红BUFF",
+        "open": 0,
+        "pitRadius": 4,
+        "sourceUncertainty28": "多怪营地使用配置中的营地级位置；单只怪物定位器另存于reference28，不等同于营地标记。"
+      },
+      {
+        "x": 42.62356902,
+        "z": 8.6436633,
+        "id": "camp-4e800538",
+        "sourceId28": "4e800538",
+        "label28": "ChaosVultures1",
+        "sourceConfidence28": "official-camp-config-14.1",
+        "note28": "营地配置点：LoL X=7861.0, Z=9575.0; /{01cf53fe}/sequences/{b68a82eb}/blocks/32/{7633e7cf}/value",
+        "kind": "raptor",
+        "team": "E",
+        "name": "锋喙鸟",
+        "label": "锋喙鸟",
+        "open": 0,
+        "pitRadius": 4,
+        "sourceUncertainty28": "多怪营地使用配置中的营地级位置；单只怪物定位器另存于reference28，不等同于营地标记。"
+      },
+      {
+        "x": 18.47463384,
+        "z": 70.47360691,
+        "id": "camp-24ca3d03",
+        "sourceId28": "24ca3d03",
+        "label28": "ChaosWolves1",
+        "sourceConfidence28": "official-camp-config-14.1",
+        "note28": "营地配置点：LoL X=10979.7998046875, Z=8356.8896484375; /{01cf53fe}/sequences/{b68a82eb}/blocks/30/{7633e7cf}/value",
+        "kind": "wolf",
+        "team": "E",
+        "name": "三狼",
+        "label": "三狼",
+        "open": 0,
+        "pitRadius": 4,
+        "sourceUncertainty28": "多怪营地使用配置中的营地级位置；单只怪物定位器另存于reference28，不等同于营地标记。"
+      }
+    ],
+    "objectives": [
+      {
+        "x": 60.39554124,
+        "z": -47.93418771,
+        "id": "baron-eca5adfb",
+        "sourceId28": "eca5adfb",
+        "label28": "Baron",
+        "sourceConfidence28": "official-client-14.1",
+        "note28": "LoL X=5007.1240234375, Z=10471.4462890625",
+        "kind": "blue",
+        "name": "大型首领 · 伊莎玛拉 / 岁兽 / 萨米",
+        "label": "大型首领 · 伊莎玛拉 / 岁兽 / 萨米",
+        "hp": 12600,
+        "epic163": "baron"
+      },
+      {
+        "x": -59.69254083,
+        "z": 48.39556229,
+        "id": "dragon-df4c65a6",
+        "sourceId28": "df4c65a6",
+        "label28": "Dragon",
+        "sourceConfidence28": "official-client-14.1",
+        "note28": "LoL X=9866.1484375, Z=4414.01416015625",
+        "kind": "red",
+        "name": "万火归一 · 五元素轮换",
+        "label": "万火归一 · 五元素轮换",
+        "hp": 6000,
+        "epic163": "dragon"
+      }
+    ]
+  }
+}
