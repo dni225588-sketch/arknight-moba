@@ -1,0 +1,17 @@
+'use strict';
+const assert=require('node:assert/strict'),U=require('../../tools/jian186-patch-utils.cjs'),A=require('../../tools/add-theresis.cjs'),{installTexas193}=require('./texas-logic.cjs'),{HERO,preview}=require('./config.js');
+const BEGIN='/* TEXAS193_LOGIC_BEGIN */',END='/* TEXAS193_LOGIC_END */';
+function block(){return BEGIN+'\n('+installTexas193.toString()+')(Match,SYSTEMS);\n'+END;}
+function own(s,begin,end,data,anchor=null){const at=s.indexOf(begin);if(at>=0){U.uniqueIndex(s,begin);const to=U.uniqueIndex(s,end)+end.length;assert(to>at);return s.slice(0,at)+data+s.slice(to);}assert(!s.includes(end),'Orphan Texas193 end');if(anchor){const at=U.uniqueIndex(s,anchor);return s.slice(0,at)+data+'\n'+s.slice(at);}return s+(s.endsWith('\n')?'':'\n')+data+'\n';}
+function lists(s){for(const[a,b]of[["['weedy','texas2','amiya']","['weedy','amiya']"],['["weedy","texas2","amiya"]','["weedy","amiya"]'],["['weedy','texas2','amiya','jian']","['weedy','amiya','jian']"],['["weedy","texas2","amiya","jian"]','["weedy","amiya","jian"]']])s=s.split(a).join(b);s=s.split("jungle:['gladiia','ines'").join("jungle:['texas2','gladiia','ines'");return s;}
+function hook(s){const old="if(p?.hero==='mon3tr'&&this.mon3trSkill170)return this.mon3trSkill170(p,i,point);",next="/* TEXAS193_SKILL_DISPATCH */if(p?.hero==='texas2'&&this.texasSkill193)return this.texasSkill193(p,i,point);"+old;if(s.includes(next))assert.equal(s.split(next).length-1,1);else{assert.equal(s.split(old).length-1,1,'Texas193 inner middleware hook missing');s=s.replace(old,next);}return lists(s);}
+function patchCore(s){return U.syntax(own(hook(s),BEGIN,END,block()),'texas193-core.cjs');}
+function patchConfig(s){const hs=U.jsonProperty(s,0,'heroes');assert(hs);const h=U.jsonProperty(s,hs.start,'texas2'),data=JSON.stringify(HERO);return h?s.slice(0,h.start)+data+s.slice(h.end):s.slice(0,hs.start+1)+'"texas2":'+data+','+s.slice(hs.start+1);}
+function patchServer(s){return U.syntax(lists(s),'texas193-server.cjs');}
+function patchRuntime(s){const r=A.browserCoreRange(s),body=own(hook(s.slice(r.bodyStart,r.bodyEnd)),BEGIN,END,block());let out=s.slice(0,r.bodyStart)+body+s.slice(r.bodyEnd);out=lists(out);
+ const B='/* TEXAS193_CLIENT_BEGIN */',E='/* TEXAS193_CLIENT_END */',data=B+'\nvar TEXAS193_ASSETS='+JSON.stringify({hero:HERO,model:preview.model,avatar:preview.avatar,presentation:preview.presentation})+';HEROES.texas2=TEXAS193_ASSETS.hero;AVATARS.texas2=TEXAS193_ASSETS.avatar;\n'+E;
+ out=own(out,B,E,data,'/* THERESIS_CLIENT_20261023_BEGIN */');
+ out=own(out,'/* TEXAS193_MODELS_BEGIN */','/* TEXAS193_MODELS_END */','/* TEXAS193_MODELS_BEGIN */\nMODELS.texas193=TEXAS193_ASSETS.model;\n/* TEXAS193_MODELS_END */','/* JIAN186_MODELS */');
+ out=own(out,'/* TEXAS193_PRESENTATION_BEGIN */','/* TEXAS193_PRESENTATION_END */',"/* TEXAS193_PRESENTATION_BEGIN */\nDRAFT_PRESENTATION149V.heroes.texas2=TEXAS193_ASSETS.presentation;heroRoles.texas2=['assassin','mage'];LAN_SKILLS.texas2=HEROES.texas2.skills.map(s=>s.desc);tacticalDescriptions.texas2=LAN_SKILLS.texas2;SKILL_VFX_DATA.texas2=HEROES.texas2.skills.map(s=>({name:s.name,color:s.color,shape:s.shape,phases:{cast:[],hit:[],loop:[],end:[]}}));\n/* TEXAS193_PRESENTATION_END */",' const previewRoles149x=');
+ return U.syntax(out,'texas193-runtime.js');}
+module.exports={HERO,preview,BEGIN,END,block,lists,patchCore,patchConfig,patchServer,patchRuntime,assets:()=>[]};

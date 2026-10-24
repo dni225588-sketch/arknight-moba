@@ -1,0 +1,21 @@
+'use strict';
+// One atomic integration of the independently tested release193 source adapters.
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const U=require('./jian186-patch-utils.cjs'),T=require('./patch-theresis193.cjs'),J=require('../art-source/jian193/logic-fixes.js'),C=require('../art-source/jian193/config.js'),A=require('../art-source/jian193/availability.js'),V=require('../art-source/jian193/visuals.js'),N=require('../art-source/navigation193/lane-endpoint.js'),Audio=require('../art-source/theresis193/attack-audio.js'),Texas=require('../art-source/texas193/patch.js'),TexasVisuals=require('../art-source/texas193/visuals.js');
+const HUD=require('./patch-mobile-status193.cjs'),TrialNavigation=require('../art-source/theresis-trial193/navigation.js');
+const root=path.resolve(__dirname,'..');
+function prepare(){
+ const plan=T.prepare(),game=path.join(root,'game'),serverPath=path.join(game,'lan-server.cjs'),server=fs.readFileSync(serverPath);
+ const transforms={core:s=>TrialNavigation.patchCore(Texas.patchCore(A.patchCore(J.patchCore(N.patchCore(s))))),config:s=>Texas.patchConfig(A.patchConfig(C.patchConfig(s))),runtime:s=>HUD.patchRuntime(TrialNavigation.patchRuntime(Audio.patchRuntime(TexasVisuals.patchRuntime(V.patchRuntime(Texas.patchRuntime(A.patchRuntime(C.patchRuntime(J.patchRuntime(N.patchRuntime(s))))))))))};
+ const core=Buffer.from(transforms.core(plan.next.core.toString())),config=Buffer.from(transforms.config(plan.next.config.toString())),runtime=Buffer.from(transforms.runtime(plan.runtime.toString())),host=Buffer.from(Texas.patchServer(A.patchServer(server.toString()))),sha=U.sha256(runtime),name='runtime-05-'+sha.slice(0,20)+'.js';
+ for(const[k,b]of Object.entries({core,config,runtime}))assert.equal(transforms[k](b.toString()),b.toString(),k+' release idempotence');assert.equal(Texas.patchServer(A.patchServer(host.toString())),host.toString());
+ const manifest=JSON.parse(plan.before.manifest),entry=manifest[plan.old];assert(entry);delete manifest[plan.old];manifest[name]={...entry,bytes:runtime.length};
+ const assetChanges=[];for(const asset of [...V.assets(),...Audio.assets(),...TexasVisuals.assets()]){const bytes=fs.readFileSync(asset.source);assert.equal(U.sha256(bytes),asset.sha256);assert.equal(bytes.length,asset.bytes);const e={mime:asset.mime||'image/png',bytes:bytes.length};if(manifest[asset.file])assert.deepEqual(manifest[asset.file],e);else manifest[asset.file]=e;assetChanges.push([path.join(game,'assets',asset.file),bytes]);}
+ const replacements=new Map([[plan.files.core,core],[plan.files.config,config],[plan.files.html,Buffer.from(plan.before.html.toString().replaceAll(plan.old,name))],[plan.files.manifest,Buffer.from(JSON.stringify(manifest))]]);
+ const changes=plan.changes.filter(([file])=>!file.endsWith(plan.name)).map(([file,b])=>[file,replacements.get(file)||b]);changes.push([serverPath,host],[path.join(game,'assets',name),runtime],...assetChanges);
+ const protectedFiles=Object.fromEntries(['editor-map.js','PRTS地图编辑器.html','地图工作室说明.txt'].map(n=>[n,U.sha256(fs.readFileSync(path.join(game,n)))]));
+ return{...plan,changes,tracked:[...plan.tracked,[serverPath,server]],removals:plan.old===name?[]:[plan.oldFile],report:{...plan.report,runtime:name,runtimeSHA256:sha,bytes:runtime.length,coreSHA256:U.sha256(core),configSHA256:U.sha256(config),jianRestored:true,jianPlayableSkills:['Q','E','R'],laneEndpointRepair:true,selectedNativeTextures:V.assets().length,theresisAttackAudioFiles:Audio.assets().length,assetsUnchanged:false,protectedFiles}};
+}
+function run(apply=false){const plan=prepare();if(apply){for(const[file,b]of plan.tracked)assert(fs.readFileSync(file).equals(b),'Concurrent source change: '+file);plan.report.changedFiles=U.commitFiles(plan.changes,plan.removals);for(const[n,h]of Object.entries(plan.report.protectedFiles))assert.equal(U.sha256(fs.readFileSync(path.join(root,'game',n))),h);const p=path.join(root,'reports/release193-applied.json');fs.mkdirSync(path.dirname(p),{recursive:true});fs.writeFileSync(p,JSON.stringify(plan.report,null,2));}console.log(JSON.stringify({mode:apply?'applied':'check-only',...plan.report}));return plan;}
+if(require.main===module)run(process.argv.includes('--apply'));
+module.exports={prepare,run};

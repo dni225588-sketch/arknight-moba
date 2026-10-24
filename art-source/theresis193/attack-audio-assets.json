@@ -1,0 +1,70 @@
+{
+  "version": 193,
+  "hero": "theresis",
+  "unchangedPCM": true,
+  "sourceSignalTableSHA256": "d85fe6e6983dc1d9fb7298a5dab150856d7ea5546ae9bea3565b3fb62f328f41",
+  "clips": {
+    "attackSwing": {
+      "file": "2d8ad39f21d7dfca68f0b6046d5b88c90f1e522fafe67b0d658c1e63157b72ee.wav",
+      "url": "assets/2d8ad39f21d7dfca68f0b6046d5b88c90f1e522fafe67b0d658c1e63157b72ee.wav",
+      "bytes": 55210,
+      "sha256": "2d8ad39f21d7dfca68f0b6046d5b88c90f1e522fafe67b0d658c1e63157b72ee",
+      "label": "重剑挥砍",
+      "duration": 0.5746458172798157,
+      "scheduled": true,
+      "clientEvent": "attackWindup188 at native cut; attack launch fallback",
+      "sourceEvent": "battle.ON_ABILITY_START.enemy_2081_skztxs.combat.0",
+      "nativeClip": "audio/sound_beta_2/enemy/e_atk/e_atk_tskngcprtn",
+      "adaptation": "Original Theresis enemy2081 basic combat sound adapted to playable enemy1276 body; not claimed to be the enemy1276 native mapping.",
+      "native": {
+        "bundle": "audio/sound_beta_2/enmy_snd_atk_11.ab",
+        "bundleSHA256": "3b9fc6e008428abf560cb9b03d7b34f8e232a05a7b5652271c7952e11b9e0634",
+        "cab": "CAB-e026fceef6261af363087d5b559b56d3",
+        "pathID": "-7977155557690667623",
+        "channels": 1,
+        "frequency": 48000,
+        "nativeFSB": {
+          "path": "native-fsb/e_atk_tskngcprtn.fsb",
+          "bytes": 6784,
+          "sha256": "d6120fe1b1fff3af659dd1d31d5ac620516b24d16063f2c4e5391f47e4f4cdec"
+        }
+      },
+      "pcm": {
+        "rms": 0.09802407002834891,
+        "peak": 0.625030517578125
+      },
+      "source": "D:\\CodexBuild\\theresis-playable-20261023\\reports\\theresis-original-audio\\clips\\e_atk_tskngcprtn.wav"
+    },
+    "attackHit": {
+      "file": "022c769d7276322d243f0e2735066f0c3ea92d50a24d503dcc41a1f1003d9916.wav",
+      "url": "assets/022c769d7276322d243f0e2735066f0c3ea92d50a24d503dcc41a1f1003d9916.wav",
+      "bytes": 104586,
+      "sha256": "022c769d7276322d243f0e2735066f0c3ea92d50a24d503dcc41a1f1003d9916",
+      "label": "重剑命中",
+      "duration": 1.0889791250228882,
+      "scheduled": true,
+      "clientEvent": "authoritative hit with attack188Id",
+      "sourceEvent": "battle.ON_ABILITY_HIT.enemy_2081_skztxs.combat.0",
+      "nativeClip": "audio/sound_beta_2/enemy/e_imp/e_imp_tskngcprtn",
+      "adaptation": "Original Theresis enemy2081 basic combat sound adapted to playable enemy1276 body; not claimed to be the enemy1276 native mapping.",
+      "native": {
+        "bundle": "audio/sound_beta_2/enmy_snd_imp_5.ab",
+        "bundleSHA256": "1d56115ef699b8af42fa577faa36a50f23ceddc6e37417df1b09484073b5bbdb",
+        "cab": "CAB-94b58597593d683e73584ea6d58e49d2",
+        "pathID": "1902100701336148804",
+        "channels": 1,
+        "frequency": 48000,
+        "nativeFSB": {
+          "path": "native-fsb/e_imp_tskngcprtn.fsb",
+          "bytes": 12384,
+          "sha256": "2f27decb241bd0ced41267d52e485da7147500c3e76e4525f1bd6038c34df549"
+        }
+      },
+      "pcm": {
+        "rms": 0.11913130811573974,
+        "peak": 1.0
+      },
+      "source": "D:\\CodexBuild\\theresis-playable-20261023\\reports\\theresis-original-audio\\clips\\e_imp_tskngcprtn.wav"
+    }
+  }
+}

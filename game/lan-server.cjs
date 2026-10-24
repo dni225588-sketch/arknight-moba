@@ -1,6 +1,6 @@
 const AI_POOL167=(function aiPool167(){
- const roles=['top','jungle','mid','bot','support'],disabled=['weedy','texas2','amiya','jian'];
- const lanes={top:['gladiia','ulpian','hsguma','mudrock','surtr','zuole','chen','nearl2'],jungle:['gladiia','ines','mlynar','ascln','bagpipe','zuole','chen'],mid:['logos','eyja','dionysus','wang','ceobe','gdglow','dusk','amiya','cqbw'],bot:['schwarz','exusiai','typhon','wisdel','cqbw','ceobe'],support:['saria','haruka','silence2','mon3tr','swire2','wang','amiya']};
+ const roles=['top','jungle','mid','bot','support'],disabled=['weedy','amiya'];
+ const lanes={top:['gladiia','ulpian','hsguma','mudrock','surtr','zuole','chen','nearl2'],jungle:['texas2','gladiia','ines','mlynar','ascln','bagpipe','zuole','chen'],mid:['logos','eyja','dionysus','wang','ceobe','gdglow','dusk','amiya','cqbw'],bot:['schwarz','exusiai','typhon','wisdel','cqbw','ceobe'],support:['saria','haruka','silence2','mon3tr','swire2','wang','amiya']};
  function eligible(heroes){return (Array.isArray(heroes)?heroes:Object.keys(heroes||{})).filter(h=>!disabled.includes(h)&&h!=='theresis'&&(Array.isArray(heroes)||heroes[h]&&heroes[h].previewOnly!==true&&heroes[h].implemented!==false&&heroes[h].disabled!==true&&heroes[h].excludeFromAIPool!==true));}
  function laneOf(hero){return roles.find(r=>lanes[r].includes(hero))||'mid';}
  function pool(heroes,role,free=null){const all=eligible(heroes).filter(h=>!free||free.includes(h));if(role==='duel')return all;const known=new Set(Object.values(lanes).flat()),choices=all.filter(h=>lanes[role]?.includes(h)||!known.has(h)&&laneOf(h)===role);return choices.length?choices:all;}
@@ -22,7 +22,7 @@ lanStartupLog('Server loading; pid '+process.pid+'; runtime '+process.version);
 const {Match,validateRoster,Balance149k,ReplayStaticPerformance173}=require('./lan-core.cjs');const dir=__dirname,port=Number(process.argv.includes('--port')?process.argv[process.argv.indexOf('--port')+1]:process.env.PORT||8787),config=JSON.parse(fs.readFileSync(path.join(dir,'lan-config.json'),'utf8'));
 /* MAPS_RETIRED171: archived templates serve existing user maps only. */
 const studioSources171={...config.archivedMaps171,...config.maps17};
-const BUILD13="ark-moba-release-192";let lastRequest13=Date.now();const rooms=new Map(),tokens=new Map();let tick41=0;const json=(res,status,value)=>{res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'});res.end(JSON.stringify(value));};
+const BUILD13="ark-moba-release-193";let lastRequest13=Date.now();const rooms=new Map(),tokens=new Map();let tick41=0;const json=(res,status,value)=>{res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'});res.end(JSON.stringify(value));};
 const joinUrls=Object.values(os.networkInterfaces()).flat().filter(v=>v&&v.family==='IPv4'&&!v.internal).map(v=>'http://'+v.address+':'+port);
 const balanceFile149k=path.join(process.env.ARK_BALANCE_SETTINGS_DIR||path.join(process.env.LOCALAPPDATA||os.homedir(),'Arknight MOBA'),'balance149k.json');
 try{if(fs.existsSync(balanceFile149k))config.balance149k=Balance149k.normalize(JSON.parse(fs.readFileSync(balanceFile149k,'utf8')),config.heroes);}catch(e){lanStartupLog('Balance profile ignored: '+e.message);}
@@ -45,7 +45,7 @@ function validSquads166(value){
 const createDraft149s=function createDraft149s(options={}) {
  const squads166=chooseSquads166(String(options.id||'draft')+'-'+(options.now||Date.now()));
  /* DRAFT_PREVIEW149X shared */
- const previewOnly149x=["weedy","texas2","amiya","jian"];
+ const previewOnly149x=["weedy","amiya"];
  const rawPool149x=Array.isArray(options.heroes)?options.heroes.slice():Object.keys(options.heroes||{});
  if(rawPool149x.length!==new Set(rawPool149x).size||rawPool149x.some(h=>typeof h!=='string'||!h))throw Error('干员池无效');
  const pool=require('./lan-core.cjs').TheresisTrial.humanPool(options.heroes,options.seats).filter(h=>!previewOnly149x.includes(h));
@@ -155,7 +155,7 @@ const createDraft149s=function createDraft149s(options={}) {
  return {snapshot,choose,confirm,tick,roster};
 };
 /* DRAFT_PREVIEW149X server */
-const previewOnlyServer149x=Object.freeze(["weedy","texas2","amiya","jian"]);
+const previewOnlyServer149x=Object.freeze(["weedy","amiya"]);
 function requirePlayable149x(hero){if(previewOnlyServer149x.includes(hero))throw Error("该干员暂未实装，已默认禁用，仅可预览");}
 function installDraftServer149s(){
  function connectedDraft149s(r,id,now=Date.now()){const p=r.players.find(p=>p.id===id);return !!p&&now-p.seen<15000&&p.draftDisconnected149s!==true;}

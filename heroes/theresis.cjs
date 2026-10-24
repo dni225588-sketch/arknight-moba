@@ -9,8 +9,8 @@ function installTheresis(Match, SYSTEMS, FOUNTAIN18) {
   for (const k of ['stats','skill','learn','tick','damage','snapshot','heroOwner170','pending149k','ai']) O[k] = P[k];
   const EPS = 1e-7, HERO = 'theresis';
   const V = {
-    q: { ad:[2.4,2.6,2.8,3,3.2], hp:[.03,.035,.04,.045,.05], cd:[16,15,14,13,12], mana:50, gap:.75, windup:.45, speed:36, range:18, width:2.4 },
-    e: { shield:[.18,.21,.24,.27,.50], heal:[.01,.015,.02,.025,.03], ally:[.12,.14,.16,.18,.20], ad:[1,1.2,1.4,1.6,1.8], cd:[24,22.8,21.6,20.4,19.2], mana:70, duration:8, recast:6, range:18, speed:22 },
+    q: { ad:[2.4,2.6,2.8,3,3.2], hp:[.03,.035,.04,.045,.05], cd:[16,15,14,13,12], mana:50, gap:.75, windup:.45, speed:36, range:22, width:3.2 },
+    e: { shield:[.30,.35,.40,.45,.50], heal:[.01,.015,.02,.025,.03], ally:[.12,.14,.16,.18,.20], ad:[1,1.2,1.4,1.6,1.8], cd:[24,22.8,21.6,20.4,19.2], mana:70, duration:8, recast:6, range:18, speed:22 },
     r: { hp:[.30,.35,.40], ad:[.30,.40,.50], cd:[100,95,90], mana:120, duration:15, radius:3.2, stun:3 }
   };
   const is = p => p?.kind === 'hero' && p.hero === HERO;
@@ -186,8 +186,8 @@ const HERO = {
   base:{level:1,hp:1750,mp:430,ad:146,armor:58,mr:46,as:.86,speed:15.7,mpRegen:19,haste:25,ap:10,hpPer:105,mpPer:50,adPer:4.2,armorPer:4.2,mrPer:1.8,asPer:.027},
   talents:[{id:'theresisOffense',name:'卡兹戴尔的摄政王',innate:true,on:true,desc:'对同一目标每次有效攻击后，使下次伤害提高1.5%，最多20层；5秒未命中后每秒衰减1层。'},{id:'theresisDefense',name:'双子·双生',innate:true,on:true,desc:'被同一来源每次有效命中后，使该来源下次伤害降低1.5%，最多20层；5秒未被命中后每秒衰减1层。'}],
   skills:[
-    {key:'KeyQ',label:'Q',name:'瞬杀',anim:'Attack',cd:16,mana:50,range:18,width:2.4,shape:'line',kind:'line',charges:2,color:'#dc1235',desc:'贯穿剑气造成240/260/280/300/320%攻击力物理伤害及目标3/3.5/4/4.5/5%最大生命真实伤害。2充能，16/15/14/13/12秒回充，间隔0.75秒。E专属盾存在时全部为真实伤害。'},
-    {key:'KeyE',label:'E',name:'卫护',anim:'Idle',cd:24,mana:70,range:18,shape:'self',kind:'self',color:'#bcbbc1',desc:'获得18/21/24/27/50%最大生命护盾8秒，期间每次本体有效攻击回复1/1.5/2/2.5/3%最大生命。击杀敌方干员后6秒内可发能量球：友方恢复12/14/16/18/20%最大生命和法力并刷新最长剩余技能CD；敌方承受100/120/140/160/180%攻击力真实伤害。'},
+    {key:'KeyQ',label:'Q',name:'瞬杀',anim:'Attack',cd:16,mana:50,range:22,width:3.2,shape:'line',kind:'line',charges:2,color:'#dc1235',desc:'射程22、剑气宽度3.2。贯穿剑气造成240/260/280/300/320%攻击力物理伤害及目标3/3.5/4/4.5/5%最大生命真实伤害。2充能，16/15/14/13/12秒回充，间隔0.75秒。E专属盾存在时全部为真实伤害。'},
+    {key:'KeyE',label:'E',name:'卫护',anim:'Idle',cd:24,mana:70,range:18,shape:'self',kind:'self',color:'#bcbbc1',desc:'获得30/35/40/45/50%最大生命护盾8秒，期间每次本体有效攻击回复1/1.5/2/2.5/3%最大生命。击杀敌方干员后6秒内可发能量球：友方恢复12/14/16/18/20%最大生命和法力并刷新最长剩余技能CD；敌方承受100/120/140/160/180%攻击力真实伤害。'},
     {key:'KeyR',label:'R',name:'尊主残影',anim:'Idle',cd:100,mana:120,range:3.2,shape:'self',kind:'self',color:'#713d51',desc:'15秒召唤3个随动残影并恢复1次Q，最多临时储存3次。残影30/35/40%本体最大生命，同步Q造成30/40/50%本体攻击力物理伤害。本体Q击杀干员在原地生成固定残影；全部被击败则本体眩晕3秒。'}
   ],desc:'完成特雷西斯的试炼后永久解锁。'
 };

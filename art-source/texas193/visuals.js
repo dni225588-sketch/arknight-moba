@@ -1,0 +1,8 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),U=require('../../tools/jian186-patch-utils.cjs');
+const BEGIN='/* TEXAS193_VISUALS_BEGIN */',END='/* TEXAS193_VISUALS_END */';
+function data(){return JSON.parse(fs.readFileSync(path.join(__dirname,'native-selected.json'),'utf8'));}
+function block(){return BEGIN+'\n(function installTexasVisuals193(){\nconst TEXAS_NATIVE193='+JSON.stringify(data())+';\n'+fs.readFileSync(path.join(__dirname,'mesh-effects.js'),'utf8')+'\n'+fs.readFileSync(path.join(__dirname,'effects.js'),'utf8')+'\n})();\n'+END;}
+function patchRuntime(source){const next=block();let out;if(source.includes(BEGIN)){const a=U.uniqueIndex(source,BEGIN),b=U.uniqueIndex(source,END)+END.length;assert(b>a);out=source.slice(0,a)+next+source.slice(b);}else{assert(!source.includes(END));const at=U.uniqueIndex(source,'\ninitClient23();');out=source.slice(0,at)+'\n'+next+'\n'+source.slice(at);}assert(out.includes('window.__NATIVE_FOREGROUND193='),'Install common native foreground service before Texas visuals');return U.syntax(out,'texas193-visuals-runtime.js');}
+function assets(){const db=data(),meta=JSON.parse(fs.readFileSync(path.join(__dirname,'native-assets.json'),'utf8')),wanted=new Set([...Object.values(db.tex),...db.icons].map(u=>path.basename(u))),files=[...new Map(meta.files.filter(f=>wanted.has(f.file)).map(f=>[f.file,f])).values()];assert.equal(files.length,wanted.size);return files.map(f=>({...f,source:path.resolve(__dirname,'../..',f.path)}));}
+module.exports={BEGIN,END,block,data,patchRuntime,assets,assetFiles:assets};

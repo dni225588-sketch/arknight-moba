@@ -1,0 +1,909 @@
+{
+  "passed": true,
+  "checks": 3024,
+  "sourceJSON": "D:\\CodexBuild\\ark-moba-pr190-ci\\art-source\\texas193\\mesh-renderers-source.json",
+  "sourceSHA256": "c6e10e74e4a2935441d1eac43c58e03b16e063885a5921d98239f8afe4150d06",
+  "verifierSHA256": "960e50b5519ff65b2f90224036b95fd095d277b375a91bb57e712f782ed5c44a",
+  "sourceUnchanged": true,
+  "guardedProductFiles": {
+    "game\\assets\\runtime-00-12ff4cfc6e84215a8f1f.js": "12ff4cfc6e84215a8f1f198df1e8b189108ef8603f204e84068472f8f4d8f706",
+    "game\\assets\\runtime-01-c8c78c0a57a6cb1eac94.js": "c8c78c0a57a6cb1eac949d051e7cedcb58c25a01ea716d890a204c4a4e86e46c",
+    "game\\assets\\runtime-02-e6f054c197a758fedb0e.js": "e6f054c197a758fedb0e714d2a6e7de22f894ce8f9e1dc22ede96891a15bdf22",
+    "game\\assets\\runtime-03-cc64993ad3e494655bc1.js": "cc64993ad3e494655bc1f3955a0e17134948aaf3f53f5d09a93f12f2a39ee40f",
+    "game\\assets\\runtime-04-6871fbf74f12742e35b3.js": "6871fbf74f12742e35b326bb06d0f077e12b01bd808aa4b89c8715ddbb1eca31",
+    "game\\assets\\runtime-05-19447fc9fe380b7c491a.js": "19447fc9fe380b7c491af881fb845f46ae836b7d7cfffb7a1c475385590d1e95",
+    "game\\assets-manifest.json": "83352f51bbfb86b70bd9ac9e1509681cefa4bddae1001b8f7c4595b76dca30ad",
+    "game\\editor-map.js": "d77f8ee35df047e201dacf434a5e3c5a42510340ac0ed4bd8baa0cab6cf3c934",
+    "game\\lan-config.json": "7fc43226dd4488df47b5231a935701d8943101e5113be8ef31c7aaaa986c547c",
+    "game\\moba_single.html": "ea58fdb0545801fa259907b78c1b79748d743c51ebcc9f59da606946f9f404ba",
+    "game\\PRTS地图编辑器.html": "6aa7bd87ef25612b1b6c0ff76ec0dd1ebf2206095902a35020c34c87c681f72c"
+  },
+  "noProductWrites": true,
+  "prefabs": {
+    "dash": 3,
+    "dashSecond": 3,
+    "sword": 4,
+    "vanish": 3,
+    "rainAura": 4,
+    "swordSkin": 3,
+    "vanishSkin": 2
+  },
+  "meshes": [
+    {
+      "mesh": "texas193mesh:Cylinder001@d70c90d12d1e",
+      "vertices": 104,
+      "triangles": 102,
+      "uvSpan": [
+        0.9999996423721313,
+        1.0026941755595544
+      ],
+      "decodedSHA256": "d291cdebfca433c67b28acd42297a6a9048ffe2babbe15070b946083d9afcbac"
+    },
+    {
+      "mesh": "texas193mesh:Cone001@48a1c02fd209",
+      "vertices": 78,
+      "triangles": 120,
+      "uvSpan": [
+        0.9982999563217163,
+        1.0
+      ],
+      "decodedSHA256": "8bbd5b4b6304d3dfd63b5f83788160d29da3f8afc27a816addaaa9295f480084"
+    },
+    {
+      "mesh": "texas193mesh:Quad@9c09568c3b08",
+      "vertices": 4,
+      "triangles": 2,
+      "uvSpan": [
+        1.0,
+        1.0
+      ],
+      "decodedSHA256": "07d255d68a3dc0a4f6dced58a910e8107670af6b957a2bf2f85dd3e910da582a"
+    },
+    {
+      "mesh": "texas193mesh:Plane002@0a2cccac2eb7",
+      "vertices": 4,
+      "triangles": 2,
+      "uvSpan": [
+        1.0,
+        1.0
+      ],
+      "decodedSHA256": "d51b7a7ce52896a431f11cd7566f0cd3ba9ebc8d67d097d3659a0a2886c3f870"
+    },
+    {
+      "mesh": "texas193mesh:Plane002@56e605d3f834",
+      "vertices": 77,
+      "triangles": 120,
+      "uvSpan": [
+        1.0000001192092896,
+        1.0
+      ],
+      "decodedSHA256": "b9fab6bf7b4649ef9e4512e53ba447348b336575d6084e1e4da23b8c562cf020"
+    }
+  ],
+  "textures": 24,
+  "materials": 20,
+  "clips": [
+    {
+      "name": "texas2_skill_02_start_iteration#1",
+      "bindings": 28,
+      "streamedChannels": 29,
+      "denseChannels": 0,
+      "constantChannels": 7,
+      "unboundNativePathCRC32": [],
+      "stopTime": 1.0
+    },
+    {
+      "name": "texas2_skill_02_start_02_iteration#1",
+      "bindings": 28,
+      "streamedChannels": 29,
+      "denseChannels": 0,
+      "constantChannels": 7,
+      "unboundNativePathCRC32": [],
+      "stopTime": 1.0
+    },
+    {
+      "name": "luojian_hong",
+      "bindings": 32,
+      "streamedChannels": 16,
+      "denseChannels": 0,
+      "constantChannels": 18,
+      "unboundNativePathCRC32": [
+        189228808
+      ],
+      "stopTime": 1.5333333015441895
+    },
+    {
+      "name": "luojian1",
+      "bindings": 30,
+      "streamedChannels": 19,
+      "denseChannels": 0,
+      "constantChannels": 13,
+      "unboundNativePathCRC32": [
+        189228808
+      ],
+      "stopTime": 1.5333333015441895
+    },
+    {
+      "name": "luojian_hong_x2",
+      "bindings": 33,
+      "streamedChannels": 19,
+      "denseChannels": 0,
+      "constantChannels": 18,
+      "unboundNativePathCRC32": [
+        189228808,
+        1436014489
+      ],
+      "stopTime": 1.5333333015441895
+    }
+  ],
+  "unresolvedNativeTrailProperties": [
+    {
+      "clip": "luojian_hong",
+      "path": "static_offset/fixed/luojian/z/trail_a",
+      "typeID": 96,
+      "customType": 30,
+      "attribute": 3982886636
+    },
+    {
+      "clip": "luojian1",
+      "path": "static_offset/fixed/luojian/z/trail_a",
+      "typeID": 96,
+      "customType": 30,
+      "attribute": 3982886636
+    },
+    {
+      "clip": "luojian_hong_x2",
+      "path": "static_offset/fixed/luojian/z/trail_a",
+      "typeID": 96,
+      "customType": 30,
+      "attribute": 3982886636
+    }
+  ],
+  "nativeEMotionSamples": {
+    "texas2_skill_02_start_iteration#1": [
+      {
+        "path": "static_offset/rotation_y/xuanzhuan",
+        "property": "localEulerAnglesRaw",
+        "times": [
+          0,
+          0.06,
+          0.1,
+          0.2,
+          0.3,
+          0.5
+        ],
+        "values": [
+          [
+            0.0,
+            0.0,
+            -30.407001495361328
+          ],
+          [
+            0.0,
+            0.0,
+            89.29220256713866
+          ],
+          [
+            0.0,
+            0.0,
+            154.3139750671387
+          ],
+          [
+            0.0,
+            0.0,
+            154.3140106201172
+          ],
+          [
+            0.0,
+            0.0,
+            154.3140106201172
+          ],
+          [
+            0.0,
+            0.0,
+            154.3140106201172
+          ]
+        ]
+      },
+      {
+        "path": "static_offset/rotation_y/scale/daoguang_03",
+        "property": "localEulerAnglesRaw",
+        "times": [
+          0,
+          0.06,
+          0.1,
+          0.2,
+          0.3,
+          0.5
+        ],
+        "values": [
+          [
+            -180.0,
+            0.0,
+            466.9570007324219
+          ],
+          [
+            -180.0,
+            -9.1552734375e-06,
+            332.930810546875
+          ],
+          [
+            -180.0,
+            -1.52587890625e-05,
+            243.58002929687498
+          ],
+          [
+            -180.0,
+            -1.220703170474735e-05,
+            184.9646057125032
+          ],
+          [
+            -180.0,
+            -3.051758267247352e-06,
+            184.97240600547192
+          ],
+          [
+            -180.0,
+            0.0,
+            184.97500610351562
+          ]
+        ]
+      },
+      {
+        "path": "static_offset/rotation_y/scale/daoguang_04",
+        "property": "localEulerAnglesRaw",
+        "times": [
+          0,
+          0.06,
+          0.1,
+          0.2,
+          0.3,
+          0.5
+        ],
+        "values": [
+          [
+            -180.0,
+            -1.52587890625e-05,
+            450.9620056152344
+          ],
+          [
+            -180.0,
+            -9.765625327418094e-06,
+            329.2928894042969
+          ],
+          [
+            -180.0,
+            -6.103516534494702e-06,
+            248.18014526367188
+          ],
+          [
+            -180.0,
+            0.0,
+            184.86417149099225
+          ],
+          [
+            -180.0,
+            0.0,
+            181.94566868337506
+          ],
+          [
+            -180.0,
+            0.0,
+            180.0
+          ]
+        ]
+      },
+      {
+        "path": "static_offset/rotation_y/scale/daoguang_03 (1)",
+        "property": "localEulerAnglesRaw",
+        "times": [
+          0,
+          0.06,
+          0.1,
+          0.2,
+          0.3,
+          0.5
+        ],
+        "values": [
+          [
+            -180.0,
+            0.0,
+            361.30999755859375
+          ],
+          [
+            -180.0,
+            0.0,
+            297.75200824609374
+          ],
+          [
+            -180.0,
+            0.0,
+            254.12252099609378
+          ],
+          [
+            -180.0,
+            0.0,
+            227.30770297948794
+          ],
+          [
+            -180.0,
+            0.0,
+            220.2008853991143
+          ],
+          [
+            -180.0,
+            0.0,
+            219.98190307617188
+          ]
+        ]
+      },
+      {
+        "path": "static_offset/rotation_y/scale/daoguang_03",
+        "property": "material._Amount",
+        "times": [
+          0,
+          0.06,
+          0.1,
+          0.2,
+          0.3,
+          0.5
+        ],
+        "values": [
+          [
+            0.7839999794960022
+          ],
+          [
+            0.4506039970741272
+          ],
+          [
+            0.12249997949600222
+          ],
+          [
+            0.1040000008830287
+          ],
+          [
+            0.5000000570107345
+          ],
+          [
+            1.0
+          ]
+        ]
+      },
+      {
+        "path": "static_offset/rotation_y/scale/daoguang_03",
+        "property": "material._TintColor.a",
+        "times": [
+          0,
+          0.06,
+          0.1,
+          0.2,
+          0.3,
+          0.5
+        ],
+        "values": [
+          [
+            0.0
+          ],
+          [
+            0.6479999999999999
+          ],
+          [
+            1.0
+          ],
+          [
+            1.0
+          ],
+          [
+            1.0
+          ],
+          [
+            1.0
+          ]
+        ]
+      },
+      {
+        "path": "static_offset/rotation_y/scale/daoguang_04",
+        "property": "material._Amount",
+        "times": [
+          0,
+          0.06,
+          0.1,
+          0.2,
+          0.3,
+          0.5
+        ],
+        "values": [
+          [
+            0.0
+          ],
+          [
+            0.0
+          ],
+          [
+            0.0
+          ],
+          [
+            0.3935859586337575
+          ],
+          [
+            0.9446063185502769
+          ],
+          [
+            1.0
+          ]
+        ]
+      },
+      {
+        "path": "static_offset/rotation_y/scale/daoguang_04",
+        "property": "material._TintColor.a",
+        "times": [
+          0,
+          0.06,
+          0.1,
+          0.2,
+          0.3,
+          0.5
+        ],
+        "values": [
+          [
+            0.0
+          ],
+          [
+            0.3072710787289217
+          ],
+          [
+            0.6480000482612683
+          ],
+          [
+            1.0
+          ],
+          [
+            1.0
+          ],
+          [
+            1.0
+          ]
+        ]
+      },
+      {
+        "path": "static_offset/rotation_y/scale/daoguang_03 (1)",
+        "property": "material._TintColor.a",
+        "times": [
+          0,
+          0.06,
+          0.1,
+          0.2,
+          0.3,
+          0.5
+        ],
+        "values": [
+          [
+            0.0
+          ],
+          [
+            0.37065599560546875
+          ],
+          [
+            0.5719999389648438
+          ],
+          [
+            0.5720000267028809
+          ],
+          [
+            0.5720000267028809
+          ],
+          [
+            0.5720000267028809
+          ]
+        ]
+      },
+      {
+        "path": "static_offset/rotation_y/scale/daoguang_03 (1)",
+        "property": "material._Amount",
+        "times": [
+          0,
+          0.06,
+          0.1,
+          0.2,
+          0.3,
+          0.5
+        ],
+        "values": [
+          [
+            0.0
+          ],
+          [
+            0.0
+          ],
+          [
+            0.0
+          ],
+          [
+            0.08715249636456218
+          ],
+          [
+            0.43200596001443176
+          ],
+          [
+            1.0
+          ]
+        ]
+      }
+    ],
+    "texas2_skill_02_start_02_iteration#1": [
+      {
+        "path": "static_offset/rotation_y/xuanzhuan",
+        "property": "localEulerAnglesRaw",
+        "times": [
+          0,
+          0.06,
+          0.1,
+          0.2,
+          0.3,
+          0.5
+        ],
+        "values": [
+          [
+            0.0,
+            0.0,
+            -30.407001495361328
+          ],
+          [
+            0.0,
+            0.0,
+            89.29220256713866
+          ],
+          [
+            0.0,
+            0.0,
+            154.3139750671387
+          ],
+          [
+            0.0,
+            0.0,
+            154.3140106201172
+          ],
+          [
+            0.0,
+            0.0,
+            154.3140106201172
+          ],
+          [
+            0.0,
+            0.0,
+            154.3140106201172
+          ]
+        ]
+      },
+      {
+        "path": "static_offset/rotation_y/scale/daoguang_03",
+        "property": "localEulerAnglesRaw",
+        "times": [
+          0,
+          0.06,
+          0.1,
+          0.2,
+          0.3,
+          0.5
+        ],
+        "values": [
+          [
+            -180.0,
+            0.0,
+            466.9570007324219
+          ],
+          [
+            -180.0,
+            -9.1552734375e-06,
+            332.930810546875
+          ],
+          [
+            -180.0,
+            -1.52587890625e-05,
+            243.58002929687498
+          ],
+          [
+            -180.0,
+            -1.220703170474735e-05,
+            184.9646057125032
+          ],
+          [
+            -180.0,
+            -3.051758267247352e-06,
+            184.97240600547192
+          ],
+          [
+            -180.0,
+            0.0,
+            184.97500610351562
+          ]
+        ]
+      },
+      {
+        "path": "static_offset/rotation_y/scale/daoguang_04",
+        "property": "localEulerAnglesRaw",
+        "times": [
+          0,
+          0.06,
+          0.1,
+          0.2,
+          0.3,
+          0.5
+        ],
+        "values": [
+          [
+            -180.0,
+            -1.52587890625e-05,
+            450.9620056152344
+          ],
+          [
+            -180.0,
+            -9.765625327418094e-06,
+            329.2928894042969
+          ],
+          [
+            -180.0,
+            -6.103516534494702e-06,
+            248.18014526367188
+          ],
+          [
+            -180.0,
+            0.0,
+            184.86417149099225
+          ],
+          [
+            -180.0,
+            0.0,
+            181.94566868337506
+          ],
+          [
+            -180.0,
+            0.0,
+            180.0
+          ]
+        ]
+      },
+      {
+        "path": "static_offset/rotation_y/scale/daoguang_03 (1)",
+        "property": "localEulerAnglesRaw",
+        "times": [
+          0,
+          0.06,
+          0.1,
+          0.2,
+          0.3,
+          0.5
+        ],
+        "values": [
+          [
+            -180.0,
+            0.0,
+            361.30999755859375
+          ],
+          [
+            -180.0,
+            0.0,
+            297.75200824609374
+          ],
+          [
+            -180.0,
+            0.0,
+            254.12252099609378
+          ],
+          [
+            -180.0,
+            0.0,
+            227.30770297948794
+          ],
+          [
+            -180.0,
+            0.0,
+            220.2008853991143
+          ],
+          [
+            -180.0,
+            0.0,
+            219.98190307617188
+          ]
+        ]
+      },
+      {
+        "path": "static_offset/rotation_y/scale/daoguang_03",
+        "property": "material._Amount",
+        "times": [
+          0,
+          0.06,
+          0.1,
+          0.2,
+          0.3,
+          0.5
+        ],
+        "values": [
+          [
+            0.7839999794960022
+          ],
+          [
+            0.4506039970741272
+          ],
+          [
+            0.12249997949600222
+          ],
+          [
+            0.1040000008830287
+          ],
+          [
+            0.5000000570107345
+          ],
+          [
+            1.0
+          ]
+        ]
+      },
+      {
+        "path": "static_offset/rotation_y/scale/daoguang_03",
+        "property": "material._TintColor.a",
+        "times": [
+          0,
+          0.06,
+          0.1,
+          0.2,
+          0.3,
+          0.5
+        ],
+        "values": [
+          [
+            0.0
+          ],
+          [
+            0.6479999999999999
+          ],
+          [
+            1.0
+          ],
+          [
+            1.0
+          ],
+          [
+            1.0
+          ],
+          [
+            1.0
+          ]
+        ]
+      },
+      {
+        "path": "static_offset/rotation_y/scale/daoguang_04",
+        "property": "material._Amount",
+        "times": [
+          0,
+          0.06,
+          0.1,
+          0.2,
+          0.3,
+          0.5
+        ],
+        "values": [
+          [
+            0.0
+          ],
+          [
+            0.0
+          ],
+          [
+            0.0
+          ],
+          [
+            0.3935859586337575
+          ],
+          [
+            0.9446063185502769
+          ],
+          [
+            1.0
+          ]
+        ]
+      },
+      {
+        "path": "static_offset/rotation_y/scale/daoguang_04",
+        "property": "material._TintColor.a",
+        "times": [
+          0,
+          0.06,
+          0.1,
+          0.2,
+          0.3,
+          0.5
+        ],
+        "values": [
+          [
+            0.0
+          ],
+          [
+            0.3072710787289217
+          ],
+          [
+            0.6480000482612683
+          ],
+          [
+            1.0
+          ],
+          [
+            1.0
+          ],
+          [
+            1.0
+          ]
+        ]
+      },
+      {
+        "path": "static_offset/rotation_y/scale/daoguang_03 (1)",
+        "property": "material._TintColor.a",
+        "times": [
+          0,
+          0.06,
+          0.1,
+          0.2,
+          0.3,
+          0.5
+        ],
+        "values": [
+          [
+            0.0
+          ],
+          [
+            0.37065599560546875
+          ],
+          [
+            0.5719999389648438
+          ],
+          [
+            0.5720000267028809
+          ],
+          [
+            0.5720000267028809
+          ],
+          [
+            0.5720000267028809
+          ]
+        ]
+      },
+      {
+        "path": "static_offset/rotation_y/scale/daoguang_03 (1)",
+        "property": "material._Amount",
+        "times": [
+          0,
+          0.06,
+          0.1,
+          0.2,
+          0.3,
+          0.5
+        ],
+        "values": [
+          [
+            0.0
+          ],
+          [
+            0.0
+          ],
+          [
+            0.0
+          ],
+          [
+            0.08715249636456218
+          ],
+          [
+            0.43200596001443176
+          ],
+          [
+            1.0
+          ]
+        ]
+      }
+    ]
+  },
+  "limitations": [
+    "CPU source verification only; rendered visual acceptance belongs to the real browser/GPU harness.",
+    "R shared clips retain original absent-node bindings. They must not be redirected to a different renderer.",
+    "TrailRenderer customType 30 attributes are retained as source metadata, not invented MeshRenderer animation."
+  ]
+}

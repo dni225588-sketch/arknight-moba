@@ -1,0 +1,314 @@
+{
+  "passed": true,
+  "checks": 1010,
+  "sourceSHA256": "c6e10e74e4a2935441d1eac43c58e03b16e063885a5921d98239f8afe4150d06",
+  "productWrites": false,
+  "conclusion": "Unity extrinsic Z then X then Y corresponds to qY*qX*qZ and THREE intrinsic YXZ, not THREE intrinsic ZXY.",
+  "primarySources": [
+    {
+      "url": "https://github.com/Unity-Technologies/Unity.Mathematics/blob/master/src/Unity.Mathematics/quaternion.cs#L180",
+      "evidence": "EulerZXY uses rotationY multiplied by rotationX multiplied by rotationZ."
+    },
+    {
+      "url": "https://github.com/mrdoob/three.js/blob/dev/src/math/Quaternion.js#L308",
+      "evidence": "Three YXZ expanded quaternion signs match Unity; Three ZXY differs."
+    },
+    {
+      "url": "https://docs.unity3d.com/ScriptReference/Quaternion.Euler.html",
+      "evidence": "Unity describes applied rotations as Z, then X, then Y."
+    }
+  ],
+  "actualNativeECurveSamples": [
+    {
+      "clip": "texas2_skill_02_start_iteration#1",
+      "path": "static_offset/rotation_y/scale/daoguang_03",
+      "time": 0,
+      "originalEulerDegrees": [
+        -180.0,
+        0.0,
+        466.9570007324219
+      ],
+      "unityAxisProduct": [
+        0.5951243836314974,
+        -0.8036336030849073,
+        -4.920836598525931e-17,
+        -3.644085857544274e-17
+      ],
+      "threeYXZ": [
+        0.5951243836314974,
+        -0.8036336030849073,
+        -4.920836598525931e-17,
+        -3.644085857544274e-17
+      ],
+      "threeZXY": [
+        0.5951243836314974,
+        0.8036336030849073,
+        -4.920836598525931e-17,
+        -3.644085857544274e-17
+      ],
+      "incorrectOrderAngularDifferenceDegrees": 146.08599853515625
+    },
+    {
+      "clip": "texas2_skill_02_start_iteration#1",
+      "path": "static_offset/rotation_y/scale/daoguang_03",
+      "time": 0.06,
+      "originalEulerDegrees": [
+        -180.0,
+        -9.1552734375e-06,
+        332.930810546875
+      ],
+      "unityAxisProduct": [
+        0.9722287907447329,
+        0.23403243033184104,
+        7.767605659931539e-08,
+        1.869798180876137e-08
+      ],
+      "threeYXZ": [
+        0.9722287907447329,
+        0.23403243033184104,
+        7.767605659931539e-08,
+        1.869798180876137e-08
+      ],
+      "threeZXY": [
+        0.9722287907447329,
+        -0.23403243033184104,
+        -7.767605657065468e-08,
+        -1.8697981927825058e-08
+      ],
+      "incorrectOrderAngularDifferenceDegrees": 54.138378906253045
+    },
+    {
+      "clip": "texas2_skill_02_start_iteration#1",
+      "path": "static_offset/rotation_y/scale/daoguang_03",
+      "time": 0.1,
+      "originalEulerDegrees": [
+        -180.0,
+        -1.52587890625e-05,
+        243.58002929687498
+      ],
+      "unityAxisProduct": [
+        0.5268076705236212,
+        0.8499845164927758,
+        7.014868455673651e-08,
+        1.1318228454241176e-07
+      ],
+      "threeYXZ": [
+        0.5268076705236212,
+        0.8499845164927758,
+        7.014868455673651e-08,
+        1.1318228454241176e-07
+      ],
+      "threeZXY": [
+        0.5268076705236212,
+        -0.8499845164927758,
+        -7.014868445264344e-08,
+        -1.1318228460692708e-07
+      ],
+      "incorrectOrderAngularDifferenceDegrees": 127.16005859374874
+    },
+    {
+      "clip": "texas2_skill_02_start_iteration#1",
+      "path": "static_offset/rotation_y/scale/daoguang_03",
+      "time": 0.2,
+      "originalEulerDegrees": [
+        -180.0,
+        -1.220703170474735e-05,
+        184.9646057125032
+      ],
+      "unityAxisProduct": [
+        0.04331080584198955,
+        0.9990616467952846,
+        4.61374634898486e-09,
+        1.0642648813547142e-07
+      ],
+      "threeYXZ": [
+        0.04331080584198955,
+        0.9990616467952846,
+        4.61374634898486e-09,
+        1.0642648813547142e-07
+      ],
+      "threeZXY": [
+        0.04331080584198955,
+        -0.9990616467952846,
+        -4.613746226635095e-09,
+        -1.0642648814077546e-07
+      ],
+      "incorrectOrderAngularDifferenceDegrees": 9.929211425006514
+    },
+    {
+      "clip": "texas2_skill_02_start_iteration#1",
+      "path": "static_offset/rotation_y/scale/daoguang_03",
+      "time": 0.3,
+      "originalEulerDegrees": [
+        -180.0,
+        -3.051758267247352e-06,
+        184.97240600547192
+      ],
+      "unityAxisProduct": [
+        0.04337881226498189,
+        0.9990586962969087,
+        1.155247882899535e-09,
+        2.6606546428859788e-08
+      ],
+      "threeYXZ": [
+        0.04337881226498189,
+        0.9990586962969087,
+        1.155247882899535e-09,
+        2.6606546428859788e-08
+      ],
+      "threeZXY": [
+        0.04337881226498189,
+        -0.9990586962969087,
+        -1.1552477605501314e-09,
+        -2.660654643417216e-08
+      ],
+      "incorrectOrderAngularDifferenceDegrees": 9.944812010943693
+    },
+    {
+      "clip": "texas2_skill_02_start_02_iteration#1",
+      "path": "static_offset/rotation_y/scale/daoguang_03",
+      "time": 0,
+      "originalEulerDegrees": [
+        -180.0,
+        0.0,
+        466.9570007324219
+      ],
+      "unityAxisProduct": [
+        0.5951243836314974,
+        -0.8036336030849073,
+        -4.920836598525931e-17,
+        -3.644085857544274e-17
+      ],
+      "threeYXZ": [
+        0.5951243836314974,
+        -0.8036336030849073,
+        -4.920836598525931e-17,
+        -3.644085857544274e-17
+      ],
+      "threeZXY": [
+        0.5951243836314974,
+        0.8036336030849073,
+        -4.920836598525931e-17,
+        -3.644085857544274e-17
+      ],
+      "incorrectOrderAngularDifferenceDegrees": 146.08599853515625
+    },
+    {
+      "clip": "texas2_skill_02_start_02_iteration#1",
+      "path": "static_offset/rotation_y/scale/daoguang_03",
+      "time": 0.06,
+      "originalEulerDegrees": [
+        -180.0,
+        -9.1552734375e-06,
+        332.930810546875
+      ],
+      "unityAxisProduct": [
+        0.9722287907447329,
+        0.23403243033184104,
+        7.767605659931539e-08,
+        1.869798180876137e-08
+      ],
+      "threeYXZ": [
+        0.9722287907447329,
+        0.23403243033184104,
+        7.767605659931539e-08,
+        1.869798180876137e-08
+      ],
+      "threeZXY": [
+        0.9722287907447329,
+        -0.23403243033184104,
+        -7.767605657065468e-08,
+        -1.8697981927825058e-08
+      ],
+      "incorrectOrderAngularDifferenceDegrees": 54.138378906253045
+    },
+    {
+      "clip": "texas2_skill_02_start_02_iteration#1",
+      "path": "static_offset/rotation_y/scale/daoguang_03",
+      "time": 0.1,
+      "originalEulerDegrees": [
+        -180.0,
+        -1.52587890625e-05,
+        243.58002929687498
+      ],
+      "unityAxisProduct": [
+        0.5268076705236212,
+        0.8499845164927758,
+        7.014868455673651e-08,
+        1.1318228454241176e-07
+      ],
+      "threeYXZ": [
+        0.5268076705236212,
+        0.8499845164927758,
+        7.014868455673651e-08,
+        1.1318228454241176e-07
+      ],
+      "threeZXY": [
+        0.5268076705236212,
+        -0.8499845164927758,
+        -7.014868445264344e-08,
+        -1.1318228460692708e-07
+      ],
+      "incorrectOrderAngularDifferenceDegrees": 127.16005859374874
+    },
+    {
+      "clip": "texas2_skill_02_start_02_iteration#1",
+      "path": "static_offset/rotation_y/scale/daoguang_03",
+      "time": 0.2,
+      "originalEulerDegrees": [
+        -180.0,
+        -1.220703170474735e-05,
+        184.9646057125032
+      ],
+      "unityAxisProduct": [
+        0.04331080584198955,
+        0.9990616467952846,
+        4.61374634898486e-09,
+        1.0642648813547142e-07
+      ],
+      "threeYXZ": [
+        0.04331080584198955,
+        0.9990616467952846,
+        4.61374634898486e-09,
+        1.0642648813547142e-07
+      ],
+      "threeZXY": [
+        0.04331080584198955,
+        -0.9990616467952846,
+        -4.613746226635095e-09,
+        -1.0642648814077546e-07
+      ],
+      "incorrectOrderAngularDifferenceDegrees": 9.929211425006514
+    },
+    {
+      "clip": "texas2_skill_02_start_02_iteration#1",
+      "path": "static_offset/rotation_y/scale/daoguang_03",
+      "time": 0.3,
+      "originalEulerDegrees": [
+        -180.0,
+        -3.051758267247352e-06,
+        184.97240600547192
+      ],
+      "unityAxisProduct": [
+        0.04337881226498189,
+        0.9990586962969087,
+        1.155247882899535e-09,
+        2.6606546428859788e-08
+      ],
+      "threeYXZ": [
+        0.04337881226498189,
+        0.9990586962969087,
+        1.155247882899535e-09,
+        2.6606546428859788e-08
+      ],
+      "threeZXY": [
+        0.04337881226498189,
+        -0.9990586962969087,
+        -1.1552477605501314e-09,
+        -2.660654643417216e-08
+      ],
+      "incorrectOrderAngularDifferenceDegrees": 9.944812010943693
+    }
+  ],
+  "coordinateNote": "This resolves Euler-to-quaternion order in the native hierarchy before any explicit game/world basis adaptation. It does not authorize an additional mirror or axis swap."
+}

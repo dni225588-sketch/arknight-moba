@@ -1,0 +1,386 @@
+{
+  "passed": true,
+  "kind": "native-shader-formula-diagnostic",
+  "productWrites": false,
+  "families": [
+    {
+      "shader": "Torappu/Particles/Dissolve/Dissolve Add",
+      "sourceJSONSHA256": "cabdb426a541b1eca358b93f587ccc38a0ee43feff85be333f68d099b0037269",
+      "nativeProvenance": {
+        "shader": "Torappu/Particles/Dissolve/Dissolve Add",
+        "pathID": "-7613899480748555105",
+        "rawSHA256": "1f9099fe48428b82bd9f0f5d96030afcd306fca93d62912a632dc3423df39bf3",
+        "programs": [
+          {
+            "file": "Torappu_Particles_Dissolve_Dissolve Add-p0-1.asm",
+            "platform": 4,
+            "programType": 15,
+            "keywords": [],
+            "programBlobSHA256": "5b1f2772acec96ee75b1e0dd15eebeb9d7508572cacb03ec2abf7a3c8fb30cf0",
+            "DXBC_SHA256": "046a2cca58bd954b108aa1b433b8dd30680fd297f7db382149315cc92d8f4174",
+            "assemblySHA256": "9bd5f30de6c27ec849310e353963780f3344667ad339909452d32f4717c80a50"
+          },
+          {
+            "file": "Torappu_Particles_Dissolve_Dissolve Add-p0-3.asm",
+            "platform": 4,
+            "programType": 17,
+            "keywords": [],
+            "programBlobSHA256": "e0fa65fa3535d369f3f7b3c1d1a4ae5b1d43a603ab6b358e9786bd7e1d34c71f",
+            "DXBC_SHA256": "21a6af7be4ccc4e84a34086d5d9e065742e9b6fbd0f58212b4400e2a6096ef19",
+            "assemblySHA256": "41fb3ba341c32dd9152642b47652da1964337196b5abd26d11f538303034319a"
+          }
+        ]
+      },
+      "bindings": {
+        "progVertex": {
+          "textures": [],
+          "constants": [
+            {
+              "name": "_MainTex_ST",
+              "cb": 0,
+              "byteOffset": 32,
+              "dimension": 4
+            },
+            {
+              "name": "_DissolveTex_ST",
+              "cb": 0,
+              "byteOffset": 48,
+              "dimension": 4
+            },
+            {
+              "name": "_TintColor",
+              "cb": 0,
+              "byteOffset": 64,
+              "dimension": 4
+            }
+          ]
+        },
+        "progFragment": {
+          "textures": [
+            {
+              "m_NameIndex": 8,
+              "m_Index": 0,
+              "m_SamplerIndex": 1,
+              "m_MultiSampled": false,
+              "m_Dim": 2,
+              "name": "_DissolveTex"
+            },
+            {
+              "m_NameIndex": 9,
+              "m_Index": 1,
+              "m_SamplerIndex": 0,
+              "m_MultiSampled": false,
+              "m_Dim": 2,
+              "name": "_MainTex"
+            }
+          ],
+          "constants": [
+            {
+              "name": "_Amount",
+              "cb": 0,
+              "byteOffset": 80,
+              "dimension": 1
+            },
+            {
+              "name": "_BorderWidth",
+              "cb": 0,
+              "byteOffset": 84,
+              "dimension": 1
+            }
+          ]
+        }
+      },
+      "fragmentAssembly": "Torappu_Particles_Dissolve_Dissolve Add-p0-3.asm",
+      "fragmentAssemblySHA256": "41fb3ba341c32dd9152642b47652da1964337196b5abd26d11f538303034319a",
+      "formula": {
+        "mask": "saturate((noiseRed - amount + borderWidth * (1 - roundEven(amount + 0.5))) / borderWidth)",
+        "color": "C = 2 * vertexColorRGBA * TintColorRGBA * MainTexRGBA(uv * MainTex_ST.xy + MainTex_ST.zw)",
+        "rgb": "C.rgb",
+        "alpha": "saturate(C.a * mask)",
+        "noiseUV": [
+          "uv * _DissolveTex_ST.xy + _DissolveTex_ST.zw"
+        ]
+      },
+      "blend": {
+        "rgb": [
+          "SrcAlpha",
+          "One"
+        ],
+        "cull": "Off",
+        "zWrite": "Off"
+      },
+      "endpoints": {
+        "amount0": "roundEven(0.5)=0, noise+width gives full mask for native [0,1] noise",
+        "amount1": "roundEven(1.5)=2, noise-1-width gives zero mask",
+        "interior": "for 0<amount<1, roundEven(amount+0.5)=1; compensation is zero"
+      }
+    },
+    {
+      "shader": "Torappu/Particles/Dissolve/Dissolve AB",
+      "sourceJSONSHA256": "c66043b6e62731f60a06687a5814619877badf8bc225026e00f3d6fbe621e5d1",
+      "nativeProvenance": {
+        "shader": "Torappu/Particles/Dissolve/Dissolve AB",
+        "pathID": "422379319589426989",
+        "rawSHA256": "f1a3c9b1fddfe4324c0d17cc4d02fe6ca41bc43552a5fc11def88d6744c1f336",
+        "programs": [
+          {
+            "file": "Torappu_Particles_Dissolve_Dissolve AB-p0-1.asm",
+            "platform": 4,
+            "programType": 15,
+            "keywords": [],
+            "programBlobSHA256": "5b1f2772acec96ee75b1e0dd15eebeb9d7508572cacb03ec2abf7a3c8fb30cf0",
+            "DXBC_SHA256": "046a2cca58bd954b108aa1b433b8dd30680fd297f7db382149315cc92d8f4174",
+            "assemblySHA256": "9bd5f30de6c27ec849310e353963780f3344667ad339909452d32f4717c80a50"
+          },
+          {
+            "file": "Torappu_Particles_Dissolve_Dissolve AB-p0-3.asm",
+            "platform": 4,
+            "programType": 17,
+            "keywords": [],
+            "programBlobSHA256": "e0fa65fa3535d369f3f7b3c1d1a4ae5b1d43a603ab6b358e9786bd7e1d34c71f",
+            "DXBC_SHA256": "21a6af7be4ccc4e84a34086d5d9e065742e9b6fbd0f58212b4400e2a6096ef19",
+            "assemblySHA256": "41fb3ba341c32dd9152642b47652da1964337196b5abd26d11f538303034319a"
+          }
+        ]
+      },
+      "bindings": {
+        "progVertex": {
+          "textures": [],
+          "constants": [
+            {
+              "name": "_MainTex_ST",
+              "cb": 0,
+              "byteOffset": 32,
+              "dimension": 4
+            },
+            {
+              "name": "_DissolveTex_ST",
+              "cb": 0,
+              "byteOffset": 48,
+              "dimension": 4
+            },
+            {
+              "name": "_TintColor",
+              "cb": 0,
+              "byteOffset": 64,
+              "dimension": 4
+            }
+          ]
+        },
+        "progFragment": {
+          "textures": [
+            {
+              "m_NameIndex": 8,
+              "m_Index": 0,
+              "m_SamplerIndex": 1,
+              "m_MultiSampled": false,
+              "m_Dim": 2,
+              "name": "_DissolveTex"
+            },
+            {
+              "m_NameIndex": 9,
+              "m_Index": 1,
+              "m_SamplerIndex": 0,
+              "m_MultiSampled": false,
+              "m_Dim": 2,
+              "name": "_MainTex"
+            }
+          ],
+          "constants": [
+            {
+              "name": "_Amount",
+              "cb": 0,
+              "byteOffset": 80,
+              "dimension": 1
+            },
+            {
+              "name": "_BorderWidth",
+              "cb": 0,
+              "byteOffset": 84,
+              "dimension": 1
+            }
+          ]
+        }
+      },
+      "fragmentAssembly": "Torappu_Particles_Dissolve_Dissolve AB-p0-3.asm",
+      "fragmentAssemblySHA256": "41fb3ba341c32dd9152642b47652da1964337196b5abd26d11f538303034319a",
+      "formula": {
+        "mask": "saturate((noiseRed - amount + borderWidth * (1 - roundEven(amount + 0.5))) / borderWidth)",
+        "color": "C = 2 * vertexColorRGBA * TintColorRGBA * MainTexRGBA(uv * MainTex_ST.xy + MainTex_ST.zw)",
+        "rgb": "C.rgb",
+        "alpha": "saturate(C.a * mask)",
+        "noiseUV": [
+          "uv * _DissolveTex_ST.xy + _DissolveTex_ST.zw"
+        ]
+      },
+      "blend": {
+        "rgb": [
+          "SrcAlpha",
+          "OneMinusSrcAlpha"
+        ],
+        "cull": "Off",
+        "zWrite": "Off"
+      },
+      "endpoints": {
+        "amount0": "roundEven(0.5)=0, noise+width gives full mask for native [0,1] noise",
+        "amount1": "roundEven(1.5)=2, noise-1-width gives zero mask",
+        "interior": "for 0<amount<1, roundEven(amount+0.5)=1; compensation is zero"
+      }
+    },
+    {
+      "shader": "Torappu/Particles/Dissolve/Dissolve AB Double",
+      "sourceJSONSHA256": "e6793e884f121bd6085bbcd0f502c558046447ca5a993b824d6a33abcd0b5843",
+      "nativeProvenance": {
+        "shader": "Torappu/Particles/Dissolve/Dissolve AB Double",
+        "pathID": "5546237802572911198",
+        "rawSHA256": "8d5bb27f7049348ab252a8f0b58f61c5862a2f6678413c85e6bd83c08ce4b0a2",
+        "programs": [
+          {
+            "file": "Torappu_Particles_Dissolve_Dissolve AB Double-p0-1.asm",
+            "platform": 4,
+            "programType": 15,
+            "keywords": [],
+            "programBlobSHA256": "c2d602d642ee4b6b12c445eb331c4d66c6acffba055d99f55fb0a86f019426bf",
+            "DXBC_SHA256": "38e75d77c29bc28461b50094f6e7747cd8ef4c36cabf8dfe3cca6fa4ca23c140",
+            "assemblySHA256": "0d1669f2115ec4e5af19820fe6bfc777bc81b1e1fd8356b2e547e7589f5a039c"
+          },
+          {
+            "file": "Torappu_Particles_Dissolve_Dissolve AB Double-p0-3.asm",
+            "platform": 4,
+            "programType": 17,
+            "keywords": [],
+            "programBlobSHA256": "6cd83763dedd6a1af9c0b5dae9c4a34b55c09ed23e1cbfe753e65b3ea01963f0",
+            "DXBC_SHA256": "075e28cb00c59716498ec10ea0924a515c6f255cc48bda02ba87a185f95cd857",
+            "assemblySHA256": "246f4545509d94f76090ad62af261d397dfef9bca8fe2c391170a519fce0c897"
+          }
+        ]
+      },
+      "bindings": {
+        "progVertex": {
+          "textures": [],
+          "constants": [
+            {
+              "name": "_MainTex_ST",
+              "cb": 0,
+              "byteOffset": 32,
+              "dimension": 4
+            },
+            {
+              "name": "_DissolveTex_01_ST",
+              "cb": 0,
+              "byteOffset": 48,
+              "dimension": 4
+            },
+            {
+              "name": "_DissolveTex_02_ST",
+              "cb": 0,
+              "byteOffset": 64,
+              "dimension": 4
+            },
+            {
+              "name": "_TintColor",
+              "cb": 0,
+              "byteOffset": 80,
+              "dimension": 4
+            }
+          ]
+        },
+        "progFragment": {
+          "textures": [
+            {
+              "m_NameIndex": 9,
+              "m_Index": 0,
+              "m_SamplerIndex": 1,
+              "m_MultiSampled": false,
+              "m_Dim": 2,
+              "name": "_DissolveTex_01"
+            },
+            {
+              "m_NameIndex": 10,
+              "m_Index": 1,
+              "m_SamplerIndex": 2,
+              "m_MultiSampled": false,
+              "m_Dim": 2,
+              "name": "_DissolveTex_02"
+            },
+            {
+              "m_NameIndex": 11,
+              "m_Index": 2,
+              "m_SamplerIndex": 0,
+              "m_MultiSampled": false,
+              "m_Dim": 2,
+              "name": "_MainTex"
+            }
+          ],
+          "constants": [
+            {
+              "name": "_Amount_01",
+              "cb": 0,
+              "byteOffset": 96,
+              "dimension": 1
+            },
+            {
+              "name": "_BorderWidth_01",
+              "cb": 0,
+              "byteOffset": 100,
+              "dimension": 1
+            },
+            {
+              "name": "_Amount_02",
+              "cb": 0,
+              "byteOffset": 104,
+              "dimension": 1
+            },
+            {
+              "name": "_BorderWidth_02",
+              "cb": 0,
+              "byteOffset": 108,
+              "dimension": 1
+            }
+          ]
+        }
+      },
+      "fragmentAssembly": "Torappu_Particles_Dissolve_Dissolve AB Double-p0-3.asm",
+      "fragmentAssemblySHA256": "246f4545509d94f76090ad62af261d397dfef9bca8fe2c391170a519fce0c897",
+      "formula": {
+        "mask": "saturate((noiseRed - amount + borderWidth * (1 - roundEven(amount + 0.5))) / borderWidth)",
+        "color": "C = 2 * vertexColorRGBA * TintColorRGBA * MainTexRGBA(uv * MainTex_ST.xy + MainTex_ST.zw)",
+        "rgb": "C.rgb",
+        "alpha": "saturate(C.a * mask01 * mask02)",
+        "noiseUV": [
+          "uv * _DissolveTex_01_ST.xy + _DissolveTex_01_ST.zw",
+          "uv * _DissolveTex_02_ST.xy + _DissolveTex_02_ST.zw"
+        ]
+      },
+      "blend": {
+        "rgb": [
+          "SrcAlpha",
+          "OneMinusSrcAlpha"
+        ],
+        "cull": "Off",
+        "zWrite": "Off"
+      },
+      "endpoints": {
+        "amount0": "roundEven(0.5)=0, noise+width gives full mask for native [0,1] noise",
+        "amount1": "roundEven(1.5)=2, noise-1-width gives zero mask",
+        "interior": "for 0<amount<1, roundEven(amount+0.5)=1; compensation is zero"
+      }
+    }
+  ],
+  "anchorDissolveBranch": {
+    "assembly": "Torappu_Particles_Disturb_Disturb Anchor-p0-7.asm",
+    "assemblySHA256": "2bcefc847f18961ed20bdddcdde35eea6c85cf389382266cfe6d6d8498a67d5a",
+    "toggle": "_ToggleUseDissolve (integer CB0[2].y, original if_nz)",
+    "uv": "Already-disturbed uv before _MainTex_ST and _UVTween, transformed by independent _DissolveTex_ST",
+    "mask": "saturate((noiseRed - amount + borderWidth * (1 - roundEven(amount + 0.5))) / borderWidth)",
+    "enabled": "out.a=saturate(previousAlpha*mask), RGB unchanged",
+    "disabled": "Preserve previous alpha without this additional saturation",
+    "priorColor": "C=2*MainTexRGBA*MainColorRGBA*vertexColorRGBA; multiply all RGBA by 1+MainColorACtrl*(MainColor.a-1)"
+  },
+  "animation": {
+    "streamed": "((coeff[0]*dt+coeff[1])*dt+coeff[2])*dt+coeff[3], using preceding native key at time t-key.time",
+    "dense": "sample position=(time-beginTime)*sampleRate, linear interpolation between adjacent original samples",
+    "constant": "Original constant scalar per flattened binding channel"
+  },
+  "interpretation": "Formulas transcribed from the original exported DXBC plus native parameter offsets; not visual acceptance."
+}

@@ -14,7 +14,9 @@ function buildCore(src){
   const patched='let absorbed171=0;/* THERESIS_SHIELD_ABSORB */const theresisAbsorbed=this.theresisAbsorb?.(p,u,dmg)||0;dmg-=theresisAbsorbed;absorbed171+=theresisAbsorbed;if(u.shield>0){const absorbed=Math.min(dmg,u.shield);absorbed171+=absorbed;u.shield-=absorbed;dmg-=absorbed;}';
   if(src.includes(original))src=src.replace(original,patched);else if(!src.includes(patched))throw Error('shield absorption anchor missing');
   const skillAnchor="P.skill=function(p,i,point){if(p?.hero==='mon3tr'&&this.mon3trSkill170)",skillHook="P.skill=function(p,i,point){/* THERESIS_SKILL_DISPATCH */if(p?.hero==='theresis'&&this.theresisSkill)return this.theresisSkill(p,i,point);if(p?.hero==='mon3tr'&&this.mon3trSkill170)";
-  if(src.includes(skillAnchor))src=src.replace(skillAnchor,skillHook);else if(!src.includes(skillHook))throw Error('skill middleware dispatch anchor missing');
+  const jianSkillHook=skillHook.replace('P.skill=function(p,i,point){',"P.skill=function(p,i,point){/* JIAN193_SKILL_DISPATCH */if(p?.hero==='jian'&&this.jianSkill193)return this.jianSkill193(p,i,point);");
+  const texasDispatch="/* TEXAS193_SKILL_DISPATCH */if(p?.hero==='texas2'&&this.texasSkill193)return this.texasSkill193(p,i,point);",texasSkillHook=skillHook.replace("if(p?.hero==='mon3tr'",texasDispatch+"if(p?.hero==='mon3tr'"),jianTexasSkillHook=jianSkillHook.replace("if(p?.hero==='mon3tr'",texasDispatch+"if(p?.hero==='mon3tr'");
+  if(src.includes(skillAnchor))src=src.replace(skillAnchor,skillHook);else if(![skillHook,jianSkillHook,texasSkillHook,jianTexasSkillHook].some(h=>src.includes(h)))throw Error('skill middleware dispatch anchor missing');
   const pool='heroes[h].implemented!==false&&heroes[h].disabled!==true';
   if(!src.includes(pool+'&&heroes[h].excludeFromAIPool!==true')){if(!src.includes(pool))throw Error('AI pool anchor missing');src=src.replace(pool,pool+'&&heroes[h].excludeFromAIPool!==true');}
   // Extend only the existing NPC allow-lists. The target priority comparators,

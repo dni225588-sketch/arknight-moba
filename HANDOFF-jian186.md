@@ -1,5 +1,7 @@
 # 锏（jian / char_4116_blkkgt）· 便携目录交接说明
 
+> 此文件记录 186 版本的历史接入状态。193 已补齐 Q／E／R、天赋与战栗，修复原版特效并恢复可选；当前维护源位于 `art-source/jian193/`，统一使用 `tools/patch-release193.cjs`。以下旧命令和“未完成”记录不代表当前版本，请勿按旧步骤重装覆盖 193 运行时。
+
 本目录是一个** Portable 源码基线**：`game/` 已包含锏的全部客户端接入与服务端技能逻辑，`node tools/start.cjs`（或 `npm start`）即可运行。
 不含 EXE / APK —— 打包需要你们星期的舞台链（`Launcher.cs` + `final-ready` 证明 + freeze 校验 + 安卓工程）。
 
