@@ -1,0 +1,129 @@
+/* MOBILE_LAYOUT188_BEGIN */
+/* Scoped to game panels and controls; native page gestures stay available. */
+html.mobile149o #mobileStick149o,html.mobile149o #mobileControls149o button{touch-action:none!important}
+html.mobile149o #shop#shop{
+ top:calc(var(--m-safe-top,0px) + 6px)!important;bottom:auto!important;
+ left:calc(var(--m-safe-left,0px) + 8px)!important;right:calc(var(--m-safe-right,0px) + 8px)!important;
+ height:calc(var(--m-vh188,100dvh) - var(--m-safe-top,0px) - var(--m-safe-bottom,0px) - 12px)!important;
+ min-height:0!important;max-height:none!important;width:auto!important;padding:7px 9px!important;overflow:hidden!important;box-sizing:border-box!important;
+}
+html.mobile149o #shop#shop.open{display:flex!important;flex-direction:column!important}
+html.mobile149o #shop#shop h3{flex:none!important;font-size:16px!important;line-height:20px!important;margin:0!important}
+html.mobile149o #shop#shop #shopGold{flex:none!important;font-size:10px!important;line-height:15px!important;margin:0 0 3px!important}
+html.mobile149o #shop#shop #shopItems{display:flex!important;flex-direction:column!important;flex:1 1 0!important;min-height:0!important;overflow:hidden!important}
+html.mobile149o #shop#shop .storeTabs{display:flex!important;flex-wrap:nowrap!important;flex:0 0 auto!important;min-height:34px!important;max-height:42px!important;gap:3px!important;margin:0 0 4px!important;overflow-x:auto!important;overflow-y:hidden!important;touch-action:pan-x!important}
+html.mobile149o #shop#shop .storeTabs button{flex:0 0 auto!important;min-height:32px!important;padding:4px 8px!important;white-space:nowrap!important;font-size:10px!important}
+html.mobile149o #shop#shop .storeClose{position:sticky!important;right:0!important;margin-left:auto!important;z-index:3!important}
+html.mobile149o #shop#shop .storeBody{flex:1 1 0!important;height:auto!important;min-height:0!important;max-height:none!important;display:grid!important;grid-template-columns:minmax(0,1fr) minmax(170px,30%)!important;gap:7px!important;overflow:hidden!important}
+html.mobile149o #shop#shop .storeGrid{min-height:0!important;max-height:none!important;overflow:auto!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:5px!important;align-content:start!important;touch-action:pan-y!important}
+html.mobile149o #shop#shop .storeCard{min-width:0!important;min-height:84px!important;padding:5px 3px!important;gap:3px!important}
+html.mobile149o #shop#shop .storeCard img{width:32px!important;height:32px!important}
+html.mobile149o #shop#shop .storeCard b{white-space:normal!important;font-size:10px!important;line-height:13px!important}
+html.mobile149o #shop#shop .storeCard small{max-height:24px!important;font-size:9px!important;line-height:12px!important}
+html.mobile149o #shop#shop #storeDetail{min-width:0!important;min-height:0!important;overflow-y:auto!important;overscroll-behavior:contain!important;touch-action:pan-y!important;padding:6px!important}
+html.mobile149o #shop#shop #storeDetail .detailIcon{width:36px!important;height:36px!important}
+html.mobile149o #shop#shop #storeDetail h4{font-size:15px!important;line-height:19px!important;margin:4px 0!important}
+html.mobile149o #shop#shop #storeDetail p{font-size:11px!important;line-height:16px!important;margin:4px 0!important}
+html.mobile149o #shop#shop #storePurchase{position:sticky!important;bottom:0!important;z-index:4!important;min-height:38px!important;margin-top:5px!important;padding:6px!important;font-size:12px!important}
+html.mobile149o #shop#shop .storeInventory{flex:0 0 auto!important;padding-top:4px!important;margin-top:4px!important}
+html.mobile149o #shop#shop .storeInventory>b{font-size:10px!important;line-height:13px!important}
+html.mobile149o #shop#shop .storeInventory>b small{font-size:8px!important;margin-left:5px!important}
+html.mobile149o #shop#shop .storeInventory>div{gap:5px!important;margin-top:3px!important}
+html.mobile149o #shop#shop .storeInventory button,html.mobile149o #shop#shop .emptyGear{width:42px!important;height:38px!important;min-height:0!important;padding:2px!important}
+html.mobile149o #shop#shop .storeInventory img{width:23px!important;height:23px!important}
+html.mobile149o #shop#shop .storeInventory small{font-size:8px!important;line-height:10px!important}
+
+/* Two ids intentionally outrank legacy broadcast's repeated-class selector. */
+html.mobile149o #draftPanel149s#draftPanel149s{
+ top:0!important;bottom:auto!important;height:var(--m-vh188,100dvh)!important;
+ min-height:0!important;max-height:none!important;overflow:hidden!important;
+ grid-template-rows:48px minmax(0,1fr) 70px!important;
+ padding-top:var(--m-safe-top,0px)!important;padding-bottom:var(--m-safe-bottom,0px)!important;
+}
+html.mobile149o #draftPanel149s#draftPanel149s.bpBroadcast1516{grid-template-rows:48px 38px minmax(0,1fr) 70px!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftHeader149s{grid-row:1!important;grid-template-columns:100px minmax(150px,1fr) minmax(220px,280px)!important;padding:3px 8px!important;gap:5px!important;min-height:0!important;height:100%!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftBrand149s h1{font-size:14px!important;line-height:18px!important;letter-spacing:1px!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftBrand149s p{display:none!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftTurnBar149s{grid-row:auto!important;grid-column:auto!important;min-width:0!important;min-height:0!important;gap:7px!important;flex-wrap:nowrap!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftTurnBar149s strong{font-size:13px!important;line-height:17px!important;letter-spacing:0!important;white-space:nowrap!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftClock149s{min-width:35px!important;padding-left:7px!important;flex:none!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftClock149s b{font-size:29px!important;line-height:1!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftClock149s small{display:none!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftHeaderTools149s{min-width:0!important;width:100%!important;max-width:none!important;display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;gap:3px!important;touch-action:pan-x!important;justify-content:flex-start!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftHeaderTools149s button{flex:0 0 auto!important;min-width:38px!important;min-height:32px!important;font-size:9px!important;padding:3px 5px!important;white-space:nowrap!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftHeaderTools149s select{width:82px!important;max-width:82px!important;min-height:32px!important;font-size:10px!important;padding:3px!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftThemeControl149s{flex:0 0 auto!important;min-width:0!important;gap:0!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftThemeControl149s>span{display:none!important}
+html.mobile149o #draftPanel149s#draftPanel149s #bpArenaBar1516{grid-row:2!important;height:100%!important;min-height:0!important;grid-template-columns:minmax(0,1fr) 42px minmax(0,1fr)!important}
+html.mobile149o #draftPanel149s#draftPanel149s :is(.bpArenaBlue1516,.bpArenaRed1516){padding:3px 7px!important;gap:4px!important;flex-direction:row!important;align-items:center!important}
+html.mobile149o #draftPanel149s#draftPanel149s .bpTeamName1516{gap:0!important;min-width:0!important}
+html.mobile149o #draftPanel149s#draftPanel149s .bpTeamName1516 b{font-size:12px!important;line-height:16px!important;letter-spacing:0!important;overflow:hidden!important;text-overflow:ellipsis!important}
+html.mobile149o #draftPanel149s#draftPanel149s .bpTeamName1516 small{display:none!important}
+html.mobile149o #draftPanel149s#draftPanel149s .bpArenaMark1516{padding-top:8px!important;margin:0!important}
+html.mobile149o #draftPanel149s#draftPanel149s .bpArenaMark1516 b{font-size:18px!important;line-height:20px!important}
+html.mobile149o #draftPanel149s#draftPanel149s .bpArenaMark1516 span{display:none!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftScroll149s{grid-row:2!important;padding:4px 7px!important;min-height:0!important;height:100%!important;overflow:hidden!important}
+html.mobile149o #draftPanel149s#draftPanel149s.bpBroadcast1516 .draftScroll149s{grid-row:3!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftLayout149s{display:grid!important;grid-template-columns:96px minmax(0,1fr) 96px!important;min-width:0!important;max-width:none!important;min-height:0!important;height:100%!important;gap:5px!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftTeam149s{min-height:0!important;overflow:auto!important;touch-action:pan-y!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftTeamTitle149s{flex:0 0 20px!important;min-height:20px!important;margin:0 0 3px!important;padding:0!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftSlots149s{height:auto!important;min-height:0!important;flex:1!important;grid-template-rows:repeat(var(--draft-seats149s,5),minmax(29px,1fr))!important;gap:3px!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftSlot149s{display:flex!important;min-height:29px!important;height:auto!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftSlotArt149s{width:32px!important;height:auto!important;flex:none!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftSlotInfo149s{height:auto!important;padding:2px!important;min-width:0!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftSlotInfo149s b{font-size:9px!important;line-height:12px!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftSlotInfo149s :is(small,span,em){font-size:7px!important;line-height:9px!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftCenter149s{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(52px,.6fr) 28px 30px minmax(60px,1fr)!important;min-height:0!important;gap:3px!important;overflow:hidden!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftCenter149s>:is(.draftSelection149s,.draftPoolHeader149s,.draftFilters149s,.draftGrid149s){grid-row:auto!important;grid-column:1!important;min-height:0!important;min-width:0!important;height:auto!important;width:100%!important;max-width:none!important;max-height:none!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftSelection149s{margin:0!important;padding:0!important;min-height:0!important;overflow:hidden!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftSelection149s>section{left:6px!important;bottom:4px!important;right:80px!important;padding:0!important;max-width:none!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftSelection149s h3{font-size:16px!important;line-height:20px!important;letter-spacing:1px!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftSelection149s :is(p,small){font-size:8px!important;line-height:10px!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftPreviewHint149s{display:none!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftSpineStage149s{height:100%!important;width:100%!important;right:0!important;bottom:0!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftSkillPreview149s{right:5px!important;left:auto!important;bottom:4px!important;gap:3px!important;grid-template-columns:repeat(3,20px)!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftSkillPreview149s>span{width:20px!important;height:20px!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftPoolHeader149s{display:flex!important;flex-wrap:nowrap!important;padding:0!important;gap:5px!important;overflow:hidden!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftPoolHeader149s h2{font-size:10px!important;white-space:nowrap!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftSearch149s{width:140px!important;max-width:45%!important;height:27px!important;padding:0 4px!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftSearch149s input{width:100%!important;min-width:0!important;height:25px!important;font-size:12px!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftFilters149s{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;overflow-y:hidden!important;padding:0!important;margin:0!important;gap:3px!important;touch-action:pan-x!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftFilters149s button{flex:0 0 auto!important;min-height:28px!important;min-width:38px!important;padding:3px 5px!important;font-size:9px!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftGrid149s{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(48px,1fr))!important;grid-auto-rows:min-content!important;overflow-y:auto!important;overflow-x:hidden!important;align-content:start!important;padding:2px!important;gap:4px!important;touch-action:pan-y!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftHero149s{min-height:63px!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftHero149s .draftPortrait149s{height:40px!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftHeroName149s{font-size:9px!important;line-height:13px!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftHistory149s{display:none!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftFooter149s{grid-row:3!important;grid-template-columns:1fr!important;height:100%!important;min-height:0!important;padding:4px 8px!important;gap:0!important;overflow:auto!important}
+html.mobile149o #draftPanel149s#draftPanel149s.bpBroadcast1516 .draftFooter149s{grid-row:4!important}
+html.mobile149o #draftPanel149s#draftPanel149s.bpBroadcast1516 .draftFooterTeam149s{display:none!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftFooterCenter149s{grid-column:1!important;grid-row:auto!important;padding:0!important;min-width:0!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftFooterActionRow149s{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:center!important;gap:8px!important;min-width:0!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftLoadoutLabel149s{display:none!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftSummons149s{gap:5px!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftSummons149s label{min-width:78px!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftSummons149s img{width:24px!important;height:24px!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftSummons149s select{min-width:48px!important;max-width:65px!important;min-height:36px!important;font-size:11px!important;padding:3px!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftPrimary149s{width:130px!important;min-width:130px!important;max-width:150px!important;min-height:40px!important;padding:5px 7px!important;font-size:11px!important}
+html.mobile149o #draftPanel149s#draftPanel149s #draftStatus149s{font-size:9px!important;line-height:12px!important;min-height:12px!important;padding:3px 0 0!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
+html.mobile149o #draftPanel149s#draftPanel149s .draftBan149s{width:22px!important;height:24px!important}
+@media(max-width:800px) and (orientation:landscape){
+ html.mobile149o #shop#shop .storeGrid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ html.mobile149o #draftPanel149s#draftPanel149s .draftBrand149s{display:none!important}
+ html.mobile149o #draftPanel149s#draftPanel149s .draftHeader149s{grid-template-columns:minmax(150px,1fr) minmax(240px,300px)!important}
+ html.mobile149o #draftPanel149s#draftPanel149s .draftLayout149s{grid-template-columns:82px minmax(0,1fr) 82px!important;gap:4px!important}
+ html.mobile149o #draftPanel149s#draftPanel149s .draftSlotArt149s{width:27px!important}
+}
+@media(orientation:portrait){
+ html.mobile149o #shop#shop .storeBody{grid-template-columns:1fr!important;grid-template-rows:minmax(100px,1fr) minmax(120px,.8fr)!important}
+ html.mobile149o #shop#shop .storeGrid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ html.mobile149o #draftPanel149s#draftPanel149s .draftHeader149s{grid-template-columns:1fr 1fr!important}
+ html.mobile149o #draftPanel149s#draftPanel149s .draftBrand149s{display:none!important}
+ html.mobile149o #draftPanel149s#draftPanel149s .draftLayout149s{grid-template-columns:58px minmax(0,1fr) 58px!important;gap:3px!important}
+ html.mobile149o #draftPanel149s#draftPanel149s .draftSlotArt149s{display:none!important}
+ html.mobile149o #draftPanel149s#draftPanel149s .draftFooterActionRow149s{gap:4px!important}
+ html.mobile149o #draftPanel149s#draftPanel149s .draftSummons149s label{min-width:60px!important}
+ html.mobile149o #draftPanel149s#draftPanel149s .draftSummons149s img{width:18px!important;height:18px!important}
+ html.mobile149o #draftPanel149s#draftPanel149s .draftPrimary149s{min-width:105px!important;width:105px!important}
+}
+/* MOBILE_LAYOUT188_END */

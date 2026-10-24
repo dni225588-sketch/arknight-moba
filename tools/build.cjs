@@ -11,7 +11,15 @@ try {
   fs.mkdirSync(path.join(output, 'tools'), { recursive: true });
   fs.cpSync(path.join(root, 'game'), path.join(output, 'game'), { recursive: true });
   fs.cpSync(path.join(root, 'tools'), path.join(output, 'tools'), { recursive: true });
-  for (const name of ['package.json', 'README.md', '.gitignore', '.gitattributes']) {
+  // Hero installers and their bounded client patches are part of the source
+  // build, so the packaged tools remain reproducible after extraction.
+  if (fs.existsSync(path.join(root, 'heroes'))) {
+    fs.cpSync(path.join(root, 'heroes'), path.join(output, 'heroes'), { recursive: true });
+  }
+  if (fs.existsSync(path.join(root, 'art-source'))) {
+    fs.cpSync(path.join(root, 'art-source'), path.join(output, 'art-source'), { recursive: true });
+  }
+  for (const name of ['package.json', 'README.md', 'CHANGELOG.md', '.gitignore', '.gitattributes']) {
     fs.copyFileSync(path.join(root, name), path.join(output, name));
   }
   console.log('Portable source build created at dist/. Run npm start inside it.');

@@ -1,0 +1,138 @@
+{
+  "schema": "verification-sources/v1",
+  "purpose": "Keep test implementation and minimal numerical fixtures in Git; generated screenshots/reports remain under ignored reports/sanctuary.",
+  "createdAt": "2026-10-23T14:46:02.304Z",
+  "harness": {
+    "rootResolution": "path.resolve(__dirname, ../..)",
+    "outputs": "path.join(W, reports/sanctuary), created recursively",
+    "playwrightLoader": "require('../browser-dependencies.cjs')",
+    "sourceModifications": [
+      "Replace the machine-specific Playwright import with the shared project loader.",
+      "Change generated output directory from __dirname to reports/sanctuary and mkdir it."
+    ],
+    "relativeProbeImportsUnchanged": true
+  },
+  "fixtures": {
+    "church": {
+      "sourceReportSHA256": "2b99a80f0e848fd26fcaf8575a8604829e4c925344ab198d9e1767b0e2ff66da",
+      "walls": 46,
+      "consumer": "test-city187-surfaces.cjs; existing previous.church186.metadata access retained"
+    },
+    "jungle": {
+      "sourceReportSHA256": "970015c61c0ac754b19af746393d3484b10baa513d6378056cb4ba49914d6ef9",
+      "walls": 46,
+      "surfaceProjectionCount": 24,
+      "consumer": "test-jungle188.cjs; existing previous.church186.metadata and previous.city187.surfaces.placements accesses retained"
+    }
+  },
+  "rootIntegration": {
+    "browserWrapper": [
+      "Change harness read path to tools/verification/verify-columns183.cjs.",
+      "Change synthetic module filename to tools/verification/verify-city187.cjs so ./probe-* imports resolve beside the formal harness (W remains ../..)."
+    ],
+    "surfaceTest": "Replace reports/sanctuary/church186-final.json with tools/fixtures/church186-metadata.json; no payload accessor change required.",
+    "jungleTest": "Replace reports/sanctuary/city188-final.json with tools/fixtures/jungle188-input.json; no payload accessor change required."
+  },
+  "validation": {
+    "syntaxParsed": 10,
+    "probeExpressionsParsed": 8,
+    "allSourceFilesUnchanged": true,
+    "fixtureValuesAndOrderMatchSources": true,
+    "noBrowserLaunched": true,
+    "noGameOrArtChanged": true
+  },
+  "files": [
+    {
+      "path": "tools/verification/verify-columns183.cjs",
+      "source": "reports/sanctuary/verify-columns183.cjs",
+      "sourceSHA256": "04725847f6266cd627df40731aa88c071383a78b40a6931f2c7a7989b0bce773",
+      "sha256": "e5cd553da9d2a622da1cd59ce668c74b29ff823697514966f5a929a8644072f9",
+      "bytes": 54740,
+      "kind": "formal harness copy"
+    },
+    {
+      "path": "tools/verification/probe-jian186.cjs",
+      "source": "reports/sanctuary/probe-jian186.cjs",
+      "sourceSHA256": "b07a75eb6ade24a30817b54dd2f10e7ff8e98801de1fc1bc2e19c4aa95d6aa6b",
+      "sha256": "b07a75eb6ade24a30817b54dd2f10e7ff8e98801de1fc1bc2e19c4aa95d6aa6b",
+      "bytes": 13902,
+      "kind": "formal probe copy"
+    },
+    {
+      "path": "tools/verification/probe-sentinel-tower183.cjs",
+      "source": "reports/sanctuary/probe-sentinel-tower183.cjs",
+      "sourceSHA256": "7e5dc45219086e643715fa3bcf1b76c8997cbad1f9d0dbf7627ec63310f308d6",
+      "sha256": "7e5dc45219086e643715fa3bcf1b76c8997cbad1f9d0dbf7627ec63310f308d6",
+      "bytes": 24295,
+      "kind": "formal probe copy"
+    },
+    {
+      "path": "tools/verification/probe-sanctum-core183.cjs",
+      "source": "reports/sanctuary/probe-sanctum-core183.cjs",
+      "sourceSHA256": "4d57cfc1b077782cf835ccd534cf3f1cda98a1f8a982606353ba42fa0d1a4a25",
+      "sha256": "4d57cfc1b077782cf835ccd534cf3f1cda98a1f8a982606353ba42fa0d1a4a25",
+      "bytes": 19616,
+      "kind": "formal probe copy"
+    },
+    {
+      "path": "tools/verification/probe-verdant184.cjs",
+      "source": "reports/sanctuary/probe-verdant184.cjs",
+      "sourceSHA256": "9214b81a7fa3208dc56be03681d7d6722bb395b8d80f8ea43e1865ce18eb9f00",
+      "sha256": "9214b81a7fa3208dc56be03681d7d6722bb395b8d80f8ea43e1865ce18eb9f00",
+      "bytes": 13369,
+      "kind": "formal probe copy"
+    },
+    {
+      "path": "tools/verification/probe-layout185.cjs",
+      "source": "reports/sanctuary/probe-layout185.cjs",
+      "sourceSHA256": "8e9660419a10e93010fbd1cb2eabfc4092b464ba507f89affb163ae51bdb2f83",
+      "sha256": "8e9660419a10e93010fbd1cb2eabfc4092b464ba507f89affb163ae51bdb2f83",
+      "bytes": 12095,
+      "kind": "formal probe copy"
+    },
+    {
+      "path": "tools/verification/probe-church186.cjs",
+      "source": "reports/sanctuary/probe-church186.cjs",
+      "sourceSHA256": "cac51037b725d49afd73b675c664c884364a861bb40f8051134b3d4322da5c88",
+      "sha256": "cac51037b725d49afd73b675c664c884364a861bb40f8051134b3d4322da5c88",
+      "bytes": 18430,
+      "kind": "formal probe copy"
+    },
+    {
+      "path": "tools/verification/probe-columns183.cjs",
+      "source": "reports/sanctuary/probe-columns183.cjs",
+      "sourceSHA256": "ad69d13891c8f904f62ada765bb05190033c2bc2b21fd55bf336871236803556",
+      "sha256": "ad69d13891c8f904f62ada765bb05190033c2bc2b21fd55bf336871236803556",
+      "bytes": 13896,
+      "kind": "formal probe copy"
+    },
+    {
+      "path": "tools/verification/probe-gate-seals183.cjs",
+      "source": "reports/sanctuary/probe-gate-seals183.cjs",
+      "sourceSHA256": "f59c5e1d4a4d2d39fb55516f6ded30df40ed54d98f2f9abb1d1a392f40572a18",
+      "sha256": "f59c5e1d4a4d2d39fb55516f6ded30df40ed54d98f2f9abb1d1a392f40572a18",
+      "bytes": 7708,
+      "kind": "formal probe copy"
+    },
+    {
+      "path": "tools/verification/church-recess-geometry186.cjs",
+      "source": "reports/sanctuary/church-recess-geometry186.cjs",
+      "sourceSHA256": "7196b9ed7b51f328733761b781c415122f8607438f9c9debdb17415b6179dd24",
+      "sha256": "7196b9ed7b51f328733761b781c415122f8607438f9c9debdb17415b6179dd24",
+      "bytes": 3171,
+      "kind": "transitive numerical helper copy"
+    },
+    {
+      "path": "tools/fixtures/church186-metadata.json",
+      "sha256": "7f3178463059ef45669d8e5f37f67ad40dc702cc40d79bc3ba349aeade2b6cdd",
+      "bytes": 586182,
+      "kind": "minimal data fixture"
+    },
+    {
+      "path": "tools/fixtures/jungle188-input.json",
+      "sha256": "6684436dd71546199f5eb07fb34debcac367a04aed44ad06b1e6424defe796b2",
+      "bytes": 81706,
+      "kind": "minimal data fixture"
+    }
+  ]
+}

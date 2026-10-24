@@ -38,6 +38,9 @@ jobs:
       - name: Check repository and resource manifest
         run: npm run check
 
+      - name: Check gameplay and presentation regressions
+        run: npm run test:regression
+
       - name: Build portable project
         run: npm run build
 

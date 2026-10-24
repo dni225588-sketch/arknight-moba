@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "hero": "theresis",
+  "sourceIndex": "reports/theresis-original-audio/index.json",
+  "format": "Original PCM WAV decoded losslessly from local native FSB5 Vorbis; original sample rate/channels/pitch retained.",
+  "clips": {
+    "qHit": {
+      "file": "f8812bc15f9341379833fbe7437f078481eca15333d20ef0678c54a7720c6be4.wav",
+      "url": "assets/f8812bc15f9341379833fbe7437f078481eca15333d20ef0678c54a7720c6be4.wav",
+      "bytes": 98378,
+      "sha256": "f8812bc15f9341379833fbe7437f078481eca15333d20ef0678c54a7720c6be4",
+      "source": "D:/CodexBuild/theresis-playable-20261023/reports/theresis-original-audio/clips/e_skill_ftrtalimp.wav",
+      "sourceEvent": "battle.ON_PROJECTILE_HIT.projectile_enemy_telex",
+      "nativeClip": "Audio/Sound_Beta_2/Enemy/e_skill/e_skill_ftrtalimp",
+      "label": "剑气命中",
+      "duration": 1.1148979663848877,
+      "scheduled": true,
+      "clientEvent": "theresisQ.hit",
+      "sharedNativeClip": false,
+      "native": {
+        "bundle": "audio/sound_beta_2/enmy_snd_skill_3.ab",
+        "bundleSHA256": "b5898c4104c206d0e5d6335d85f52edd5826a957fde54ddf20af9123c870b6a4",
+        "cab": "CAB-aabff022591d354cc60c744911ab4541",
+        "pathID": "-6226306256856957515",
+        "channels": 1,
+        "frequency": 44100,
+        "nativeFSB": {
+          "path": "native-fsb/e_skill_ftrtalimp.fsb",
+          "bytes": 13760,
+          "sha256": "20a23f8eda3304360122d0afad0ff1c0cdd7963295acdebca73f751c0793176a"
+        }
+      }
+    },
+    "orbWindup": {
+      "file": "27f43bac5df76d66dd9523d67edf9e671e53216f3fdac8cb5fe7261747118af4.wav",
+      "url": "assets/27f43bac5df76d66dd9523d67edf9e671e53216f3fdac8cb5fe7261747118af4.wav",
+      "bytes": 114216,
+      "sha256": "27f43bac5df76d66dd9523d67edf9e671e53216f3fdac8cb5fe7261747118af4",
+      "source": "D:/CodexBuild/theresis-playable-20261023/reports/theresis-original-audio/clips/e_atk_tskngcprtn_h.wav",
+      "sourceEvent": "battle.ON_ABILITY_START.enemy_2081_skztxs.PingPong",
+      "nativeClip": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_tskngcprtn_h",
+      "label": "能量球原版起手（仅试听）",
+      "duration": 1.1892917156219482,
+      "scheduled": false,
+      "clientEvent": null,
+      "sharedNativeClip": false,
+      "native": {
+        "bundle": "audio/sound_beta_2/enmy_snd_atk_11.ab",
+        "bundleSHA256": "3b9fc6e008428abf560cb9b03d7b34f8e232a05a7b5652271c7952e11b9e0634",
+        "cab": "CAB-e026fceef6261af363087d5b559b56d3",
+        "pathID": "8039203555713729314",
+        "channels": 1,
+        "frequency": 48000,
+        "nativeFSB": {
+          "path": "native-fsb/e_atk_tskngcprtn_h.fsb",
+          "bytes": 13408,
+          "sha256": "e7dea1543aa036cd153bf5d9d27b5f15eb3ef0cd83d36e6c1b3c29ca2a9a03d2"
+        }
+      }
+    },
+    "orbLaunch": {
+      "file": "bd078d985cfdc371548478aeff39f2a8eda29e9ba3b774a98fb679bf0951004a.wav",
+      "url": "assets/bd078d985cfdc371548478aeff39f2a8eda29e9ba3b774a98fb679bf0951004a.wav",
+      "bytes": 54932,
+      "sha256": "bd078d985cfdc371548478aeff39f2a8eda29e9ba3b774a98fb679bf0951004a",
+      "source": "D:/CodexBuild/theresis-playable-20261023/reports/theresis-original-audio/clips/e_atk_tskngcprtnfr.wav",
+      "sourceEvent": "battle.ON_ABILITY_ON.enemy_2081_skztxs.PingPong",
+      "nativeClip": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_tskngcprtnfr",
+      "label": "能量球发射",
+      "duration": 0.5717499852180481,
+      "scheduled": true,
+      "clientEvent": "theresisE.orbLaunch",
+      "sharedNativeClip": false,
+      "native": {
+        "bundle": "audio/sound_beta_2/enmy_snd_atk_11.ab",
+        "bundleSHA256": "3b9fc6e008428abf560cb9b03d7b34f8e232a05a7b5652271c7952e11b9e0634",
+        "cab": "CAB-e026fceef6261af363087d5b559b56d3",
+        "pathID": "-5646054646681683866",
+        "channels": 1,
+        "frequency": 48000,
+        "nativeFSB": {
+          "path": "native-fsb/e_atk_tskngcprtnfr.fsb",
+          "bytes": 7232,
+          "sha256": "9530c121344098210fa2b14c927e3935b1873ac7df3eda647e19a27c668b02ff"
+        }
+      }
+    },
+    "orbReach": {
+      "file": "22a4ed1f935fe89671c11f335ae6265f50b7c467c35fd78672ebef757e74e886.wav",
+      "url": "assets/22a4ed1f935fe89671c11f335ae6265f50b7c467c35fd78672ebef757e74e886.wav",
+      "bytes": 85150,
+      "sha256": "22a4ed1f935fe89671c11f335ae6265f50b7c467c35fd78672ebef757e74e886",
+      "source": "D:/CodexBuild/theresis-playable-20261023/reports/theresis-original-audio/clips/e_imp_tybsrbsl.wav",
+      "sourceEvent": "battle.ON_PROJECTILE_REACH.projectile_enemy_skztxs_pp",
+      "nativeClip": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_tybsrbsl",
+      "label": "能量球飞到尽头",
+      "duration": 0.8865208625793457,
+      "scheduled": true,
+      "clientEvent": "theresisE.orbEnd(range)",
+      "sharedNativeClip": false,
+      "native": {
+        "bundle": "audio/sound_beta_2/enmy_snd_imp_5.ab",
+        "bundleSHA256": "1d56115ef699b8af42fa577faa36a50f23ceddc6e37417df1b09484073b5bbdb",
+        "cab": "CAB-94b58597593d683e73584ea6d58e49d2",
+        "pathID": "5709242562255537295",
+        "channels": 1,
+        "frequency": 48000,
+        "nativeFSB": {
+          "path": "native-fsb/e_imp_tybsrbsl.fsb",
+          "bytes": 10912,
+          "sha256": "ab7cd1ad6437f693b003a8d27e19e7f2d5d44dc2b6d8ed6677d21637f55ec711"
+        }
+      }
+    },
+    "orbHit": {
+      "file": "94b2b74061af518e7d9a985eed544c90d4c64dd0e0fbd3d1f27efe13d0b9db96.wav",
+      "url": "assets/94b2b74061af518e7d9a985eed544c90d4c64dd0e0fbd3d1f27efe13d0b9db96.wav",
+      "bytes": 117428,
+      "sha256": "94b2b74061af518e7d9a985eed544c90d4c64dd0e0fbd3d1f27efe13d0b9db96",
+      "source": "D:/CodexBuild/theresis-playable-20261023/reports/theresis-original-audio/clips/e_imp_tskngcprtn_h.wav",
+      "sourceEvent": "battle.ON_PROJECTILE_HIT.projectile_enemy_skztxs_pp",
+      "nativeClip": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_tskngcprtn_h",
+      "label": "能量球命中",
+      "duration": 1.222749948501587,
+      "scheduled": true,
+      "clientEvent": "theresisE.orbHit",
+      "sharedNativeClip": false,
+      "native": {
+        "bundle": "audio/sound_beta_2/enmy_snd_imp_5.ab",
+        "bundleSHA256": "1d56115ef699b8af42fa577faa36a50f23ceddc6e37417df1b09484073b5bbdb",
+        "cab": "CAB-94b58597593d683e73584ea6d58e49d2",
+        "pathID": "7705789837320803659",
+        "channels": 1,
+        "frequency": 48000,
+        "nativeFSB": {
+          "path": "native-fsb/e_imp_tskngcprtn_h.fsb",
+          "bytes": 14816,
+          "sha256": "63517016798df0c5ab0138883e2132f58d4f2a207a6e746157661c63598c4f5e"
+        }
+      }
+    },
+    "shadeBorn": {
+      "file": "eb04260bb1754d844e25032a7c0a585e6a8a822cdb16c8f274238f7d1e542c27.wav",
+      "url": "assets/eb04260bb1754d844e25032a7c0a585e6a8a822cdb16c8f274238f7d1e542c27.wav",
+      "bytes": 79232,
+      "sha256": "eb04260bb1754d844e25032a7c0a585e6a8a822cdb16c8f274238f7d1e542c27",
+      "source": "D:/CodexBuild/theresis-playable-20261023/reports/theresis-original-audio/clips/b_char_tokenset.wav",
+      "sourceEvent": "battle.ON_UNIT_BORN.trap_761_skzthx",
+      "nativeClip": "Audio/Sound_Beta_2/Battle/b_char/b_char_tokenset",
+      "label": "残影出生（原表共享装置声）",
+      "duration": 0.44891157746315,
+      "scheduled": true,
+      "clientEvent": "theresisR.cloneSpawn",
+      "sharedNativeClip": true,
+      "native": {
+        "bundle": "audio/sound_beta_2/btl_snd_1.ab",
+        "bundleSHA256": "6c1a15e51593083ad1532d8005f4509bbf46ffdc65a23263a6b66d4a2527c9d4",
+        "cab": "CAB-8f56caf8a5676276797146aecc1fd468",
+        "pathID": "8015815660688944648",
+        "channels": 2,
+        "frequency": 44100,
+        "nativeFSB": {
+          "path": "native-fsb/b_char_tokenset.fsb",
+          "bytes": 24416,
+          "sha256": "faec646e72d8403bf448bc5ac8f153d6ecfb0708249ef288e066872c6c969e99"
+        }
+      }
+    },
+    "shadeDead": {
+      "file": "b934ee635870317d3bf7de3fc7a992f059e79491fc5a49f810cc9732a2fdead9.wav",
+      "url": "assets/b934ee635870317d3bf7de3fc7a992f059e79491fc5a49f810cc9732a2fdead9.wav",
+      "bytes": 219088,
+      "sha256": "b934ee635870317d3bf7de3fc7a992f059e79491fc5a49f810cc9732a2fdead9",
+      "source": "D:/CodexBuild/theresis-playable-20261023/reports/theresis-original-audio/clips/b_char_tokendead.wav",
+      "sourceEvent": "battle.ON_UNIT_DEAD.trap_761_skzthx",
+      "nativeClip": "Audio/Sound_Beta_2/Battle/b_char/b_char_tokendead",
+      "label": "残影被击败（原表共享装置声）",
+      "duration": 1.2417460680007935,
+      "scheduled": true,
+      "clientEvent": "theresisR.cloneEnd(defeated)",
+      "sharedNativeClip": true,
+      "native": {
+        "bundle": "audio/sound_beta_2/btl_snd_1.ab",
+        "bundleSHA256": "6c1a15e51593083ad1532d8005f4509bbf46ffdc65a23263a6b66d4a2527c9d4",
+        "cab": "CAB-8f56caf8a5676276797146aecc1fd468",
+        "pathID": "-2198289047551154977",
+        "channels": 2,
+        "frequency": 44100,
+        "nativeFSB": {
+          "path": "native-fsb/b_char_tokendead.fsb",
+          "bytes": 60160,
+          "sha256": "3022e832f18ce7e3d60a1f8f2c79bab8f24150c514197b7d6c14148c6f51cdfc"
+        }
+      }
+    },
+    "shadeHit": {
+      "file": "34defe1c5d767111d3363551e60660e8478b42184e8f60ecf03ee35d12894226.wav",
+      "url": "assets/34defe1c5d767111d3363551e60660e8478b42184e8f60ecf03ee35d12894226.wav",
+      "bytes": 50914,
+      "sha256": "34defe1c5d767111d3363551e60660e8478b42184e8f60ecf03ee35d12894226",
+      "source": "D:/CodexBuild/theresis-playable-20261023/reports/theresis-original-audio/clips/e_imp_tskngcprtn_d.wav",
+      "sourceEvent": [
+        "battle.ON_PROJECTILE_HIT.projectile_enemy_skztxs_s_left",
+        "battle.ON_PROJECTILE_HIT.projectile_enemy_skztxs_s_right",
+        "battle.ON_PROJECTILE_HIT.projectile_enemy_skztxs_s_up",
+        "battle.ON_PROJECTILE_HIT.projectile_enemy_skztxs_s_down"
+      ],
+      "nativeClip": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_tskngcprtn_d",
+      "label": "残影剑气命中",
+      "duration": 0.5298958420753479,
+      "scheduled": true,
+      "clientEvent": "theresisQ.hit(clone)",
+      "sharedNativeClip": false,
+      "native": {
+        "bundle": "audio/sound_beta_2/enmy_snd_imp_5.ab",
+        "bundleSHA256": "1d56115ef699b8af42fa577faa36a50f23ceddc6e37417df1b09484073b5bbdb",
+        "cab": "CAB-94b58597593d683e73584ea6d58e49d2",
+        "pathID": "1773892625157378163",
+        "channels": 1,
+        "frequency": 48000,
+        "nativeFSB": {
+          "path": "native-fsb/e_imp_tskngcprtn_d.fsb",
+          "bytes": 7008,
+          "sha256": "69ca547bcc98179a8e41e371670634a8a753e113370966688cba32be192f7acf"
+        }
+      }
+    }
+  },
+  "unavailable": {
+    "basicOrQWindupAndLaunch": "No independent enemy1276/telex ability START/ON sound record in local audio_data; exact telex occurrence is only projectile HIT. Original enemy1276 Attack Spine event is OnAttack at3.233333s, not an audio clip trigger. Do not substitute the separate enemy2081 Hack cast sound. Generic engine fallback is not claimed to be silent or Theresis-specific.",
+    "eShield": "trap_mptxs_shield / trap_mptxs_shield_effect buff audioSignal fields are empty; audio_data has no shield-specific signal. sktok_mptxs_1 records are a separate active slashing skill; e_skill_tskngprc/b_char_tactboost must not be relabeled as the shield.",
+    "rShadeWindupAndLaunch": "No independent trap761 Hack/BornAnim sound signal mapped. Enemy2081 Hack START/ON sounds belong to the boss casting the synchronized skill, so not represented here as an independently audible shade swing."
+  },
+  "adaptation": {
+    "orbWindup": "Reference-only; current instantaneous E2 has no authoritative START interval. Only ON release is scheduled at orbLaunch.",
+    "cloneDeaths": "Native DEAD is scheduled only when cloneEnd.reason is defeated, not normal expiry/replacement.",
+    "simultaneousClones": "Three R births/deaths in the same group within 80ms coalesce; clone Q hit per cast coalesces within 70ms. Body and shade native hit timbres may coexist at reduced shade gain.",
+    "settings": "Shared existing ensureAudio/audioCtx destination and native distance attenuation. Existing BGM.enabled/volume affects background music only; no independent combat SFX mute/master preference exists in the current runtime.",
+    "noRetiming": "No source loops and playbackRate=1. No pitch/time stretch; no invented cast, shield, or launch sound."
+  }
+}

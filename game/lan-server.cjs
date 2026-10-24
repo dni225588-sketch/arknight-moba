@@ -1,7 +1,7 @@
 const AI_POOL167=(function aiPool167(){
- const roles=['top','jungle','mid','bot','support'],disabled=['weedy','texas2','amiya'];
+ const roles=['top','jungle','mid','bot','support'],disabled=['weedy','texas2','amiya','jian'];
  const lanes={top:['gladiia','ulpian','hsguma','mudrock','surtr','zuole','chen','nearl2'],jungle:['gladiia','ines','mlynar','ascln','bagpipe','zuole','chen'],mid:['logos','eyja','dionysus','wang','ceobe','gdglow','dusk','amiya','cqbw'],bot:['schwarz','exusiai','typhon','wisdel','cqbw','ceobe'],support:['saria','haruka','silence2','mon3tr','swire2','wang','amiya']};
- function eligible(heroes){return (Array.isArray(heroes)?heroes:Object.keys(heroes||{})).filter(h=>!disabled.includes(h)&&(Array.isArray(heroes)||heroes[h]&&heroes[h].previewOnly!==true&&heroes[h].implemented!==false&&heroes[h].disabled!==true));}
+ function eligible(heroes){return (Array.isArray(heroes)?heroes:Object.keys(heroes||{})).filter(h=>!disabled.includes(h)&&h!=='theresis'&&(Array.isArray(heroes)||heroes[h]&&heroes[h].previewOnly!==true&&heroes[h].implemented!==false&&heroes[h].disabled!==true&&heroes[h].excludeFromAIPool!==true));}
  function laneOf(hero){return roles.find(r=>lanes[r].includes(hero))||'mid';}
  function pool(heroes,role,free=null){const all=eligible(heroes).filter(h=>!free||free.includes(h));if(role==='duel')return all;const known=new Set(Object.values(lanes).flat()),choices=all.filter(h=>lanes[role]?.includes(h)||!known.has(h)&&laneOf(h)===role);return choices.length?choices:all;}
  function plannedRoles(heroes,seats,size=5){const plan=[],used=new Set();for(let i=0;i<seats.length;i++){const seat=seats[i],preferred=roles.includes(seat.lane163)?seat.lane163:laneOf(seat.hero),role=!used.has(preferred)?preferred:roles.find(r=>!used.has(r));plan[i]=role||preferred;used.add(plan[i]);}for(let i=seats.length;i<size;i++){const role=roles.find(r=>!used.has(r))||'support';plan[i]=role;used.add(role);}return plan;}
@@ -22,7 +22,7 @@ lanStartupLog('Server loading; pid '+process.pid+'; runtime '+process.version);
 const {Match,validateRoster,Balance149k,ReplayStaticPerformance173}=require('./lan-core.cjs');const dir=__dirname,port=Number(process.argv.includes('--port')?process.argv[process.argv.indexOf('--port')+1]:process.env.PORT||8787),config=JSON.parse(fs.readFileSync(path.join(dir,'lan-config.json'),'utf8'));
 /* MAPS_RETIRED171: archived templates serve existing user maps only. */
 const studioSources171={...config.archivedMaps171,...config.maps17};
-const BUILD13="ark-moba-release-182";let lastRequest13=Date.now();const rooms=new Map(),tokens=new Map();let tick41=0;const json=(res,status,value)=>{res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'});res.end(JSON.stringify(value));};
+const BUILD13="ark-moba-release-192";let lastRequest13=Date.now();const rooms=new Map(),tokens=new Map();let tick41=0;const json=(res,status,value)=>{res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'});res.end(JSON.stringify(value));};
 const joinUrls=Object.values(os.networkInterfaces()).flat().filter(v=>v&&v.family==='IPv4'&&!v.internal).map(v=>'http://'+v.address+':'+port);
 const balanceFile149k=path.join(process.env.ARK_BALANCE_SETTINGS_DIR||path.join(process.env.LOCALAPPDATA||os.homedir(),'Arknight MOBA'),'balance149k.json');
 try{if(fs.existsSync(balanceFile149k))config.balance149k=Balance149k.normalize(JSON.parse(fs.readFileSync(balanceFile149k,'utf8')),config.heroes);}catch(e){lanStartupLog('Balance profile ignored: '+e.message);}
@@ -45,10 +45,10 @@ function validSquads166(value){
 const createDraft149s=function createDraft149s(options={}) {
  const squads166=chooseSquads166(String(options.id||'draft')+'-'+(options.now||Date.now()));
  /* DRAFT_PREVIEW149X shared */
- const previewOnly149x=["weedy","texas2","amiya"];
+ const previewOnly149x=["weedy","texas2","amiya","jian"];
  const rawPool149x=Array.isArray(options.heroes)?options.heroes.slice():Object.keys(options.heroes||{});
  if(rawPool149x.length!==new Set(rawPool149x).size||rawPool149x.some(h=>typeof h!=='string'||!h))throw Error('干员池无效');
- const pool=AI_POOL167.eligible(options.heroes).filter(h=>!previewOnly149x.includes(h));
+ const pool=require('./lan-core.cjs').TheresisTrial.humanPool(options.heroes,options.seats).filter(h=>!previewOnly149x.includes(h));
  const teamSize=options.teamSize===1?1:5,fillAI=options.fillAI!==false;
  const laneRules163=teamSize===5,laneHeroes163=AI_POOL167.lanes;
  function chooseLane163(seat,hero){return AI_POOL167.draftRole(seat,seats,hero);}
@@ -74,7 +74,7 @@ const createDraft149s=function createDraft149s(options={}) {
    const raw=humans[i],bot=!raw||raw.bot===true,id=raw?.id||'bot'+team+i;
    if(typeof id!=='string'||!id||ids.has(id))throw Error('座位凭据无效');
    ids.add(id);
-   seats.push({id,team,index:i,bot,lane163:AI_POOL167.roles.includes(raw?.lane163)?raw.lane163:null,name:String(raw?.name||(bot?'AI':'博士')),hero:null,preferredHero:pool.includes(raw?.hero)?raw.hero:null,summons:validSummons(raw?.summons)?raw.summons.slice():(i===1?['flash','smite']:['flash','heal']),confirmed:bot});
+   seats.push({id,team,index:i,bot,lane163:AI_POOL167.roles.includes(raw?.lane163)?raw.lane163:null,name:String(raw?.name||(bot?'AI':'博士')),hero:null,preferredHero:pool.includes(raw?.hero)?raw.hero:null,theresisTrialUnlocked:raw?.theresisTrialUnlocked===true||options.heroes?.theresis?.trialUnlocked===true,summons:validSummons(raw?.summons)?raw.summons.slice():(i===1?['flash','smite']:['flash','heal']),confirmed:bot});
   }
  }
  if((options.seats||[]).some(s=>s.team!=='A'&&s.team!=='E'))throw Error('请选择蓝方或红方阵营');
@@ -94,6 +94,7 @@ const createDraft149s=function createDraft149s(options={}) {
   if(seats.find(s=>s.id===current()?.seatId)?.bot)scheduleAutomatic('ai',now);
  }
  function finishTurn(hero,automatic,reason,now){
+ /* THERESIS_TRIAL_DRAFT_ACCESS */const trialSeat=seats.find(s=>s.id===current()?.seatId);if(current()?.kind==='pick'&&hero==='theresis'&&(trialSeat?.bot||!trialSeat?.theresisTrialUnlocked))throw Error('请先完成特雷西斯的试炼');
   const turn=current();
   if(!turn)throw Error('当前没有禁选轮次');
   if(previewOnly149x.includes(hero))throw Error("该干员暂未实装，已默认禁用，仅可预览");
@@ -149,17 +150,17 @@ const createDraft149s=function createDraft149s(options={}) {
   }
   return before!==revision;
  }
- function roster(){if(phase!=='complete')throw Error('阵容尚未确认');return seats.map(s=>({id:s.id,team:s.team,index:s.index,name:s.name,hero:s.hero,bot:s.bot,connected:!s.bot,lane163:s.lane163||null,summons:s.summons.slice()}));}
+ function roster(){if(phase!=='complete')throw Error('阵容尚未确认');return seats.map(s=>({id:s.id,team:s.team,index:s.index,name:s.name,hero:s.hero,bot:s.bot,connected:!s.bot,theresisTrialUnlocked:s.theresisTrialUnlocked===true,lane163:s.lane163||null,summons:s.summons.slice()}));}
  startTurn(clock);
  return {snapshot,choose,confirm,tick,roster};
 };
 /* DRAFT_PREVIEW149X server */
-const previewOnlyServer149x=Object.freeze(["weedy","texas2","amiya"]);
+const previewOnlyServer149x=Object.freeze(["weedy","texas2","amiya","jian"]);
 function requirePlayable149x(hero){if(previewOnlyServer149x.includes(hero))throw Error("该干员暂未实装，已默认禁用，仅可预览");}
 function installDraftServer149s(){
  function connectedDraft149s(r,id,now=Date.now()){const p=r.players.find(p=>p.id===id);return !!p&&now-p.seen<15000&&p.draftDisconnected149s!==true;}
  function validateLobby149s(r,seats,mapId=r.mapId){
-  for(const q of seats)requirePlayable149x(q.hero);
+  for(const q of seats)requirePlayable149x(q.hero);/* THERESIS_TRIAL_LOBBY_ACCESS */Match.theresisTrialRules.assertTheresisAccess(roomConfig149h(r,mapId),seats);
   if(r.bpEnabled===false)return validateRoster(roomConfig149h(r,mapId),seats);
   const m=config.maps17[mapId].map,cap=m.teamSize===1||m.mode==='duel'?1:5,count={A:0,E:0};
   for(const q of seats){if(q.team!=='A'&&q.team!=='E')throw Error('请选择蓝方或红方阵营');if(!Object.hasOwn(config.heroes,q.hero))throw Error('请选择有效干员');if(++count[q.team]>cap)throw Error('该阵营已满（最多 '+cap+' 人）');}
@@ -175,7 +176,7 @@ function installDraftServer149s(){
  }
  function beginDraft149s(r){
   const now=Date.now();
-  r.draft149s=createDraft149s({id:r.code+'-'+crypto.randomBytes(8).toString('hex'),heroes:config.heroes,seats:r.players.map(p=>({id:p.id,team:p.team,name:p.name,hero:p.hero,summons:p.summons})),teamSize:roomTeamSize149h(r),fillAI:r.fillAI!==false,now,turnMs:Number(process.env.ARK_DRAFT_TURN_MS149S)||20000,confirmMs:Number(process.env.ARK_DRAFT_CONFIRM_MS149S)||15000});
+  r.draft149s=createDraft149s({id:r.code+'-'+crypto.randomBytes(8).toString('hex'),heroes:config.heroes,seats:r.players.map(p=>({id:p.id,team:p.team,name:p.name,hero:p.hero,theresisTrialUnlocked:p.theresisTrialUnlocked===true,summons:p.summons})),teamSize:roomTeamSize149h(r),fillAI:r.fillAI!==false,now,turnMs:Number(process.env.ARK_DRAFT_TURN_MS149S)||20000,confirmMs:Number(process.env.ARK_DRAFT_CONFIRM_MS149S)||15000});
   r.phase='draft';r.loading={};r.loadingExpired=false;
   tickDraft149s(r,now);
  }
@@ -259,7 +260,7 @@ function buildDelta41(r,team,snap){
 function credential(req){const tok=req.headers.authorization?.replace(/^Bearer /,'')||new URL(req.url,'http://local').searchParams.get('token');return tokens.get(tok);}
 async function body(req){let n=0,chunks=[];for await(const c of req){n+=c.length;if(n>(req.url==='/api/balance149k'?65536:8192))throw Error('请求过大');chunks.push(c);}return JSON.parse(Buffer.concat(chunks).toString()||'{}');}
 function validOrigin(req){if(!req.headers.origin)return true;try{return new URL(req.headers.origin).host===req.headers.host;}catch{return false;}}
-function makePlayer(r,b){requirePlayable149x(b.hero);const teamSize=roomTeamSize149h(r);if(r.players.length>=teamSize*2)throw Error('房间已满（最多 '+teamSize*2+' 人）');let team=b.team==='E'?'E':'A';if(r.players.filter(p=>p.team===team).length>=teamSize)team=team==='A'?'E':'A';if(r.players.filter(p=>p.team===team).length>=teamSize)throw Error('该阵营已满');const id=crypto.randomBytes(8).toString('hex'),token=crypto.randomBytes(24).toString('hex');const hero=Object.hasOwn(config.heroes,b.hero)?b.hero:'ulpian';validateLobby149s(r,[...r.players,{hero,team}]);const p={d41:b.d41===true,id,token,name:String(b.name||'博士').replace(/[<>\x00-\x1f]/g,'').slice(0,16)||'博士',team,hero,ready:false,seen:Date.now(),stream:null,commands:0,limitAt:Date.now(),summons:Array.isArray(b.summons)&&b.summons.length===2&&b.summons.every(s=>['flash','heal','ghost','barrier','ignite','exhaust','smite'].includes(s))?[...new Set(b.summons)].length===2?b.summons:['flash','heal']:['flash','heal']};r.players.push(p);tokens.set(token,{r,p});return p;}
+function makePlayer(r,b){requirePlayable149x(b.hero);/* THERESIS_TRIAL_JOIN_ACCESS */Match.theresisTrialRules.assertTheresisAccess(config,[{hero:b.hero,bot:false,theresisTrialUnlocked:b.theresisTrialUnlocked===true}]);const teamSize=roomTeamSize149h(r);if(r.players.length>=teamSize*2)throw Error('房间已满（最多 '+teamSize*2+' 人）');let team=b.team==='E'?'E':'A';if(r.players.filter(p=>p.team===team).length>=teamSize)team=team==='A'?'E':'A';if(r.players.filter(p=>p.team===team).length>=teamSize)throw Error('该阵营已满');const id=crypto.randomBytes(8).toString('hex'),token=crypto.randomBytes(24).toString('hex');const hero=Object.hasOwn(config.heroes,b.hero)?b.hero:'ulpian';validateLobby149s(r,[...r.players,{hero,team,theresisTrialUnlocked:b.theresisTrialUnlocked===true}]);const p={d41:b.d41===true,theresisTrialUnlocked:b.theresisTrialUnlocked===true,id,token,name:String(b.name||'博士').replace(/[<>\x00-\x1f]/g,'').slice(0,16)||'博士',team,hero,ready:false,seen:Date.now(),stream:null,commands:0,limitAt:Date.now(),summons:Array.isArray(b.summons)&&b.summons.length===2&&b.summons.every(s=>['flash','heal','ghost','barrier','ignite','exhaust','smite'].includes(s))?[...new Set(b.summons)].length===2?b.summons:['flash','heal']:['flash','heal']};r.players.push(p);tokens.set(token,{r,p});return p;}
 /* Shared editor/game/server map contract. No imported scripts or asset paths are accepted. */
 const MapStudio25 = (() => {
  const clone=o=>JSON.parse(JSON.stringify(o));
@@ -376,7 +377,7 @@ const Arena160=(()=>{
   for(const f of m.fountains28)if(!['A','E'].includes(f.team)||!Number.isFinite(f.radius)||f.radius<2||f.radius>30)throw Error('泉水参数无效');
   if(m.fountains28.length!==2||new Set(m.fountains28.map(f=>f.team)).size!==2)throw Error('须保留双方各一处泉水');
   if(m.paving28){const p=m.paving28;if(p.palette?.length>32||p.palette?.some(c=>!/^#[0-9a-f]{6}$/i.test(c)))throw Error('石板配色无效');for(const a of [p.underlay,p.tiles]){if(!Array.isArray(a)||a.length>16000)throw Error('石板数量无效');for(const t of a){if(t.p.length<3||t.p.length>2048||!Number.isInteger(t.c)||t.c<0||t.c>=p.palette.length)throw Error('石板参数无效');t.p.forEach(v=>point({x:v[0],z:v[1]}));}}}
-  m.arena160=true;m.id='custom-'+id;m.sourceMapId157=id;m.layout='ark-three-lane';m.mode='standard';m.teamSize=5;m.half=m.halfZ=h;m.view9={az:Math.PI*1.5,el:.78,north:'x',east:'z'};
+  m.arena160=true;const source185=(raw.sourceMapId157==='sanctuary-forest-185'||raw.id==='sanctuary-forest-185'||raw.id==='custom-sanctuary-forest-185')?'sanctuary-forest-185':id;m.id='custom-'+source185;m.sourceMapId157=source185;m.layout='ark-three-lane';m.mode='standard';m.teamSize=5;m.half=m.halfZ=h;m.view9={az:Math.PI*1.5,el:.78,north:'x',east:'z'};
   m.arenaDecor160=copy(base?.arenaDecor160||raw.arenaDecor160||[]);m.theme=copy(base?.theme||m.theme);if(base?.mob)m.mob=copy(base.mob);m.solids23=solids(m);m.solids149j=copy(m.solids23);return m;
  }
  function warnings(m){const messages=[];for(const q of [...m.camps,...m.objectives,...m.crabs])if(m.walls23.some(w=>w.collision!==false&&w.blocking28!==false&&inside(q,w.points)))messages.push((q.name||q.id||'营地')+'中心落在阻挡墙体内，请调整位置');for(const l of m.lanes)for(const q of l.points.slice(1,-1))if(m.walls23.some(w=>w.collision!==false&&w.blocking28!==false&&inside(q,w.points))){messages.push(l.id+'路存在墙内路点，兵线会尝试绕行');break;}return [...new Set(messages)];}
@@ -384,7 +385,7 @@ const Arena160=(()=>{
  return {id,is,copy,inside,segment,normalize,solids,warnings};
 })();
 
-const MAP_STUDIO_IDS157=['summoners-rift-14-1','chernobog-crossing','chernobog-industrial','chernobog-painted','prts-duel149h'];
+const MAP_STUDIO_IDS157=['sanctuary-forest-185','summoners-rift-14-1','chernobog-crossing','chernobog-industrial','chernobog-painted','prts-duel149h'];
 const MapStudio157=(()=>{
  const clone=o=>JSON.parse(JSON.stringify(o)),round=n=>+n.toFixed(8);
  const customId=id=>'custom-'+id;
@@ -446,7 +447,7 @@ function studioNormalize157(raw){const id=MapStudio157.source(raw);if(!id)throw 
 function studioSaved157(){return Object.fromEntries(MAP_STUDIO_IDS157.map(id=>[id,config.maps17[MapStudio157.customId(id)]?.map]).filter(([,m])=>m));}
 for(const id of MAP_STUDIO_IDS157)try{if(fs.existsSync(studioFile157(id)))studioRegister25(studioNormalize157(JSON.parse(fs.readFileSync(studioFile157(id),'utf8'))));}catch(e){lanStartupLog('地图工作稿读取失败 '+id+': '+e.message);}
 async function studioRoute157(req,res,url){
- if(req.method==='GET'&&url.pathname==='/api/editor/catalog'){json(res,200,{version:'1.7.1',maps:Object.fromEntries(Object.entries(studioCatalog157()).filter(([id])=>["summoners-rift-14-1","prts-duel149h"].includes(id))),saved:studioSaved157()});return true;}
+ if(req.method==='GET'&&url.pathname==='/api/editor/catalog'){json(res,200,{version:'1.7.1',maps:Object.fromEntries(Object.entries(studioCatalog157()).filter(([id])=>["sanctuary-forest-185","summoners-rift-14-1","prts-duel149h"].includes(id))),saved:studioSaved157()});return true;}
  if(req.method==='GET'&&url.pathname==='/editor-map.js'){res.writeHead(200,{'Content-Type':'application/javascript; charset=utf-8','Cache-Control':'no-store'});res.end('window.ARK_EDITOR_MAP25='+JSON.stringify(config.maps17['custom-editor25']?.map||null).replace(/</g,'\\u003c')+';window.ARK_EDITOR_MAPS157='+JSON.stringify(studioSaved157()).replace(/</g,'\\u003c')+';');return true;}
  if(url.pathname!=='/api/editor/map')return false;
  if(req.method==='GET'){const id=url.searchParams.get('base');json(res,200,{map:id?studioSaved157()[id]||null:config.maps17['custom-editor25']?.map||null,maps:studioSaved157()});return true;}
@@ -538,7 +539,7 @@ const server=http.createServer(async(req,res)=>{
    const a=credential(req);if(!a){json(res,401,{error:'请重新加入房间'});return;}const {r,p}=a;p.seen=Date.now();
    if(Date.now()-p.limitAt>1000){p.commands=0;p.limitAt=Date.now();}if(++p.commands>80){json(res,429,{error:'指令过于频繁'});return;}
    if(action==='heartbeat'){json(res,200,{room:publicRoom(r),id:p.id,protocol:PROTOCOL});return;}
-   if(action==='ready'){if(r.match||r.phase==='draft')throw Error('对局或 BP 中不能更换配置');if(b.summons!==undefined&&(!Array.isArray(b.summons)||b.summons.length!==2||new Set(b.summons).size!==2||!b.summons.every(s=>['flash','heal','ghost','barrier','ignite','exhaust','smite'].includes(s))))throw Error('请选择两个不同的有效携带技能');const nextTeam=b.team===undefined?p.team:b.team,nextHero=b.hero===undefined?p.hero:b.hero;validateLobby149s(r,r.players.map(q=>q===p?{...q,team:nextTeam,hero:nextHero}:q));const changed=nextTeam!==p.team||nextHero!==p.hero;p.team=nextTeam;p.hero=nextHero;p.ready=changed?false:!!b.ready;if(b.summons!==undefined)p.summons=b.summons.slice();}
+   if(action==='ready'){/* THERESIS_TRIAL_READY_ACCESS */if(typeof b.theresisTrialUnlocked==='boolean')p.theresisTrialUnlocked=b.theresisTrialUnlocked;if(r.match||r.phase==='draft')throw Error('对局或 BP 中不能更换配置');if(b.summons!==undefined&&(!Array.isArray(b.summons)||b.summons.length!==2||new Set(b.summons).size!==2||!b.summons.every(s=>['flash','heal','ghost','barrier','ignite','exhaust','smite'].includes(s))))throw Error('请选择两个不同的有效携带技能');const nextTeam=b.team===undefined?p.team:b.team,nextHero=b.hero===undefined?p.hero:b.hero;validateLobby149s(r,r.players.map(q=>q===p?{...q,team:nextTeam,hero:nextHero}:q));const changed=nextTeam!==p.team||nextHero!==p.hero;p.team=nextTeam;p.hero=nextHero;p.ready=changed?false:!!b.ready;if(b.summons!==undefined)p.summons=b.summons.slice();}
    else if(action==='balance149k'){
     if(r.host!==p.id)throw Error('只有房主可以修改干员数值');if(r.dev!==true)throw Error('请先开启沙盒房间');
     const next=Balance149k.normalize(b.balance149k,config.heroes);if(!Object.hasOwn(b,'balance149k'))throw Error('未提供数值配置');
