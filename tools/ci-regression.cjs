@@ -16,7 +16,10 @@ for(const name of tests){
  const file=path.join(__dirname,name);
  if(!fs.existsSync(file))throw Error('Missing regression check: '+name);
  const args=[file,...(['test-theresis-q193.cjs','test-theresis-e193.cjs','test-theresis-attack-audio193.cjs','test-jian193.cjs','test-jian193-availability.cjs','test-lane-navigation193.cjs','test-texas193.cjs','test-texas193-availability.cjs','test-texas193-visuals.cjs','test-mobile-status193.cjs','test-theresis-trial-navigation193.cjs'].includes(name)?['--installed']:[])];
- const r=spawnSync(process.execPath,args,{cwd:root,encoding:'utf8',windowsHide:true,timeout:120000,maxBuffer:8*1024*1024});
+ // This suite completes 43k+ real collision/movement ticks in both engines.
+ // Keep the complete scenarios on busy CI runners with a bounded 5-minute cap.
+ const timeout=name==='test-theresis-trial-navigation193.cjs'?300000:120000;
+ const r=spawnSync(process.execPath,args,{cwd:root,encoding:'utf8',windowsHide:true,timeout,maxBuffer:8*1024*1024});
  if(r.error||r.status!==0){
   console.error('FAIL '+name+'\n'+String(r.error?.message||r.stderr||r.stdout||'Unknown failure').slice(-5000));
   process.exitCode=1;break;
