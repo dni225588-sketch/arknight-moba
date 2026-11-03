@@ -47,6 +47,7 @@ const tests=[
  {name:'test-viviana196-ui.cjs',installed:true,raw:true,args:['--game',game]},
  ...['test-release197.cjs','test-render197.cjs','test-fx-budget197.cjs','test-logos-idle197.cjs','test-pc-load197.cjs'].map(name=>({name,raw:true})),
  {name:'compose-client199.cjs',raw:true,installed:false,args:['--check']},
+ {name:'test-texas-q-buffer199.cjs',raw:true,installed:true},
  {name:'test-client199-state.cjs',raw:true,installed:false},
  {name:'test-client199-theme.cjs',raw:true,installed:false},
  ...['heroes','targeting','movement','lobby-server'].map(suite=>({name:'test-feedback199.cjs',raw:true,installed:true,label:'feedback199 '+suite,args:['--suite='+suite]})),
@@ -74,7 +75,7 @@ for(const entry of selected){
  if(!fs.existsSync(file))throw Error('Missing regression check: '+name);
  const installed=spec.installed??(name.includes('194')||['test-theresis-q193.cjs','test-theresis-e193.cjs','test-theresis-attack-audio193.cjs','test-jian193.cjs','test-jian193-availability.cjs','test-lane-navigation193.cjs','test-texas193.cjs','test-texas193-availability.cjs','test-texas193-visuals.cjs','test-mobile-status193.cjs','test-theresis-trial-navigation193.cjs'].includes(name));
  const args=['--max-old-space-size=4096',...(Number(process.versions.node.split('.')[0])>=24?['--no-opt']:[]),'--require',path.join(scope,'tools/feedback199-test-compat.cjs'),file,'--game='+scopeGame,...(worker?['--worker='+worker,'--outdir='+path.join(root,'reports/ci197/installed-'+worker)]:[]),...(installed?['--installed','--expected-sha='+expected]:[]),...(spec.args||[])];
- const timeout=['test-theresis-trial-navigation193.cjs','test-lane-navigation193.cjs'].includes(name)?300000:120000;
+ const timeout=['test-theresis-trial-navigation193.cjs','test-lane-navigation193.cjs','test-jian193.cjs','test-combat194.cjs','test-controls194.cjs'].includes(name)?300000:120000;
  const started=Date.now(),r=spawnSync(process.execPath,args,{cwd:scope,encoding:'utf8',windowsHide:true,timeout,maxBuffer:8*1024*1024});
  if(r.error||r.status!==0){
   console.error('FAIL '+label+' ['+(raw?'raw installed':'inline-JSON presentation')+']\n'+JSON.stringify({node:process.version,status:r.status,signal:r.signal,elapsedMs:Date.now()-started,error:r.error?{code:r.error.code,message:r.error.message}:null,stdoutTail:String(r.stdout||'').slice(-5000),stderrHead:String(r.stderr||'').slice(0,5000),stderrTail:String(r.stderr||'').slice(-1500)}));

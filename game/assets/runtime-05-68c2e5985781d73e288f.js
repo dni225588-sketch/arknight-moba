@@ -8379,6 +8379,8 @@ const TARGETING_PROFILES199={"texas2":{"name":"缄默德克萨斯","ratio":0.177
    // Silence healing remains a friendly-target command owned by its native kit.
    if(!(p.hero==='silence2'&&p.silence1512?.qEnd>this.t)){
     const id=c.target199??c.target,u=this.units.find(u=>u.id===id);if(typeof id!=='string'||blocked(this,p)||!valid(this,p,u))return false;
+    // TEXAS_Q_BUFFER199_NATIVE: a validated attack aims the original Q follow-up dash.
+    if(p.hero==='texas2'&&p.texas193?.qWindupUntil>this.t+1e-7)return O.intent.call(this,p.id,{...c,autoAttack199:false,hardLock200:false,target:id,p:{x:u.x,z:u.z}},...a);
     const order={...c,type:'attack',autoAttack199:true,hardLock200:true,target199:id,p:{x:u.x,z:u.z}};delete order.target;
     if(p.attack188?.phase==='windup'){
      p.nextTarget199={order,attackId:p.attack188.id};p.nextMove199=null;return true;

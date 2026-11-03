@@ -5,6 +5,26 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
 const root=path.resolve(__dirname,'..');
 const ACCEPTED197='2dc0b14a984ad976e085164f1425aca0fb01e3c9069b7adfbb52fa95fb4d2182';
 const ACCEPTED196='398145e5030a44b3ab47982c3b08a9f2beddc8a5b8020fae5713741fb39a0eb0';
+const ACCEPTED199='e4c98712115e1fa3a0cc40a39aa4cfb73e9d167d0110f71bff5af37501d74481';
+const ACCEPTED199_CORE='01840dd4b92431c3034a27ee05ff4287d29ce80264cc6e277fad4b29de2b8bd8';
+const ACCEPTED199_RECEIPT='b7848780cb4a792a4790e1278c2ec8721e2cccee1524b8e8a03719ff0bb8e078';
+function delivered199Receipt(receipt){
+ assert.equal(receipt.version,'1.9.9');assert.equal(receipt.build,'ark-moba-release-199');
+ const{postReleaseSource,...delivered}=receipt;
+ assert.equal(U.sha256(JSON.stringify(delivered,null,2)+'\n'),ACCEPTED199_RECEIPT,'The entire original delivered 1.9.9 receipt must remain unchanged');
+ assert.equal(delivered.runtimeSHA256,ACCEPTED199);assert.equal(delivered.files.find(row=>row.path==='game/lan-core.cjs')?.sha256,ACCEPTED199_CORE);return delivered;
+}
+function currentSourceReceipt(receipt){
+ if(receipt.version!=='1.9.9'){assert(!receipt.postReleaseSource,'No post-release source schema is declared for this historical release');return receipt;}
+ const delivered=delivered199Receipt(receipt),post=receipt.postReleaseSource;if(!post)return delivered;
+ assert.equal(post.id,'texas-q-buffer199','Only the declared source hotfix is supported');assert.equal(post.version,delivered.version);assert.equal(post.build,delivered.build);
+ assert(/^[a-f0-9]{64}$/.test(post.runtimeSHA256)&&post.runtimeSHA256!==delivered.runtimeSHA256,'A changed source runtime needs its own full hash');
+ assert(Array.isArray(post.files)&&post.files.length===delivered.files.length,'Post-release source must enumerate the complete game');
+ assert(!Object.hasOwn(post,'packages')&&!Object.hasOwn(post,'nativeSources'),'A source-only hotfix cannot attest replacement packages or native builds');
+ assert.equal(post.sourceOnly,true);assert.equal(post.packagesRebuilt,false);assert.equal(post.deployed,false);assert.equal(post.protocolChanged,false);assert.equal(post.originalReceiptSHA256,ACCEPTED199_RECEIPT);
+ assert.equal(post.runtime,'runtime-05-'+post.runtimeSHA256.slice(0,20)+'.js','Current source runtime needs its own content-addressed name');
+ return post;
+}
 function read(game=path.join(root,'game')){
  const html=fs.readFileSync(path.join(game,'moba_single.html'),'utf8'),runtime=U.linkedRuntime(html),source=fs.readFileSync(path.join(game,'assets',runtime),'utf8');
  return{game,html,runtime,source};
@@ -43,4 +63,4 @@ function baseline196(game){
  assert.equal(U.sha256(plain),ACCEPTED196,'Exact accepted 196 source must be recovered');
  let reapplied=plain;for(const module of modules)reapplied=module.patchRuntime(reapplied);assert.equal(reapplied,normalized,'All installed 197 transforms must restore every byte');return plain;
 }
-module.exports={read,serialLoader,peelTo197,accepted197,baseline196,ACCEPTED197,ACCEPTED196};
+module.exports={read,serialLoader,peelTo197,accepted197,baseline196,delivered199Receipt,currentSourceReceipt,ACCEPTED197,ACCEPTED196,ACCEPTED199,ACCEPTED199_CORE,ACCEPTED199_RECEIPT};
