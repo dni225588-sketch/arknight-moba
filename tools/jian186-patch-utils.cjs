@@ -17,7 +17,7 @@ function linkedRuntime(html) {
   // from a changelog, an arbitrary string, or the directory's newest file.
   if (!names.length) {
     const tags = [...html.matchAll(/<script\b[^>]*>/gi)].map(m => m[0]);
-    const serial = tags.filter(tag => /\bsrc\s*=\s*["'](?:\.\/)?assets\/(?:android-bootstrap1954|pc-bootstrap1955|bootstrap196|bootstrap197)-[a-f\d]+\.js["']/i.test(tag));
+    const serial = tags.filter(tag => /\bsrc\s*=\s*["'](?:\.\/)?assets\/(?:android-bootstrap1954|pc-bootstrap1955|bootstrap196|bootstrap197|bootstrap198|bootstrap199)-[a-f\d]+\.js["']/i.test(tag));
     const linked = serial.flatMap(tag => [...tag.matchAll(/\bdata-runtime-05\s*=\s*["']assets\/(runtime-05-[a-f\d]+\.js)["']/gi)].map(m => m[1]));
     if (serial.length === 1 && linked.length === 1) names.push(linked[0]);
   }

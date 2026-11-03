@@ -151,8 +151,8 @@ class Match{
   if(u.kind==='hero'&&p.kind==='hero'&&u.items.includes('resilientscale')){u.scales=u.scales||SYSTEMS.scaleState();SYSTEMS.scaleHit(u.scales,this.t,slot===null&&this.baseRange149k(p)<=9&&dist(p,u)<=10);}
   if(!fixed)n*=1+SYSTEMS.scaleValues(p.scales).damage;if(!trueDmg&&p.kind==='hero'&&(u.kind==='camp'||u.kind==='crab'))n*=1+JUNGLE6.bonus(p.items);let dmg=n*(trueDmg?1:100/(100+Math.max(0,this.equipmentResist160(p,u,magic)*(magic?1:this.schwarzPenFactor149m(p))*(p.kind==='tower'&&!magic?.7:1)*(p.items?.includes(magic?'relic_emperor':'relic_photo')&&!['tower','base'].includes(u.kind)?.85:1))));
   if(!trueDmg)dmg*=1-Math.min(.65,SYSTEMS.reduction(u.buffs?.guard?.t>0?.30:0,u.scales)+(this.silenceAura1512?.(u).reduction||0)+(this.mudrockReduction1512?.(p,u)||0)+(this.amiyaReduction1512?.(u,magic)||0)+(this.nearlReduction167?.(u)||0));/* v169: building skill damage uses the single shared 0.55 modifier. */if(!fixed&&u.buffs?.calciumVuln)dmg*=1.25;if(!fixed&&u.buffs?.mark)dmg*=1.25;
-  dmg=this.itemIncoming160(p,u,dmg,trueDmg);dmg=Math.max(0,Math.round(dmg));if(dmg>0)this.applyShieldFang1511?.(p,u);/* HIT_ABSORBED171_VALUE */let absorbed171=0;/* THERESIS_SHIELD_ABSORB */const theresisAbsorbed=this.theresisAbsorb?.(p,u,dmg)||0;dmg-=theresisAbsorbed;absorbed171+=theresisAbsorbed;const vivianaAbsorbed196=this.vivianaAbsorb196?.(p,u,dmg)||0;dmg-=vivianaAbsorbed196;absorbed171+=vivianaAbsorbed196;if(u.shield>0){const absorbed=Math.min(dmg,u.shield);absorbed171+=absorbed;u.shield-=absorbed;dmg-=absorbed;}dmg=Math.max(0,Math.round(dmg));const preHp11=u.hp;u.hp=Math.max(0,u.hp-dmg);this.trainingObserve176?.(p,u,Math.max(0,preHp11-u.hp),absorbed171,magic,trueDmg);u.lastHit=this.t;if(u.hp<=0&&!this.surtrForceDeath170)this.silenceLethal1512?.(u);if(u.hp<=0&&u.hero==='swire2')this.swireLethal158?.(u);/* SURTR170: one authoritative lethal interception before death settlement. */if(u.hp<=0)this.surtrLethal170(u,p);
-  if(u.hp<=0&&!this.surtrForceDeath170)this.tryTimeEnd159F?.(u);if(u.hp<=0&&!this.surtrForceDeath170)this.itemLethal160?.(u);
+  dmg=this.itemIncoming160(p,u,dmg,trueDmg);dmg=Math.max(0,Math.round(dmg));if(dmg>0)this.applyShieldFang1511?.(p,u);/* HIT_ABSORBED171_VALUE */let absorbed171=0;/* THERESIS_SHIELD_ABSORB */const theresisAbsorbed=this.fountainPulseTarget199===u.id?0:this.theresisAbsorb?.(p,u,dmg)||0;dmg-=theresisAbsorbed;absorbed171+=theresisAbsorbed;const vivianaAbsorbed196=this.fountainPulseTarget199===u.id?0:this.vivianaAbsorb196?.(p,u,dmg)||0;dmg-=vivianaAbsorbed196;absorbed171+=vivianaAbsorbed196;if(u.shield>0&&this.fountainPulseTarget199!==u.id){const absorbed=Math.min(dmg,u.shield);absorbed171+=absorbed;u.shield-=absorbed;dmg-=absorbed;}dmg=Math.max(0,Math.round(dmg));const preHp11=u.hp;u.hp=Math.max(0,u.hp-dmg);this.trainingObserve176?.(p,u,Math.max(0,preHp11-u.hp),absorbed171,magic,trueDmg);u.lastHit=this.t;if(u.hp<=0&&!this.surtrForceDeath170&&this.fountainPulseTarget199!==u.id)this.silenceLethal1512?.(u);if(u.hp<=0&&u.hero==='swire2'&&this.fountainPulseTarget199!==u.id)this.swireLethal158?.(u);/* SURTR170: one authoritative lethal interception before death settlement. */if(u.hp<=0&&this.fountainPulseTarget199!==u.id)this.surtrLethal170(u,p);
+  if(u.hp<=0&&!this.surtrForceDeath170&&this.fountainPulseTarget199!==u.id)this.tryTimeEnd159F?.(u);if(u.hp<=0&&!this.surtrForceDeath170&&this.fountainPulseTarget199!==u.id)this.itemLethal160?.(u);
   if(u.kind==='hero'&&u.hero==='ulpian'&&dmg>0&&u.hp>0&&this.t-(u.ulpianLastHeal11??-Infinity)>=ULPIAN_PASSIVE11.interval-1e-8){u.ulpianLastHeal11=this.t;const n=this.heal(u,ULPIAN_PASSIVE11.amount(u.maxHp,preHp11));if(n>0)this.emit({type:'passiveHeal',from:u.id,to:u.id,n:Math.round(n),x:u.x,z:u.z});}
   if(u.team==='N')u.target=p.id;
   
@@ -226,13 +226,13 @@ class Match{
   const len=dist(p,point)||1,r=sk.range||h.range,pt={x:p.x+(point.x-p.x)/len*Math.min(len,r),z:p.z+(point.z-p.z)/len*Math.min(len,r)};
   p.mp-=sk.mana;const recharge=sk.cd*(1-.05*(p.skillLv[i]-1))*100/(100+(p.haste||0));if(zq){p.zlQCharges--;if(p.skillCd[0]<=0)p.skillCd[0]=recharge;}else if(sq){this.sariaCharges1511(p).charges--;if(p.skillCd[0]<=0)p.skillCd[0]=recharge;}else p.skillCd[i]=recharge;p.anim='attack';p.animUntil=this.t+.45;const ad=this.artsPower160(p)*(1+(p.skillLv[i]-1)*(i===2?.22:.12)),heal=(range,n)=>this.friends(p,range).forEach(q=>this.heal(q,n,p));
   const buff=(t,extra={})=>p.buffs[key]={t,duration:t,slot:i,maxCharges:extra.charges,...extra};const area=(at,rad,n,magic)=>this.area(p,at,rad,n,magic,i);
-  const visual=p.hero==='ascln'&&i===1?(()=>{const q=JUNGLE6.dash(p,point,this.nav.s,this.map.halfX);return this.map.duel149h?this.nav.resolve(q.x,q.z):q;})():pt;this.emit({type:'skill',from:p.id,hero:p.hero,slot:i,x:visual.x,z:visual.z,ox:p.x,oz:p.z});
+  const visual=p.hero==='ascln'&&i===1?this.ascalonDash199(p,point,false):pt;this.emit({type:'skill',from:p.id,hero:p.hero,slot:i,x:visual.x,z:visual.z,ox:p.x,oz:p.z});
   switch(p.hero){
    case 'ulpian':if(i===0){this.line(p,pt,sk.width||reach(4),90+ad*1.3,false,i);for(const u of this.enemies(p,r))if(lineDistance(u,p,pt)<reach(3)){if(u.buffs)u.buffs.mark={t:5};p.skillCd[2]=Math.max(0,p.skillCd[2]-2);}}else if(i===1)buff(5,{charges:3});else{this.line(p,pt,reach(5),90+ad*1.2,false,i);p.anchor=this.nav.resolve(pt.x,pt.z);p.anchorT=3;p.skillCd[2]=0;}break;
    case 'wisdel':if(i===1)delete p.buffs.wisdel2;if(i===2)delete p.buffs.wisdel1;buff(i===0?8:i===1?10:22,{charges:i===0?1:i===2?6:99});break;
    case 'eyja':if(i===1)area(pt,reach(6),ad*2.5,true);else{if(i===2)delete p.buffs.eyja0;buff(i===0?7:10);}break;
    case 'saria':if(i===0){const q=this.friends(p,reach(10)).sort((a,b)=>a.hp/a.maxHp-b.hp/b.maxHp)[0];if(q)this.heal(q,ad*2.1,p);}else if(i===1){heal(reach(13),ad*1.4);area(p,reach(13),ad*3.3,true);for(const u of this.enemies(p,reach(13)))u.slow=3;}else buff(10);break;
-   case 'ascln':if(i===0){area(p,reach(8),ad*1.8,false);p.buffs.haste={t:2};}else if(i===1){let to=JUNGLE6.dash(p,point,this.nav.s,this.map.halfX);if(this.map.duel149h)to=this.nav.resolve(to.x,to.z);p.x=to.x;p.z=to.z;for(const u of this.enemies(p,reach(7),p,true)){if(u.kind==='tower'||u.kind==='base')continue;u.stun=Math.max(u.stun||0,JUNGLE6.stun);u.slow=Math.max(u.slow||0,2);this.cancelRecall(u,'眩晕中断');this.damage(p,u,ad*1.6,false,false,i);}buff(8);}else{buff(8);area(p,reach(10),ad*2.5,false);p.buffs.guard={t:8};}break;
+   case 'ascln':if(i===0){area(p,reach(8),ad*1.8,false);p.buffs.haste={t:2};}else if(i===1){const to=this.ascalonDash199(p,point,true);for(const u of this.enemies(p,reach(7),p,true)){if(u.kind==='tower'||u.kind==='base')continue;u.stun=Math.max(u.stun||0,JUNGLE6.stun);u.slow=Math.max(u.slow||0,2);this.cancelRecall(u,'眩晕中断');this.damage(p,u,ad*1.6,false,false,i);}buff(8);}else{buff(8);area(p,reach(10),ad*2.5,false);p.buffs.guard={t:8};}break;
    case 'hsguma':if(i===0){buff(6);p.shield=this.shieldAmountFang1511(p,this.amount149k(p,0,'shield',p.maxHp*.18));p.buffs.shield={t:6};}else if(i===1){buff(10);p.buffs.guard={t:10};}else{this.cone(p,point,reach(8),Math.PI/2,ad*1.95,false,i);buff(7);p.fieldTick=.5;}break;
    case 'typhon':if(i===0)buff(8);else if(i===1){this.cone(p,point,reach(21),Math.PI/3,ad*2.4,false,i);for(const u of this.enemies(p,reach(21)))if(lineDistance(u,p,pt)<reach(4))u.stun=Math.max(u.stun||0,.6);}else{const u=this.enemies(p,reach(30),pt).sort((a,b)=>dist(a,pt)-dist(b,pt))[0];buff(16,{charges:10,target:u?.id});p.target=u?.id;p.attackUntil=this.t+16;}break;
    case 'logos':if(i===0){area(pt,reach(6),ad*2.4,true);for(const u of this.enemies(p,reach(6),pt))if(u.kind!=='hero'&&u.hp<u.maxHp*.12)this.damage(p,u,ad*2,true,true,i);p.buffs.logos0={t:Infinity,duration:Infinity,slot:0,permanent:true,mpPerSec:(sk.mpPerSec||15)};}else if(i===1){const u=this.enemies(p,reach(24)).filter(u=>this.logosTarget169(p,u,reach(24))).sort((a,b)=>dist(a,pt)-dist(b,pt))[0];buff(6,{target:u?.id});}else{delete p.buffs.logos0;buff(8);}break;
@@ -263,7 +263,8 @@ class Match{
   this.emit({type:'attack',from:p.id,to:u.id,x:u.x,z:u.z,hero:p.hero,slot:zq?0:visualSlot13,hits:qHit?.hits,flight40,empowered:zq||visualSlot13!==null});
  }
  spawnWave(scheduled149p=false){/* v93: first wave of the match is flagged so its minions grant the boosted XP */const fwv93=(this.waveNo93=(this.waveNo93||0)+1)===1;const growth147=laneGrowth147(this.t),pending149p=scheduled149p?(this.costPending149p||{}):{};for(const lane of this.map.lanes)for(const team of ['A','E'])if(!pending149p[team])for(let j=0;j<4;j++){const route=clone(team==='A'?lane.points:lane.points.slice().reverse()),a=route[0],b=route[1],l=dist(a,b)||1,role=j<2?'melee':j===2?'ranged':'siege';this.add({id:'m'+ ++this.seq,kind:'minion',role,team,x:a.x+(b.x-a.x)/l*(9-j*2),z:a.z+(b.z-a.z)/l*(9-j*2),maxHp:growth147.hp*(role==='siege'?2.1:1),ad:growth147.ad*(role==='siege'?1.5:1),armor:growth147.armor+(role==='siege'?18:0),mr:growth147.mr,range:role==='ranged'?11:4,atkCd:1.15,cd:0,speed:JUNGLE6.minionSpeed,route,routeIndex:1,lane:lane.id,gold:role==='siege'?60:role==='ranged'?20:24,firstWave93:fwv93});}if(scheduled149p)this.flushCostPending149p(fwv93);}
- ai(p,dt){for(let tries=0;tries<18&&p.points>0;tries++){let used=false;for(const slot of [2,0,1,3])if(this.learn(p,slot)){used=true;break;}if(!used)break;}const f=SYSTEMS.fountain(this.map,p.team);if(FOUNTAIN18.contains(this.map,p.team,p)){/* v95 分定位 6 件出装：原先只有固定 3 件，买完就再也不买 */const _ab=(this.c.balance&&this.c.balance.aiBuilds)||null;const _role=['hsguma','saria','mudrock'].includes(p.hero)?'tank':['typhon','wisdel','exusiai'].includes(p.hero)?'marksman':['logos','eyja','dionysus','wang'].includes(p.hero)?'mage':'fighter';const _DEF={tank:['boots','ruby','cloth','fieldheart','wardcloak','resilientscale'],fighter:['boots','sword','duelist','longblade','relic_iron','relic_blood'],marksman:['boots','sword','longblade','rapidcoil','relic_rapier','phoenixeye'],mage:['boots','sapph','null','casterlens','resonance','chronocircuit']};const build=this.c.heroes[p.hero].recommendedBuild149m||(_ab&&_ab[_role])||_DEF[_role]||_DEF.fighter;for(const id of build)if(!p.items.includes(id)&&(!['schwarz','ceobe','bagpipe','haruka','silence2'].includes(p.hero)||this.schwarzNeedsItem149m(p,id))&&this.purchase(p,id))break;}const base=SYSTEMS.fountain(this.map,p.team);if(p.hp<p.maxHp*.3)p.retreat=true;if(p.hp>p.maxHp*.88)p.retreat=false;
+ aiMaintenance198(p){for(let tries=0;tries<18&&p.points>0;tries++){let used=false;for(const slot of [2,0,1,3])if(this.learn(p,slot)){used=true;break;}if(!used)break;}const f=SYSTEMS.fountain(this.map,p.team);if(FOUNTAIN18.contains(this.map,p.team,p)){/* v95 分定位 6 件出装：原先只有固定 3 件，买完就再也不买 */const _ab=(this.c.balance&&this.c.balance.aiBuilds)||null;const _role=['hsguma','saria','mudrock'].includes(p.hero)?'tank':['typhon','wisdel','exusiai'].includes(p.hero)?'marksman':['logos','eyja','dionysus','wang'].includes(p.hero)?'mage':'fighter';const _DEF={tank:['boots','ruby','cloth','fieldheart','wardcloak','resilientscale'],fighter:['boots','sword','duelist','longblade','relic_iron','relic_blood'],marksman:['boots','sword','longblade','rapidcoil','relic_rapier','phoenixeye'],mage:['boots','sapph','null','casterlens','resonance','chronocircuit']};const build=this.c.heroes[p.hero].recommendedBuild149m||(_ab&&_ab[_role])||_DEF[_role]||_DEF.fighter;for(const id of build)if(!p.items.includes(id)&&(!['schwarz','ceobe','bagpipe','haruka','silence2'].includes(p.hero)||this.schwarzNeedsItem149m(p,id))&&this.purchase(p,id))break;}}
+ ai(p,dt){this.aiMaintenance198(p);const base=SYSTEMS.fountain(this.map,p.team);
   p.aiThink-=dt;if(p.aiThink>0){if(p.goal)this.navigate(p,p.goal,dt);return;}p.aiThink=.3;
   if(p.retreat){p.aiState='撤回补给';p.goal=base;p.target=null;this.navigate(p,base,dt);return;}
   const enemyTower=this.units.find(t=>t.alive&&t.kind==='tower'&&t.team!==p.team&&dist(t,p)<t.range+2&&!this.units.some(m=>m.kind==='minion'&&m.team===p.team&&m.alive&&dist(m,t)<t.range-3));
@@ -1997,11 +1998,11 @@ function installStructures170(Match){/* COMBAT194_STRUCTURE_ABSORPTION */
   if(this.result||!p.alive||p.cd>1e-8||p.stun>0||!this.structureTargetValid154(p,u))return false;
   // Retargeting still invalidates the previous projectile; tower heat belongs to the tower.
   if(p.structureTarget154!==u.id){p.structureTarget154=u.id;p.structureGeneration154=(p.structureGeneration154||0)+1;}
-  const r=rules(this),life=p.structureLife154||0,generation=p.structureGeneration154,flight=Math.max(r.minimumFlight,D(p,u)/r.projectileSpeed),base=p.ad;
+  const r=rules(this),life=p.structureLife154||0,targetLife199=u.deaths||0,flight=Math.max(r.minimumFlight,D(p,u)/r.projectileSpeed),base=p.ad;
   p.cd=p.atkCd;p.anim='attack';p.animUntil=this.t+.45;if(Math.abs(u.z-p.z)>.03)p.face=u.z>=p.z?1:-1;
   this.emit({type:'attack',from:p.id,to:u.id,kind:p.kind,structureKind154:p.kind,structure154:true,ox:p.x,oz:p.z,x:u.x,z:u.z,slot:null,hits:1,flight40:flight,empowered:false,baseDamage154:base,projectileSpeed154:r.projectileSpeed});
   this.pending13.push({at:this.t+flight,flying195:this.projectileMeta195(p,u,flight),run:()=>{
-   if(generation!==p.structureGeneration154||life!==(p.structureLife154||0)||!this.structureTargetValid154(p,u))return;
+   if(life!==(p.structureLife154||0)||!this.structureImpactValid199(p,u,targetLife199))return;
    this.expireStructureCombo170(p);
    const cont=!!p.focusTarget,stack=p.kind==='tower'&&u.kind==='hero'&&cont?Math.min(r.tower.maxStacks,(p.focusHits||0)+1):0,n=base*(1+r.tower.heroStep*stack),hp=u.hp,shield=(u.shield||0)+(u.theresis?.shield?.value||0),seq=this.eventSeq||0;
    this.damage(p,u,n,false,false,null);
@@ -4919,7 +4920,7 @@ const ReplayStatic173=(()=>{
     return xp;
   }
   function ranks(p, restore) {
-    const cap = Math.min(5, Math.floor((p.level + 1) / 2)), skillCap193 = Math.min(p.hero==='jian'?6:5, Math.floor((p.level+1)/2));
+    const cap = Math.min(5, Math.floor((p.level + 1) / 2)), skillCap193 = Math.min(5, Math.floor((p.level+1)/2));
     const ult = p.level >= 16 ? 3 : p.level >= 11 ? 2 : p.level >= 6 ? 1 : 0;
     p.skillLv = [0, 1, 2].map(i => clamp(Math.trunc(Math.max(p.skillLv?.[i] || 0, restore?.skills?.[i] || 0)), 0, i === 2 ? ult : skillCap193));
     p.passiveLv = clamp(Math.trunc(Math.max(p.passiveLv || 0, restore?.passive || 0)), 0, cap);
@@ -5698,7 +5699,7 @@ const ReplayStatic173=(()=>{
     if(!g)g=group(this,slot===null?'basic':'skill',p);
     // The real source owns offense/healing. A clone never borrows its owner's
     // talents, while a Theresis victim still defends against that clone source.
-    const qualifies=!p.legacyExtra154&&!this.itemProcDepth160&&(slot===null||slot<3)&&!building(u);
+    const qualifies=!building(p)&&!p.legacyExtra154&&!this.itemProcDepth160&&(slot===null||slot<3)&&!building(u);
     const a=qualifies?fresh(this,p,u,g):null,hp=u.hp,sh=u.shield||0,seq=this.eventSeq;
     this.theresisDamageDepth=(this.theresisDamageDepth||0)+1;let out;
     try{out=O.damage.call(this,p,u,a?n*a.factor:n,magic,trueDmg,slot,fixed,...rest);}finally{this.theresisDamageDepth--;}
@@ -5930,8 +5931,8 @@ module.exports={installTheresisTrial,createTheresisTrialConfig,validateTheresisT
 (function installJian193(Match,SYSTEMS,FOUNTAIN18){
  const P=Match.prototype;if(P.jianInstalled193)return;Object.defineProperty(P,'jianInstalled193',{value:true});
  const O={};for(const k of ['stats','skill','learn','tick','damage','attack','move','ai','snapshot','equipmentResist160','schwarzUntargetable149m','control23'])O[k]=P[k];
- const EPS=1e-7,HERO='jian',CODE=18.75,V={q:{flat:[20,30,40,50,60,70],ad:1,cd:[8,7.5,7,6.5,6,5.5],duration:5,rangeBonus:100/CODE,angle:120,slow:.25,critSlow:.25,slowDuration:1},e:{flat:[30,45,60,75,90,115],ad:.4,shiver:[.35,.4,.45,.5,.55,.6],lock:275/CODE,dash:8,behind:1.5,width:2.2,endRadius:8,gap:2.5,charges:2},r:{flat:[60,90,120],ad:.25,range:400/CODE,width:2.2,untargetable:.3,lock:.5,shiver:.5,window:6,recasts:3,cd:[140,133,126]},passive:{critMin:.10,critMax:.25,ignoreMin:.10,ignoreMax:.20,shiver:.6}};
- const is=p=>p?.kind==='hero'&&p.hero===HERO,D=(a,b)=>Math.hypot(a.x-b.x,a.z-b.z),pos=p=>({x:p.x,z:p.z}),building=u=>['tower','base','building'].includes(u?.kind),level=p=>Math.max(0,Math.min(1,((p.level||1)-1)/17)),rank=(p,i)=>Math.max(0,Math.min(i===2?3:6,Math.trunc(p.skillLv?.[i]||0))),cool=(p,n)=>n*100/(100+Math.max(-90,Number(p.haste)||0));
+ const EPS=1e-7,HERO='jian',CODE=18.75,V={q:{flat:[20,30,40,50,60],ad:1,cd:[8,7.5,7,6.5,6],duration:5,rangeBonus:100/CODE,angle:120,slow:.25,critSlow:.25,slowDuration:1},e:{flat:[30,45,60,75,90],ad:.4,shiver:[.35,.4,.45,.5,.55],lock:275/CODE,dash:275/CODE,behind:1.5,width:2.2,endRadius:8,gap:2.5,charges:2},r:{flat:[60,90,120],ad:.25,range:400/CODE,width:2.2,untargetable:.3,lock:.5,shiver:.5,window:6,recasts:3,cd:[140,133,126]},passive:{critMin:.10,critMax:.25,ignoreMin:.10,ignoreMax:.20,shiver:.6}};
+ const is=p=>p?.kind==='hero'&&p.hero===HERO,D=(a,b)=>Math.hypot(a.x-b.x,a.z-b.z),pos=p=>({x:p.x,z:p.z}),building=u=>['tower','base','building'].includes(u?.kind),level=p=>Math.max(0,Math.min(1,((p.level||1)-1)/17)),rank=(p,i)=>Math.max(0,Math.min(i===2?3:5,Math.trunc(p.skillLv?.[i]||0))),cool=(p,n)=>n*100/(100+Math.max(-90,Number(p.haste)||0));
  function state(p){const s=p.jian186||(p.jian186={charges:1,gap:0,casts:0,lastHit:null});if(!s.j193)s.j193={qUntil:0,qRank:0,rUntil:0,rRemaining:0,rInvulnerableUntil:0,rLockUntil:0,sequence:0};return s.j193;}
  function blocked(m,p,moving=false){return !p?.alive||p.stun>0||p.silence23>0||p.suppress23>0||p.air149y?.until>m.t||p.timeEnd159F?.until>m.t||p.shop160?.stasis>m.t||is(p)&&state(p).rLockUntil>m.t+EPS||moving&&p.root23>0;}
  function invulnerable(m,u){return is(u)&&state(u).rInvulnerableUntil>m.t+EPS;}
@@ -5969,20 +5970,20 @@ module.exports={installTheresisTrial,createTheresisTrialConfig,validateTheresisT
   const candidates=m.units.filter(u=>legal(m,p,u)&&D(p,u)<=V.e.lock&&m.visible(p.team,u));candidates.sort((a,b)=>(b.kind==='hero')-(a.kind==='hero')||D(p,a)-D(p,b)||String(a.id).localeCompare(String(b.id)));const target=candidates[0];if(!target)return false;
   const from=pos(p),d=D(from,target),dir=d>EPS?{x:(target.x-from.x)/d,z:(target.z-from.z)/d}:{x:p.face||1,z:0},travel=Math.min(d+V.e.behind,V.e.dash),raw={x:from.x+dir.x*travel,z:from.z+dir.z*travel},to=dashLanding(m,from,raw),reached=d<=V.e.dash+EPS&&D(to,target)<=V.e.behind+EPS&&(!m.nav?.walkLine24||m.nav.walkLine24(from,pos(target)));
   if(D(from,to)<.05)return false;p.mp-=sk.mana;animate(m,p,1,.55);p.x=to.x;p.z=to.z;p.path=p.dest=p.pathGoal=p.goal=null;p.input={x:0,z:0};p.inputTime=0;p.face=dir.z>=0?1:-1;
-  const castId=sequence(p),hits=new Set();announce(m,p,1,'eDash',castId,from,to,{target:target.id,reached,width:V.e.width,endRadius:V.e.endRadius,animationUntil:p.animUntil});
+  const castId=sequence(p),hits=new Set(),hitCounts=new Map();let hitHero=false;announce(m,p,1,'eDash',castId,from,to,{target:target.id,reached,width:V.e.width,endRadius:V.e.endRadius,animationUntil:p.animUntil});
   const path=pathTargets(m,p,from,to,V.e.width),base=V.e.flat[lv-1]+V.e.ad*p.ad;
-  for(let index=0;index<3;index++){if(index===2&&!reached)break;const list=index<2?path:m.units.filter(u=>legal(m,p,u)&&D(u,to)<=V.e.endRadius);for(const u of list)if(packet(m,p,u,base,1,true)){hits.add(u.id);applyShiver(m,p,u,V.e.shiver[lv-1],true);}announce(m,p,1,'eSlash',castId,from,to,{index,reached,width:V.e.width,endRadius:V.e.endRadius,targets:[...hits]});}
-  legacy.casts++;legacy.charges--;if([...hits].some(id=>m.units.find(u=>u.id===id)?.kind==='hero')&&legacy.charges<V.e.charges)legacy.charges++;if(legacy.charges<=0)p.skillCd[1]=cool(p,(sk.cd||20)*(1-.05*(lv-1)));legacy.gap=m.t+V.e.gap;legacy.lastHit=hits.size;return true;
+  for(let index=0;index<3;index++){if(index===2&&!reached)break;const list=index<2?path:m.units.filter(u=>legal(m,p,u)&&D(u,to)<=V.e.endRadius);for(const u of list){const repeats=hitCounts.get(u.id)||0;if(packet(m,p,u,base*(repeats? .2:1),1,true)){hitCounts.set(u.id,repeats+1);hits.add(u.id);if(u.kind==='hero')hitHero=true;applyShiver(m,p,u,V.e.shiver[lv-1],true);}}announce(m,p,1,'eSlash',castId,from,to,{index,reached,width:V.e.width,endRadius:V.e.endRadius,targets:[...hits]});}
+  legacy.casts++;legacy.charges--;if(hitHero&&legacy.charges<V.e.charges)legacy.charges++;if(legacy.charges<=0)p.skillCd[1]=cool(p,(sk.cd||20)*(1-.05*(lv-1)));legacy.gap=m.t+V.e.gap;legacy.lastHit=hits.size;return true;
  }
  function r(m,p,point){
   const s=state(p),lv=rank(p,2),sk=m.c.heroes[HERO].skills[2],recast=s.rUntil>m.t+EPS&&s.rRemaining>0;if(!lv||p.root23>0||!Number.isFinite(point?.x)||!Number.isFinite(point?.z)||D(p,point)<.001||!recast&&(p.skillCd[2]>EPS||p.mp<sk.mana))return false;
   const from=pos(p),to=blinkLanding(m,from,point);if(D(from,to)<.05)return false;const castId=sequence(p);if(recast)s.rRemaining--;else{p.mp-=sk.mana;p.skillCd[2]=cool(p,V.r.cd[lv-1]);s.rUntil=m.t+V.r.window;s.rRemaining=V.r.recasts;}
   animate(m,p,2,V.r.lock);p.x=to.x;p.z=to.z;p.path=p.dest=p.pathGoal=p.goal=null;p.input={x:0,z:0};p.inputTime=0;p.face=to.z>=from.z?1:-1;s.rInvulnerableUntil=m.t+V.r.untargetable;s.rLockUntil=m.t+V.r.lock;const detonateAt=s.rLockUntil,damage=V.r.flat[lv-1]+V.r.ad*p.ad,life=s.life||0;
   announce(m,p,2,'rBlink',castId,from,to,{rank:lv,recast,remaining:s.rRemaining,until:s.rUntil,invulnerableUntil:s.rInvulnerableUntil,detonateAt,width:V.r.width});
-  m.pending13.push({at:detonateAt,run:()=>{if(!p.alive||(s.life||0)!==life)return;const hits=new Set();for(let index=0;index<3;index++){for(const u of pathTargets(m,p,from,to,V.r.width))if(packet(m,p,u,damage,2)){hits.add(u.id);applyShiver(m,p,u,V.r.shiver,true);}announce(m,p,2,'rDetonate',castId,from,to,{index,width:V.r.width,targets:[...hits]});}}});return true;
+  m.pending13.push({at:detonateAt,run:()=>{if(!p.alive||(s.life||0)!==life)return;const hits=new Set(),hitCounts=new Map();for(let index=0;index<3;index++){for(const u of pathTargets(m,p,from,to,V.r.width)){const repeats=hitCounts.get(u.id)||0;if(packet(m,p,u,damage*(repeats? .2:1),2)){hitCounts.set(u.id,repeats+1);hits.add(u.id);applyShiver(m,p,u,V.r.shiver,true);}}announce(m,p,2,'rDetonate',castId,from,to,{index,width:V.r.width,targets:[...hits]});}}});return true;
  }
  P.stats=function(p,...a){const out=O.stats.call(this,p,...a);if(is(p)){const s=state(p),t=level(p);p.critChance=Math.max(0,Math.min(1,(p.critChance||0)+V.passive.critMin+(V.passive.critMax-V.passive.critMin)*t));if(s.qUntil>this.t+EPS)p.range+=V.q.rangeBonus;}return out;};
- P.learn=function(p,i,...a){if(!is(p)||i!==0&&i!==1)return O.learn.call(this,p,i,...a);const n=rank(p,i);if(!(p.points>0)||n>=6||p.level<1+n*2)return false;p.points--;p.skillLv[i]=n+1;return true;};
+ P.learn=function(p,i,...a){if(!is(p)||i!==0&&i!==1)return O.learn.call(this,p,i,...a);const n=rank(p,i);if(!(p.points>0)||n>=5||p.level<1+n*2)return false;p.points--;p.skillLv[i]=n+1;return true;};
  P.equipmentResist160=function(p,u,magic,...a){const n=O.equipmentResist160.call(this,p,u,magic,...a);return is(p)&&!magic&&activeShiver(this,u,p.id)?n*(1-(V.passive.ignoreMin+(V.passive.ignoreMax-V.passive.ignoreMin)*level(p))):n;};
  P.schwarzUntargetable149m=function(u,...a){return invulnerable(this,u)||O.schwarzUntargetable149m.call(this,u,...a);};
  P.control23=function(u,...a){if(invulnerable(this,u))return;return O.control23.call(this,u,...a);};
@@ -5998,10 +5999,10 @@ module.exports={installTheresisTrial,createTheresisTrialConfig,validateTheresisT
   if(invulnerable(this,u))return 0;
   if(!is(p)||this.jianDepth193>0||this.itemProcDepth160||p.legacyExtra154)return O.damage.call(this,p,u,n,magic,trueDmg,slot,...a);
   const s=state(p),basic=slot===null&&!magic&&!trueDmg&&n>0&&legal(this,p,u),empowered=basic&&s.qUntil>this.t+EPS,seq=this.eventSeq||0,hp=u?.hp,shield=u?.shield||0;
-  let targets=[],direction,rankQ=0,sweepRange=0,sweepCritChance=0,qUntilBefore=0;if(empowered){rankQ=s.qRank;qUntilBefore=s.qUntil;sweepRange=Math.max(0,p.range||0);sweepCritChance=Math.max(0,Math.min(1,p.critChance||0));s.qUntil=0;s.qRank=0;const from=pos(p),d=D(p,u)||1;direction={x:(u.x-p.x)/d,z:(u.z-p.z)/d};targets=this.units.filter(v=>legal(this,p,v)&&D(p,v)<=sweepRange+(v.bodySize||v.r172||.75)&&((v.x-p.x)*direction.x+(v.z-p.z)*direction.z)/Math.max(EPS,D(p,v))>=.5-EPS);n+=V.q.flat[rankQ-1]+V.q.ad*p.ad;this.stats(p);}
+  let targets=[],direction,rankQ=0,sweepRange=0,sweepCritChance=0,qUntilBefore=0;if(empowered){rankQ=s.qRank;qUntilBefore=s.qUntil;sweepRange=Math.max(0,p.range||0);sweepCritChance=Math.max(0,Math.min(1,p.critChance||0));s.qUntil=0;s.qRank=0;const from=pos(p),d=D(p,u)||1;direction={x:(u.x-p.x)/d,z:(u.z-p.z)/d};targets=this.units.filter(v=>legal(this,p,v)&&D(p,v)<=sweepRange+(v.bodySize||v.r172||.75)&&((v.x-p.x)*direction.x+(v.z-p.z)*direction.z)/Math.max(EPS,D(p,v))>=.5-EPS);n=(n+V.q.flat[rankQ-1]+V.q.ad*p.ad)*.5;this.stats(p);}
   let out;this.jianDepth193=(this.jianDepth193||0)+1;try{out=O.damage.call(this,p,u,n,magic,trueDmg,slot,...a);}finally{this.jianDepth193--;}
   const hit=basic&&landed(this,p,u,hp,shield,seq),critical=this.events.some(e=>e.id>seq&&e.type==='hit'&&e.from===p.id&&e.to===u.id&&e.critical1517&&((e.n||0)>0||(e.absorbed171||0)>0));if(empowered&&!hit&&p.alive&&s.qUntil===0&&qUntilBefore>this.t+EPS){s.qUntil=qUntilBefore;s.qRank=rankQ;this.stats(p);}if(hit&&critical)applyShiver(this,p,u,V.passive.shiver,false);
-  if(empowered&&hit){const castId=sequence(p),all=[u];for(const v of targets)if(v!==u){if(packet(this,p,v,p.ad+V.q.flat[rankQ-1]+V.q.ad*p.ad,0,critical)){all.push(v);if(critical)applyShiver(this,p,v,V.passive.shiver,false);}}
+  if(empowered&&hit){const castId=sequence(p),all=[u];for(const v of targets)if(v!==u){if(packet(this,p,v,(p.ad+V.q.flat[rankQ-1]+V.q.ad*p.ad)*.5,0,critical)){all.push(v);if(critical)applyShiver(this,p,v,V.passive.shiver,false);}}
    for(const v of all){v.slow=Math.max(v.slow||0,V.q.slowDuration);v.slowPct23=Math.max(v.slowPct23||0,V.q.slow+V.q.critSlow*sweepCritChance);}announce(this,p,0,'qSweep',castId,pos(p),pos(u),{rank:rankQ,angle:V.q.angle,range:sweepRange,critical,critChance:sweepCritChance,targets:all.map(v=>v.id)});
   }return out;
  };
@@ -6136,7 +6137,7 @@ module.exports={installTheresisTrial,createTheresisTrialConfig,validateTheresisT
    p.dest={x:u.x,z:u.z};p.destAt=this.t;p.destStall=0;return true;
   }
   const moving=actor(p)&&c&&((c.type==='move'&&Math.hypot(c.x||0,c.z||0)>.05)||c.type==='moveTo');
-  if(moving&&p.attack188?.phase==='windup'&&c.retarget194!==true)return true;
+  if(moving&&p.attack188?.phase==='windup'&&c.retarget194!==true&&!this.trainingTimingOverride199?.(p))return true;
   if(actor(p)&&c&&(moving||['skill','summon','recall','heal'].includes(c.type)))cancel(p);
   return O.intent.call(this,id,c,...args);
  };
@@ -6186,7 +6187,7 @@ module.exports={installTheresisTrial,createTheresisTrialConfig,validateTheresisT
    p.revealed||(p.revealed={});p.revealed[team]=Math.max(p.revealed[team]||0,this.t+1);
    if(this.t+EPS<s.nextAt)continue;s.nextAt=this.t+r.interval;
    const ratio=Math.min(r.maxRatio,r.initialRatio+s.stack*r.ratioStep),n=r.flat+p.maxHp*ratio,f=FOUNTAIN18.center(this.map,team),hp=p.hp,shield=totalShield(p);
-   this.damage(base,p,n,false,true,null,true);
+   this.fountainPulse199(base,p,n);
    this.emit({type:'fountainGuard194',from:base.id,to:p.id,team,ox:f.x,oz:f.z,x:p.x,z:p.z,stack:s.stack,ratio,rawDamage:n,actualDamage:Math.max(0,hp-p.hp),absorbed:Math.max(0,shield-totalShield(p))});
    s.stack=Math.min(s.stack+1,Math.ceil((r.maxRatio-r.initialRatio)/r.ratioStep));
   }return result;
@@ -6204,7 +6205,7 @@ module.exports={installTheresisTrial,createTheresisTrialConfig,validateTheresisT
  const selectable=(m,key)=>typeof key==='string'&&has(m.c.heroes||{},key)&&m.c.heroes[key].disabled!==true&&m.c.heroes[key].previewOnly!==true&&m.c.heroes[key].implemented!==false;
  const settings=m=>m.attackTimingSettings194||(m.attackTimingSettings194=Object.create(null));
  function blocked(m,p){return !p?.alive||p.stun>0||p.disarm23>0||p.suppress23>0||p.air149y?.until>m.t||p.timeEnd159F?.until>m.t||p.shop160?.stasis>m.t;}
- function timing(m,p){if(!allowed(m)||!p||!has(settings(m),p.hero))return null;const v=settings(m)[p.hero],interval=Math.max(.08,Number(p.atkCd)||1),base=Math.min(.30,Math.max(.06,interval*.24)),windup=v.windupMs>0?Math.min(interval*.85,Math.max(.025,v.windupMs/1000)):base;return{windupSeconds:windup,protectSeconds:Math.min(v.protectMs/1000,windup*.8)};}
+ function timing(m,p){if(!allowed(m)||!p||!has(settings(m),p.hero))return null;const v=settings(m)[p.hero],interval=Math.max(.08,Number(p.atkCd)||1),base=m.attackDefault199?.(p)??Math.min(.30,Math.max(.06,interval*.24)),windup=v.windupMs>0?Math.min(interval*.85,Math.max(.025,v.windupMs/1000)):base;return{windupSeconds:windup,protectSeconds:Math.min(v.protectMs/1000,windup)};}
  function guarded(m,p){const t=timing(m,p),s=p?.attack188;return !!(t&&t.protectSeconds>0&&s?.phase==='windup'&&!blocked(m,p)&&m.t<s.launchAt-1e-8&&m.t>=s.launchAt-t.protectSeconds-1e-8);}
  function journal(m,id,row){const s=m.trainingState176;if(!s||!s.history)throw Error('Training history must be initialized');const h=s.history[id]||(s.history[id]=[]);h.push(row);if(h.length>32)h.shift();}
  P.attackTiming194=function(p){return timing(this,p);};
@@ -6216,7 +6217,7 @@ module.exports={installTheresisTrial,createTheresisTrialConfig,validateTheresisT
    if(c.action==='undo'&&last?.action!=='attackTiming194')return O.intent.call(this,id,c,...args);
    if(!allowed(this)||!p||p.bot||this.result)return false;
    // Initialize the existing shared training journal using the existing snapshot.
-   if(!this.trainingState176)this.snapshot(p.team);
+   if(!this.trainingState176)O.intent.call(this,id,{type:'training176',action:'controls'});
    if(c.action==='undo'){h.pop();if(last.before===null)delete settings(this)[last.hero];else settings(this)[last.hero]={...last.before};return true;}
    if(!selectable(this,c.hero)||!['set','reset'].includes(c.op))return false;
    const table=settings(this),before=has(table,c.hero)?{...table[c.hero]}:null;
@@ -6512,7 +6513,7 @@ module.exports.UpstreamPR6=Object.freeze({head:'eb25978e59416a2064f6ac17eedd1486
  function fieldFrom(p,r){return{owner:p.id,team:p.team,x:p.x,z:p.z,dir:r.dir,rad:spec.r.range,arc:spec.r.angleDegrees};}
  function death(m,p){const s=S(p);if(!s.wasAlive)return;s.wasAlive=false;for(let i=0;i<3;i++)end(m,p,i,'death');s.life++;s.nextQEnhanced=s.nextEEnhanced=false;}
  function gate(m,p,i){const s=S(p),key=['q','e','r'][i];if(blocked(m,p))return'blocked';if(!p.skillLv[i])return'unlearned';if(s[key])return null;if((i===1&&s.r)||(i===2&&s.e))return'mutual-exclusion';if(p.skillCd[i]>EPS)return'cooldown';const mana=i===0?spec.q.manaPerSecond:spec[key].mana;if(p.mp+EPS<mana)return'mana';return null;}
- function serialize(m,p){const s=S(p),x={version:195,life:s.life,progress:s.progress,credits:s.credits,evolved:s.evolved.slice(),canEvolve:[0,1,2].map(i=>canEvolve(m,p,i)),nextQEnhanced:s.nextQEnhanced,nextEEnhanced:s.nextEEnhanced,skillCd:p.skillCd.slice(),gates:[0,1,2].map(i=>({canCast:gate(m,p,i)===null,canCancel:!!s[['q','e','r'][i]]&&!blocked(m,p),reason:gate(m,p,i)}))};for(const [k,n]of[['q','Q'],['e','E'],['r','R']]){x[n+'active']=!!s[k];x[n+'remaining']=s[k]?Math.max(0,s[k].end-m.t):0;}x.ETarget=s.e?.target||null;x.field=field(m,p);return x;}
+ function serialize(m,p){const s=S(p),x={version:195,life:s.life,progress:s.progress,credits:s.credits,evolved:s.evolved.slice(),canEvolve:[0,1,2].map(i=>canEvolve(m,p,i)),nextQEnhanced:s.nextQEnhanced,nextEEnhanced:s.nextEEnhanced,skillCd:p.skillCd.slice(),gates:[0,1,2].map(i=>({canCast:gate(m,p,i)===null,canCancel:!!s[['q','e','r'][i]]&&!blocked(m,p),reason:gate(m,p,i)}))};for(const [k,n]of[['q','Q'],['e','E'],['r','R']]){x[n+'active']=!!s[k];x[n+'remaining']=s[k]?(s[k].toggle?1:Math.max(0,s[k].end-m.t)):0;}x.Qtoggle=!!s.q?.toggle;x.ETarget=s.e?.target||null;x.field=field(m,p);return x;}
  P.logosState195=function(p){return S(p);};P.logosSnapshot195=function(p){return serialize(this,p);};P.logosSpend195=function(p,n){return spend(this,p,n);};
  P.logosAttackBlocked195=function(p){return is(p)&&!!(S(p).q||S(p).r);};
  P.logosInField195=inField;
@@ -6529,11 +6530,11 @@ module.exports.UpstreamPR6=Object.freeze({head:'eb25978e59416a2064f6ac17eedd1486
   let target=null;if(i===1){target=this.players.filter(u=>legal(this,p,u,spec.e.range,true)).sort((a,b)=>D(a,point&&Number.isFinite(point.x)&&Number.isFinite(point.z)?point:p)-D(b,point&&Number.isFinite(point.x)&&Number.isFinite(point.z)?point:p)||String(a.id).localeCompare(String(b.id)))[0];if(!target)return false;}
   const mana=i===0?spec.q.manaPerSecond:spec[key].mana;if(!spend(this,p,mana))return false;this.cancelRecall(p,'技能中断');
   const serial=++s.sequence,b={serial,start:this.t,end:this.t+spec[key].duration,next:this.t+(i===0?1/(s.nextQEnhanced?spec.q.enhancedBoltsPerSecond:spec.q.boltsPerSecond):spec[key].interval),enhanced:i===0?s.nextQEnhanced:i===1?s.nextEEnhanced:false,evolved:s.evolved[i]};
-  if(i===0){b.rate=b.enhanced?spec.q.enhancedBoltsPerSecond:spec.q.boltsPerSecond;b.nextMana=this.t+1;b.used=[];s.nextQEnhanced=false;s.nextEEnhanced=true;p.skillCd[0]=0;}
+  if(i===0){b.toggle=true;b.end=null;b.rate=b.enhanced?spec.q.enhancedBoltsPerSecond:spec.q.boltsPerSecond;b.nextMana=this.t+1;b.used=[];s.nextQEnhanced=false;s.nextEEnhanced=true;p.skillCd[0]=0;}
   if(i===1){b.target=target.id;s.nextEEnhanced=false;s.nextQEnhanced=true;p.skillCd[1]=cool(p,spec.e.cd[rank(p,1)]);}
   if(i===2){const good=point&&Number.isFinite(point.x)&&Number.isFinite(point.z)&&D(p,point)>EPS;b.dir=good?Math.atan2(point.z-p.z,point.x-p.x):(p.face>=0?Math.PI/2:-Math.PI/2);p.skillCd[2]=cool(p,spec.r.cd[rank(p,2)]);}
-  s[key]=b;if(i!==1){p.anim='skill';p.animUntil=this.t+spec[key].duration;if(p.attack188){p.attack188.phase='cancelled';p.attack188=null;}p.attackMoveUntil153=0;}
-  this.stats(p);event(this,p,key+'Cast',{slot:i,serial,target:target?.id,tx:target?.x??point?.x??p.x,tz:target?.z??point?.z??p.z,duration:spec[key].duration,enhanced:b.enhanced,evolved:b.evolved,rad:i===2?spec.r.range:undefined,arc:i===2?spec.r.angleDegrees:undefined,dir:b.dir});return true;
+  s[key]=b;if(i!==1){p.anim='skill';p.animUntil=this.t+(i===0?1:spec[key].duration);if(p.attack188){p.attack188.phase='cancelled';p.attack188=null;}p.attackMoveUntil153=0;}
+  this.stats(p);event(this,p,key+'Cast',{slot:i,serial,target:target?.id,tx:target?.x??point?.x??p.x,tz:target?.z??point?.z??p.z,duration:i===0?null:spec[key].duration,toggle:i===0,enhanced:b.enhanced,evolved:b.evolved,rad:i===2?spec.r.range:undefined,arc:i===2?spec.r.angleDegrees:undefined,dir:b.dir});return true;
  };
  function landed(m,u,hp,shield,seq,p){return u.hp<hp||(u.shield||0)<shield||m.events.some(e=>e.id>seq&&e.type==='hit'&&e.from===p.id&&e.to===u.id&&e.n>0);}
  P.logosHit195=function(p,u,n,i,extra={}){if(!legal(this,p,u,Infinity))return false;const hp=u.hp,shield=u.shield||0,seq=this.eventSeq||0,old=this.logosHitContext195;this.logosHitContext195={p,i,extra};try{this.damage(p,u,n,true,false,i,false,i);}finally{this.logosHitContext195=old;}const ok=landed(this,u,hp,shield,seq,p);if(ok){if(i===0&&extra.enhanced)slow(this,p,u,spec.q.enhancedSlow,spec.q.slowDuration);if(i===1&&S(p).evolved[1])slow(this,p,u,spec.e.evolvedSlow,spec.e.slowDuration);event(this,p,['qHit','eTick','rTick'][i],{slot:i,target:u.id,to:u.id,tx:u.x,tz:u.z,n:Math.max(0,hp-u.hp),enhanced:!!extra.enhanced});}return ok;};
@@ -6556,8 +6557,8 @@ module.exports.UpstreamPR6=Object.freeze({head:'eb25978e59416a2064f6ac17eedd1486
   if(p.bot&&s.credits)for(const i of [0,2,1])if(canEvolve(m,p,i)){s.credits--;s.evolved[i]=true;m.stats(p);event(m,p,'evolve',{slot:i,evolved:s.evolved.slice()});break;}
   for(const [i,key]of [[0,'q'],[1,'e'],[2,'r']]){let b=s[key];if(!b)continue;if(blocked(m,p)){end(m,p,i,'interrupted');continue;}
    if(i===1){const u=m.units.find(u=>u.id===b.target);if(!legal(m,p,u,spec.e.breakRange,true)){end(m,p,1,'target-lost');continue;}}
-   if(i===0){while(b.nextMana<b.end-EPS&&b.nextMana<=m.t+EPS){if(!spend(m,p,spec.q.manaPerSecond)){end(m,p,0,'mana');break;}b.nextMana++;}if(s.q!==b)continue;}
-   while(s[key]===b&&b.next<=Math.min(m.t,b.end)+EPS){const scheduled=b.next;b.next+=i===0?1/b.rate:spec[key].interval;
+   if(i===0){p.anim='skill';p.animUntil=m.t+1;while((b.toggle||b.nextMana<b.end-EPS)&&b.nextMana<=m.t+EPS){if(!spend(m,p,spec.q.manaPerSecond)){end(m,p,0,'mana');break;}b.nextMana++;}if(s.q!==b)continue;}
+   while(s[key]===b&&b.next<=Math.min(m.t,b.toggle?m.t:b.end)+EPS){const scheduled=b.next;b.next+=i===0?1/b.rate:spec[key].interval;
     if(i===0){const pool=m.units.filter(u=>legal(m,p,u,spec.q.range)).sort((a,b)=>Number(b.kind==='hero')-Number(a.kind==='hero')||D(p,a)-D(p,b)||String(a.id).localeCompare(String(b.id)));if(!pool.length)continue;
      let candidates=pool.filter(u=>!b.used.includes(u.id));if(!candidates.length){b.used=[];candidates=pool;}const u=candidates[0];b.used.push(u.id);
      const id='logos195-q-'+p.id+'-'+(++m.seq),flight=Math.max(.08,D(p,u)/65),life=s.life,n=spec.q.base[rank(p,0)]+(p.ap||0)*spec.q.ap,from={x:p.x,z:p.z};
@@ -6567,14 +6568,14 @@ module.exports.UpstreamPR6=Object.freeze({head:'eb25978e59416a2064f6ac17eedd1486
      if(s.e===b&&b.enhanced&&u.alive){const hp=u.hp;m.logosHit195(p,u,u.maxHp*spec.e.enhancedDrainMaxHPRatioPerSecond*spec.e.interval,1,{enhanced:true,drain:true});const gain=Math.max(0,hp-u.hp);if(gain>0)m.heal(p,gain,p,'ability',1);}
     }else{const f=field(m,p),targets=m.players.filter(u=>legal(m,p,u,spec.r.range,true)&&inField(f,u)).sort((a,b)=>D(p,a)-D(p,b)||String(a.id).localeCompare(String(b.id))).slice(0,spec.r.maximumTargets[rank(p,2)]);for(const u of targets)m.logosHit195(p,u,spec.r.base[rank(p,2)]+(p.ap||0)*spec.r.ap,2);}
    }
-   if(s[key]===b&&m.t>=b.end-EPS)end(m,p,i,'expired');
+   if(s[key]===b&&!b.toggle&&m.t>=b.end-EPS)end(m,p,i,'expired');
   }
  }
  P.tick=function(dt=.05){if(this.result)return O.tick.call(this,dt);for(const p of this.players)if(is(p)){const s=S(p);if(!p.alive)death(this,p);for(const k of ['logos0','logos1','logos2'])delete p.buffs[k];if(s.r&&s.r.end<=this.t+EPS)end(this,p,2,'expired');}
   const before=this.t,out=O.tick.call(this,dt);if(this.t>before&&!this.result){for(const p of this.players)if(is(p))update(this,p);for(const u of this.units)for(const[k,a]of Object.entries(u.logosDecay195||{}))if(a.end<=this.t&&this.t-a.burstAt>spec.decay.targetCooldown)delete u.logosDecay195[k];}return out;
  };
  P.snapshot=function(team,...a){const out=O.snapshot.call(this,team,...a);for(const u of out.units){const actual=this.units.find(p=>p.id===u.id);if(is(actual))u.logos195=serialize(this,actual);if(actual?.logosDecay195)u.logosDecay195=Object.entries(actual.logosDecay195).filter(([,a])=>a.end>this.t&&a.stacks>0).map(([owner,a])=>({owner,stacks:a.stacks,remaining:Math.max(0,a.end-this.t)}));}out.logosFields195=this.players.filter(is).map(p=>field(this,p)).filter(f=>f&&(!team||f.team===team||this.visible(team,this.players.find(p=>p.id===f.owner))));return out;};
-})(Match,{"version":195,"passive":{"manaStep":40,"layersPerStep":5,"layersPerEvolution":100,"maximumEvolutions":3,"completeAPBonus":0.15,"penetrationByPassiveRank":[0.02,0.03,0.04,0.05,0.06],"penetrationPerMaxMana":0.00001,"penetrationCap":0.25},"q":{"duration":6,"cd":[1,1,1,1,1],"manaPerSecond":20,"range":18,"boltsPerSecond":3,"enhancedBoltsPerSecond":4,"base":[20,25,30,35,40],"ap":0.12,"minionExecuteRatio":0.2,"enhancedSlow":0.2,"slowDuration":0.5},"decay":{"maximumStacks":5,"duration":4,"mrPerStack":[2,2.5,3,3.5,4],"burstMaxHPRatio":[0.02,0.0225,0.025,0.0275,0.03],"targetCooldown":1,"monsterCapBase":[100,125,150,175,200],"monsterCapAP":0.4},"e":{"duration":6,"mana":60,"range":22,"breakRange":24,"interval":0.5,"base":[20,25,30,35,40],"ap":0.15,"selfMoveMultiplier":0.8,"evolvedMRBonus":[0.4,0.45,0.5,0.55,0.65],"evolvedSlow":0.15,"slowDuration":0.5,"enhancedDrainMaxHPRatioPerSecond":0.02,"cd":[15,14.5,14,13.5,12.5]},"r":{"duration":6,"mana":100,"range":18,"angleDegrees":240,"interval":0.6,"maximumTargets":[3,3,4],"base":[85,90,100],"ap":0.25,"projectileSpeedMultiplier":0.2,"evolvedExecuteRatio":0.1,"cd":[75,70,65]},"policy":{"qAndRStopOrdinaryAttacks":true,"eAndRMutuallyExclusive":true,"qAndEMutuallyEnhanceNextCast":true,"nextCastTokensExpireOnDeath":true,"evolutionPersistsOnDeath":true,"upgradeButtonPrecedesEvolution":true,"evolutionIntent":"evolveLogos195","evolutionRequiresLearnedSkill":true,"noAutomaticHumanEvolution":true,"decayDoesNotRecursivelyTrigger":true,"projectileClearOnlyEnemyFlyingProjectiles":true}},SYSTEMS);
+})(Match,{"version":195,"passive":{"manaStep":40,"layersPerStep":5,"layersPerEvolution":100,"maximumEvolutions":3,"completeAPBonus":0.15,"penetrationByPassiveRank":[0.02,0.03,0.04,0.05,0.06],"penetrationPerMaxMana":0.00001,"penetrationCap":0.25},"q":{"duration":null,"toggle":true,"cd":[1,1,1,1,1],"manaPerSecond":20,"range":18,"boltsPerSecond":3,"enhancedBoltsPerSecond":4,"base":[20,25,30,35,40],"ap":0.12,"minionExecuteRatio":0.2,"enhancedSlow":0.2,"slowDuration":0.5},"decay":{"maximumStacks":5,"duration":4,"mrPerStack":[2,2.5,3,3.5,4],"burstMaxHPRatio":[0.02,0.0225,0.025,0.0275,0.03],"targetCooldown":1,"monsterCapBase":[100,125,150,175,200],"monsterCapAP":0.4},"e":{"duration":6,"mana":60,"range":22,"breakRange":24,"interval":0.5,"base":[20,25,30,35,40],"ap":0.15,"selfMoveMultiplier":0.8,"evolvedMRBonus":[0.4,0.45,0.5,0.55,0.65],"evolvedSlow":0.15,"slowDuration":0.5,"enhancedDrainMaxHPRatioPerSecond":0.02,"cd":[15,14.5,14,13.5,12.5]},"r":{"duration":6,"mana":100,"range":18,"angleDegrees":240,"interval":0.6,"maximumTargets":[3,3,4],"base":[85,90,100],"ap":0.25,"projectileSpeedMultiplier":0.2,"evolvedExecuteRatio":0.1,"cd":[75,70,65]},"policy":{"qAndRStopOrdinaryAttacks":true,"eAndRMutuallyExclusive":true,"qAndEMutuallyEnhanceNextCast":true,"nextCastTokensExpireOnDeath":true,"evolutionPersistsOnDeath":true,"upgradeButtonPrecedesEvolution":true,"evolutionIntent":"evolveLogos195","evolutionRequiresLearnedSkill":true,"noAutomaticHumanEvolution":true,"decayDoesNotRecursivelyTrigger":true,"projectileClearOnlyEnemyFlyingProjectiles":true}},SYSTEMS);
 (function installProjectileFields195(Match) {
  const P=Match.prototype;if(P.projectileFieldsInstalled195)return;Object.defineProperty(P,'projectileFieldsInstalled195',{value:true});
  const O={emit:P.emit,snapshot:P.snapshot};
@@ -6827,3 +6828,226 @@ module.exports.UpstreamPR6=Object.freeze({head:'eb25978e59416a2064f6ac17eedd1486
  P.snapshot=function(team,...args){const out=O.snapshot.call(this,team,...args),table=new Map(this.players.filter(is).map(p=>[p.id,p])),visibleIDs=new Set(out.units.map(u=>u.id));for(const row of [...out.units,...(out.roster||[])]){const p=table.get(row.id);if(p&&(!team||p.team===team||visibleIDs.has(p.id))){row.viviana196=serialize(this,p);row.shield=(p.shield||0)+row.viviana196.shield;}}if(team)out.events=out.events.map(e=>e.type==='viviana196'&&e.hitTargets?{...e,hitTargets:e.hitTargets.filter(id=>visibleIDs.has(id))}:e);out.vivianaProjectiles196=(this.vivianaShots196||[]).filter(q=>q.alive&&(!team||q.team===team||this.visible(team,{...q,kind:'projectile'}))).map(q=>({id:q.id,owner:q.owner,team:q.team,hero:'viviana',life:q.life,serial:q.serial,x:q.x,z:q.z,ox:q.ox,oz:q.oz,tx:q.tx,tz:q.tz,dx:q.dx,dz:q.dz,speed:q.speed,aoeRadius:q.aoeRadius,radius:q.aoeRadius,charge:q.charge,remaining:Math.max(0,q.max-q.distance),progress:q.max>EPS?q.distance/q.max:1}));return out;};
 })(Match,{"version":196,"hero":"viviana","name":"薇薇安娜","role":"魔法近战／上路／打野","base":{"hp":1180,"hpPer":90,"ad":72,"adPer":4,"armor":32,"armorPer":3.6,"mr":30,"mrPer":1.5,"as":0.78,"asPer":0.022,"mp":400,"mpPer":42,"mpRegen":7,"speed":15.5,"range":8},"passive":{"name":"散华","shieldRatio":0.2,"duration":2,"cooldownLevels":[1,5,9,13,17],"cooldowns":[18,16,14,12,10]},"q":{"name":"光影迅捷剑","maximumStacks":3,"stackDuration":6,"radius":8,"angle":120,"damage":[10,15,20,25,30],"ap":0.07,"finalDamage":[60,85,110,135,160],"finalAP":0.35,"slashInterval":0.12,"finalDelay":0.18,"fullStackStun":0.5,"cd":[7.5,6.75,6,5.25,4.5],"mana":40},"e":{"name":"烛燃影息","distance":5,"duration":3,"radius":10,"angle":120,"strikes":2,"strikeInterval":0.12,"physicalPerStrike":0.5,"magicTotal":[20,24,28,32,36],"magicAP":0.5,"cd":[9,8.5,8,7.5,7],"mana":55},"r":{"name":"微光之触","passiveName":"燃烛施明","stackMaximum":3,"penetrationPerStack":0.02,"resistPerStack":0.03,"stackDuration":[1.5,2,2.5],"range":22,"minimumCharge":1,"maximumCharge":3,"targetSlow":0.2,"projectileSpeed":30,"projectileRadius":0.65,"minimumRadius":4,"maximumRadius":7,"damage":[200,300,400],"ap":0.8,"blinkOffset":2,"enlightenedDuration":[8,10,12],"enlightenedAS":0.4,"enlightenedPassiveMultiplier":2,"shred":0.15,"shredDuration":2,"cd":[80,70,60],"mana":100,"cancelRefund":0.5,"cancelCooldown":5},"contract":{"input":"Standard skill i=2, p.hold=true starts held charge; p.release=true requests release, queued until minimumCharge; p.cancel=true cancels. Release/cancel without charge reject. A second ordinary R while charging releases; ordinary R without hold releases after minimumCharge. move preserves charge. Legal Q/E/AA cancel charge before executing; death never refunds mana.","eventType":"viviana196","phases":["qCast","qHit","qEnd","eCast","eAttack","rCharge","rRelease","rImpact","rBlink","rEnd","shieldStart","shieldEnd","stacks"],"commonEventFields":["from","hero","team","life","serial","x","z"],"qHitFields":["index","final","dirX","dirZ","radius","hitTargets"],"eAttackFields":["index","castId","dirX","dirZ","radius","hitTargets"],"rReleaseFields":["projectileId","charge","aoeRadius","ox","oz","tx","tz","target"],"rImpactFields":["projectileId","charge","aoeRadius","hitTargets","ox","oz","tx","tz"],"snapshotField":"unit.viviana196","snapshotFields":["version","life","qStacks","qRemaining","eRemaining","rStacks","rStackRemaining","shield","shieldRemaining","shieldCooldown","enlightenedRemaining","rCharge","gates"],"chargeFields":["serial","target","elapsed","min","max","releaseQueued"],"projectilesField":"snapshot.vivianaProjectiles196"}},SYSTEMS);
 /* VIVIANA196_CORE_END */
+
+/* AI_RETREAT198_CORE_BEGIN */
+(function installAIRetreat198(Match,SYSTEMS,FOUNTAIN18){
+ 'use strict';
+ const P=Match.prototype;if(P.aiState198)return;
+ const O={ai:P.ai,damage:P.damage,tick:P.tick,attack:P.attack},states=new WeakMap(),EPS=1e-8;
+ const D=(a,b)=>Math.hypot(a.x-b.x,a.z-b.z),hp=p=>Math.max(0,Math.min(1,p.hp/Math.max(1,p.maxHp))),mana=p=>p.maxMp>0?Math.max(0,p.mp/p.maxMp):1;
+ const point=p=>({x:p.x,z:p.z}),isBot=p=>p?.kind==='hero'&&p.bot&&!p.trainingDummy176;
+ function state(m,p){let s=states.get(p);if(!s){let seed=0;for(const c of String(p.id))seed=(seed*31+c.charCodeAt(0))>>>0;s={mode:'fight',reason:'ready',since:m.t,decisionAt:m.t,pendingSince:null,lastDamage:-1e6,losses:[],delay:.45+(seed%251)/1000,lastPlan:-1e6,goal:null,life:p.deaths||0};states.set(p,s);}return s;}
+ function strength(p){return (.75+(p.level||1)*.035)*(.35+.65*hp(p))*Math.max(.65,Math.min(1.6,((p.ad||60)+(p.ap||0)*.35)/100));}
+ function assess(m,p,s){
+  // lastHit is set by the authoritative shield and HP hit paths, including
+  // damage that never reaches HP. It reveals time of contact, not enemy data.
+  if(Number.isFinite(p.lastHit))s.lastDamage=Math.max(s.lastDamage,p.lastHit);
+  const foes=m.players.filter(u=>u!==p&&u.alive&&u.team!==p.team&&u.team!=='N'&&D(p,u)<=Math.max(28,(u.range||8)+8)&&m.visible(p.team,u)&&!m.schwarzUntargetable149m?.(u));
+  const allies=m.players.filter(u=>u!==p&&u.alive&&u.team===p.team&&D(p,u)<=22);
+  foes.sort((a,b)=>D(p,a)-D(p,b));
+  const close=foes.filter(u=>D(p,u)<=Math.max(12,(u.range||8)+4));
+  const attackers=m.units.filter(u=>u.alive&&u.team!==p.team&&['minion','camp','crab'].includes(u.kind)&&u.target===p.id&&D(p,u)<=(u.range||5)+8&&m.visible(p.team,u));
+  const friendly=allies.filter(u=>D(p,u)<=16);
+  const own=strength(p)+friendly.reduce((n,u)=>n+strength(u)*.8,0),enemy=close.reduce((n,u)=>n+strength(u),0);
+  const towers=m.units.filter(u=>u.alive&&u.kind==='tower'&&u.team!==p.team&&u.team!=='N'&&D(p,u)<(u.range||15)+3&&m.visible(p.team,u));
+  const tower=towers.some(t=>t.target===p.id||!m.units.some(u=>u.alive&&u.team===p.team&&u.kind==='minion'&&D(u,t)<(t.range||15)-2));
+  s.losses=s.losses.filter(q=>m.t-q.at<=2.5);
+  const burst=s.losses.reduce((n,q)=>n+q.amount,0)/Math.max(1,p.maxHp),h=hp(p);
+  const kill=close.length===1&&h>=.14&&!tower&&enemy<=own*1.15&&close.some(u=>D(p,u)<=p.range+2&&hp(u)<=.22&&u.hp<=Math.max(1,(p.ad||0)*1.8+(p.ap||0)*.35));
+  const dangerous=!kill&&(tower&&h<.58||attackers.length>0&&h<.3||close.length>0&&(h<.16||h<.34&&enemy>own*.9||h<.55&&close.length>=2&&enemy>own*1.25||h<.5&&burst>.22)||m.t-s.lastDamage<1&&h<.2);
+  return{hp:h,mana:mana(p),foes,allies,close,attackers,own,enemy,tower,kill,dangerous,burst,quiet:m.t-s.lastDamage,nearest:foes[0]||null,position:p};
+ }
+ function transition(m,p,s,mode,reason){if(s.mode===mode){s.reason=reason;return;}s.mode=mode;s.reason=reason;s.since=m.t;s.pendingSince=null;s.goal=null;s.lastPlan=-1e6;p.path=null;p.pathTime=0;p.goal=null;p.dest=null;p.target=null;p.attackUntil=0;p.input={x:0,z:0};p.aiThink=0;}
+ function base(m,p){return SYSTEMS.fountain(m.map,p.team);}
+ function atBase(m,p){return FOUNTAIN18.contains(m.map,p.team,p);}
+ function safeRecall(a){return !a.tower&&!a.attackers.length&&a.quiet>=3&&!a.foes.some(u=>D(u,a.position)<=Math.max(22,(u.range||8)+8));}
+ function decide(m,p,s,a){
+  if(atBase(m,p)){
+   if(s.mode!=='fight'||a.hp<.5||a.mana<.12){
+    if(a.hp>=.78&&a.mana>=.3)transition(m,p,s,'fight','recovered');
+    else transition(m,p,s,'return','fountain-recovery');
+    return;
+   }
+  }
+  if(s.mode==='return')transition(m,p,s,'recover','left-fountain');
+  if(s.mode==='fight'){
+   if(a.dangerous){if(s.pendingSince===null)s.pendingSince=m.t;const delay=a.hp<.1?Math.min(.3,s.delay*.45):s.delay;
+    if(m.t-s.pendingSince+EPS>=delay)transition(m,p,s,'withdraw',a.tower?'tower-danger':a.close.length>1?'outnumbered':'low-health-under-pressure');
+   }else{s.pendingSince=null;if(!a.foes.length&&a.quiet>=3&&(a.hp<.4||a.mana<.1))transition(m,p,s,'recover','safe-resupply');}
+   return;
+  }
+  const committed=m.t-s.since>=1.2;
+  if(s.mode==='withdraw'){
+   if(committed&&!a.dangerous&&(a.kill||a.hp>=.4&&a.mana>=.12&&a.close.length&&a.own>a.enemy*1.15||a.hp>=.55&&a.mana>=.2&&!a.close.length))transition(m,p,s,'fight',a.kill?'counterattack-window':'support-or-health-recovered');
+   else if(committed&&safeRecall(a))transition(m,p,s,'recover','disengaged');
+  }else if(s.mode==='recover'){
+   if(a.dangerous||a.tower||a.attackers.length||a.foes.some(u=>D(p,u)<Math.max(18,(u.range||8)+5))){if(p.recall)m.cancelRecall(p,'附近出现威胁');transition(m,p,s,'withdraw','recall-threat');}
+   else if(!p.recall&&a.hp>=.55&&a.mana>=.25)transition(m,p,s,'fight','field-recovered');
+  }
+ }
+ function escapeGoal(m,p,s,a){
+  const home=base(m,p);let vx=0,vz=0;
+  for(const u of a.foes){const d=Math.max(1,D(p,u)),weight=1/d;vx+=(p.x-u.x)/d*weight;vz+=(p.z-u.z)/d*weight;}
+  const bd=Math.max(1,D(p,home));vx+=(home.x-p.x)/bd*.035;vz+=(home.z-p.z)/bd*.035;
+  if(Math.hypot(vx,vz)<EPS){vx=home.x-p.x;vz=home.z-p.z;}
+  const angle=Math.atan2(vz,vx),candidates=[];
+  for(const len of [8,5,3])for(const offset of [0,.5,-.5,1,-1,1.5,-1.5,Math.PI]){
+   const q={x:p.x+Math.cos(angle+offset)*len,z:p.z+Math.sin(angle+offset)*len};
+   if(!m.nav.walkClear24(q.x,q.z)||!m.nav.walkLine24(p,q))continue;
+   let score=0;for(const u of a.foes)score+=Math.min(32,D(q,u))-D(p,u);
+   score+=(bd-D(q,home))*.18;
+   for(const t of m.units)if(t.alive&&t.kind==='tower'&&t.team!==p.team&&t.team!=='N'&&m.visible(p.team,t)&&D(q,t)<(t.range||15)+2)score-=45;
+   candidates.push({q,score});
+  }
+  candidates.sort((x,y)=>y.score-x.score);return candidates[0]?.q||point(home);
+ }
+ function clearAttack(p){p.target=null;p.attackUntil=0;p.dest=null;p.autoAttackChase200=null;p.explicitAttack194=null;p.input={x:0,z:0};}
+ function execute(m,p,dt,s,a){
+  // Keep the existing emergency recovery available while retreating, without
+  // calling offensive hero AI and replacing the escape destination.
+  if(s.mode==='withdraw'&&a.hp<.35&&a.close.length&&p.healCd<=0&&p.hero!=='silence2')m.restore1515?.(p);
+  clearAttack(p);p.retreat=true;
+  if(s.mode==='return'){p.aiState='泉水恢复';p.goal=null;p.anim='idle';return;}
+  if(s.mode==='recover'&&safeRecall(a)&&!atBase(m,p)&&D(p,base(m,p))>18){
+   p.aiState='安全回城';p.goal=null;
+   if(!p.recall&&!(p.stun>0||p.root23>0||p.silence23>0||p.suppress23>0||p.air149y?.until>m.t||p.shop160?.stasis>m.t)){
+    p.path=null;p.destStall=0;p.recall={t:5,x:p.x,z:p.z};p.anim='idle';m.emit({type:'recallStart',from:p.id,x:p.x,z:p.z});
+   }return;
+  }
+  if(p.recall)m.cancelRecall(p,'撤离危险区域');
+  if(m.t-s.lastPlan>=.35||!s.goal||D(p,s.goal)<1){s.goal=s.mode==='withdraw'?escapeGoal(m,p,s,a):point(base(m,p));s.lastPlan=m.t;}
+  p.aiState=s.mode==='withdraw'?'战术后撤':'返回补给';p.goal=s.goal;m.navigate(p,s.goal,dt);
+ }
+ P.aiState198=function(p){const s=states.get(p);return s?{mode:s.mode,reason:s.reason,since:s.since,decisionAt:s.decisionAt,pendingSince:s.pendingSince,lastDamage:s.lastDamage}:null;};
+ P.ai=function(p,dt){
+  if(!isBot(p)||!p.alive||this.result||this.trainingState176?.controls.ai===false&&(this.c.training176===true||this.c.devSandbox===true))return O.ai.call(this,p,dt);
+  let s=state(this,p);if(s.life!==(p.deaths||0)){states.delete(p);s=state(this,p);p.retreat=false;}
+  const a=assess(this,p,s);decide(this,p,s,a);s.decisionAt=this.t;p.retreat=s.mode!=='fight';
+  if(s.mode==='fight')return O.ai.call(this,p,dt);
+  this.aiMaintenance198(p);return execute(this,p,dt,s,a);
+ };
+ // Suppress new attacks while disengaging. A committed attack retains its windup.
+ P.attack=function(p,...args){if(isBot(p)&&states.has(p)&&states.get(p).mode!=='fight')return false;return O.attack.call(this,p,...args);};
+ const damageDepth=new WeakMap();
+ P.damage=function(from,u,...args){const track=isBot(u)&&u.alive&&from&&from.team!==u.team,depth=track?(damageDepth.get(u)||0):0,outer=depth===0,before=u?.hp;if(track)damageDepth.set(u,depth+1);let out;
+  try{out=O.damage.call(this,from,u,...args);}finally{if(track){if(depth)damageDepth.set(u,depth);else damageDepth.delete(u);}}
+  if(track&&outer&&before>u.hp+EPS){const s=state(this,u);s.lastDamage=this.t;s.losses.push({at:this.t,amount:before-u.hp});}
+  return out;
+ };
+ P.tick=function(...args){
+  // Original tick skips AI while recalling; visible threats must still cancel it.
+  for(const p of this.players){const s=states.get(p);if(!isBot(p)||!p.alive||!p.recall||!s)continue;const a=assess(this,p,s);if(!safeRecall(a)){this.cancelRecall(p,'回城位置不安全');transition(this,p,s,'withdraw','recall-threat');}}
+  const out=O.tick.apply(this,args);for(const p of this.players)if(isBot(p)&&!p.alive){states.delete(p);p.retreat=false;}return out;
+ };
+ module.exports.AIRetreat198=Object.freeze({version:'1.9.8-contextual-retreat-1',reaction:[.45,.7],emergencyReaction:[.2,.3],minimumWithdraw:1.2,recallQuiet:3,recallDuration:5,usesVisibleEnemies:true,changesMovementSpeed:false});
+})(Match,SYSTEMS,FOUNTAIN18);
+/* AI_RETREAT198_CORE_END */
+
+/* HERO_FEEDBACK199_CORE_BEGIN */
+// Jian: five ranks, half Q, 275-code dash, per-cast repeated-hit falloff. Logos: mana toggle.
+/* HERO_FEEDBACK199_CORE_END */
+
+/* FEEDBACK_TARGETING199_CORE_BEGIN */
+const TARGETING_PROFILES199={"texas2":{"name":"缄默德克萨斯","ratio":0.177,"maxMs":170,"native":{"animation":"Attack","firstContact":0.36666667461395264,"duration":0.9333333373069763,"skel":"assets/77cc6f440e531d84f35202288356228b2c77a3c3e9e4fe8bc3642c3623e41ae7.bin","sha256":"77cc6f440e531d84f35202288356228b2c77a3c3e9e4fe8bc3642c3623e41ae7"}},"theresis":{"name":"特雷西斯","ratio":0.22,"maxMs":240,"native":{"animation":"Attack","firstContact":3.2333333492279053,"duration":5.5,"skel":"assets/356302e21c7e2b0ce404c04c381d302e7387f3427b89322e478a94f75d6a3940.skel","sha256":"356302e21c7e2b0ce404c04c381d302e7387f3427b89322e478a94f75d6a3940"}},"jian":{"name":"锏","ratio":0.138,"maxMs":170,"native":{"animation":"Attack","firstContact":0.4000000059604645,"duration":1.2999999523162842,"skel":"assets/1ec9ae0fce39a338446520f889070bf6a65875c06d402f3bcf428b19939dd841.skel","sha256":"1ec9ae0fce39a338446520f889070bf6a65875c06d402f3bcf428b19939dd841"}},"ulpian":{"name":"乌尔比安","ratio":0.12,"maxMs":185,"native":{"animation":"Attack","firstContact":0.5333333611488342,"duration":2.5,"skel":"assets/f498d919ff86b7ed44c769d8dffcae84644035a647a2d5cd244c383e18c7f01f.bin","sha256":"f498d919ff86b7ed44c769d8dffcae84644035a647a2d5cd244c383e18c7f01f"}},"wisdel":{"name":"维什戴尔","ratio":0.129,"maxMs":190,"native":{"animation":"Attack_A","firstContact":0.6000000238418579,"duration":2.0999999046325684,"skel":"assets/3d80d908389551703f7422f63c950cea8eaf199372d201ea238bcf879901aec0.bin","sha256":"3d80d908389551703f7422f63c950cea8eaf199372d201ea238bcf879901aec0"}},"eyja":{"name":"艾雅法拉","ratio":0.22,"maxMs":195,"native":{"animation":"Attack","firstContact":0.6666666865348816,"duration":1.2000000476837158,"skel":"assets/1d073e4dd525f03df49733977521ae7ad6a9298e59d2de96fbef1863de3b048e.bin","sha256":"1d073e4dd525f03df49733977521ae7ad6a9298e59d2de96fbef1863de3b048e"}},"saria":{"name":"赛雷娅","ratio":0.219,"maxMs":185,"native":{"animation":"Attack","firstContact":0.5666666626930237,"duration":1.1666666269302368,"skel":"assets/2b9adb87ef6fd1137271f13f920d48f73fe5c7817c752bc63879e21e97b39775.bin","sha256":"2b9adb87ef6fd1137271f13f920d48f73fe5c7817c752bc63879e21e97b39775"}},"ascln":{"name":"阿斯卡伦","ratio":0.21,"maxMs":195,"native":{"animation":"Attack_A","firstContact":0.699999988079071,"duration":1.5,"skel":"assets/6f2c718bfcc41229c4458644d5c0fc3c8c3feab499ae06a118fd29dd9af8005a.bin","sha256":"6f2c718bfcc41229c4458644d5c0fc3c8c3feab499ae06a118fd29dd9af8005a"}},"hsguma":{"name":"星熊","ratio":0.15,"maxMs":165,"native":{"animation":"Attack","firstContact":0.3333333432674408,"duration":1,"skel":"assets/446346ecd9ad7bd8b2bf554c8fb917d5edc9796c7d530e6c23cd883b6916f91e.bin","sha256":"446346ecd9ad7bd8b2bf554c8fb917d5edc9796c7d530e6c23cd883b6916f91e"}},"typhon":{"name":"提丰","ratio":0.12,"maxMs":150,"native":{"animation":"Attack_Loop","firstContact":0.03333333507180214,"duration":2.4000000953674316,"skel":"assets/4f979f42922405d6ce338060bf6e1cca6f690adbe75afa6e97415dbaa637e578.bin","sha256":"4f979f42922405d6ce338060bf6e1cca6f690adbe75afa6e97415dbaa637e578"}},"logos":{"name":"逻各斯","ratio":0.141,"maxMs":180,"native":{"animation":"Attack_1","firstContact":0.5,"duration":1.600000023841858,"skel":"assets/f6fe452c5c12b7fc4a2fd3819c0c9067ac880383e4369243576299cc5eb59477.bin","sha256":"f6fe452c5c12b7fc4a2fd3819c0c9067ac880383e4369243576299cc5eb59477"}},"surtr":{"name":"史尔特尔","ratio":0.138,"maxMs":170,"native":{"animation":"Attack","firstContact":0.4000000059604645,"duration":1.2999999523162842,"skel":"assets/7b1ce13e44b6a0743400f58001a23bfd35662d257a33e5f3ae6132153da50369.skel","sha256":"7b1ce13e44b6a0743400f58001a23bfd35662d257a33e5f3ae6132153da50369"}},"zuole":{"name":"左乐","ratio":0.175,"maxMs":175,"native":{"animation":"Attack","firstContact":0.46666666865348816,"duration":1.2000000476837158,"skel":"assets/1f9e6c7b3a9122171a7e06589699094884d0df6bdff6afbb7fd57e7fa713167f.bin","sha256":"1f9e6c7b3a9122171a7e06589699094884d0df6bdff6afbb7fd57e7fa713167f"}},"mlynar":{"name":"玛恩纳","ratio":0.2,"maxMs":185,"native":{"animation":"Skill_1_Loop","firstContact":0.5333333611488342,"duration":1.2000000476837158,"skel":"assets/56cd5278c370baf5c26b771da7302138a51ca1b212f7fd11fe91883162987c56.bin","sha256":"56cd5278c370baf5c26b771da7302138a51ca1b212f7fd11fe91883162987c56"}},"mon3tr":{"name":"Mon3tr","ratio":0.12,"maxMs":185,"native":{"animation":"Attack","firstContact":0.5666666626930237,"duration":2.8333332538604736,"skel":"assets/39371927a29e4d83353d070c640eca535185a25c2beb0621ebc5bbdb2f6b1aac.bin","sha256":"39371927a29e4d83353d070c640eca535185a25c2beb0621ebc5bbdb2f6b1aac"}},"exusiai":{"name":"新约能天使","ratio":0.12,"maxMs":160,"native":{"animation":"Attack_Loop","firstContact":0.2666666805744171,"duration":1.3333333730697632,"skel":"assets/2b53b10e6518af9a2f870e08f0024bae0bfd9022f3e98bfe51eb967299cd9751.bin","sha256":"2b53b10e6518af9a2f870e08f0024bae0bfd9022f3e98bfe51eb967299cd9751"}},"dionysus":{"name":"酒神","ratio":0.141,"maxMs":180,"native":{"animation":"Attack_1","firstContact":0.5,"duration":1.600000023841858,"skel":"assets/0878a28bf8b77efbdf1aaec7405862323647d70ff4ff48fd5f96d9f1ed27642b.bin","sha256":"0878a28bf8b77efbdf1aaec7405862323647d70ff4ff48fd5f96d9f1ed27642b"}},"wang":{"name":"望","ratio":0.162,"maxMs":165,"native":{"animation":"Attack_1_A","firstContact":0.30000001192092896,"duration":0.8333333134651184,"skel":"assets/3064f5715b6f6b3a755951e856bb65a99e371f03ff8170088e4dbe7f0755ab97.bin","sha256":"3064f5715b6f6b3a755951e856bb65a99e371f03ff8170088e4dbe7f0755ab97"}},"ines":{"name":"伊内丝","ratio":0.21,"maxMs":175,"native":{"animation":"Attack","firstContact":0.46666666865348816,"duration":1,"skel":"assets/d08b965616318f78a68ba95ab8916fdd8d5b2221a30ff216cf15c12b7af4feb9.bin","sha256":"d08b965616318f78a68ba95ab8916fdd8d5b2221a30ff216cf15c12b7af4feb9"}},"schwarz":{"name":"黑","ratio":0.12,"maxMs":150,"native":{"animation":"Attack_Loop","firstContact":0.03333333507180214,"duration":1.600000023841858,"skel":"assets/9caf86df9509198419d4e7c7c656768bd29a3c4301badbbb272d076e17a5c0d9.bin","sha256":"9caf86df9509198419d4e7c7c656768bd29a3c4301badbbb272d076e17a5c0d9"}},"ceobe":{"name":"刻俄柏","ratio":0.197,"maxMs":195,"native":{"animation":"Attack","firstContact":0.699999988079071,"duration":1.600000023841858,"skel":"assets/bfc38924e0c779b8c23a14f060f88f2c8a51d46a8d1625a0c2db8fdbe343b6cd.bin","sha256":"bfc38924e0c779b8c23a14f060f88f2c8a51d46a8d1625a0c2db8fdbe343b6cd"}},"bagpipe":{"name":"风笛","ratio":0.144,"maxMs":160,"native":{"animation":"Attack_Loop","firstContact":0.2666666805744171,"duration":0.8333333134651184,"skel":"assets/926f2336114a45c076eb4b9ece8a4680bff4ddd6a017533a15ccc6a642906f0c.bin","sha256":"926f2336114a45c076eb4b9ece8a4680bff4ddd6a017533a15ccc6a642906f0c"}},"haruka":{"name":"遥","ratio":0.141,"maxMs":180,"native":{"animation":"Attack","firstContact":0.5,"duration":1.600000023841858,"skel":"assets/ac791ce13b716a68ae6ab4ed5f89520609a76717dafc11a2b08c57e222017311.bin","sha256":"ac791ce13b716a68ae6ab4ed5f89520609a76717dafc11a2b08c57e222017311"}},"chen":{"name":"陈","ratio":0.13,"maxMs":175,"native":{"animation":"Attack","firstContact":0.4333333373069763,"duration":1.5,"skel":"assets/1a9ae833849645839c362b9fbec63dcb558754796e508fbc9e5edd606397cc1e.bin","sha256":"1a9ae833849645839c362b9fbec63dcb558754796e508fbc9e5edd606397cc1e"}},"swire2":{"name":"琳琅诗怀雅","ratio":0.12,"maxMs":155,"native":{"animation":"Attack","firstContact":0.20000000298023224,"duration":1,"skel":"assets/17c685a07ad389edc9cdab9ad64e39c6fda6bf1763fa9f7672c1c5a5aac77907.bin","sha256":"17c685a07ad389edc9cdab9ad64e39c6fda6bf1763fa9f7672c1c5a5aac77907"}},"silence2":{"name":"淬羽赫默","ratio":0.188,"maxMs":195,"native":{"animation":"Attack","firstContact":0.6666666865348816,"duration":1.600000023841858,"skel":"assets/4adb527164d0fbb76f2f75f15ed570ab197a029aa8e75b6909d7d1cc3c19e394.skel","sha256":"4adb527164d0fbb76f2f75f15ed570ab197a029aa8e75b6909d7d1cc3c19e394"}},"amiya":{"name":"阿米娅","ratio":0.161,"maxMs":190,"native":{"animation":"Attack","firstContact":0.6333333253860474,"duration":1.7666666507720947,"skel":"assets/db049b479a3812517419c60d29751a6d7193c174fd128718bcaecc67fe064284.skel","sha256":"db049b479a3812517419c60d29751a6d7193c174fd128718bcaecc67fe064284"}},"mudrock":{"name":"泥岩","ratio":0.178,"maxMs":190,"native":{"animation":"Attack","firstContact":0.6333333253860474,"duration":1.600000023841858,"skel":"assets/be477704a54ecd83491134511063f09dc00f9650dcf6bcb1c3810bc522386bac.skel","sha256":"be477704a54ecd83491134511063f09dc00f9650dcf6bcb1c3810bc522386bac"}},"cqbw":{"name":"W","ratio":0.123,"maxMs":170,"native":{"animation":"Attack","firstContact":0.4000000059604645,"duration":1.4666666984558105,"skel":"assets/3ab7ab21b507667118909c5622f9dca281cef127bb1b22377f250f730370a1c5.skel","sha256":"3ab7ab21b507667118909c5622f9dca281cef127bb1b22377f250f730370a1c5"}},"gdglow":{"name":"澄闪","ratio":0.15,"maxMs":175,"native":{"animation":"Attack","firstContact":0.4333333373069763,"duration":1.2999999523162842,"skel":"assets/7674ba177605c472f0f4fc4330be90dc63a05c7f644ffb008a2d9022d7bc62bb.skel","sha256":"7674ba177605c472f0f4fc4330be90dc63a05c7f644ffb008a2d9022d7bc62bb"}},"dusk":{"name":"夕","ratio":0.162,"maxMs":225,"native":{"animation":"Attack","firstContact":1.0333333015441895,"duration":2.866666555404663,"skel":"assets/f4609d31aacf4308e5e0cf1cfcb543c99c759e976717663c776676bad3fa803a.skel","sha256":"f4609d31aacf4308e5e0cf1cfcb543c99c759e976717663c776676bad3fa803a"}},"nearl2":{"name":"耀骑士临光","ratio":0.13,"maxMs":175,"native":{"animation":"Attack_Loop","firstContact":0.4333333373069763,"duration":1.5,"skel":"assets/605965aec5e5a50692cf8e1cdd5e1bad84792d2736e7fd32373d7d4b9436b2b8.skel","sha256":"605965aec5e5a50692cf8e1cdd5e1bad84792d2736e7fd32373d7d4b9436b2b8"}},"gladiia":{"name":"歌蕾蒂娅","ratio":0.142,"maxMs":185,"native":{"animation":"Attack","firstContact":0.5666666626930237,"duration":1.7999999523162842,"skel":"assets/d521668fb7aa1841df6fd76dfe31eb22819cee06471d653acc9e694e5122f1ba.skel","sha256":"d521668fb7aa1841df6fd76dfe31eb22819cee06471d653acc9e694e5122f1ba"}},"viviana":{"name":"薇薇安娜","ratio":0.13,"maxMs":170,"native":{"animation":"Attack","firstContact":0.36666667461395264,"duration":1.2666666507720947,"skel":"assets/d6d6e62b376b37c6f208e79b8640a14d6d51909d33b3fbf46bbd20ba2e59321a.skel","sha256":"d6d6e62b376b37c6f208e79b8640a14d6d51909d33b3fbf46bbd20ba2e59321a"}}};
+(function installFeedbackTargeting199(Match,PROFILES){
+ 'use strict';
+ const P=Match.prototype;if(P.attackDefault199)return;
+ const O={intent:P.intent,tick:P.tick,snapshot:P.snapshot,attackTiming:P.attackTiming194},has=(o,k)=>Object.prototype.hasOwnProperty.call(o||{},k);
+ const training=m=>m.c.training176===true&&m.c.devSandbox!==false;
+ const D=(a,b)=>Math.hypot(a.x-b.x,a.z-b.z);
+ const blocked=(m,p)=>!p?.alive||p.stun>0||p.disarm23>0||p.suppress23>0||p.air149y?.until>m.t||p.timeEnd159F?.until>m.t||p.shop160?.stasis>m.t;
+ const valid=(m,p,u)=>u&&u!==p&&u.alive&&u.team!==p.team&&!u.chess23&&!m.schwarzUntargetable149m?.(u)&&m.visible(p.team,u)&&D(p,u)<=Math.max(28,(p.range||0)+10);
+ P.attackDefault199=function(p){const v=PROFILES[p?.hero];if(!v)return null;const interval=Math.max(.08,Number(p.atkCd)||1);return Math.min(v.maxMs/1000,Math.max(.055,interval*v.ratio));};
+ P.trainingTimingOverride199=function(p){return training(this)&&has(this.attackTimingSettings194,p?.hero);};
+ P.attackTiming194=function(p){const d=this.attackDefault199(p);if(d===null)return O.attackTiming.call(this,p);const v=this.trainingTimingOverride199(p)?this.attackTimingSettings194[p.hero]:null,interval=Math.max(.08,Number(p.atkCd)||1),windup=v?.windupMs>0?Math.min(interval*.85,Math.max(.025,v.windupMs/1000)):d;return{windupSeconds:windup,protectSeconds:v?Math.min(v.protectMs/1000,windup):windup};};
+ function protectedNow(m,p){if(!m.trainingTimingOverride199(p))return true;const s=p.attack188,t=m.attackTiming194(p);return t.protectSeconds>0&&m.t>=s.launchAt-t.protectSeconds-1e-8;}
+ P.intent=function(id,c,...a){
+  const p=this.players.find(u=>u.id===id);
+  const moving=c&&((c.type==='move'&&Number.isFinite(c.x)&&Number.isFinite(c.z)&&Math.hypot(c.x,c.z)>.05)||(c.type==='moveTo'&&Number.isFinite(c.x)&&Number.isFinite(c.z)&&p&&D(p,c)>.05));
+  if(p&&!p.bot&&c?.type==='attack'&&(c.target!==undefined||c.hardLock200===true)){
+   // Silence healing remains a friendly-target command owned by its native kit.
+   if(!(p.hero==='silence2'&&p.silence1512?.qEnd>this.t)){
+    const id=c.target199??c.target,u=this.units.find(u=>u.id===id);if(typeof id!=='string'||blocked(this,p)||!valid(this,p,u))return false;
+    const order={...c,type:'attack',autoAttack199:true,hardLock200:true,target199:id,p:{x:u.x,z:u.z}};delete order.target;
+    if(p.attack188?.phase==='windup'){
+     p.nextTarget199={order,attackId:p.attack188.id};p.nextMove199=null;return true;
+    }
+    p.nextTarget199=p.nextMove199=null;return O.intent.call(this,p.id,order,...a);
+   }
+  }
+  if(p&&!p.bot&&moving&&p.attack188?.phase==='windup'&&protectedNow(this,p)){
+   p.nextMove199={...c};p.nextTarget199=null;return true;
+  }
+  if(p&&(moving||['skill','summon','recall','heal'].includes(c?.type))){p.nextTarget199=p.nextMove199=null;}
+  return O.intent.call(this,id,c,...a);
+ };
+ P.tick=function(...a){const out=O.tick.apply(this,a);for(const p of this.players){
+  if(!p.alive||blocked(this,p)){p.nextMove199=p.nextTarget199=null;continue;}
+  if(p.attack188?.phase==='windup')continue;
+  const target=p.nextTarget199,move=p.nextMove199;p.nextTarget199=p.nextMove199=null;
+  if(target){const u=this.units.find(u=>u.id===target.order.target199);if(valid(this,p,u))O.intent.call(this,p.id,{...target.order,p:{x:u.x,z:u.z}});}
+  else if(move)O.intent.call(this,p.id,move);
+ }return out;};
+ P.snapshot=function(...a){const out=O.snapshot.apply(this,a),info=out.training176?.attackTiming194;if(training(this)&&info){
+  for(const row of info.catalog){const p=this.players.find(p=>p.hero===row.hero)||{hero:row.hero,atkCd:1/(this.c.heroes[row.hero].base.as||1)};row.defaultWindupMs=Math.round((this.attackDefault199(p)||0)*1000);row.defaultProtection='full-windup';}
+ }return out;};
+ module.exports.FeedbackTargeting199=Object.freeze({version:'1.9.9-manual-target-and-hero-timing-1',trainingOnlyOverrides:true,normalProtection:'entire windup; latest movement executes after release',profiles:PROFILES});
+})(Match,TARGETING_PROFILES199);
+/* FEEDBACK_TARGETING199_CORE_END */
+
+/* MOVEMENT_SAFETY199_BEGIN */
+(function install(Match,FOUNTAIN18){
+ const P=Match.prototype;if(P.ascalonDash199)return;
+ const O={ai:P.ai,navigate:P.navigate},D=(a,b)=>Math.hypot(a.x-b.x,a.z-b.z),point=p=>({x:p.x,z:p.z}),searches=new WeakMap(),contexts=new WeakMap(),EPS=1e-8;
+ P.structureImpactValid199=function(p,u,life){return !!(p?.alive&&u?.alive&&u.team!==p.team&&u.team!=='N'&&['hero','minion','summon','theresisClone'].includes(u.kind)&&(u.deaths||0)===life&&!u.chess23&&!this.schwarzUntargetable149m?.(u));};
+ P.ascalonDash199=function(p,aim,apply=true){
+  const start=point(p),dx=aim.x-start.x,dz=aim.z-start.z,d=Math.hypot(dx,dz),length=Math.min(4.5,d);if(!Number.isFinite(d)||d<.001)return start;
+  const angle=Math.atan2(dz,dx),step=.12;let end=start,travel=0,lastAngle=angle;
+  for(let n=0;n<40&&travel<length-EPS;n++){
+   const amount=Math.min(step,length-travel),choices=[];
+   for(const offset of [0,.35,-.35,.7,-.7,1.05,-1.05,1.4,-1.4,Math.PI/2,-Math.PI/2]){
+    const a=angle+offset,q={x:end.x+Math.cos(a)*amount,z:end.z+Math.sin(a)*amount};
+    if(!this.nav.walkClear24(q.x,q.z)||!this.nav.walkLine24(end,q)||!this.nav.walkLine24(start,q))continue;
+    const turn=Math.abs(Math.atan2(Math.sin(a-lastAngle),Math.cos(a-lastAngle))),score=Math.cos(offset)*2-turn*.25;
+    choices.push({q,a,score});
+   }
+   choices.sort((a,b)=>b.score-a.score);const next=choices[0];if(!next)break;travel+=D(end,next.q);end=next.q;lastAngle=next.a;
+  }
+  if(apply){p.x=end.x;p.z=end.z;p.dest=p.path=p.pathGoal=null;p.destStall=0;p.input={x:0,z:0};p.inputTime=0;}
+  return end;
+ };
+ P.fountainPulse199=function(source,p,n){
+  // Only the pre-existing enemy fountain guard may use these rules. Normal
+  // crystal attacks and towers still traverse the ordinary combat shield path.
+  const defending=p.team==='A'?'E':'A';
+  if(source?.kind!=='base'||source.team!==defending||!FOUNTAIN18.contains(this.map,defending,p))return false;
+  const previous=this.fountainPulseTarget199;
+  this.fountainPulseTarget199=p.id;
+  try{return this.damage(source,p,n,false,true,null,true);}finally{this.fountainPulseTarget199=previous;}
+ };
+ function theresis(p){return p?.kind==='hero'&&p.hero==='theresis'&&p.bot&&p.alive;}
+ P.theresisSearch199=function(p){const s=searches.get(p);return s?{last:{...s.last},until:s.until,arrived:s.arrived}:null;};
+ P.ai=function(p,dt,...args){
+  if(!theresis(p))return O.ai.call(this,p,dt,...args);
+  const visible=this.enemies(p,Math.max(26,(p.range||8)+4)).filter(u=>['hero','minion','camp','crab'].includes(u.kind));
+  const target=visible.find(u=>u.id===p.target)||visible.find(u=>u.kind==='hero');
+  if(target){searches.set(p,{last:point(target),until:this.t+1.8,arrived:false});return O.ai.call(this,p,dt,...args);}
+  const s=searches.get(p);
+  if(visible.length||!s||this.t>s.until){if(s&&this.t>s.until){searches.delete(p);p.path=null;p.pathTime=0;}return O.ai.call(this,p,dt,...args);}
+  // Never dereference the hidden target's present position. Every search goal
+  // below is a value copy captured during actual shared-team visibility.
+  p.target=null;p.attackUntil=0;contexts.set(p,s);
+  try{return O.ai.call(this,p,dt,...args);}finally{contexts.delete(p);}
+ };
+ P.navigate=function(p,goal,dt,...args){
+  const s=contexts.get(p),mode=this.aiState198?.(p)?.mode;
+  if(s&&mode==='fight'){
+   p.target=null;p.attackUntil=0;
+   if(D(p,s.last)<=1.3){s.arrived=true;p.goal=null;p.path=null;p.pathTime=0;p.anim='idle';return false;}
+   p.goal=point(s.last);return O.navigate.call(this,p,p.goal,dt,...args);
+  }
+  return O.navigate.call(this,p,goal,dt,...args);
+ };
+ module.exports.MovementSafety199=Object.freeze({version:199,ascalonDash:4.5,ascalonWallSlide:true,theresisSearchSeconds:1.8,towerProjectilesKeepLock:true,fountainIgnoresCombatShields:true,fountainStopsLethalPassives:true,fountainPreservesUnactableInvulnerability:true});
+})(Match,FOUNTAIN18);
+/* MOVEMENT_SAFETY199_END */

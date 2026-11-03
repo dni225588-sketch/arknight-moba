@@ -1,4 +1,10 @@
-# 1.9.7 原生发行源码
+# 原生发行源码
+
+1.9.9 的完整维护源码位于 [pc/](pc/README.md) 和 [android/](android/README.md)，直接使用仓库 `game/`，不依赖作者电脑上的旧构建目录。PC 默认构建到 `dist/pc`，Android 默认生成无签名产物到 `dist/android`；正式签名仅从仓库外显式提供。
+
+最新平台工具分别验证资源清单、源路径、全新输出和内容身份，拒绝覆盖源目录或旧构建。PC 源码测试可验证 C# 编译、主题与缓存；Android 的 Java／JS 桥接测试无需签名密钥。详见各自 README。已交付安装包哈希和 Android 尚未真机验证等边界记录在 [1.9.9 说明](../docs/releases/1.9.9.md)。
+
+## 保留的 1.9.7 历史模板
 
 `release197/` 保存本次 PC 启动器、Android Java、页面壳、资源、原生测试和打包脚本。游戏与资源统一取仓库 `game/`；此处不再复制一份大型素材。签名私钥、SDK、Node 可执行文件、Radmin 安装器和 APK/EXE 均不进入 Git。
 

@@ -1,0 +1,26 @@
+/var/log/ark-moba/application.log {
+    daily
+    rotate 14
+    maxsize 20M
+    compress
+    delaycompress
+    missingok
+    notifempty
+    copytruncate
+    su ark-moba ark-moba
+}
+/var/log/ark-moba/nginx-access.log /var/log/ark-moba/nginx-error.log {
+    daily
+    rotate 14
+    maxsize 20M
+    compress
+    delaycompress
+    missingok
+    notifempty
+    su root adm
+    create 0640 root adm
+    sharedscripts
+    postrotate
+        if test -s /run/nginx.pid; then kill -USR1 "$(cat /run/nginx.pid)" 2>/dev/null || true; fi
+    endscript
+}

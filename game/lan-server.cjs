@@ -22,7 +22,7 @@ lanStartupLog('Server loading; pid '+process.pid+'; runtime '+process.version);
 const {Match,validateRoster,Balance149k,ReplayStaticPerformance173}=require('./lan-core.cjs');const dir=__dirname,port=Number(process.argv.includes('--port')?process.argv[process.argv.indexOf('--port')+1]:process.env.PORT||8787),config=JSON.parse(fs.readFileSync(path.join(dir,'lan-config.json'),'utf8'));
 /* MAPS_RETIRED171: archived templates serve existing user maps only. */
 const studioSources171={...config.archivedMaps171,...config.maps17};
-const BUILD13="ark-moba-release-197";let lastRequest13=Date.now();const rooms=new Map(),tokens=new Map();let tick41=0;const json=(res,status,value)=>{res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'});res.end(JSON.stringify(value));};
+const BUILD13="ark-moba-release-199";let lastRequest13=Date.now();const rooms=new Map(),tokens=new Map();let tick41=0;const json=(res,status,value)=>{res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'});res.end(JSON.stringify(value));};
 const joinUrls=Object.values(os.networkInterfaces()).flat().filter(v=>v&&v.family==='IPv4'&&!v.internal).map(v=>'http://'+v.address+':'+port);
 const balanceFile149k=path.join(process.env.ARK_BALANCE_SETTINGS_DIR||path.join(process.env.LOCALAPPDATA||os.homedir(),'Arknight MOBA'),'balance149k.json');
 try{if(fs.existsSync(balanceFile149k))config.balance149k=Balance149k.normalize(JSON.parse(fs.readFileSync(balanceFile149k,'utf8')),config.heroes);}catch(e){lanStartupLog('Balance profile ignored: '+e.message);}
@@ -190,8 +190,8 @@ function installDraftServer149s(){
  return {connectedDraft149s,validateLobby149s,startMatchDraft149s,beginDraft149s,cancelDraft149s,tickDraft149s};
 }
 const {connectedDraft149s,validateLobby149s,startMatchDraft149s,beginDraft149s,cancelDraft149s,tickDraft149s}=installDraftServer149s();
-const publicRoom=r=>({squads166:r.match?.squads166||r.draft149s?.snapshot()?.squads166||null,balance149k:r.balance149k||config.balance149k,mapId:r.mapId,mapName:config.maps17[r.mapId].map.name,code:r.code,host:r.host,joinUrls,fillAI:r.fillAI!==false,dev:r.dev===true,started:!!r.match,phase:r.phase||'waiting',bpEnabled:r.bpEnabled!==false,draft149s:r.phase!=='playing'&&r.draft149s?r.draft149s.snapshot(Date.now()):null,loading:r.loading||{},countdown:r.phase==='countdown'?Math.max(1,Math.ceil((r.playAt-Date.now())/1000)):0,loadingExpired:!!r.loadingExpired,players:r.players.map(p=>({id:p.id,name:p.name,hero:p.hero,team:p.team,summons:p.summons.slice(),ready:p.ready,connected:Date.now()-p.seen<15000&&(r.phase!=='draft'||p.draftDisconnected149s!==true)})),capacity:roomTeamSize149h(r)*2,teamSize:roomTeamSize149h(r),mode:config.maps17[r.mapId].map.mode||'standard'});
-function broadcast(r){const room=publicRoom(r),snaps={};for(const p of r.players){if(!p.stream||p.stream.destroyed||p.stream.writableLength>4e6)continue;if(p.deltaStream147!==p.stream){p.delta147={};p.deltaStream147=p.stream;}let msg={room};if(r.match){const snap=snaps[p.team]||(snaps[p.team]=r.match.snapshot(p.team));if(p.d41){p.delta147.phase=r.phase;p.delta147.tick41=r.tick41;msg={room,snapshot:buildDelta41(p.delta147,p.team,snap),delta:true};}else msg.snapshot=snap;}p.stream.write('data: '+JSON.stringify(msg)+'\n\n');}}
+const publicRoom=r=>({...lobby199.meta(r),squads166:r.match?.squads166||r.draft149s?.snapshot()?.squads166||null,balance149k:r.balance149k||config.balance149k,mapId:r.mapId,mapName:config.maps17[r.mapId].map.name,code:r.code,host:r.host,joinUrls,fillAI:r.fillAI!==false,dev:r.dev===true,started:!!r.match,phase:r.phase||'waiting',bpEnabled:r.bpEnabled!==false,draft149s:r.phase!=='playing'&&r.draft149s?r.draft149s.snapshot(Date.now()):null,loading:r.loading||{},countdown:r.phase==='countdown'?Math.max(1,Math.ceil((r.playAt-Date.now())/1000)):0,loadingExpired:!!r.loadingExpired,players:r.players.map(p=>({id:p.id,name:p.name,hero:p.hero,team:p.team,summons:p.summons.slice(),ready:p.ready,connected:Date.now()-p.seen<15000&&(r.phase!=='draft'||p.draftDisconnected149s!==true)})),capacity:roomTeamSize149h(r)*2,teamSize:roomTeamSize149h(r),mode:config.maps17[r.mapId].map.mode||'standard'});
+function broadcast(r){lobby199.capture(r);const room=publicRoom(r),snaps={};for(const p of r.players){if(!p.stream||p.stream.destroyed||p.stream.writableLength>4e6)continue;if(p.deltaStream147!==p.stream){p.delta147={};p.deltaStream147=p.stream;}let msg={room};if(r.match){const snap=snaps[p.team]||(snaps[p.team]=r.match.snapshot(p.team));if(p.d41){p.delta147.phase=r.phase;p.delta147.tick41=r.tick41;msg={room,snapshot:buildDelta41(p.delta147,p.team,snap),delta:true};}else msg.snapshot=snap;}p.stream.write('data: '+JSON.stringify(msg)+'\n\n');}}
 /* ==== v41 增量同步 ====
  原状态：每帧全量重发（roster 1.9KB + vision 1.1KB + 29 个单位的约 50 个字段），
  单条约 10KB @10Hz；10 人房服务器上行约 1MB/s —— 这是联机卡顿的主因。
@@ -512,7 +512,7 @@ async function replayRoute165(req,res,url){
  if(!url.pathname.startsWith('/api/replays165'))return false;
  if(req.method!=='GET'){json(res,405,{error:'只读回放接口'});return true;}
  const auth=credential(req),local=['127.0.0.1','::1','::ffff:127.0.0.1'].includes(req.socket.remoteAddress),token=(req.headers.authorization||'').replace(/^Bearer /,'');
- const allowed=id=>{const own=replayOwners165.get(id);if(own?.r?.match&&!own.r.match.replay165?.done)return false;return local||!!own?.players.includes(token);};
+ const allowed=id=>{const own=replayOwners165.get(id);if(own?.r?.match&&!own.r.match.replay165?.done)return false;return (!lobby199.publicMode&&local)||!!own?.players.includes(token);};
  if(url.pathname==='/api/replays165'){
   const rows=[];for(const f of await fs.promises.readdir(replayRoot165).catch(()=>[])){if(!/^[a-zA-Z0-9-]+$/.test(f)||!allowed(f))continue;try{rows.push(JSON.parse(await fs.promises.readFile(path.join(replayRoot165,f,'meta.json'),'utf8')));}catch{}}
   json(res,200,{replays:rows.sort((a,b)=>b.created-a.created),recording:auth?.r?.replayId165||null});return true;
@@ -525,15 +525,108 @@ async function replayRoute165(req,res,url){
  res.writeHead(200,{'Content-Type':'application/gzip','Cache-Control':'no-store'});fs.createReadStream(file).pipe(res);return true;
 }
 
+/* PUBLIC_LOBBY199_BEGIN */
+const lobby199=(function install(){
+ const publicMode=process.env.ARK_PUBLIC_MODE==='1',num=(k,f,min,max)=>{const v=Number(process.env[k]);return Number.isFinite(v)&&v>=min&&v<=max?Math.trunc(v):f;};
+ const limits={rooms:num('ARK_MAX_ROOMS',publicMode?4:16,1,16),spectatorsPerRoom:num('ARK_MAX_SPECTATORS',4,1,16),delaySeconds:10,snapshotHz:4,bufferBytesPerRoom:8*1024*1024,emptyRoomSeconds:num('ARK_EMPTY_ROOM_SECONDS',publicMode?120:600,60,3600)};
+ const metadata=new WeakMap(),buffers=new WeakMap(),prepared=new WeakMap(),createdRooms=new WeakMap(),reservations=new WeakSet(),spectators=new Map(),buckets=new Map();let pendingCreates=0;
+ const createdAt=Date.now(),denied=(message,status=403)=>{const e=new Error(message);e.statusCode=status;throw e;};
+ const text=(v,f,max=32)=>{if(v==null||v==='')return f;if(typeof v!=='string'||v.length>max||/[<>\x00-\x1f]/.test(v))denied('房间名称格式不正确',400);return v.trim()||f;};
+ const token=req=>req.headers.authorization?.replace(/^Bearer /,'')||new URL(req.url,'http://local').searchParams.get('token');
+ const ip=req=>{const remote=req.socket.remoteAddress||'unknown';if(publicMode&&process.env.ARK_TRUST_PROXY==='1'&&['127.0.0.1','::1','::ffff:127.0.0.1'].includes(remote)){const real=req.headers['x-real-ip'];if(typeof real==='string'&&require('node:net').isIP(real))return real;}return remote;};
+ function rate(req,kind,max){if(!publicMode)return;const key=ip(req)+'|'+kind,now=Date.now(),v=buckets.get(key);if(!v||now-v.at>=60000){buckets.set(key,{at:now,n:1});return;}if(++v.n>max)denied('操作过于频繁，请稍后重试',429);}
+ function pass(value){if(value==null||value==='')return null;if(typeof value!=='string'||value.length>128)denied('房间密码格式不正确',400);return value;}
+ const derive=(p,salt)=>new Promise((resolve,reject)=>crypto.scrypt(p,salt,32,(e,key)=>e?reject(e):resolve(key)));
+ async function password(value){const p=pass(value);if(p===null)return null;const salt=crypto.randomBytes(16),key=await derive(p,salt);return{salt,key};}
+ async function authorize(r,value){const entry=metadata.get(r)?.password;if(!entry)return;const p=pass(value);if(p===null)denied('房间密码不正确');const key=await derive(p,entry.salt);if(!crypto.timingSafeEqual(entry.key,key))denied('房间密码不正确');}
+ const viewers=r=>[...spectators.values()].filter(s=>s.r===r&&Date.now()-s.seen<45000).length;
+ function meta(r){const v=metadata.get(r);return{name:v?.name||'房间 '+r.code,visibility:v?.visibility||'public',passwordProtected:!!v?.password,spectators:viewers(r),spectatorDelaySeconds:limits.delaySeconds};}
+ function listRoom(r){const info=meta(r),players=r.players.map(p=>({id:p.id,name:p.name,hero:p.hero,team:p.team,ready:!!p.ready,connected:Date.now()-p.seen<15000}));return{...info,code:r.code,mapId:r.mapId,mapName:config.maps17[r.mapId]?.map.name||'',phase:r.match?.result?'ended':r.phase||'waiting',started:!!r.match,count:players.length,players,capacity:roomTeamSize149h(r)*2,onlinePlayers:players.filter(p=>p.connected).length,updatedAt:Date.now(),latencyMs:null};}
+ function lobby(){const list=[...rooms.values()].filter(r=>meta(r).visibility==='public').map(listRoom);return{rooms:list,publicMode,limits:{...limits},serverTime:Date.now(),stats:{rooms:rooms.size,publicRooms:list.length,onlinePlayers:[...rooms.values()].reduce((n,r)=>n+r.players.filter(p=>Date.now()-p.seen<15000).length,0),spectators:spectators.size,spectatorBufferBytes:[...rooms.values()].reduce((n,r)=>n+(buffers.get(r)?.bytes||0),0),spectatorBufferFrames:[...rooms.values()].reduce((n,r)=>n+(buffers.get(r)?.frames.length||0),0),uptimeSeconds:Math.floor((Date.now()-createdAt)/1000)}};}
+ function abort(req){if(reservations.has(req)){reservations.delete(req);pendingCreates--;}const r=createdRooms.get(req);if(r&&!r.players.length&&rooms.get(r.code)===r)rooms.delete(r.code);createdRooms.delete(req);}
+ async function guard(req,action,b){
+  if(!b||typeof b!=='object'||Array.isArray(b))denied('请求格式不正确',400);
+  if(publicMode){
+   if(action==='balance149k'||['admin','training','editor','debug','dev'].includes(action))denied('公网房间不提供调试或管理写入');
+   if((action==='create'||action==='options')&&b.dev===true)denied('公网房间不能开启沙盒');
+   if(action==='command'&&(!['move','moveTo','attack','skill','learn','buy','sell','recall','recallCancel','heal','summon','item160','cost','buyHarvester','beacon1512','autoEquip171','customBuild171','costAi159G','evolveLogos195'].includes(b.type)||b.refreshObjective164!==undefined||b.costWave100!==undefined))denied('公网房间禁止调试指令');
+  }
+  if(action==='create'){
+   rate(req,'create',num('ARK_CREATE_RATE',4,1,60));if(rooms.size+pendingCreates>=limits.rooms)denied('服务器房间数量已满',429);
+   const visibility=b.visibility==null?'public':b.visibility;if(!['public','private'].includes(visibility))denied('房间公开状态无效',400);
+   const name=text(b.roomName,'房间',32);reservations.add(req);pendingCreates++;
+   try{const hashed=await password(b.password);delete b.password;prepared.set(b,{name,visibility,password:hashed});}catch(e){abort(req);throw e;}
+  }else if(action==='join'){
+   rate(req,'join',num('ARK_JOIN_RATE',30,1,180));const r=rooms.get(String(b.code));if(!r)denied('找不到房间',404);await authorize(r,b.password);delete b.password;if(rooms.get(r.code)!==r)denied('房间已关闭',410);
+  }
+ }
+ function created(r,b,req){abort(req);createdRooms.set(req,r);const v=prepared.get(b)||{name:'房间',visibility:'public',password:null};metadata.set(r,v);prepared.delete(b);if(publicMode)r.dev=false;}
+ function roomConfig(r){const c=roomConfig149h(r);return{balance149k:c.balance149k,balance:c.balance,heroes:c.heroes,items:c.items,shop160:c.shop160,map:c.map,solids:c.solids};}
+ function remove(s,reason='left'){if(!spectators.delete(s.token))return;if(s.stream&&!s.stream.destroyed){try{s.stream.write('data: '+JSON.stringify({role:'spectator',spectator:true,delayed:true,state:'ended',reason,delaySeconds:limits.delaySeconds,serverTime:Date.now()})+'\n\n');s.stream.end();}catch{}}s.stream=null;}
+ function capture(r){
+  if(!r.match||r.phase!=='playing')return;const now=Date.now();let b=buffers.get(r);if(!b){b={frames:[],bytes:0,last:0};buffers.set(r,b);}if(now-b.last<250)return;b.last=now;
+  const snapshot=r.match.snapshot(),jsonText=JSON.stringify(snapshot),size=Buffer.byteLength(jsonText);if(size>1024*1024)return;
+  const frame={at:now,json:jsonText,size,winner:snapshot.winner||null};b.frames.push(frame);b.bytes+=size;
+  while(b.frames.length>64||b.bytes>limits.bufferBytesPerRoom||b.frames.length>1&&now-b.frames[0].at>16000){const old=b.frames.shift();b.bytes-=old.size;}
+ }
+ function send(s,force=false){
+  const stream=s.stream;if(!stream||stream.destroyed)return;
+  if(stream.writableLength>512*1024){remove(s,'slow-connection');return;}
+  const now=Date.now(),b=buffers.get(s.r),cut=now-limits.delaySeconds*1000,frame=b?.frames.findLast(f=>f.at<=cut);
+  if(frame&&frame.at===s.lastFrame&&!force)return;if(!frame&&!force&&now-s.sentAt<1000)return;
+  const packet={role:'spectator',spectator:true,delaySeconds:limits.delaySeconds,delayed:true,state:frame?(frame.winner?'ended':'playing'):s.r.match?'buffering':'waiting',room:publicRoom(s.r),serverTime:now,...(frame?{sourceTime:frame.at}:{})};
+  try{const prefix=JSON.stringify(packet);stream.write('data: '+(frame?prefix.slice(0,-1)+',"snapshot":'+frame.json+'}':prefix)+'\n\n');s.lastFrame=frame?.at||0;s.sentAt=now;s.seen=now;}catch{remove(s,'disconnected');}
+ }
+ async function route(req,res,url){
+  if(publicMode&&((url.pathname.startsWith('/api/editor')&&req.method!=='GET')||url.pathname==='/api/ui-theme')){json(res,403,{error:'公网服务不提供本地管理写入'});return true;}
+  if(req.method==='GET'&&url.pathname==='/api/lobby'){json(res,200,lobby());return true;}
+  if(req.method==='GET'&&url.pathname==='/api/status'){json(res,200,{build:BUILD13,joinUrls:publicMode?[]:joinUrls,maps:Object.values(config.maps17).map(c=>({id:c.map.id,name:c.map.name,mode:c.map.mode||'standard',teamSize:c.map.teamSize===1||c.map.mode==='duel'?1:5,capacity:c.map.teamSize===1||c.map.mode==='duel'?2:10})),version:config.map.version,rooms:lobby().rooms,publicMode});return true;}
+  if(req.method==='GET'&&url.pathname==='/api/spectator-stream'){
+   const s=spectators.get(token(req));if(!s){json(res,401,{error:'观战凭据失效'});return true;}if(!rooms.has(s.r.code)){remove(s,'room-closed');json(res,410,{error:'房间已关闭'});return true;}
+   if(s.stream)s.stream.end();s.stream=res;s.seen=Date.now();res.writeHead(200,{'Content-Type':'text/event-stream','Cache-Control':'no-cache, no-store','Connection':'keep-alive','X-Accel-Buffering':'no'});res.write('retry: 2000\n\n');req.on('close',()=>{if(s.stream===res)s.stream=null;});send(s,true);return true;
+  }
+  if(req.method==='GET'&&url.pathname==='/api/events'&&spectators.has(token(req))){json(res,403,{error:'观战请使用只读延迟频道'});return true;}
+  return false;
+ }
+ async function action(req,res,url,b,action){
+  if(action==='spectate'){
+   rate(req,'spectate',num('ARK_SPECTATE_RATE',20,1,180));const r=rooms.get(String(b.code));if(!r)denied('找不到房间',404);await authorize(r,b.password);delete b.password;if(rooms.get(r.code)!==r)denied('房间已关闭',410);
+   if(viewers(r)>=limits.spectatorsPerRoom)denied('观战席已满',429);
+   const tok=crypto.randomBytes(32).toString('hex'),s={token:tok,r,name:text(b.name,'观战者',24),seen:Date.now(),stream:null,lastFrame:0,sentAt:0};spectators.set(tok,s);
+   json(res,200,{token:tok,code:r.code,role:'spectator',delaySeconds:limits.delaySeconds,room:publicRoom(r),protocol:PROTOCOL});return true;
+  }
+  const s=spectators.get(token(req));
+  if(s){s.seen=Date.now();if(!rooms.has(s.r.code)){remove(s,'room-closed');denied('房间已关闭',410);}
+   if(['spectator-heartbeat','heartbeat'].includes(action)){json(res,200,{room:publicRoom(s.r),role:'spectator',delaySeconds:limits.delaySeconds,serverTime:Date.now(),protocol:PROTOCOL});return true;}
+   if(['spectator-config','config'].includes(action)){json(res,200,roomConfig(s.r));return true;}
+   if(['spectator-leave','leave'].includes(action)){const code=s.r.code;remove(s);json(res,200,{ok:true,code,role:'spectator'});return true;}
+   denied('观战者只有只读权限');
+  }
+  if(action.startsWith('spectator-'))denied('观战凭据失效',401);
+  await guard(req,action,b);return false;
+ }
+ function safeError(e){const message=String(e?.message||'请求失败');return publicMode&&(/[A-Za-z]:[\\/]|(?:^|\s)\/(?:home|usr|var|tmp)\/|node:/.test(message))?'服务暂不可用，请稍后重试':message;}
+ function maintain(){const now=Date.now();for(const [key,b]of buckets)if(now-b.at>120000)buckets.delete(key);
+  for(const r of rooms.values()){
+   const online=r.players.filter(p=>now-p.seen<15000);if(!online.some(p=>p.id===r.host)&&online.length)r.host=online[0].id;
+   if(publicMode&&r.players.every(p=>now-p.seen>limits.emptyRoomSeconds*1000)){r.match?.finishReplay165?.('房间空闲结束');for(const p of r.players){tokens.delete(p.token);p.stream?.end();}rooms.delete(r.code);}
+  }
+  for(const s of spectators.values()){if(!rooms.has(s.r.code)){remove(s,'room-closed');continue;}if(now-s.seen>45000&&!s.stream){remove(s,'expired');continue;}send(s);}
+ }
+ const maintenance=setInterval(maintain,250);maintenance.unref();
+ function cors(req,res,url){if(!publicMode||!url.pathname.startsWith('/api/'))return false;res.setHeader('Access-Control-Allow-Origin','*');res.setHeader('Access-Control-Allow-Methods','GET,POST,OPTIONS');res.setHeader('Access-Control-Allow-Headers','Authorization,Content-Type');res.setHeader('Access-Control-Max-Age','600');if(req.method==='OPTIONS'){res.writeHead(204);res.end();return true;}return false;}
+ return{publicMode,meta,lobby,guard,created,abort,authorize,route,action,capture,safeError,cors,close(){clearInterval(maintenance);for(const s of spectators.values())remove(s,'server-closed');}};
+})();
+/* PUBLIC_LOBBY199_END */
 const server=http.createServer(async(req,res)=>{
- try{lastRequest13=Date.now();const url=new URL(req.url,'http://local');if(!validOrigin(req)){json(res,403,{error:'请从同一个联机地址打开游戏'});return;}
-  if(await replayRoute165(req,res,url))return;if(await themeRoute26(req,res,url))return;if(await studioRoute157(req,res,url))return;if(await studioRoute25(req,res,url))return;
+ try{lastRequest13=Date.now();const url=new URL(req.url,'http://local');if(lobby199.cors(req,res,url))return;if(!(lobby199.publicMode&&url.pathname.startsWith('/api/'))&&!validOrigin(req)){json(res,403,{error:'请从同一个联机地址打开游戏'});return;}
+  if(await lobby199.route(req,res,url))return;if(await replayRoute165(req,res,url))return;if(await themeRoute26(req,res,url))return;if(await studioRoute157(req,res,url))return;if(await studioRoute25(req,res,url))return;
   if(req.method==='GET'&&url.pathname==='/api/status'){json(res,200,{build:BUILD13,joinUrls,maps:Object.values(config.maps17).map(c=>({id:c.map.id,name:c.map.name,mode:c.map.mode||'standard',teamSize:c.map.teamSize===1||c.map.mode==='duel'?1:5,capacity:c.map.teamSize===1||c.map.mode==='duel'?2:10})),version:config.map.version,rooms:[...rooms.values()].map(publicRoom)});return;}
   if(req.method==='GET'&&url.pathname==='/api/events'){const a=credential(req);if(!a){json(res,401,{error:'房间凭据失效'});return;}const {r,p}=a;p.seen=Date.now();p.draftDisconnected149s=false;if(p.stream)p.stream.end();res.writeHead(200,{'Content-Type':'text/event-stream','Cache-Control':'no-cache','Connection':'keep-alive','X-Accel-Buffering':'no'});res.write('retry: 1500\n\n');p.stream=res;req.on('close',()=>{if(p.stream===res){p.stream=null;p.draftDisconnected149s=true;if(r.phase==='draft'){tickDraft149s(r);broadcast(r);}}});broadcast(r);return;}
-  if(req.method==='POST'&&url.pathname.startsWith('/api/')){const b=await body(req),action=url.pathname.slice(5);
+  if(req.method==='POST'&&url.pathname.startsWith('/api/')){const b=await body(req),action=url.pathname.slice(5);if(await lobby199.action(req,res,url,b,action))return;
    if(action==='create'||action==='join'){
     requirePlayable149x(b.hero);
-    let r;if(action==='create'){if(b.mapId!==undefined&&!Object.hasOwn(config.maps17,b.mapId))throw Error('无效的地图');if(rooms.size>=16)throw Error('服务器房间数量已满');let code;do{code=crypto.randomInt(100000,999999).toString();}while(rooms.has(code));r={code,mapId:b.mapId||config.map.id,players:[],host:null,match:null,fillAI:b.fillAI!==false,bpEnabled:b.bpEnabled!==false,dev:b.dev===true,balance149k:JSON.parse(JSON.stringify(config.balance149k)),created:Date.now()};rooms.set(code,r);}else{r=rooms.get(String(b.code));if(!r)throw Error('找不到房间');if(r.match||r.phase==='draft')throw Error('对局或 BP 已经开始，请等待下一局');}
+    let r;if(action==='create'){if(b.mapId!==undefined&&!Object.hasOwn(config.maps17,b.mapId))throw Error('无效的地图');if(rooms.size>=16)throw Error('服务器房间数量已满');let code;do{code=crypto.randomInt(100000,999999).toString();}while(rooms.has(code));r={code,mapId:b.mapId||config.map.id,players:[],host:null,match:null,fillAI:b.fillAI!==false,bpEnabled:b.bpEnabled!==false,dev:b.dev===true,balance149k:JSON.parse(JSON.stringify(config.balance149k)),created:Date.now()};rooms.set(code,r);lobby199.created(r,b,req);}else{r=rooms.get(String(b.code));if(!r)throw Error('找不到房间');if(r.match||r.phase==='draft')throw Error('对局或 BP 已经开始，请等待下一局');}
     const p=makePlayer(r,b);if(!r.host)r.host=p.id;json(res,200,{token:p.token,id:p.id,room:publicRoom(r),protocol:PROTOCOL});broadcast(r);return;
    }
    const a=credential(req);if(!a){json(res,401,{error:'请重新加入房间'});return;}const {r,p}=a;p.seen=Date.now();
@@ -563,7 +656,7 @@ const server=http.createServer(async(req,res)=>{
   if(req.method==='GET'&&/^\/assets\/[a-zA-Z0-9._-]+$/.test(url.pathname)){const name=url.pathname.slice(8),p=path.join(dir,'assets',name);if(!fs.existsSync(p)){res.writeHead(404);res.end();return;}const ext=path.extname(p),mime={'.svg':'image/svg+xml','.js':'text/javascript','.png':'image/png','.webp':'image/webp','.jpg':'image/jpeg','.wav':'audio/wav','.mp3':'audio/mpeg','.ogg':'audio/ogg','.txt':'text/plain','.json':'application/json'}[ext]||'application/octet-stream';res.writeHead(200,{'Content-Type':mime,'Cache-Control':'public, max-age=3600'});fs.createReadStream(p).pipe(res);return;}
   if(req.method==='GET'&&['/','/moba_single.html','/启动_灰烬交汇.html'].includes(decodeURIComponent(url.pathname))){const file=path.join(dir,'moba_single.html');res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache','Content-Length':fs.statSync(file).size});fs.createReadStream(file).pipe(res);return;}
   json(res,404,{error:'不存在此页面'});
- }catch(e){if(!res.headersSent)json(res,400,{error:e.message});else res.end();}
+ }catch(e){lobby199.abort(req);if(!res.headersSent)json(res,e.statusCode||400,{error:lobby199.safeError(e)});else res.end();}
 });
 if((process.argv.includes('--managed-host')||process.env.ARK_MANAGED_HOST==='1'))setInterval(()=>{if(Date.now()-lastRequest13>180000&&![...rooms.values()].some(r=>r.players.some(p=>Date.now()-p.seen<20000)))close();},15000).unref();
 let last=performance.now(),acc=0,ticks=0;
@@ -573,7 +666,7 @@ const timer=setInterval(()=>{const now=performance.now();acc+=Math.min(.25,(now-
  if(r.match){if(r.phase==='loading'){const pending=r.players.filter(p=>(r.loading[p.id]||0)<100);if(Date.now()-r.loadingSince>35000){r.loadingExpired=true;for(const p of pending)r.excluded.add(p.id);}if(pending.every(p=>Date.now()-p.seen>15000||r.excluded.has(p.id))){r.phase='countdown';r.playAt=Date.now()+3000;}}if(r.phase==='countdown'&&Date.now()>=r.playAt)r.phase='playing';if(r.phase==='playing')r.match.tick(.05);}
  if(r.players.every(p=>Date.now()-p.seen>600000)){r.match?.finishReplay165?.("房间超时结束");for(const p of r.players){tokens.delete(p.token);p.stream?.end();}rooms.delete(r.code);}
  }for(const r of rooms.values()){r.tick41=++tick41;broadcast(r);}}},25);
-server.listen(port,'0.0.0.0',()=>{lanStartupLog('Listening on port '+port+'; '+joinUrls.join(', '));console.log('灰烬交汇 · 局域网 5v5 已启动');console.log('本机：http://localhost:'+port);for(const arr of Object.values(os.networkInterfaces()))for(const v of arr||[])if(v.family==='IPv4'&&!v.internal)console.log('好友连接：http://'+v.address+':'+port);console.log('保持此窗口开启。房主与朋友打开同一地址，创建/加入房间后准备。');});
+server.listen(port,process.env.ARK_BIND_HOST||'0.0.0.0',()=>{lanStartupLog('Listening on port '+port+'; '+joinUrls.join(', '));console.log('灰烬交汇 · 局域网 5v5 已启动');console.log('本机：http://localhost:'+port);for(const arr of Object.values(os.networkInterfaces()))for(const v of arr||[])if(v.family==='IPv4'&&!v.internal)console.log('好友连接：http://'+v.address+':'+port);console.log('保持此窗口开启。房主与朋友打开同一地址，创建/加入房间后准备。');});
 server.on('listening',()=>{if(process.platform==='win32'&&process.env.ARK_OPEN_BROWSER==='1'&&!process.argv.includes('--managed-host'))require('child_process').execFile('rundll32.exe',['url.dll,FileProtocolHandler','http://localhost:'+port+'/?lan=1'],()=>{});});
 server.on('error',e=>{lanStartupLog(e.stack||e.message);console.error(e.code==='EADDRINUSE'?'端口已被占用。请关闭之前的联机窗口，或修改 PORT 后重试。':e.message);clearInterval(timer);process.exitCode=1;});
-async function close(){clearInterval(timer);for(const r of rooms.values())r.match?.finishReplay165?.('服务器关闭');await Promise.allSettled([...replayWrites165]);for(const r of rooms.values())for(const p of r.players)p.stream?.end();server.close(()=>process.exit(0));}process.on('SIGINT',close);process.on('SIGTERM',close);
+async function close(){lobby199.close();clearInterval(timer);for(const r of rooms.values())r.match?.finishReplay165?.('服务器关闭');await Promise.allSettled([...replayWrites165]);for(const r of rooms.values())for(const p of r.players)p.stream?.end();server.close(()=>process.exit(0));}process.on('SIGINT',close);process.on('SIGTERM',close);

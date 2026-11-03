@@ -109,7 +109,7 @@ async function warmed(){const h=harness();await h.preload();return h;}
   // Preserve the later embedded Viviana core around A's pure installer proof.
   // Its inverse must reproduce every installed byte first. No Match input or
   // sound harness source is changed, and B/C/audio transforms remain intact.
-  const V=require('../art-source/viviana196/patch-core.cjs'),buildCore=s=>{if(!s.includes(V.BEGIN))return A.buildBrowserCore(s);const bare=V.stripRuntime(s);assert.equal(V.patchRuntime(bare),s,'Exact installed Viviana core inverse required');return V.patchRuntime(A.buildBrowserCore(bare));};
+  const V=require('../art-source/viviana196/patch-core.cjs'),layers=require('./client199-proof-layers.cjs'),buildCore=s=>layers.runtime(s,source=>{if(!source.includes(V.BEGIN))return A.buildBrowserCore(source);const bare=V.stripRuntime(source);assert.equal(V.patchRuntime(bare),source,'Exact installed Viviana core inverse required');return V.patchRuntime(A.buildBrowserCore(bare));});
   const compose=s=>C.buildRuntime(P.buildRuntime(B.buildRuntime(buildCore(s),cfg,bmeta).out));const once=compose(source);assert.equal(compose(once),once);assert.throws(()=>P.buildRuntime('var x=1;'),/anchor/);assert.throws(()=>P.buildRuntime('window.__EXPANSION.ready=true;window.__EXPANSION.ready=true;'),/anchor/);
  });
  const report={passed:true,tests:results.length,results,clips:P.validateAssets(),nativeSource:nativeSourceStatus,api:'buildRuntime(source, meta=readAudioMeta()) -> string',productionWrites:false,note:'VM tests execute the real authored client block with instrumented WebAudio nodes, plus real Match snapshots. This verifies scheduling and disposal, not physical loudspeaker output.'};
