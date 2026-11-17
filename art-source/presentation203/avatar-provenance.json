@@ -1,0 +1,37 @@
+{
+  "version": 203,
+  "scope": "Two native-avatar registrations and renderer routes only; full PORTRAITS19, DRAFT/E2/deployment art and model/FX data unchanged.",
+  "originalRuntimeSHA256": "44c555813dc1337f80ae263d33a89ff8bb0e1b62b87a1c28562746476bb2729c",
+  "avatars": [
+    {
+      "hero": "theresis",
+      "src": "assets/88581363b96ccb6e42dc5a0e8a375a04523ff87e7263ab3a9a8c31b79d0c328c.png",
+      "width": 180,
+      "height": 180,
+      "fit": "contain",
+      "position": "50% 50%",
+      "bytes": 61354,
+      "sha256": "88581363b96ccb6e42dc5a0e8a375a04523ff87e7263ab3a9a8c31b79d0c328c",
+      "source": "Existing original native avatar in frozen2.0.2 game manifest; no full-illustration crop or new extraction.",
+      "manifest": "game/assets-manifest.json"
+    },
+    {
+      "hero": "kaltsit",
+      "src": "assets/6a64cf1f991db756140ce4914419670a97be0745bd9d207f5cdfcf9e14d5b64b.png",
+      "width": 180,
+      "height": 180,
+      "fit": "contain",
+      "position": "50% 50%",
+      "bytes": 56619,
+      "sha256": "6a64cf1f991db756140ce4914419670a97be0745bd9d207f5cdfcf9e14d5b64b",
+      "source": "Existing original native avatar in frozen2.0.2 game manifest; no full-illustration crop or new extraction.",
+      "manifest": "game/assets-manifest.json"
+    }
+  ],
+  "copyListEmpty": true,
+  "rootCause": "Missing from24-entry OFFICIAL_AVATARS1511: independent AVATARS existed but portraitStyle19/portraitImage19 selected full-art metadata; initial menu DOM predates late registrations.",
+  "initialDOM": "Only matching img nodes updated in place. No buildSelectPanel/menu reconstruction, selection/scroll reset, observer or frame hook.",
+  "kaltsitOriginalSources": "art-source/kaltsit201/models/source-manifest.json (spritepack/ui_char_avatar_8.ab); original avatar.png inspected.",
+  "observedInitialDOM": "Both original180px src URLs existed, but img only had portraitImage19, with no nativeAvatar1511 class or independent inline geometry, while late PORTRAITS19 metadata referred to505x1003/1024x1024 full art. Fixed card/image nodes, selected nodes and scroll were observed unchanged by identity.",
+  "verification": "reports/presentation203/avatar-summary.json"
+}

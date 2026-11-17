@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "id": "HEX-002",
+  "revision": "design-v2",
+  "date": "2026-11-16",
+  "kind": "mode-design-review-only",
+  "implemented": false,
+  "userApproved": false,
+  "maintenanceBase": "docs/releases/2.0.5-b1-source.json",
+  "confirmed": {
+    "maxSelectionsPerMatch": 6,
+    "openingSelection": true,
+    "selectionIntervalSeconds": 180,
+    "rounds": [
+      { "id": "H1", "atMatchSeconds": 0 },
+      { "id": "H2", "atMatchSeconds": 180 },
+      { "id": "H3", "atMatchSeconds": 360 },
+      { "id": "H4", "atMatchSeconds": 540 },
+      { "id": "H5", "atMatchSeconds": 720 },
+      { "id": "H6", "atMatchSeconds": 900 }
+    ],
+    "higherRarityIsLessLikely": true,
+    "rarities": ["I", "II", "III", "IV", "V", "VI"],
+    "categories": [
+      { "id": "covenant", "label": "盟约类" },
+      { "id": "projectile", "label": "投掷物替换类" },
+      { "id": "active", "label": "额外技能类" },
+      { "id": "collectible", "label": "藏品类" }
+    ],
+    "cardArt": "卫戍协议可露希尔卡面；沿用原生卡框及徽记来源",
+    "separateOfflineEntry": true,
+    "onlineRoomModeSelectable": true
+  },
+  "supersedes": [
+    {
+      "source": "art-source/hex001/catalog.json#commonRules[2]",
+      "old": "发牌初案：4轮",
+      "new": "固定六次机会：0/3/6/9/12/15分钟，18分钟不再发牌",
+      "scope": "仅替代旧的四轮发牌初案；旧卡片、审核记录及其他约束保留"
+    },
+    {
+      "source": "art-source/hex001/catalog.json#commonRules[2].manual-rerolls",
+      "old": "少量刷新（旧提案）",
+      "new": "本稿建议首版不开放手动刷新；仍待审核，不把用户所说的刷新概率理解为已确认手动重抽",
+      "scope": "发牌规则建议；不影响旧卡片内容与反馈"
+    },
+    {
+      "source": "art-source/hex001/catalog.json#meta.rarities",
+      "old": "首批20张仅覆盖I–IV",
+      "new": "模式框架为I–VI；原20张仍是I–IV草案，不凭空补成六阶成品",
+      "scope": "框架沿用2026-11-14用户方向，不更改旧牌的稀有度"
+    }
+  ],
+  "proposals": {
+    "status": "awaiting-user-review",
+    "rarityDraw": {
+      "status": "proposal-not-active",
+      "unit": "每一轮的稀有度抽取概率，非单张卡概率、非三张各自独立抽取",
+      "weights": [
+        { "rarity": "I", "weight": 40 },
+        { "rarity": "II", "weight": 27 },
+        { "rarity": "III", "weight": 17 },
+        { "rarity": "IV", "weight": 9 },
+        { "rarity": "V", "weight": 5 },
+        { "rarity": "VI", "weight": 2 }
+      ],
+      "sharedByAllPlayersPerRound": true,
+      "sameWeightsAllRounds": true,
+      "pity": false,
+      "manualRerolls": 0,
+      "reason": "同轮所有玩家含AI共享稀有度，避免一边连续低阶、一边连续高阶；高阶仍稀有，不引入未确认的后期保底。"
+    },
+    "offer": {
+      "options": 3,
+      "pick": 1,
+      "distinctCardIds": true,
+      "sameRarityWithinOffer": true,
+      "categoryPolicy": "四类不单独加权、不保证每类一张；在该阶已审核且适用于该干员的合法卡中等权不放回抽三张",
+      "eligibility": "近战/治疗普攻不获得仅限远程攻击弹体的卡；保留原生召唤物资格、互斥、成长牌前两轮等原约束",
+      "duplicates": "暂不发放已持有的同名/同系列卡，不开放自动升阶；升阶与再次领取投资人金币仍待另审",
+      "slotLimits": { "projectile": 1, "active": 1 },
+      "slotReplacement": "若额外主动或弹体槽已满，选择新卡前明确提示替换哪张；仍消耗本轮一次机会，不能通过替换额外选牌；保留旧槽剩余冷却并清理旧衍生效果",
+      "selectionCountPolicy": "最多六次选择且最多保留六个海克斯；替换仍计入六次累计选择，不因卖出/替换/复活/重连增加名额"
+    },
+    "clockAndTimeout": {
+      "openingWindowWallSeconds": 20,
+      "openingPolicy": "所有作战席加载就绪后，在比赛时钟0:00进行首轮，开战前最多20秒现实时间；全部完成或截止后开始走比赛时钟。等待加载、BP、部署倒计时不计入三分钟间隔。",
+      "laterWindowMatchSeconds": 20,
+      "laterPolicy": "3/6/9/12/15分钟准时发牌，单机与联机都不暂停作战；小面板可收起，按钮显示剩余时间。正式暂停时比赛时钟和后续选牌截止一同冻结。",
+      "timeoutPolicy": "超时自动选择该次已生成列表的第一张合法牌，面板提前标记默认牌；列表用一次性确定种子随机排列并持久化，不按名称或强度固定排序。提示自动结果；AI沿用同一发牌与截止规则。",
+      "deathPolicy": "死亡仍正常选牌，不延迟下一轮；已选择效果记入持有列表，死亡状态不被海克斯选择直接解除，复活后按牌规生效。",
+      "disconnectPolicy": "断线不额外停表或重抽，仍按原截止自动选择；截止前重连恢复同一份剩余时间/选项，截止后恢复已经结算的结果。",
+      "terminalPolicy": "比赛结束或玩家最终退出则停止后续发牌；不足15分钟结束的对局不会补发未到时间的海克斯。"
+    },
+    "entryFlow": {
+      "offline": [
+        "主菜单独立显示「海克斯作战」，与标准作战并列",
+        "选择现有地图和离线队伍配置；确认页显示海克斯模式、最多6个、每3分钟一次",
+        "沿用原选人/BP及部署流程",
+        "0:00首轮选择，开战后按3/6/9/12/15分钟继续"
+      ],
+      "online": [
+        "联机大厅→创建房间→模式选择「标准 / 海克斯」，新房默认标准",
+        "房间列表、房间内和部署页显示模式；海克斯房显示六轮规则",
+        "房主只能在大厅等待阶段、选人/BP尚未开始时切换模式；切换后清除所有作战席准备状态并重新确认",
+        "所有作战客户端必须支持并确认相同规则版本；不兼容则不能准备/开战",
+        "房主开始选人/BP时锁定模式和规则版本；部署、首轮选择与作战中均不可切换，服务端统一发牌与结算；不影响既有标准房",
+        "观战席不可选牌/操作海克斯；在既有观战延迟后显示已选结果，不提前公开未选卡和隐藏视野"
+      ]
+    },
+    "authority": {
+      "online": "服务端是比赛时间、轮次、稀有度、合法选项、超时和生效结果的唯一来源；客户端仅提交当前offerId与cardId",
+      "offline": "离线核心使用同一规则；不能由显示计时器或面板开合决定发牌",
+      "idempotency": "以matchId/playerId/roundId/offerId去重，一轮只能结算一次；拒绝重复、过期、跨人、跨局或不在选项内的选择",
+      "deadline": "仅权威now < deadline的确认有效；到点及以后以自动选择结果为准，对局结束/取消优先于自动选择；不因网络迟到回滚结果",
+      "privacy": "共享稀有度可公开；个人未选列表/种子不广播给对手或观战席；卡池不是跨玩家共享库存"
+    },
+    "poolGate": {
+      "status": "not-ready-for-game-integration",
+      "policy": "正式启用前校验每个允许干员、每阶和每个可达的已持有/阶段状态，必须仍有至少3张不同合法牌。缺卡则阻止启用该规则版本，不在对局中偷偷降阶、重抽稀有度、增设占位牌或改成少选项。",
+      "probabilityDisplay": "审核页显示目标概率与真实草案数量，不能宣称当前20张卡已产生上述六阶实战概率。",
+      "futureResolution": "扩充并审核各阶卡池，或另行审核改变发牌/保底方案；任何修改必须更新规则版本和实际概率说明"
+    }
+  },
+  "preservedInputs": [
+    { "path": "art-source/hex001/catalog.json", "sha256": "c5cd4957256fff2d4c104a4db118213dbe4454fe70837446883b6b026766741a", "role": "原20张卡片与审核身份" },
+    { "path": "art-source/hex001/user-series-proposals-20261114.json", "sha256": "628005772bb04972b55ac6e0f35979fd33b0abeded6f37c5c4e12fbbb1fef883", "role": "五个盟约系列、17个阶级版本提案，尚未批准" }
+  ],
+  "openItems": [
+    "用户审核本轮概率、三选一、同轮同阶、20秒超时自动选及入口流程",
+    "用户审核原20张卡和五个盟约系列的具体效果/数值/升阶规则",
+    "补齐I–VI所有允许干员的合法卡池；目前V/VI没有原20张中的卡片",
+    "审核通过后再做游戏内入口、离线/联机核心、同步、UI、观战与平衡/性能验收"
+  ]
+}

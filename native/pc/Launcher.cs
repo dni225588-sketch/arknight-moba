@@ -13,13 +13,13 @@ using System.Threading;
 using System.Windows.Forms;
 
 [assembly: AssemblyTitle("灰烬交汇")]
-[assembly: AssemblyDescription("Arknight MOBA v1.9.9 内置云联机客户端")]
-[assembly: AssemblyVersion("1.9.9.1")]
-[assembly: AssemblyFileVersion("1.9.9.1")]
+[assembly: AssemblyDescription("Arknight MOBA v2.0.3 内置云联机客户端")]
+[assembly: AssemblyVersion("2.0.3.0")]
+[assembly: AssemblyFileVersion("2.0.3.0")]
 
-// Only the native launcher changes; keep compatibility with the existing game host.
+// Release identity is shared with the embedded game; older hosts are not reused.
 class Launcher {
- const string Build="ark-moba-release-199";
+ const string Build="ark-moba-release-203";
  static string[,] Files={{"manifest.json","assets-manifest.json"},{"editor.html","PRTS地图编辑器.html"},{"editor-map.js","editor-map.js"},{"editor-guide.txt","地图工作室说明.txt"},{"game.html","moba_single.html"},{"server.cjs","lan-server.cjs"},{"core.cjs","lan-core.cjs"},{"config.json","lan-config.json"},{"node.bin",@"运行环境\node.exe"},{"host.cmd","启动局域网.cmd"},{"guide.txt","使用说明_5v5与战绩.txt"}};
  [DllImport("user32.dll")] static extern bool SetProcessDPIAware();
  [DllImport("user32.dll",EntryPoint="GetWindowLongW")] static extern int GetTestStyle177(IntPtr h,int n);
@@ -31,7 +31,7 @@ class Launcher {
   public string Root;public long Free;public bool Ready,Fixed;
   public CacheDrive1517(string root,long free,bool ready,bool fixedDisk){Root=root;Free=free;Ready=ready;Fixed=fixedDisk;}
  }
- static string NormalCacheDirectory1517(){return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"Arknight MOBA","灰烬交汇-v1.9.9-内置云联机199-client-runtime");}
+ static string NormalCacheDirectory1517(){return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"Arknight MOBA","灰烬交汇-v2.0.3-内置云联机203-client-runtime");}
  static string ChooseCacheDirectory1517(string normal,long normalFree,CacheDrive1517[] drives){
   if(normalFree>=CacheSpaceMinimum1517)return normal;
   string current=Path.GetPathRoot(normal),best=null;
@@ -40,7 +40,7 @@ class Launcher {
    if(String.Equals(disk.Root,@"D:\",StringComparison.OrdinalIgnoreCase)){best=disk.Root;break;}
    if(best==null||String.Compare(disk.Root,best,StringComparison.OrdinalIgnoreCase)<0)best=disk.Root;
   }
-  return best==null?normal:Path.Combine(best,"Arknight-MOBA运行缓存","灰烬交汇-v1.9.9-内置云联机199-client");
+  return best==null?normal:Path.Combine(best,"Arknight-MOBA运行缓存","灰烬交汇-v2.0.3-内置云联机203-client");
  }
  static long CacheFreeSpace1517(string path){try{var drive=new DriveInfo(Path.GetPathRoot(path));return drive.IsReady?drive.AvailableFreeSpace:0;}catch{return 0;}}
  static string CacheDirectory(){
@@ -50,7 +50,7 @@ class Launcher {
   return ChooseCacheDirectory1517(normal,normalFree,disks.ToArray());
  }
  static void CacheTest1517(string report){
-  string normal=@"C:\Users\test\AppData\Local\Arknight MOBA\灰烬交汇-v1.9.9-内置云联机199-client-runtime",d=Path.Combine(@"D:\","Arknight-MOBA运行缓存","灰烬交汇-v1.9.9-内置云联机199-client"),e=Path.Combine(@"E:\","Arknight-MOBA运行缓存","灰烬交汇-v1.9.9-内置云联机199-client");
+  string normal=@"C:\Users\test\AppData\Local\Arknight MOBA\灰烬交汇-v2.0.3-内置云联机203-client-runtime",d=Path.Combine(@"D:\","Arknight-MOBA运行缓存","灰烬交汇-v2.0.3-内置云联机203-client"),e=Path.Combine(@"E:\","Arknight-MOBA运行缓存","灰烬交汇-v2.0.3-内置云联机203-client");
   var tests=new System.Collections.Generic.List<object>();
   Action<string,string,string> check=delegate(string name,string actual,string expected){if(actual!=expected)throw new Exception("Cache selection test failed: "+name);tests.Add(new{name=name,passed=true,path=actual});};
   check("normal space retains LocalAppData",ChooseCacheDirectory1517(normal,2*CacheSpaceMinimum1517,new[]{new CacheDrive1517(@"D:\",4*CacheSpaceMinimum1517,true,true)}),normal);
@@ -62,7 +62,7 @@ class Launcher {
   check("exact alternate threshold is insufficient",ChooseCacheDirectory1517(normal,1,new[]{new CacheDrive1517(@"D:\",CacheSpaceMinimum1517,true,true)}),normal);
   check("no other drive preserves normal path",ChooseCacheDirectory1517(normal,1,new CacheDrive1517[0]),normal);
   string full=Path.GetFullPath(report);Directory.CreateDirectory(Path.GetDirectoryName(full));
-  var json=new System.Web.Script.Serialization.JavaScriptSerializer();File.WriteAllText(full,json.Serialize(new{passed=true,version="1.9.9",tests=tests.Count,cases=tests,selectedPath=CacheDirectory(),normalPath=NormalCacheDirectory1517(),normalFreeBytes=CacheFreeSpace1517(NormalCacheDirectory1517()),minimumBytes=CacheSpaceMinimum1517}),new System.Text.UTF8Encoding(false));
+  var json=new System.Web.Script.Serialization.JavaScriptSerializer();File.WriteAllText(full,json.Serialize(new{passed=true,version="2.0.3",tests=tests.Count,cases=tests,selectedPath=CacheDirectory(),normalPath=NormalCacheDirectory1517(),normalFreeBytes=CacheFreeSpace1517(NormalCacheDirectory1517()),minimumBytes=CacheSpaceMinimum1517}),new System.Text.UTF8Encoding(false));
  }
  static void Extract(string dir,Action<int,int> progress){
   Directory.CreateDirectory(dir);
@@ -93,9 +93,9 @@ class Launcher {
  static bool Ready(int port){try{
   var req=(HttpWebRequest)WebRequest.Create("http://127.0.0.1:"+port+"/api/status");req.Proxy=null;req.Timeout=900;
   using(var res=req.GetResponse())using(var r=new StreamReader(res.GetResponseStream()))if(!r.ReadToEnd().Contains("\"build\":\""+Build+"\""))return false;
-  // Build 199 is protocol-compatible with earlier native clients. Reuse only
-  // a host serving this exact embedded HTML, so an older running 1.9.9 host
-  // cannot silently replace the new cloud-integrated client.
+  // Reuse only the matching release-203 host and exact embedded HTML.
+  // A previous 2.0.0 host or a different 2.0.3 build must not silently
+  // replace the embedded client.
   var html=(HttpWebRequest)WebRequest.Create("http://127.0.0.1:"+port+"/moba_single.html");html.Proxy=null;html.Timeout=1500;
   using(var res=html.GetResponse())using(var bytes=res.GetResponseStream())using(var expected=Assembly.GetExecutingAssembly().GetManifestResourceStream("game.html"))return Hash(bytes)==Hash(expected);
  }catch{return false;}}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2.0.3 展示接入与交接</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e9efeb;color:#203133;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}main{max-width:980px;margin:32px auto;padding:30px 36px;background:#fff;border-top:5px solid #49766b}h1{font-size:28px;line-height:1.25;margin:0 0 10px}h2{font-size:19px;margin:26px 0 8px}p{margin:8px 0}a{color:#235f73;text-underline-offset:3px;overflow-wrap:anywhere}small,.muted{color:#5c6d6c}.tag{font-size:13px;letter-spacing:.06em;color:#426e62}table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}th,td{text-align:left;vertical-align:top;padding:9px 10px;border:1px solid #d6dfda}th{background:#eef4ef}code,pre{font:13px/1.6 Consolas,monospace}code{overflow-wrap:anywhere}pre{padding:12px;background:#eff3f0;white-space:pre-wrap;overflow-wrap:anywhere}.scope{padding:10px 14px;background:#f1f6f1;border-left:3px solid #6c9483}ul,ol{padding-left:22px;margin:8px 0}footer{border-top:1px solid #d6dfda;margin-top:24px;padding-top:12px;font-size:13px;color:#65736e}@media(max-width:600px){body{font-size:15px}main{margin:0;padding:24px 17px}h1{font-size:25px}th,td{padding:7px;font-size:13px}}@media print{body{background:#fff;font-size:11px}main{margin:0;max-width:none;padding:0;border:0}h1{font-size:23px}h2{font-size:15px;margin-top:15px}table,pre{font-size:10px}a{color:inherit}footer{margin-top:15px}}
+</style></head><body><main>
+<div class="tag">灰烬交汇 · 2.0.3 · 展示热修补充</div><h1>展示接入与交接</h1>
+<p class="scope">只修头像、精二立绘及取景。战斗核心、技能数值、地图和碰撞沿用 2.0.2。本页补充当前接入；全项目流程仍参阅<a href="开发与交接指导_2.0.2.html">历史完整 2.0.2 指导（14 页）</a>，不替换历史记录。</p>
+<h2>本轮变更与独立入口</h2>
+<table><thead><tr><th>界面</th><th>本轮角色与处理</th><th>维护源</th></tr></thead><tbody>
+<tr><td>编成／联机席位头像</td><td>特雷西斯、凯尔希使用原版方形头像；修复旧全身图裁切和已有 DOM 的残留样式。</td><td><a href="file:///D:/CodexBuild/ark-moba-sync197/art-source/presentation203/avatar-patch.cjs">avatar-patch.cjs</a></td></tr>
+<tr><td>部署卡</td><td>塔露拉、凯尔希、薇薇安娜、锏使用完整精二立绘；电脑与手机独立焦点，不使用头像充当立绘。</td><td><a href="file:///D:/CodexBuild/ark-moba-sync197/art-source/presentation203/deployment-patch.cjs">deployment-patch.cjs</a></td></tr>
+<tr><td>BP 背景</td><td>新增薇薇安娜、锏的精二背景；保留已验收的塔露拉、凯尔希取景。小席位头像和局内原版小人各走自身入口。</td><td>同一部署模块内的 BP 专用表</td></tr>
+</tbody></table>
+<p>顺序为 <code>avatar-patch → deployment-patch</code>。头像、全身立绘、BP 背景和小人不能共用一个裁切参数；已有 <code>!important</code> 样式须检查最终计算值。</p>
+<h2>维护与构建</h2>
+<ol><li>先改 <code>art-source/presentation203/</code> 维护源，核对 <a href="file:///D:/CodexBuild/ark-moba-sync197/art-source/presentation203/deployment-provenance.json">原始素材记录</a>与各 <code>copy-list.json</code> 的字节／SHA。</li>
+<li>使用 Node.js 22 构建隔离候选；不直接编辑哈希命名的运行脚本，不原地覆盖共享硬链接资源。</li>
+<li>通过实际菜单、联机席位、BP 和部署画面后，生成提升清单；正式包只读取冻结的 <code>game/</code>。</li></ol>
+<pre>node tools/build-presentation203.cjs
+node tools/start-presentation203.cjs --port 19004
+node tools/prepare-release203.cjs
+node tools/release203-source.cjs --maintained</pre>
+<p>PC 使用 <a href="file:///D:/CodexBuild/ark-moba-sync197/native/pc/README.md">原生 PC 构建说明</a>：Windows PowerShell 5.1、Windows Node.js 22、.NET Framework 编译器，全新输出目录，正式构建保留完整 EXE 解包校验。安卓沿用 <a href="file:///D:/CodexBuild/ark-moba-sync197/native/android/README.md">原生安卓说明</a>及 <code>tools/build-android-release203.ps1</code>；签名和部署由各自收据确认。</p>
+<h2>验证与交接边界</h2>
+<p>电脑、模拟手机已核对四张部署卡及两张新增 BP 精二背景；头像另外检查冷启动、重选、主题切换、联机席位和已有图片节点更新。必须同时核对素材 SHA、最终 <code>object-fit / object-position / transform</code> 与可见脸部，不能只以图片解码成功判定通过。</p>
+<p>最终证据：<a href="file:///D:/CodexBuild/ark-moba-sync197/reports/presentation203/final-summary.json">展示验收汇总</a>、<a href="2.0.3-source.json">冻结源码清单</a>。当前运行脚本为 <code>runtime-05-5fb0433e19828b7d9bde.js</code>，资源 3576 项；完整指纹以清单为准。</p>
+<p class="muted">软件 WebGL 和模拟触摸用于本轮界面核对，不代表安卓真机性能或公网容量。包验证与云端上线是独立状态；分别读取 <code>reports/release203/</code> 的实际回执。本地源码链接指向当前工作区，协作者可在仓库按同名相对路径查找。</p>
+<footer>2026-11-12 · 2.0.3 补充交接 · <a href="2.0.3.md">更新说明</a> · <a href="开发与交接指导_2.0.2.html">历史全任务指导</a></footer>
+</main></body></html>

@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "kind": "existing-resource-reuse-candidates",
+  "implemented": false,
+  "images": [
+    {
+      "source": ".local/release205/game-b1/assets/29f4fdd2a4a5f34cc4a632e8502f4070a3aae2a49be22a84cb52a8aea554b91a.png",
+      "path": "art-source/hex004/existing/ceobe-axe.png",
+      "bytes": 21498,
+      "sha256": "29f4fdd2a4a5f34cc4a632e8502f4070a3aae2a49be22a84cb52a8aea554b91a",
+      "role": "existing MOBA exported sprite, not complete native particle rendering"
+    },
+    {
+      "source": ".local/release205/game-b1/assets/8977d2755647f45c8ff3c328b3b5a0200efd6664034517f2530f86587dedb683.png",
+      "path": "art-source/hex004/existing/goldenglow-core.png",
+      "bytes": 40310,
+      "sha256": "8977d2755647f45c8ff3c328b3b5a0200efd6664034517f2530f86587dedb683",
+      "role": "existing MOBA exported sprite, not complete native particle rendering"
+    },
+    {
+      "source": "art-source/vfx194/ranged/eyja/textures/fdbc9ffa8fb5847c09820cbf9c867133ba874bade99ed17e2fdb26b5fa4e214a.png",
+      "path": "art-source/hex004/existing/eyja-water-component.png",
+      "bytes": 25633,
+      "sha256": "fdbc9ffa8fb5847c09820cbf9c867133ba874bade99ed17e2fdb26b5fa4e214a",
+      "role": "original particle texture component, not assembled water projectile"
+    }
+  ],
+  "audio": [
+    {
+      "source": ".local/release205/game-b1/assets/841e2f12cc3feb7976225d2d03dd9431d5d4bd53b8b89bbc2174c02352d557f4.wav",
+      "path": "art-source/hex004/existing/ceobe-shot.wav",
+      "bytes": 29008,
+      "sha256": "841e2f12cc3feb7976225d2d03dd9431d5d4bd53b8b89bbc2174c02352d557f4",
+      "listened": false
+    },
+    {
+      "source": ".local/release205/game-b1/assets/d59f61da212d547d4ca541ebc0f7c7913ae5ea3cea4ef3ffa663c50d2be8c4e0.wav",
+      "path": "art-source/hex004/existing/ceobe-hit.wav",
+      "bytes": 60104,
+      "sha256": "d59f61da212d547d4ca541ebc0f7c7913ae5ea3cea4ef3ffa663c50d2be8c4e0",
+      "listened": false
+    },
+    {
+      "source": ".local/release205/game-b1/assets/6685376890f572f4e5668b555fc68e6ff2ee5fa2fce91b1b2ac35928e11ed976.wav",
+      "path": "art-source/hex004/existing/goldenglow-shot.wav",
+      "bytes": 73824,
+      "sha256": "6685376890f572f4e5668b555fc68e6ff2ee5fa2fce91b1b2ac35928e11ed976",
+      "listened": false
+    },
+    {
+      "source": ".local/release205/game-b1/assets/819bdef3ab915b718051093aeba6473bbae8830963e69507d03f558c7015dcbf.wav",
+      "path": "art-source/hex004/existing/goldenglow-hit.wav",
+      "bytes": 122122,
+      "sha256": "819bdef3ab915b718051093aeba6473bbae8830963e69507d03f558c7015dcbf",
+      "listened": false
+    }
+  ],
+  "sourceRefs": [
+    {
+      "path": "art-source/vfx194/ranged/ceobe/projectile-placement-source.json",
+      "sha256": "4e0e28d4aec0a930762ee735cccb96915f4243f5e50f19041cab5c6d644eef0e"
+    },
+    {
+      "path": "art-source/vfx194/ranged/bound-native-source.json",
+      "sha256": "08834a0e6d667dbade03364aadd49a7e36f73b2ab7f00c72f210675792edff71"
+    },
+    {
+      "path": "art-source/vfx194/ranged/eyja/native-assets.json",
+      "sha256": "7adc9b7562417be8590cd646af1345f8255d9a493b36180c6e8ba337fa765dad"
+    },
+    {
+      "path": "art-source/vfx194/ranged/eyja/native-data.json",
+      "sha256": "811f66c8da323e764bbe7f7e3fd2ebed296ad600caffb204334d5c217b20a2d8"
+    },
+    {
+      "path": "art-source/vfx194/ranged/eyja/phase-mapping.json",
+      "sha256": "d203f847d6a77962b456e95f434c638ed16502ee7c8083b070e2fed4306a839c"
+    }
+  ],
+  "limitations": [
+    "No new original particle simulation or audio audition.",
+    "Do not confuse summer Eyjafjalla with Eyjafjalla the Hvit Aska."
+  ]
+}

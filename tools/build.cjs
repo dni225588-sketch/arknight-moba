@@ -21,12 +21,12 @@ try {
   }
   // Release identity checks and native preparation are part of the portable
   // source tree; keep their relative paths valid outside the Git checkout.
-  for (const name of ['docs', 'native']) {
+  for (const name of ['docs', 'native', 'frozen']) {
     if (fs.existsSync(path.join(root, name))) {
       fs.cpSync(path.join(root, name), path.join(output, name), { recursive: true });
     }
   }
-  for (const name of ['package.json', 'README.md', 'CHANGELOG.md', '.gitignore', '.gitattributes']) {
+  for (const name of ['AGENTS.md', 'package.json', 'README.md', 'CHANGELOG.md', '.gitignore', '.gitattributes']) {
     fs.copyFileSync(path.join(root, name), path.join(output, name));
   }
   console.log('Portable source build created at dist/. Run npm start inside it.');

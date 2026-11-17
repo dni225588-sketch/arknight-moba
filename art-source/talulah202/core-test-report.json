@@ -1,0 +1,598 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "label": "server R enlarged native blast radius adds edge hits against original radius",
+      "passed": true,
+      "evidence": {
+        "originalRadius": 1.72534549499,
+        "currentRadius": 2.05,
+        "bodyRadius": 1.35,
+        "old": {
+          "hits": 0,
+          "impacts": 0
+        },
+        "current": {
+          "hits": 3,
+          "impacts": 3
+        }
+      }
+    },
+    {
+      "label": "server R circular blast boundary and real small-unit gaps are preserved",
+      "passed": true,
+      "evidence": {
+        "blastRadius": 2.05,
+        "unitRadius": 0.6,
+        "evidence": [
+          {
+            "across": 2.64,
+            "hit": true,
+            "hits": 3
+          },
+          {
+            "across": 2.65,
+            "hit": true,
+            "hits": 3
+          },
+          {
+            "across": 2.6599999999999997,
+            "hit": false,
+            "hits": 0
+          },
+          {
+            "across": 3.3846153846153846,
+            "hit": false,
+            "hits": 0
+          }
+        ]
+      }
+    },
+    {
+      "label": "server R overlapping ball capsules still hit a hero once per wave",
+      "passed": true,
+      "evidence": {
+        "overlapCentre": 3.3846153846153846,
+        "damageEvents": 5,
+        "impactEvents": 5
+      }
+    },
+    {
+      "label": "server R coarse ticks sweep the full ball path without tunnelling",
+      "passed": true,
+      "evidence": {
+        "fine": {
+          "hits": 3,
+          "waves": [
+            0,
+            1,
+            2
+          ]
+        },
+        "coarse": {
+          "hits": 3,
+          "waves": [
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "label": "server R authoritative impact uses native slot lag and frozen cast origin",
+      "passed": true,
+      "evidence": {
+        "column": 1,
+        "slot": 2,
+        "lag": 0.7,
+        "impact": {
+          "x": 12.147292738676079,
+          "z": -16.579162066321484
+        },
+        "waveIndex": 0
+      }
+    },
+    {
+      "label": "server R hidden blast targets and hidden casters do not leak authoritative impact events",
+      "passed": true,
+      "evidence": {
+        "blindHits": 3,
+        "hiddenTargetEvents": 0,
+        "hiddenCasterImpacts": 0
+      }
+    },
+    {
+      "label": "server R half-river rectangle has matching side/end limits in five directions",
+      "passed": true,
+      "evidence": {
+        "area": 2112,
+        "cases": 30
+      }
+    },
+    {
+      "label": "server R seven spaced visual columns never multiply per-wave damage and uses reduced rank scaling",
+      "passed": true,
+      "evidence": [
+        {
+          "rank": 1,
+          "hits": 5
+        },
+        {
+          "rank": 2,
+          "hits": 5
+        },
+        {
+          "rank": 3,
+          "hits": 5
+        }
+      ]
+    },
+    {
+      "label": "server R field is clipped at map edge and its bounds survive player/spectator snapshots",
+      "passed": true,
+      "evidence": {
+        "fixedLength": 48,
+        "mapClipped": true
+      }
+    },
+    {
+      "label": "server R angled edge cast retains in-map side wings after its centre line exits",
+      "passed": true,
+      "evidence": {
+        "inMapWing": 3,
+        "outsideWidth": 0
+      }
+    },
+    {
+      "label": "server Q gives exactly two empowered landed basic attacks and expiration",
+      "passed": true,
+      "evidence": {
+        "confirmedHits": 2
+      }
+    },
+    {
+      "label": "server W post-mitigation shield absorption, stored damage cap and directional release",
+      "passed": true,
+      "evidence": {
+        "storedCap": 581.2
+      }
+    },
+    {
+      "label": "server five actual ability hits detonate once and cannot recurse",
+      "passed": true,
+      "evidence": {
+        "permanent": 1
+      }
+    },
+    {
+      "label": "server E validates target, range and walls, protects ally and caster with bounded retaliation",
+      "passed": true,
+      "evidence": {
+        "rank": 13.699999999999996
+      }
+    },
+    {
+      "label": "server R channel locks input, aborts on control and produces bounded directional waves",
+      "passed": true,
+      "evidence": {
+        "waves": 3
+      }
+    },
+    {
+      "label": "server death cancels channel, clears owned shields and cooldown/marks are serialized",
+      "passed": true,
+      "evidence": {
+        "deathCleanup": true
+      }
+    },
+    {
+      "label": "server invalid and interrupted actions do not consume resources",
+      "passed": true,
+      "evidence": {
+        "charges": 2
+      }
+    },
+    {
+      "label": "server expired marks and shield layers are removed without touching ordinary shields",
+      "passed": true,
+      "evidence": {
+        "ordinaryShield": 500
+      }
+    },
+    {
+      "label": "server permanent growth is capped and own detonation cannot trigger another mark",
+      "passed": true,
+      "evidence": {
+        "permanent": 20
+      }
+    },
+    {
+      "label": "server lethal damage immediately removes outgoing protection",
+      "passed": true,
+      "evidence": {
+        "immediate": true
+      }
+    },
+    {
+      "label": "server enemy Talulah ability counts for defensive storage and retaliation without recursive loops",
+      "passed": true,
+      "evidence": {
+        "stored": 4.800000000000001,
+        "events": 14
+      }
+    },
+    {
+      "label": "server special fountain damage bypasses the isolated shield layer",
+      "passed": true,
+      "evidence": {
+        "before": 140,
+        "after": 140
+      }
+    },
+    {
+      "label": "server rain slow decays linearly, respects stronger slow and clears itself",
+      "passed": true,
+      "evidence": {
+        "start": 0.7000000000000001,
+        "mid": 0.8500000000000001,
+        "after": 1,
+        "stronger": 0.45,
+        "normalDuration": 1.5,
+        "tenacityDuration": 1.2000000000000002
+      }
+    },
+    {
+      "label": "server R displacement interrupts, active rain cannot be overwritten, and fog remains hidden",
+      "passed": true,
+      "evidence": {
+        "displacementInterrupted": true,
+        "activeRainPreserved": true,
+        "unseenTargetHit": true,
+        "targetStillHidden": true
+      }
+    },
+    {
+      "label": "server E advances over time with a recoverable start/end sequence",
+      "passed": true,
+      "evidence": {
+        "midProgress": 0.39473684210526316,
+        "seq": 1
+      }
+    },
+    {
+      "label": "server E stops at new obstruction, control, displacement and death",
+      "passed": true,
+      "evidence": {
+        "collisionControlDisplacementDeath": true
+      }
+    },
+    {
+      "label": "server E fixed cast destination does not grant shield if target flees, dies or changes team",
+      "passed": true,
+      "evidence": {
+        "policy": "fixed destination; no shield if unavailable"
+      }
+    },
+    {
+      "label": "server reconnect and spectator snapshots reconstruct R channel and active waves",
+      "passed": true,
+      "evidence": {
+        "index": 1,
+        "active": 1
+      }
+    },
+    {
+      "label": "server R rejects overflow, infinite, NaN and zero directions without consuming resources",
+      "passed": true,
+      "evidence": {
+        "malformedRejected": 4
+      }
+    },
+    {
+      "label": "embedded R enlarged native blast radius adds edge hits against original radius",
+      "passed": true,
+      "evidence": {
+        "originalRadius": 1.72534549499,
+        "currentRadius": 2.05,
+        "bodyRadius": 1.35,
+        "old": {
+          "hits": 0,
+          "impacts": 0
+        },
+        "current": {
+          "hits": 3,
+          "impacts": 3
+        }
+      }
+    },
+    {
+      "label": "embedded R circular blast boundary and real small-unit gaps are preserved",
+      "passed": true,
+      "evidence": {
+        "blastRadius": 2.05,
+        "unitRadius": 0.6,
+        "evidence": [
+          {
+            "across": 2.64,
+            "hit": true,
+            "hits": 3
+          },
+          {
+            "across": 2.65,
+            "hit": true,
+            "hits": 3
+          },
+          {
+            "across": 2.6599999999999997,
+            "hit": false,
+            "hits": 0
+          },
+          {
+            "across": 3.3846153846153846,
+            "hit": false,
+            "hits": 0
+          }
+        ]
+      }
+    },
+    {
+      "label": "embedded R overlapping ball capsules still hit a hero once per wave",
+      "passed": true,
+      "evidence": {
+        "overlapCentre": 3.3846153846153846,
+        "damageEvents": 5,
+        "impactEvents": 5
+      }
+    },
+    {
+      "label": "embedded R coarse ticks sweep the full ball path without tunnelling",
+      "passed": true,
+      "evidence": {
+        "fine": {
+          "hits": 3,
+          "waves": [
+            0,
+            1,
+            2
+          ]
+        },
+        "coarse": {
+          "hits": 3,
+          "waves": [
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "label": "embedded R authoritative impact uses native slot lag and frozen cast origin",
+      "passed": true,
+      "evidence": {
+        "column": 1,
+        "slot": 2,
+        "lag": 0.7,
+        "impact": {
+          "x": 12.147292738676079,
+          "z": -16.579162066321484
+        },
+        "waveIndex": 0
+      }
+    },
+    {
+      "label": "embedded R hidden blast targets and hidden casters do not leak authoritative impact events",
+      "passed": true,
+      "evidence": {
+        "blindHits": 3,
+        "hiddenTargetEvents": 0,
+        "hiddenCasterImpacts": 0
+      }
+    },
+    {
+      "label": "embedded R half-river rectangle has matching side/end limits in five directions",
+      "passed": true,
+      "evidence": {
+        "area": 2112,
+        "cases": 30
+      }
+    },
+    {
+      "label": "embedded R seven spaced visual columns never multiply per-wave damage and uses reduced rank scaling",
+      "passed": true,
+      "evidence": [
+        {
+          "rank": 1,
+          "hits": 5
+        },
+        {
+          "rank": 2,
+          "hits": 5
+        },
+        {
+          "rank": 3,
+          "hits": 5
+        }
+      ]
+    },
+    {
+      "label": "embedded R field is clipped at map edge and its bounds survive player/spectator snapshots",
+      "passed": true,
+      "evidence": {
+        "fixedLength": 48,
+        "mapClipped": true
+      }
+    },
+    {
+      "label": "embedded R angled edge cast retains in-map side wings after its centre line exits",
+      "passed": true,
+      "evidence": {
+        "inMapWing": 3,
+        "outsideWidth": 0
+      }
+    },
+    {
+      "label": "embedded Q gives exactly two empowered landed basic attacks and expiration",
+      "passed": true,
+      "evidence": {
+        "confirmedHits": 2
+      }
+    },
+    {
+      "label": "embedded W post-mitigation shield absorption, stored damage cap and directional release",
+      "passed": true,
+      "evidence": {
+        "storedCap": 581.2
+      }
+    },
+    {
+      "label": "embedded five actual ability hits detonate once and cannot recurse",
+      "passed": true,
+      "evidence": {
+        "permanent": 1
+      }
+    },
+    {
+      "label": "embedded E validates target, range and walls, protects ally and caster with bounded retaliation",
+      "passed": true,
+      "evidence": {
+        "rank": 13.699999999999996
+      }
+    },
+    {
+      "label": "embedded R channel locks input, aborts on control and produces bounded directional waves",
+      "passed": true,
+      "evidence": {
+        "waves": 3
+      }
+    },
+    {
+      "label": "embedded death cancels channel, clears owned shields and cooldown/marks are serialized",
+      "passed": true,
+      "evidence": {
+        "deathCleanup": true
+      }
+    },
+    {
+      "label": "embedded invalid and interrupted actions do not consume resources",
+      "passed": true,
+      "evidence": {
+        "charges": 2
+      }
+    },
+    {
+      "label": "embedded expired marks and shield layers are removed without touching ordinary shields",
+      "passed": true,
+      "evidence": {
+        "ordinaryShield": 500
+      }
+    },
+    {
+      "label": "embedded permanent growth is capped and own detonation cannot trigger another mark",
+      "passed": true,
+      "evidence": {
+        "permanent": 20
+      }
+    },
+    {
+      "label": "embedded lethal damage immediately removes outgoing protection",
+      "passed": true,
+      "evidence": {
+        "immediate": true
+      }
+    },
+    {
+      "label": "embedded enemy Talulah ability counts for defensive storage and retaliation without recursive loops",
+      "passed": true,
+      "evidence": {
+        "stored": 4.800000000000001,
+        "events": 14
+      }
+    },
+    {
+      "label": "embedded special fountain damage bypasses the isolated shield layer",
+      "passed": true,
+      "evidence": {
+        "before": 140,
+        "after": 140
+      }
+    },
+    {
+      "label": "embedded rain slow decays linearly, respects stronger slow and clears itself",
+      "passed": true,
+      "evidence": {
+        "start": 0.7000000000000001,
+        "mid": 0.8500000000000001,
+        "after": 1,
+        "stronger": 0.45,
+        "normalDuration": 1.5,
+        "tenacityDuration": 1.2000000000000002
+      }
+    },
+    {
+      "label": "embedded R displacement interrupts, active rain cannot be overwritten, and fog remains hidden",
+      "passed": true,
+      "evidence": {
+        "displacementInterrupted": true,
+        "activeRainPreserved": true,
+        "unseenTargetHit": true,
+        "targetStillHidden": true
+      }
+    },
+    {
+      "label": "embedded E advances over time with a recoverable start/end sequence",
+      "passed": true,
+      "evidence": {
+        "midProgress": 0.39473684210526316,
+        "seq": 1
+      }
+    },
+    {
+      "label": "embedded E stops at new obstruction, control, displacement and death",
+      "passed": true,
+      "evidence": {
+        "collisionControlDisplacementDeath": true
+      }
+    },
+    {
+      "label": "embedded E fixed cast destination does not grant shield if target flees, dies or changes team",
+      "passed": true,
+      "evidence": {
+        "policy": "fixed destination; no shield if unavailable"
+      }
+    },
+    {
+      "label": "embedded reconnect and spectator snapshots reconstruct R channel and active waves",
+      "passed": true,
+      "evidence": {
+        "index": 1,
+        "active": 1
+      }
+    },
+    {
+      "label": "embedded R rejects overflow, infinite, NaN and zero directions without consuming resources",
+      "passed": true,
+      "evidence": {
+        "malformedRejected": 4
+      }
+    }
+  ],
+  "engines": [
+    "server",
+    "embedded"
+  ],
+  "gameReadOnly": true,
+  "gameHashes": {
+    "lan-core.cjs": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+    "lan-config.json": "d91147a257cdae7914a93605dd36be746aeb3cfe50df671b4853ce35a246329d",
+    "moba_single.html": "3d9e55254f452eff1b8bfa1ec5761f0e343216472f37b8b15882d09cbdbd0d68",
+    "assets/runtime-05-44c555813dc1337f80ae.js": "44c555813dc1337f80ae263d33a89ff8bb0e1b62b87a1c28562746476bb2729c"
+  },
+  "sourceSHA256": "2b7682167a8526f59806034bbfe8e32423a030ead8f223c2ff494c0a7eb5fa37",
+  "specSHA256": "11a142bcbaa2bc3f5eb31612e4f168be1abb26b972f55c14fe3a06ea9def01ab",
+  "limitations": [
+    "Default fixtures run exact installed engines when the maintained module is present; the old-radius comparison alone uses an in-memory alternate spec",
+    "No playable client, AI, browser, network, mobile, FX or audio integration was tested"
+  ]
+}

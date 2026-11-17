@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "version": "2.0.5",
+  "build": "ark-moba-release-205",
+  "preview": false,
+  "formalRelease": true,
+  "createdAt": "2026-11-14T10:59:36.700Z",
+  "game": ".local/release205/game-b1",
+  "runtime": "runtime-05-6f5011272d8bad4bf8b1.js",
+  "runtimeSHA256": "6f5011272d8bad4bf8b126de9701612f5f47d5377cbf8dde9f9ee83586181c48",
+  "bootstrap": "bootstrap199-383d32f39331c2cee67e.js",
+  "coreSHA256": "0c9d21b0b59134cfbe56c77f265504265bb217b9948b893558023b48570be42e",
+  "configSHA256": "1e7ae15757c9d7fd1a76d09131e2a31fc89807fa2ac192976acd6c47daa9383d",
+  "roots": {
+    "moba_single.html": {
+      "bytes": 921544,
+      "sha256": "9c4e7ea820aa0c9b798b33a4765f95371e8e72013c4c51ca6d0d76f5619114ef"
+    },
+    "lan-server.cjs": {
+      "bytes": 97680,
+      "sha256": "efb35562e801d26286cb377d8a1631cbfb98a5b4898e62ead8b1a4ab0e9f20db"
+    },
+    "lan-core.cjs": {
+      "bytes": 946262,
+      "sha256": "0c9d21b0b59134cfbe56c77f265504265bb217b9948b893558023b48570be42e"
+    },
+    "lan-config.json": {
+      "bytes": 14695326,
+      "sha256": "1e7ae15757c9d7fd1a76d09131e2a31fc89807fa2ac192976acd6c47daa9383d"
+    },
+    "PRTS地图编辑器.html": {
+      "bytes": 4854361,
+      "sha256": "6aa7bd87ef25612b1b6c0ff76ec0dd1ebf2206095902a35020c34c87c681f72c"
+    },
+    "editor-map.js": {
+      "bytes": 59,
+      "sha256": "d77f8ee35df047e201dacf434a5e3c5a42510340ac0ed4bd8baa0cab6cf3c934"
+    },
+    "assets-manifest.json": {
+      "bytes": 397730,
+      "sha256": "6637d8de9d1be10956ef9e675290f25b9f3a775f468aa4a9a6b73d2a1bf397b4"
+    },
+    "地图工作室说明.txt": {
+      "bytes": 1917,
+      "sha256": "b6d518289d84206360c5114980072a5bfbb0cc0ac329480304a73b663fdfd771"
+    }
+  },
+  "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+  "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+  "capability": "talulah202-v1-0c9d21b0b59134cf-1e7ae15757c9d7fd",
+  "assets": 3582,
+  "assetBytes": 553304837,
+  "fileInventorySHA256": "92241a0c588b6c0be2e38685e926dd09f8e47c23ca32d13a341adb11450e19a7",
+  "baseSource": "docs/releases/EMOTE-001-b3-source.json",
+  "baseSourceSHA256": "8c54b174f8b2f385622c4449e4637dff1bba646a7ab86bd869f3ad03de7e09d1",
+  "baseInventory": "docs/releases/EMOTE-001-b3-files.json",
+  "baseInventorySHA256": "8d64c885aad4da8e56594d59d0026d0b1313874d2d97559c34c8c43af931a94f",
+  "sourceBuildInputs": {
+    "tools/build-release205.cjs": "08fbd8abf8f4f75cac20504fcd61cc3231c6ce0f28b4dee74a582e224eba559a",
+    "art-source/release205/game-identity.cjs": "d26f1d64e47c96cd675bd3742bb0c20f012b87b8bfac0261f6c808cb927f76b0",
+    "art-source/release205/view-lock.cjs": "97ecd9b787e73620e800229d4824b747387f6e75e0bdc101116f2327de3b8025",
+    "art-source/release205/native-identity.cjs": "31e2f8aff0c78e5a3f2ca4aa136328942eea8943742fa97f2517ed6084b4fb87",
+    "tools/prepare-native205.cjs": "36ec5d5306225bd89bae6ced95d8cd5a35149749ccdd89cf6b8ef6a41d54299d",
+    "tools/build-android-release205.ps1": "bed0923c66bee6f0e43fe512b322289c142560fcf119844328be8e1c5b3e6d11",
+    "tools/deliver-release205.cjs": "04437e07d0ef3748836f1295ab519b458cc1cf238149c5edfeebe96b7f9312db",
+    "tools/test-release205-native-source.cjs": "6c179ac8dd5044bb27c5dc1ae4160aa72dc161d2820464e9fe9aa9591bbea2ba",
+    "tools/test-release205-pc-host.cjs": "5ad3d2909a427c598b4ceb7de3a80425cb36211c1041e45d52eb770688c1969c"
+  },
+  "layers": [
+    {
+      "name": "art-source/emote001/core.cjs",
+      "sha256": "549c22f61ed97c9a3f953e9d0fc400c78622bee88e43525e4b3a7f34d1987e98"
+    },
+    {
+      "name": "art-source/emote001/patch-core.cjs",
+      "sha256": "ed3b3ba5d19aa2fc84a4c77d2fe038c4fbc3b81b23b0ba3429e5422ef9f8767a"
+    },
+    {
+      "name": "art-source/emote001/server-patch.cjs",
+      "sha256": "c3d4879fe7ddfbefba74a1a13f39de9ae891f047f012837054dfbf019e083471"
+    },
+    {
+      "name": "art-source/emote001/client.cjs",
+      "sha256": "39b3a9625a04f15c83791c45c0ffcc010a46fd00ff7b1a0fbeddb6df6c9fe4ba"
+    },
+    {
+      "name": "art-source/release205/view-lock.cjs",
+      "sha256": "97ecd9b787e73620e800229d4824b747387f6e75e0bdc101116f2327de3b8025"
+    },
+    {
+      "name": "art-source/release205/game-identity.cjs",
+      "sha256": "d26f1d64e47c96cd675bd3742bb0c20f012b87b8bfac0261f6c808cb927f76b0"
+    }
+  ],
+  "emotes": [
+    {
+      "id": 0,
+      "label": "赞同",
+      "file": "emote001-0.png",
+      "sha256": "93c5339cb462eb60dee1959844ff4cc6d8d072053a26c8ba49c6fd07ba6c1762"
+    },
+    {
+      "id": 1,
+      "label": "敬礼",
+      "file": "emote001-1.png",
+      "sha256": "3adced9ebbdc441104c73f083837a8f3c33157f84c988ccb0f79178aa57f8694"
+    },
+    {
+      "id": 2,
+      "label": "胜利",
+      "file": "emote001-2.png",
+      "sha256": "b03fadc75e233c14e637608af7b072a2af05a91f16f1d5ed12dd597028bc0a6a"
+    },
+    {
+      "id": 3,
+      "label": "酷",
+      "file": "emote001-3.png",
+      "sha256": "8708093cdcf37aae89a64b5f85b3c174ba56a8442b7260732f061b89f380f35d"
+    },
+    {
+      "id": 4,
+      "label": "大哭",
+      "file": "emote001-4.png",
+      "sha256": "6dcebe632daec76665f3a26b0104515646642a12f355e6bbedec2fae3cf88095"
+    },
+    {
+      "id": 5,
+      "label": "光环",
+      "file": "emote001-5.png",
+      "sha256": "2cf5ac72208b6b4c6955d4ff95ef022a2e0794f7550fae864fa02c1d87b32823"
+    }
+  ],
+  "merged": [
+    "2.0.4 R2",
+    "HUD-003 B2",
+    "EMOTE-001 B3"
+  ],
+  "unchanged": [
+    "authoritative combat and emote core",
+    "all existing image/model/audio/FX assets including six native emotes",
+    "map/collisions and retained old maps",
+    "HEX-001 review-only drafts",
+    "published historical packages and receipts"
+  ]
+}

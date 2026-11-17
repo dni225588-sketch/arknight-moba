@@ -1,0 +1,23 @@
+'use strict';
+// Candidate only: bounded live SSE queueing. No authority, command protocol,
+// snapshot schema, tick/network frequency, spectators or per-client delta sharing.
+const assert=require('node:assert/strict'),vm=require('node:vm');
+const BEGIN='/* LIVE_BACKPRESSURE199_BEGIN */',END='/* LIVE_BACKPRESSURE199_END */';
+const OLD="function broadcast(r){lobby199.capture(r);const room=publicRoom(r),snaps={};for(const p of r.players){if(!p.stream||p.stream.destroyed||p.stream.writableLength>4e6)continue;if(p.deltaStream147!==p.stream){p.delta147={};p.deltaStream147=p.stream;}let msg={room};if(r.match){const snap=snaps[p.team]||(snaps[p.team]=r.match.snapshot(p.team));if(p.d41){p.delta147.phase=r.phase;p.delta147.tick41=r.tick41;msg={room,snapshot:buildDelta41(p.delta147,p.team,snap),delta:true};}else msg.snapshot=snap;}p.stream.write('data: '+JSON.stringify(msg)+'\\n\\n');}}";
+function installLiveBackpressure199(){
+ const states=new WeakMap(),stats={writes:0,bytes:0,pauses:0,resets:0,writeErrors:0};
+ const LOW=256*1024,HIGH=512*1024,NORMAL_MS=500,FIRST_MS=1500;
+ function clear(stream,s){if(s.timer!==null){clearTimeout(s.timer);s.timer=null;}if(s.drain){stream.removeListener('drain',s.drain);s.drain=null;}s.blocked=false;}
+ function state(stream){let s=states.get(stream);if(!s){s={closed:false,blocked:false,blockedAt:0,deadline:0,lastBytes:0,writes:0,timer:null,drain:null};states.set(stream,s);stream.once('close',()=>{s.closed=true;clear(stream,s);});}return s;}
+ function drop(stream,reason){const s=state(stream);if(s.closed)return;s.closed=true;clear(stream,s);stats.resets++;if(reason==='write-error')stats.writeErrors++;try{const socket=stream.socket;if(socket&&!socket.destroyed&&typeof socket.resetAndDestroy==='function')socket.resetAndDestroy();else stream.destroy();}catch{try{stream.destroy();}catch{}}}
+ function canWrite(stream){if(!stream||stream.destroyed||stream.writableEnded)return false;const s=state(stream);if(s.closed)return false;const limit=s.lastBytes>128*1024?HIGH:LOW,queued=Math.max(Number(stream.writableLength)||0,Number(stream.socket?.writableLength)||0);if(queued>limit){drop(stream,'queue-bytes');return false;}if(s.blocked){if(Date.now()-s.blockedAt>=s.deadline)drop(stream,'drain-deadline');return false;}return true;}
+ function wrote(stream,bytes,ok){const s=state(stream);s.lastBytes=bytes;s.writes++;stats.writes++;stats.bytes+=bytes;if(ok!==false||s.closed)return;s.blocked=true;s.blockedAt=Date.now();s.deadline=s.writes===1?FIRST_MS:NORMAL_MS;stats.pauses++;s.drain=()=>{if(!s.closed)clear(stream,s);};stream.once('drain',s.drain);s.timer=setTimeout(()=>{if(!s.closed&&s.blocked)drop(stream,'drain-deadline');},s.deadline);s.timer?.unref?.();}
+ return Object.freeze({canWrite,wrote,drop,status:()=>({...stats}),inspect(stream){const s=states.get(stream);return s?{closed:s.closed,blocked:s.blocked,blockedAt:s.blockedAt,deadlineMs:s.deadline,lastBytes:s.lastBytes,writes:s.writes,queueLimitBytes:s.lastBytes>128*1024?HIGH:LOW}:null;}});
+}
+const BROADCAST="function broadcast(r){lobby199.capture(r);const room=publicRoom(r),snaps={};for(const p of r.players){const stream=p.stream;if(!liveBackpressure199.canWrite(stream))continue;if(p.deltaStream147!==stream){p.delta147={};p.deltaStream147=stream;}let msg={room};if(r.match){const snap=snaps[p.team]||(snaps[p.team]=r.match.snapshot(p.team));if(p.d41){p.delta147.phase=r.phase;p.delta147.tick41=r.tick41;msg={room,snapshot:buildDelta41(p.delta147,p.team,snap),delta:true};}else msg.snapshot=snap;}try{const packet='data: '+JSON.stringify(msg)+'\\n\\n',ok=stream.write(packet);liveBackpressure199.wrote(stream,Buffer.byteLength(packet),ok);}catch{liveBackpressure199.drop(stream,'write-error');}}}";
+const block=()=>BEGIN+'\nconst liveBackpressure199=('+installLiveBackpressure199.toString()+')();\n'+BROADCAST+'\n'+END;
+function one(s,a,b){const at=s.indexOf(a);assert(at>=0&&s.indexOf(a,at+a.length)<0,'Unique live backpressure source boundary');return s.slice(0,at)+b+s.slice(at+a.length);}
+function stripServer(s){if(!s.includes(BEGIN)){assert(!s.includes(END));return s;}return one(s,block(),OLD);}
+function patchServer(s){if(s.includes(BEGIN)){assert.equal(patchServer(stripServer(s)),s,'Exact existing live backpressure candidate');return s;}assert(!s.includes(END));const out=one(s,OLD,block());new vm.Script(out);assert.equal(stripServer(out),s);return out;}
+module.exports={BEGIN,END,OLD,BROADCAST,block,installLiveBackpressure199,patchServer,stripServer,limits:{normalQueuedBytes:256*1024,largePacketQueuedBytes:512*1024,largePacketThresholdBytes:128*1024,normalDrainDeadlineMs:500,initialFullDrainDeadlineMs:1500}};
+

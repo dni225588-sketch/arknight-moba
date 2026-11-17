@@ -1,0 +1,10 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),Module=require('node:module');
+const runtime=process.env.TALULAH_RUNTIME;if(!/^runtime-05-[0-9a-f]{20}\.js$/.test(runtime||''))throw Error('Set TALULAH_RUNTIME to the exact current runtime filename');
+let loader=fs.readFileSync(path.join(__dirname,'test-r-half-river-budget.cjs'),'utf8');
+loader=loader.replaceAll('columns:13','columns:7,columnSlots:13').replaceAll('c.count*13','c.count*7').replaceAll('(mobile?26:52)','(mobile?14:28)');
+const anchor='source=source.replace("(mobile?';if(!loader.includes(anchor))throw Error('Fixture anchor changed');
+loader=loader.replace(anchor,`source=source.replaceAll('r-half-river-runtime','r-spaced-fireballs').replace("'runtime-05-e27a98a63472c6c01513.js'",${JSON.stringify(JSON.stringify(runtime))}).replaceAll('columns:13','columns:7,columnSlots:13').replaceAll('c.count*13','c.count*7');\n`+anchor);
+loader=loader.replace('count:m.count,map:',"count:m.count,centers:Array.from({length:m.count},(_,i)=>{const v=new THREE.Matrix4();m.getMatrixAt(i,v);return[v.elements[12],v.elements[13],v.elements[14]]}),map:");
+loader=loader.replace("for(const e of result.edges)","for(const c of result.cases)for(const m of c.active.mesh.filter(m=>m.floor===2.6))for(let wave=0;wave<c.count;wave++)for(let i=1;i<7;i++)assert(Math.abs(m.centers[wave*7+i][0]-m.centers[wave*7+i-1][0]-88/13)<0.00002,'GPU column spacing did not retain original even slots');\n for(const e of result.edges)");
+const m=new Module(__filename,module);m.filename=__filename;m.paths=module.paths;m._compile(loader,__filename);

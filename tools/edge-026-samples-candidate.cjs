@@ -1,0 +1,3 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),Module=require('node:module');const file=path.join(__dirname,'edge-061-candidate.cjs');let s=fs.readFileSync(file,'utf8');function rep(a,b){assert(s.includes(a),'missing '+a);s=s.replaceAll(a,b);}
+rep('edge-filtered-candidate','edge-055-candidate');rep('edge-global-with061-plan.json','edge-026-samples-plan.json');rep('sr-wall-061','sr-wall-026');rep('edge-061-candidate','edge-026-samples-candidate');const m=new Module(file,module);m.filename=file;m.paths=Module._nodeModulePaths(__dirname);m._compile(s,file);

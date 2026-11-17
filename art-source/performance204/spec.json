@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "performance204",
+  "label": "性能审核预览 · 未正式发布",
+  "baseVersion": "2.0.3",
+  "gameVersion": "2.0.3",
+  "gameBuild": "ark-moba-release-203",
+  "formalRelease": false,
+  "nodeMajor": 22,
+  "baselineSource": "docs/releases/2.0.3-source.json",
+  "baselineInventory": "docs/releases/2.0.3-files.json",
+  "defaultGame": ".local/performance204/game",
+  "previewRoot": ".local/performance204",
+  "sourceReceipt": "docs/releases/2.0.4-preview-source.json",
+  "fileInventory": "docs/releases/2.0.4-preview-files.json",
+  "buildReport": "reports/performance204/build.json",
+  "defaultPort": 19007,
+  "layers": [
+    "art-source/performance204/movement.cjs",
+    "art-source/performance204/warmup.cjs"
+  ],
+  "excludedExperiments": [
+    {
+      "source": "art-source/performance204/snapshot.cjs",
+      "evidence": "reports/perf002/snapshot.json",
+      "reason": "Equivalent snapshot output was verified, but repeated CPU samples did not show stable net benefit; not installed."
+    }
+  ],
+  "unchanged": [
+    "combat core",
+    "server and protocol",
+    "configuration and balance",
+    "map and collisions",
+    "existing art, effects and audio",
+    "inherited presentation overlays"
+  ]
+}

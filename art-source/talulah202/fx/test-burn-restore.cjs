@@ -1,0 +1,17 @@
+'use strict';
+const assert=require('node:assert/strict'),{createTalulahFx202}=require('./events.cjs'),spec=require('../spec.json');
+const made=[],destroyed=[],adapter={create(e){const h={data:structuredClone(e)};made.push(h);return h;},update(h,e){h.last=structuredClone(e);},destroy(h){assert(!destroyed.includes(h));destroyed.push(h)}};
+const fx=createTalulahFx202({adapter,map:{half:40}}),target=(x,burn)=>({id:'victim',x,z:1,alive:true,...(burn?{talulahBurn202:burn}:{})}),burn=(remaining,stacks=1)=>({remaining,stacks});
+fx.frame({time:10,units:[target(2,burn(3,2))],events:[]});assert.equal(fx.stats().active,1);assert.equal(made[0].data.type,'burnAura');assert.equal(made[0].data.owner,'victim','no hidden attacker identity');
+fx.frame({time:11,units:[target(3,burn(3))],events:[]});assert.equal(made.length,1,'refresh must not duplicate persistent FX');assert.deepEqual(made[0].last.geometry.origin,{x:3,z:1});
+fx.frame({time:12,units:[],events:[]});assert.equal(fx.stats().active,0,'hidden victim must remove FX');
+fx.frame({time:13,units:[target(4,burn(2))],events:[]});assert.equal(fx.stats().active,1,'snapshot reconnect reconstructs burn');
+fx.frame({time:14,units:[target(4)],events:[]});assert.equal(fx.stats().active,0,'removed server status removes FX');
+fx.frame({time:15,units:[target(4,burn(0))],events:[]});assert.equal(fx.stats().active,0,'expired burn is invisible');
+fx.frame({time:16,units:[{...target(4,burn(2)),alive:false}],events:[]});assert.equal(fx.stats().active,0,'dead victim is invisible');
+fx.frame({time:17,units:[{...target(4,burn(2)),visible:false}],events:[]});assert.equal(fx.stats().active,0,'explicitly invisible row must not leak effect');
+const hero=(x,dash)=>({id:'hero',x,z:0,alive:true,talulah202:{dash}}),dash={seq:1};
+fx.frame({time:20,units:[hero(0,dash)],events:[{id:1,type:'talulah202',phase:'extraStart',from:'hero',x:0,z:0,seq:1}]});fx.frame({time:20.1,units:[hero(2,dash)],events:[]});const trail=made.find(x=>x.data.type==='eTrail');assert(trail);assert.deepEqual(trail.data.geometry.from,{x:0,z:0});assert.deepEqual(trail.data.geometry.to,{x:2,z:0});
+fx.frame({time:20.2,units:[],events:[]});assert.equal(fx.stats().active,0,'hidden owner destroys trail');
+fx.frame({time:4,units:[target(2,burn(spec.extra.burnDuration))],events:[]});assert.equal(fx.stats().active,1,'delayed snapshot restores status');fx.dispose();assert.equal(made.length,destroyed.length,'all effect instances freed');
+console.log(JSON.stringify({passed:true,checks:['anonymous burn from filtered snapshot','refresh without duplication','reconnect','move follow','fog','death and expiry','no extrapolated trail','delayed snapshot','disposal'],created:made.length,destroyed:destroyed.length}));

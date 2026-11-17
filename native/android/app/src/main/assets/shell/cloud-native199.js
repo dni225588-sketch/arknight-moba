@@ -36,6 +36,7 @@
  async function post(request){
   if(request.signal.aborted)throw new DOMException('The operation was aborted.','AbortError');
   const body=await request.text();if(new TextEncoder().encode(body).length>8192)throw new TypeError('云请求正文超过限制');
+  const capability=request.headers.get('X-Ark-Client-Capabilities')||'';if(capability&&!/^talulah202-v1-[a-f0-9]{16}-[a-f0-9]{16}$/.test(capability))throw new TypeError('云接口能力格式无效');
   const channel=await getPort(request.signal),url=new URL(request.url),id=next=next>=1000000000?1:next+1;
   return new Promise((resolve,reject)=>{
    let finished=false;
@@ -44,7 +45,7 @@
    function finish(error,response){if(finished)return;finished=true;clearTimeout(timer);request.signal.removeEventListener('abort',abort);requests.delete(id);error?reject(error):resolve(response);}
    requests.set(id,{finish});request.signal.addEventListener('abort',abort,{once:true});
    if(request.signal.aborted){abort();return;}
-   try{channel.postMessage(JSON.stringify({kind:'request',id,method:'POST',path:url.pathname+url.search,headers:{authorization:request.headers.get('Authorization')||''},body}));}
+   try{channel.postMessage(JSON.stringify({kind:'request',id,method:'POST',path:url.pathname+url.search,headers:{authorization:request.headers.get('Authorization')||'','x-ark-client-capabilities':capability},body}));}
    catch(error){finish(error);}
   });
  }

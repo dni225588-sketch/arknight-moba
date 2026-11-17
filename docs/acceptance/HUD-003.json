@@ -1,0 +1,2306 @@
+{
+  "schema": 1,
+  "id": "HUD-003",
+  "version": "2.0.4",
+  "status": "draft",
+  "preview": true,
+  "fingerprint": {
+    "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743",
+    "coreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+    "configSHA256": "e0b6e4d6de86836f7adbb3c43aab53a89f44f84d4a7304cf6f243848f716d73e",
+    "manifestSHA256": "9ce97c5fb14c8e92aaa16ca3d03b5bdc8e1205f303b78fde61ce3e5952001d4e",
+    "inventorySHA256": "5623ef7290177db1b51cce1ee6af0004ccad5053f9d27d0988185c56d6143390",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "talulah202-v1-fbbe15bd0471eafa-e0b6e4d6de86836f"
+  },
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "scope": [
+    {
+      "category": "rules",
+      "targets": [
+        "talulah-ranks"
+      ],
+      "requirements": [
+        "HUD-003-R1"
+      ]
+    },
+    {
+      "category": "ui-layout",
+      "targets": [
+        "talulah-skills",
+        "shared-skills"
+      ],
+      "requirements": [
+        "HUD-003-R2"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "rules/talulah-ranks/server-core/logic/default",
+      "category": "rules",
+      "target": "talulah-ranks",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/logic.json",
+          "kind": "report",
+          "sha256": "c19b33eb57ac0a39f120af545093141fc0b881b890bdb24f5766b62109e3621f",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/shared-unit.json",
+          "kind": "report",
+          "sha256": "00cccc23ca3e5a3932f72dc64fc98fccae4ab33379c4fb4773ade6aeb576ba94",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "logic",
+        "renderer": "none"
+      },
+      "note": "实际服务端与嵌入引擎初始等级/自动E成长，以及候选层输入阻断/取消瞄准的独立逻辑测试；不替代浏览器观察。"
+    },
+    {
+      "id": "rules/talulah-ranks/embedded-core/logic/default",
+      "category": "rules",
+      "target": "talulah-ranks",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/logic.json",
+          "kind": "report",
+          "sha256": "c19b33eb57ac0a39f120af545093141fc0b881b890bdb24f5766b62109e3621f",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/shared-unit.json",
+          "kind": "report",
+          "sha256": "00cccc23ca3e5a3932f72dc64fc98fccae4ab33379c4fb4773ade6aeb576ba94",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "logic",
+        "renderer": "none"
+      },
+      "note": "实际服务端与嵌入引擎初始等级/自动E成长，以及候选层输入阻断/取消瞄准的独立逻辑测试；不替代浏览器观察。"
+    },
+    {
+      "id": "rules/talulah-ranks/rank-growth/logic/default",
+      "category": "rules",
+      "target": "talulah-ranks",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/logic.json",
+          "kind": "report",
+          "sha256": "c19b33eb57ac0a39f120af545093141fc0b881b890bdb24f5766b62109e3621f",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/shared-unit.json",
+          "kind": "report",
+          "sha256": "00cccc23ca3e5a3932f72dc64fc98fccae4ab33379c4fb4773ade6aeb576ba94",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "logic",
+        "renderer": "none"
+      },
+      "note": "实际服务端与嵌入引擎初始等级/自动E成长，以及候选层输入阻断/取消瞄准的独立逻辑测试；不替代浏览器观察。"
+    },
+    {
+      "id": "rules/talulah-ranks/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "talulah-ranks",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/logic.json",
+          "kind": "report",
+          "sha256": "c19b33eb57ac0a39f120af545093141fc0b881b890bdb24f5766b62109e3621f",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/shared-unit.json",
+          "kind": "report",
+          "sha256": "00cccc23ca3e5a3932f72dc64fc98fccae4ab33379c4fb4773ade6aeb576ba94",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "logic",
+        "renderer": "none"
+      },
+      "note": "实际服务端与嵌入引擎初始等级/自动E成长，以及候选层输入阻断/取消瞄准的独立逻辑测试；不替代浏览器观察。"
+    },
+    {
+      "id": "ui-layout/talulah-skills/normal-entry/pc/prts",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Warmup deployment remains clear at former lower-center skill bar location. Playing-zero shows Q0/5, W0/5, R0/3 in gray with unlit level pips; E1/5 is colored with the first pip lit. Playing-learned shows Q1/5 and one lit pip after actual learning; screenshot also shows Q cooldown after the actual cast; W/R remain unlearned and E1/5 remains intact. No clipped Talulah skill button or overlapping level strip observed in reviewed frame."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-prts-initial-loading.png",
+          "sha256": "3df46664ce444bee1343879a1d21f2ab0519f84c93d0a3a6e55759de428b6778",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-prts-menu.png",
+          "sha256": "e2e1df6239e1a45ff13a393b14383b73ee816cf57cb960f2d7eeef355f3e4071",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-prts-deployment.png",
+          "sha256": "a1fa30237da7131d8e6a1a9de6edde6325b7fc7eb4dad0eb847a0cf60b27eb43",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-prts-warmup.png",
+          "sha256": "5ce527ae4c20f8c03548af83259bf4759f568a8c6a0a8f8c0cb334bfa9e958de",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-prts-playing-zero.png",
+          "sha256": "6d1e4687c3890997d8e1394b985a624875be03274c680dc7b48580127f68b6de",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "pc",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "PC额外覆盖特效预热期四键、旧技能/加点坐标和地图确认，MP/点数/等级/CD/瞄准均未变化。"
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/normal-entry/pc/industrial",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Warmup deployment remains clear at former lower-center skill bar location. Playing-zero shows Q0/5, W0/5, R0/3 in gray with unlit level pips; E1/5 is colored with the first pip lit. Playing-learned shows Q1/5 and one lit pip after actual learning; screenshot also shows Q cooldown after the actual cast; W/R remain unlearned and E1/5 remains intact. No clipped Talulah skill button or overlapping level strip observed in reviewed frame."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-industrial-initial-loading.png",
+          "sha256": "f47309f367402d093ec452d53b27458bfff36d09b6fc95599e9b7c0212fc841c",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-industrial-menu.png",
+          "sha256": "009108fb6f6d5240b8a443f738e8f6780d9ac889b60b8584e9b1f4b4bbce5975",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-industrial-deployment.png",
+          "sha256": "ab4d79f005e98765e441cf776a95e1ba69a89ea1635a811245e873628cecd35c",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-industrial-warmup.png",
+          "sha256": "ea0e705c4a7891d82792d6685841dd281db8ee598e8dafb5b97a0395629d9213",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-industrial-playing-zero.png",
+          "sha256": "50aa7a47cbc485d35574a4c69c453875fe523fe5bb36368445b4d37d6ce72355",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "pc",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "PC额外覆盖特效预热期四键、旧技能/加点坐标和地图确认，MP/点数/等级/CD/瞄准均未变化。"
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/normal-entry/pc/champion",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Warmup deployment remains clear at former lower-center skill bar location. Playing-zero shows Q0/5, W0/5, R0/3 in gray with unlit level pips; E1/5 is colored with the first pip lit. Playing-learned shows Q1/5 and one lit pip after actual learning; screenshot also shows Q cooldown after the actual cast; W/R remain unlearned and E1/5 remains intact. No clipped Talulah skill button or overlapping level strip observed in reviewed frame."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-champion-initial-loading.png",
+          "sha256": "a8cc4053908d86a75d7b4e52d4f2281a5fc815198c1c3dd47c250b2392e90822",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-champion-menu.png",
+          "sha256": "57297f2c8e814c4e4db9ed8c73bb9c68e7e825696e8ec62996b6e0f9bce32ad0",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-champion-deployment.png",
+          "sha256": "0c6d5e18e05f7910e634de9b72c26b686368818b39491c4787a362f188b44668",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-champion-warmup.png",
+          "sha256": "c4a092909f119d7a3e361188ecf30e6031e106e5e359cbb804a78b9a4693e50c",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-champion-playing-zero.png",
+          "sha256": "55c395ce5a07580f45054803c775a4aa179f2050a1affe7b348030baf44b2fe5",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "pc",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "PC额外覆盖特效预热期四键、旧技能/加点坐标和地图确认，MP/点数/等级/CD/瞄准均未变化。"
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/normal-entry/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Playing-zero shows Q0/5, W0/5, R0/3 in gray with unlit level pips; E1/5 is colored with the first pip lit. Playing-learned shows Q1/5 and one lit pip after actual learning; screenshot also shows Q cooldown after the actual cast; W/R remain unlearned and E1/5 remains intact. No clipped Talulah skill button or overlapping level strip observed in reviewed frame."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-prts-initial-loading.png",
+          "sha256": "2e47b8207b6a4acf8f2ac48c3951107afcfbd637a8a672ac2b44809cb52f69e6",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-prts-menu.png",
+          "sha256": "be70fede7f3e13d69d9d6160ba2760d1ba65e1b74aa0297b192607fe6378e94d",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-prts-deployment.png",
+          "sha256": "1567aee9a3d2bf546452dc784f1075356fbd855eff8c5d2d1eeeb35330341c2d",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-prts-playing-zero.png",
+          "sha256": "96cc4ca521e4c8741b75eb4a59282ea2e102969831f85d655bfa26d7ca47e97e",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "移动端无PC特效预热分支；精确源分支与同配置实测环境证明，标not_applicable而非通过不存在的阶段。"
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/normal-entry/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Playing-zero shows Q0/5, W0/5, R0/3 in gray with unlit level pips; E1/5 is colored with the first pip lit. Playing-learned shows Q1/5 and one lit pip after actual learning; screenshot also shows Q cooldown after the actual cast; W/R remain unlearned and E1/5 remains intact. No clipped Talulah skill button or overlapping level strip observed in reviewed frame."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-industrial-initial-loading.png",
+          "sha256": "5fa52403198e547689c51c10583f03e5dc30e6f6062b6e3f5540ccee0c9103d9",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-industrial-menu.png",
+          "sha256": "250ae5d3765f4ce2b9767f5711eed8cbe3ea5c7b03f56cdce9476211c60eeceb",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-industrial-deployment.png",
+          "sha256": "281ed7825db43747b40299cb546a7a4423e9cdda833eed8d85ee5a2a8e982f2e",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-industrial-playing-zero.png",
+          "sha256": "414b4cd161536f24ded02c1abd1817445ceddb81a645725c5fa115d3a9182294",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "移动端无PC特效预热分支；精确源分支与同配置实测环境证明，标not_applicable而非通过不存在的阶段。"
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/normal-entry/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Playing-zero shows Q0/5, W0/5, R0/3 in gray with unlit level pips; E1/5 is colored with the first pip lit. Playing-learned shows Q1/5 and one lit pip after actual learning; screenshot also shows Q cooldown after the actual cast; W/R remain unlearned and E1/5 remains intact. No clipped Talulah skill button or overlapping level strip observed in reviewed frame."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-champion-initial-loading.png",
+          "sha256": "2e47b8207b6a4acf8f2ac48c3951107afcfbd637a8a672ac2b44809cb52f69e6",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-champion-menu.png",
+          "sha256": "4b49597b1d7b4af116b821a0feb3525220571cf0c0d41a19c0a5b38a23561bcd",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-champion-deployment.png",
+          "sha256": "949c9eff7a135dbbf8fe721e69d71d8bd93ace5fa897c86e59f23f2f485c4d3a",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-champion-playing-zero.png",
+          "sha256": "b55717b3eb30675fc9a0ec11c3d692f98534bdd9431e36a5dda98e93e2bccac5",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "移动端无PC特效预热分支；精确源分支与同配置实测环境证明，标not_applicable而非通过不存在的阶段。"
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/scale-and-overlap/pc/prts",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Warmup deployment remains clear at former lower-center skill bar location. Playing-zero shows Q0/5, W0/5, R0/3 in gray with unlit level pips; E1/5 is colored with the first pip lit. Playing-learned shows Q1/5 and one lit pip after actual learning; screenshot also shows Q cooldown after the actual cast; W/R remain unlearned and E1/5 remains intact. No clipped Talulah skill button or overlapping level strip observed in reviewed frame."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-prts-playing-zero.png",
+          "sha256": "6d1e4687c3890997d8e1394b985a624875be03274c680dc7b48580127f68b6de",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-prts-playing-learned.png",
+          "sha256": "bc27dbdd6021b4bc400757d26d3a4e4732d1b163d8754eb404c55627dc5aafe1",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "pc",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "PC额外覆盖特效预热期四键、旧技能/加点坐标和地图确认，MP/点数/等级/CD/瞄准均未变化。"
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/scale-and-overlap/pc/industrial",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Warmup deployment remains clear at former lower-center skill bar location. Playing-zero shows Q0/5, W0/5, R0/3 in gray with unlit level pips; E1/5 is colored with the first pip lit. Playing-learned shows Q1/5 and one lit pip after actual learning; screenshot also shows Q cooldown after the actual cast; W/R remain unlearned and E1/5 remains intact. No clipped Talulah skill button or overlapping level strip observed in reviewed frame."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-industrial-playing-zero.png",
+          "sha256": "50aa7a47cbc485d35574a4c69c453875fe523fe5bb36368445b4d37d6ce72355",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-industrial-playing-learned.png",
+          "sha256": "7b15fc730f48d3a79d3bb8401fbe6470075511670ac6ae26c7320ea62d181dc0",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "pc",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "PC额外覆盖特效预热期四键、旧技能/加点坐标和地图确认，MP/点数/等级/CD/瞄准均未变化。"
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/scale-and-overlap/pc/champion",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Warmup deployment remains clear at former lower-center skill bar location. Playing-zero shows Q0/5, W0/5, R0/3 in gray with unlit level pips; E1/5 is colored with the first pip lit. Playing-learned shows Q1/5 and one lit pip after actual learning; screenshot also shows Q cooldown after the actual cast; W/R remain unlearned and E1/5 remains intact. No clipped Talulah skill button or overlapping level strip observed in reviewed frame."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-champion-playing-zero.png",
+          "sha256": "55c395ce5a07580f45054803c775a4aa179f2050a1affe7b348030baf44b2fe5",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-champion-playing-learned.png",
+          "sha256": "07bb8199147e62a999046713b0353b0755af841d53c8f29a9a365b998ae14d66",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "pc",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "PC额外覆盖特效预热期四键、旧技能/加点坐标和地图确认，MP/点数/等级/CD/瞄准均未变化。"
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/scale-and-overlap/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Playing-zero shows Q0/5, W0/5, R0/3 in gray with unlit level pips; E1/5 is colored with the first pip lit. Playing-learned shows Q1/5 and one lit pip after actual learning; screenshot also shows Q cooldown after the actual cast; W/R remain unlearned and E1/5 remains intact. No clipped Talulah skill button or overlapping level strip observed in reviewed frame."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-prts-playing-zero.png",
+          "sha256": "96cc4ca521e4c8741b75eb4a59282ea2e102969831f85d655bfa26d7ca47e97e",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-prts-playing-learned.png",
+          "sha256": "3f27b36618114948011450207af8d9cc0516ad601b892c7bc395e5dc17a42d4b",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "移动端无PC特效预热分支；精确源分支与同配置实测环境证明，标not_applicable而非通过不存在的阶段。"
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/scale-and-overlap/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Playing-zero shows Q0/5, W0/5, R0/3 in gray with unlit level pips; E1/5 is colored with the first pip lit. Playing-learned shows Q1/5 and one lit pip after actual learning; screenshot also shows Q cooldown after the actual cast; W/R remain unlearned and E1/5 remains intact. No clipped Talulah skill button or overlapping level strip observed in reviewed frame."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-industrial-playing-zero.png",
+          "sha256": "414b4cd161536f24ded02c1abd1817445ceddb81a645725c5fa115d3a9182294",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-industrial-playing-learned.png",
+          "sha256": "ae61b8e00d5769054303276ecc11cbab50cd6d156198549d49a740c4807ac415",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "移动端无PC特效预热分支；精确源分支与同配置实测环境证明，标not_applicable而非通过不存在的阶段。"
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/scale-and-overlap/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Playing-zero shows Q0/5, W0/5, R0/3 in gray with unlit level pips; E1/5 is colored with the first pip lit. Playing-learned shows Q1/5 and one lit pip after actual learning; screenshot also shows Q cooldown after the actual cast; W/R remain unlearned and E1/5 remains intact. No clipped Talulah skill button or overlapping level strip observed in reviewed frame."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-champion-playing-zero.png",
+          "sha256": "b55717b3eb30675fc9a0ec11c3d692f98534bdd9431e36a5dda98e93e2bccac5",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-champion-playing-learned.png",
+          "sha256": "c3efd8cd39c8f3a43ba4db64453d0542bb517514f85b29d9c35423b770c96023",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "移动端无PC特效预热分支；精确源分支与同配置实测环境证明，标not_applicable而非通过不存在的阶段。"
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/keyboard-and-touch/pc/prts",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-prts-playing-zero.png",
+          "sha256": "6d1e4687c3890997d8e1394b985a624875be03274c680dc7b48580127f68b6de",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-prts-playing-learned.png",
+          "sha256": "bc27dbdd6021b4bc400757d26d3a4e4732d1b163d8754eb404c55627dc5aafe1",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "pc",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "PC额外覆盖特效预热期四键、旧技能/加点坐标和地图确认，MP/点数/等级/CD/瞄准均未变化。"
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/keyboard-and-touch/pc/industrial",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-industrial-playing-zero.png",
+          "sha256": "50aa7a47cbc485d35574a4c69c453875fe523fe5bb36368445b4d37d6ce72355",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-industrial-playing-learned.png",
+          "sha256": "7b15fc730f48d3a79d3bb8401fbe6470075511670ac6ae26c7320ea62d181dc0",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "pc",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "PC额外覆盖特效预热期四键、旧技能/加点坐标和地图确认，MP/点数/等级/CD/瞄准均未变化。"
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/keyboard-and-touch/pc/champion",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-champion-playing-zero.png",
+          "sha256": "55c395ce5a07580f45054803c775a4aa179f2050a1affe7b348030baf44b2fe5",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-talulah-champion-playing-learned.png",
+          "sha256": "07bb8199147e62a999046713b0353b0755af841d53c8f29a9a365b998ae14d66",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "pc",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "PC额外覆盖特效预热期四键、旧技能/加点坐标和地图确认，MP/点数/等级/CD/瞄准均未变化。"
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/keyboard-and-touch/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-prts-playing-zero.png",
+          "sha256": "96cc4ca521e4c8741b75eb4a59282ea2e102969831f85d655bfa26d7ca47e97e",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-prts-playing-learned.png",
+          "sha256": "3f27b36618114948011450207af8d9cc0516ad601b892c7bc395e5dc17a42d4b",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "移动端无PC特效预热分支；精确源分支与同配置实测环境证明，标not_applicable而非通过不存在的阶段。"
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/keyboard-and-touch/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-industrial-playing-zero.png",
+          "sha256": "414b4cd161536f24ded02c1abd1817445ceddb81a645725c5fa115d3a9182294",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-industrial-playing-learned.png",
+          "sha256": "ae61b8e00d5769054303276ecc11cbab50cd6d156198549d49a740c4807ac415",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "移动端无PC特效预热分支；精确源分支与同配置实测环境证明，标not_applicable而非通过不存在的阶段。"
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/keyboard-and-touch/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-champion-playing-zero.png",
+          "sha256": "b55717b3eb30675fc9a0ec11c3d692f98534bdd9431e36a5dda98e93e2bccac5",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-talulah-champion-playing-learned.png",
+          "sha256": "c3efd8cd39c8f3a43ba4db64453d0542bb517514f85b29d9c35423b770c96023",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "移动端无PC特效预热分支；精确源分支与同配置实测环境证明，标not_applicable而非通过不存在的阶段。"
+      ]
+    },
+    {
+      "id": "ui-layout/shared-skills/normal-entry/pc/prts",
+      "category": "ui-layout",
+      "target": "shared-skills",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Warmup deployment remains clear at former lower-center skill bar location. Playing-zero restores the ordinary Q/E/R controls, with unlearned labels and expected level-up controls; no Talulah bar overlays them. Playing-learned ordinary Q has 2/2 charges; E/R remain unlearned. Playing-learned shows Q colored and a first level pip; ordinary E/R remain gray. Mobile ordinary learned art is inspected as a representative restoration frame, not a claim of all skill animations."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-prts-initial-loading.png",
+          "sha256": "f650fd3bb6f00ffaad7066ad0aea09c0d8679becb192c83ebc8aed8adfa106f7",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-prts-menu.png",
+          "sha256": "5f614040dd907e5b351024b3084024b7d74eb181c272867391c04235b42a44ea",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-prts-deployment.png",
+          "sha256": "f2b91453fd8a72dc43669fa2a93b84296253f872fc03a68fed38f4327ecdd55e",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-prts-warmup.png",
+          "sha256": "f5bb50670bc7291c5ab98e60be263ac88258088bacc56beff3d1c070a2759348",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-prts-playing-zero.png",
+          "sha256": "91f0ac34126c1e2286cfb15ddd4bca7c7bc187daaac0e55cb06e055c6dd47962",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "pc",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "PC额外覆盖特效预热期四键、旧技能/加点坐标和地图确认，MP/点数/等级/CD/瞄准均未变化。"
+      ]
+    },
+    {
+      "id": "ui-layout/shared-skills/normal-entry/pc/industrial",
+      "category": "ui-layout",
+      "target": "shared-skills",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Warmup deployment remains clear at former lower-center skill bar location. Playing-zero restores the ordinary Q/E/R controls, with unlearned labels and expected level-up controls; no Talulah bar overlays them. Playing-learned ordinary Q has 2/2 charges; E/R remain unlearned. Playing-learned shows Q colored and a first level pip; ordinary E/R remain gray. Mobile ordinary learned art is inspected as a representative restoration frame, not a claim of all skill animations."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-industrial-initial-loading.png",
+          "sha256": "a8cc4053908d86a75d7b4e52d4f2281a5fc815198c1c3dd47c250b2392e90822",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-industrial-menu.png",
+          "sha256": "c992667b71ea8c8cea518399277a3e5243f00fb961677483c83acd2fba290c03",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-industrial-deployment.png",
+          "sha256": "76c034b68cce3950445b1a1ea3358eabb34bb2d58ba70da3e12a733793d926aa",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-industrial-warmup.png",
+          "sha256": "acfec43f695a286864833212cb9bab6376993e0bb09515955370ee7099d9be16",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-industrial-playing-zero.png",
+          "sha256": "61d97561d5de1da990a4c0a043774672cd271a98494d67d3dd5b24c2f678fe49",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "pc",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "PC额外覆盖特效预热期四键、旧技能/加点坐标和地图确认，MP/点数/等级/CD/瞄准均未变化。"
+      ]
+    },
+    {
+      "id": "ui-layout/shared-skills/normal-entry/pc/champion",
+      "category": "ui-layout",
+      "target": "shared-skills",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Warmup deployment remains clear at former lower-center skill bar location. Playing-zero restores the ordinary Q/E/R controls, with unlearned labels and expected level-up controls; no Talulah bar overlays them. Playing-learned ordinary Q has 2/2 charges; E/R remain unlearned. Playing-learned shows Q colored and a first level pip; ordinary E/R remain gray. Mobile ordinary learned art is inspected as a representative restoration frame, not a claim of all skill animations."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-champion-initial-loading.png",
+          "sha256": "a8cc4053908d86a75d7b4e52d4f2281a5fc815198c1c3dd47c250b2392e90822",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-champion-menu.png",
+          "sha256": "b4bf011eaeb8e92b942a11f02288852122d267a394561fd94daaac816fadf34a",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-champion-deployment.png",
+          "sha256": "4f16a3b7dea6a61ce43f05f3708808a8d61721aaa9eb0a6f96ea5ab7f11f512d",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-champion-warmup.png",
+          "sha256": "75a7cba0c66acc87917bf9c0651c1d889f434f8db92e00f527a8e6cdd49dbae4",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-champion-playing-zero.png",
+          "sha256": "132fcd23ea562388bf59029fdf3efa483c6efef643a6f026a4485fa6684ebff4",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "pc",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "PC额外覆盖特效预热期四键、旧技能/加点坐标和地图确认，MP/点数/等级/CD/瞄准均未变化。"
+      ]
+    },
+    {
+      "id": "ui-layout/shared-skills/normal-entry/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "shared-skills",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Playing-zero restores the ordinary Q/E/R controls, with unlearned labels and expected level-up controls; no Talulah bar overlays them. Playing-learned ordinary Q has 2/2 charges; E/R remain unlearned. PRTS mobile learned frame has authoritative Q1 and visible 2/2 charge label, but Q art is still gray and Q/E plus controls remain. This single screenshot cannot verify settled learned visual state; transient render timing versus persistent product error is undetermined. Industrial/champion mobile learned frames are colored and the plus controls disappear. VIS-01 resolved by a separate single-case normal-entry follow-up with unchanged runtime. Read-only DOM records show the native mobile HUD catches up to authoritative learning; settled image is colored and plus controls are absent. Original immediate screenshot remains retained and marked superseded."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-wisdel-prts-initial-loading.png",
+          "sha256": "af7c7cef7a1bce1216396fd1fbf3880cb60a3d1c2d3fb6a484832218b6fe2854",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-wisdel-prts-menu.png",
+          "sha256": "f5ab1fa7dc1e8c752971d4e7f19bcc1534992fef7dcb7772ba3905d74eaddf18",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-wisdel-prts-deployment.png",
+          "sha256": "910c0f518947291ac67f50d51f59488f67a2019f333c38c06d826cce7fcf4938",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-wisdel-prts-playing-zero.png",
+          "sha256": "504139916696af0f4cb92759cc506bdd0892d1538e649a9c0f1d374cb5535f0e",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2-mobile-wisdel-prts-settled/report.json",
+          "sha256": "30a651296c2788290648715a18d778d40677a49858765ad58db78baff7e07ed8",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "移动端无PC特效预热分支；精确源分支与同配置实测环境证明，标not_applicable而非通过不存在的阶段。"
+      ]
+    },
+    {
+      "id": "ui-layout/shared-skills/normal-entry/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "shared-skills",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Playing-zero restores the ordinary Q/E/R controls, with unlearned labels and expected level-up controls; no Talulah bar overlays them. Playing-learned ordinary Q has 2/2 charges; E/R remain unlearned. Playing-learned shows Q colored and a first level pip; ordinary E/R remain gray. Mobile ordinary learned art is inspected as a representative restoration frame, not a claim of all skill animations."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-wisdel-industrial-initial-loading.png",
+          "sha256": "2e47b8207b6a4acf8f2ac48c3951107afcfbd637a8a672ac2b44809cb52f69e6",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-wisdel-industrial-menu.png",
+          "sha256": "21f801a2b6260fff79d4206b873b567b8132bc8540f5706c5e14bcb2612cf2e0",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-wisdel-industrial-deployment.png",
+          "sha256": "c3cd71145d9dab5ea7a83ae3ab21092b26d955c3b85f882c4b91ba4e8a1ce996",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-wisdel-industrial-playing-zero.png",
+          "sha256": "8fe42eae65642c638591d04497a39d2068b5051be01eb301cf04149b1e434af5",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "移动端无PC特效预热分支；精确源分支与同配置实测环境证明，标not_applicable而非通过不存在的阶段。"
+      ]
+    },
+    {
+      "id": "ui-layout/shared-skills/normal-entry/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "shared-skills",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Playing-zero restores the ordinary Q/E/R controls, with unlearned labels and expected level-up controls; no Talulah bar overlays them. Playing-learned ordinary Q has 2/2 charges; E/R remain unlearned. Playing-learned shows Q colored and a first level pip; ordinary E/R remain gray. Mobile ordinary learned art is inspected as a representative restoration frame, not a claim of all skill animations."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-wisdel-champion-initial-loading.png",
+          "sha256": "af7c7cef7a1bce1216396fd1fbf3880cb60a3d1c2d3fb6a484832218b6fe2854",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-wisdel-champion-menu.png",
+          "sha256": "ad91b928b97ad8ddec3e6293ab98b1ee9032065c44acef9e756ada5baefa11e8",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-wisdel-champion-deployment.png",
+          "sha256": "461893e24e25b46a96559f43f2b233fcb3e9f16dcdda7c04063d46d563c1bf46",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-wisdel-champion-playing-zero.png",
+          "sha256": "faaf39235f3c0a8b853e16c18be3d9139bbd795e459aae00e8fb34029255a715",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "移动端无PC特效预热分支；精确源分支与同配置实测环境证明，标not_applicable而非通过不存在的阶段。"
+      ]
+    },
+    {
+      "id": "ui-layout/shared-skills/scale-and-overlap/pc/prts",
+      "category": "ui-layout",
+      "target": "shared-skills",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Warmup deployment remains clear at former lower-center skill bar location. Playing-zero restores the ordinary Q/E/R controls, with unlearned labels and expected level-up controls; no Talulah bar overlays them. Playing-learned ordinary Q has 2/2 charges; E/R remain unlearned. Playing-learned shows Q colored and a first level pip; ordinary E/R remain gray. Mobile ordinary learned art is inspected as a representative restoration frame, not a claim of all skill animations."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-prts-playing-zero.png",
+          "sha256": "91f0ac34126c1e2286cfb15ddd4bca7c7bc187daaac0e55cb06e055c6dd47962",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-prts-playing-learned.png",
+          "sha256": "61008429c910fde3c1fd5e50c8716b8e2f6a7450e4877a5a7ce89fb7e6c0404b",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "pc",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "PC额外覆盖特效预热期四键、旧技能/加点坐标和地图确认，MP/点数/等级/CD/瞄准均未变化。"
+      ]
+    },
+    {
+      "id": "ui-layout/shared-skills/scale-and-overlap/pc/industrial",
+      "category": "ui-layout",
+      "target": "shared-skills",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Warmup deployment remains clear at former lower-center skill bar location. Playing-zero restores the ordinary Q/E/R controls, with unlearned labels and expected level-up controls; no Talulah bar overlays them. Playing-learned ordinary Q has 2/2 charges; E/R remain unlearned. Playing-learned shows Q colored and a first level pip; ordinary E/R remain gray. Mobile ordinary learned art is inspected as a representative restoration frame, not a claim of all skill animations."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-industrial-playing-zero.png",
+          "sha256": "61d97561d5de1da990a4c0a043774672cd271a98494d67d3dd5b24c2f678fe49",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-industrial-playing-learned.png",
+          "sha256": "8c545376de18cced51505bfd4c7a4c732c48418b058fba98030a77aa6df17514",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "pc",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "PC额外覆盖特效预热期四键、旧技能/加点坐标和地图确认，MP/点数/等级/CD/瞄准均未变化。"
+      ]
+    },
+    {
+      "id": "ui-layout/shared-skills/scale-and-overlap/pc/champion",
+      "category": "ui-layout",
+      "target": "shared-skills",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Warmup deployment remains clear at former lower-center skill bar location. Playing-zero restores the ordinary Q/E/R controls, with unlearned labels and expected level-up controls; no Talulah bar overlays them. Playing-learned ordinary Q has 2/2 charges; E/R remain unlearned. Playing-learned shows Q colored and a first level pip; ordinary E/R remain gray. Mobile ordinary learned art is inspected as a representative restoration frame, not a claim of all skill animations."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-champion-playing-zero.png",
+          "sha256": "132fcd23ea562388bf59029fdf3efa483c6efef643a6f026a4485fa6684ebff4",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-champion-playing-learned.png",
+          "sha256": "f5ebba74ac2905309cdb9acf14e774bcaca905488f2a537f8771ef50fa77c9a2",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "pc",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "PC额外覆盖特效预热期四键、旧技能/加点坐标和地图确认，MP/点数/等级/CD/瞄准均未变化。"
+      ]
+    },
+    {
+      "id": "ui-layout/shared-skills/scale-and-overlap/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "shared-skills",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Playing-zero restores the ordinary Q/E/R controls, with unlearned labels and expected level-up controls; no Talulah bar overlays them. Playing-learned ordinary Q has 2/2 charges; E/R remain unlearned. PRTS mobile learned frame has authoritative Q1 and visible 2/2 charge label, but Q art is still gray and Q/E plus controls remain. This single screenshot cannot verify settled learned visual state; transient render timing versus persistent product error is undetermined. Industrial/champion mobile learned frames are colored and the plus controls disappear. VIS-01 resolved by a separate single-case normal-entry follow-up with unchanged runtime. Read-only DOM records show the native mobile HUD catches up to authoritative learning; settled image is colored and plus controls are absent. Original immediate screenshot remains retained and marked superseded."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-wisdel-prts-playing-zero.png",
+          "sha256": "504139916696af0f4cb92759cc506bdd0892d1538e649a9c0f1d374cb5535f0e",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2-mobile-wisdel-prts-settled/mobile-simulated-wisdel-prts-playing-learned.png",
+          "sha256": "efa96bda0c3fb2cd1988bb66aebec638ae0e25583aba11c5b915ce34ad187f8f",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2-mobile-wisdel-prts-settled/report.json",
+          "sha256": "30a651296c2788290648715a18d778d40677a49858765ad58db78baff7e07ed8",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "移动端无PC特效预热分支；精确源分支与同配置实测环境证明，标not_applicable而非通过不存在的阶段。"
+      ]
+    },
+    {
+      "id": "ui-layout/shared-skills/scale-and-overlap/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "shared-skills",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Playing-zero restores the ordinary Q/E/R controls, with unlearned labels and expected level-up controls; no Talulah bar overlays them. Playing-learned ordinary Q has 2/2 charges; E/R remain unlearned. Playing-learned shows Q colored and a first level pip; ordinary E/R remain gray. Mobile ordinary learned art is inspected as a representative restoration frame, not a claim of all skill animations."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-wisdel-industrial-playing-zero.png",
+          "sha256": "8fe42eae65642c638591d04497a39d2068b5051be01eb301cf04149b1e434af5",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-wisdel-industrial-playing-learned.png",
+          "sha256": "f552d36eff981575258e134b672e9882d52f70ae8cd4613a3339cfb95320ed20",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "移动端无PC特效预热分支；精确源分支与同配置实测环境证明，标not_applicable而非通过不存在的阶段。"
+      ]
+    },
+    {
+      "id": "ui-layout/shared-skills/scale-and-overlap/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "shared-skills",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "/root with /root/hex_mode_review",
+        "method": "visual",
+        "note": "Initial document loader, normal menu and deployment contain no visible battle skill bar or aiming overlay. Normal menu hero detail skill icons and deployment summon-spell icons are expected menu content, not leaked battle HUD. Playing-zero restores the ordinary Q/E/R controls, with unlearned labels and expected level-up controls; no Talulah bar overlays them. Playing-learned ordinary Q has 2/2 charges; E/R remain unlearned. Playing-learned shows Q colored and a first level pip; ordinary E/R remain gray. Mobile ordinary learned art is inspected as a representative restoration frame, not a claim of all skill animations."
+      },
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-wisdel-champion-playing-zero.png",
+          "sha256": "faaf39235f3c0a8b853e16c18be3d9139bbd795e459aae00e8fb34029255a715",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-wisdel-champion-playing-learned.png",
+          "sha256": "0104cc3116ac597afbaae632952063af0ee451c97c2e6e1273e68018649cc3ed",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "移动端无PC特效预热分支；精确源分支与同配置实测环境证明，标not_applicable而非通过不存在的阶段。"
+      ]
+    },
+    {
+      "id": "ui-layout/shared-skills/keyboard-and-touch/pc/prts",
+      "category": "ui-layout",
+      "target": "shared-skills",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-prts-playing-zero.png",
+          "sha256": "91f0ac34126c1e2286cfb15ddd4bca7c7bc187daaac0e55cb06e055c6dd47962",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-prts-playing-learned.png",
+          "sha256": "61008429c910fde3c1fd5e50c8716b8e2f6a7450e4877a5a7ce89fb7e6c0404b",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "pc",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "PC额外覆盖特效预热期四键、旧技能/加点坐标和地图确认，MP/点数/等级/CD/瞄准均未变化。"
+      ]
+    },
+    {
+      "id": "ui-layout/shared-skills/keyboard-and-touch/pc/industrial",
+      "category": "ui-layout",
+      "target": "shared-skills",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-industrial-playing-zero.png",
+          "sha256": "61d97561d5de1da990a4c0a043774672cd271a98494d67d3dd5b24c2f678fe49",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-industrial-playing-learned.png",
+          "sha256": "8c545376de18cced51505bfd4c7a4c732c48418b058fba98030a77aa6df17514",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "pc",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "PC额外覆盖特效预热期四键、旧技能/加点坐标和地图确认，MP/点数/等级/CD/瞄准均未变化。"
+      ]
+    },
+    {
+      "id": "ui-layout/shared-skills/keyboard-and-touch/pc/champion",
+      "category": "ui-layout",
+      "target": "shared-skills",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-champion-playing-zero.png",
+          "sha256": "132fcd23ea562388bf59029fdf3efa483c6efef643a6f026a4485fa6684ebff4",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/pc-wisdel-champion-playing-learned.png",
+          "sha256": "f5ebba74ac2905309cdb9acf14e774bcaca905488f2a537f8771ef50fa77c9a2",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "pc",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "PC额外覆盖特效预热期四键、旧技能/加点坐标和地图确认，MP/点数/等级/CD/瞄准均未变化。"
+      ]
+    },
+    {
+      "id": "ui-layout/shared-skills/keyboard-and-touch/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "shared-skills",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-wisdel-prts-playing-zero.png",
+          "sha256": "504139916696af0f4cb92759cc506bdd0892d1538e649a9c0f1d374cb5535f0e",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2-mobile-wisdel-prts-settled/mobile-simulated-wisdel-prts-playing-learned.png",
+          "sha256": "efa96bda0c3fb2cd1988bb66aebec638ae0e25583aba11c5b915ce34ad187f8f",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2-mobile-wisdel-prts-settled/report.json",
+          "sha256": "30a651296c2788290648715a18d778d40677a49858765ad58db78baff7e07ed8",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "移动端无PC特效预热分支；精确源分支与同配置实测环境证明，标not_applicable而非通过不存在的阶段。"
+      ]
+    },
+    {
+      "id": "ui-layout/shared-skills/keyboard-and-touch/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "shared-skills",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-wisdel-industrial-playing-zero.png",
+          "sha256": "8fe42eae65642c638591d04497a39d2068b5051be01eb301cf04149b1e434af5",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-wisdel-industrial-playing-learned.png",
+          "sha256": "f552d36eff981575258e134b672e9882d52f70ae8cd4613a3339cfb95320ed20",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "移动端无PC特效预热分支；精确源分支与同配置实测环境证明，标not_applicable而非通过不存在的阶段。"
+      ]
+    },
+    {
+      "id": "ui-layout/shared-skills/keyboard-and-touch/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "shared-skills",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+          "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/visual-review-b2.json",
+          "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+          "kind": "report",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-wisdel-champion-playing-zero.png",
+          "sha256": "faaf39235f3c0a8b853e16c18be3d9139bbd795e459aae00e8fb34029255a715",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        },
+        {
+          "path": "reports/hud003/candidate-b2/mobile-simulated-wisdel-champion-playing-learned.png",
+          "sha256": "0104cc3116ac597afbaae632952063af0ee451c97c2e6e1273e68018649cc3ed",
+          "kind": "image",
+          "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+        }
+      ],
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "not-classified",
+        "browser": "Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        }
+      },
+      "notes": [
+        "正常菜单/初始加载/部署进入，未用hero query或修改Match。",
+        "共用栏以维什戴尔代表实际验收；技能规则/资源未改，未声称全干员逐技能复验。",
+        "移动端无PC特效预热分支；精确源分支与同配置实测环境证明，标not_applicable而非通过不存在的阶段。"
+      ]
+    }
+  ],
+  "limitations": [
+    "候选为源码本地修复预览，未更新正式安装包/云端。",
+    "电脑与模拟手机三主题，非实体Android/原生宿主/硬件性能验收。",
+    "普通栏实际覆盖维什戴尔；凯尔希/其他干员只共享入口静态/逻辑检查，未逐个实战复验。",
+    "联机观战、断线重连、完整回放未做本轮端到端；其上下文保护只有逻辑和静态证据。",
+    "未改音效/特效/素材/地图/内核；不新增音频或性能验收。",
+    "原始12会话报告保留failed：手机原生无warmup分支造成旧QA适用性要求失败；另有绑定原始trace的只读重分析报告，未改写旧结果。"
+  ],
+  "localValidationStatus": "passed",
+  "releaseApproval": false,
+  "note": "HUD-003 B2 local fix verified; preview retains 2.0.4 protocol identity. This receipt is not approval to overwrite/reissue the published 2.0.4 packages."
+}

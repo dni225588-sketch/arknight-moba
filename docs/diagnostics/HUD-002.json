@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "id": "HUD-002",
+  "kind": "completed native release",
+  "passed": true,
+  "version": "2.0.4",
+  "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef",
+  "fingerprint": {
+    "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef",
+    "coreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+    "configSHA256": "e0b6e4d6de86836f7adbb3c43aab53a89f44f84d4a7304cf6f243848f716d73e",
+    "manifestSHA256": "7d60bad4106c77a70bc56d522d61a28b1c340031fe999e91a205b977e566987b",
+    "inventorySHA256": "b0044a527fd2079d55b4c09e86ac3f045efd41d5ca07977012986c4e6c968982",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "talulah202-v1-fbbe15bd0471eafa-e0b6e4d6de86836f"
+  },
+  "source": {
+    "path": "docs/releases/2.0.4-r2-source.json",
+    "sha256": "d1b0d3f3a4d46f1987990e1a8aca8ca8d30690e4f3f4010db2f4d896ed2d5b0f"
+  },
+  "inventory": {
+    "path": "docs/releases/2.0.4-r2-files.json",
+    "sha256": "b0044a527fd2079d55b4c09e86ac3f045efd41d5ca07977012986c4e6c968982"
+  },
+  "acceptance": {
+    "path": "docs/acceptance/HUD-002.json",
+    "sha256": "b5c0eec2ae892351c14876017524a6a548c22a0a1e8fb93d49fb2ef0a00342ea"
+  },
+  "delivery": {
+    "path": "docs/releases/2.0.4.json",
+    "sha256": "7da10077a78e3b34c2cbc163f78d36c7c7b65aa2ec08a5f4f476f8a7fc48e288"
+  },
+  "requirements": [
+    {
+      "id": "HUD-002-R1",
+      "text": "统一塔露拉桌面及模拟手机技能单格、间距、图标比例，保留四技能/Q空格ER与LOLQWER、真实等级、灰态、自动成长及操作",
+      "category": "ui-layout",
+      "targets": [
+        "talulah-skills"
+      ],
+      "status": "verified",
+      "verification": "PC四格按钮55×55/padding3，四格紧凑边缘间距9；通用按钮55而wrapper66、边缘20，不宣称整体槽布局完全一致。手机与通用Q/E61u、R65u；实际三主题通过。"
+    },
+    {
+      "id": "HUD-002-R2",
+      "text": "新版携带已接受的单机性能优化，核对开局、走动、首用效果及资源回收",
+      "category": "pc-performance",
+      "targets": [
+        "offline-client"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "HUD-002-R3",
+      "text": "保留性能候选的键盘/右键移动及输入保护语义",
+      "category": "input-regression",
+      "targets": [
+        "movement"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "HUD-002-R4",
+      "text": "构建身份一致的2.0.4 PC与签名安卓包，独立核对解包字节及升级连续性",
+      "category": "platform",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "status": "verified",
+      "phase": "deliver",
+      "verification": "实际PC全量EXE解包/宿主及最终HTTP字节，APK全资源签名/同包名2.0.3→2.0.4连续升级验证通过，非Android真机。"
+    },
+    {
+      "id": "HUD-002-R5",
+      "text": "更新正式来源、发包证据、使用说明和工程交接",
+      "category": "docs",
+      "targets": [
+        "release204"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "HUD-002-R6",
+      "text": "恢复塔露拉图标下真实分段等级条：Q/W/E五段、R三段、零级不亮、自动成长同步，三主题及PC/模拟手机不遮挡",
+      "category": "ui-layout",
+      "targets": [
+        "talulah-skills"
+      ],
+      "status": "verified",
+      "source": "用户追加：为什么技能图标下面的显示技能等级的状态条没了"
+    }
+  ],
+  "cases": {
+    "passed": 33,
+    "total": 33
+  },
+  "evidence": [
+    {
+      "path": "reports/hud002/ui-r2/report.json",
+      "sha256": "96bfd912ec0abbeb1f21e961fba9e4a1380a295be65e9ae032f82b77aadae096"
+    },
+    {
+      "path": "reports/hud002/ui-r2/visual-review.json",
+      "sha256": "5c3e3c112cab7e086214271c7376fb2bcac5d563e0f0b43eed5ee21c50c8ba17"
+    },
+    {
+      "path": "reports/hud002/ui-keys-final-r3/report.json",
+      "sha256": "6753b65c03f06048ad70ba33654594173f08a77c74ab8fdd62f44c2bef99c815"
+    },
+    {
+      "path": "reports/hud002/ui-keys-final-r3/actions-summary.json",
+      "sha256": "327c469695e9bf21efacb16410c7c34857e87891451a03633be0ec7710f17335"
+    },
+    {
+      "path": "reports/hud002/performance-final/report.json",
+      "sha256": "a537835d365d5b2f900f0836f12ed27dac0d686b19a887f1c72b6235258b5a3b"
+    },
+    {
+      "path": "reports/hud002/lifecycle-final/report.json",
+      "sha256": "5a0d75683d60a43c347df7242560e8a644d42030c5d00988e660f15547977e21"
+    },
+    {
+      "path": "reports/hud002/foreground-final/report.json",
+      "sha256": "7c8ce6f008e812fcd9b786e890f94fe82b521cfe2170061eb53f361f8fc6b142"
+    },
+    {
+      "path": "reports/hud002/regression-acceptance.json",
+      "sha256": "d38d9fd7ddbfffe3b8842e2551e5125a09a88f76d74470711cf70b0b5be6bfac"
+    },
+    {
+      "path": "reports/hud002/native-final-source.json",
+      "sha256": "843fb9b376a5f12030e96b2151d6f97febd62b6408037524b012eef933d1fbd5"
+    },
+    {
+      "path": "reports/hud002/pc-build-proof.json",
+      "sha256": "9411b638b1fe486342232f72c920142b64b476f6eca0f8773e27ec803ed64222"
+    },
+    {
+      "path": "reports/hud002/pc-host-final/native-host.json",
+      "sha256": "5a4ebfdb9c2c55b24bc1c5b42245c6266d0796032cba68c57e888a7fff33197d"
+    },
+    {
+      "path": "reports/hud002/android-apk-integrity.json",
+      "sha256": "aa90b324cace478bda12f22e16249e67199a706d0241d63da8fb1d80af25da02"
+    }
+  ],
+  "changes": [
+    "Talulah PC buttons55px/padding3 with compact9px edge gaps; ordinary66px slot wrapper unchanged",
+    "Mobile actual shared units61u and R65u; R cost-area overlap fixed",
+    "Authoritative5/5/5/3 rank strips below icons, including E automatic ranks; no per-frame rebuild",
+    "All five accepted performance layers retained; actual input and factory/resource lifecycle regression passed"
+  ],
+  "limitations": [
+    "模拟手机不代表安卓真机；未进行安卓真机性能测试。",
+    "本轮生成PC与签名Android包，不部署云端、不推送GitHub。",
+    "既有客户端/服务端攻击持续倍率差异CORE-PARITY-001保持不变，未在本轮改设计。",
+    "Native package delivery only: no cloud deployment, no GitHub push, no file cleanup.",
+    "Game root remains immutable2.0.3 ancestor; current delivered maintenance source is isolated2.0.4 R2, not the old performance205 preview.",
+    "No blanket all-scene FPS or full audio/skill balance revalidation claim."
+  ],
+  "directory": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.4",
+  "createdAt": "2026-11-13T15:02:28.397Z"
+}

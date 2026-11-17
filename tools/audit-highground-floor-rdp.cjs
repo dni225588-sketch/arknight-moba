@@ -1,0 +1,11 @@
+'use strict';
+// Ground atlas experiment only; surfaces and navigation are not rewritten.
+const fs=require('node:fs'),crypto=require('node:crypto'),map=require('../reports/sanctuary/edge-facility-last4-candidate-map.json');
+const dist=(p,a,b)=>{const dx=b.x-a.x,dz=b.z-a.z,t=Math.max(0,Math.min(1,((p.x-a.x)*dx+(p.z-a.z)*dz)/(dx*dx+dz*dz||1)));return Math.hypot(p.x-a.x-t*dx,p.z-a.z-t*dz)};
+function rdp(p,tol){if(p.length<=2)return p;let max=0,index=0;for(let i=1;i<p.length-1;i++){let d=dist(p[i],p[0],p.at(-1));if(d>max){max=d;index=i}}if(max<=tol)return[p[0],p.at(-1)];return [...rdp(p.slice(0,index+1),tol).slice(0,-1),...rdp(p.slice(index),tol)]}
+function closed(p,tol){let split=1,best=0;for(let i=1;i<p.length;i++){let d=Math.hypot(p[0].x-p[i].x,p[0].z-p[i].z);if(d>best){best=d;split=i}}return [...rdp(p.slice(0,split+1),tol).slice(0,-1),...rdp([...p.slice(split),p[0]],tol).slice(0,-1)]}
+const area=p=>p.reduce((n,a,i)=>{const b=p[(i+1)%p.length];return n+a.x*b.z-b.x*a.z},0)/2;
+const cross=(a,b,c)=>(b.x-a.x)*(c.z-a.z)-(b.z-a.z)*(c.x-a.x);
+function intersects(p){let hits=0;for(let i=0;i<p.length;i++)for(let j=i+1;j<p.length;j++){if(j===i+1||(i===0&&j===p.length-1))continue;let a=p[i],b=p[(i+1)%p.length],c=p[j],d=p[(j+1)%p.length];let x=cross(a,b,c),y=cross(a,b,d),z=cross(c,d,a),w=cross(c,d,b);if(x*y<=0&&z*w<=0&&Math.max(Math.min(a.x,b.x),Math.min(c.x,d.x))<=Math.min(Math.max(a.x,b.x),Math.max(c.x,d.x))+1e-9&&Math.max(Math.min(a.z,b.z),Math.min(c.z,d.z))<=Math.min(Math.max(a.z,b.z),Math.max(c.z,d.z))+1e-9)hits++}return hits}
+const results=map.surfaces28.filter(s=>s.kind==='base').map(s=>{const q=closed(s.points,.65),max=Math.max(...s.points.map(p=>Math.min(...q.map((a,i)=>dist(p,a,q[(i+1)%q.length])))));return{id:s.id,input:s.points.length,output:q.length,sourceArea:area(s.points),candidateArea:area(q),selfIntersections:intersects(q),maxOriginalVertexDeviation:max,points:q}});
+const report={mapHash:crypto.createHash('sha256').update(JSON.stringify(map)).digest('hex'),status:'EXPERIMENTAL VISUAL ONLY, TWO-SIDED EDGE DISTANCE AND CAMERA/ENTRANCE AUDIT REQUIRED',results};fs.writeFileSync('reports/sanctuary/edge-highground-floor-rdp-candidate.json',JSON.stringify(report,null,2));console.log(JSON.stringify({mapHash:report.mapHash,results:results.map(({points,...r})=>r)}));

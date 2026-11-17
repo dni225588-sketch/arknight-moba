@@ -1,0 +1,195 @@
+{
+  "schema": 1,
+  "id": "HEX-005-KNIGHT",
+  "implemented": false,
+  "userApproved": false,
+  "identity": {
+    "name": "猎潮的骑士",
+    "code": "trap_079_allydonq",
+    "faction": "我方",
+    "originalRole": "水月肉鸽友方固定位置召唤物",
+    "excludedBoss": "enemy_2038_sydonq / 最后的骑士"
+  },
+  "sourceURL": "https://prts.wiki/w/猎潮的骑士",
+  "sourceFixedURL": "https://prts.wiki/index.php?title=猎潮的骑士&oldid=418220",
+  "model": {
+    "skeleton": {
+      "path": "art-source/hex005/knight/model/trap_079_allydonq.skel",
+      "bytes": 75484,
+      "sha256": "17dc9fba5bf98e6a30a03d909a95b741a3f582f8044c87aa6c0368fe724e64fc"
+    },
+    "atlas": {
+      "path": "art-source/hex005/knight/model/trap_079_allydonq.atlas",
+      "bytes": 3553,
+      "sha256": "add1bc473b885cb565ee3ee4e9ded3a8008875a19ac84be226ca3880b9ad2fe1"
+    },
+    "texture": {
+      "path": "art-source/hex005/knight/model/trap_079_allydonq.png",
+      "bytes": 74832,
+      "sha256": "9632db4aae9348f454b4737aa5343ffa506cc83773f13c197759da21f20bbe54"
+    },
+    "spineVersion": "3.8.99",
+    "hasNativeMove": false,
+    "decode": "原始RGB及材质绑定的原始AlphaTex红通道合成；未重绘、改色或修改UV。"
+  },
+  "animations": [
+    {
+      "name": "Attack",
+      "duration": 1.4666666984558105,
+      "events": [
+        {
+          "time": 0.5333333611488342,
+          "name": "OnAttack",
+          "intValue": 0,
+          "floatValue": 0,
+          "stringValue": ""
+        }
+      ]
+    },
+    {
+      "name": "Default",
+      "duration": 0,
+      "events": []
+    },
+    {
+      "name": "Die",
+      "duration": 1,
+      "events": []
+    },
+    {
+      "name": "Idle",
+      "duration": 1.6666666269302368,
+      "events": []
+    },
+    {
+      "name": "Skill",
+      "duration": 1.7333333492279053,
+      "events": [
+        {
+          "time": 0.7333333492279053,
+          "name": "OnAttack",
+          "intValue": 0,
+          "floatValue": 0,
+          "stringValue": ""
+        }
+      ]
+    }
+  ],
+  "preview": {
+    "image": {
+      "path": "art-source/hex005/knight/previews/idle-00.png",
+      "bytes": 225055,
+      "sha256": "67fbce72671d9c98bfd6ef8f1c18ba99c33edde8fac03d166852f7d18ce3d2a5"
+    },
+    "contactSheet": {
+      "path": "art-source/hex005/knight/previews/action-contact-sheet.png",
+      "bytes": 371359,
+      "sha256": "aff7ff3806348b7fe43ae7e971bbdabca78a5a88a4da2c0e40131d03283a61fc"
+    },
+    "interactive": {
+      "path": "art-source/hex005/knight/model-preview.html",
+      "bytes": 5894,
+      "sha256": "f86128ea3a27bdb0b0c98fb175eb87d000d664c4fbf49aa949c7806263717eec"
+    }
+  },
+  "animationPreviews": [
+    {
+      "animation": "Idle",
+      "label": "原生待机循环",
+      "kind": "sampled-original-Spine-model-GIF",
+      "nativeDuration": 1.6666666269302368,
+      "gifDuration": 1.67,
+      "frameCount": 20,
+      "file": {
+        "path": "art-source/hex005/knight/previews/idle.gif",
+        "bytes": 270611,
+        "sha256": "f0c23cbf52aa0f5cc9bcece475f51b94c71dfc24a76c7dcf0f4e732e46fa2901"
+      },
+      "limitations": "仅原生模型动作；不含跟随AI、完整Unity粒子或声音。GIF量化仅用于小体积预览，原始纹理保持原样。"
+    },
+    {
+      "animation": "Attack",
+      "label": "原生普攻循环",
+      "kind": "sampled-original-Spine-model-GIF",
+      "nativeDuration": 1.4666666984558105,
+      "gifDuration": 1.47,
+      "frameCount": 18,
+      "file": {
+        "path": "art-source/hex005/knight/previews/attack.gif",
+        "bytes": 291610,
+        "sha256": "769e5fec83da6bc832f2655df90f31cdbf5a2565ff5ae0be84498d49b8ad5c22"
+      },
+      "limitations": "仅原生模型动作；不含跟随AI、完整Unity粒子或声音。GIF量化仅用于小体积预览，原始纹理保持原样。"
+    }
+  ],
+  "audio": [
+    {
+      "name": "e_atk_spear_n",
+      "label": "普攻起手",
+      "file": {
+        "path": "art-source/hex005/knight/audio/e_atk_spear_n.wav",
+        "bytes": 23188,
+        "sha256": "7838f6421d12b769d2a3e10f85928e8cb0a438ede602e8ce58812c3e410a4ba8"
+      },
+      "duration": 0.26240362811791385,
+      "events": [
+        "battle.ON_ABILITY_START.trap_079_allydonq.attack"
+      ],
+      "listened": false,
+      "note": "原友方事件绑定；仅解码及非静音检查，尚未试听或校对MOBA时序。"
+    },
+    {
+      "name": "e_imp_magicsword_n",
+      "label": "冲锋技能",
+      "file": {
+        "path": "art-source/hex005/knight/audio/e_imp_magicsword_n.wav",
+        "bytes": 122632,
+        "sha256": "bef9e4f24323bd871580c24a8ad60474344bc6c5a7409b9e26a6f613e26385a5"
+      },
+      "duration": 1.3898866213151928,
+      "events": [
+        "battle.ON_SKILL_START.sktok_allydonq"
+      ],
+      "listened": false,
+      "note": "原友方事件绑定；仅解码及非静音检查，尚未试听或校对MOBA时序。"
+    },
+    {
+      "name": "e_imp_spear_n",
+      "label": "普攻命中",
+      "file": {
+        "path": "art-source/hex005/knight/audio/e_imp_spear_n.wav",
+        "bytes": 53078,
+        "sha256": "8f20e899c97036e4e6edef10998bf684478b81fbb7eb11d9078ab20c30c3d0e9"
+      },
+      "duration": 0.6012925170068028,
+      "events": [
+        "battle.ON_ABILITY_HIT.trap_079_allydonq.attack"
+      ],
+      "listened": false,
+      "note": "原友方事件绑定；仅解码及非静音检查，尚未试听或校对MOBA时序。"
+    }
+  ],
+  "skillIcon": {
+    "path": "art-source/hex005/knight/skill-icon.png",
+    "bytes": 16145,
+    "sha256": "464c89c410a40f79e30e761407e04fba15002d4c784ab758b59ba346b7ef5279"
+  },
+  "limitations": [
+    "原作友方骑士无Move/Walk/Run动作，跟随移动表现待适配。",
+    "未实现跟随、寻敌、碰撞、伤害或联机同步。",
+    "未借用最终Boss的复活、寒冷、冻结或数值。",
+    "7种原友方特效和技能定义已定位并导出源配置/纹理；完整Unity粒子尚未复现。",
+    "声音3段可手动试听，当前未试听。",
+    "预览使用软件WebGL，仅供原生模型审看，不代表硬件性能验收。"
+  ],
+  "manifest": {
+    "path": "art-source/hex005/knight/source-manifest.json",
+    "bytes": 17000,
+    "sha256": "db9c6ded92e664efd5343cc313258ba3693944bd3b4ff6bebb1112d979721d29"
+  },
+  "animationManifest": {
+    "path": "art-source/hex005/knight/animation-manifest.json",
+    "bytes": 2577,
+    "sha256": "c0ac443ee2831b90a3023f7568122a8a0205bf07275836c8643b4fbdd5b9eb0c"
+  }
+}

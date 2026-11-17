@@ -1,0 +1,20 @@
+'use strict';
+const fs=require('node:fs'),assert=require('node:assert/strict');
+const source=fs.readFileSync(__dirname+'/animation-hook.js','utf8');
+function view(){let current=null;return{type:{attack:'Attack',idle:'Idle'},data:{findAnimation:n=>({name:n})},state:{getCurrent:()=>current,setAnimation:(i,name,loop)=>current={animation:{name},loop,trackTime:0}}};}
+const battle=view(),remote=view(),originalRemoteType=remote.type,LAN={active:true,id:'self',token:'one',lastEvent:0,views:new Map([['remote',remote]])},hero={key:'talulah',atkAnim:'Attack'};
+const run=new Function('LAN','hero','battle','local23',`let lanSync=function(s){LAN.me=s.units.find(u=>u.id===LAN.id);LAN.snapshot=s;for(const e of s.events||[])LAN.lastEvent=Math.max(LAN.lastEvent,e.id);};let heroIdleAnim=()=>"base-idle";${source};return{sync:s=>lanSync(s),idle:()=>heroIdleAnim()};`)(LAN,hero,battle,null);
+const me={id:'self',hero:'talulah',alive:true,visible:true,anim:'idle',talulah202:{}},other={id:'remote',hero:'talulah',alive:true,visible:true,anim:'idle',talulah202:{wRemaining:3}},snap={time:10,units:[me,other],events:[]};
+run.sync(snap);assert.equal(hero.atkAnim,'Attack');assert.equal(remote.type.attack,'Skill_2_Attack');assert.equal(remote.type.idle,'Skill_2_Cambat');assert.notEqual(remote.type,originalRemoteType);assert.equal(originalRemoteType.attack,'Attack','shared hero template must stay unchanged');
+me.talulah202.qCharges=2;run.sync(snap);assert.equal(hero.atkAnim,'Skill_1');
+me.talulah202.qCharges=0;snap.events=[{id:1,type:'talulah202',phase:'qHit',from:'self'}];run.sync(snap);assert.equal(hero.atkAnim,'Skill_1','last charge keeps native pose');
+snap.time=11;run.sync(snap);assert.equal(hero.atkAnim,'Attack','repeated snapshot must not extend last-charge pose');
+me.talulah202.channel={start:11,end:16};run.sync(snap);assert.equal(run.idle(),'Skill_3_Begin');assert.equal(battle.state.getCurrent(0).animation.name,'Skill_3_Begin');
+snap.time=12;run.sync(snap);assert.equal(run.idle(),'Skill_3_Loop');assert.equal(battle.state.getCurrent(0).animation.name,'Skill_3_Loop');
+me.talulah202={};run.sync(snap);assert.equal(run.idle(),'Idle');assert.equal(battle.state.getCurrent(0).animation.name,'Idle','R cancellation restores normal pose');
+snap.events=[{id:2,type:'talulah202',phase:'wSlash',from:'self'}];run.sync(snap);assert.equal(battle.state.getCurrent(0).animation.name,'Skill_2_Attack','W recast uses native attack pose after shield clears');assert.equal(battle.state.getCurrent(0).loop,false);
+snap.time=12.5;run.sync(snap);assert.equal(battle.state.getCurrent(0).animation.name,'Skill_2_Attack');
+snap.time=13;run.sync(snap);assert.equal(battle.state.getCurrent(0).animation.name,'Idle','repeated snapshot cannot prolong W recast');
+snap.events=[{id:3,type:'talulah202',phase:'wSlash',from:'remote'}];run.sync(snap);assert.equal(remote.state.getCurrent(0).animation.name,'Skill_2_Attack','visible remote recast also animates');
+me.hero='chen';run.sync(snap);assert.equal(run.idle(),'base-idle','other heroes retain original idle');
+console.log('Native animation routing: Q charges/final hit, W stance, R start/loop, snapshot dedup and other-hero isolation passed');

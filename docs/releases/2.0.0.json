@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "date": "2026-11-11",
+  "version": "2.0.0",
+  "build": "ark-moba-release-200",
+  "status": "PC AND ANDROID PACKAGED; CLOUD DEPLOYED; AUTOMATIC CLEANUP BLOCKED",
+  "source": {
+    "receipt": "docs/releases/2.0.0-source.json",
+    "receiptSHA256": "ce19f663dae586462013576907382252e44c6f2d8b8fd9974469e65bbc8f29dc",
+    "runtime": "runtime-05-906b53c071fbc92165e1.js",
+    "runtimeSHA256": "906b53c071fbc92165e16c699e5d565319675739233e273a8e6f81b3c3adcda3",
+    "coreSHA256": "472b1de9be32b43b791aa1d4fe378ef89ac9cce8b9ebd052e376c66b7a4f0a70",
+    "configSHA256": "4e7813beb9afbc6c1ad60976b330310c5f3afaec825b91385ce9fd540a8bd0f3",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "assets": 3528,
+    "capability": "talulah202-v1-472b1de9be32b43b-4e7813beb9afbc6c"
+  },
+  "packages": {
+    "pc": {
+      "file": "灰烬交汇_v2.0.0_PC.zip",
+      "bytes": 406480234,
+      "sha256": "abafce6fb914cfadfd52b2b3b0e01216b7c43251ed1f88e13b6619ae67acd738",
+      "extractionVerified": true,
+      "version": "2.0.0.0"
+    },
+    "android": {
+      "file": "灰烬交汇_v2.0.0_安卓.apk",
+      "bytes": 392624261,
+      "sha256": "7d54eae2be124107681b2810fa02b1baf231248888a539608c1d93e9b906ad2f",
+      "versionCode": 2000000,
+      "signerSHA256": "23df8679b86458906de5dbe8548ac5f5273550a9ba2dfa456d38bf4033ed184c",
+      "upgradeContinuityVerified": true
+    }
+  },
+  "cloud": {
+    "url": "http://152.175.241.151/",
+    "current": "/opt/ark-moba/releases/2.0.0",
+    "previous": "/opt/ark-moba/releases/1.9.9.network4",
+    "services": {
+      "ark-moba": "active",
+      "nginx": "active"
+    },
+    "limits": {
+      "rooms": 2,
+      "spectatorsPerRoom": 1,
+      "delaySeconds": 10
+    },
+    "publicChecks": 10,
+    "filesSHA256Verified": 3536,
+    "report": "reports/release200/cloud-deployment200.json"
+  },
+  "validation": {
+    "node": "22.14.0",
+    "commandsAndMinions": {
+      "passed": true,
+      "checks": 56
+    },
+    "talulahInstalled": {
+      "passed": true,
+      "checks": 58,
+      "report": "art-source/talulah202/core-test-report.json"
+    },
+    "localIntegration": {
+      "passed": true,
+      "checks": 22,
+      "highRTTChecks": 17,
+      "report": "reports/release200/integration/"
+    },
+    "nativePC": {
+      "passed": true,
+      "report": "reports/release200/native-pc-source.json"
+    },
+    "android": {
+      "javaTests": 60,
+      "jsTests": 15,
+      "packageVerified": true,
+      "physicalDeviceTested": false
+    },
+    "normalMenu": {
+      "passed": true,
+      "report": "reports/release200/ui-normal/ui-smoke.json"
+    },
+    "sourceCheck": {
+      "passed": true,
+      "files": 9246,
+      "assets": 3528
+    },
+    "handoff": {
+      "passed": true,
+      "pages": 8,
+      "report": "reports/release200/guide-qa/report.json"
+    }
+  },
+  "cleanup": {
+    "performed": false,
+    "reason": "Automatic tool approval rejected directory and single-file deletion: blocked by policy",
+    "manualEntry": "手动清理旧版本_执行.cmd",
+    "manifest": "cleanup-manual-manifest200.json",
+    "report": "reports/release200/cleanup-manual-report200.json"
+  },
+  "limitations": [
+    "No new physical Android performance acceptance",
+    "Read-only public deployment readiness, not a new multiplayer Internet playtest",
+    "No automatic file cleanup occurred; the manual cleanup script has not been executed"
+  ]
+}

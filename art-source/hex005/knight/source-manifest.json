@@ -1,0 +1,433 @@
+{
+  "schema": 1,
+  "id": "HEX-005-KNIGHT",
+  "kind": "friend-original-summon-material-review",
+  "implemented": false,
+  "userApproved": false,
+  "identity": {
+    "name": "猎潮的骑士",
+    "code": "trap_079_allydonq",
+    "faction": "ALLY",
+    "sourceURL": "https://prts.wiki/w/猎潮的骑士",
+    "sourceFixedURL": "https://prts.wiki/index.php?title=猎潮的骑士&oldid=418220",
+    "bossExcluded": {
+      "name": "最后的骑士",
+      "code": "enemy_2038_sydonq",
+      "url": "https://prts.wiki/w/最后的骑士"
+    },
+    "originalGameplay": "Original fixed-location allied summon; blocked 2, interval 2s, normally unhealable. Skill charge is offensive recovery 4, next attack 200% physical plus push. No final-Boss revival or cold/freeze mechanics are assigned."
+  },
+  "model": {
+    "sourceBundle": {
+      "path": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\StreamingAssets\\AB\\Windows\\pkgrps\\btl_pfb_tokens_0.ab",
+      "bytes": 5089969,
+      "sha256": "adcf77f260748418d57e08d2539993232de53053bf4a5ec2292ff9a4c7865f1d"
+    },
+    "sourceVersionIndex": {
+      "path": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\StreamingAssets\\AB\\Windows\\41ae9b221e84c6ff47871ca907c538d2.idx",
+      "sha256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+      "note": "Model bundle only exists in StreamingAssets; static manifest applies."
+    },
+    "objects": {
+      ".skel": {
+        "cab": "CAB-f68700761ef4b9b267b0af89309727d6",
+        "pathID": "901285531185232369",
+        "type": "TextAsset",
+        "rawSHA256": "45669d48db80f82304f08f1b4fcf05776734e8336d37471923562327d98ea384",
+        "file": {
+          "path": "art-source/hex005/knight/model/trap_079_allydonq.skel",
+          "bytes": 75484,
+          "sha256": "17dc9fba5bf98e6a30a03d909a95b741a3f582f8044c87aa6c0368fe724e64fc"
+        }
+      },
+      ".atlas": {
+        "cab": "CAB-f68700761ef4b9b267b0af89309727d6",
+        "pathID": "3774699224260304296",
+        "type": "TextAsset",
+        "rawSHA256": "5bbaf51d286b520c155c5ef7309c382f06ace0be4e8727552a1978eb769cf5b9",
+        "file": {
+          "path": "art-source/hex005/knight/model/trap_079_allydonq.atlas",
+          "bytes": 3553,
+          "sha256": "add1bc473b885cb565ee3ee4e9ded3a8008875a19ac84be226ca3880b9ad2fe1"
+        }
+      },
+      "originalRGB": {
+        "cab": "CAB-f68700761ef4b9b267b0af89309727d6",
+        "pathID": "-5306363662983389433",
+        "type": "Texture2D",
+        "rawSHA256": "50658d0470badc8b3b191ac7e711a8fc21b600c1c3ed26870852a1f48e3d9120",
+        "file": {
+          "path": "art-source/hex005/knight/original/trap_079_allydonq-rgb.png",
+          "bytes": 59390,
+          "sha256": "94fd87f29d99e104d90c09212c71272e04c2b623de43dd2800bd149ece5d3d46"
+        }
+      },
+      "originalAlpha": {
+        "cab": "CAB-f68700761ef4b9b267b0af89309727d6",
+        "pathID": "8026819369340716091",
+        "type": "Texture2D",
+        "rawSHA256": "cb1406f3890997a0c04f31ee4de1c74eff1468027d41d23eee163cda6330d6bf",
+        "file": {
+          "path": "art-source/hex005/knight/original/trap_079_allydonq-alpha.png",
+          "bytes": 34235,
+          "sha256": "ee3d7ef8df373324f376269682972f7aade9a2decf50301808fbdcafbde7fe6b"
+        }
+      },
+      "decodedRGBA": {
+        "file": {
+          "path": "art-source/hex005/knight/model/trap_079_allydonq.png",
+          "bytes": 74832,
+          "sha256": "9632db4aae9348f454b4737aa5343ffa506cc83773f13c197759da21f20bbe54"
+        },
+        "width": 512,
+        "height": 512,
+        "alphaBounds": [
+          0,
+          3,
+          254,
+          495
+        ],
+        "decode": "Unchanged native RGB plus material-bound native _AlphaTex R channel. No redraw, recolor or synthesized mask.",
+        "material": {
+          "cab": "CAB-f68700761ef4b9b267b0af89309727d6",
+          "pathID": "29109535481637937",
+          "type": "Material",
+          "rawSHA256": "c2793db056f93c23cd96ed147d94c8b53d40522f6c1f338c75919235e29de201"
+        }
+      }
+    },
+    "nativeAnimationMapping": [
+      {
+        "animKey": "Attack",
+        "animName": "Attack",
+        "loop": 0,
+        "speed": 1.0,
+        "ignoreMissing": 0
+      },
+      {
+        "animKey": "Default",
+        "animName": "Default",
+        "loop": 0,
+        "speed": 1.0,
+        "ignoreMissing": 0
+      },
+      {
+        "animKey": "Die",
+        "animName": "Die",
+        "loop": 0,
+        "speed": 1.0,
+        "ignoreMissing": 0
+      },
+      {
+        "animKey": "Idle",
+        "animName": "Idle",
+        "loop": 1,
+        "speed": 1.0,
+        "ignoreMissing": 0
+      },
+      {
+        "animKey": "Skill",
+        "animName": "Skill",
+        "loop": 0,
+        "speed": 1.0,
+        "ignoreMissing": 0
+      }
+    ],
+    "prefabSnapshot": {
+      "path": "art-source/hex005/knight/original/token-prefab.json",
+      "bytes": 71698,
+      "sha256": "4dc125cefc5f2c099f94137a0b953be166f6a71f4583bb40910f066287d09cc7"
+    },
+    "material": {
+      "path": "art-source/hex005/knight/original/spine-material.json",
+      "bytes": 3323,
+      "sha256": "95a1fd088d9a4de7c775f47cca3460da7830c659a5a929dafd42f20f20eb0bef"
+    }
+  },
+  "effects": {
+    "path": "art-source/hex005/knight/effects/original-prefabs.json",
+    "bytes": 4576786,
+    "sha256": "3abfa9dc5e678a8ed9e43cf926cd424bc3f428471dc5afffd471fab82f8aaadb"
+  },
+  "audioSignalRecords": {
+    "path": "art-source/hex005/knight/audio/native-signal-records.json",
+    "bytes": 1942,
+    "sha256": "d6cb00b51698bee94dc1ae27ac93f6d950620e8638855cc268bcca7d928ba6e1"
+  },
+  "audio": [
+    {
+      "name": "e_atk_spear_n",
+      "cab": "CAB-9ee5f17a16f386d1f13454a03b8292aa",
+      "pathID": "-8231788040722466258",
+      "type": "AudioClip",
+      "rawSHA256": "6b867fe202a0344527bfb7ee35b9b03f6db68c1cd7e0ccce68325998f9175aa2",
+      "sourceBundle": {
+        "path": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\StreamingAssets\\AB\\Windows\\audio\\sound_beta_2\\enmy_snd_atk_10.ab",
+        "bytes": 2481794,
+        "sha256": "49e19fdc25160e1253c288fcf2b4e7a339ec47345df4e95edd9a9bbfa5144049"
+      },
+      "sourceAsset": "dyn/audio/sound_beta_2/enemy/e_atk/e_atk_spear_n.wav",
+      "events": [
+        "battle.ON_ABILITY_START.trap_079_allydonq.attack"
+      ],
+      "file": {
+        "path": "art-source/hex005/knight/audio/e_atk_spear_n.wav",
+        "bytes": 23188,
+        "sha256": "7838f6421d12b769d2a3e10f85928e8cb0a438ede602e8ce58812c3e410a4ba8"
+      },
+      "duration": 0.26240362811791385,
+      "sampleRate": 44100,
+      "channels": 1,
+      "decodedNonSilent": true,
+      "listened": false
+    },
+    {
+      "name": "e_imp_magicsword_n",
+      "cab": "CAB-33cb6232308497b15dc70e77d317256e",
+      "pathID": "7832981701277682986",
+      "type": "AudioClip",
+      "rawSHA256": "cd0ef1bd59da84606433ebf6ca1418134870f56dfa159089f1bcde6b76413bb4",
+      "sourceBundle": {
+        "path": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\StreamingAssets\\AB\\Windows\\audio\\sound_beta_2\\enmy_snd_imp_3.ab",
+        "bytes": 2975793,
+        "sha256": "3fd4dc3e7223243cbc193d09e840a1d5f3c68e26f463909a80ab4a6f46842484"
+      },
+      "sourceAsset": "dyn/audio/sound_beta_2/enemy/e_imp/e_imp_magicsword_n.wav",
+      "events": [
+        "battle.ON_SKILL_START.sktok_allydonq"
+      ],
+      "file": {
+        "path": "art-source/hex005/knight/audio/e_imp_magicsword_n.wav",
+        "bytes": 122632,
+        "sha256": "bef9e4f24323bd871580c24a8ad60474344bc6c5a7409b9e26a6f613e26385a5"
+      },
+      "duration": 1.3898866213151928,
+      "sampleRate": 44100,
+      "channels": 1,
+      "decodedNonSilent": true,
+      "listened": false
+    },
+    {
+      "name": "e_imp_spear_n",
+      "cab": "CAB-9608130881671929914283a579cc7a5e",
+      "pathID": "-7647449855022240467",
+      "type": "AudioClip",
+      "rawSHA256": "21aa945ea13ad7bd0ba26e4b9fe4b628f3287923ef556c1cc8537c6c8d86c428",
+      "sourceBundle": {
+        "path": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\StreamingAssets\\AB\\Windows\\audio\\sound_beta_2\\enmy_snd_imp_4.ab",
+        "bytes": 2943678,
+        "sha256": "85d391520263fe2bdefed08a23513f503793b3e0e686cb2ea17092ec202b860d"
+      },
+      "sourceAsset": "dyn/audio/sound_beta_2/enemy/e_imp/e_imp_spear_n.wav",
+      "events": [
+        "battle.ON_ABILITY_HIT.trap_079_allydonq.attack"
+      ],
+      "file": {
+        "path": "art-source/hex005/knight/audio/e_imp_spear_n.wav",
+        "bytes": 53078,
+        "sha256": "8f20e899c97036e4e6edef10998bf684478b81fbb7eb11d9078ab20c30c3d0e9"
+      },
+      "duration": 0.6012925170068028,
+      "sampleRate": 44100,
+      "channels": 1,
+      "decodedNonSilent": true,
+      "listened": false
+    }
+  ],
+  "skillIcon": {
+    "sourceBundle": {
+      "path": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\skill_icons_1.ab",
+      "bytes": 5197513,
+      "sha256": "0836e10c1c12e8896313086074aa34dd5f3e14c93200f93bdc8b35a341cfd7bb"
+    },
+    "cab": "CAB-15d2913536238c2975adceba9a1a5343",
+    "pathID": "-4767299578051298079",
+    "type": "Sprite",
+    "rawSHA256": "8230641da4cbe440cf7ff47fa3aa15ba7cf38eeff8fa02dc6f7155adbb67b754",
+    "file": {
+      "path": "art-source/hex005/knight/skill-icon.png",
+      "bytes": 16145,
+      "sha256": "464c89c410a40f79e30e761407e04fba15002d4c784ab758b59ba346b7ef5279"
+    }
+  },
+  "limitations": [
+    "Follow/attack AI, movement, collision and multiplayer sync are not implemented.",
+    "Original friend prefab registers Attack/Default/Die/Idle/Skill only; actual skeleton animations and durations need the attached browser parse result.",
+    "Native friend may have no Move; do not invent or relabel Idle as native Move.",
+    "Unity effects source definitions and texture components are exported; complete particle playback not recreated or visually accepted.",
+    "Audio decoded and non-silent, but not listened to or synchronized to an implemented MOBA."
+  ],
+  "files": [
+    {
+      "path": "art-source/hex005/knight/skill-icon.png",
+      "bytes": 16145,
+      "sha256": "464c89c410a40f79e30e761407e04fba15002d4c784ab758b59ba346b7ef5279"
+    },
+    {
+      "path": "art-source/hex005/knight/audio/e_atk_spear_n.wav",
+      "bytes": 23188,
+      "sha256": "7838f6421d12b769d2a3e10f85928e8cb0a438ede602e8ce58812c3e410a4ba8"
+    },
+    {
+      "path": "art-source/hex005/knight/audio/e_imp_magicsword_n.wav",
+      "bytes": 122632,
+      "sha256": "bef9e4f24323bd871580c24a8ad60474344bc6c5a7409b9e26a6f613e26385a5"
+    },
+    {
+      "path": "art-source/hex005/knight/audio/e_imp_spear_n.wav",
+      "bytes": 53078,
+      "sha256": "8f20e899c97036e4e6edef10998bf684478b81fbb7eb11d9078ab20c30c3d0e9"
+    },
+    {
+      "path": "art-source/hex005/knight/audio/native-signal-records.json",
+      "bytes": 1942,
+      "sha256": "d6cb00b51698bee94dc1ae27ac93f6d950620e8638855cc268bcca7d928ba6e1"
+    },
+    {
+      "path": "art-source/hex005/knight/effects/original-prefabs.json",
+      "bytes": 4576786,
+      "sha256": "3abfa9dc5e678a8ed9e43cf926cd424bc3f428471dc5afffd471fab82f8aaadb"
+    },
+    {
+      "path": "art-source/hex005/knight/model/trap_079_allydonq.atlas",
+      "bytes": 3553,
+      "sha256": "add1bc473b885cb565ee3ee4e9ded3a8008875a19ac84be226ca3880b9ad2fe1"
+    },
+    {
+      "path": "art-source/hex005/knight/model/trap_079_allydonq.png",
+      "bytes": 74832,
+      "sha256": "9632db4aae9348f454b4737aa5343ffa506cc83773f13c197759da21f20bbe54"
+    },
+    {
+      "path": "art-source/hex005/knight/model/trap_079_allydonq.skel",
+      "bytes": 75484,
+      "sha256": "17dc9fba5bf98e6a30a03d909a95b741a3f582f8044c87aa6c0368fe724e64fc"
+    },
+    {
+      "path": "art-source/hex005/knight/original/spine-material.json",
+      "bytes": 3323,
+      "sha256": "95a1fd088d9a4de7c775f47cca3460da7830c659a5a929dafd42f20f20eb0bef"
+    },
+    {
+      "path": "art-source/hex005/knight/original/token-prefab.json",
+      "bytes": 71698,
+      "sha256": "4dc125cefc5f2c099f94137a0b953be166f6a71f4583bb40910f066287d09cc7"
+    },
+    {
+      "path": "art-source/hex005/knight/original/trap_079_allydonq-alpha.png",
+      "bytes": 34235,
+      "sha256": "ee3d7ef8df373324f376269682972f7aade9a2decf50301808fbdcafbde7fe6b"
+    },
+    {
+      "path": "art-source/hex005/knight/original/trap_079_allydonq-rgb.png",
+      "bytes": 59390,
+      "sha256": "94fd87f29d99e104d90c09212c71272e04c2b623de43dd2800bd149ece5d3d46"
+    },
+    {
+      "path": "art-source/hex005/knight/effects/textures/Default-Particle-5681093337556782924.png",
+      "bytes": 4086,
+      "sha256": "bbf31dafa9428b7248d42798a0fd68c358f36d4cf5bd073af8aa54b7b37ff617"
+    },
+    {
+      "path": "art-source/hex005/knight/effects/textures/enemy_csicer_02-3132423431712639009.png",
+      "bytes": 3653,
+      "sha256": "85b0a385da2e8eccd11c68f30b0b35d0bcf21f54fe4ff15befae8e9be51c73aa"
+    },
+    {
+      "path": "art-source/hex005/knight/effects/textures/flow_02_ab_02-1329491080043089029.png",
+      "bytes": 28733,
+      "sha256": "8b90b774e25851a512683495053b0741074ea44412c228c1fb5ca5c97069c55b"
+    },
+    {
+      "path": "art-source/hex005/knight/effects/textures/flow_03--4064428261868403559.png",
+      "bytes": 13649,
+      "sha256": "7e6fc120dde66779c37718d4aff600d707596c54c7f6f2c6b094e8c56f60946c"
+    },
+    {
+      "path": "art-source/hex005/knight/effects/textures/flow_11--4487102536378500135.png",
+      "bytes": 13827,
+      "sha256": "8fa88e4669415409a9f135dd3c4a2bf7c41ec1981150b8061474e3d0377f783e"
+    },
+    {
+      "path": "art-source/hex005/knight/effects/textures/mask_30-1475945865705079393.png",
+      "bytes": 28165,
+      "sha256": "bdc096d4d3f4eaf5d862b90079d0fffaf366f835eb49ad2c43fb0f4ec1d60a2e"
+    },
+    {
+      "path": "art-source/hex005/knight/effects/textures/ray_44-6943456065101066622.png",
+      "bytes": 21946,
+      "sha256": "262904a7c3a464919bf0107199709a7e0c81c1553306d9647a787954aa57b88e"
+    },
+    {
+      "path": "art-source/hex005/knight/effects/textures/ray_77-7788810563539540279.png",
+      "bytes": 37849,
+      "sha256": "80e85b723d22def5033972e0065605deb5dbfa65e1e625b3d562f9ca8a7cc4d4"
+    },
+    {
+      "path": "art-source/hex005/knight/effects/textures/smoke_03--1796219560924012663.png",
+      "bytes": 9094,
+      "sha256": "8755b3f9614915885eb9d7f833abd6f9b8e67a0206d3e5906f70d3a49cb733a0"
+    },
+    {
+      "path": "art-source/hex005/knight/effects/textures/smoke_25-2466398176992565060.png",
+      "bytes": 160136,
+      "sha256": "56407fa4d7778d41f6fe9c3c6c6453d36c67831ae12d0d3636e350a5180f9fea"
+    },
+    {
+      "path": "art-source/hex005/knight/effects/textures/star_02--1074696917881622342.png",
+      "bytes": 6284,
+      "sha256": "f74fe25ec860fd1893d58227f19ee76b6edd827f53f60f8f84801c934c5e71bc"
+    },
+    {
+      "path": "art-source/hex005/knight/effects/textures/star_05--5610505625847371847.png",
+      "bytes": 4781,
+      "sha256": "a5df99d4ba549c605f14e8d423a40009366e056bb86f7664e6ba19cd165a2343"
+    },
+    {
+      "path": "art-source/hex005/knight/effects/textures/star_56--6521634554791918860.png",
+      "bytes": 21070,
+      "sha256": "acaad13bf20db7fa55cee4a49a9351db4b53415b01941ce1671a1a2f518b30e6"
+    },
+    {
+      "path": "art-source/hex005/knight/effects/textures/sydonq_01-7344783439860772918.png",
+      "bytes": 8117,
+      "sha256": "3e489294193afa6504aa085b9187d22a596a7d381ae5a16a4f58496ecfeee9bb"
+    },
+    {
+      "path": "art-source/hex005/knight/effects/textures/trail_08--7887427954279609538.png",
+      "bytes": 2875,
+      "sha256": "c3d27b0165fb0e84fc74c4c4d2cf1ccf67e9d056fd2474e4ab70314f37c74484"
+    },
+    {
+      "path": "art-source/hex005/knight/effects/textures/trail_139--7778581964674790025.png",
+      "bytes": 9699,
+      "sha256": "cc20203b78f72993ce06a889a108a1b12b4682319d1c928374c0775783f2ac1a"
+    },
+    {
+      "path": "art-source/hex005/knight/effects/textures/trail_34_C--8331710371768433522.png",
+      "bytes": 7190,
+      "sha256": "63690fef109d3a04887c611a82d8adf11197c16986c2fff71852c43831bb49a1"
+    },
+    {
+      "path": "art-source/hex005/knight/effects/textures/trail_47_C--4032812810061081482.png",
+      "bytes": 15421,
+      "sha256": "a5302dcabf22ef6ad9bea32d5adf5a75fecfc89cf0325fdba60c29d7f77f9ba2"
+    },
+    {
+      "path": "art-source/hex005/knight/effects/textures/trail_51_C--4617581226512930796.png",
+      "bytes": 5684,
+      "sha256": "bdeb340a4c6e1951fdac30b1512e6eabd42be105d680a5809693c1135a38e0b5"
+    },
+    {
+      "path": "art-source/hex005/knight/effects/textures/trail_71-5855569971656758693.png",
+      "bytes": 22659,
+      "sha256": "466353fa083e121a4dfd66fbd26ccb240fad53d836f598345923d0364c80fa0d"
+    },
+    {
+      "path": "art-source/hex005/knight/effects/textures/trail_78_C-4955391220535485214.png",
+      "bytes": 54113,
+      "sha256": "013464358490714e91968692c2102e0ae098a768e525e84b3d2856f399d50a59"
+    }
+  ],
+  "selectedBytes": 5595317
+}

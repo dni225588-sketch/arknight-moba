@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "id": "HEX-001-USER-SERIES-01",
+  "kind": "user-concept-record-not-implementation",
+  "date": "2026-11-14",
+  "preserveExisting": {
+    "count": 20,
+    "path": "art-source/hex001/catalog.json",
+    "sha256": "c5cd4957256fff2d4c104a4db118213dbe4454fe70837446883b6b026766741a",
+    "overwrite": false,
+    "existingReviewPageUnchanged": true
+  },
+  "framework": {
+    "categories": [
+      {
+        "id": "covenant",
+        "label": "盟约类"
+      },
+      {
+        "id": "projectile",
+        "label": "投掷物替换类"
+      },
+      {
+        "id": "active",
+        "label": "额外技能类"
+      },
+      {
+        "id": "collectible",
+        "label": "藏品类"
+      }
+    ],
+    "rarities": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V",
+      "VI"
+    ],
+    "cardArt": "沿用卫戍协议可露希尔卡面；保留已有原生框与徽记来源",
+    "status": "user-specified direction"
+  },
+  "series": [
+    {
+      "id": "UP01",
+      "name": "坚守",
+      "ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "userSpecified": [
+        "I-II各阶提供一定比例的生命值和双抗",
+        "III可与一定范围队友分担伤害",
+        "IV可在受到伤害时反弹一定比例伤害"
+      ],
+      "open": [
+        "III的分担方向、人数、总上限",
+        "III/IV是否继承II基础数值",
+        "分担与反伤事件如何防止循环"
+      ]
+    },
+    {
+      "id": "UP02",
+      "name": "独行",
+      "ranks": [
+        5
+      ],
+      "userSpecified": [
+        "一定范围没有队友时大幅增加生命值和攻击力"
+      ],
+      "open": [
+        "检测范围与进出延迟",
+        "只检测存活友方干员，召唤物是否排除",
+        "生命上限变化是否保持当前生命百分比",
+        "输出属性只加攻击力还是采用适应属性"
+      ]
+    },
+    {
+      "id": "UP03",
+      "name": "投资人",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "userSpecified": [
+        "立即获得大量龙门币",
+        "数量随海克斯阶级提升"
+      ],
+      "open": [
+        "每阶金币与发牌阶段/装备价格的关系",
+        "升阶补差额还是可再次领取全额",
+        "一次性领取防重复结算"
+      ]
+    },
+    {
+      "id": "UP04",
+      "name": "不屈",
+      "ranks": [
+        1,
+        2,
+        3
+      ],
+      "userSpecified": [
+        "被击败后有概率立即原地复活"
+      ],
+      "open": [
+        "每阶概率、成功后内部CD和复活血量",
+        "不重置技能、弹药与复活经济规则",
+        "泉水/处决/自伤例外与每次死亡仅一次判定"
+      ]
+    },
+    {
+      "id": "UP05",
+      "name": "迅捷",
+      "ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "userSpecified": [
+        "技能结束时概率返还一定比例技能CD",
+        "触发概率逐阶增长"
+      ],
+      "open": [
+        "返还基础CD还是剩余CD",
+        "持续/二段/切姿态/弹药技能的完整施法定义",
+        "R冷却返还上限及充能冷却规则"
+      ]
+    }
+  ],
+  "rankVariants": 17,
+  "assistantSuggestions": {
+    "status": "unapproved-evaluation-only",
+    "overall": "五组分别覆盖坦克保护、单带、经济节奏、容错和技能循环；优先坚守、迅捷；不屈需要最多边界。",
+    "familyPolicy": "建议同系列高阶替代低阶，拿到高阶即可得到对应完整效果；不把每档属性重复相加。与旧A03坚守护盾草案分开保留，待审核再合并或取舍。",
+    "guardianship": "建议III由持有者代附近一名队友承担部分最终伤害，分担不二次传递；IV反伤按实际承伤计并限速/封顶，反伤不再触发反伤。",
+    "solitude": "建议只检测存活友方干员，原生召唤物不取消独行；进入有短延迟、退出有缓冲，最大/当前生命同步保持百分比以防无成本回复。",
+    "investor": "建议按本系列已领取总额升阶补差额，刷新、换卡和重连不重复领钱。",
+    "unyielding": "建议低于满血原地起身、每次死亡一次判定、成功后独立CD；保留现有技能/弹药冷却，不从泉水或脚本死亡反复起身；击杀赏金必须有单一明确结算方案。",
+    "swiftExample": {
+      "label": "仅用于讨论的初稿，不是用户确认数值",
+      "probabilityByRank": [
+        0.2,
+        0.3,
+        0.4,
+        0.5
+      ],
+      "refund": 0.3,
+      "basis": "该次技能剩余CD",
+      "notes": "完整castId一次；不补弹、不回蓝、不刷新额外技能/装备/召唤师或海克斯本身CD，R另审返还上限。"
+    }
+  },
+  "source": {
+    "title": "PRTS 卫戍协议·规程/PRTS盟约记录",
+    "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录",
+    "note": "原版坚守有生命、承伤与反击；独行有血攻；不屈有概率重新部署；迅捷技能结束概率回技力。投资人直接获得金币是用户的MOBA新改法，非照抄原版获得特质重复触发。"
+  },
+  "userApprovedNumbers": false,
+  "implemented": false
+}

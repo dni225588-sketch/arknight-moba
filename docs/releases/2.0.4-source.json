@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "version": "2.0.4",
+  "build": "ark-moba-release-204",
+  "date": "2026-11-13",
+  "createdAt": "2026-11-13T13:44:40.771Z",
+  "game": ".local/release204/game-r1",
+  "runtime": "runtime-05-c7a3c8d0edf88d3817a1.js",
+  "runtimeSHA256": "c7a3c8d0edf88d3817a152aa27de83bc7243250fb96476990e37e114f8b623d5",
+  "bootstrap": "bootstrap199-3a9a69326dc936621e50.js",
+  "coreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+  "configSHA256": "e0b6e4d6de86836f7adbb3c43aab53a89f44f84d4a7304cf6f243848f716d73e",
+  "roots": {
+    "moba_single.html": {
+      "bytes": 921544,
+      "sha256": "62a1a81269f90ab36969b1ef0dc7e80c6020de3f0e1516b78cd24416a52e34c6"
+    },
+    "lan-server.cjs": {
+      "bytes": 97640,
+      "sha256": "20d22dc0efd21e54cfe006dd4bb95c846c0fce19fb6df94418eede8fd420ca44"
+    },
+    "lan-core.cjs": {
+      "bytes": 943437,
+      "sha256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982"
+    },
+    "lan-config.json": {
+      "bytes": 14695326,
+      "sha256": "e0b6e4d6de86836f7adbb3c43aab53a89f44f84d4a7304cf6f243848f716d73e"
+    },
+    "PRTS地图编辑器.html": {
+      "bytes": 4854361,
+      "sha256": "6aa7bd87ef25612b1b6c0ff76ec0dd1ebf2206095902a35020c34c87c681f72c"
+    },
+    "editor-map.js": {
+      "bytes": 59,
+      "sha256": "d77f8ee35df047e201dacf434a5e3c5a42510340ac0ed4bd8baa0cab6cf3c934"
+    },
+    "assets-manifest.json": {
+      "bytes": 396962,
+      "sha256": "05b2d0f2dd657c80fbbd7d27e82a2af5b35f1aadc7b61cc82915ef22a5a8b695"
+    },
+    "地图工作室说明.txt": {
+      "bytes": 1917,
+      "sha256": "b6d518289d84206360c5114980072a5bfbb0cc0ac329480304a73b663fdfd771"
+    }
+  },
+  "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+  "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+  "capability": "talulah202-v1-fbbe15bd0471eafa-e0b6e4d6de86836f",
+  "assets": 3576,
+  "assetBytes": 553124022,
+  "fileInventorySHA256": "b3b168b4c06ef625b11447e973e0d1ad3833e81cb343d7ff2da326e45a01d91b",
+  "baseSource": "docs/releases/2.0.5-preview-source.json",
+  "baseSourceSHA256": "67bc265fffe8d2ebcb43541a23979aac0e83296869f0b9b64862d085a1e2fbd3",
+  "baseInventory": "docs/releases/2.0.5-preview-files.json",
+  "baseInventorySHA256": "ab5a2e0b65f5f5b8322b4c8279630679f46acc8610295ed48441e2a98d7be7c2",
+  "sourceBuildInputs": {
+    "tools/build-release204.cjs": "4058c1ade5fa92f67a1fde32f5e103e4c24374b958e3990c0ca65c12a69f70da",
+    "art-source/release204/hud-layout.cjs": "93a8e6a17f66e1f15f9840c8f76a2a2303007cabef2e351d6fa33dd65230fdc3",
+    "art-source/release204/game-identity.cjs": "14449c08291be2dd9052031ab17fb080d0d69c5dabd5e1a58a7305d0a5bd5643",
+    "art-source/release204/native-base203.json": "ad196c527e9377afdb3fdb257bfbb6d879aa0bc3d36d8979742fcde25b4f7c63",
+    "art-source/release204/native-identity.cjs": "4269ecfe91e67713264beef09d2e6bdf2a18709cc08355ef0aba6b8b4873acd5",
+    "tools/prepare-native204.cjs": "67cf9c2f518fbd4fbb62975b8a7e0ab68c546fce6335c0ee52076993f021e13b"
+  },
+  "layers": [
+    {
+      "name": "art-source/performance204/movement.cjs",
+      "sha256": "cced9b0863492609059b497cb335ac77eb78b07ffd5547d5a4b137ef0427c34e"
+    },
+    {
+      "name": "art-source/performance204/warmup.cjs",
+      "sha256": "238eac09b53f5a41f8dc661571b61e1108b87fc3733b7669fae3f7773215a907"
+    },
+    {
+      "name": "art-source/performance205/foreground.cjs",
+      "sha256": "fd7e71cada94bc3831d0beb7c26f84e3f1bd5c6612abda59787e6abdaa8d13ca"
+    },
+    {
+      "name": "art-source/performance205/replay.cjs",
+      "sha256": "1b7d839b3146db457a7450a631f4c1092c0aae603964803cd83c7a2d9d20415f"
+    },
+    {
+      "name": "art-source/performance205/separation.cjs",
+      "sha256": "99b686d4e8e64df2236b3f05e717278d3a9c088fcd3642b4b61fdefa394781a5"
+    },
+    {
+      "name": "art-source/release204/hud-layout.cjs",
+      "sha256": "93a8e6a17f66e1f15f9840c8f76a2a2303007cabef2e351d6fa33dd65230fdc3"
+    },
+    {
+      "name": "art-source/release204/game-identity.cjs",
+      "sha256": "14449c08291be2dd9052031ab17fb080d0d69c5dabd5e1a58a7305d0a5bd5643"
+    }
+  ],
+  "unchanged": [
+    "authoritative server core",
+    "map/collisions",
+    "all existing image/audio/model assets",
+    "combat and input functions outside version identifiers",
+    "inherited performance layers"
+  ]
+}

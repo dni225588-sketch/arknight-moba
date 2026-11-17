@@ -1,0 +1,417 @@
+{
+  "schema": 1,
+  "task": "HEX-005",
+  "status": "review-draft-additions",
+  "userApproved": false,
+  "implemented": false,
+  "meta": {
+    "count": 7,
+    "nativePNGBytes": 243280,
+    "scope": "用户追加7藏品；原13件catalog.json保持独立。"
+  },
+  "items": [
+    {
+      "id": "UC06",
+      "name": "锈蚀的铁锤",
+      "suggestedRarity": 5,
+      "original": "商店购买道具所耗源石锭减半；原作没有提高敌方商店价格的效果。",
+      "introduction": "压低自己的购装支出，同时抬高对面的装备成本。",
+      "userRequested": "保留自己购买价-50%，额外使敌方商店价格+20%。",
+      "proposedMOBA": "自己的商店购买价格-50%；敌方商店价格+20%。",
+      "limitations": [
+        "降价与涨价的生效对象、出售返还/撤销购买、同名团队叠加及取整待审；不把涨价说成原作效果。"
+      ],
+      "category": "collectible",
+      "sourceURL": "https://prts.wiki/w/%E9%94%88%E8%9A%80%E7%9A%84%E9%93%81%E9%94%A4",
+      "icon": {
+        "id": "UC06",
+        "nativeItemId": "rogue_6_relic_legacy_111",
+        "path": "art-source/hex005/collectibles/UC06-rogue_6_relic_legacy_111.png",
+        "sha256": "bb3f2e6369b2bf4a81d92468843dcbe80c85f815af3689d49db7d6d316c6fde6",
+        "bytes": 27677,
+        "width": 144,
+        "height": 180,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "sourceBundleSHA256": "7ce8c9aedc9e0c61fd7352e2a3e16a4aceed38a484f7288825384af9e6ba2de6",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_6_relic_legacy_111.png",
+        "spriteObject": {
+          "pathId": "-1404396257731620858",
+          "name": "rogue_6_relic_legacy_111",
+          "serializedSHA256": "5d3d8ba8fd46265f00c0a1f2956a37033450c364cd4d7badb9ee48550c96bcd5"
+        },
+        "textureObject": {
+          "pathId": "-2392649777847218170",
+          "name": "rogue_6_relic_legacy_111",
+          "serializedSHA256": "cc0f393c6884f6f80770cb66530bf2e9af74e83f8a49937a222554f6f9ec580f",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_111.png"
+      },
+      "nativeItemId": "rogue_6_relic_legacy_111",
+      "nativeItemIdBasis": "原生Sprite资源名；不同主题可能共享图标，不声称是全部主题的唯一玩法ID。",
+      "proof": {
+        "mechanismURL": "https://prts.wiki/w/%E9%94%88%E8%9A%80%E7%9A%84%E9%93%81%E9%94%A4",
+        "sourceSection": "21–45",
+        "iconIdentityURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_111.png",
+        "retrievedDate": "2026-11-16",
+        "method": "PRTS效果/图片链接与本机原客户端Sprite对象交叉核对。"
+      },
+      "rarityBasis": "I–VI未批准建议，并非原作稀有度转录",
+      "userApproved": false,
+      "implemented": false,
+      "balanceStatus": "not-playtested"
+    },
+    {
+      "id": "UC07",
+      "name": "维多利亚“废铁”勋章",
+      "suggestedRarity": 2,
+      "original": "战斗结束获得的指挥经验增加20%；这是肉鸽指挥等级经验，不是每名干员的养成经验。",
+      "introduction": "以经验增长换取更早的等级节奏。",
+      "userRequested": "加入图示维多利亚“废铁”勋章。",
+      "proposedMOBA": "建议将指挥经验转为持有者对局经验+20%；转换方式仍待审。",
+      "limitations": [
+        "击杀、兵线共享、野怪与被动经验是否全部加成，由总稿明确，不把指挥经验当作已实装的MOBA经验。"
+      ],
+      "category": "collectible",
+      "sourceURL": "https://prts.wiki/w/%E7%BB%B4%E5%A4%9A%E5%88%A9%E4%BA%9A%E2%80%9C%E5%BA%9F%E9%93%81%E2%80%9D%E5%8B%8B%E7%AB%A0",
+      "icon": {
+        "id": "UC07",
+        "nativeItemId": "rogue_6_relic_legacy_92",
+        "path": "art-source/hex005/collectibles/UC07-rogue_6_relic_legacy_92.png",
+        "sha256": "fa46c03f7847ee2e40cd4fc69082204c6ef32e8baa9f76fc4dafaafba4c36f05",
+        "bytes": 32296,
+        "width": 155,
+        "height": 177,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "sourceBundleSHA256": "7ce8c9aedc9e0c61fd7352e2a3e16a4aceed38a484f7288825384af9e6ba2de6",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_6_relic_legacy_92.png",
+        "spriteObject": {
+          "pathId": "3085174714623488557",
+          "name": "rogue_6_relic_legacy_92",
+          "serializedSHA256": "d7464a715ecf2f0847deb81c44482486559c46ef325f49bb041be0333d6aea08"
+        },
+        "textureObject": {
+          "pathId": "-7224872558063422931",
+          "name": "rogue_6_relic_legacy_92",
+          "serializedSHA256": "f1e37f0d68a8ea5bc7bdb1d2951ec4f52c4ef0029ed10e584913deb596592ebb",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_92.png"
+      },
+      "nativeItemId": "rogue_6_relic_legacy_92",
+      "nativeItemIdBasis": "原生Sprite资源名；不同主题可能共享图标，不声称是全部主题的唯一玩法ID。",
+      "proof": {
+        "mechanismURL": "https://prts.wiki/w/%E7%BB%B4%E5%A4%9A%E5%88%A9%E4%BA%9A%E2%80%9C%E5%BA%9F%E9%93%81%E2%80%9D%E5%8B%8B%E7%AB%A0",
+        "sourceSection": "重定向页面22–46",
+        "iconIdentityURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_92.png",
+        "retrievedDate": "2026-11-16",
+        "method": "PRTS效果/图片链接与本机原客户端Sprite对象交叉核对。"
+      },
+      "rarityBasis": "I–VI未批准建议，并非原作稀有度转录",
+      "userApproved": false,
+      "implemented": false,
+      "balanceStatus": "not-playtested"
+    },
+    {
+      "id": "UC08",
+      "name": "演出用香水",
+      "suggestedRarity": 4,
+      "original": "我方全体每秒恢复各自最大生命的1%。",
+      "introduction": "持续恢复型团队藏品，与脱战型迷醉荷谟伊区分。",
+      "userRequested": "加入图示演出用香水。",
+      "proposedMOBA": "沿用持续恢复方向：我方全体每秒回复1%最大生命；范围与适配规则待审。",
+      "limitations": [
+        "团队唯一、召唤物资格、重伤结算和持续战斗强度均待审；不得覆写C01既有脱战规则。"
+      ],
+      "category": "collectible",
+      "sourceURL": "https://prts.wiki/w/%E6%BC%94%E5%87%BA%E7%94%A8%E9%A6%99%E6%B0%B4",
+      "icon": {
+        "id": "UC08",
+        "nativeItemId": "rogue_6_relic_legacy_91",
+        "path": "art-source/hex005/collectibles/UC08-rogue_6_relic_legacy_91.png",
+        "sha256": "8f3231602ab8fb57fae29ec8b03133b28438f8efdbaea5704c960ed5968988dd",
+        "bytes": 30226,
+        "width": 119,
+        "height": 175,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "sourceBundleSHA256": "7ce8c9aedc9e0c61fd7352e2a3e16a4aceed38a484f7288825384af9e6ba2de6",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_6_relic_legacy_91.png",
+        "spriteObject": {
+          "pathId": "-7780084854679097003",
+          "name": "rogue_6_relic_legacy_91",
+          "serializedSHA256": "56190f08d1831249047146cd6acbc60850edc4c339287d64c43fbac16cc20489"
+        },
+        "textureObject": {
+          "pathId": "-2309865017386487467",
+          "name": "rogue_6_relic_legacy_91",
+          "serializedSHA256": "7be7d38c238b4fbf1b7f9a71520a006ecd3726f9285b7122b058f9720c5d46f0",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_91.png"
+      },
+      "nativeItemId": "rogue_6_relic_legacy_91",
+      "nativeItemIdBasis": "原生Sprite资源名；不同主题可能共享图标，不声称是全部主题的唯一玩法ID。",
+      "proof": {
+        "mechanismURL": "https://prts.wiki/w/%E6%BC%94%E5%87%BA%E7%94%A8%E9%A6%99%E6%B0%B4",
+        "sourceSection": "21–51",
+        "iconIdentityURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_91.png",
+        "retrievedDate": "2026-11-16",
+        "method": "PRTS效果/图片链接与本机原客户端Sprite对象交叉核对。"
+      },
+      "rarityBasis": "I–VI未批准建议，并非原作稀有度转录",
+      "userApproved": false,
+      "implemented": false,
+      "balanceStatus": "not-playtested"
+    },
+    {
+      "id": "UC09",
+      "name": "半洗孤钻",
+      "suggestedRarity": 6,
+      "original": "我方持有的负面藏品：敌方攻击、防御、最大生命各增加25%，且战斗指挥经验减少50%。",
+      "introduction": "原作是一件同时提高敌人强度、压低成长的负面藏品。",
+      "userRequested": "加入图示半洗孤钻。",
+      "proposedMOBA": "原作负面方向已核实；MOBA施加对象及具体改编由总稿单独列出，不自动反转为我方增益。",
+      "limitations": [
+        "避免只写+25%漏掉敌方主体或经验-50%代价；任何把对象转为己方的设计都属于改编。"
+      ],
+      "category": "collectible",
+      "sourceURL": "https://prts.wiki/w/%E5%8D%8A%E6%B4%97%E5%AD%A4%E9%92%BB",
+      "icon": {
+        "id": "UC09",
+        "nativeItemId": "rogue_1_relic_c05",
+        "path": "art-source/hex005/collectibles/UC09-rogue_1_relic_c05.png",
+        "sha256": "4ab1459ed90509259fcfa04778c1db22a5db7b69ad9de03da8812227cf89810f",
+        "bytes": 48006,
+        "width": 180,
+        "height": 164,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_1_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_1_0.ab",
+        "sourceBundleSHA256": "023c3377908835c19d2088abf7708dec47ed2a7be28314651cdecb5670182429",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_1_relic_c05.png",
+        "spriteObject": {
+          "pathId": "5085368789853098727",
+          "name": "rogue_1_relic_c05",
+          "serializedSHA256": "e5e69d466bee16ac813f7a202c25106c565d1cf623344e38c1c97b0052209acd"
+        },
+        "textureObject": {
+          "pathId": "3734276235554280167",
+          "name": "rogue_1_relic_c05",
+          "serializedSHA256": "01d37f53db42d9288bc3d31860e1a9b8bfb2ad8d68c3f5ed7d7745c1881eeec8",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_1_relic_c05.png"
+      },
+      "nativeItemId": "rogue_1_relic_c05",
+      "nativeItemIdBasis": "原生Sprite资源名；不同主题可能共享图标，不声称是全部主题的唯一玩法ID。",
+      "proof": {
+        "mechanismURL": "https://prts.wiki/w/%E5%8D%8A%E6%B4%97%E5%AD%A4%E9%92%BB",
+        "sourceSection": "21–35",
+        "iconIdentityURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_1_relic_c05.png",
+        "retrievedDate": "2026-11-16",
+        "method": "PRTS效果/图片链接与本机原客户端Sprite对象交叉核对。"
+      },
+      "rarityBasis": "I–VI未批准建议，并非原作稀有度转录",
+      "userApproved": false,
+      "implemented": false,
+      "balanceStatus": "not-playtested"
+    },
+    {
+      "id": "UC10",
+      "name": "深蓝之心",
+      "suggestedRarity": 6,
+      "original": "获得时使一名随机己方干员发生排异，灯火减少50，并关联不同结局。",
+      "introduction": "将一次不可逆的随机排异施加到对方核心单位。",
+      "userRequested": "仅保留随机一名敌方干员永久随机一种排异；去掉灯火与结局。",
+      "proposedMOBA": "随机一名敌方干员永久获得随机一种排异；本局永久，排异清单由总稿单独核对。",
+      "limitations": [
+        "随机池、抽中已有排异者、可见性与断线重连保留待审。",
+        "敌方对象与去掉灯火/结局属于用户改编；原作随机对象是己方。"
+      ],
+      "category": "collectible",
+      "sourceURL": "https://prts.wiki/w/%E6%B7%B1%E8%93%9D%E4%B9%8B%E5%BF%83",
+      "icon": {
+        "id": "UC10",
+        "nativeItemId": "rogue_2_relic_curse_8",
+        "path": "art-source/hex005/collectibles/UC10-rogue_2_relic_curse_8.png",
+        "sha256": "46bfe24fbb3b08f5931fbcac1c1215b39e18e386ec81abcea9f570c9bb4543c7",
+        "bytes": 53358,
+        "width": 180,
+        "height": 179,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_2_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_2_0.ab",
+        "sourceBundleSHA256": "ece00765aa7e0975d63fb79212cd381759ae7490f8192ff7fa913364301c3932",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_2_relic_curse_8.png",
+        "spriteObject": {
+          "pathId": "8133406605345286763",
+          "name": "rogue_2_relic_curse_8",
+          "serializedSHA256": "b6b9fd3115c77fd1de58a88caa2dcad6fa4e22181cb10a81cb4d7d380f0af5c9"
+        },
+        "textureObject": {
+          "pathId": "804952113291848299",
+          "name": "rogue_2_relic_curse_8",
+          "serializedSHA256": "2654cd2205eec5a77b84ada5ef7e19a95faf4f014f09f8819dd6a2b7cfa42158",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_curse_8.png"
+      },
+      "nativeItemId": "rogue_2_relic_curse_8",
+      "nativeItemIdBasis": "原生Sprite资源名；不同主题可能共享图标，不声称是全部主题的唯一玩法ID。",
+      "proof": {
+        "mechanismURL": "https://prts.wiki/w/%E6%B7%B1%E8%93%9D%E4%B9%8B%E5%BF%83",
+        "sourceSection": "21–32",
+        "iconIdentityURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_curse_8.png",
+        "retrievedDate": "2026-11-16",
+        "method": "PRTS效果/图片链接与本机原客户端Sprite对象交叉核对。"
+      },
+      "rarityBasis": "I–VI未批准建议，并非原作稀有度转录",
+      "userApproved": false,
+      "implemented": false,
+      "balanceStatus": "not-playtested"
+    },
+    {
+      "id": "UC11",
+      "name": "“分浪”",
+      "suggestedRarity": 4,
+      "original": "水月主题：所有己方干员最大生命降低25%，再部署等待时间缩短50%；由传统技术事件中选择长矛获得。",
+      "introduction": "牺牲生命上限，换取更短的回场等待。",
+      "userRequested": "加入图示“分浪”，需要查原机制。",
+      "proposedMOBA": "建议将再部署等待转换为被击败后的复活等待-50%，生命上限-25%；MOBA转换待审。",
+      "limitations": [
+        "不是技能冷却-50%，也不是位移距离增益。",
+        "PRTS水月当前图鉴编号236；用户给的234与当前表不同，已按名称、长矛图像与原生资源确认，不能据编号误认成岁怒。"
+      ],
+      "alternateSourceURL": "https://prts.wiki/w/水月与深蓝之树/生物制品陈设#“分浪”",
+      "category": "collectible",
+      "sourceURL": "https://prts.wiki/w/%E2%80%9C%E5%88%86%E6%B5%AA%E2%80%9D",
+      "icon": {
+        "id": "UC11",
+        "nativeItemId": "rogue_2_relic_fight_41",
+        "path": "art-source/hex005/collectibles/UC11-rogue_2_relic_fight_41.png",
+        "sha256": "9eb4585c881dcf2df37bddf6f457db79dc195a715a70caeb103e033051da0f2a",
+        "bytes": 19819,
+        "width": 122,
+        "height": 180,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_2_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_2_0.ab",
+        "sourceBundleSHA256": "ece00765aa7e0975d63fb79212cd381759ae7490f8192ff7fa913364301c3932",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_2_relic_fight_41.png",
+        "spriteObject": {
+          "pathId": "-6776209171269766413",
+          "name": "rogue_2_relic_fight_41",
+          "serializedSHA256": "8f359b6aaf87f594e794af212dc044a5b6922c0914c8bf36204fed867b006bd1"
+        },
+        "textureObject": {
+          "pathId": "-534207479473065229",
+          "name": "rogue_2_relic_fight_41",
+          "serializedSHA256": "99f3fa50a69a3a91ef04074508f298daad23efa2694925cc459ba7c4f6c1fc13",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_41.png"
+      },
+      "nativeItemId": "rogue_2_relic_fight_41",
+      "nativeItemIdBasis": "原生Sprite资源名；不同主题可能共享图标，不声称是全部主题的唯一玩法ID。",
+      "proof": {
+        "mechanismURL": "https://prts.wiki/w/水月与深蓝之树/生物制品陈设#“分浪”",
+        "sourceSection": "水月图鉴No.236（约1540–1545行）",
+        "iconIdentityURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_41.png",
+        "retrievedDate": "2026-11-16",
+        "method": "PRTS效果/图片链接与本机原客户端Sprite对象交叉核对。"
+      },
+      "rarityBasis": "I–VI未批准建议，并非原作稀有度转录",
+      "userApproved": false,
+      "implemented": false,
+      "balanceStatus": "not-playtested"
+    },
+    {
+      "id": "UC12",
+      "name": "海潮的气息",
+      "suggestedRarity": 6,
+      "original": "水月主题：可同时部署的人数增加1；获得后友方猎潮的骑士出现在战场，持续到被击败。",
+      "introduction": "召出猎潮的骑士并跟随持有者作战。",
+      "userRequested": "召唤猎潮的骑士，且跟随召唤者。",
+      "proposedMOBA": "获得一名跟随召唤者的猎潮骑士召唤物；原作可部署人数+1不直接等同于MOBA召唤数量。",
+      "limitations": [
+        "模型和作战素材另有子任务核对；本文件只提供藏品原图与原机制。",
+        "数值、复活、召唤者死亡后的去留、寻路、视野、伤害归属及是否使用原作冰冻反击均待审。"
+      ],
+      "category": "collectible",
+      "sourceURL": "https://prts.wiki/w/%E6%B5%B7%E6%BD%AE%E7%9A%84%E6%B0%94%E6%81%AF",
+      "icon": {
+        "id": "UC12",
+        "nativeItemId": "rogue_2_relic_grace_83",
+        "path": "art-source/hex005/collectibles/UC12-rogue_2_relic_grace_83.png",
+        "sha256": "f569aed94d292be3157f4188a9886310e3afb9ab279ae3711af462ee5f431c9b",
+        "bytes": 31898,
+        "width": 164,
+        "height": 177,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_2_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_2_0.ab",
+        "sourceBundleSHA256": "ece00765aa7e0975d63fb79212cd381759ae7490f8192ff7fa913364301c3932",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_2_relic_grace_83.png",
+        "spriteObject": {
+          "pathId": "-5975459061935472574",
+          "name": "rogue_2_relic_grace_83",
+          "serializedSHA256": "f6fcf84e0d265b87e26b5742e94e8619fe976e887d5585c638422c7b3aa78971"
+        },
+        "textureObject": {
+          "pathId": "-6186282531780067262",
+          "name": "rogue_2_relic_grace_83",
+          "serializedSHA256": "2c4fd145fd0163bcbb19142db668d183e3e957432ae2aa67ab1816cc8c6dedf1",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_83.png"
+      },
+      "nativeItemId": "rogue_2_relic_grace_83",
+      "nativeItemIdBasis": "原生Sprite资源名；不同主题可能共享图标，不声称是全部主题的唯一玩法ID。",
+      "proof": {
+        "mechanismURL": "https://prts.wiki/w/%E6%B5%B7%E6%BD%AE%E7%9A%84%E6%B0%94%E6%81%AF",
+        "sourceSection": "21–35",
+        "iconIdentityURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_83.png",
+        "retrievedDate": "2026-11-16",
+        "method": "PRTS效果/图片链接与本机原客户端Sprite对象交叉核对。"
+      },
+      "rarityBasis": "I–VI未批准建议，并非原作稀有度转录",
+      "userApproved": false,
+      "implemented": false,
+      "balanceStatus": "not-playtested"
+    }
+  ]
+}

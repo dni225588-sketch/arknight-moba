@@ -1,0 +1,60 @@
+{
+  "schema": "feedback201-ulpian-fx-provenance-v1",
+  "runtime": {
+    "file": "assets/runtime-05-a6edc7aa985e19e9ba04.js",
+    "sha256": "a6edc7aa985e19e9ba04bb9f505d5d9ef210dd7d2fe1f622cafac7fca6805615"
+  },
+  "nativeSources": [
+    {
+      "file": "art-source/vfx194/melee/ordinary/ulpian-ordinary-source.json",
+      "sha256": "08ae437e34c5b52755e4ad2a7297e4c4ca500a429990df9f78cc9c2af04164fb"
+    },
+    {
+      "file": "art-source/vfx194/melee/runtime-data.json",
+      "sha256": "9b812832d683c1dafb5db413096f2ce811d69882a68d56c852949fbf1e6e584c"
+    },
+    {
+      "file": "art-source/vfx194/melee/bound-native-source.json",
+      "sha256": "74ba076ea5074c09e19f00bd8a5da5cc52366d799ef37ec4f798b8ea0b9e7233"
+    }
+  ],
+  "originalBundles": [
+    {
+      "file": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\StreamingAssets\\AB\\Windows\\[uc]shaders.ab",
+      "bytes": 443792,
+      "sha256": "668663dccbada9272f30092c5fe5a5b3594a24da56b43527fd65212146860e0a"
+    },
+    {
+      "file": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\ulpia.ab",
+      "bytes": 1297154,
+      "sha256": "487dc126903f73384175f8fef5faf7a2eb0cf50a1853c2c35fcc7f1ee90786c6"
+    }
+  ],
+  "effects": {
+    "qGround": "ulpia_skill_01_range_01",
+    "rCast": "ulpia_skill_03_start_01",
+    "rLanding": "ulpia_skill_03_hit_01"
+  },
+  "changes": [
+    "Freeze original Q ground trace at authoritative cast origin. Map source stage +X to cast world direction and stage XY onto terrain XZ; original UV/material/clip/particle source retained.",
+    "First R original landing burst plays at actual cosmetic anchor flight arrival even if no target was hit. R recast plays original landing burst at actual authoritative destination and does not create a zero-length flying anchor.",
+    "Only R hit particle layers are tagged into the existing foreground canvas and individually released; ordinary world-ground Q trace stays below actor sprites."
+  ],
+  "preserved": [
+    "Core damage, paths, collision, skill timing, Q and R native source rows, old supplemental cast effects, existing original audio routes"
+  ],
+  "newAssets": 0,
+  "copyList": [],
+  "limitations": [
+    "Q visual trace is a projected native stage-plane adaptation, not a change to combat geometry.",
+    "R per-target original hit events remain; the restored landing burst adds no damage."
+  ],
+  "qSourceFrame": {
+    "authoredPlane": "XY",
+    "forwardAxis": "+X",
+    "groundPositiveLift": "-Z",
+    "maxForward": 3.756,
+    "worldPlane": "XZ",
+    "worldHeight": 0.12
+  }
+}

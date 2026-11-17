@@ -1,0 +1,1 @@
+try{if(localStorage.getItem("ark-ui-theme20")!=="prts")document.documentElement.classList.add("industrial20");}catch{document.documentElement.classList.add("industrial20");}

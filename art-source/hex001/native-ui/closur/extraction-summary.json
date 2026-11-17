@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "passed": true,
+  "kind": "read-only-original-UI-extraction",
+  "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\autochessvariantskin\\[uc]ac_s_closur.ab",
+  "bundleSHA256": "1500d347eac688ff62565f234b0026d363288b51a36e884d768018b3c17f4a03",
+  "theme": "ac_s_closur",
+  "extractedOriginalPNGs": 78,
+  "provenance": {
+    "path": "art-source/hex001/native-ui/closur/provenance.json",
+    "sha256": "803f6ed164ed06943211f1a702bfafd59c6166f4bd13c7867b946182479770a3"
+  },
+  "configuration": [
+    {
+      "path": "art-source/hex001/native-ui/closur/native-card-config.json",
+      "sha256": "42665c6d9fa048e5cf65a0d7352bed07904f24d03170a8fbc666ef67317e3a8f"
+    },
+    {
+      "path": "art-source/hex001/native-ui/closur/native-card-layout.json",
+      "sha256": "5a56ac2eb58317ddac683053bcbd0bfa03668b08bd82effc01ab183ae638e7ba"
+    }
+  ],
+  "recommended": {
+    "frame": "chess_frame_normal--sprite.png",
+    "badges": [
+      "chess_level_icon_1--sprite.png",
+      "chess_level_icon_2--sprite.png",
+      "chess_level_icon_3--sprite.png",
+      "chess_level_icon_4--sprite.png"
+    ],
+    "fullTextureAlternatives": [
+      "chess_frame_normal--texture2d.png",
+      "chess_level_icon_1--texture2d.png",
+      "chess_level_icon_2--texture2d.png",
+      "chess_level_icon_3--texture2d.png",
+      "chess_level_icon_4--texture2d.png"
+    ]
+  },
+  "frameDimensions": {
+    "packedSprite": [
+      161,
+      209
+    ],
+    "nativeRect": [
+      164,
+      212
+    ],
+    "texture": [
+      168,
+      216
+    ]
+  },
+  "nativeUiRoot": [
+    157,
+    207
+  ],
+  "badgeNativeRect": [
+    64,
+    64
+  ],
+  "border": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "imagesActuallyViewed": [
+    "chess_frame_normal--sprite.png",
+    "chess_level_icon_1--sprite.png",
+    "chess_level_icon_4--sprite.png",
+    "char_bg_deco--sprite.png"
+  ],
+  "unchangedOriginalClient": true,
+  "noAiRedraw": true,
+  "noRecolor": true,
+  "gameFilesChanged": false,
+  "limitations": [
+    "Only original asset extraction/config inspection. No execution or pixel-perfect re-render of original Unity UI was performed.",
+    "Normal/five/six is the native frame hub; using the same normal frame for I-IV is an inference from that hub and three native style states.",
+    "Custom hex review text/icons/positions are an adaptation over original frame assets, not an original rendered game card.",
+    "Packed Sprite transparent trim differs from nativeRect; use recorded offsets or preserve aspect, never stretch Roman badge into a square."
+  ]
+}

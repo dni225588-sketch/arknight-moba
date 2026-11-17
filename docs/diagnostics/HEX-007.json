@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "id": "HEX-007",
+  "kind": "implemented-local-preview",
+  "passed": true,
+  "implementationComplete": true,
+  "formalAcceptance": false,
+  "packagesBuilt": false,
+  "cloudDeployed": false,
+  "githubPushed": false,
+  "filesCleaned": false,
+  "version": "2.0.6",
+  "fingerprint": {
+    "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5",
+    "coreSHA256": "52230a66280db2316991e265c643f2f63307eeb9852efdc3312dd628eda08e4e",
+    "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+    "manifestSHA256": "a18995a46e0e732f3303e3efc1f01817b046ab50907b0552a5192f422c321013",
+    "inventorySHA256": "79c598938f54e3bde2c62940d4e5c5883ff59f6fc02316ac66dc04322b66f62e",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "hex206-v1-52230a66280db231-c4b2bb935908db8e"
+  },
+  "source": {
+    "path": "docs/releases/HEX-007-b1-source.json",
+    "sha256": "94f6d7a4e0348ba510af4ae5c30e52ec3e74725ae3b9e4acc6bf45fb2b30b26f",
+    "kind": "report"
+  },
+  "inventory": {
+    "path": "docs/releases/HEX-007-b1-files.json",
+    "sha256": "79c598938f54e3bde2c62940d4e5c5883ff59f6fc02316ac66dc04322b66f62e",
+    "kind": "report"
+  },
+  "acceptance": {
+    "path": "docs/acceptance/HEX-007.json",
+    "sha256": "ff87ce6f43fa98e24a0918766b225e74f8589d5d4b06fffd269f9a27098065fd",
+    "kind": "report"
+  },
+  "subjects": {
+    "art-source/hex007/client.cjs": "06297e124762f0b09c26f4b820d6649c21acd5a1fd0037fa48c0b51537b24cd0",
+    "art-source/hex007/client-style.css": "5aaeb150fbf44a8d69ff1d5116a5c9da3bae38ba8d73caa08bf4f962e58abc35",
+    "art-source/hex007/core.cjs": "a5b4dc8a8224b67bcd29cc91376242791c7a53d36bf0d7070a6658cff3b961cb",
+    "art-source/hex007/live-cards.json": "20f9fd565f63c449d45dd649fa888d1a5c277d2c2fadf4a1d0ee344d3f786680",
+    "art-source/hex007/implementation-notes.json": "d0507fff779339f71d79a16e047c434c8f40297194a143422dd4103ee6d3a243",
+    "art-source/hex007/half-diamond-tests.cjs": "d1ffae04f2c3477c77903f2e172ffe02dd588bcd5ff3e00734ac4dc1df082dcd",
+    "art-source/hex007/knight-discipline-tests.cjs": "df4e7183cde7c209d3167fbb06f64835a29d49fa19c0c18757659089c53965be",
+    "art-source/hex007/dom-tests.cjs": "797a1bec1dba69be31dad7795aef2f5558f698aac749069ac04e4e68da657156",
+    "art-source/hex007/verify-real-ui.cjs": "d76dd124e8c123369f57940fec0d4dc22921784fe196c0f541f28dc45f468bb9",
+    "art-source/hex007/verify-room-final.cjs": "922e305502259996507de8f0496566d060f9ff9eb5d244c242094fab45eb29ff",
+    "tools/build-hex007.cjs": "1c10e99d359a0df59cab2bc2fd6b902d9c25cf430c511aa254c4d79b04bd094e",
+    "tools/freeze-hex007.cjs": "8610706a000ef4a9a85d53bb4e900a7c7a447dd931f05d7d8b767f6899004dc2",
+    "tools/finalize-hex007-preview.cjs": "f2bdcf2d012dfb4889c896fb8ec12a4cc3a0b4eca892cdfcb6c1f6eed8cac6f9",
+    "tools/verify-hex007-integration.cjs": "f1adc98753c98f43fe2ecb539ecc0ca78f3a3499703befc1e75ad2a228bdb786",
+    "tools/test-hex007-network.cjs": "17a162c6f689ef21fcc11342111a0ec2fe1e1aa8907337eb6f85eb14ff39f19f",
+    "docs/design/hex007-visual-direction.md": "2d2ea1d33e071f8cbce9a6d521398cc28ba3a925a58fa08885ce00b1dcf4707b",
+    "docs/design/hex007-implementation.md": "10ed4f89bc27f917d9ef11b5ce10dfbd4e0eadc38249652f141985b5091c7973"
+  },
+  "evidence": [
+    {
+      "path": "reports/hex007/assembly.json",
+      "sha256": "a8f8cf8c04313bf7be4097bdfcfa277ea3f8b745ca374cbbad22c3495bcc7abe",
+      "kind": "report",
+      "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+    },
+    {
+      "path": "reports/hex007/half-diamond-tests-final-319400bf.json",
+      "sha256": "75e68ddee2de4ec29d46834464c52e6c85a43af383f62fe88be593a0d7bdfdfc",
+      "kind": "report",
+      "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+    },
+    {
+      "path": "reports/hex007/knight-discipline-tests-final-319400bf.json",
+      "sha256": "8d765f0b70c75ce48d25ee1b8f4adcf92d15f9421cefb5a934979d2e35629728",
+      "kind": "report",
+      "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+    },
+    {
+      "path": "reports/hex007/integration.json",
+      "sha256": "e63d4caeecfc0008a2a728b8e6db1171682697df2fcb70a4c3973ac5f70fd9fc",
+      "kind": "report",
+      "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+    },
+    {
+      "path": "reports/hex007/network-polished-final/report.json",
+      "sha256": "6cde175b24fa4dbb89de4169e72c6cdde16f2f97b72dedfba591f4bf66bffd1c",
+      "kind": "report",
+      "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+    },
+    {
+      "path": "reports/hex007/client-dom-polished-final/report.json",
+      "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+      "kind": "report",
+      "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+    },
+    {
+      "path": "reports/hex007/current-polished-verified.json",
+      "sha256": "4a6231a86a69e2da91ae146fb1abf5f0a2ca3bf84970bcf076283da998486c5c",
+      "kind": "report",
+      "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+    },
+    {
+      "path": "reports/hex007/room-polished-final/report.json",
+      "sha256": "7992d37254bbe7674dbaae1d70484519b5310122bb3c258acd272ebeeaff52ab",
+      "kind": "report",
+      "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+    },
+    {
+      "path": "reports/hex007/current-polished-visual.json",
+      "sha256": "1cc5f15dc370b00d84048312a1a8cf7d634841ababe4f2424c260e6526df2522",
+      "kind": "report",
+      "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+    }
+  ],
+  "validation": {
+    "path": "reports/hex007/final-validation.json",
+    "sha256": "c6c874d7c3a0c35b4cfe7237b4f51f0275e86b2a053e6c31101db64c44d472eb",
+    "kind": "report"
+  },
+  "freeze": {
+    "path": "reports/hex007/freeze-equivalence.json",
+    "sha256": "61f3f0232e4880f4d3d267d8265dc1b8f8f15adc8ccf0a51b3009d3c0a8f64af",
+    "kind": "report"
+  },
+  "frozenServer": {
+    "path": "reports/hex007/frozen-server.json",
+    "sha256": "6532f3bf7e01031d397a474ad96387f2d30007e2da663bf81559eec385e5b0d1",
+    "kind": "report"
+  },
+  "counts": {
+    "cards": 61,
+    "covenants": 22,
+    "collectibles": 20,
+    "projectiles": 14,
+    "active": 5,
+    "currency": 13,
+    "halfDiamond": 10,
+    "legacyApplicable": 31,
+    "legacySuperseded": 3,
+    "embedded": 6,
+    "network": 21,
+    "controlled": 21,
+    "normal": 32,
+    "lobby": 6,
+    "normalAndLobby": 38
+  },
+  "matrix": {
+    "passed": 31,
+    "total": 31
+  },
+  "artifacts": {
+    "directory": "C:/Users/20769/Documents/Codex/output/海克斯实验终端_配套UI预览",
+    "launcher": {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯实验终端_配套UI预览\\启动海克斯预览.cmd",
+      "sha256": "3ee27a758ae7bd4f2f92fe529aaf9955c0c0c14e1c789631dc4951ff84205d6f",
+      "kind": "launcher"
+    },
+    "launcherScript": {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯实验终端_配套UI预览\\启动预览.ps1",
+      "sha256": "9232f9a29e2e1d8cd9ed0dbf0964fa8da4113979db1f5c73bcdf139af1eccb35",
+      "kind": "launcher"
+    },
+    "guide": {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯实验终端_配套UI预览\\使用说明.txt",
+      "sha256": "66be6de31d6ce484f508bc72ba937a9afac7817b233e521cd7b7919b3c24f314",
+      "kind": "guide"
+    },
+    "preview": {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯实验终端_配套UI预览\\浅灰配套选牌界面.png",
+      "sha256": "d0675804d93df9bd107ce6e0a9d45e53662101c166d1cbabda1df7f701bcf808",
+      "kind": "image"
+    },
+    "url": "http://127.0.0.1:19029/"
+  },
+  "limitations": [
+    "Local implementation preview, not approval of a formal ZIP/APK or cloud update.",
+    "Android UA/isMobile/hasTouch is simulated; software WebGL is not hardware performance acceptance.",
+    "Previous HEX006 audio listening, complete mobile effects/range, physical Android and WAN limitations remain open.",
+    "Existing Kaltsit plus flesh-rejection equipment refresh-order interaction is recorded separately; it was not changed by this task."
+  ]
+}

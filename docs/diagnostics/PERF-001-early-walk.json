@@ -1,0 +1,796 @@
+{
+  "schema": 1,
+  "kind": "diagnostic-only",
+  "taskId": "PERF-001",
+  "requirement": "PERF-001-R4",
+  "createdAt": "2026-11-12T18:05:31.114Z",
+  "version": "2.0.3",
+  "completed": true,
+  "performanceAcceptance": false,
+  "productChanged": false,
+  "baselineFingerprint": {
+    "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7",
+    "coreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+    "configSHA256": "c2309c38c87baf606f2c85b4c929d19f8c8ec32278af81949959111e0e33dae5",
+    "manifestSHA256": "d77eb0614a9c4b770ddb8938d5e8ccecba43c2b50c66366eb4838dc415e9f7e8",
+    "inventorySHA256": "703f317d7cf3ab05acb752bcb20bad764c208da2eb3c003ea25afa9f54025ed1",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "talulah202-v1-fbbe15bd0471eafa-c2309c38c87baf60"
+  },
+  "refines": {
+    "receipt": "docs/diagnostics/PERF-001.json",
+    "sha256": "ffd6ab3e15d54ecde02b657da592b0043d90051cbec06bcfcb6540a17d3e3724",
+    "reason": "用户明确PC开局或走动就卡顿，需要把早期帧尖峰、持续帧耗时及操作层冲突分别定位；原报告作为先前范围的证据保留。"
+  },
+  "userConfirmed": {
+    "device": "pc",
+    "symptom": "开局或走动就卡顿",
+    "currentControlSchemeNotSpecified": true,
+    "currentInstalledPackageVersionNotConfirmed": true
+  },
+  "environment": {
+    "cpu": "Intel Core i9-14900HX",
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "ramGiB": 32,
+    "display": {
+      "width": 2560,
+      "height": 1600,
+      "hz": 240
+    },
+    "browser": "157.0.4341.42",
+    "headless": true,
+    "cssViewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "emulatedDeviceScale": 1.5,
+    "actualCanvas": {
+      "width": 2560,
+      "height": 1440,
+      "dpr": 1.3333333333333333
+    },
+    "actualDefaultGPU": {
+      "vendor": "Google Inc. (NVIDIA)",
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "forcedAngle": false,
+    "entry": "正常菜单选维什戴尔后快速离线作战；WASD与现有LOL设置API+真实右键分别测，非同阵容帧率A/B。"
+  },
+  "conclusion": "已复现PC早期持续慢帧和首次材质程序获取阶段的长停顿；另真实复现LOL右键路径被旧80ms方向心跳清除，形成独立的卡墙／移动抖动问题。先处理这两类早期问题，并继续优化主线程稳态负担；不能只用后期兵线数量解释本次症状。",
+  "findings": [
+    {
+      "id": "PERF-001-ISSUE-FIRST-PROGRAM",
+      "priority": "P1",
+      "status": "diagnosed-unfixed",
+      "title": "首次特效材质程序获取时同步等待阻塞主线程",
+      "evidence": {
+        "ark": {
+          "measuredFrameMs": 323,
+          "sampledMatchingFrameMs": 323.407,
+          "sampledGetProgramInfoLogMs": 264.98,
+          "mainSceneInfoLogMs": 198.81,
+          "foregroundInfoLogMs": 66.16,
+          "textureSubImageSampleMs": 12.34,
+          "programCount": [
+            46,
+            68
+          ],
+          "playerNotMoving": true
+        },
+        "lol": {
+          "rmbRepeatFrameMs": 316.7,
+          "correspondingInfoLogSampleMs": 247.8,
+          "rightClickFrameMs": 236.1,
+          "correspondingInfoLogSampleMs2": 131.9
+        }
+      },
+      "chain": "getProgramInfoLog <- Three acquireProgram <- renderBufferDirect <- renderer.render <- 主bloomRender／独立前景renderForeground",
+      "interpretation": "在新程序/材质首次出现的帧，采样集中于同步WebGL程序查询，支持驱动同步等待是该长帧主要部分；不是纯GPU执行或编译时长测量。骨骼、纹理上传及其他任务也可能并存。"
+    },
+    {
+      "id": "PERF-001-ISSUE-LOL-COMMAND",
+      "priority": "P1",
+      "status": "diagnosed-unfixed",
+      "title": "LOL右键路径被旧方向心跳覆盖",
+      "sourceChain": [
+        {
+          "file": "game/assets/runtime-05-5fb0433e19828b7d9bde.js",
+          "sha256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        },
+        {
+          "function": "右键处理",
+          "line": 505,
+          "behavior": "保存lolMoveTarget21并发送moveTo"
+        },
+        {
+          "function": "原lanFrame",
+          "line": 1612,
+          "behavior": "仍每约80ms用lolMoveDir21发非零move"
+        },
+        {
+          "function": "sendMove38",
+          "line": 9944,
+          "behavior": "只保护40ms发送链，未覆盖旧80ms发送链"
+        },
+        {
+          "function": "movement去重",
+          "line": 17920,
+          "behavior": "严格比较归一化方向；当前位置变化可形成新edge"
+        },
+        {
+          "file": "game/lan-core.cjs",
+          "line": 183,
+          "behavior": "非零move清除dest/path"
+        }
+      ],
+      "proof": "真实2.0.3 Match中，合法moveTo后生成4点路径；再发原方向归一化所得的move立即使dest/path变null。对照不发重复方向命令则保留路径。",
+      "browserObservation": "LOL墙边仍有旧目标时，5.026秒无新点击却增加60次edge/即时同步，约12Hz；与稳定WASD只在按下/释放形成edge不同。",
+      "distinction": "这是路径／操控问题和额外同步负担，不能拿来解释316–323ms GPU程序等待长帧；实际未逐次记录60条命令的类型，计数链与单步复现共同支持机制。"
+    },
+    {
+      "id": "PERF-001-ISSUE-EARLY-FRAME",
+      "priority": "P2",
+      "status": "diagnosed-unfixed",
+      "title": "开局即有逻辑、视图同步与渲染共用主线程的持续慢帧",
+      "evidence": {
+        "arkColdIdleFrameP95Ms": 20.799999999999272,
+        "lolColdIdleFrameP95Ms": 20.799999999999272,
+        "arkColdCoreTickP95Ms": 15.100000001490116,
+        "arkColdViewSyncP95Ms": 2.399999998509884,
+        "controlledCoreFirstFiveSeconds": "固定真实地图试验首5秒为50单位、0小兵；仍观察到逻辑CPU负担。"
+      },
+      "interpretation": "60FPS只有16.7ms/帧；此机240Hz下rAF还会更频繁发起渲染。开局已有周期性逻辑步使帧耗时不均，后期兵线是额外放大项，不是早期症状的唯一解释。"
+    }
+  ],
+  "observedStages": {
+    "prts": [
+      {
+        "name": "cold-idle",
+        "gameTime": [
+          0.101,
+          8.200999999999983
+        ],
+        "elapsedMs": 8037.800000000745,
+        "frameInterval": {
+          "n": 1068,
+          "mean": 7.510018726591758,
+          "p50": 4.30000000000291,
+          "p95": 20.799999999999272,
+          "p99": 24.899999999997817,
+          "max": 54.20000000000073
+        },
+        "frameCPU": {
+          "n": 1069,
+          "mean": 6.222170252659619,
+          "p50": 4.5,
+          "p95": 18.799999997019768,
+          "p99": 21.5,
+          "max": 32.100000001490116
+        },
+        "programs": [
+          46,
+          46
+        ],
+        "position": [
+          {
+            "x": -130.6815443899504,
+            "z": -140.49810765785594
+          },
+          {
+            "x": -130.6815443899504,
+            "z": -140.49810765785594
+          }
+        ],
+        "coreTickP95": 15.100000001490116,
+        "intentMean": 0.04173228357309901,
+        "intentMax": 0.20000000298023224,
+        "moveEdgeDelta": 0,
+        "immediateSnapshotDelta": 0,
+        "mapIndexUpdateDelta": 0,
+        "boundsClearDelta": 0
+      },
+      {
+        "name": "wasd-first",
+        "gameTime": [
+          8.500999999999987,
+          16.5510000000001
+        ],
+        "elapsedMs": 8106.79999999702,
+        "frameInterval": {
+          "n": 1205,
+          "mean": 6.718423236514527,
+          "p50": 4.200000000004366,
+          "p95": 12.599999999998545,
+          "p99": 16.700000000004366,
+          "max": 45.900000000001455
+        },
+        "frameCPU": {
+          "n": 1206,
+          "mean": 5.307960199037718,
+          "p50": 4.300000000745058,
+          "p95": 12.899999998509884,
+          "p99": 15.800000000745058,
+          "max": 17.699999999254942
+        },
+        "programs": [
+          46,
+          46
+        ],
+        "position": [
+          {
+            "x": -130.6815443899504,
+            "z": -140.49810765785594
+          },
+          {
+            "x": -137.34196105661678,
+            "z": -113.6647743245224
+          }
+        ],
+        "coreTickP95": 8.100000001490116,
+        "intentMean": 0.054511278293522675,
+        "intentMax": 0.4000000022351742,
+        "moveEdgeDelta": 8,
+        "immediateSnapshotDelta": 8,
+        "mapIndexUpdateDelta": 0,
+        "boundsClearDelta": 0
+      },
+      {
+        "name": "warm-idle",
+        "gameTime": [
+          16.801000000000105,
+          23.751000000000204
+        ],
+        "elapsedMs": 8032.400000002235,
+        "frameInterval": {
+          "n": 731,
+          "mean": 10.966484268125855,
+          "p50": 8.299999999995634,
+          "p95": 25,
+          "p99": 45.900000000001455,
+          "max": 325
+        },
+        "frameCPU": {
+          "n": 732,
+          "mean": 9.390437158526945,
+          "p50": 5.199999999254942,
+          "p95": 21.800000000745058,
+          "p99": 45.79999999701977,
+          "max": 323
+        },
+        "programs": [
+          46,
+          68
+        ],
+        "position": [
+          {
+            "x": -137.34196105661678,
+            "z": -113.6647743245224
+          },
+          {
+            "x": -137.34196105661678,
+            "z": -113.6647743245224
+          }
+        ],
+        "coreTickP95": 13.799999997019768,
+        "intentMean": 0.04744186042699703,
+        "intentMax": 0.5,
+        "moveEdgeDelta": 0,
+        "immediateSnapshotDelta": 0,
+        "mapIndexUpdateDelta": 0,
+        "boundsClearDelta": 0
+      },
+      {
+        "name": "wasd-repeat",
+        "gameTime": [
+          23.951000000000207,
+          32.15100000000031
+        ],
+        "elapsedMs": 8204.699999999255,
+        "frameInterval": {
+          "n": 548,
+          "mean": 14.940693430656934,
+          "p50": 12.5,
+          "p95": 29.200000000004366,
+          "p99": 45.80000000000291,
+          "max": 79.19999999999709
+        },
+        "frameCPU": {
+          "n": 549,
+          "mean": 13.292531876005436,
+          "p50": 10.199999999254942,
+          "p95": 28.600000001490116,
+          "p99": 33.80000000074506,
+          "max": 75
+        },
+        "programs": [
+          68,
+          66
+        ],
+        "position": [
+          {
+            "x": -137.34196105661678,
+            "z": -113.6647743245224
+          },
+          {
+            "x": -114.34196105661724,
+            "z": -106.9564409911892
+          }
+        ],
+        "coreTickP95": 13.199999999254942,
+        "intentMean": 0.04297188765193564,
+        "intentMax": 0.20000000298023224,
+        "moveEdgeDelta": 8,
+        "immediateSnapshotDelta": 8,
+        "mapIndexUpdateDelta": 0,
+        "boundsClearDelta": 0
+      },
+      {
+        "name": "right-click",
+        "gameTime": [
+          32.3010000000003,
+          40.35099999999984
+        ],
+        "elapsedMs": 8039.400000002235,
+        "frameInterval": {
+          "n": 461,
+          "mean": 17.407375271149682,
+          "p50": 12.5,
+          "p95": 33.39999999999418,
+          "p99": 50,
+          "max": 66.60000000000582
+        },
+        "frameCPU": {
+          "n": 462,
+          "mean": 15.734199134294283,
+          "p50": 10.800000000745058,
+          "p95": 32,
+          "p99": 39.600000001490116,
+          "max": 57.100000001490116
+        },
+        "programs": [
+          66,
+          68
+        ],
+        "position": [
+          {
+            "x": -114.34196105661724,
+            "z": -106.9564409911892
+          },
+          {
+            "x": -114.34196105661724,
+            "z": -106.9564409911892
+          }
+        ],
+        "coreTickP95": 17.800000000745058,
+        "intentMean": 0.03529411760949287,
+        "intentMax": 0.20000000298023224,
+        "moveEdgeDelta": 0,
+        "immediateSnapshotDelta": 0,
+        "mapIndexUpdateDelta": 0,
+        "boundsClearDelta": 0
+      }
+    ],
+    "lol": [
+      {
+        "name": "cold-idle",
+        "gameTime": [
+          0.101,
+          5.20099999999999
+        ],
+        "elapsedMs": 5035.10000000149,
+        "frameInterval": {
+          "n": 651,
+          "mean": 7.712442396313363,
+          "p50": 4.299999999999272,
+          "p95": 20.799999999999272,
+          "p99": 24.799999999999272,
+          "max": 54.10000000000218
+        },
+        "frameCPU": {
+          "n": 652,
+          "mean": 6.459662576765965,
+          "p50": 4.400000002235174,
+          "p95": 18.199999999254942,
+          "p99": 21.300000000745058,
+          "max": 33.30000000074506
+        },
+        "programs": [
+          46,
+          46
+        ],
+        "position": [
+          {
+            "x": -130.6815443899504,
+            "z": -140.49810765785594
+          },
+          {
+            "x": -130.6815443899504,
+            "z": -140.49810765785594
+          }
+        ],
+        "coreTickP95": 14.600000001490116,
+        "intentMean": 0.04113924036486239,
+        "intentMax": 0.30000000074505806,
+        "moveEdgeDelta": 0,
+        "immediateSnapshotDelta": 0,
+        "mapIndexUpdateDelta": 0,
+        "boundsClearDelta": 0
+      },
+      {
+        "name": "rmb-first",
+        "gameTime": [
+          5.350999999999989,
+          10.501000000000015
+        ],
+        "elapsedMs": 5096.5,
+        "frameInterval": {
+          "n": 725,
+          "mean": 7.005793103448272,
+          "p50": 8.299999999995634,
+          "p95": 12.5,
+          "p99": 16.69999999999709,
+          "max": 33.299999999995634
+        },
+        "frameCPU": {
+          "n": 726,
+          "mean": 5.812672176385509,
+          "p50": 4.800000000745058,
+          "p95": 12.399999998509884,
+          "p99": 15.5,
+          "max": 32.599999997764826
+        },
+        "programs": [
+          46,
+          46
+        ],
+        "position": [
+          {
+            "x": -130.6815443899504,
+            "z": -140.49810765785594
+          },
+          {
+            "x": -144.14305604520194,
+            "z": -131.975594237031
+          }
+        ],
+        "coreTickP95": 7.899999998509884,
+        "intentMean": 0.04814814808376042,
+        "intentMax": 0.30000000074505806,
+        "moveEdgeDelta": 41,
+        "immediateSnapshotDelta": 45,
+        "mapIndexUpdateDelta": 0,
+        "boundsClearDelta": 0
+      },
+      {
+        "name": "warm-idle",
+        "gameTime": [
+          10.701000000000018,
+          15.651000000000089
+        ],
+        "elapsedMs": 5026,
+        "frameInterval": {
+          "n": 957,
+          "mean": 5.237513061650995,
+          "p50": 4.19999999999709,
+          "p95": 12.400000000001455,
+          "p99": 12.599999999998545,
+          "max": 29.19999999999709
+        },
+        "frameCPU": {
+          "n": 958,
+          "mean": 3.934968684763027,
+          "p50": 3.100000001490116,
+          "p95": 10.599999997764826,
+          "p99": 13.300000000745058,
+          "max": 29.600000001490116
+        },
+        "programs": [
+          46,
+          46
+        ],
+        "position": [
+          {
+            "x": -144.1430560452347,
+            "z": -132.1910977788535
+          },
+          {
+            "x": -144.14305604523497,
+            "z": -132.47293261953956
+          }
+        ],
+        "coreTickP95": 7.800000000745058,
+        "intentMean": 0.05166666675359011,
+        "intentMax": 0.19999999925494194,
+        "moveEdgeDelta": 60,
+        "immediateSnapshotDelta": 60,
+        "mapIndexUpdateDelta": 0,
+        "boundsClearDelta": 0
+      },
+      {
+        "name": "rmb-repeat",
+        "gameTime": [
+          15.901000000000092,
+          20.65100000000016
+        ],
+        "elapsedMs": 5103.60000000149,
+        "frameInterval": {
+          "n": 660,
+          "mean": 7.695151515151508,
+          "p50": 4.200000000004366,
+          "p95": 16.700000000004366,
+          "p99": 29.099999999998545,
+          "max": 316.59999999999854
+        },
+        "frameCPU": {
+          "n": 661,
+          "mean": 6.404992435606543,
+          "p50": 3.7000000029802322,
+          "p95": 15.5,
+          "p99": 23,
+          "max": 316.69999999925494
+        },
+        "programs": [
+          46,
+          53
+        ],
+        "position": [
+          {
+            "x": -144.14305604523497,
+            "z": -132.47293289126426
+          },
+          {
+            "x": -144.1133441526487,
+            "z": -133.86823549242308
+          }
+        ],
+        "coreTickP95": 10.400000002235174,
+        "intentMean": 0.04731182794096649,
+        "intentMax": 0.19999999925494194,
+        "moveEdgeDelta": 31,
+        "immediateSnapshotDelta": 35,
+        "mapIndexUpdateDelta": 0,
+        "boundsClearDelta": 0
+      },
+      {
+        "name": "right-click",
+        "gameTime": [
+          20.801000000000162,
+          25.301000000000226
+        ],
+        "elapsedMs": 5055.199999999255,
+        "frameInterval": {
+          "n": 271,
+          "mean": 18.51180811808117,
+          "p50": 12.5,
+          "p95": 37.599999999998545,
+          "p99": 162.5,
+          "max": 237.5
+        },
+        "frameCPU": {
+          "n": 272,
+          "mean": 17.02977941185236,
+          "p50": 11.899999998509884,
+          "p95": 37.69999999925494,
+          "p99": 161.09999999776483,
+          "max": 236.09999999776483
+        },
+        "programs": [
+          53,
+          65
+        ],
+        "position": [
+          {
+            "x": -144.1133441526487,
+            "z": -133.86823549242308
+          },
+          {
+            "x": -138.95501855468063,
+            "z": -140.7743040890293
+          }
+        ],
+        "coreTickP95": 12.600000001490116,
+        "intentMean": 0.05483870953321457,
+        "intentMax": 0.30000000074505806,
+        "moveEdgeDelta": 8,
+        "immediateSnapshotDelta": 9,
+        "mapIndexUpdateDelta": 0,
+        "boundsClearDelta": 0
+      }
+    ]
+  },
+  "exclusions": [
+    "稳定WASD续期平均约0.045ms，不能称输入本身导致数百毫秒卡顿。",
+    "当前地图的旧MAP_PERFORMANCE167所有cells/meshes/indexUpdates为0，不能按旧模块推断走动重建地图索引。",
+    "摄像机走动期间布局bounds cache的clears没有增加，未证明每次移动都清缓存。",
+    "两次浏览器均实际使用NVIDIA D3D11；启动器没有强制软件渲染。",
+    "PRTS方案的right-click阶段并未移动，不能拿该段当LOL寻路测试；真正LOL右键由独立报告证明。"
+  ],
+  "recommendedFixOrder": [
+    {
+      "order": 1,
+      "issue": "PERF-001-ISSUE-LOL-COMMAND",
+      "action": "统一右键目标与方向输入的发送入口，覆盖旧80ms链，避免非零方向心跳清掉已建立的路径；保留显式取消/停止语义。",
+      "regression": "PRTS与LOL、墙角/三入口、地图边缘、目标投射到阻挡内、连续点地/停止/攻击移动，校验真实dest/path和实际轨迹。"
+    },
+    {
+      "order": 2,
+      "issue": "PERF-001-ISSUE-FIRST-PROGRAM",
+      "action": "只针对当局参与角色，分批准备必要材质变体和主／前景上下文，避免首次技能出现时集中同步等待。",
+      "regression": "首绘/首次技能与重复施法、画面和音效完整、内存与清理；保留按需加载，不能为预热重新一次加载全部角色。"
+    },
+    {
+      "order": 3,
+      "issue": "PERF-001-ISSUE-EARLY-FRAME",
+      "action": "复用同一逻辑时刻的快照/视野数据，减少重复布局读取和不必要更新；另验证60/120FPS可选上限的帧节奏。",
+      "regression": "不得修改战斗规则或泄漏阵营视野；按相同条件复测均值与慢帧，不只看屏幕FPS。"
+    }
+  ],
+  "limits": [
+    "本次是基线2.0.3、隔离headless Edge、真实GPU的限定场景诊断；用户实际使用包版本、持久设置和控制方案尚未核对。",
+    "冷浏览器上下文的首用等待不代表每次已缓存游玩都会有相同数值；CPU采样和计时探针有开销。",
+    "WebGL查询的采样时间不是纯GPU编译/执行时间；连续帧匹配是顺序/相近时长，不是两个独立时钟的精确同步。",
+    "Core构造及冷首步发生在实际部署前，不将Node冷首步直接当作可见卡顿。",
+    "不同阶段世界状态、镜头位置和角色阵容会变，不能用阶段均值差计算优化收益。",
+    "诊断已完成，两个缺陷尚未写入正式游戏，未发包、部署、清理或推送。"
+  ],
+  "evidence": [
+    {
+      "path": "reports/perf001/native-launch-audit.json",
+      "sha256": "f30eb39ec686a587940c6600a789c02e69ac5bc3fb2bebc21ec1cfc20dc52d80"
+    },
+    {
+      "path": "reports/perf001/early-walk-profile.cjs",
+      "sha256": "6f63c4fcb25eac01152220f94ed6851546464e23e7b298dc2be1bd95d93247f4"
+    },
+    {
+      "path": "reports/perf001/early-walk-lol-profile.cjs",
+      "sha256": "5c18da575aace91ac0ca0e8664d0d5557914371a963dd80cdb9590aa527370db"
+    },
+    {
+      "path": "reports/perf001/early-walk-receipt.json",
+      "sha256": "8eeb74655da508b0fe68477debe2836d8e0707981a30c43a841b060dbaeae06b"
+    },
+    {
+      "path": "reports/perf001/early-walk-comparison.json",
+      "sha256": "5f0f21b818a2da287d2459a21b91fce1e463f028a20a6e559a05f331c5188e74"
+    },
+    {
+      "path": "reports/perf001/early-walk-findings.md",
+      "sha256": "a5bdc3c83282c02d4e4e4be855cb35d611a4bfd4ed22c9c4fdb3b61a2aff86c0"
+    },
+    {
+      "path": "reports/perf001/early-walk-gpu-attribution.cjs",
+      "sha256": "5fc883d99f43cf0775de22a066146ad3959ec02726abf32e0522a6e26d3aa32b"
+    },
+    {
+      "path": "reports/perf001/early-walk-gpu-attribution.json",
+      "sha256": "ae0bd8ce9ea288fa12d3196595839051bd3f924a191504678129e68974454a21"
+    },
+    {
+      "path": "reports/perf001/early-walk-gpu-attribution.md",
+      "sha256": "580cbaa1d938a067f0fae2ab1382a53612d73ec652eeaa71019c2b747f5c83e8"
+    },
+    {
+      "path": "reports/perf001/early-walk-lol-gpu-attribution.cjs",
+      "sha256": "e07cd7b222e5201bc03fdc1ab91bdb5b015113841f93d9ded12c33f258661efa"
+    },
+    {
+      "path": "reports/perf001/early-walk-lol-gpu-attribution.json",
+      "sha256": "363b0953f26701cd246fcb1062c84bdc998fa8a8109f3c692a4d5f3175c56bb5"
+    },
+    {
+      "path": "reports/perf001/early-walk-lol-command-conflict.cjs",
+      "sha256": "9a0fbe7128786ab98c7e199c20479d30f6fb318f4a4ebb0bc6c50178a9c2fccc"
+    },
+    {
+      "path": "reports/perf001/early-walk-lol-command-conflict.json",
+      "sha256": "93d88336d828ae7663988c508a6c88fbb22a1b033037be8112863436c3aee3e4"
+    },
+    {
+      "path": "reports/perf001/early-walk-pc-01/cold-idle-frames.json",
+      "sha256": "040a7eadfd91e07d8f9b694050123e83b56397da462365ba801ecac1d62e8f44"
+    },
+    {
+      "path": "reports/perf001/early-walk-pc-01/cold-idle.cpuprofile",
+      "sha256": "9ea9fed5260bea68204a5727dbbd4c882494eab905baf7099f013f714d9546ca"
+    },
+    {
+      "path": "reports/perf001/early-walk-pc-01/entry.cpuprofile",
+      "sha256": "1c785f162d4171cb399a981795e551163874a00c4ff6bb4e37f81483ccc61a4a"
+    },
+    {
+      "path": "reports/perf001/early-walk-pc-01/report.json",
+      "sha256": "5097f330f4f377363dc0babf733e6dd031ec57a9460a678762db297992e74d96"
+    },
+    {
+      "path": "reports/perf001/early-walk-pc-01/right-click-frames.json",
+      "sha256": "32f74de26fb4d5bb777a0f387005bd9278c53f654cc2947391ac2ebc411ad3bf"
+    },
+    {
+      "path": "reports/perf001/early-walk-pc-01/right-click.cpuprofile",
+      "sha256": "ca1101601d142362b56a6fc64bdebebc4672443925d4a8290f34fc05d4303359"
+    },
+    {
+      "path": "reports/perf001/early-walk-pc-01/walking.png",
+      "sha256": "eff368b9d98b18243f2e98d4364edac85a6030c620f10d3db13079ba942e12a3"
+    },
+    {
+      "path": "reports/perf001/early-walk-pc-01/warm-idle-frames.json",
+      "sha256": "fea5322edad17744634a343671af4184280c7ed7eda3e71a94bc69080ddd92ef"
+    },
+    {
+      "path": "reports/perf001/early-walk-pc-01/warm-idle.cpuprofile",
+      "sha256": "b57eaffd189f45a7db0c4fce100aabf91ffc55117c55d85640ba77de4aae641d"
+    },
+    {
+      "path": "reports/perf001/early-walk-pc-01/wasd-first-frames.json",
+      "sha256": "ad4f55ffe2921df531e8479c06464866c4fceb698b842441a6fdd4d27e29fc3d"
+    },
+    {
+      "path": "reports/perf001/early-walk-pc-01/wasd-first.cpuprofile",
+      "sha256": "e795ac392704cf560f1a9a93216e453aa3339a553d196ad25f882025306f5882"
+    },
+    {
+      "path": "reports/perf001/early-walk-pc-01/wasd-repeat-frames.json",
+      "sha256": "27c9133d508eec99e583dfc3960c80b38686d68bba5363b03d3aaa88ae9ef8fd"
+    },
+    {
+      "path": "reports/perf001/early-walk-pc-01/wasd-repeat.cpuprofile",
+      "sha256": "884bda707cedc4bf0b4a91bde9d47906d113cea57cf80d7abd0c8a08999b4466"
+    },
+    {
+      "path": "reports/perf001/early-walk-lol-01/cold-idle-frames.json",
+      "sha256": "f4025048abe18c0d09e6f59281862dfc206c31d10a2fea5d860e8a09c2e62911"
+    },
+    {
+      "path": "reports/perf001/early-walk-lol-01/cold-idle.cpuprofile",
+      "sha256": "2c170d2c9739e4255a4c113ba008b39a0afd4f0c87f697d45ceae750a829d2e5"
+    },
+    {
+      "path": "reports/perf001/early-walk-lol-01/entry.cpuprofile",
+      "sha256": "077bc50929a52cd98b83a1cc592743edf79825f221291deb2bf30f0d06b3841d"
+    },
+    {
+      "path": "reports/perf001/early-walk-lol-01/report.json",
+      "sha256": "ce2d3493c46ebd9eb9cb98bf8dc8ab0155e373a6fb52e11b27cc60f19abaf4d1"
+    },
+    {
+      "path": "reports/perf001/early-walk-lol-01/right-click-frames.json",
+      "sha256": "b43444f20928c85febf78d8f4f147399ffa9315be21f84058858153e93ea4fe7"
+    },
+    {
+      "path": "reports/perf001/early-walk-lol-01/right-click.cpuprofile",
+      "sha256": "03fdb20153396de85e2c06960a8f6a0795ec238fd31699c183af96a59b14c5be"
+    },
+    {
+      "path": "reports/perf001/early-walk-lol-01/rmb-first-frames.json",
+      "sha256": "eac270039861ca4e043a3c69f7a4a946549164665cb73831f9ff60fdb8426560"
+    },
+    {
+      "path": "reports/perf001/early-walk-lol-01/rmb-first.cpuprofile",
+      "sha256": "1804ef1da5bcb7492a8499c654b23e949d33ec5755e179895dcb55ce37322524"
+    },
+    {
+      "path": "reports/perf001/early-walk-lol-01/rmb-repeat-frames.json",
+      "sha256": "5eb7ce1c9f7c2da740bbbf8c4c1469ab48b6fb0121e8899bce0a046842cd3126"
+    },
+    {
+      "path": "reports/perf001/early-walk-lol-01/rmb-repeat.cpuprofile",
+      "sha256": "a71b778e09b4d44b08b7e52d3465385b29dee325724fe4da515f9342dfd6cc06"
+    },
+    {
+      "path": "reports/perf001/early-walk-lol-01/walking.png",
+      "sha256": "bbda1a5a63621515218a57b50dd95d79f643dc010606aa0c09cc941b20d478fb"
+    },
+    {
+      "path": "reports/perf001/early-walk-lol-01/warm-idle-frames.json",
+      "sha256": "c9d0ef2001c22cda04904e4eafc02ec273d56a8f8f1a9e591373ee7171dcbf64"
+    },
+    {
+      "path": "reports/perf001/early-walk-lol-01/warm-idle.cpuprofile",
+      "sha256": "9a69d458f226a96c507a6d45eea0994fecc84479c7a7ed1acdd4f40550155607"
+    }
+  ],
+  "nextStep": "制作隔离候选修复LOL双发送链，并预热当局材质/必要前景上下文；保持录像、战斗规则、原版/补充特效和音效，再以正常入口重复验收。"
+}

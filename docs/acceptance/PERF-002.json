@@ -1,0 +1,452 @@
+{
+  "schema": 1,
+  "id": "PERF-002-performance204-preview",
+  "version": "2.0.3",
+  "status": "approved",
+  "fingerprint": {
+    "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55",
+    "coreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+    "configSHA256": "c2309c38c87baf606f2c85b4c929d19f8c8ec32278af81949959111e0e33dae5",
+    "manifestSHA256": "993552e483d763aefd03c200fe87ebb02cc3ec44582028013e7569a97da394c3",
+    "inventorySHA256": "593e919ffe01d37354537bba007b39125bc64409d8d539c35644cd76726f1b2c",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "talulah202-v1-fbbe15bd0471eafa-c2309c38c87baf60"
+  },
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "scope": [
+    {
+      "category": "input-regression",
+      "targets": [
+        "movement"
+      ],
+      "requirements": [
+        "PERF-002-R1"
+      ]
+    },
+    {
+      "category": "pc-performance",
+      "targets": [
+        "offline-client"
+      ],
+      "requirements": [
+        "PERF-002-R2",
+        "PERF-002-R3",
+        "PERF-002-R4",
+        "PERF-002-R6"
+      ]
+    },
+    {
+      "category": "docs",
+      "targets": [
+        "performance-fix"
+      ],
+      "requirements": [
+        "PERF-002-R5"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "input-regression/movement/keyboard-directions/logic/default",
+      "category": "input-regression",
+      "target": "movement",
+      "surface": "keyboard-directions",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "node": "v22.14.0",
+        "actualCoreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+        "actualConfigSHA256": "c2309c38c87baf606f2c85b4c929d19f8c8ec32278af81949959111e0e33dae5"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf002/movement-candidate-b6.json",
+          "sha256": "592a66f130c4ac15162992f5b65d33f8168566177571aa944c45864c31ec12b0",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        },
+        {
+          "path": "reports/perf002/unit-b6.json",
+          "sha256": "bd025af4668277eefeb7e4d48ad67f858648f3bb9587d913f76df0062ae47e42",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        }
+      ]
+    },
+    {
+      "id": "input-regression/movement/point-and-click/logic/default",
+      "category": "input-regression",
+      "target": "movement",
+      "surface": "point-and-click",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "node": "v22.14.0",
+        "actualCoreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+        "actualConfigSHA256": "c2309c38c87baf606f2c85b4c929d19f8c8ec32278af81949959111e0e33dae5"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf002/movement-candidate-b6.json",
+          "sha256": "592a66f130c4ac15162992f5b65d33f8168566177571aa944c45864c31ec12b0",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        },
+        {
+          "path": "reports/perf002/unit-b6.json",
+          "sha256": "bd025af4668277eefeb7e4d48ad67f858648f3bb9587d913f76df0062ae47e42",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        }
+      ]
+    },
+    {
+      "id": "input-regression/movement/stop-cancel/logic/default",
+      "category": "input-regression",
+      "target": "movement",
+      "surface": "stop-cancel",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "node": "v22.14.0",
+        "actualCoreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+        "actualConfigSHA256": "c2309c38c87baf606f2c85b4c929d19f8c8ec32278af81949959111e0e33dae5"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf002/movement-candidate-b6.json",
+          "sha256": "592a66f130c4ac15162992f5b65d33f8168566177571aa944c45864c31ec12b0",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        },
+        {
+          "path": "reports/perf002/unit-b6.json",
+          "sha256": "bd025af4668277eefeb7e4d48ad67f858648f3bb9587d913f76df0062ae47e42",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        }
+      ]
+    },
+    {
+      "id": "input-regression/movement/obstacle-routes/logic/default",
+      "category": "input-regression",
+      "target": "movement",
+      "surface": "obstacle-routes",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "node": "v22.14.0",
+        "actualCoreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+        "actualConfigSHA256": "c2309c38c87baf606f2c85b4c929d19f8c8ec32278af81949959111e0e33dae5"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf002/movement-candidate-b6.json",
+          "sha256": "592a66f130c4ac15162992f5b65d33f8168566177571aa944c45864c31ec12b0",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        },
+        {
+          "path": "reports/perf002/unit-b6.json",
+          "sha256": "bd025af4668277eefeb7e4d48ad67f858648f3bb9587d913f76df0062ae47e42",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        }
+      ]
+    },
+    {
+      "id": "input-regression/movement/touch-direction/logic/default",
+      "category": "input-regression",
+      "target": "movement",
+      "surface": "touch-direction",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "node": "v22.14.0",
+        "actualCoreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+        "actualConfigSHA256": "c2309c38c87baf606f2c85b4c929d19f8c8ec32278af81949959111e0e33dae5"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf002/movement-candidate-b6.json",
+          "sha256": "592a66f130c4ac15162992f5b65d33f8168566177571aa944c45864c31ec12b0",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        },
+        {
+          "path": "reports/perf002/unit-b6.json",
+          "sha256": "bd025af4668277eefeb7e4d48ad67f858648f3bb9587d913f76df0062ae47e42",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        }
+      ]
+    },
+    {
+      "id": "input-regression/movement/online-heartbeat/logic/default",
+      "category": "input-regression",
+      "target": "movement",
+      "surface": "online-heartbeat",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "node": "v22.14.0",
+        "actualCoreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+        "actualConfigSHA256": "c2309c38c87baf606f2c85b4c929d19f8c8ec32278af81949959111e0e33dae5"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf002/movement-candidate-b6.json",
+          "sha256": "592a66f130c4ac15162992f5b65d33f8168566177571aa944c45864c31ec12b0",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        },
+        {
+          "path": "reports/perf002/unit-b6.json",
+          "sha256": "bd025af4668277eefeb7e4d48ad67f858648f3bb9587d913f76df0062ae47e42",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/offline-client/opening-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "offline-client",
+      "surface": "opening-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "rendererDetail": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browserVersion": "157.0.4341.46",
+        "headless": true,
+        "canvas": {
+          "width": 2560,
+          "height": 1440,
+          "dpr": 1.3333333333333333
+        }
+      },
+      "evidence": [
+        {
+          "path": "reports/perf002/ab-b6-lol/report.json",
+          "sha256": "c512b4c06bcfc2ecc4a32d4ea9a019515152b70cb96058a1aaea927cd0dbfe9e",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        },
+        {
+          "path": "reports/perf002/ab-b6-ark/report.json",
+          "sha256": "992c064a85998976ebc237b889ae366529b0454a6a86942e1fd85113af8d8207",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        },
+        {
+          "path": "reports/perf002/final-diagnostic-b6.json",
+          "sha256": "101fa5f040908d321097b03256cf9345e77ca96b31c610fa290e80c0c5781331",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/offline-client/walking-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "offline-client",
+      "surface": "walking-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "rendererDetail": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browserVersion": "157.0.4341.46",
+        "headless": true,
+        "canvas": {
+          "width": 2560,
+          "height": 1440,
+          "dpr": 1.3333333333333333
+        }
+      },
+      "evidence": [
+        {
+          "path": "reports/perf002/ab-b6-lol/report.json",
+          "sha256": "c512b4c06bcfc2ecc4a32d4ea9a019515152b70cb96058a1aaea927cd0dbfe9e",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        },
+        {
+          "path": "reports/perf002/ab-b6-ark/report.json",
+          "sha256": "992c064a85998976ebc237b889ae366529b0454a6a86942e1fd85113af8d8207",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        },
+        {
+          "path": "reports/perf002/final-diagnostic-b6.json",
+          "sha256": "101fa5f040908d321097b03256cf9345e77ca96b31c610fa290e80c0c5781331",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/offline-client/first-use-effects/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "offline-client",
+      "surface": "first-use-effects",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "rendererDetail": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browserVersion": "157.0.4341.46",
+        "headless": true,
+        "canvas": {
+          "width": 2560,
+          "height": 1440,
+          "dpr": 1.3333333333333333
+        }
+      },
+      "evidence": [
+        {
+          "path": "reports/perf002/ab-b6-lol/report.json",
+          "sha256": "c512b4c06bcfc2ecc4a32d4ea9a019515152b70cb96058a1aaea927cd0dbfe9e",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        },
+        {
+          "path": "reports/perf002/ab-b6-ark/report.json",
+          "sha256": "992c064a85998976ebc237b889ae366529b0454a6a86942e1fd85113af8d8207",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        },
+        {
+          "path": "reports/perf002/final-diagnostic-b6.json",
+          "sha256": "101fa5f040908d321097b03256cf9345e77ca96b31c610fa290e80c0c5781331",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/offline-client/resource-lifecycle/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "offline-client",
+      "surface": "resource-lifecycle",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "rendererDetail": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browserVersion": "157.0.4341.46",
+        "headless": true,
+        "canvas": {
+          "width": 2560,
+          "height": 1440,
+          "dpr": 1.3333333333333333
+        }
+      },
+      "evidence": [
+        {
+          "path": "reports/perf002/lifecycle-b6-01/summary.json",
+          "sha256": "3806aee6e49e7f259c6d87ce758a23bece6b231597b66ff246c8b3ba848ec870",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        },
+        {
+          "path": "reports/perf002/lifecycle-b6-01/report.json",
+          "sha256": "97f6cc7c7c5e1f0d9b5afba83d53ec9902efb068b62f79f3163761c687530f04",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        }
+      ]
+    },
+    {
+      "id": "docs/performance-fix/links-and-state/node/default",
+      "category": "docs",
+      "target": "performance-fix",
+      "surface": "links-and-state",
+      "device": "node",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "node",
+        "node": "v22.14.0"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf002/final-diagnostic-b6.json",
+          "sha256": "101fa5f040908d321097b03256cf9345e77ca96b31c610fa290e80c0c5781331",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        },
+        {
+          "path": "reports/perf002/build-contract-b6.json",
+          "sha256": "e23fe408479d7e1486b48965ae73e7ff59880e629e83e41e3031742654916af6",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        },
+        {
+          "path": "reports/perf002/repository-check-b6.json",
+          "sha256": "f13dd95ff75e5bc6442b0f741495d57552f5fa0dd2014776fe7098859b82d910",
+          "kind": "report",
+          "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "仅PC硬件固定合法阵容/画布、开局30秒与行走5秒；不代表所有干员/地图、低配、长局、PC原生包、安卓真机或满房WAN通过。",
+    "持续行走P95约20.8ms基本不变，主线程模拟/同步/渲染负担尚未系统性解决；本轮主要减少首次特效长停顿并修复LOL指令冲突。",
+    "当局专用自定义工厂及部分未保留行仍列为uncovered；酒神部分covered/uncovered归类变化原因未单独确认，相同718尝试集合不等于全部预热成功。",
+    "开局准备本机多约1.7至2.35秒；6秒为不能中断同步GPU调用的软预算。临时RGBA8纹理请求约74.7MB为逻辑分配，不是物理VRAM测量；手机和联机不进入此准备。",
+    "性能测试静音，normal-game.png仅有限正常对局画面检查，不构成全技能视听验收。资源/音效字节与基线相同，预热无额外播放；实际听音未新增验收。",
+    "同上下文clear/run为私人QA接缝；正常退出另测为文档reload。两者不混同，退休前景info旧计数不是物理显存计数。",
+    "候选内部仍2.0.3，performance204只是性能预览；未构建包、部署、清理文件或推送GitHub，正式发布门禁仍阻止复用已发布版本号。"
+  ],
+  "approvalScope": "Only the declared PC performance/input/docs matrix for this frozen development preview; not formal package/deployment approval"
+}

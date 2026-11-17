@@ -1,0 +1,20 @@
+'use strict';
+// Research candidate only: straightened four observed pit-wall stair runs.
+// The authoritative original and the accepted previous experiments stay intact.
+const fs=require('node:fs'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+const C=require('../isolated-geometry-deps/node_modules/clipper-lib'),base='reports/sanctuary/';
+const read=p=>JSON.parse(fs.readFileSync(p)),hash=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex');
+const original=read('D:/CodexBuild/ark-moba-grass199-native-20261109/game/lan-config.json').maps17['sanctuary-forest-185'].map,
+ current=read(base+'edge-facility-plus061-candidate-map.json'), prior=read(base+'edge-facility-plus061-candidate-manifest.json');
+assert.equal(hash(current),prior.newMapHash);assert.equal(hash(original),prior.oldMapHash);
+const map=structuredClone(current),scale=10000,toPath=ps=>ps.map(p=>({X:Math.round(p.x*scale),Y:Math.round(p.z*scale)}));
+function difference(a,b){const c=new C.Clipper(),o=new C.Paths();c.AddPath(toPath(a),C.PolyType.ptSubject,true);c.AddPath(toPath(b),C.PolyType.ptClip,true);assert(c.Execute(C.ClipType.ctDifference,o,C.PolyFillType.pftNonZero,C.PolyFillType.pftNonZero));return Math.abs(o.reduce((n,p)=>n+C.Clipper.Area(p),0))/scale**2;}
+function replaceRun(p,start,end,delta=0){const a=p[start],b=p[end],dx=b.x-a.x,dz=b.z-a.z,len=Math.hypot(dx,dz),nx=-dz/len,nz=dx/len,offs=p.slice(start,end+1).map(v=>(v.x-a.x)*nx+(v.z-a.z)*nz),shift=Math.max(...offs)+.005-delta,h=.2;return [...p.slice(0,start+1),{x:a.x+nx*shift+dx/len*h,z:a.z+nz*shift+dz/len*h},{x:b.x+nx*shift-dx/len*h,z:b.z+nz*shift-dz/len*h},...p.slice(end)];}
+const extra=process.env.PIT_EXTRA_RUNS==='1',alt=process.env.PIT_ALT==='1',balanced=process.env.PIT_BALANCED==='1',prefix=balanced?'pit-smooth4-candidate':alt?'pit-smooth3-candidate':extra?'pit-smooth2-candidate':'pit-smooth-candidate';
+const specs=balanced?[['sr-wall-025',[[85,93],[76,84,.65],[37,47]]],['sr-wall-038',[[91,97],[67,71],[34,44,.7]]]]:alt?[['sr-wall-025',[[85,93],[76,84],[37,47]]],['sr-wall-038',[[91,97],[67,71],[34,44]]]]:extra?[['sr-wall-025',[[85,93],[76,84],[37,47]]],['sr-wall-038',[[90,97],[67,71],[34,44]]]]:[['sr-wall-025',[[85,93],[37,47]]],['sr-wall-038',[[90,97],[67,71]]]],audit=[];
+for(const [id,ranges] of specs){const w=map.walls23.find(x=>x.id===id),before=w.points;for(const [start,end,delta] of ranges)w.points=replaceRun(w.points,start,end,delta);const paths=C.Clipper.SimplifyPolygon(toPath(w.points),C.PolyFillType.pftNonZero);assert.equal(paths.length,1,'wall self-intersection '+id);const added=difference(w.points,before),removed=difference(before,w.points);assert(added<(balanced?.7:.0001),'new obstruction '+id);audit.push({id,added,removed,before:before.length,after:w.points.length,ranges});}
+function solids(m){const out=[],seen=new Set;for(const w of m.walls23||[]){if(w.collision===false||w.blocking28===false)continue;for(let i=0;i<w.points.length;i++){const a=w.points[i],b=w.points[(i+1)%w.points.length],n=Math.max(1,Math.ceil(Math.hypot(b.x-a.x,b.z-a.z)/1.1));for(let j=0;j<n;j++){const x=+(a.x+(b.x-a.x)*j/n).toFixed(4),z=+(a.z+(b.z-a.z)*j/n).toFixed(4),k=x+','+z;if(!seen.has(k)){seen.add(k);out.push({x,z,r:.22,sourceWall28:w.id});}}}}return out;}
+map.solids23=solids(map);map.solids149j=structuredClone(map.solids23);
+const ids=map.walls23.filter(w=>JSON.stringify(w.points)!==JSON.stringify(original.walls23.find(a=>a.id===w.id).points)).map(w=>w.id),manifest={...prior,wallIds:ids,newMapHash:hash(map),solidsHash:hash(map.solids23),status:'ISOLATED PIT EXPERIMENT, NOT APPROVED',pitTargets:audit};
+const inset=read(base+'edge-facility-plus061-core-inset-plan.json');assert.equal(inset.mapHash,prior.newMapHash);inset.mapHash=manifest.newMapHash;
+fs.writeFileSync(base+prefix+'-map.json',JSON.stringify(map));fs.writeFileSync(base+prefix+'-manifest.json',JSON.stringify(manifest,null,2));fs.writeFileSync(base+prefix+'-061-core-inset-plan.json',JSON.stringify(inset));console.log(JSON.stringify({hash:manifest.newMapHash,ids:ids.length,audit}));

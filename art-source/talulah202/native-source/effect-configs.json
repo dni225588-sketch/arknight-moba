@@ -1,0 +1,1297 @@
+{
+  "schemaVersion": 1,
+  "operator": "char_4247_oxi",
+  "sourceInventorySHA256": "476900f13d8c7d66eae871d9b6afdcf936c714eeb252c47c944aaa5951cc61d3",
+  "effects": {
+    "oxi_attack_hit_01": {
+      "animatorCount": 0,
+      "components": [
+        {
+          "class": "Torappu.Battle.Effects.ParticleEffect",
+          "path": "oxi_attack_hit_01",
+          "sourcePathID": "-8468760605795904965",
+          "fields": {
+            "_bodyTransofrm": {
+              "m_FileID": 0,
+              "m_PathID": "6608766223824228923"
+            },
+            "_subFXDelayConfigs": [],
+            "_delayToPlay": 0,
+            "_delayToFinish": 0,
+            "_maxLifetime": -1,
+            "_randomPlayDelay": 0,
+            "_allowAutoReuse": 1,
+            "_usePlaybackSpeed": 0,
+            "_limitedPlaybackSpeed": 2,
+            "_preloadCnt": 2,
+            "_disableBattleEffectShrink": 0,
+            "_rotateType": 0,
+            "_spawnLocation": 2,
+            "_leftIsDefault": 0,
+            "_useBodyRotation": 0,
+            "_mainDir": 1,
+            "_holdByOwner": 0,
+            "_overwriteHeight": 0,
+            "_heightOffset": 0,
+            "_rotationY": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_rotationZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_flipZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_inactiveOnFinish": [],
+            "_isLoop": 0,
+            "_ignoredByParticleEffectManager": 0,
+            "_toggleMeshRendererWhenPause": 0
+          }
+        }
+      ]
+    },
+    "oxi_attack_start_01": {
+      "animatorCount": 0,
+      "components": [
+        {
+          "class": "Torappu.Battle.Effects.FollowDirection",
+          "path": "oxi_attack_start_01",
+          "sourcePathID": "-6834990837517330508",
+          "fields": {
+            "_useFourDir": 0,
+            "_useOwnerDirection": 0,
+            "_useOwnerMoveDirection": 0,
+            "_leftIsDefault": 0,
+            "_useFaceToInsteadOfFaceVector": 0,
+            "_useFaceSwitcherFaceLORR": 0,
+            "_reverseWhenFaceToBack": 0,
+            "_flipWhenFaceToVertical": 0,
+            "_onlyFollowOnPlay": 0,
+            "_useDirectionLerp": 0,
+            "_lerpDuration": 0.10000000149011612
+          }
+        },
+        {
+          "class": "Torappu.Battle.Effects.ParticleEffect",
+          "path": "oxi_attack_start_01",
+          "sourcePathID": "-1183636875705788492",
+          "fields": {
+            "_bodyTransofrm": {
+              "m_FileID": 0,
+              "m_PathID": "8068762005304432564"
+            },
+            "_subFXDelayConfigs": [],
+            "_delayToPlay": 0,
+            "_delayToFinish": 0,
+            "_maxLifetime": -1,
+            "_randomPlayDelay": 0,
+            "_allowAutoReuse": 1,
+            "_usePlaybackSpeed": 1,
+            "_limitedPlaybackSpeed": 2,
+            "_preloadCnt": 2,
+            "_disableBattleEffectShrink": 0,
+            "_rotateType": 1,
+            "_spawnLocation": 1,
+            "_leftIsDefault": 0,
+            "_useBodyRotation": 0,
+            "_mainDir": 1,
+            "_holdByOwner": 1,
+            "_overwriteHeight": 0,
+            "_heightOffset": 0,
+            "_rotationY": {
+              "m_FileID": 0,
+              "m_PathID": "-4178504486191900748"
+            },
+            "_rotationZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_flipZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_inactiveOnFinish": [],
+            "_isLoop": 0,
+            "_ignoredByParticleEffectManager": 0,
+            "_toggleMeshRendererWhenPause": 0
+          }
+        },
+        {
+          "class": "Torappu.Fx.FxDelay",
+          "path": "oxi_attack_start_01",
+          "sourcePathID": "6044659181341693876",
+          "fields": {
+            "_delayTime": 0.3499999940395355
+          }
+        }
+      ]
+    },
+    "oxi_birth_01": {
+      "animatorCount": 0,
+      "components": [
+        {
+          "class": "Torappu.Battle.Effects.FollowDirection",
+          "path": "oxi_birth_01",
+          "sourcePathID": "-8035302823560679982",
+          "fields": {
+            "_useFourDir": 0,
+            "_useOwnerDirection": 0,
+            "_useOwnerMoveDirection": 0,
+            "_leftIsDefault": 0,
+            "_useFaceToInsteadOfFaceVector": 0,
+            "_useFaceSwitcherFaceLORR": 0,
+            "_reverseWhenFaceToBack": 0,
+            "_flipWhenFaceToVertical": 0,
+            "_onlyFollowOnPlay": 0,
+            "_useDirectionLerp": 0,
+            "_lerpDuration": 0.10000000149011612
+          }
+        },
+        {
+          "class": "Torappu.Battle.Effects.OnPlayEmitter",
+          "path": "oxi_birth_01",
+          "sourcePathID": "-2018231598392283694",
+          "fields": {
+            "_effects": [
+              "oxi_birth_02"
+            ],
+            "_instant": 1,
+            "_preDelay": 0,
+            "_useFaceVector": 0,
+            "_clearWhenFinish": 0,
+            "_keepPauseSync": 0,
+            "_useSourceEffectPos": 0
+          }
+        },
+        {
+          "class": "Torappu.Battle.Effects.ParticleEffect",
+          "path": "oxi_birth_01",
+          "sourcePathID": "2620249351200501202",
+          "fields": {
+            "_bodyTransofrm": {
+              "m_FileID": 0,
+              "m_PathID": "6765297424552685010"
+            },
+            "_subFXDelayConfigs": [],
+            "_delayToPlay": 0,
+            "_delayToFinish": 0,
+            "_maxLifetime": -1,
+            "_randomPlayDelay": 0,
+            "_allowAutoReuse": 1,
+            "_usePlaybackSpeed": 0,
+            "_limitedPlaybackSpeed": 2,
+            "_preloadCnt": 2,
+            "_disableBattleEffectShrink": 0,
+            "_rotateType": 1,
+            "_spawnLocation": 1,
+            "_leftIsDefault": 0,
+            "_useBodyRotation": 0,
+            "_mainDir": 1,
+            "_holdByOwner": 1,
+            "_overwriteHeight": 0,
+            "_heightOffset": 0,
+            "_rotationY": {
+              "m_FileID": 0,
+              "m_PathID": "6219643269545520594"
+            },
+            "_rotationZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_flipZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_inactiveOnFinish": [],
+            "_isLoop": 1,
+            "_ignoredByParticleEffectManager": 0,
+            "_toggleMeshRendererWhenPause": 0
+          }
+        },
+        {
+          "class": "Torappu.Fx.FxDelay",
+          "path": "oxi_birth_01",
+          "sourcePathID": "-5467158494160163374",
+          "fields": {
+            "_delayTime": 0.10000000149011612
+          }
+        }
+      ]
+    },
+    "oxi_birth_02": {
+      "animatorCount": 0,
+      "components": [
+        {
+          "class": "Torappu.Battle.Effects.FollowMountPoint",
+          "path": "oxi_birth_02",
+          "sourcePathID": "5198730804488809397",
+          "fields": {
+            "_mountPointType": 5,
+            "_followScaleSign": 0,
+            "_followScale": 0,
+            "_scaleMultiplier": 1,
+            "_pauseWhenFollowScaleNearlyZero": 0,
+            "_pauseWhenMountPointInvalid": 1,
+            "_onlyPauseWhenMountPointInvalid": 0,
+            "_keepOriginRotation": 0,
+            "_useBehaviourPause": 0
+          }
+        },
+        {
+          "class": "Torappu.Battle.Effects.ParticleEffect",
+          "path": "oxi_birth_02",
+          "sourcePathID": "2917804406036081589",
+          "fields": {
+            "_bodyTransofrm": {
+              "m_FileID": 0,
+              "m_PathID": "-2375563808481629259"
+            },
+            "_subFXDelayConfigs": [],
+            "_delayToPlay": 0,
+            "_delayToFinish": 0,
+            "_maxLifetime": -1,
+            "_randomPlayDelay": 0,
+            "_allowAutoReuse": 1,
+            "_usePlaybackSpeed": 0,
+            "_limitedPlaybackSpeed": 2,
+            "_preloadCnt": 2,
+            "_disableBattleEffectShrink": 0,
+            "_rotateType": 0,
+            "_spawnLocation": 8,
+            "_leftIsDefault": 0,
+            "_useBodyRotation": 0,
+            "_mainDir": 1,
+            "_holdByOwner": 1,
+            "_overwriteHeight": 0,
+            "_heightOffset": 0,
+            "_rotationY": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_rotationZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_flipZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_inactiveOnFinish": [],
+            "_isLoop": 1,
+            "_ignoredByParticleEffectManager": 0,
+            "_toggleMeshRendererWhenPause": 0
+          }
+        },
+        {
+          "class": "Torappu.Fx.FxDelay",
+          "path": "oxi_birth_02",
+          "sourcePathID": "8360852345957821365",
+          "fields": {
+            "_delayTime": 0.05000000074505806
+          }
+        }
+      ]
+    },
+    "oxi_buff_01": {
+      "animatorCount": 1,
+      "components": [
+        {
+          "class": "Torappu.Battle.Effects.ParticleEffect",
+          "path": "oxi_buff_01",
+          "sourcePathID": "7318532268935297572",
+          "fields": {
+            "_bodyTransofrm": {
+              "m_FileID": 0,
+              "m_PathID": "-4925016813473416668"
+            },
+            "_subFXDelayConfigs": [],
+            "_delayToPlay": 0,
+            "_delayToFinish": 0,
+            "_maxLifetime": -1,
+            "_randomPlayDelay": 0,
+            "_allowAutoReuse": 0,
+            "_usePlaybackSpeed": 0,
+            "_limitedPlaybackSpeed": 2,
+            "_preloadCnt": 2,
+            "_disableBattleEffectShrink": 0,
+            "_rotateType": 0,
+            "_spawnLocation": 5,
+            "_leftIsDefault": 0,
+            "_useBodyRotation": 0,
+            "_mainDir": 1,
+            "_holdByOwner": 0,
+            "_overwriteHeight": 0,
+            "_heightOffset": 0,
+            "_rotationY": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_rotationZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_flipZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_inactiveOnFinish": [],
+            "_isLoop": 1,
+            "_ignoredByParticleEffectManager": 0,
+            "_toggleMeshRendererWhenPause": 0
+          }
+        }
+      ]
+    },
+    "oxi_buff_02": {
+      "animatorCount": 1,
+      "components": [
+        {
+          "class": "Torappu.Battle.Effects.FollowMountPoint",
+          "path": "oxi_buff_02",
+          "sourcePathID": "4827666202338994190",
+          "fields": {
+            "_mountPointType": 5,
+            "_followScaleSign": 0,
+            "_followScale": 0,
+            "_scaleMultiplier": 1,
+            "_pauseWhenFollowScaleNearlyZero": 0,
+            "_pauseWhenMountPointInvalid": 1,
+            "_onlyPauseWhenMountPointInvalid": 0,
+            "_keepOriginRotation": 0,
+            "_useBehaviourPause": 0
+          }
+        },
+        {
+          "class": "Torappu.Battle.Effects.ParticleEffect",
+          "path": "oxi_buff_02",
+          "sourcePathID": "2052518634123765774",
+          "fields": {
+            "_bodyTransofrm": {
+              "m_FileID": 0,
+              "m_PathID": "-6166945796622899186"
+            },
+            "_subFXDelayConfigs": [],
+            "_delayToPlay": 0,
+            "_delayToFinish": 0,
+            "_maxLifetime": -1,
+            "_randomPlayDelay": 0,
+            "_allowAutoReuse": 1,
+            "_usePlaybackSpeed": 0,
+            "_limitedPlaybackSpeed": 2,
+            "_preloadCnt": 2,
+            "_disableBattleEffectShrink": 0,
+            "_rotateType": 0,
+            "_spawnLocation": 8,
+            "_leftIsDefault": 0,
+            "_useBodyRotation": 0,
+            "_mainDir": 1,
+            "_holdByOwner": 1,
+            "_overwriteHeight": 0,
+            "_heightOffset": 0,
+            "_rotationY": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_rotationZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_flipZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_inactiveOnFinish": [],
+            "_isLoop": 1,
+            "_ignoredByParticleEffectManager": 0,
+            "_toggleMeshRendererWhenPause": 0
+          }
+        }
+      ]
+    },
+    "oxi_buff_03": {
+      "animatorCount": 1,
+      "components": [
+        {
+          "class": "Torappu.Battle.Effects.FollowMountPoint",
+          "path": "oxi_buff_03",
+          "sourcePathID": "-5618912508798041074",
+          "fields": {
+            "_mountPointType": 5,
+            "_followScaleSign": 0,
+            "_followScale": 0,
+            "_scaleMultiplier": 1,
+            "_pauseWhenFollowScaleNearlyZero": 0,
+            "_pauseWhenMountPointInvalid": 1,
+            "_onlyPauseWhenMountPointInvalid": 0,
+            "_keepOriginRotation": 0,
+            "_useBehaviourPause": 0
+          }
+        },
+        {
+          "class": "Torappu.Battle.Effects.ParticleEffect",
+          "path": "oxi_buff_03",
+          "sourcePathID": "1996153139926205454",
+          "fields": {
+            "_bodyTransofrm": {
+              "m_FileID": 0,
+              "m_PathID": "1038288342652486670"
+            },
+            "_subFXDelayConfigs": [],
+            "_delayToPlay": 0,
+            "_delayToFinish": 0,
+            "_maxLifetime": -1,
+            "_randomPlayDelay": 0,
+            "_allowAutoReuse": 1,
+            "_usePlaybackSpeed": 0,
+            "_limitedPlaybackSpeed": 2,
+            "_preloadCnt": 2,
+            "_disableBattleEffectShrink": 0,
+            "_rotateType": 0,
+            "_spawnLocation": 8,
+            "_leftIsDefault": 0,
+            "_useBodyRotation": 0,
+            "_mainDir": 1,
+            "_holdByOwner": 1,
+            "_overwriteHeight": 0,
+            "_heightOffset": 0,
+            "_rotationY": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_rotationZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_flipZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_inactiveOnFinish": [],
+            "_isLoop": 1,
+            "_ignoredByParticleEffectManager": 0,
+            "_toggleMeshRendererWhenPause": 0
+          }
+        }
+      ]
+    },
+    "oxi_skill_01_hit_01": {
+      "animatorCount": 0,
+      "components": [
+        {
+          "class": "Torappu.Battle.Effects.ParticleEffect",
+          "path": "oxi_skill_01_hit_01",
+          "sourcePathID": "-492880620024278412",
+          "fields": {
+            "_bodyTransofrm": {
+              "m_FileID": 0,
+              "m_PathID": "7346739180405609076"
+            },
+            "_subFXDelayConfigs": [],
+            "_delayToPlay": 0,
+            "_delayToFinish": 0,
+            "_maxLifetime": -1,
+            "_randomPlayDelay": 0,
+            "_allowAutoReuse": 1,
+            "_usePlaybackSpeed": 0,
+            "_limitedPlaybackSpeed": 2,
+            "_preloadCnt": 2,
+            "_disableBattleEffectShrink": 0,
+            "_rotateType": 0,
+            "_spawnLocation": 17,
+            "_leftIsDefault": 0,
+            "_useBodyRotation": 0,
+            "_mainDir": 1,
+            "_holdByOwner": 0,
+            "_overwriteHeight": 0,
+            "_heightOffset": 0,
+            "_rotationY": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_rotationZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_flipZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_inactiveOnFinish": [],
+            "_isLoop": 0,
+            "_ignoredByParticleEffectManager": 0,
+            "_toggleMeshRendererWhenPause": 0
+          }
+        }
+      ]
+    },
+    "oxi_skill_01_start_01": {
+      "animatorCount": 0,
+      "components": [
+        {
+          "class": "Torappu.Battle.Effects.FollowDirection",
+          "path": "oxi_skill_01_start_01",
+          "sourcePathID": "130818041998967232",
+          "fields": {
+            "_useFourDir": 0,
+            "_useOwnerDirection": 0,
+            "_useOwnerMoveDirection": 0,
+            "_leftIsDefault": 0,
+            "_useFaceToInsteadOfFaceVector": 0,
+            "_useFaceSwitcherFaceLORR": 0,
+            "_reverseWhenFaceToBack": 0,
+            "_flipWhenFaceToVertical": 0,
+            "_onlyFollowOnPlay": 0,
+            "_useDirectionLerp": 0,
+            "_lerpDuration": 0.10000000149011612
+          }
+        },
+        {
+          "class": "Torappu.Battle.Effects.ParticleEffect",
+          "path": "oxi_skill_01_start_01",
+          "sourcePathID": "-2534735789497089600",
+          "fields": {
+            "_bodyTransofrm": {
+              "m_FileID": 0,
+              "m_PathID": "3475968839944339904"
+            },
+            "_subFXDelayConfigs": [],
+            "_delayToPlay": 0,
+            "_delayToFinish": 0,
+            "_maxLifetime": -1,
+            "_randomPlayDelay": 0,
+            "_allowAutoReuse": 1,
+            "_usePlaybackSpeed": 1,
+            "_limitedPlaybackSpeed": 2,
+            "_preloadCnt": 2,
+            "_disableBattleEffectShrink": 0,
+            "_rotateType": 1,
+            "_spawnLocation": 1,
+            "_leftIsDefault": 0,
+            "_useBodyRotation": 0,
+            "_mainDir": 1,
+            "_holdByOwner": 1,
+            "_overwriteHeight": 0,
+            "_heightOffset": 0,
+            "_rotationY": {
+              "m_FileID": 0,
+              "m_PathID": "56978512177889728"
+            },
+            "_rotationZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_flipZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_inactiveOnFinish": [],
+            "_isLoop": 0,
+            "_ignoredByParticleEffectManager": 0,
+            "_toggleMeshRendererWhenPause": 0
+          }
+        },
+        {
+          "class": "Torappu.Fx.FxDelay",
+          "path": "oxi_skill_01_start_01",
+          "sourcePathID": "-4024628244469415488",
+          "fields": {
+            "_delayTime": 0.30000001192092896
+          }
+        }
+      ]
+    },
+    "oxi_skill_02_buff_01": {
+      "animatorCount": 0,
+      "components": [
+        {
+          "class": "Torappu.Battle.Effects.SwitchableEffectByBuffStackCnt",
+          "path": "oxi_skill_02_buff_01",
+          "sourcePathID": "7611551039071118780",
+          "fields": {
+            "_buffKey": "oxi_s_2_stack",
+            "_effect": "oxi_skill_02_buff_02",
+            "_stackCnt": 5,
+            "_compareType": 3,
+            "_updateInterval": 0.10000000149011612,
+            "_updateOnPlay": 0,
+            "_onlyUpdateOnPlay": 0
+          }
+        },
+        {
+          "class": "Torappu.Battle.Effects.ParticleEffect",
+          "path": "oxi_skill_02_buff_01",
+          "sourcePathID": "6840610597021935036",
+          "fields": {
+            "_bodyTransofrm": {
+              "m_FileID": 0,
+              "m_PathID": "-3498155699458284100"
+            },
+            "_subFXDelayConfigs": [],
+            "_delayToPlay": 0,
+            "_delayToFinish": 0,
+            "_maxLifetime": -1,
+            "_randomPlayDelay": 0,
+            "_allowAutoReuse": 1,
+            "_usePlaybackSpeed": 0,
+            "_limitedPlaybackSpeed": 2,
+            "_preloadCnt": 2,
+            "_disableBattleEffectShrink": 0,
+            "_rotateType": 0,
+            "_spawnLocation": 1,
+            "_leftIsDefault": 0,
+            "_useBodyRotation": 0,
+            "_mainDir": 1,
+            "_holdByOwner": 1,
+            "_overwriteHeight": 0,
+            "_heightOffset": 0,
+            "_rotationY": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_rotationZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_flipZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_inactiveOnFinish": [],
+            "_isLoop": 1,
+            "_ignoredByParticleEffectManager": 0,
+            "_toggleMeshRendererWhenPause": 0
+          }
+        }
+      ]
+    },
+    "oxi_skill_02_buff_02": {
+      "animatorCount": 0,
+      "components": [
+        {
+          "class": "Torappu.Battle.Effects.ParticleEffect",
+          "path": "oxi_skill_02_buff_02",
+          "sourcePathID": "8307240935447764294",
+          "fields": {
+            "_bodyTransofrm": {
+              "m_FileID": 0,
+              "m_PathID": "3408000686233525574"
+            },
+            "_subFXDelayConfigs": [],
+            "_delayToPlay": 0,
+            "_delayToFinish": 0,
+            "_maxLifetime": -1,
+            "_randomPlayDelay": 0,
+            "_allowAutoReuse": 1,
+            "_usePlaybackSpeed": 0,
+            "_limitedPlaybackSpeed": 2,
+            "_preloadCnt": 2,
+            "_disableBattleEffectShrink": 0,
+            "_rotateType": 0,
+            "_spawnLocation": 1,
+            "_leftIsDefault": 0,
+            "_useBodyRotation": 0,
+            "_mainDir": 1,
+            "_holdByOwner": 1,
+            "_overwriteHeight": 0,
+            "_heightOffset": 0,
+            "_rotationY": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_rotationZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_flipZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_inactiveOnFinish": [],
+            "_isLoop": 1,
+            "_ignoredByParticleEffectManager": 0,
+            "_toggleMeshRendererWhenPause": 0
+          }
+        }
+      ]
+    },
+    "oxi_skill_02_hit_01": {
+      "animatorCount": 0,
+      "components": [
+        {
+          "class": "Torappu.Battle.Effects.ParticleEffect",
+          "path": "oxi_skill_02_hit_01",
+          "sourcePathID": "-2805531721858833846",
+          "fields": {
+            "_bodyTransofrm": {
+              "m_FileID": 0,
+              "m_PathID": "8114905086246298186"
+            },
+            "_subFXDelayConfigs": [],
+            "_delayToPlay": 0,
+            "_delayToFinish": 0,
+            "_maxLifetime": -1,
+            "_randomPlayDelay": 0,
+            "_allowAutoReuse": 1,
+            "_usePlaybackSpeed": 0,
+            "_limitedPlaybackSpeed": 2,
+            "_preloadCnt": 2,
+            "_disableBattleEffectShrink": 0,
+            "_rotateType": 0,
+            "_spawnLocation": 5,
+            "_leftIsDefault": 0,
+            "_useBodyRotation": 0,
+            "_mainDir": 1,
+            "_holdByOwner": 0,
+            "_overwriteHeight": 0,
+            "_heightOffset": 0,
+            "_rotationY": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_rotationZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_flipZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_inactiveOnFinish": [],
+            "_isLoop": 0,
+            "_ignoredByParticleEffectManager": 0,
+            "_toggleMeshRendererWhenPause": 0
+          }
+        },
+        {
+          "class": "Torappu.Fx.FxUVRotation",
+          "path": "oxi_skill_02_hit_01/static_offset/fixed/zu/zu (2)",
+          "sourcePathID": "-2703164424385813942",
+          "fields": {
+            "_propertyName": "_Rotation",
+            "_rotateTex1": 0,
+            "_rotateTex2": 0,
+            "_angle2": 0,
+            "_rotateTex3": 1,
+            "_angle3": 90,
+            "_rotateTex4": 0,
+            "_angle4": 0
+          }
+        },
+        {
+          "class": "Torappu.Fx.FxUVRotation",
+          "path": "oxi_skill_02_hit_01/static_offset/fixed/zu/zu (1)",
+          "sourcePathID": "8105278167813038666",
+          "fields": {
+            "_propertyName": "_Rotation",
+            "_rotateTex1": 1,
+            "_rotateTex2": 0,
+            "_angle2": 0,
+            "_rotateTex3": 1,
+            "_angle3": 90,
+            "_rotateTex4": 0,
+            "_angle4": 0
+          }
+        },
+        {
+          "class": "Torappu.Fx.FxUVRotation",
+          "path": "oxi_skill_02_hit_01/static_offset/fixed/zu/zucenter",
+          "sourcePathID": "-4071175345823571382",
+          "fields": {
+            "_propertyName": "_Rotation",
+            "_rotateTex1": 1,
+            "_rotateTex2": 0,
+            "_angle2": 0,
+            "_rotateTex3": 1,
+            "_angle3": 90,
+            "_rotateTex4": 0,
+            "_angle4": 0
+          }
+        },
+        {
+          "class": "Torappu.Fx.FxUVRotation",
+          "path": "oxi_skill_02_hit_01/static_offset/fixed/zu",
+          "sourcePathID": "-3271234246164831670",
+          "fields": {
+            "_propertyName": "_Rotation",
+            "_rotateTex1": 1,
+            "_rotateTex2": 0,
+            "_angle2": 0,
+            "_rotateTex3": 1,
+            "_angle3": 90,
+            "_rotateTex4": 0,
+            "_angle4": 0
+          }
+        }
+      ]
+    },
+    "oxi_skill_02_start_01": {
+      "animatorCount": 0,
+      "components": [
+        {
+          "class": "Torappu.Battle.Effects.FollowDirection",
+          "path": "oxi_skill_02_start_01",
+          "sourcePathID": "8032624627429155196",
+          "fields": {
+            "_useFourDir": 0,
+            "_useOwnerDirection": 0,
+            "_useOwnerMoveDirection": 0,
+            "_leftIsDefault": 0,
+            "_useFaceToInsteadOfFaceVector": 0,
+            "_useFaceSwitcherFaceLORR": 0,
+            "_reverseWhenFaceToBack": 0,
+            "_flipWhenFaceToVertical": 0,
+            "_onlyFollowOnPlay": 0,
+            "_useDirectionLerp": 0,
+            "_lerpDuration": 0.10000000149011612
+          }
+        },
+        {
+          "class": "Torappu.Battle.Effects.ParticleEffect",
+          "path": "oxi_skill_02_start_01",
+          "sourcePathID": "7952836095081259388",
+          "fields": {
+            "_bodyTransofrm": {
+              "m_FileID": 0,
+              "m_PathID": "-9127200138305592964"
+            },
+            "_subFXDelayConfigs": [],
+            "_delayToPlay": 0,
+            "_delayToFinish": 0,
+            "_maxLifetime": -1,
+            "_randomPlayDelay": 0,
+            "_allowAutoReuse": 1,
+            "_usePlaybackSpeed": 1,
+            "_limitedPlaybackSpeed": 2,
+            "_preloadCnt": 2,
+            "_disableBattleEffectShrink": 0,
+            "_rotateType": 1,
+            "_spawnLocation": 1,
+            "_leftIsDefault": 0,
+            "_useBodyRotation": 0,
+            "_mainDir": 1,
+            "_holdByOwner": 1,
+            "_overwriteHeight": 0,
+            "_heightOffset": 0,
+            "_rotationY": {
+              "m_FileID": 0,
+              "m_PathID": "-7720756057758883460"
+            },
+            "_rotationZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_flipZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_inactiveOnFinish": [],
+            "_isLoop": 1,
+            "_ignoredByParticleEffectManager": 0,
+            "_toggleMeshRendererWhenPause": 0
+          }
+        }
+      ]
+    },
+    "oxi_skill_03_buff_01": {
+      "animatorCount": 0,
+      "components": [
+        {
+          "class": "Torappu.Battle.Effects.FollowDirection",
+          "path": "oxi_skill_03_buff_01",
+          "sourcePathID": "-4508635365162869682",
+          "fields": {
+            "_useFourDir": 0,
+            "_useOwnerDirection": 0,
+            "_useOwnerMoveDirection": 0,
+            "_leftIsDefault": 0,
+            "_useFaceToInsteadOfFaceVector": 0,
+            "_useFaceSwitcherFaceLORR": 0,
+            "_reverseWhenFaceToBack": 0,
+            "_flipWhenFaceToVertical": 0,
+            "_onlyFollowOnPlay": 0,
+            "_useDirectionLerp": 0,
+            "_lerpDuration": 0.10000000149011612
+          }
+        },
+        {
+          "class": "Torappu.Battle.Effects.ParticleEffect",
+          "path": "oxi_skill_03_buff_01",
+          "sourcePathID": "-3851663606875284402",
+          "fields": {
+            "_bodyTransofrm": {
+              "m_FileID": 0,
+              "m_PathID": "-2461247287250707378"
+            },
+            "_subFXDelayConfigs": [],
+            "_delayToPlay": 0,
+            "_delayToFinish": 0,
+            "_maxLifetime": -1,
+            "_randomPlayDelay": 0,
+            "_allowAutoReuse": 1,
+            "_usePlaybackSpeed": 0,
+            "_limitedPlaybackSpeed": 2,
+            "_preloadCnt": 2,
+            "_disableBattleEffectShrink": 0,
+            "_rotateType": 1,
+            "_spawnLocation": 1,
+            "_leftIsDefault": 0,
+            "_useBodyRotation": 0,
+            "_mainDir": 1,
+            "_holdByOwner": 1,
+            "_overwriteHeight": 0,
+            "_heightOffset": 0,
+            "_rotationY": {
+              "m_FileID": 0,
+              "m_PathID": "5212449226108968014"
+            },
+            "_rotationZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_flipZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_inactiveOnFinish": [],
+            "_isLoop": 1,
+            "_ignoredByParticleEffectManager": 0,
+            "_toggleMeshRendererWhenPause": 0
+          }
+        },
+        {
+          "class": "Torappu.Fx.FxUVRotation",
+          "path": "oxi_skill_03_buff_01/static_offset/rotation_y/wind_01",
+          "sourcePathID": "1430092165894052942",
+          "fields": {
+            "_propertyName": "_Rotation",
+            "_rotateTex1": 0,
+            "_rotateTex2": 0,
+            "_angle2": 0,
+            "_rotateTex3": 0,
+            "_angle3": 0,
+            "_rotateTex4": 0,
+            "_angle4": 0
+          }
+        }
+      ]
+    },
+    "oxi_skill_03_hit_01": {
+      "animatorCount": 0,
+      "components": [
+        {
+          "class": "Torappu.Battle.Effects.ParticleEffect",
+          "path": "oxi_skill_03_hit_01",
+          "sourcePathID": "-3132745853307342345",
+          "fields": {
+            "_bodyTransofrm": {
+              "m_FileID": 0,
+              "m_PathID": "-4336313257216331273"
+            },
+            "_subFXDelayConfigs": [],
+            "_delayToPlay": 0,
+            "_delayToFinish": 0,
+            "_maxLifetime": -1,
+            "_randomPlayDelay": 0,
+            "_allowAutoReuse": 0,
+            "_usePlaybackSpeed": 0,
+            "_limitedPlaybackSpeed": 2,
+            "_preloadCnt": 80,
+            "_disableBattleEffectShrink": 0,
+            "_rotateType": 0,
+            "_spawnLocation": 5,
+            "_leftIsDefault": 0,
+            "_useBodyRotation": 0,
+            "_mainDir": 1,
+            "_holdByOwner": 0,
+            "_overwriteHeight": 0,
+            "_heightOffset": 0,
+            "_rotationY": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_rotationZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_flipZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_inactiveOnFinish": [],
+            "_isLoop": 0,
+            "_ignoredByParticleEffectManager": 0,
+            "_toggleMeshRendererWhenPause": 0
+          }
+        },
+        {
+          "class": "Torappu.Fx.FxLODSetting",
+          "path": "oxi_skill_03_hit_01",
+          "sourcePathID": "-5799831257892605449",
+          "fields": {
+            "_disableObjects": [
+              {
+                "m_FileID": 0,
+                "m_PathID": "-754762420865224201"
+              },
+              {
+                "m_FileID": 0,
+                "m_PathID": "-6249304735473159689"
+              },
+              {
+                "m_FileID": 0,
+                "m_PathID": "1776092149806379511"
+              },
+              {
+                "m_FileID": 0,
+                "m_PathID": "1842492207282565623"
+              },
+              {
+                "m_FileID": 0,
+                "m_PathID": "-2466497698811301385"
+              }
+            ],
+            "_particleDetailsHookers": [
+              {
+                "_particle": {
+                  "m_FileID": 0,
+                  "m_PathID": "6723979075839504887"
+                },
+                "_detailPercentage": 0.6000000238418579
+              },
+              {
+                "_particle": {
+                  "m_FileID": 0,
+                  "m_PathID": "6187265561018610167"
+                },
+                "_detailPercentage": 0.5
+              }
+            ]
+          },
+          "disablePaths": [
+            {
+              "sourceGameObjectPathID": "-754762420865224201",
+              "paths": [
+                "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/grow"
+              ]
+            },
+            {
+              "sourceGameObjectPathID": "-6249304735473159689",
+              "paths": [
+                "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/center02"
+              ]
+            },
+            {
+              "sourceGameObjectPathID": "1776092149806379511",
+              "paths": [
+                "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/thunder_01"
+              ]
+            },
+            {
+              "sourceGameObjectPathID": "1842492207282565623",
+              "paths": [
+                "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/center_star_01"
+              ]
+            },
+            {
+              "sourceGameObjectPathID": "-2466497698811301385",
+              "paths": [
+                "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/center_star_02"
+              ]
+            }
+          ],
+          "particleDetails": [
+            {
+              "sourceParticlePathID": "6723979075839504887",
+              "detailPercentage": 0.6000000238418579,
+              "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/fire_01"
+            },
+            {
+              "sourceParticlePathID": "6187265561018610167",
+              "detailPercentage": 0.5,
+              "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/spark02"
+            }
+          ]
+        }
+      ]
+    },
+    "oxi_skill_03_start_01": {
+      "animatorCount": 0,
+      "components": [
+        {
+          "class": "Torappu.Battle.Effects.FollowMountPoint",
+          "path": "oxi_skill_03_start_01",
+          "sourcePathID": "-4910576298370294696",
+          "fields": {
+            "_mountPointType": 5,
+            "_followScaleSign": 0,
+            "_followScale": 0,
+            "_scaleMultiplier": 1,
+            "_pauseWhenFollowScaleNearlyZero": 0,
+            "_pauseWhenMountPointInvalid": 1,
+            "_onlyPauseWhenMountPointInvalid": 0,
+            "_keepOriginRotation": 0,
+            "_useBehaviourPause": 0
+          }
+        },
+        {
+          "class": "Torappu.Battle.Effects.ParticleEffect",
+          "path": "oxi_skill_03_start_01",
+          "sourcePathID": "-3744225977630483368",
+          "fields": {
+            "_bodyTransofrm": {
+              "m_FileID": 0,
+              "m_PathID": "4359317107004251224"
+            },
+            "_subFXDelayConfigs": [],
+            "_delayToPlay": 0,
+            "_delayToFinish": 0,
+            "_maxLifetime": -1,
+            "_randomPlayDelay": 0,
+            "_allowAutoReuse": 1,
+            "_usePlaybackSpeed": 1,
+            "_limitedPlaybackSpeed": 2,
+            "_preloadCnt": 2,
+            "_disableBattleEffectShrink": 0,
+            "_rotateType": 0,
+            "_spawnLocation": 8,
+            "_leftIsDefault": 0,
+            "_useBodyRotation": 0,
+            "_mainDir": 1,
+            "_holdByOwner": 1,
+            "_overwriteHeight": 0,
+            "_heightOffset": 0,
+            "_rotationY": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_rotationZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_flipZ": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "_inactiveOnFinish": [],
+            "_isLoop": 0,
+            "_ignoredByParticleEffectManager": 0,
+            "_toggleMeshRendererWhenPause": 0
+          }
+        }
+      ]
+    },
+    "oxi_skill_03_trail_01": {
+      "animatorCount": 0,
+      "components": [
+        {
+          "class": "Torappu.Battle.Effects.ProjectileEffect",
+          "path": "oxi_skill_03_trail_01",
+          "sourcePathID": "-223767951050848114",
+          "fields": {
+            "_bodyTransofrm": {
+              "m_FileID": 0,
+              "m_PathID": "-6543190209595750258"
+            },
+            "_subFXDelayConfigs": [],
+            "_resetMainDir": 1,
+            "_mainDir": 1,
+            "_rotate180Y": 0,
+            "_randomAngle": 0,
+            "_delayToPlay": 0,
+            "_delayToFinish": 0,
+            "_allowAutoReuse": 0,
+            "_preloadCnt": 80,
+            "_flipIfLeft": 0,
+            "_inactiveOnFinish": [],
+            "_inactiveOnHit": []
+          }
+        },
+        {
+          "class": "Torappu.Fx.FxLODSetting",
+          "path": "oxi_skill_03_trail_01",
+          "sourcePathID": "-1989568858811381618",
+          "fields": {
+            "_disableObjects": [],
+            "_particleDetailsHookers": [
+              {
+                "_particle": {
+                  "m_FileID": 0,
+                  "m_PathID": "4696843237365991566"
+                },
+                "_detailPercentage": 0.5
+              },
+              {
+                "_particle": {
+                  "m_FileID": 0,
+                  "m_PathID": "6323353281934542990"
+                },
+                "_detailPercentage": 0.5
+              },
+              {
+                "_particle": {
+                  "m_FileID": 0,
+                  "m_PathID": "-6281225724152297330"
+                },
+                "_detailPercentage": 0.6000000238418579
+              },
+              {
+                "_particle": {
+                  "m_FileID": 0,
+                  "m_PathID": "-6728212828185212786"
+                },
+                "_detailPercentage": 0.6000000238418579
+              }
+            ]
+          },
+          "disablePaths": [],
+          "particleDetails": [
+            {
+              "sourceParticlePathID": "4696843237365991566",
+              "detailPercentage": 0.5,
+              "path": "oxi_skill_03_trail_01/static_offset/fixed/tip/spark_01"
+            },
+            {
+              "sourceParticlePathID": "6323353281934542990",
+              "detailPercentage": 0.5,
+              "path": "oxi_skill_03_trail_01/static_offset/fixed/tip/fire_01"
+            },
+            {
+              "sourceParticlePathID": "-6281225724152297330",
+              "detailPercentage": 0.6000000238418579,
+              "path": "oxi_skill_03_trail_01/static_offset/fixed/tip/circle_01 (1)"
+            },
+            {
+              "sourceParticlePathID": "-6728212828185212786",
+              "detailPercentage": 0.6000000238418579,
+              "path": "oxi_skill_03_trail_01/static_offset/fixed/tip/fire_p_01_ab  (2)"
+            }
+          ]
+        },
+        {
+          "class": "Torappu.Fx.FxUVRotation",
+          "path": "oxi_skill_03_trail_01/static_offset/fixed/tip/head",
+          "sourcePathID": "3665822116733339790",
+          "fields": {
+            "_propertyName": "_Rotation",
+            "_rotateTex1": 1,
+            "_rotateTex2": 1,
+            "_angle2": 90,
+            "_rotateTex3": 0,
+            "_angle3": 0,
+            "_rotateTex4": 1,
+            "_angle4": 90
+          }
+        }
+      ]
+    }
+  },
+  "notes": [
+    "FxDelay is a MonoBehaviour on the root prefab, with only _delayTime and no serialized child target. Source component fields do not by themselves establish its code execution timing.",
+    "ParticleEffect _delayToPlay and per-particle startDelay are separate source fields. Do not automatically apply root FxDelay again after an already delayed gameplay launch event.",
+    "No Animator is present in basic/S1/S3 start/hit or S2 buffs; only generic oxi_buff_01/02/03 have one Animator each.",
+    "S3 hit LOD paths are source quality reductions, not a normal-animation activation timeline."
+  ]
+}

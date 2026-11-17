@@ -1,0 +1,6 @@
+'use strict';
+const fs=require('fs'),C=require('D:/CodexBuild/ark-moba-grass199-native-20261109/game/lan-core.cjs');
+const base=require('../reports/sanctuary/edge-facility-plus061-candidate-map.json'),next=require('../reports/sanctuary/pit-smooth4-candidate-map.json');
+const nav=m=>new C.Navigator(m.solids23,m.halfX).setArena160(m),a=nav(base),b=nav(next),out={step:.25,comparison:'against combined candidate, not installed base',walls:[]};
+for(const id of ['sr-wall-025','sr-wall-038']){const p=base.walls23.find(w=>w.id===id).points,q=next.walls23.find(w=>w.id===id).points,all=p.concat(q),xmin=Math.floor(Math.min(...all.map(x=>x.x))-1),xmax=Math.ceil(Math.max(...all.map(x=>x.x))+1),zmin=Math.floor(Math.min(...all.map(x=>x.z))-1),zmax=Math.ceil(Math.max(...all.map(x=>x.z))+1);let opened=[],blocked=[],samples=0;for(let x=xmin;x<=xmax;x+=.25)for(let z=zmin;z<=zmax;z+=.25){samples++;let x0=a.walkClear24(x,z),x1=b.walkClear24(x,z);if(x0&&!x1)blocked.push([x,z]);else if(!x0&&x1)opened.push([x,z]);}out.walls.push({id,bounds:{xmin,xmax,zmin,zmax},samples,opened:opened.length,newlyBlocked:blocked.length,blockedSamples:blocked,openedSamples:opened});}
+fs.writeFileSync('reports/sanctuary/pit-smooth4-nav-diff.json',JSON.stringify(out));console.log(JSON.stringify(out.walls.map(({id,samples,opened,newlyBlocked})=>({id,samples,opened,newlyBlocked}))));

@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "version": "2.0.3",
+  "build": "ark-moba-release-203",
+  "preview": true,
+  "formalRelease": false,
+  "developmentCandidate": true,
+  "previewId": "performance205",
+  "label": "持续帧性能审核预览 · 未正式发布",
+  "createdAt": "2026-11-13T10:59:54.917Z",
+  "game": ".local/performance205/game-b3",
+  "runtime": "runtime-05-44dd3adad9f34a27953f.js",
+  "runtimeSHA256": "44dd3adad9f34a27953fba224377c7e35bff53183dcab68eae5b5e6872946735",
+  "bootstrap": "bootstrap199-bc962e273de453fa3277.js",
+  "coreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+  "configSHA256": "c2309c38c87baf606f2c85b4c929d19f8c8ec32278af81949959111e0e33dae5",
+  "roots": {
+    "moba_single.html": {
+      "bytes": 921972,
+      "sha256": "9e3b0342490b4e1c7b6be5e356ce7b22b10343be1e5ba8278425d289debc9bac"
+    },
+    "lan-server.cjs": {
+      "bytes": 97640,
+      "sha256": "142ca691678f99a552de21607e0b26527a3b551d20710f3269a9ff18d6f77fdf"
+    },
+    "lan-core.cjs": {
+      "bytes": 943437,
+      "sha256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982"
+    },
+    "lan-config.json": {
+      "bytes": 14695326,
+      "sha256": "c2309c38c87baf606f2c85b4c929d19f8c8ec32278af81949959111e0e33dae5"
+    },
+    "PRTS地图编辑器.html": {
+      "bytes": 4854361,
+      "sha256": "6aa7bd87ef25612b1b6c0ff76ec0dd1ebf2206095902a35020c34c87c681f72c"
+    },
+    "editor-map.js": {
+      "bytes": 59,
+      "sha256": "d77f8ee35df047e201dacf434a5e3c5a42510340ac0ed4bd8baa0cab6cf3c934"
+    },
+    "assets-manifest.json": {
+      "bytes": 396962,
+      "sha256": "16aaf11e66cc27e1a86703f85bd9cdc5f18acfdf9b1677cb19e0f2e27227640c"
+    },
+    "地图工作室说明.txt": {
+      "bytes": 1917,
+      "sha256": "b6d518289d84206360c5114980072a5bfbb0cc0ac329480304a73b663fdfd771"
+    }
+  },
+  "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+  "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+  "capability": "talulah202-v1-fbbe15bd0471eafa-c2309c38c87baf60",
+  "assets": 3576,
+  "assetBytes": 553122097,
+  "fileInventorySHA256": "ab5a2e0b65f5f5b8322b4c8279630679f46acc8610295ed48441e2a98d7be7c2",
+  "layers": [
+    {
+      "name": "art-source/performance205/foreground.cjs",
+      "sha256": "fd7e71cada94bc3831d0beb7c26f84e3f1bd5c6612abda59787e6abdaa8d13ca"
+    },
+    {
+      "name": "art-source/performance205/replay.cjs",
+      "sha256": "1b7d839b3146db457a7450a631f4c1092c0aae603964803cd83c7a2d9d20415f"
+    },
+    {
+      "name": "art-source/performance205/separation.cjs",
+      "sha256": "99b686d4e8e64df2236b3f05e717278d3a9c088fcd3642b4b61fdefa394781a5"
+    }
+  ],
+  "inherited": {
+    "version": "2.0.3",
+    "source": "docs/releases/2.0.4-preview-source.json",
+    "sourceSHA256": "9cffc9b6b797af9d12f47d7c8ae5ad189076f8dfbe925fe2f9824bf2b36b75a6",
+    "inventory": "docs/releases/2.0.4-preview-files.json",
+    "inventorySHA256": "593e919ffe01d37354537bba007b39125bc64409d8d539c35644cd76726f1b2c",
+    "fingerprint": {
+      "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55",
+      "coreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+      "configSHA256": "c2309c38c87baf606f2c85b4c929d19f8c8ec32278af81949959111e0e33dae5",
+      "manifestSHA256": "993552e483d763aefd03c200fe87ebb02cc3ec44582028013e7569a97da394c3",
+      "inventorySHA256": "593e919ffe01d37354537bba007b39125bc64409d8d539c35644cd76726f1b2c",
+      "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+      "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+      "capability": "talulah202-v1-fbbe15bd0471eafa-c2309c38c87baf60"
+    },
+    "layers": [
+      {
+        "name": "art-source/performance204/movement.cjs",
+        "sha256": "cced9b0863492609059b497cb335ac77eb78b07ffd5547d5a4b137ef0427c34e"
+      },
+      {
+        "name": "art-source/performance204/warmup.cjs",
+        "sha256": "238eac09b53f5a41f8dc661571b61e1108b87fc3733b7669fae3f7773215a907"
+      }
+    ]
+  },
+  "sourceBuildInputs": {
+    "tools/build-performance205.cjs": "412ba05d4fc03b3b2a1284a9e240c3a94c5544faa760e88ee390dc8f67c12df2",
+    "tools/start-performance205.cjs": "e09c8d533dac7eb1a30143d063ff8f503f65a10742d3994a3387525a7558b152",
+    "tools/test-performance205-build.cjs": "3379d8504257a2fc3bf9c4a445fd8e28e46e23bbbc20d3ae038de2ac1b77c936",
+    "tools/test-performance205-browser.cjs": "7aa4891f27e6355fe6b25221585447517ee65570c0b5ddeff20b9cd85b2196a9",
+    "tools/test-performance204-browser.cjs": "41c692bdcfb53539846b0a9778352872f708326daed184b62e601800e755d09c",
+    "art-source/performance205/spec.json": "0117ce29eb78ab33bf615dae6fb6ebc61a52003590c11e5faadf1b1f36dda624",
+    "art-source/performance205/README.md": "1e288d95e9ceab50effba2c3021ed15c316de6560eba963a77978cad38f102c9",
+    "art-source/performance205/foreground.test.cjs": "d278fc3f564bb471c351eb4382f7997c00548c9c217813ca8582d314c02b0839",
+    "art-source/performance205/replay.test.cjs": "1d72b73a5882d7baaf63c270265d97ce5dd941134704d5998d92f1c97ead0b72",
+    "art-source/performance205/separation.test.cjs": "06ed5bcda236523aed7d87f96058b1d398520428e4680969aa6bb68bc3738ad9",
+    "art-source/performance205/foreground.cjs": "fd7e71cada94bc3831d0beb7c26f84e3f1bd5c6612abda59787e6abdaa8d13ca",
+    "art-source/performance205/replay.cjs": "1b7d839b3146db457a7450a631f4c1092c0aae603964803cd83c7a2d9d20415f",
+    "art-source/performance205/separation.cjs": "99b686d4e8e64df2236b3f05e717278d3a9c088fcd3642b4b61fdefa394781a5"
+  },
+  "unchanged": [
+    "combat rules and authoritative server core (client replay and equivalent collision broadphase only optimized)",
+    "server and protocol",
+    "configuration and balance",
+    "map and collisions",
+    "existing art, effects and audio",
+    "B6 input, material preparation and GPU ownership cleanup",
+    "inherited presentation overlays"
+  ],
+  "excludedExperiments": []
+}

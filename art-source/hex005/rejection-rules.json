@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "task": "HEX-005-R7",
+  "kind": "original-mechanic-research-and-unapproved-moba-adaptation",
+  "implemented": false,
+  "reviewRequired": true,
+  "userReviewed": false,
+  "checkedDate": "2026-11-16",
+  "sources": [
+    {
+      "id": "PRTS-records",
+      "url": "https://prts.wiki/w/水月与深蓝之树/深蓝记录仪#符号认知空间",
+      "section": "符号认知空间 / 排异反应 / 基础排异反应、组合排异反应",
+      "verified": "四类基础效果、原数值、生效时机，以及六种组合的组成规则。"
+    },
+    {
+      "id": "PRTS-main",
+      "url": "https://prts.wiki/w/水月与深蓝之树#本主题下的独特机制与机制调整",
+      "section": "符号认知：启示、排异反应、大群的呼唤；波涛迭起·17",
+      "verified": "原作按层级检定，受灯火影响；排异针对单名干员；波涛17以上改为基础排异的两两组合。"
+    },
+    {
+      "id": "PRTS-deep",
+      "url": "https://prts.wiki/w/水月与深蓝之树/深入探索",
+      "section": "排异反应+",
+      "verified": "四种+型来自深入探索；不能当作普通版本或波涛17+组合版。"
+    }
+  ],
+  "confirmedUserRule": {
+    "item": "深蓝之心",
+    "source": "本轮用户要求，见工程状态 HEX-005-R7；不来自原作藏品效果",
+    "trigger": "获得该藏品时",
+    "applications": 1,
+    "targetCount": 1,
+    "targetSide": "enemy",
+    "targetKind": "operator",
+    "targetSelection": "random",
+    "effectSelection": "random-one-rejection",
+    "duration": "remainder-of-current-match",
+    "removedOriginalSystems": ["灯火", "层级/结局路线条件"],
+    "approvedText": "获得时，使随机一名敌方干员本局永久获得随机一种排异反应。",
+    "approvalBoundary": "已确认的是触发、目标、随机一种及本局永久；抽取池、权重和MOBA执行细节仍需审核。"
+  },
+  "originalMechanics": {
+    "scope": "明日方舟·水月与深蓝之树；不是当前MOBA已实现规则",
+    "base": [
+      {
+        "id": "neurodegeneration",
+        "name": "神经退行",
+        "source": "PRTS-records",
+        "effect": {"status": "冻结", "durationSeconds": 15},
+        "trigger": "部署后生效；同一干员退场前仅触发一次",
+        "originalTimingNotes": ["部署时立即应用。", "上次撤退属于移动时不再次触发。", "存在同化条件时，在部署动画结束后或被同化时应用。"],
+        "mobaGap": "MOBA的获得、出生、复活、回城与原作部署/移动不是同一事件，不能默认每次位移、回城或复活都冻结15秒。"
+      },
+      {
+        "id": "flesh_mutation",
+        "name": "血肉畸变",
+        "source": "PRTS-records",
+        "effect": {"maxHPPercent": -50, "defensePercent": -50, "attackPercent": -50, "deploymentCostPercent": -50, "redeploymentTimePercent": -50},
+        "trigger": "进入作战前计算；存在同化条件时改为战斗内应用，计算可能不同",
+        "mobaGap": "部署费用和再部署时间不能直接换算成购买价、技能冷却或复活时间；当前生命同步算法也需另定。"
+      },
+      {
+        "id": "hematopoietic_disorder",
+        "name": "造血障碍",
+        "source": "PRTS-records",
+        "condition": "currentHP < maxHP",
+        "effect": {"tickSeconds": 1, "damagePerTick": 150, "damageType": "true", "damageCategory": "normal", "damageSource": null, "lethal": false, "minimumHP": 1},
+        "mobaGap": "原作是固定150点无来源真实普通伤害，不是按比例扣血；移植数值、护盾/受击触发和击杀归属尚未设计。"
+      },
+      {
+        "id": "concentration_disorder",
+        "name": "专注失调",
+        "source": "PRTS-records",
+        "effect": {"allSkillsActivateAutomatically": true},
+        "mobaGap": "原作无QWER鼠标/摇杆瞄准规则；不能据此擅自认定所有技能、召唤师技能或额外技能都可随意选目标自动释放。"
+      }
+    ],
+    "plusVariants": {
+      "source": "PRTS-deep",
+      "mode": "深入探索的强化排异",
+      "includedInProposedPool": false,
+      "variants": [
+        {"name": "神经退行+", "baseId": "neurodegeneration", "effect": {"freezeSeconds": 30, "attackPercentDuringFreeze": 200, "defensePercentDuringFreeze": 200, "applicationsBeforeLeavingField": 1}, "note": "冻结提前解除时，对应攻防增益也结束。"},
+        {"name": "血肉畸变+", "baseId": "flesh_mutation", "effect": {"maxHPPercent": -75, "defensePercent": -75, "attackPercent": -75, "deploymentCostPercent": -75, "redeploymentTimePercent": -75, "initialSP": 80}},
+        {"name": "造血障碍+", "baseId": "hematopoietic_disorder", "effect": {"condition": "currentHP < maxHP", "tickSeconds": 1, "trueNormalDamagePerTick": 300, "damageSource": null, "lethal": false, "minimumHP": 1, "attackPercentPerMissingHPPercentagePoint": 1.2}},
+        {"name": "专注失调+", "baseId": "concentration_disorder", "effect": {"allSkillsActivateAutomatically": true, "whenSkillInactive": {"attackPercentPerSecond": 2, "attackSpeedPerSecond": -2, "maximumAccumulationSeconds": 30, "maximumAttackPercent": 60, "minimumAttackSpeedAdjustment": -60}, "resetAt": "skill-end"}, "note": "该攻击提升与同类提升不叠加。"}
+      ]
+    },
+    "combinedVariants": {
+      "source": "PRTS-records",
+      "sourceMode": "波涛迭起·17及以上",
+      "rule": "两种基础效果叠加后作为一个组合排异出现，取代基础池；不等于强化+型。",
+      "includedInProposedPool": false,
+      "variants": [
+        {"name": "退行与失调", "components": ["neurodegeneration", "concentration_disorder"]},
+        {"name": "退行与障碍", "components": ["neurodegeneration", "hematopoietic_disorder"]},
+        {"name": "退行与畸变", "components": ["neurodegeneration", "flesh_mutation"]},
+        {"name": "失调与障碍", "components": ["concentration_disorder", "hematopoietic_disorder"]},
+        {"name": "失调与畸变", "components": ["concentration_disorder", "flesh_mutation"]},
+        {"name": "障碍与畸变", "components": ["hematopoietic_disorder", "flesh_mutation"]}
+      ]
+    },
+    "originalContextNotImported": [
+      "原作排异可被部分事件或藏品抑制，因此原作持续至探索结束不等于绝对不可抑制。",
+      "原作一名干员只持有一种排异，同一探索通常只出现一种排异类型；用户本轮要求不自动继承整套探索抽取机制。",
+      "灯火、进入新层、结局、同化、进化与大群呼唤均不包含在深蓝之心的用户确认效果中。"
+    ]
+  },
+  "proposedMobaRule": {
+    "status": "draft-awaiting-review",
+    "implemented": false,
+    "pool": ["neurodegeneration", "flesh_mutation", "hematopoietic_disorder", "concentration_disorder"],
+    "poolReason": "建议只抽基础四类，避免把深入探索增益或17+双减益组合无提示地混进来。",
+    "suggestedWeights": {"neurodegeneration": 1, "flesh_mutation": 1, "hematopoietic_disorder": 1, "concentration_disorder": 1},
+    "weightsApproved": false,
+    "durationInterpretation": "排异身份持续到本局结束；死亡不自动移除身份。具体部署型惩罚在何时执行仍待审。",
+    "adaptationProposals": [
+      {"baseId": "neurodegeneration", "status": "not-approved", "proposal": "单独规定获得时/下一次出生时的触发点，并限制触发次数；冻结时长需按MOBA节奏审核。不要把永久状态误作永久冻结。", "open": ["立即冻结还是下次出生触发", "每局一次还是每次死亡后出生触发", "控制持续时间", "净化/免控是否可处理"]},
+      {"baseId": "flesh_mutation", "status": "not-approved", "proposal": "先审生命、攻击、防御三个有对应项的减益；部署费和再部署时间两个原属性保留为无直接对应，不擅自改成金币/冷却惩罚。", "open": ["是否保留原50%", "现有生命如何同步", "防御是否仅对应物防", "装备和其他增减益的计算顺序"]},
+      {"baseId": "hematopoietic_disorder", "status": "not-approved", "proposal": "保留未满血才生效及非致命方向；固定原值或最大生命比例另审，不把150写成已批准数值。", "open": ["固定值还是生命比例", "护盾处理", "受击被动与吸血触发", "隐匿/回城打断", "是否记伤害归属"]},
+      {"baseId": "concentration_disorder", "status": "not-approved", "proposal": "自动施放必须为不同技能明确合法目标、方向及资源校验；先不纳入召唤师或海克斯额外技能。", "open": ["普攻强化/指向/方向/蓄力/引导/二段技能分别如何自动", "QWER是否全部纳入", "同帧多个技能的顺序", "缺少合法目标时是否等待", "是否允许玩家取消或保留手动控制"]}
+    ],
+    "generalOpenQuestions": ["敌方干员目标池是否包含死亡/暂未出生的英雄", "再次获得藏品能否作用同一目标，以及替换/叠加规则", "是否存在免疫/抑制方式", "随机结果的联机权威判定、可见提示及回放记录"]
+  },
+  "acceptanceBoundary": "本文件完成原作机制查证与待审提案分离；未实现、未平衡测试、未验证战斗表现。"
+}

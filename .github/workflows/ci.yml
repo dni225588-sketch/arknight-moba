@@ -39,8 +39,40 @@ jobs:
       - name: Check repository and resource manifest
         run: npm run check
 
-      - name: Verify retained native packaging sources
-        run: node tools/test-release197.cjs --native-sources-only
+      # These are portable metadata/negative checks, not visual approval.
+      # Local release gates additionally verify ignored evidence and packages.
+      - name: Verify workflow state without local reports
+        run: npm run workflow:check
+
+      # The tracked preview snapshot restores exact bytes, without rerunning a
+      # freeze or granting visual/device/release acceptance.
+      - name: Verify tracked 2.0.6 preview snapshot bytes
+        run: npm run verify:hex206
+
+      - name: Restore the tracked 2.0.6 preview for logic checks
+        run: node tools/restore-hex206-snapshot.cjs
+
+      - name: Check 2.0.6 personal currency attack speed in both cores
+        run: node art-source/hex007/knight-discipline-tests.cjs --game=.local/hex207/game-b1
+
+      - name: Check 2.0.6 enemy debuff and applicable inherited rules
+        run: node art-source/hex007/half-diamond-tests.cjs --game=.local/hex207/game-b1
+
+      - name: Check 2.0.6 embedded core identity and navigation
+        run: node tools/verify-hex007-integration.cjs --source=docs/releases/HEX-007-b1-source.json
+
+      - name: Test workflow rejection and portable resume
+        run: npm run test:workflow
+
+      - name: Verify build and deployment gate entrypoints without publishing
+        run: node tools/test-workflow-entrypoints.cjs
+
+      - name: Verify current release source identity
+        run: node tools/release203-source.cjs
+
+      - name: Verify Windows launcher sources
+        if: runner.os == 'Windows'
+        run: node native/pc/test-source.cjs
 
       - name: Build portable project
         run: npm run build
@@ -71,6 +103,6 @@ jobs:
           distribution: temurin
           java-version: '17'
       - name: Check delivered source identity
-        run: node tools/test-release197.cjs
+        run: node tools/release203-source.cjs
       - name: Run complete assigned regression suites
         run: npm run test:regression -- --shard=${{ matrix.shard }}/3

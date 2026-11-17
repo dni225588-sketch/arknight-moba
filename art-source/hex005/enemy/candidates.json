@@ -1,0 +1,3828 @@
+{
+  "schema": 1,
+  "task": "HEX-005-R1",
+  "candidates": [
+    {
+      "id": "EP01",
+      "name": "萨卡兹迷宫劝导者的咒弹",
+      "sourceURL": "https://prts.wiki/w/萨卡兹迷宫劝导者",
+      "original": "萨卡兹迷宫劝导者",
+      "enemyCode": "enemy_2063_skzlch",
+      "sourceLocation": "肉鸽·萨卡兹的无终奇语",
+      "description": "萨卡兹肉鸽的远程法术咒弹；已找到独立飞行轨迹及命中纹理，原生弹速 10。可改造成单目标法术普攻，需要重建粒子混合与碰撞。",
+      "nativeRoots": [
+        {
+          "asset": "dyn/battle/prefabs/[uc]projectiles/projectile_enemy_skzlch.prefab",
+          "bundle": "battle/prefabs/[uc]projectiles.ab",
+          "dependencyBundles": [
+            "[uc]shaders.ab",
+            "arts/[pack]common.ab",
+            "arts/ui/[uc]battlecommon.ab",
+            "arts/ui/[uc]fxcommon.ab",
+            "battle/[pack]common.ab",
+            "anon/6b47e416a75e403ef16a6730a1c790f0.bin",
+            "refs/fx/material.ab",
+            "refs/fx/texture/blood.ab",
+            "refs/fx/texture/fire.ab",
+            "refs/fx/texture/flipbook.ab",
+            "refs/fx/texture/flow.ab",
+            "refs/fx/texture/lighting.ab",
+            "refs/fx/texture/mask.ab",
+            "refs/fx/texture/object.ab",
+            "refs/fx/texture/ray.ab",
+            "refs/fx/texture/smoke.ab",
+            "refs/fx/texture/star.ab",
+            "refs/fx/texture/trail.ab",
+            "refs/fx/texture/vein.ab",
+            "refs/fx/texture/water.ab",
+            "anon/e553a7736ee5daa079938ed261d3d1ca.bin",
+            "anon/0b738100861f7f4eccf257f5451b2c15.bin"
+          ],
+          "root": {
+            "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+            "pathID": "5401210540592886431",
+            "class": "GameObject",
+            "rawSHA256": "39fea96ac508ac0f49002335763c3de833e13c2aaacfce117f1140f498ccff22"
+          },
+          "snapshot": {
+            "path": "art-source/hex005/enemy/original-prefabs.json.gz",
+            "sha256": "151acb9928b6ee8a393773793569661d21fd62d333ced7447a017f0f74de98d9",
+            "bytes": 306804
+          }
+        },
+        {
+          "asset": "dyn/battle/prefabs/effects/enemy_skzlch_attack_01_hit.prefab",
+          "bundle": "pkgrps/btl_pfb_fx_enemy_11.ab",
+          "dependencyBundles": [
+            "[uc]shaders.ab",
+            "refs/fx/material.ab",
+            "refs/fx/sharedbattle.ab",
+            "refs/fx/texture.ab",
+            "refs/fx/texture/blood.ab",
+            "refs/fx/texture/color.ab",
+            "refs/fx/texture/fire.ab",
+            "refs/fx/texture/flipbook.ab",
+            "refs/fx/texture/flow.ab",
+            "refs/fx/texture/lighting.ab",
+            "refs/fx/texture/mask.ab",
+            "refs/fx/texture/object.ab",
+            "refs/fx/texture/overseas/char_003_kalts_sale#14.ab",
+            "refs/fx/texture/overseas/char_010_chen_sale#10.ab",
+            "refs/fx/texture/overseas/char_103_angel_sale#8.ab",
+            "refs/fx/texture/overseas/char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/overseas/live2d/dyn_char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/pattern.ab",
+            "refs/fx/texture/ray.ab",
+            "refs/fx/texture/smoke.ab",
+            "refs/fx/texture/star.ab",
+            "refs/fx/texture/trail.ab",
+            "refs/fx/texture/ui.ab",
+            "refs/fx/texture/vein.ab",
+            "refs/fx/texture/water.ab",
+            "anon/e553a7736ee5daa079938ed261d3d1ca.bin",
+            "anon/0b738100861f7f4eccf257f5451b2c15.bin"
+          ],
+          "root": {
+            "cab": "CAB-f75d2e412e934a97a18a36a8ef74ebb0",
+            "pathID": "6889594539433546501",
+            "class": "GameObject",
+            "rawSHA256": "04ceee66dd43084da9fb1cc36592163a74dde92ddee249a4ee568bc3faf671cf"
+          },
+          "snapshot": {
+            "path": "art-source/hex005/enemy/original-prefabs.json.gz",
+            "sha256": "151acb9928b6ee8a393773793569661d21fd62d333ced7447a017f0f74de98d9",
+            "bytes": 306804
+          }
+        },
+        {
+          "asset": "dyn/battle/prefabs/effects/enemy_skzlch_attack_01_trail.prefab",
+          "bundle": "pkgrps/btl_pfb_fx_enemy_11.ab",
+          "dependencyBundles": [
+            "[uc]shaders.ab",
+            "refs/fx/material.ab",
+            "refs/fx/sharedbattle.ab",
+            "refs/fx/texture.ab",
+            "refs/fx/texture/blood.ab",
+            "refs/fx/texture/color.ab",
+            "refs/fx/texture/fire.ab",
+            "refs/fx/texture/flipbook.ab",
+            "refs/fx/texture/flow.ab",
+            "refs/fx/texture/lighting.ab",
+            "refs/fx/texture/mask.ab",
+            "refs/fx/texture/object.ab",
+            "refs/fx/texture/overseas/char_003_kalts_sale#14.ab",
+            "refs/fx/texture/overseas/char_010_chen_sale#10.ab",
+            "refs/fx/texture/overseas/char_103_angel_sale#8.ab",
+            "refs/fx/texture/overseas/char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/overseas/live2d/dyn_char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/pattern.ab",
+            "refs/fx/texture/ray.ab",
+            "refs/fx/texture/smoke.ab",
+            "refs/fx/texture/star.ab",
+            "refs/fx/texture/trail.ab",
+            "refs/fx/texture/ui.ab",
+            "refs/fx/texture/vein.ab",
+            "refs/fx/texture/water.ab",
+            "anon/e553a7736ee5daa079938ed261d3d1ca.bin",
+            "anon/0b738100861f7f4eccf257f5451b2c15.bin"
+          ],
+          "root": {
+            "cab": "CAB-f75d2e412e934a97a18a36a8ef74ebb0",
+            "pathID": "2570468981041756466",
+            "class": "GameObject",
+            "rawSHA256": "34baf660b4ee7518b3f8eef96bd7cf51d740f152fea1f4b39b320dc02d86d0ea"
+          },
+          "snapshot": {
+            "path": "art-source/hex005/enemy/original-prefabs.json.gz",
+            "sha256": "151acb9928b6ee8a393773793569661d21fd62d333ced7447a017f0f74de98d9",
+            "bytes": 306804
+          }
+        }
+      ],
+      "preview": {
+        "path": "art-source/hex005/enemy/previews/EP01-source-textures.png",
+        "sha256": "55cf3e116cbef711a785240f3cc64aec84c7531428c3c17940438b3af4c99087",
+        "bytes": 55139,
+        "kind": "native-flight-hit-texture-contact-sheet-not-rendered-particle-animation"
+      },
+      "icon": {
+        "path": "art-source/hex005/enemy/icons/enemy_2063_skzlch.png",
+        "sha256": "71e345ff26a3a9b85471bd40b7babe6b6f5af064d0e9b4f66f3c1f6b249f3fb1",
+        "bytes": 42579,
+        "cab": "CAB-2580951e66795716bc3cf55ae84300c3",
+        "pathID": "5377085698930396110",
+        "class": "Sprite",
+        "rawSHA256": "ef7c5a2a5927c973f45482183eafb2cc229f81d51c0fd74eae4fe2a7ebedeb29",
+        "kind": "native-enemy-handbook-portrait-not-projectile-icon",
+        "sourceBundle": "spritepack/icon_enemies_4.ab",
+        "sourceBundleSHA256": "186c4cb02c4a929eea05f723405f89eda47e53d5d3e59be30666adee05f818a7"
+      },
+      "audio": [],
+      "proofs": {
+        "nativeEnemyAttack": {
+          "asset": "dyn/battle/prefabs/enemies/enemy_2063_skzlch.prefab",
+          "bundle": "battle/enm_pfb_20.ab",
+          "bundleSHA256": "a8691210052bd5668850ab7b08d0926f835f17abce02503efea0556e418017ee",
+          "root": {
+            "cab": "CAB-d6fd4ca05b8201d765eb078efa151e40",
+            "pathID": "571122560475883201",
+            "class": "GameObject",
+            "rawSHA256": "a4b81fae528d25ea63a3bb79b8728d4facb427b0a5fe6c07b2623ff4bb7738b2"
+          },
+          "attacks": [
+            {
+              "mode": {
+                "cab": "CAB-d6fd4ca05b8201d765eb078efa151e40",
+                "pathID": "-2114677159017879871",
+                "class": "MonoBehaviour",
+                "rawSHA256": "4db4d60d3cd9c43e698b5581be1865946791c4df174fe8ef22a8a66b02d01f86"
+              },
+              "attack": {
+                "cab": "CAB-d6fd4ca05b8201d765eb078efa151e40",
+                "pathID": "6088505362878850753",
+                "class": "MonoBehaviour",
+                "rawSHA256": "410b802e0429e13e8755e963dde629b3bbfc9005b12decf9428b3a5f920231cf"
+              },
+              "tree": {
+                "m_GameObject": {
+                  "m_FileID": 0,
+                  "m_PathID": "7509484120447084225"
+                },
+                "m_Enabled": 1,
+                "m_Script": {
+                  "m_FileID": 1,
+                  "m_PathID": "4156651312234227407"
+                },
+                "m_Name": "",
+                "_selector": {
+                  "m_FileID": 0,
+                  "m_PathID": "0"
+                },
+                "_metadata": {
+                  "namedAsAlias": "",
+                  "blackboardPrefix": ""
+                },
+                "_overrideSignalId": "",
+                "_interruptAbilityOnDetach": 1,
+                "_attachPassiveBuffsOnDummy": 1,
+                "_ignoreIfOwnerDead": 0,
+                "_forceAsDmgOrHealAbility": 0,
+                "_waitForAttackEvent": 1,
+                "_interuptIfTargetDead": 0,
+                "_resetCdStrategy": 1,
+                "_selectTargetSource": 2,
+                "_selectTargetTiming": 0,
+                "_timeMode": 0,
+                "_alwaysIncludeTarget": 1,
+                "_allowNoTarget": 0,
+                "_animKey": "Attack",
+                "_endAnimKey": "Idle",
+                "_downAnimKey": "",
+                "_downEndAnimKey": "",
+                "_upAnimKey": "",
+                "_upEndAnimKey": "",
+                "_cooldown": 0.0,
+                "_cooldownKey": "duration",
+                "_preDelay": 0.0,
+                "_escapeTime": 0.0,
+                "_faceToTarget": 1,
+                "_faceToDefault": 0,
+                "_faceToFront": 0,
+                "_faceToFirstCastTarget": 0,
+                "_checkFaceToFirstCastTargetDownAttack": 0,
+                "_forceFaceToDirection": 0,
+                "_activeBuffs": [],
+                "_maxAnimScale": 1.0,
+                "_onlyPlayEndAnimWhenIsLastAbility": 0,
+                "_ignorePalsyInterrupt": 0,
+                "_affectedBySlowDown": 1,
+                "_atkScale": 1.0,
+                "_atkScaleKey": "atk_scale",
+                "_attackType": 1,
+                "_elementDamageType": 0,
+                "_epDamageRatio": 0.0,
+                "_useDynamicAttackType": 0,
+                "_deliveryParaWhenReplaceActionNode": 0,
+                "_projectileKey": "projectile_enemy_skzlch",
+                "_mountPointType": 2,
+                "_useMountGroup": 0,
+                "_mountGroup": {
+                  "loopType": 0,
+                  "mountPoints": []
+                },
+                "_damageType": 2,
+                "_waitForProjectileInvalid": 0,
+                "_notClearProjectileWhenCastEnd": 0,
+                "_fireAttackFinishWhenProjectileInvalid": 0,
+                "_minPostDelayWhenProjectileInvalid": 0.0,
+                "_waitForAnimEndWhenProjectileInvalid": 0,
+                "_projectileDestination": 0,
+                "_extraDamageType": 0,
+                "_emitToInputPosWhenTargetIsInvalid": 0,
+                "_emitToInputRootTileWhenTargetIsInvalid": 0,
+                "_useCachedAtkOnly": 0,
+                "_transferSource": 0,
+                "_extraProjectileKeys": [],
+                "_fireCreateProjectileEvent": 0
+              }
+            }
+          ]
+        },
+        "nativeProjectileBindings": [
+          {
+            "asset": "dyn/battle/prefabs/[uc]projectiles/projectile_enemy_skzlch.prefab",
+            "root": {
+              "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+              "pathID": "5401210540592886431",
+              "class": "GameObject",
+              "rawSHA256": "39fea96ac508ac0f49002335763c3de833e13c2aaacfce117f1140f498ccff22"
+            },
+            "components": [
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "-4595754086214831457",
+                  "class": "Transform",
+                  "rawSHA256": "6592c5122dedfac5e31cf3a1fed95ac2b4318e493fc86530906a5e5d0b708593"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "5401210540592886431"
+                  },
+                  "m_LocalRotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                  },
+                  "m_LocalPosition": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "m_LocalScale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                  },
+                  "m_Children": [
+                    {
+                      "m_FileID": 0,
+                      "m_PathID": "-4248042665899101537"
+                    }
+                  ],
+                  "m_Father": {
+                    "m_FileID": 0,
+                    "m_PathID": "0"
+                  }
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "7636096285700616863",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "d67b3251abdf0371350b9a79c50cd030e1e7390fd4448bba21faec66b4a71e10"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "5401210540592886431"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "-8797129986015012478"
+                  },
+                  "m_Name": "",
+                  "_randomDelayToBorn": 0.0,
+                  "_randomDelayToBornKey": "",
+                  "_bodyTransform": {
+                    "m_FileID": 0,
+                    "m_PathID": "-4248042665899101537"
+                  },
+                  "_keepAlreadyHitTime": -1.0,
+                  "_mainEffect": "enemy_skzlch_attack_01_trail",
+                  "_clearMainEffectWhenReached": 1,
+                  "_actionController": {
+                    "_detachBuffsWhenTargetLeave": 0,
+                    "_detachAllBuffsWhenStopped": 0,
+                    "_onlyAddBuffsToTraceTarget": 0,
+                    "_onlyAddBuffsToTargetOnce": 0,
+                    "_dontAddBuffs": 0,
+                    "_excludeAttachments": 0,
+                    "_useSelfBlackboard": 0,
+                    "_extraBuffsInTheEnd": [],
+                    "_useExtraBuffsWhenStopHit": 0,
+                    "_addExtraBuffsWhenReached": 0,
+                    "_detachAllExtraBuffsWhenStopped": 0
+                  },
+                  "_fixDealHitTargetLeft": 1,
+                  "_stopGraphicProjectileWhenClearMainEffect": 0,
+                  "_overrideAudioSignal": "",
+                  "_fireProjectileReachedEvent": 0,
+                  "_eliminatableStatus": 0,
+                  "_movementAdjustableStatus": 0,
+                  "_managedBySource": 0,
+                  "_projectileType": 0,
+                  "_containsChildrenBehaviours": 0,
+                  "_canHitSameTargetMultipleTimes": 0,
+                  "_lifeTimeType": 1,
+                  "_lifeTime": 10.0,
+                  "_getLifeTimeFromBB": 0,
+                  "_hitNumType": 1,
+                  "_maxHitNum": 1,
+                  "_getMaxHitNumFromBB": 0,
+                  "_maxHitNumBBKey": "",
+                  "_stopAfterMaxHit": 1,
+                  "_stopAfterFirstHit": 0,
+                  "_stopWhenSourceInvalid": 0,
+                  "_alwaysHitTraceTargetInTheEnd": 1,
+                  "_alwaysHitTraceTargetWhenReached": 0,
+                  "_alwaysReachInTheEnd": 0,
+                  "_limitedMaxHitNumToSourceBlockedCnt": 0,
+                  "_allowZeroBlockCntLimit": 0
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "-6915633912379444577",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "7dc451bba7aebfad31b3414e470dccdc88b807f51b9e71859db02841fc1b6b8d"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "5401210540592886431"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "-1429203677512073985"
+                  },
+                  "m_Name": "",
+                  "_rotateToTarget": 1,
+                  "_forceReachedWhenTimeup": 1,
+                  "_useSourceDirection": 0,
+                  "_useTargetDirection": 0,
+                  "_useStartToTarget": 0,
+                  "_awayFromSourceAsDirection": 0,
+                  "_flyToTargetLocationOnly": 0,
+                  "_useSourceDirectionRandomArcAngleStart": 0,
+                  "_useSourceToTargetRandomArcAngleStart": 0,
+                  "_useSourceDirectionArcAngleWithRatio": 0,
+                  "_useSourceToTargetArcAngleWithRatio": 0,
+                  "_sourceDirectionArcAngleRatio": 0.0,
+                  "_sourceToTargetArcAngle": 0.0,
+                  "_adjustSourceToTargetArcAngleBySourceFace": 0,
+                  "_flyToPredefinedLocation": 0,
+                  "_predefinedLocation": 0,
+                  "_freezeRotationZ": 0,
+                  "_freezeRotationXY": 0,
+                  "_exactMatchCameraForward": 0,
+                  "_resetToTargetPosWhenReached": 0,
+                  "_resetToTracetargetMapPosV3": 0,
+                  "_handleWithIBuildableTarget": 0,
+                  "_forceResetToTargetPosWhenReached": 0,
+                  "_fixProjectileZWhenReached": 0,
+                  "_fixOnProjectileReached": 0,
+                  "_onlyReachedInTime": 0.0,
+                  "_moveType": 1,
+                  "_moveTypeData": {
+                    "data": []
+                  },
+                  "_speed": 10.0,
+                  "_speedKey": "",
+                  "_distance": 0.0,
+                  "_comeBack": 0,
+                  "_comeBackSpeedScale": 0.25,
+                  "_delayToStart": 0.0,
+                  "_delayAfterReached": 0.0,
+                  "_delayToReachAfterHit": 0.0,
+                  "_clearTraceTargetWhenReached": 1,
+                  "_updateDelayTimeOnlyOnce": 0,
+                  "_skipSmoothLerpDirection": 0,
+                  "_addInertia": 0,
+                  "_turnSpeed": 0.0,
+                  "_useDynamicSpeed": 0,
+                  "_deltaSpeedPerSec": 0.0,
+                  "_finalSpeed": 0.0,
+                  "_randomOffset": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "_forceUseTargetMountPoint": 0,
+                  "_rotateToTargetOnDelayToStart": 0,
+                  "_drawFuncTurnAndWaveDebugLine": 0,
+                  "_fixProjectileHasReached": 0
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "4155436217735410335",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "107f9afd241cfa268e021522f9c7dcac8bee082576d55c182e2833878baba4be"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "5401210540592886431"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "6834194400804168919"
+                  },
+                  "m_Name": "",
+                  "_effectsWhenStart": [],
+                  "_effectsWhenReached": [],
+                  "_effectsWhenHit": [
+                    "enemy_skzlch_attack_01_hit"
+                  ],
+                  "_effectsToTargetWhenStart": [],
+                  "_effectsToTileWhenStart": [],
+                  "_effectsWhenStop": [],
+                  "_effectOnTrigger": [],
+                  "_replaceHitEffectAfterFirstHit": 0,
+                  "_repalceEffectsWhenHit": [],
+                  "_onlyPlayHitEffectOnTraceTarget": 0,
+                  "_onlyPlayHitEffectOnNotTraceTarget": 0,
+                  "_onlyPlayHitEffectOnce": 0,
+                  "_clearHitEffectOnStop": 0,
+                  "_clearPlayEffectOnStop": 0,
+                  "_clearEffectsOnTileOnStop": 0,
+                  "_clearReachedEffectWhenStop": 0,
+                  "_alwaysPlayStartEffects": 0,
+                  "_playStartEffectOnlyOnProjectile": 0,
+                  "_useSourceFaceVector": 0,
+                  "_useSourceFaceVectorOnHit": 0,
+                  "_useSourceFaceVectorOnStart": 0,
+                  "_forceReachTargetGround": 0,
+                  "_followTargetGround": 0,
+                  "_replaceMainEffectWhenReach": 0,
+                  "_mainEffectToReplace": "",
+                  "_useTraceTargetWhenReach": 0,
+                  "_setReachEffectOnProjectile": 0,
+                  "_syncEffectScaleViaProjectile": 0
+                }
+              }
+            ],
+            "effectKeys": [
+              "enemy_skzlch_attack_01_hit",
+              "enemy_skzlch_attack_01_trail"
+            ]
+          }
+        ],
+        "textureReferences": [
+          "CAB-1512fc0efbde6852b5d5a28ec9cec589:3871486747480937475",
+          "CAB-3fcda8e432a735264d43b49ecbf8fbee:-1074696917881622342",
+          "CAB-3fcda8e432a735264d43b49ecbf8fbee:-6521634554791918860",
+          "CAB-92fdf60cd1676328e17f73f0bf852e97:-6141317099499778955",
+          "CAB-967586173c51ac60f86de17c3e4b1a32:5681093337556782924",
+          "CAB-f75d2e412e934a97a18a36a8ef74ebb0:-7535761702724337629"
+        ],
+        "sourceIdentity": "PRTS enemy page model id agrees with local prefab / native handbook portrait id."
+      },
+      "limitations": [
+        "未接入游戏；未完整重建 Unity 粒子、混合材质、运动曲线或实际命中时序。",
+        "音效仅作原生同名候选，未试听，未确认音频事件与各阶段一一对应。",
+        "卡面头像为原生来源单位图鉴图标，不是原生弹体图标。",
+        "当前定向音频扫描未定位同名攻击/命中样本，需补查音频事件。"
+      ]
+    },
+    {
+      "id": "EP02",
+      "name": "萨卡兹迷宫织咒者的咒弹",
+      "sourceURL": "https://prts.wiki/w/萨卡兹迷宫织咒者",
+      "original": "萨卡兹迷宫织咒者",
+      "enemyCode": "enemy_2066_skzlcp",
+      "sourceLocation": "肉鸽·萨卡兹的无终奇语",
+      "description": "萨卡兹肉鸽精英的远程咒弹；原生普攻单独绑定轨迹与命中效果，原生弹速 10。年代印痕是另一项持续施法，不能把整套技能当作普攻弹。",
+      "nativeRoots": [
+        {
+          "asset": "dyn/battle/prefabs/[uc]projectiles/projectile_enemy_skzlcp.prefab",
+          "bundle": "battle/prefabs/[uc]projectiles.ab",
+          "dependencyBundles": [
+            "[uc]shaders.ab",
+            "arts/[pack]common.ab",
+            "arts/ui/[uc]battlecommon.ab",
+            "arts/ui/[uc]fxcommon.ab",
+            "battle/[pack]common.ab",
+            "anon/6b47e416a75e403ef16a6730a1c790f0.bin",
+            "refs/fx/material.ab",
+            "refs/fx/texture/blood.ab",
+            "refs/fx/texture/fire.ab",
+            "refs/fx/texture/flipbook.ab",
+            "refs/fx/texture/flow.ab",
+            "refs/fx/texture/lighting.ab",
+            "refs/fx/texture/mask.ab",
+            "refs/fx/texture/object.ab",
+            "refs/fx/texture/ray.ab",
+            "refs/fx/texture/smoke.ab",
+            "refs/fx/texture/star.ab",
+            "refs/fx/texture/trail.ab",
+            "refs/fx/texture/vein.ab",
+            "refs/fx/texture/water.ab",
+            "anon/e553a7736ee5daa079938ed261d3d1ca.bin",
+            "anon/0b738100861f7f4eccf257f5451b2c15.bin"
+          ],
+          "root": {
+            "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+            "pathID": "53644269434797621",
+            "class": "GameObject",
+            "rawSHA256": "b99e0905a8abd55ca9b780573fd169a3bef4c6fc2d76e3a58f10092001bebe4f"
+          },
+          "snapshot": {
+            "path": "art-source/hex005/enemy/original-prefabs.json.gz",
+            "sha256": "151acb9928b6ee8a393773793569661d21fd62d333ced7447a017f0f74de98d9",
+            "bytes": 306804
+          }
+        },
+        {
+          "asset": "dyn/battle/prefabs/effects/enemy_skzlcp_attack_hit.prefab",
+          "bundle": "pkgrps/btl_pfb_fx_enemy_11.ab",
+          "dependencyBundles": [
+            "[uc]shaders.ab",
+            "refs/fx/material.ab",
+            "refs/fx/sharedbattle.ab",
+            "refs/fx/texture.ab",
+            "refs/fx/texture/blood.ab",
+            "refs/fx/texture/color.ab",
+            "refs/fx/texture/fire.ab",
+            "refs/fx/texture/flipbook.ab",
+            "refs/fx/texture/flow.ab",
+            "refs/fx/texture/lighting.ab",
+            "refs/fx/texture/mask.ab",
+            "refs/fx/texture/object.ab",
+            "refs/fx/texture/overseas/char_003_kalts_sale#14.ab",
+            "refs/fx/texture/overseas/char_010_chen_sale#10.ab",
+            "refs/fx/texture/overseas/char_103_angel_sale#8.ab",
+            "refs/fx/texture/overseas/char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/overseas/live2d/dyn_char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/pattern.ab",
+            "refs/fx/texture/ray.ab",
+            "refs/fx/texture/smoke.ab",
+            "refs/fx/texture/star.ab",
+            "refs/fx/texture/trail.ab",
+            "refs/fx/texture/ui.ab",
+            "refs/fx/texture/vein.ab",
+            "refs/fx/texture/water.ab",
+            "anon/e553a7736ee5daa079938ed261d3d1ca.bin",
+            "anon/0b738100861f7f4eccf257f5451b2c15.bin"
+          ],
+          "root": {
+            "cab": "CAB-f75d2e412e934a97a18a36a8ef74ebb0",
+            "pathID": "-5377941432555089133",
+            "class": "GameObject",
+            "rawSHA256": "3f03a6d106a69f544186f1b1a189a7af63fe6ff876319a1ecc9c41617b737820"
+          },
+          "snapshot": {
+            "path": "art-source/hex005/enemy/original-prefabs.json.gz",
+            "sha256": "151acb9928b6ee8a393773793569661d21fd62d333ced7447a017f0f74de98d9",
+            "bytes": 306804
+          }
+        },
+        {
+          "asset": "dyn/battle/prefabs/effects/enemy_skzlcp_attack_trail.prefab",
+          "bundle": "pkgrps/btl_pfb_fx_enemy_11.ab",
+          "dependencyBundles": [
+            "[uc]shaders.ab",
+            "refs/fx/material.ab",
+            "refs/fx/sharedbattle.ab",
+            "refs/fx/texture.ab",
+            "refs/fx/texture/blood.ab",
+            "refs/fx/texture/color.ab",
+            "refs/fx/texture/fire.ab",
+            "refs/fx/texture/flipbook.ab",
+            "refs/fx/texture/flow.ab",
+            "refs/fx/texture/lighting.ab",
+            "refs/fx/texture/mask.ab",
+            "refs/fx/texture/object.ab",
+            "refs/fx/texture/overseas/char_003_kalts_sale#14.ab",
+            "refs/fx/texture/overseas/char_010_chen_sale#10.ab",
+            "refs/fx/texture/overseas/char_103_angel_sale#8.ab",
+            "refs/fx/texture/overseas/char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/overseas/live2d/dyn_char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/pattern.ab",
+            "refs/fx/texture/ray.ab",
+            "refs/fx/texture/smoke.ab",
+            "refs/fx/texture/star.ab",
+            "refs/fx/texture/trail.ab",
+            "refs/fx/texture/ui.ab",
+            "refs/fx/texture/vein.ab",
+            "refs/fx/texture/water.ab",
+            "anon/e553a7736ee5daa079938ed261d3d1ca.bin",
+            "anon/0b738100861f7f4eccf257f5451b2c15.bin"
+          ],
+          "root": {
+            "cab": "CAB-f75d2e412e934a97a18a36a8ef74ebb0",
+            "pathID": "-3298158959814206739",
+            "class": "GameObject",
+            "rawSHA256": "3e7a402f2146ad19659e81e8922ebad4e351578aa1744aeeb7b59cdc2730f394"
+          },
+          "snapshot": {
+            "path": "art-source/hex005/enemy/original-prefabs.json.gz",
+            "sha256": "151acb9928b6ee8a393773793569661d21fd62d333ced7447a017f0f74de98d9",
+            "bytes": 306804
+          }
+        }
+      ],
+      "preview": {
+        "path": "art-source/hex005/enemy/previews/EP02-source-textures.png",
+        "sha256": "e9e78b316a953f5f6a344924c5be40d265bc7bd426f0edfaacf1e61845347f8e",
+        "bytes": 182821,
+        "kind": "native-flight-hit-texture-contact-sheet-not-rendered-particle-animation"
+      },
+      "icon": {
+        "path": "art-source/hex005/enemy/icons/enemy_2066_skzlcp.png",
+        "sha256": "c86ccfe64d0f7a9c2de94c3a08852300ee9828e5666c44f9cb729aa30e9d3974",
+        "bytes": 45189,
+        "cab": "CAB-2580951e66795716bc3cf55ae84300c3",
+        "pathID": "5122392018199219467",
+        "class": "Sprite",
+        "rawSHA256": "88fb81698a2d2c754c433667bcb784bd5e13b43852256c4b9e23bd4603537c46",
+        "kind": "native-enemy-handbook-portrait-not-projectile-icon",
+        "sourceBundle": "spritepack/icon_enemies_4.ab",
+        "sourceBundleSHA256": "186c4cb02c4a929eea05f723405f89eda47e53d5d3e59be30666adee05f818a7"
+      },
+      "audio": [],
+      "proofs": {
+        "nativeEnemyAttack": {
+          "asset": "dyn/battle/prefabs/enemies/enemy_2066_skzlcp.prefab",
+          "bundle": "battle/enm_pfb_20.ab",
+          "bundleSHA256": "a8691210052bd5668850ab7b08d0926f835f17abce02503efea0556e418017ee",
+          "root": {
+            "cab": "CAB-d6fd4ca05b8201d765eb078efa151e40",
+            "pathID": "-6178858053467495274",
+            "class": "GameObject",
+            "rawSHA256": "4fded00b956b69b98561ed87d01b6fc37a87bb436c1cbd75fce3b7b148f64b54"
+          },
+          "attacks": [
+            {
+              "mode": {
+                "cab": "CAB-d6fd4ca05b8201d765eb078efa151e40",
+                "pathID": "-2709113324867345258",
+                "class": "MonoBehaviour",
+                "rawSHA256": "13661ef875afe443fb7fd724c2918209cfce898066496426c798453880ebf50a"
+              },
+              "attack": {
+                "cab": "CAB-d6fd4ca05b8201d765eb078efa151e40",
+                "pathID": "5951778043150607510",
+                "class": "MonoBehaviour",
+                "rawSHA256": "4290b90b4d3d3737c72cccdccd134a74ed6b946bc6271660ce2662ed89a47b8c"
+              },
+              "tree": {
+                "m_GameObject": {
+                  "m_FileID": 0,
+                  "m_PathID": "2569530453844370582"
+                },
+                "m_Enabled": 1,
+                "m_Script": {
+                  "m_FileID": 1,
+                  "m_PathID": "4156651312234227407"
+                },
+                "m_Name": "",
+                "_selector": {
+                  "m_FileID": 0,
+                  "m_PathID": "0"
+                },
+                "_metadata": {
+                  "namedAsAlias": "",
+                  "blackboardPrefix": ""
+                },
+                "_overrideSignalId": "",
+                "_interruptAbilityOnDetach": 1,
+                "_attachPassiveBuffsOnDummy": 1,
+                "_ignoreIfOwnerDead": 0,
+                "_forceAsDmgOrHealAbility": 0,
+                "_waitForAttackEvent": 1,
+                "_interuptIfTargetDead": 0,
+                "_resetCdStrategy": 1,
+                "_selectTargetSource": 2,
+                "_selectTargetTiming": 0,
+                "_timeMode": 0,
+                "_alwaysIncludeTarget": 1,
+                "_allowNoTarget": 0,
+                "_animKey": "Attack",
+                "_endAnimKey": "Idle",
+                "_downAnimKey": "",
+                "_downEndAnimKey": "",
+                "_upAnimKey": "",
+                "_upEndAnimKey": "",
+                "_cooldown": 0.0,
+                "_cooldownKey": "duration",
+                "_preDelay": 0.0,
+                "_escapeTime": 0.0,
+                "_faceToTarget": 1,
+                "_faceToDefault": 0,
+                "_faceToFront": 0,
+                "_faceToFirstCastTarget": 0,
+                "_checkFaceToFirstCastTargetDownAttack": 0,
+                "_forceFaceToDirection": 0,
+                "_activeBuffs": [],
+                "_maxAnimScale": 1.0,
+                "_onlyPlayEndAnimWhenIsLastAbility": 0,
+                "_ignorePalsyInterrupt": 0,
+                "_affectedBySlowDown": 1,
+                "_atkScale": 1.0,
+                "_atkScaleKey": "atk_scale",
+                "_attackType": 1,
+                "_elementDamageType": 0,
+                "_epDamageRatio": 0.0,
+                "_useDynamicAttackType": 0,
+                "_deliveryParaWhenReplaceActionNode": 0,
+                "_projectileKey": "projectile_enemy_skzlcp",
+                "_mountPointType": 2,
+                "_useMountGroup": 0,
+                "_mountGroup": {
+                  "loopType": 0,
+                  "mountPoints": []
+                },
+                "_damageType": 2,
+                "_waitForProjectileInvalid": 0,
+                "_notClearProjectileWhenCastEnd": 0,
+                "_fireAttackFinishWhenProjectileInvalid": 0,
+                "_minPostDelayWhenProjectileInvalid": 0.0,
+                "_waitForAnimEndWhenProjectileInvalid": 0,
+                "_projectileDestination": 0,
+                "_extraDamageType": 0,
+                "_emitToInputPosWhenTargetIsInvalid": 0,
+                "_emitToInputRootTileWhenTargetIsInvalid": 0,
+                "_useCachedAtkOnly": 0,
+                "_transferSource": 0,
+                "_extraProjectileKeys": [],
+                "_fireCreateProjectileEvent": 0
+              }
+            }
+          ]
+        },
+        "nativeProjectileBindings": [
+          {
+            "asset": "dyn/battle/prefabs/[uc]projectiles/projectile_enemy_skzlcp.prefab",
+            "root": {
+              "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+              "pathID": "53644269434797621",
+              "class": "GameObject",
+              "rawSHA256": "b99e0905a8abd55ca9b780573fd169a3bef4c6fc2d76e3a58f10092001bebe4f"
+            },
+            "components": [
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "1484914525068885557",
+                  "class": "Transform",
+                  "rawSHA256": "d9a4814428670d942fffe2516905a8ebe90fbd022151ef907573841dbe14baef"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "53644269434797621"
+                  },
+                  "m_LocalRotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                  },
+                  "m_LocalPosition": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "m_LocalScale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                  },
+                  "m_Children": [
+                    {
+                      "m_FileID": 0,
+                      "m_PathID": "-7976697193049063883"
+                    }
+                  ],
+                  "m_Father": {
+                    "m_FileID": 0,
+                    "m_PathID": "0"
+                  }
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "-688658026943185355",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "98c2d23f3796d0954938b4203566cadeaedc1499b09081c267d2148e90b3b1a0"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "53644269434797621"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "-8797129986015012478"
+                  },
+                  "m_Name": "",
+                  "_randomDelayToBorn": 0.0,
+                  "_randomDelayToBornKey": "",
+                  "_bodyTransform": {
+                    "m_FileID": 0,
+                    "m_PathID": "-7976697193049063883"
+                  },
+                  "_keepAlreadyHitTime": -1.0,
+                  "_mainEffect": "enemy_skzlcp_attack_trail",
+                  "_clearMainEffectWhenReached": 1,
+                  "_actionController": {
+                    "_detachBuffsWhenTargetLeave": 0,
+                    "_detachAllBuffsWhenStopped": 0,
+                    "_onlyAddBuffsToTraceTarget": 0,
+                    "_onlyAddBuffsToTargetOnce": 0,
+                    "_dontAddBuffs": 0,
+                    "_excludeAttachments": 0,
+                    "_useSelfBlackboard": 0,
+                    "_extraBuffsInTheEnd": [],
+                    "_useExtraBuffsWhenStopHit": 0,
+                    "_addExtraBuffsWhenReached": 0,
+                    "_detachAllExtraBuffsWhenStopped": 0
+                  },
+                  "_fixDealHitTargetLeft": 1,
+                  "_stopGraphicProjectileWhenClearMainEffect": 0,
+                  "_overrideAudioSignal": "",
+                  "_fireProjectileReachedEvent": 0,
+                  "_eliminatableStatus": 0,
+                  "_movementAdjustableStatus": 0,
+                  "_managedBySource": 0,
+                  "_projectileType": 0,
+                  "_containsChildrenBehaviours": 0,
+                  "_canHitSameTargetMultipleTimes": 0,
+                  "_lifeTimeType": 1,
+                  "_lifeTime": 10.0,
+                  "_getLifeTimeFromBB": 0,
+                  "_hitNumType": 1,
+                  "_maxHitNum": 1,
+                  "_getMaxHitNumFromBB": 0,
+                  "_maxHitNumBBKey": "",
+                  "_stopAfterMaxHit": 1,
+                  "_stopAfterFirstHit": 0,
+                  "_stopWhenSourceInvalid": 0,
+                  "_alwaysHitTraceTargetInTheEnd": 1,
+                  "_alwaysHitTraceTargetWhenReached": 0,
+                  "_alwaysReachInTheEnd": 0,
+                  "_limitedMaxHitNumToSourceBlockedCnt": 0,
+                  "_allowZeroBlockCntLimit": 0
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "5694206745253871157",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "a7f7bc065ba4ec059152aa47215cdb1ce48803ea15a05931b5dbd04c1ddc5c97"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "53644269434797621"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "-1429203677512073985"
+                  },
+                  "m_Name": "",
+                  "_rotateToTarget": 1,
+                  "_forceReachedWhenTimeup": 1,
+                  "_useSourceDirection": 0,
+                  "_useTargetDirection": 0,
+                  "_useStartToTarget": 0,
+                  "_awayFromSourceAsDirection": 0,
+                  "_flyToTargetLocationOnly": 0,
+                  "_useSourceDirectionRandomArcAngleStart": 0,
+                  "_useSourceToTargetRandomArcAngleStart": 0,
+                  "_useSourceDirectionArcAngleWithRatio": 0,
+                  "_useSourceToTargetArcAngleWithRatio": 0,
+                  "_sourceDirectionArcAngleRatio": 0.0,
+                  "_sourceToTargetArcAngle": 0.0,
+                  "_adjustSourceToTargetArcAngleBySourceFace": 0,
+                  "_flyToPredefinedLocation": 0,
+                  "_predefinedLocation": 0,
+                  "_freezeRotationZ": 0,
+                  "_freezeRotationXY": 0,
+                  "_exactMatchCameraForward": 0,
+                  "_resetToTargetPosWhenReached": 0,
+                  "_resetToTracetargetMapPosV3": 0,
+                  "_handleWithIBuildableTarget": 0,
+                  "_forceResetToTargetPosWhenReached": 0,
+                  "_fixProjectileZWhenReached": 0,
+                  "_fixOnProjectileReached": 0,
+                  "_onlyReachedInTime": 0.0,
+                  "_moveType": 1,
+                  "_moveTypeData": {
+                    "data": []
+                  },
+                  "_speed": 10.0,
+                  "_speedKey": "",
+                  "_distance": 0.0,
+                  "_comeBack": 0,
+                  "_comeBackSpeedScale": 0.25,
+                  "_delayToStart": 0.0,
+                  "_delayAfterReached": 0.0,
+                  "_delayToReachAfterHit": 0.0,
+                  "_clearTraceTargetWhenReached": 1,
+                  "_updateDelayTimeOnlyOnce": 0,
+                  "_skipSmoothLerpDirection": 0,
+                  "_addInertia": 0,
+                  "_turnSpeed": 0.0,
+                  "_useDynamicSpeed": 0,
+                  "_deltaSpeedPerSec": 0.0,
+                  "_finalSpeed": 0.0,
+                  "_randomOffset": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "_forceUseTargetMountPoint": 0,
+                  "_rotateToTargetOnDelayToStart": 0,
+                  "_drawFuncTurnAndWaveDebugLine": 0,
+                  "_fixProjectileHasReached": 0
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "5548575439198125621",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "90a32273a24e89efaa515ac79a438d3ff99873e6370fff50330ead96ab673268"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "53644269434797621"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "6834194400804168919"
+                  },
+                  "m_Name": "",
+                  "_effectsWhenStart": [],
+                  "_effectsWhenReached": [],
+                  "_effectsWhenHit": [
+                    "enemy_skzlcp_attack_hit"
+                  ],
+                  "_effectsToTargetWhenStart": [],
+                  "_effectsToTileWhenStart": [],
+                  "_effectsWhenStop": [],
+                  "_effectOnTrigger": [],
+                  "_replaceHitEffectAfterFirstHit": 0,
+                  "_repalceEffectsWhenHit": [],
+                  "_onlyPlayHitEffectOnTraceTarget": 0,
+                  "_onlyPlayHitEffectOnNotTraceTarget": 0,
+                  "_onlyPlayHitEffectOnce": 0,
+                  "_clearHitEffectOnStop": 0,
+                  "_clearPlayEffectOnStop": 0,
+                  "_clearEffectsOnTileOnStop": 0,
+                  "_clearReachedEffectWhenStop": 0,
+                  "_alwaysPlayStartEffects": 0,
+                  "_playStartEffectOnlyOnProjectile": 0,
+                  "_useSourceFaceVector": 0,
+                  "_useSourceFaceVectorOnHit": 0,
+                  "_useSourceFaceVectorOnStart": 0,
+                  "_forceReachTargetGround": 0,
+                  "_followTargetGround": 0,
+                  "_replaceMainEffectWhenReach": 0,
+                  "_mainEffectToReplace": "",
+                  "_useTraceTargetWhenReach": 0,
+                  "_setReachEffectOnProjectile": 0,
+                  "_syncEffectScaleViaProjectile": 0
+                }
+              }
+            ],
+            "effectKeys": [
+              "enemy_skzlcp_attack_hit",
+              "enemy_skzlcp_attack_trail"
+            ]
+          }
+        ],
+        "textureReferences": [
+          "CAB-3fcda8e432a735264d43b49ecbf8fbee:-1074696917881622342",
+          "CAB-3fcda8e432a735264d43b49ecbf8fbee:-5610505625847371847",
+          "CAB-3fcda8e432a735264d43b49ecbf8fbee:-5707519702506893543",
+          "CAB-3fcda8e432a735264d43b49ecbf8fbee:-6306755020903726703",
+          "CAB-3fcda8e432a735264d43b49ecbf8fbee:-6521634554791918860",
+          "CAB-895a9c6afcb47c5c7f43c8589b1fe2fc:-4350925073696678326",
+          "CAB-895a9c6afcb47c5c7f43c8589b1fe2fc:2466398176992565060",
+          "CAB-92fdf60cd1676328e17f73f0bf852e97:-2830571192497027523",
+          "CAB-92fdf60cd1676328e17f73f0bf852e97:-9047848340541360941",
+          "CAB-967586173c51ac60f86de17c3e4b1a32:5681093337556782924",
+          "CAB-c2c688f710a565b7cce0cc93f7bd219f:-1563330994022049089",
+          "CAB-c2c688f710a565b7cce0cc93f7bd219f:4249621393576650867",
+          "CAB-f3fc56defbd98dc38ed79050873172a0:4953945923363168748",
+          "CAB-fe644cd0cf84f312dc9d6de3bfc17d34:-3991161551085807089",
+          "CAB-fe644cd0cf84f312dc9d6de3bfc17d34:-696967815148508457",
+          "CAB-fe644cd0cf84f312dc9d6de3bfc17d34:-7887427954279609538"
+        ],
+        "sourceIdentity": "PRTS enemy page model id agrees with local prefab / native handbook portrait id."
+      },
+      "limitations": [
+        "未接入游戏；未完整重建 Unity 粒子、混合材质、运动曲线或实际命中时序。",
+        "音效仅作原生同名候选，未试听，未确认音频事件与各阶段一一对应。",
+        "卡面头像为原生来源单位图鉴图标，不是原生弹体图标。",
+        "当前定向音频扫描未定位同名攻击/命中样本，需补查音频事件。"
+      ]
+    },
+    {
+      "id": "EP03",
+      "name": "萨米的意志·冰凌",
+      "sourceURL": "https://prts.wiki/w/“萨米的意志”",
+      "original": "“萨米的意志”",
+      "enemyCode": "enemy_2054_smdeer",
+      "sourceLocation": "肉鸽·探索者的银凇止境/卫戍协议·盟约",
+      "description": "萨米肉鸽首领的落下冰凌；原作对目标整列逐个落下，造成物理伤害。已提取冰凌与碎冰纹理、原网格及父子弹体关系，移植为普攻需另做投掷方向与落点。",
+      "nativeRoots": [
+        {
+          "asset": "dyn/battle/prefabs/[uc]projectiles/projectile_enemy_smdeer.prefab",
+          "bundle": "battle/prefabs/[uc]projectiles.ab",
+          "dependencyBundles": [
+            "[uc]shaders.ab",
+            "arts/[pack]common.ab",
+            "arts/ui/[uc]battlecommon.ab",
+            "arts/ui/[uc]fxcommon.ab",
+            "battle/[pack]common.ab",
+            "anon/6b47e416a75e403ef16a6730a1c790f0.bin",
+            "refs/fx/material.ab",
+            "refs/fx/texture/blood.ab",
+            "refs/fx/texture/fire.ab",
+            "refs/fx/texture/flipbook.ab",
+            "refs/fx/texture/flow.ab",
+            "refs/fx/texture/lighting.ab",
+            "refs/fx/texture/mask.ab",
+            "refs/fx/texture/object.ab",
+            "refs/fx/texture/ray.ab",
+            "refs/fx/texture/smoke.ab",
+            "refs/fx/texture/star.ab",
+            "refs/fx/texture/trail.ab",
+            "refs/fx/texture/vein.ab",
+            "refs/fx/texture/water.ab",
+            "anon/e553a7736ee5daa079938ed261d3d1ca.bin",
+            "anon/0b738100861f7f4eccf257f5451b2c15.bin"
+          ],
+          "root": {
+            "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+            "pathID": "-2361924849485545187",
+            "class": "GameObject",
+            "rawSHA256": "a004262503e792b68f21c8f0a140265686d7e6167dfa86fb77ffd8ab0d481d6a"
+          },
+          "snapshot": {
+            "path": "art-source/hex005/enemy/original-prefabs.json.gz",
+            "sha256": "151acb9928b6ee8a393773793569661d21fd62d333ced7447a017f0f74de98d9",
+            "bytes": 306804
+          }
+        },
+        {
+          "asset": "dyn/battle/prefabs/[uc]projectiles/projectile_enemy_smdeer_2.prefab",
+          "bundle": "battle/prefabs/[uc]projectiles.ab",
+          "dependencyBundles": [
+            "[uc]shaders.ab",
+            "arts/[pack]common.ab",
+            "arts/ui/[uc]battlecommon.ab",
+            "arts/ui/[uc]fxcommon.ab",
+            "battle/[pack]common.ab",
+            "anon/6b47e416a75e403ef16a6730a1c790f0.bin",
+            "refs/fx/material.ab",
+            "refs/fx/texture/blood.ab",
+            "refs/fx/texture/fire.ab",
+            "refs/fx/texture/flipbook.ab",
+            "refs/fx/texture/flow.ab",
+            "refs/fx/texture/lighting.ab",
+            "refs/fx/texture/mask.ab",
+            "refs/fx/texture/object.ab",
+            "refs/fx/texture/ray.ab",
+            "refs/fx/texture/smoke.ab",
+            "refs/fx/texture/star.ab",
+            "refs/fx/texture/trail.ab",
+            "refs/fx/texture/vein.ab",
+            "refs/fx/texture/water.ab",
+            "anon/e553a7736ee5daa079938ed261d3d1ca.bin",
+            "anon/0b738100861f7f4eccf257f5451b2c15.bin"
+          ],
+          "root": {
+            "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+            "pathID": "-3078256494599613685",
+            "class": "GameObject",
+            "rawSHA256": "a3cd83a5501414837812c666f97f7a9e96ac342744c7cce163cf6ae375a52c03"
+          },
+          "snapshot": {
+            "path": "art-source/hex005/enemy/original-prefabs.json.gz",
+            "sha256": "151acb9928b6ee8a393773793569661d21fd62d333ced7447a017f0f74de98d9",
+            "bytes": 306804
+          }
+        },
+        {
+          "asset": "dyn/battle/prefabs/effects/enemy_smdeer_attack_01_hit.prefab",
+          "bundle": "pkgrps/btl_pfb_fx_enemy_11.ab",
+          "dependencyBundles": [
+            "[uc]shaders.ab",
+            "refs/fx/material.ab",
+            "refs/fx/sharedbattle.ab",
+            "refs/fx/texture.ab",
+            "refs/fx/texture/blood.ab",
+            "refs/fx/texture/color.ab",
+            "refs/fx/texture/fire.ab",
+            "refs/fx/texture/flipbook.ab",
+            "refs/fx/texture/flow.ab",
+            "refs/fx/texture/lighting.ab",
+            "refs/fx/texture/mask.ab",
+            "refs/fx/texture/object.ab",
+            "refs/fx/texture/overseas/char_003_kalts_sale#14.ab",
+            "refs/fx/texture/overseas/char_010_chen_sale#10.ab",
+            "refs/fx/texture/overseas/char_103_angel_sale#8.ab",
+            "refs/fx/texture/overseas/char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/overseas/live2d/dyn_char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/pattern.ab",
+            "refs/fx/texture/ray.ab",
+            "refs/fx/texture/smoke.ab",
+            "refs/fx/texture/star.ab",
+            "refs/fx/texture/trail.ab",
+            "refs/fx/texture/ui.ab",
+            "refs/fx/texture/vein.ab",
+            "refs/fx/texture/water.ab",
+            "anon/e553a7736ee5daa079938ed261d3d1ca.bin",
+            "anon/0b738100861f7f4eccf257f5451b2c15.bin"
+          ],
+          "root": {
+            "cab": "CAB-f75d2e412e934a97a18a36a8ef74ebb0",
+            "pathID": "7768413571682815087",
+            "class": "GameObject",
+            "rawSHA256": "bb90b76a90b27d7052311f78d08f93b1b673150afd3a363df54ce42ee3e20213"
+          },
+          "snapshot": {
+            "path": "art-source/hex005/enemy/original-prefabs.json.gz",
+            "sha256": "151acb9928b6ee8a393773793569661d21fd62d333ced7447a017f0f74de98d9",
+            "bytes": 306804
+          }
+        },
+        {
+          "asset": "dyn/battle/prefabs/effects/enemy_smdeer_attack_01_start.prefab",
+          "bundle": "pkgrps/btl_pfb_fx_enemy_11.ab",
+          "dependencyBundles": [
+            "[uc]shaders.ab",
+            "refs/fx/material.ab",
+            "refs/fx/sharedbattle.ab",
+            "refs/fx/texture.ab",
+            "refs/fx/texture/blood.ab",
+            "refs/fx/texture/color.ab",
+            "refs/fx/texture/fire.ab",
+            "refs/fx/texture/flipbook.ab",
+            "refs/fx/texture/flow.ab",
+            "refs/fx/texture/lighting.ab",
+            "refs/fx/texture/mask.ab",
+            "refs/fx/texture/object.ab",
+            "refs/fx/texture/overseas/char_003_kalts_sale#14.ab",
+            "refs/fx/texture/overseas/char_010_chen_sale#10.ab",
+            "refs/fx/texture/overseas/char_103_angel_sale#8.ab",
+            "refs/fx/texture/overseas/char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/overseas/live2d/dyn_char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/pattern.ab",
+            "refs/fx/texture/ray.ab",
+            "refs/fx/texture/smoke.ab",
+            "refs/fx/texture/star.ab",
+            "refs/fx/texture/trail.ab",
+            "refs/fx/texture/ui.ab",
+            "refs/fx/texture/vein.ab",
+            "refs/fx/texture/water.ab",
+            "anon/e553a7736ee5daa079938ed261d3d1ca.bin",
+            "anon/0b738100861f7f4eccf257f5451b2c15.bin"
+          ],
+          "root": {
+            "cab": "CAB-f75d2e412e934a97a18a36a8ef74ebb0",
+            "pathID": "-2668023308903324662",
+            "class": "GameObject",
+            "rawSHA256": "9d5c9047c0332bc053aa9db70b34c911fdd5352b208633d78a0dd61d0bb41fe4"
+          },
+          "snapshot": {
+            "path": "art-source/hex005/enemy/original-prefabs.json.gz",
+            "sha256": "151acb9928b6ee8a393773793569661d21fd62d333ced7447a017f0f74de98d9",
+            "bytes": 306804
+          }
+        },
+        {
+          "asset": "dyn/battle/prefabs/effects/enemy_smdeer_attack_01_range.prefab",
+          "bundle": "pkgrps/btl_pfb_fx_enemy_11.ab",
+          "dependencyBundles": [
+            "[uc]shaders.ab",
+            "refs/fx/material.ab",
+            "refs/fx/sharedbattle.ab",
+            "refs/fx/texture.ab",
+            "refs/fx/texture/blood.ab",
+            "refs/fx/texture/color.ab",
+            "refs/fx/texture/fire.ab",
+            "refs/fx/texture/flipbook.ab",
+            "refs/fx/texture/flow.ab",
+            "refs/fx/texture/lighting.ab",
+            "refs/fx/texture/mask.ab",
+            "refs/fx/texture/object.ab",
+            "refs/fx/texture/overseas/char_003_kalts_sale#14.ab",
+            "refs/fx/texture/overseas/char_010_chen_sale#10.ab",
+            "refs/fx/texture/overseas/char_103_angel_sale#8.ab",
+            "refs/fx/texture/overseas/char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/overseas/live2d/dyn_char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/pattern.ab",
+            "refs/fx/texture/ray.ab",
+            "refs/fx/texture/smoke.ab",
+            "refs/fx/texture/star.ab",
+            "refs/fx/texture/trail.ab",
+            "refs/fx/texture/ui.ab",
+            "refs/fx/texture/vein.ab",
+            "refs/fx/texture/water.ab",
+            "anon/e553a7736ee5daa079938ed261d3d1ca.bin",
+            "anon/0b738100861f7f4eccf257f5451b2c15.bin"
+          ],
+          "root": {
+            "cab": "CAB-f75d2e412e934a97a18a36a8ef74ebb0",
+            "pathID": "937181655116640724",
+            "class": "GameObject",
+            "rawSHA256": "8e670453cc0167345dbd677cae3f92faa6687264173de8fa684e25f8573ec3e5"
+          },
+          "snapshot": {
+            "path": "art-source/hex005/enemy/original-prefabs.json.gz",
+            "sha256": "151acb9928b6ee8a393773793569661d21fd62d333ced7447a017f0f74de98d9",
+            "bytes": 306804
+          }
+        }
+      ],
+      "preview": {
+        "path": "art-source/hex005/enemy/previews/EP03-source-textures.png",
+        "sha256": "fcf57c0dc44e1b83b58187fd78a85af8793984cf36445b141cd67122e2a2820d",
+        "bytes": 211923,
+        "kind": "native-flight-hit-texture-contact-sheet-not-rendered-particle-animation"
+      },
+      "icon": {
+        "path": "art-source/hex005/enemy/icons/enemy_2054_smdeer.png",
+        "sha256": "e4b914c21bf49530abc916bdc869ae5694c91f9920de45f9c4f799434e751303",
+        "bytes": 47337,
+        "cab": "CAB-2580951e66795716bc3cf55ae84300c3",
+        "pathID": "-538048826326936062",
+        "class": "Sprite",
+        "rawSHA256": "dbc0d0be28dcfc9353d4cecd30fb5fa1db1a25dbb8b58205e145d3100ae6483d",
+        "kind": "native-enemy-handbook-portrait-not-projectile-icon",
+        "sourceBundle": "spritepack/icon_enemies_4.ab",
+        "sourceBundleSHA256": "186c4cb02c4a929eea05f723405f89eda47e53d5d3e59be30666adee05f818a7"
+      },
+      "audio": [],
+      "proofs": {
+        "nativeEnemyAttack": {
+          "asset": "dyn/battle/prefabs/enemies/enemy_2054_smdeer.prefab",
+          "bundle": "battle/enm_pfb_20.ab",
+          "bundleSHA256": "a8691210052bd5668850ab7b08d0926f835f17abce02503efea0556e418017ee",
+          "root": {
+            "cab": "CAB-d6fd4ca05b8201d765eb078efa151e40",
+            "pathID": "-1470362533626988812",
+            "class": "GameObject",
+            "rawSHA256": "50e601d0d475699efbecd05e02508a2dc78010f45c5e18b19cf72a0bffb36a19"
+          },
+          "attacks": [
+            {
+              "mode": {
+                "cab": "CAB-d6fd4ca05b8201d765eb078efa151e40",
+                "pathID": "5069017868171785972",
+                "class": "MonoBehaviour",
+                "rawSHA256": "ab8f665ddb53d8fd325fba07f829d9695c6a52742bdf351ffea9ed90e1778db3"
+              },
+              "attack": {
+                "cab": "CAB-d6fd4ca05b8201d765eb078efa151e40",
+                "pathID": "2498732964884494068",
+                "class": "MonoBehaviour",
+                "rawSHA256": "68c5285bda27a179460aba9f36b0a69bfd241e910d531d49b4b1c04a2561f763"
+              },
+              "tree": {
+                "m_GameObject": {
+                  "m_FileID": 0,
+                  "m_PathID": "-4047362740727728396"
+                },
+                "m_Enabled": 1,
+                "m_Script": {
+                  "m_FileID": 1,
+                  "m_PathID": "-8222068601188727010"
+                },
+                "m_Name": "",
+                "_selector": {
+                  "m_FileID": 0,
+                  "m_PathID": "2406853231889069812"
+                },
+                "_metadata": {
+                  "namedAsAlias": "",
+                  "blackboardPrefix": ""
+                },
+                "_overrideSignalId": "",
+                "_interruptAbilityOnDetach": 0,
+                "_attachPassiveBuffsOnDummy": 1,
+                "_ignoreIfOwnerDead": 0,
+                "_forceAsDmgOrHealAbility": 0,
+                "_waitForAttackEvent": 1,
+                "_interuptIfTargetDead": 0,
+                "_resetCdStrategy": 1,
+                "_selectTargetSource": 1,
+                "_selectTargetTiming": 1,
+                "_timeMode": 0,
+                "_alwaysIncludeTarget": 1,
+                "_allowNoTarget": 0,
+                "_animKey": "Attack",
+                "_endAnimKey": "Idle",
+                "_downAnimKey": "",
+                "_downEndAnimKey": "",
+                "_upAnimKey": "",
+                "_upEndAnimKey": "",
+                "_cooldown": 0.0,
+                "_cooldownKey": "duration",
+                "_preDelay": 0.0,
+                "_escapeTime": 0.0,
+                "_faceToTarget": 0,
+                "_faceToDefault": 0,
+                "_faceToFront": 0,
+                "_faceToFirstCastTarget": 0,
+                "_checkFaceToFirstCastTargetDownAttack": 0,
+                "_forceFaceToDirection": 0,
+                "_activeBuffs": [],
+                "_maxAnimScale": 1.0,
+                "_onlyPlayEndAnimWhenIsLastAbility": 0,
+                "_ignorePalsyInterrupt": 0,
+                "_affectedBySlowDown": 1,
+                "_tileEffect": "",
+                "_tileHoldEffect": 0,
+                "_startEffect": "",
+                "_extraStartEffects": [],
+                "_faceToTile": 0,
+                "_finishStartEffectsOnCastOnTile": 0,
+                "_castTileEffectsOnCastStart": 0,
+                "_finishTileEffectsOnCastOnTile": 0,
+                "_finishTileEffectsOnCastEnd": 0,
+                "_finishTileStartEffectWhenCast": 0,
+                "_finishStartEffectsOnDetached": 0,
+                "_finishTileEffectsOnDetached": 0,
+                "_useDynamicAttackType": 0,
+                "_alwaysIncludeInputTargetRootTile": 0,
+                "_useOwnerRootTileAsTargetSource": 0,
+                "_projectileKey": "projectile_enemy_smdeer",
+                "_mountPointType": 7,
+                "_damageType": 1,
+                "_atkScale": 0.0,
+                "_atkScaleKey": "atk_scale",
+                "_elementDamageType": 0,
+                "_epDamageRatio": 0.0,
+                "_useCachedAtkOnly": 0,
+                "_transferSource": 0,
+                "_finishProjectileWhenCastStart": 0,
+                "_notClearProjectileOnCastStart": 0,
+                "_waitForProjectileInvalid": 0,
+                "_fireAttackFinishWhenProjectileInvalid": 0,
+                "_minPostDelayWhenProjectileInvalid": 0.0,
+                "_attackType": 1
+              }
+            }
+          ]
+        },
+        "nativeProjectileBindings": [
+          {
+            "asset": "dyn/battle/prefabs/[uc]projectiles/projectile_enemy_smdeer.prefab",
+            "root": {
+              "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+              "pathID": "-2361924849485545187",
+              "class": "GameObject",
+              "rawSHA256": "a004262503e792b68f21c8f0a140265686d7e6167dfa86fb77ffd8ab0d481d6a"
+            },
+            "components": [
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "-8016594912173096675",
+                  "class": "Transform",
+                  "rawSHA256": "d9dca332e788d3fa33fef35f4961d2efc2a4004617cca8fe1057c234e6fe8ba3"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "-2361924849485545187"
+                  },
+                  "m_LocalRotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                  },
+                  "m_LocalPosition": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "m_LocalScale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                  },
+                  "m_Children": [
+                    {
+                      "m_FileID": 0,
+                      "m_PathID": "796863065611632925"
+                    }
+                  ],
+                  "m_Father": {
+                    "m_FileID": 0,
+                    "m_PathID": "0"
+                  }
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "-7520530831283191523",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "4f5a67cfb193339087ddca027df2eaad65e246777178999a0deae93ad36a3a05"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "-2361924849485545187"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "-8797129986015012478"
+                  },
+                  "m_Name": "",
+                  "_randomDelayToBorn": 0.0,
+                  "_randomDelayToBornKey": "",
+                  "_bodyTransform": {
+                    "m_FileID": 0,
+                    "m_PathID": "796863065611632925"
+                  },
+                  "_keepAlreadyHitTime": -1.0,
+                  "_mainEffect": "",
+                  "_clearMainEffectWhenReached": 0,
+                  "_actionController": {
+                    "_detachBuffsWhenTargetLeave": 0,
+                    "_detachAllBuffsWhenStopped": 0,
+                    "_onlyAddBuffsToTraceTarget": 0,
+                    "_onlyAddBuffsToTargetOnce": 0,
+                    "_dontAddBuffs": 0,
+                    "_excludeAttachments": 0,
+                    "_useSelfBlackboard": 0,
+                    "_extraBuffsInTheEnd": [],
+                    "_useExtraBuffsWhenStopHit": 0,
+                    "_addExtraBuffsWhenReached": 0,
+                    "_detachAllExtraBuffsWhenStopped": 0
+                  },
+                  "_fixDealHitTargetLeft": 0,
+                  "_stopGraphicProjectileWhenClearMainEffect": 0,
+                  "_overrideAudioSignal": "",
+                  "_fireProjectileReachedEvent": 0,
+                  "_eliminatableStatus": 0,
+                  "_movementAdjustableStatus": 0,
+                  "_managedBySource": 0,
+                  "_projectileType": 0,
+                  "_containsChildrenBehaviours": 0,
+                  "_canHitSameTargetMultipleTimes": 0,
+                  "_lifeTimeType": 1,
+                  "_lifeTime": 10.0,
+                  "_getLifeTimeFromBB": 0,
+                  "_hitNumType": 2,
+                  "_maxHitNum": 1,
+                  "_getMaxHitNumFromBB": 0,
+                  "_maxHitNumBBKey": "",
+                  "_stopAfterMaxHit": 1,
+                  "_stopAfterFirstHit": 0,
+                  "_stopWhenSourceInvalid": 0,
+                  "_alwaysHitTraceTargetInTheEnd": 0,
+                  "_alwaysHitTraceTargetWhenReached": 0,
+                  "_alwaysReachInTheEnd": 0,
+                  "_limitedMaxHitNumToSourceBlockedCnt": 0,
+                  "_allowZeroBlockCntLimit": 0
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "4601186923621253405",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "bc5e63df9590bba89495906db3e214daab1fe34c7a3df04493c297c704298460"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "-2361924849485545187"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "-7879463504869738731"
+                  },
+                  "m_Name": "",
+                  "_rotateToTarget": 1,
+                  "_forceReachedWhenTimeup": 0,
+                  "_useSourceDirection": 1,
+                  "_useTargetDirection": 0,
+                  "_useStartToTarget": 0,
+                  "_awayFromSourceAsDirection": 0,
+                  "_flyToTargetLocationOnly": 0,
+                  "_useSourceDirectionRandomArcAngleStart": 0,
+                  "_useSourceToTargetRandomArcAngleStart": 0,
+                  "_useSourceDirectionArcAngleWithRatio": 0,
+                  "_useSourceToTargetArcAngleWithRatio": 0,
+                  "_sourceDirectionArcAngleRatio": 0.0,
+                  "_sourceToTargetArcAngle": 0.0,
+                  "_adjustSourceToTargetArcAngleBySourceFace": 0,
+                  "_flyToPredefinedLocation": 0,
+                  "_predefinedLocation": 0,
+                  "_freezeRotationZ": 1,
+                  "_freezeRotationXY": 0,
+                  "_exactMatchCameraForward": 0,
+                  "_resetToTargetPosWhenReached": 0,
+                  "_resetToTracetargetMapPosV3": 0,
+                  "_handleWithIBuildableTarget": 0,
+                  "_forceResetToTargetPosWhenReached": 0,
+                  "_fixProjectileZWhenReached": 0,
+                  "_fixOnProjectileReached": 0,
+                  "_onlyReachedInTime": 0.0,
+                  "_moveType": 4,
+                  "_moveTypeData": {
+                    "data": []
+                  },
+                  "_speed": 5.0,
+                  "_speedKey": "",
+                  "_distance": 0.0,
+                  "_comeBack": 0,
+                  "_comeBackSpeedScale": 0.25,
+                  "_delayToStart": 0.0,
+                  "_delayAfterReached": 10.0,
+                  "_delayToReachAfterHit": 0.0,
+                  "_clearTraceTargetWhenReached": 1,
+                  "_updateDelayTimeOnlyOnce": 1,
+                  "_skipSmoothLerpDirection": 0,
+                  "_addInertia": 0,
+                  "_turnSpeed": 0.0,
+                  "_useDynamicSpeed": 0,
+                  "_deltaSpeedPerSec": 0.0,
+                  "_finalSpeed": 0.0,
+                  "_randomOffset": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "_forceUseTargetMountPoint": 0,
+                  "_rotateToTargetOnDelayToStart": 0,
+                  "_drawFuncTurnAndWaveDebugLine": 0,
+                  "_fixProjectileHasReached": 0,
+                  "_targetHeightType": 0,
+                  "_useStartDirection": 0,
+                  "_withinAbilityRange": 0,
+                  "_useConstDirection": 1,
+                  "_constDirection": 2,
+                  "_useDirToTarget": 0,
+                  "_useVerticalDir": 0,
+                  "_useHorizontalDir": 0,
+                  "_removeTraceTargetAtStart": 0,
+                  "_useEightWaysDirection": 0,
+                  "_useTraceTargetDirection": 0
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "-6002927178054172387",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "27fca7876b2d28294af57bb13117bcff12c1fe8e5cb4908b5b9d49ce87dc280d"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "-2361924849485545187"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "740622368551806873"
+                  },
+                  "m_Name": "",
+                  "_rotateToTarget": 0,
+                  "_forceReachedWhenTimeup": 0,
+                  "_useSourceDirection": 0,
+                  "_useTargetDirection": 0,
+                  "_useStartToTarget": 0,
+                  "_awayFromSourceAsDirection": 0,
+                  "_flyToTargetLocationOnly": 0,
+                  "_useSourceDirectionRandomArcAngleStart": 0,
+                  "_useSourceToTargetRandomArcAngleStart": 0,
+                  "_useSourceDirectionArcAngleWithRatio": 0,
+                  "_useSourceToTargetArcAngleWithRatio": 0,
+                  "_sourceDirectionArcAngleRatio": 0.0,
+                  "_sourceToTargetArcAngle": 0.0,
+                  "_adjustSourceToTargetArcAngleBySourceFace": 0,
+                  "_flyToPredefinedLocation": 0,
+                  "_predefinedLocation": 0,
+                  "_freezeRotationZ": 0,
+                  "_freezeRotationXY": 0,
+                  "_exactMatchCameraForward": 0,
+                  "_resetToTargetPosWhenReached": 0,
+                  "_resetToTracetargetMapPosV3": 0,
+                  "_handleWithIBuildableTarget": 0,
+                  "_forceResetToTargetPosWhenReached": 0,
+                  "_fixProjectileZWhenReached": 0,
+                  "_fixOnProjectileReached": 0,
+                  "_onlyReachedInTime": 0.0,
+                  "_keepUpdate": 0,
+                  "_attachToMountPoint": 0,
+                  "_ignoreMountPointHeight": 0,
+                  "_mountPointType": 1,
+                  "_checkReached": 0,
+                  "_delayAfterReached": 0,
+                  "_updateDelayTimeOnlyOnce": 0,
+                  "_delayTime": 0.0,
+                  "_extraDelayTime": 0.0,
+                  "_delayToStart": 0.0,
+                  "_immediatelyReach": 1,
+                  "_stopIfTargetDead": 0,
+                  "_stopIfTargetDisappeared": 0,
+                  "_followTarget": 0,
+                  "_rotBySourceToTarget": 0
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "1885963405772259613",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "74287c0f9943ea5b892f9044dce557de9a04c36f63712a8b59bc0f76734621c5"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "-2361924849485545187"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "1485788420666034340"
+                  },
+                  "m_Name": "",
+                  "_projectileKey": "projectile_enemy_smdeer_2",
+                  "_defaultDirection": 2
+                }
+              }
+            ],
+            "effectKeys": []
+          },
+          {
+            "asset": "dyn/battle/prefabs/[uc]projectiles/projectile_enemy_smdeer_2.prefab",
+            "root": {
+              "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+              "pathID": "-3078256494599613685",
+              "class": "GameObject",
+              "rawSHA256": "a3cd83a5501414837812c666f97f7a9e96ac342744c7cce163cf6ae375a52c03"
+            },
+            "components": [
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "9184798417808970507",
+                  "class": "Transform",
+                  "rawSHA256": "c1863bd874241b44e5e2150f04989386c54b28af5916de957bc23c635318c438"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "-3078256494599613685"
+                  },
+                  "m_LocalRotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                  },
+                  "m_LocalPosition": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "m_LocalScale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                  },
+                  "m_Children": [
+                    {
+                      "m_FileID": 0,
+                      "m_PathID": "-3718793744366382325"
+                    }
+                  ],
+                  "m_Father": {
+                    "m_FileID": 0,
+                    "m_PathID": "0"
+                  }
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "-4813902363650043125",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "a9c1a25760b6bd25b716b5017ac5704d978aa35184af0c29540cee1007a03719"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "-3078256494599613685"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "-8797129986015012478"
+                  },
+                  "m_Name": "",
+                  "_randomDelayToBorn": 0.0,
+                  "_randomDelayToBornKey": "",
+                  "_bodyTransform": {
+                    "m_FileID": 0,
+                    "m_PathID": "-3718793744366382325"
+                  },
+                  "_keepAlreadyHitTime": -1.0,
+                  "_mainEffect": "",
+                  "_clearMainEffectWhenReached": 0,
+                  "_actionController": {
+                    "_detachBuffsWhenTargetLeave": 0,
+                    "_detachAllBuffsWhenStopped": 0,
+                    "_onlyAddBuffsToTraceTarget": 0,
+                    "_onlyAddBuffsToTargetOnce": 0,
+                    "_dontAddBuffs": 0,
+                    "_excludeAttachments": 0,
+                    "_useSelfBlackboard": 0,
+                    "_extraBuffsInTheEnd": [],
+                    "_useExtraBuffsWhenStopHit": 0,
+                    "_addExtraBuffsWhenReached": 0,
+                    "_detachAllExtraBuffsWhenStopped": 0
+                  },
+                  "_fixDealHitTargetLeft": 1,
+                  "_stopGraphicProjectileWhenClearMainEffect": 0,
+                  "_overrideAudioSignal": "",
+                  "_fireProjectileReachedEvent": 0,
+                  "_eliminatableStatus": 0,
+                  "_movementAdjustableStatus": 0,
+                  "_managedBySource": 0,
+                  "_projectileType": 0,
+                  "_containsChildrenBehaviours": 0,
+                  "_canHitSameTargetMultipleTimes": 0,
+                  "_lifeTimeType": 1,
+                  "_lifeTime": 1.0,
+                  "_getLifeTimeFromBB": 0,
+                  "_hitNumType": 1,
+                  "_maxHitNum": 1,
+                  "_getMaxHitNumFromBB": 0,
+                  "_maxHitNumBBKey": "",
+                  "_stopAfterMaxHit": 1,
+                  "_stopAfterFirstHit": 0,
+                  "_stopWhenSourceInvalid": 0,
+                  "_alwaysHitTraceTargetInTheEnd": 0,
+                  "_alwaysHitTraceTargetWhenReached": 0,
+                  "_alwaysReachInTheEnd": 1,
+                  "_limitedMaxHitNumToSourceBlockedCnt": 0,
+                  "_allowZeroBlockCntLimit": 0
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "3259326960242512651",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "53fb1cd4a076a6c471bb7d18aeb1e2de14e13e5084c94ca868d833c90c92c20c"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "-3078256494599613685"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "6834194400804168919"
+                  },
+                  "m_Name": "",
+                  "_effectsWhenStart": [],
+                  "_effectsWhenReached": [
+                    "enemy_smdeer_attack_01_hit"
+                  ],
+                  "_effectsWhenHit": [],
+                  "_effectsToTargetWhenStart": [],
+                  "_effectsToTileWhenStart": [],
+                  "_effectsWhenStop": [],
+                  "_effectOnTrigger": [],
+                  "_replaceHitEffectAfterFirstHit": 0,
+                  "_repalceEffectsWhenHit": [],
+                  "_onlyPlayHitEffectOnTraceTarget": 0,
+                  "_onlyPlayHitEffectOnNotTraceTarget": 0,
+                  "_onlyPlayHitEffectOnce": 0,
+                  "_clearHitEffectOnStop": 0,
+                  "_clearPlayEffectOnStop": 0,
+                  "_clearEffectsOnTileOnStop": 0,
+                  "_clearReachedEffectWhenStop": 0,
+                  "_alwaysPlayStartEffects": 0,
+                  "_playStartEffectOnlyOnProjectile": 0,
+                  "_useSourceFaceVector": 0,
+                  "_useSourceFaceVectorOnHit": 0,
+                  "_useSourceFaceVectorOnStart": 0,
+                  "_forceReachTargetGround": 0,
+                  "_followTargetGround": 0,
+                  "_replaceMainEffectWhenReach": 0,
+                  "_mainEffectToReplace": "",
+                  "_useTraceTargetWhenReach": 0,
+                  "_setReachEffectOnProjectile": 0,
+                  "_syncEffectScaleViaProjectile": 0
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "-7133784702542753013",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "b71197310845fd6f976e4a5adf77c27516c86320dcd80c7de7693f3b18b411f2"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "-3078256494599613685"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "740622368551806873"
+                  },
+                  "m_Name": "",
+                  "_rotateToTarget": 0,
+                  "_forceReachedWhenTimeup": 1,
+                  "_useSourceDirection": 0,
+                  "_useTargetDirection": 0,
+                  "_useStartToTarget": 0,
+                  "_awayFromSourceAsDirection": 0,
+                  "_flyToTargetLocationOnly": 0,
+                  "_useSourceDirectionRandomArcAngleStart": 0,
+                  "_useSourceToTargetRandomArcAngleStart": 0,
+                  "_useSourceDirectionArcAngleWithRatio": 0,
+                  "_useSourceToTargetArcAngleWithRatio": 0,
+                  "_sourceDirectionArcAngleRatio": 0.0,
+                  "_sourceToTargetArcAngle": 0.0,
+                  "_adjustSourceToTargetArcAngleBySourceFace": 0,
+                  "_flyToPredefinedLocation": 0,
+                  "_predefinedLocation": 0,
+                  "_freezeRotationZ": 0,
+                  "_freezeRotationXY": 0,
+                  "_exactMatchCameraForward": 0,
+                  "_resetToTargetPosWhenReached": 0,
+                  "_resetToTracetargetMapPosV3": 0,
+                  "_handleWithIBuildableTarget": 0,
+                  "_forceResetToTargetPosWhenReached": 0,
+                  "_fixProjectileZWhenReached": 0,
+                  "_fixOnProjectileReached": 0,
+                  "_onlyReachedInTime": 0.0,
+                  "_keepUpdate": 0,
+                  "_attachToMountPoint": 0,
+                  "_ignoreMountPointHeight": 0,
+                  "_mountPointType": 1,
+                  "_checkReached": 1,
+                  "_delayAfterReached": 0,
+                  "_updateDelayTimeOnlyOnce": 0,
+                  "_delayTime": 0.0,
+                  "_extraDelayTime": 0.0,
+                  "_delayToStart": 0.0,
+                  "_immediatelyReach": 1,
+                  "_stopIfTargetDead": 0,
+                  "_stopIfTargetDisappeared": 0,
+                  "_followTarget": 0,
+                  "_rotBySourceToTarget": 0
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "-7408228650545523957",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "9a16ba2eae2348315ee277ae04dd13cd53b189e09b703deb9e2027ae2d39894b"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "-3078256494599613685"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "-3494225671239136090"
+                  },
+                  "m_Name": "",
+                  "_targetOptions": {
+                    "targetSide": 2,
+                    "targetMotion": 3,
+                    "targetCategory": 1,
+                    "enableAdvancedOptions": 1,
+                    "ignoreTargetFree": 0,
+                    "ignoreAllyTargetFree": 0,
+                    "ignoreHealFree": 0,
+                    "ignoreMotionMode": 0,
+                    "ignoreTargetSide": 0,
+                    "excludeSomeAbnormalFlags": 0,
+                    "containSomeAbnormalFlags": 0,
+                    "excludeAbnormalFlag": 0,
+                    "containAbnormalFlag": 0,
+                    "purposeMask": 0,
+                    "professionMask": 0,
+                    "checkUnitType": 0,
+                    "unitTypeMask": 0,
+                    "onlyIgnoreSomeOfTargetFreeCase": 0,
+                    "abnormalFlag": 0,
+                    "abnormalCombo": 0
+                  },
+                  "_goThroughWall": 1,
+                  "_onlyCheckHitWhenReachTarget": 0,
+                  "_onlyCheckHitWhenStop": 1,
+                  "_canFlyThroughTheDeathArea": 0,
+                  "_exceptTraceTarget": 0,
+                  "_overridePurposeMaskWithTargetOptions": 0,
+                  "_rangeToLoad": {
+                    "m_FileID": 0,
+                    "m_PathID": "0"
+                  },
+                  "_onlyTraceTarget": 0,
+                  "_ignoreCamouflage": 0,
+                  "_ignoreRangeScale": 0,
+                  "_exceptSource": 0,
+                  "_mergeTraceTargetMotion": 0,
+                  "_markReachedOnlyWhenTargetEnter": 0,
+                  "_exceptFlyCharacter": 0,
+                  "_dontCheckTargetLeft": 0,
+                  "_checkHitRange": 0,
+                  "_hitRangePurposeMask": 0
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "-4879187330321034485",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "74ff8d190d04c659514d92c48eb6b4a0241be476d8147e4f0a9646920c0ed43d"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "-3078256494599613685"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "6185056810787956083"
+                  },
+                  "m_Name": "",
+                  "_useBlackboardRangeId": 0,
+                  "_extendable": 0,
+                  "_scaleble": 1
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "5804368302941590283",
+                  "class": "CircleCollider2D",
+                  "rawSHA256": "5470de3f39fb89fd5a3804bd05a568789d084eaacacaabcf1b531e0c2bf20ab6"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "-3078256494599613685"
+                  },
+                  "m_Enabled": 1,
+                  "m_Density": 1.0,
+                  "m_Material": {
+                    "m_FileID": 0,
+                    "m_PathID": "0"
+                  },
+                  "m_IsTrigger": true,
+                  "m_UsedByEffector": false,
+                  "m_UsedByComposite": false,
+                  "m_Offset": {
+                    "x": 0.0,
+                    "y": 0.0
+                  },
+                  "m_Radius": 0.25
+                }
+              }
+            ],
+            "effectKeys": [
+              "enemy_smdeer_attack_01_hit"
+            ]
+          }
+        ],
+        "textureReferences": [
+          "CAB-38dfd52763d3e93a929240c854b1fb51:1744496929209097812",
+          "CAB-3fcda8e432a735264d43b49ecbf8fbee:-1074696917881622342",
+          "CAB-3fcda8e432a735264d43b49ecbf8fbee:-6521634554791918860",
+          "CAB-44d0abb60db2170b734217b0b04fcf36:-5883894017751142288",
+          "CAB-44d0abb60db2170b734217b0b04fcf36:-8624701587662350865",
+          "CAB-895a9c6afcb47c5c7f43c8589b1fe2fc:-4350925073696678326",
+          "CAB-895a9c6afcb47c5c7f43c8589b1fe2fc:7739229694504014834",
+          "CAB-895a9c6afcb47c5c7f43c8589b1fe2fc:8923348324547948651",
+          "CAB-92fdf60cd1676328e17f73f0bf852e97:-4218317713461571098",
+          "CAB-92fdf60cd1676328e17f73f0bf852e97:2658492929394214806",
+          "CAB-967586173c51ac60f86de17c3e4b1a32:5681093337556782924",
+          "CAB-f75d2e412e934a97a18a36a8ef74ebb0:-2234993441640312472",
+          "CAB-f75d2e412e934a97a18a36a8ef74ebb0:4366070472727302335",
+          "CAB-f75d2e412e934a97a18a36a8ef74ebb0:9013468192391694837",
+          "CAB-fe644cd0cf84f312dc9d6de3bfc17d34:-1306121938919333102",
+          "CAB-fe644cd0cf84f312dc9d6de3bfc17d34:-7887427954279609538"
+        ],
+        "sourceIdentity": "PRTS enemy page model id agrees with local prefab / native handbook portrait id."
+      },
+      "limitations": [
+        "未接入游戏；未完整重建 Unity 粒子、混合材质、运动曲线或实际命中时序。",
+        "音效仅作原生同名候选，未试听，未确认音频事件与各阶段一一对应。",
+        "卡面头像为原生来源单位图鉴图标，不是原生弹体图标。",
+        "这是父弹体生成落地子弹体的法术流程；没有可直接复用的自由飞行法球贴图，起始/范围/落地纹理不可冒充一个完整普攻飞行弹。",
+        "当前定向音频扫描未定位同名攻击/命中样本，需补查音频事件。"
+      ]
+    },
+    {
+      "id": "EP04",
+      "name": "呼啸骑士团学徒的弩矢",
+      "sourceURL": "https://prts.wiki/w/呼啸骑士团学徒",
+      "original": "呼啸骑士团学徒",
+      "enemyCode": "enemy_1101_plkght",
+      "sourceLocation": "特殊玩法·保全派驻/生息演算（亦见集成战略）",
+      "description": "呼啸骑士团学徒的远程物理弩矢；原生单体轨迹加命中效果，原生弹速 10。适合辨识清楚的细长快速普攻，须适配 MOBA 朝向和模型比例。",
+      "nativeRoots": [
+        {
+          "asset": "dyn/battle/prefabs/[uc]projectiles/projectile_enemy_plkght.prefab",
+          "bundle": "battle/prefabs/[uc]projectiles.ab",
+          "dependencyBundles": [
+            "[uc]shaders.ab",
+            "arts/[pack]common.ab",
+            "arts/ui/[uc]battlecommon.ab",
+            "arts/ui/[uc]fxcommon.ab",
+            "battle/[pack]common.ab",
+            "anon/6b47e416a75e403ef16a6730a1c790f0.bin",
+            "refs/fx/material.ab",
+            "refs/fx/texture/blood.ab",
+            "refs/fx/texture/fire.ab",
+            "refs/fx/texture/flipbook.ab",
+            "refs/fx/texture/flow.ab",
+            "refs/fx/texture/lighting.ab",
+            "refs/fx/texture/mask.ab",
+            "refs/fx/texture/object.ab",
+            "refs/fx/texture/ray.ab",
+            "refs/fx/texture/smoke.ab",
+            "refs/fx/texture/star.ab",
+            "refs/fx/texture/trail.ab",
+            "refs/fx/texture/vein.ab",
+            "refs/fx/texture/water.ab",
+            "anon/e553a7736ee5daa079938ed261d3d1ca.bin",
+            "anon/0b738100861f7f4eccf257f5451b2c15.bin"
+          ],
+          "root": {
+            "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+            "pathID": "-893854628243810090",
+            "class": "GameObject",
+            "rawSHA256": "8acbbb6a6593f054f75c78cda6108acbf7f7a66193905de2f2b8927b3bee8e0b"
+          },
+          "snapshot": {
+            "path": "art-source/hex005/enemy/original-prefabs.json.gz",
+            "sha256": "151acb9928b6ee8a393773793569661d21fd62d333ced7447a017f0f74de98d9",
+            "bytes": 306804
+          }
+        },
+        {
+          "asset": "dyn/battle/prefabs/effects/enemy_plkght_attack_01_hit.prefab",
+          "bundle": "pkgrps/btl_pfb_fx_enemy_9.ab",
+          "dependencyBundles": [
+            "[uc]shaders.ab",
+            "refs/fx/material.ab",
+            "refs/fx/sharedbattle.ab",
+            "refs/fx/texture.ab",
+            "refs/fx/texture/blood.ab",
+            "refs/fx/texture/color.ab",
+            "refs/fx/texture/fire.ab",
+            "refs/fx/texture/flipbook.ab",
+            "refs/fx/texture/flow.ab",
+            "refs/fx/texture/lighting.ab",
+            "refs/fx/texture/mask.ab",
+            "refs/fx/texture/object.ab",
+            "refs/fx/texture/overseas/char_003_kalts_sale#14.ab",
+            "refs/fx/texture/overseas/char_010_chen_sale#10.ab",
+            "refs/fx/texture/overseas/char_103_angel_sale#8.ab",
+            "refs/fx/texture/overseas/char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/overseas/live2d/dyn_char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/pattern.ab",
+            "refs/fx/texture/ray.ab",
+            "refs/fx/texture/smoke.ab",
+            "refs/fx/texture/star.ab",
+            "refs/fx/texture/trail.ab",
+            "refs/fx/texture/ui.ab",
+            "refs/fx/texture/vein.ab",
+            "refs/fx/texture/water.ab",
+            "anon/e553a7736ee5daa079938ed261d3d1ca.bin",
+            "anon/0b738100861f7f4eccf257f5451b2c15.bin"
+          ],
+          "root": {
+            "cab": "CAB-7e4ec32749e174db35ecd6e2ec7811bc",
+            "pathID": "-7669949752875238558",
+            "class": "GameObject",
+            "rawSHA256": "f5a592c86850d90daa2a9d5fc0442ae1df91b483587fe538b57dcd7efb4beaa6"
+          },
+          "snapshot": {
+            "path": "art-source/hex005/enemy/original-prefabs.json.gz",
+            "sha256": "151acb9928b6ee8a393773793569661d21fd62d333ced7447a017f0f74de98d9",
+            "bytes": 306804
+          }
+        },
+        {
+          "asset": "dyn/battle/prefabs/effects/enemy_plkght_attack_01_trail.prefab",
+          "bundle": "pkgrps/btl_pfb_fx_enemy_9.ab",
+          "dependencyBundles": [
+            "[uc]shaders.ab",
+            "refs/fx/material.ab",
+            "refs/fx/sharedbattle.ab",
+            "refs/fx/texture.ab",
+            "refs/fx/texture/blood.ab",
+            "refs/fx/texture/color.ab",
+            "refs/fx/texture/fire.ab",
+            "refs/fx/texture/flipbook.ab",
+            "refs/fx/texture/flow.ab",
+            "refs/fx/texture/lighting.ab",
+            "refs/fx/texture/mask.ab",
+            "refs/fx/texture/object.ab",
+            "refs/fx/texture/overseas/char_003_kalts_sale#14.ab",
+            "refs/fx/texture/overseas/char_010_chen_sale#10.ab",
+            "refs/fx/texture/overseas/char_103_angel_sale#8.ab",
+            "refs/fx/texture/overseas/char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/overseas/live2d/dyn_char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/pattern.ab",
+            "refs/fx/texture/ray.ab",
+            "refs/fx/texture/smoke.ab",
+            "refs/fx/texture/star.ab",
+            "refs/fx/texture/trail.ab",
+            "refs/fx/texture/ui.ab",
+            "refs/fx/texture/vein.ab",
+            "refs/fx/texture/water.ab",
+            "anon/e553a7736ee5daa079938ed261d3d1ca.bin",
+            "anon/0b738100861f7f4eccf257f5451b2c15.bin"
+          ],
+          "root": {
+            "cab": "CAB-7e4ec32749e174db35ecd6e2ec7811bc",
+            "pathID": "3689422555246674659",
+            "class": "GameObject",
+            "rawSHA256": "4adb41658bf566e332a2f084a7d304010c2bf63bd2f41e29c0a9e3eaf6906181"
+          },
+          "snapshot": {
+            "path": "art-source/hex005/enemy/original-prefabs.json.gz",
+            "sha256": "151acb9928b6ee8a393773793569661d21fd62d333ced7447a017f0f74de98d9",
+            "bytes": 306804
+          }
+        }
+      ],
+      "preview": {
+        "path": "art-source/hex005/enemy/previews/EP04-source-textures.png",
+        "sha256": "68d19468fb5eb45c9aa0be59c172f511bd5c4ce35aa3d3c202ba912533cf1a6c",
+        "bytes": 29884,
+        "kind": "native-flight-hit-texture-contact-sheet-not-rendered-particle-animation"
+      },
+      "icon": {
+        "path": "art-source/hex005/enemy/icons/enemy_1101_plkght.png",
+        "sha256": "3019b39251c0a1ac7e687d24162811dd0005c7eed4db3c720422a9dbc13b0705",
+        "bytes": 43670,
+        "cab": "CAB-590f959ae9527de7d681e325509a7674",
+        "pathID": "6931219508225408897",
+        "class": "Sprite",
+        "rawSHA256": "6e486130ac68869a7191ad7d0722365ff2e0c4f100c3994235b41d5c87dd0fe8",
+        "kind": "native-enemy-handbook-portrait-not-projectile-icon",
+        "sourceBundle": "spritepack/icon_enemies_2.ab",
+        "sourceBundleSHA256": "09954dbea0bf74d47e09e67b1418c673d365ad9466506229dd5f5b14b1f621fa"
+      },
+      "audio": [],
+      "proofs": {
+        "nativeEnemyAttack": {
+          "asset": "dyn/battle/prefabs/enemies/enemy_1101_plkght.prefab",
+          "bundle": "battle/enm_pfb_6.ab",
+          "bundleSHA256": "ed001d5acdc94539ac062a3e8148a3e6ed52303442d60eae6ef4247537c4820f",
+          "root": {
+            "cab": "CAB-0b81ba3070e9ea008a822bead4d3e7fb",
+            "pathID": "-6323382440308409321",
+            "class": "GameObject",
+            "rawSHA256": "367d17d2a62c3828ca8f0403b1721269a4aa734009db39c11c2178a7c1bd9e78"
+          },
+          "attacks": [
+            {
+              "mode": {
+                "cab": "CAB-0b81ba3070e9ea008a822bead4d3e7fb",
+                "pathID": "-3507289586217419753",
+                "class": "MonoBehaviour",
+                "rawSHA256": "aaa06e81ee3c2fd962f5e24b012ae085336fe44c8a21558a7752275b51984455"
+              },
+              "attack": {
+                "cab": "CAB-0b81ba3070e9ea008a822bead4d3e7fb",
+                "pathID": "8616659210076519447",
+                "class": "MonoBehaviour",
+                "rawSHA256": "53e315f07bf768b239ee4186b6cbc1680fdaab5e974f9281f54f4616a5f844c5"
+              },
+              "tree": {
+                "m_GameObject": {
+                  "m_FileID": 0,
+                  "m_PathID": "-1205572948251608041"
+                },
+                "m_Enabled": 1,
+                "m_Script": {
+                  "m_FileID": 1,
+                  "m_PathID": "4156651312234227407"
+                },
+                "m_Name": "",
+                "_selector": {
+                  "m_FileID": 0,
+                  "m_PathID": "0"
+                },
+                "_metadata": {
+                  "namedAsAlias": "",
+                  "blackboardPrefix": ""
+                },
+                "_overrideSignalId": "",
+                "_interruptAbilityOnDetach": 0,
+                "_attachPassiveBuffsOnDummy": 1,
+                "_ignoreIfOwnerDead": 0,
+                "_forceAsDmgOrHealAbility": 0,
+                "_waitForAttackEvent": 1,
+                "_interuptIfTargetDead": 0,
+                "_resetCdStrategy": 1,
+                "_selectTargetSource": 2,
+                "_selectTargetTiming": 0,
+                "_timeMode": 0,
+                "_alwaysIncludeTarget": 1,
+                "_allowNoTarget": 0,
+                "_animKey": "Attack",
+                "_endAnimKey": "Idle",
+                "_downAnimKey": "",
+                "_downEndAnimKey": "",
+                "_upAnimKey": "",
+                "_upEndAnimKey": "",
+                "_cooldown": 0.0,
+                "_cooldownKey": "duration",
+                "_preDelay": 0.0,
+                "_escapeTime": 0.0,
+                "_faceToTarget": 1,
+                "_faceToDefault": 0,
+                "_faceToFront": 0,
+                "_faceToFirstCastTarget": 0,
+                "_checkFaceToFirstCastTargetDownAttack": 0,
+                "_forceFaceToDirection": 0,
+                "_activeBuffs": [],
+                "_maxAnimScale": 1.0,
+                "_onlyPlayEndAnimWhenIsLastAbility": 0,
+                "_ignorePalsyInterrupt": 0,
+                "_affectedBySlowDown": 1,
+                "_atkScale": 1.0,
+                "_atkScaleKey": "atk_scale",
+                "_attackType": 1,
+                "_elementDamageType": 0,
+                "_epDamageRatio": 0.0,
+                "_useDynamicAttackType": 0,
+                "_deliveryParaWhenReplaceActionNode": 0,
+                "_projectileKey": "projectile_enemy_plkght",
+                "_mountPointType": 2,
+                "_useMountGroup": 0,
+                "_mountGroup": {
+                  "loopType": 0,
+                  "mountPoints": []
+                },
+                "_damageType": 1,
+                "_waitForProjectileInvalid": 0,
+                "_notClearProjectileWhenCastEnd": 0,
+                "_fireAttackFinishWhenProjectileInvalid": 0,
+                "_minPostDelayWhenProjectileInvalid": 0.0,
+                "_waitForAnimEndWhenProjectileInvalid": 0,
+                "_projectileDestination": 0,
+                "_extraDamageType": 0,
+                "_emitToInputPosWhenTargetIsInvalid": 0,
+                "_emitToInputRootTileWhenTargetIsInvalid": 0,
+                "_useCachedAtkOnly": 0,
+                "_transferSource": 0,
+                "_extraProjectileKeys": [],
+                "_fireCreateProjectileEvent": 0
+              }
+            }
+          ]
+        },
+        "nativeProjectileBindings": [
+          {
+            "asset": "dyn/battle/prefabs/[uc]projectiles/projectile_enemy_plkght.prefab",
+            "root": {
+              "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+              "pathID": "-893854628243810090",
+              "class": "GameObject",
+              "rawSHA256": "8acbbb6a6593f054f75c78cda6108acbf7f7a66193905de2f2b8927b3bee8e0b"
+            },
+            "components": [
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "3058876051833772246",
+                  "class": "Transform",
+                  "rawSHA256": "3e79ac15e5336ab7fb1effd9e99286b0514a6b0d593aea91d23755e4ac715b6a"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "-893854628243810090"
+                  },
+                  "m_LocalRotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                  },
+                  "m_LocalPosition": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "m_LocalScale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                  },
+                  "m_Children": [],
+                  "m_Father": {
+                    "m_FileID": 0,
+                    "m_PathID": "0"
+                  }
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "306473496302016726",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "faf262b37b470885b41a93730b2763525f9233cec0f0e5b046e554af593030f3"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "-893854628243810090"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "-8797129986015012478"
+                  },
+                  "m_Name": "",
+                  "_randomDelayToBorn": 0.0,
+                  "_randomDelayToBornKey": "",
+                  "_bodyTransform": {
+                    "m_FileID": 0,
+                    "m_PathID": "3058876051833772246"
+                  },
+                  "_keepAlreadyHitTime": -1.0,
+                  "_mainEffect": "enemy_plkght_attack_01_trail",
+                  "_clearMainEffectWhenReached": 0,
+                  "_actionController": {
+                    "_detachBuffsWhenTargetLeave": 0,
+                    "_detachAllBuffsWhenStopped": 0,
+                    "_onlyAddBuffsToTraceTarget": 0,
+                    "_onlyAddBuffsToTargetOnce": 0,
+                    "_dontAddBuffs": 0,
+                    "_excludeAttachments": 0,
+                    "_useSelfBlackboard": 0,
+                    "_extraBuffsInTheEnd": [],
+                    "_useExtraBuffsWhenStopHit": 0,
+                    "_addExtraBuffsWhenReached": 0,
+                    "_detachAllExtraBuffsWhenStopped": 0
+                  },
+                  "_fixDealHitTargetLeft": 0,
+                  "_stopGraphicProjectileWhenClearMainEffect": 0,
+                  "_overrideAudioSignal": "",
+                  "_fireProjectileReachedEvent": 0,
+                  "_eliminatableStatus": 0,
+                  "_movementAdjustableStatus": 0,
+                  "_managedBySource": 0,
+                  "_projectileType": 0,
+                  "_containsChildrenBehaviours": 0,
+                  "_canHitSameTargetMultipleTimes": 0,
+                  "_lifeTimeType": 1,
+                  "_lifeTime": 5.0,
+                  "_getLifeTimeFromBB": 0,
+                  "_hitNumType": 1,
+                  "_maxHitNum": 1,
+                  "_getMaxHitNumFromBB": 0,
+                  "_maxHitNumBBKey": "",
+                  "_stopAfterMaxHit": 1,
+                  "_stopAfterFirstHit": 0,
+                  "_stopWhenSourceInvalid": 0,
+                  "_alwaysHitTraceTargetInTheEnd": 1,
+                  "_alwaysHitTraceTargetWhenReached": 0,
+                  "_alwaysReachInTheEnd": 0,
+                  "_limitedMaxHitNumToSourceBlockedCnt": 0,
+                  "_allowZeroBlockCntLimit": 0
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "-8486804998762964778",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "456e8a4a24c867d965bd59cb603627600d967ed913da8583549838255db7a6c7"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "-893854628243810090"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "-1429203677512073985"
+                  },
+                  "m_Name": "",
+                  "_rotateToTarget": 1,
+                  "_forceReachedWhenTimeup": 1,
+                  "_useSourceDirection": 0,
+                  "_useTargetDirection": 0,
+                  "_useStartToTarget": 0,
+                  "_awayFromSourceAsDirection": 0,
+                  "_flyToTargetLocationOnly": 0,
+                  "_useSourceDirectionRandomArcAngleStart": 0,
+                  "_useSourceToTargetRandomArcAngleStart": 0,
+                  "_useSourceDirectionArcAngleWithRatio": 0,
+                  "_useSourceToTargetArcAngleWithRatio": 0,
+                  "_sourceDirectionArcAngleRatio": 0.0,
+                  "_sourceToTargetArcAngle": 0.0,
+                  "_adjustSourceToTargetArcAngleBySourceFace": 0,
+                  "_flyToPredefinedLocation": 0,
+                  "_predefinedLocation": 0,
+                  "_freezeRotationZ": 0,
+                  "_freezeRotationXY": 0,
+                  "_exactMatchCameraForward": 0,
+                  "_resetToTargetPosWhenReached": 0,
+                  "_resetToTracetargetMapPosV3": 0,
+                  "_handleWithIBuildableTarget": 0,
+                  "_forceResetToTargetPosWhenReached": 0,
+                  "_fixProjectileZWhenReached": 0,
+                  "_fixOnProjectileReached": 0,
+                  "_onlyReachedInTime": 0.0,
+                  "_moveType": 1,
+                  "_moveTypeData": {
+                    "data": []
+                  },
+                  "_speed": 10.0,
+                  "_speedKey": "",
+                  "_distance": 0.0,
+                  "_comeBack": 0,
+                  "_comeBackSpeedScale": 0.25,
+                  "_delayToStart": 0.0,
+                  "_delayAfterReached": 0.0,
+                  "_delayToReachAfterHit": 0.0,
+                  "_clearTraceTargetWhenReached": 1,
+                  "_updateDelayTimeOnlyOnce": 0,
+                  "_skipSmoothLerpDirection": 0,
+                  "_addInertia": 0,
+                  "_turnSpeed": 0.0,
+                  "_useDynamicSpeed": 0,
+                  "_deltaSpeedPerSec": 0.0,
+                  "_finalSpeed": 0.0,
+                  "_randomOffset": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "_forceUseTargetMountPoint": 0,
+                  "_rotateToTargetOnDelayToStart": 0,
+                  "_drawFuncTurnAndWaveDebugLine": 0,
+                  "_fixProjectileHasReached": 0
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "-2096883360419260202",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "d240dcee6d4f189cb6a439e647bcf2cabb50e2d8f7dc8c249ee071948983a2f4"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "-893854628243810090"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "6834194400804168919"
+                  },
+                  "m_Name": "",
+                  "_effectsWhenStart": [],
+                  "_effectsWhenReached": [],
+                  "_effectsWhenHit": [
+                    "enemy_plkght_attack_01_hit"
+                  ],
+                  "_effectsToTargetWhenStart": [],
+                  "_effectsToTileWhenStart": [],
+                  "_effectsWhenStop": [],
+                  "_effectOnTrigger": [],
+                  "_replaceHitEffectAfterFirstHit": 0,
+                  "_repalceEffectsWhenHit": [],
+                  "_onlyPlayHitEffectOnTraceTarget": 0,
+                  "_onlyPlayHitEffectOnNotTraceTarget": 0,
+                  "_onlyPlayHitEffectOnce": 0,
+                  "_clearHitEffectOnStop": 0,
+                  "_clearPlayEffectOnStop": 0,
+                  "_clearEffectsOnTileOnStop": 0,
+                  "_clearReachedEffectWhenStop": 0,
+                  "_alwaysPlayStartEffects": 0,
+                  "_playStartEffectOnlyOnProjectile": 0,
+                  "_useSourceFaceVector": 0,
+                  "_useSourceFaceVectorOnHit": 0,
+                  "_useSourceFaceVectorOnStart": 0,
+                  "_forceReachTargetGround": 0,
+                  "_followTargetGround": 0,
+                  "_replaceMainEffectWhenReach": 0,
+                  "_mainEffectToReplace": "",
+                  "_useTraceTargetWhenReach": 0,
+                  "_setReachEffectOnProjectile": 0,
+                  "_syncEffectScaleViaProjectile": 0
+                }
+              }
+            ],
+            "effectKeys": [
+              "enemy_plkght_attack_01_hit",
+              "enemy_plkght_attack_01_trail"
+            ]
+          }
+        ],
+        "textureReferences": [
+          "CAB-3fcda8e432a735264d43b49ecbf8fbee:-1074696917881622342",
+          "CAB-3fcda8e432a735264d43b49ecbf8fbee:-5610505625847371847",
+          "CAB-967586173c51ac60f86de17c3e4b1a32:5681093337556782924",
+          "CAB-fe644cd0cf84f312dc9d6de3bfc17d34:-7887427954279609538"
+        ],
+        "sourceIdentity": "PRTS enemy page model id agrees with local prefab / native handbook portrait id."
+      },
+      "limitations": [
+        "未接入游戏；未完整重建 Unity 粒子、混合材质、运动曲线或实际命中时序。",
+        "音效仅作原生同名候选，未试听，未确认音频事件与各阶段一一对应。",
+        "卡面头像为原生来源单位图鉴图标，不是原生弹体图标。",
+        "当前定向音频扫描未定位同名攻击/命中样本，需补查音频事件。"
+      ]
+    },
+    {
+      "id": "EP05",
+      "name": "破片无人机的榴弹",
+      "sourceURL": "https://prts.wiki/w/破片",
+      "original": "破片",
+      "enemyCode": "enemy_1145_atkspd",
+      "sourceLocation": "肉鸽/特殊玩法·集成战略/保全派驻/遗尘漫步",
+      "description": "破片空援无人机的榴弹；原作一次攻击发射两枚，范围命中并削弱防御。已找到弹体、轨迹和爆点，原生弹速 5；改为普攻时范围/减防需单独设计。",
+      "nativeRoots": [
+        {
+          "asset": "dyn/battle/prefabs/[uc]projectiles/projectile_enemy_atkspd.prefab",
+          "bundle": "battle/prefabs/[uc]projectiles.ab",
+          "dependencyBundles": [
+            "[uc]shaders.ab",
+            "arts/[pack]common.ab",
+            "arts/ui/[uc]battlecommon.ab",
+            "arts/ui/[uc]fxcommon.ab",
+            "battle/[pack]common.ab",
+            "anon/6b47e416a75e403ef16a6730a1c790f0.bin",
+            "refs/fx/material.ab",
+            "refs/fx/texture/blood.ab",
+            "refs/fx/texture/fire.ab",
+            "refs/fx/texture/flipbook.ab",
+            "refs/fx/texture/flow.ab",
+            "refs/fx/texture/lighting.ab",
+            "refs/fx/texture/mask.ab",
+            "refs/fx/texture/object.ab",
+            "refs/fx/texture/ray.ab",
+            "refs/fx/texture/smoke.ab",
+            "refs/fx/texture/star.ab",
+            "refs/fx/texture/trail.ab",
+            "refs/fx/texture/vein.ab",
+            "refs/fx/texture/water.ab",
+            "anon/e553a7736ee5daa079938ed261d3d1ca.bin",
+            "anon/0b738100861f7f4eccf257f5451b2c15.bin"
+          ],
+          "root": {
+            "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+            "pathID": "6195346852166086629",
+            "class": "GameObject",
+            "rawSHA256": "08b434bb81f1e7749c9436a6b5f085c7bf07b15a7fb069075af58454539f7ae2"
+          },
+          "snapshot": {
+            "path": "art-source/hex005/enemy/original-prefabs.json.gz",
+            "sha256": "151acb9928b6ee8a393773793569661d21fd62d333ced7447a017f0f74de98d9",
+            "bytes": 306804
+          }
+        },
+        {
+          "asset": "dyn/battle/prefabs/effects/enemy_atkspd_attack_hit.prefab",
+          "bundle": "pkgrps/btl_pfb_fx_enemy_0.ab",
+          "dependencyBundles": [
+            "[uc]shaders.ab",
+            "refs/fx/material.ab",
+            "refs/fx/sharedbattle.ab",
+            "refs/fx/texture.ab",
+            "refs/fx/texture/blood.ab",
+            "refs/fx/texture/color.ab",
+            "refs/fx/texture/fire.ab",
+            "refs/fx/texture/flipbook.ab",
+            "refs/fx/texture/flow.ab",
+            "refs/fx/texture/lighting.ab",
+            "refs/fx/texture/mask.ab",
+            "refs/fx/texture/object.ab",
+            "refs/fx/texture/overseas/char_003_kalts_sale#14.ab",
+            "refs/fx/texture/overseas/char_010_chen_sale#10.ab",
+            "refs/fx/texture/overseas/char_103_angel_sale#8.ab",
+            "refs/fx/texture/overseas/char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/overseas/live2d/dyn_char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/pattern.ab",
+            "refs/fx/texture/ray.ab",
+            "refs/fx/texture/smoke.ab",
+            "refs/fx/texture/star.ab",
+            "refs/fx/texture/trail.ab",
+            "refs/fx/texture/ui.ab",
+            "refs/fx/texture/vein.ab",
+            "refs/fx/texture/water.ab",
+            "anon/e553a7736ee5daa079938ed261d3d1ca.bin",
+            "anon/0b738100861f7f4eccf257f5451b2c15.bin"
+          ],
+          "root": {
+            "cab": "CAB-13405aaf0ee5c6a017a26b1c94d1c85a",
+            "pathID": "8021869050816913574",
+            "class": "GameObject",
+            "rawSHA256": "a0244f8ad9ef1d9e65fd934885f482c900e64c0adc053b343ac8cd1b17b2aabe"
+          },
+          "snapshot": {
+            "path": "art-source/hex005/enemy/original-prefabs.json.gz",
+            "sha256": "151acb9928b6ee8a393773793569661d21fd62d333ced7447a017f0f74de98d9",
+            "bytes": 306804
+          }
+        },
+        {
+          "asset": "dyn/battle/prefabs/effects/enemy_atkspd_attack_trail_01.prefab",
+          "bundle": "pkgrps/btl_pfb_fx_enemy_0.ab",
+          "dependencyBundles": [
+            "[uc]shaders.ab",
+            "refs/fx/material.ab",
+            "refs/fx/sharedbattle.ab",
+            "refs/fx/texture.ab",
+            "refs/fx/texture/blood.ab",
+            "refs/fx/texture/color.ab",
+            "refs/fx/texture/fire.ab",
+            "refs/fx/texture/flipbook.ab",
+            "refs/fx/texture/flow.ab",
+            "refs/fx/texture/lighting.ab",
+            "refs/fx/texture/mask.ab",
+            "refs/fx/texture/object.ab",
+            "refs/fx/texture/overseas/char_003_kalts_sale#14.ab",
+            "refs/fx/texture/overseas/char_010_chen_sale#10.ab",
+            "refs/fx/texture/overseas/char_103_angel_sale#8.ab",
+            "refs/fx/texture/overseas/char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/overseas/live2d/dyn_char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/pattern.ab",
+            "refs/fx/texture/ray.ab",
+            "refs/fx/texture/smoke.ab",
+            "refs/fx/texture/star.ab",
+            "refs/fx/texture/trail.ab",
+            "refs/fx/texture/ui.ab",
+            "refs/fx/texture/vein.ab",
+            "refs/fx/texture/water.ab",
+            "anon/e553a7736ee5daa079938ed261d3d1ca.bin",
+            "anon/0b738100861f7f4eccf257f5451b2c15.bin"
+          ],
+          "root": {
+            "cab": "CAB-13405aaf0ee5c6a017a26b1c94d1c85a",
+            "pathID": "9146898725179759555",
+            "class": "GameObject",
+            "rawSHA256": "4d49babbbe5d2a8e86d4bdcb310164b897856d8a53c060735d1a3364a126c890"
+          },
+          "snapshot": {
+            "path": "art-source/hex005/enemy/original-prefabs.json.gz",
+            "sha256": "151acb9928b6ee8a393773793569661d21fd62d333ced7447a017f0f74de98d9",
+            "bytes": 306804
+          }
+        }
+      ],
+      "preview": {
+        "path": "art-source/hex005/enemy/previews/EP05-source-textures.png",
+        "sha256": "c8f3cc2814b14e0c48c6c20798659fb3f7096f8b8bedc13f3ea0e2e975d56321",
+        "bytes": 155317,
+        "kind": "native-flight-hit-texture-contact-sheet-not-rendered-particle-animation"
+      },
+      "icon": {
+        "path": "art-source/hex005/enemy/icons/enemy_1145_atkspd.png",
+        "sha256": "d4772e3050930137e3b6e3b8601dc102b213daefd7d006fac80fea962f659e75",
+        "bytes": 43453,
+        "cab": "CAB-590f959ae9527de7d681e325509a7674",
+        "pathID": "5715143080107042167",
+        "class": "Sprite",
+        "rawSHA256": "9cf88ec8b696d7110ceb96f40e002fd849fe193ddeabe2d6ba502d744acde756",
+        "kind": "native-enemy-handbook-portrait-not-projectile-icon",
+        "sourceBundle": "spritepack/icon_enemies_2.ab",
+        "sourceBundleSHA256": "09954dbea0bf74d47e09e67b1418c673d365ad9466506229dd5f5b14b1f621fa"
+      },
+      "audio": [],
+      "proofs": {
+        "nativeEnemyAttack": {
+          "asset": "dyn/battle/prefabs/enemies/enemy_1145_atkspd.prefab",
+          "bundle": "battle/enm_pfb_7.ab",
+          "bundleSHA256": "8ee31c5867a7da03f7b379f486a3f2253b1d40487b728587855619d93d9cca74",
+          "root": {
+            "cab": "CAB-b3d9fed720d2cf9530017b9093a8f1e4",
+            "pathID": "3799329452235361751",
+            "class": "GameObject",
+            "rawSHA256": "89c0c44bf3b130c82899d248bf3097bcde3a5b4cb43d8f905f5212447474c0a5"
+          },
+          "attacks": [
+            {
+              "mode": {
+                "cab": "CAB-b3d9fed720d2cf9530017b9093a8f1e4",
+                "pathID": "-6830808081018516009",
+                "class": "MonoBehaviour",
+                "rawSHA256": "d65c9da77e62022f4a9aa0bd67325321916ae90472458ecde5cc86c305c30d54"
+              },
+              "attack": {
+                "cab": "CAB-b3d9fed720d2cf9530017b9093a8f1e4",
+                "pathID": "-8294468596566061609",
+                "class": "MonoBehaviour",
+                "rawSHA256": "a2ccc6323748c3a508483cce79356b03c6376a9535b0610742964597da593a88"
+              },
+              "tree": {
+                "m_GameObject": {
+                  "m_FileID": 0,
+                  "m_PathID": "3567490758390648279"
+                },
+                "m_Enabled": 1,
+                "m_Script": {
+                  "m_FileID": 1,
+                  "m_PathID": "-3698736381282439861"
+                },
+                "m_Name": "",
+                "_selector": {
+                  "m_FileID": 0,
+                  "m_PathID": "0"
+                },
+                "_metadata": {
+                  "namedAsAlias": "",
+                  "blackboardPrefix": ""
+                },
+                "_overrideSignalId": "",
+                "_interruptAbilityOnDetach": 0,
+                "_attachPassiveBuffsOnDummy": 1,
+                "_ignoreIfOwnerDead": 0,
+                "_forceAsDmgOrHealAbility": 0,
+                "_waitForAttackEvent": 1,
+                "_interuptIfTargetDead": 0,
+                "_resetCdStrategy": 1,
+                "_selectTargetSource": 2,
+                "_selectTargetTiming": 0,
+                "_timeMode": 0,
+                "_alwaysIncludeTarget": 1,
+                "_allowNoTarget": 0,
+                "_animKey": "Attack",
+                "_endAnimKey": "Idle",
+                "_downAnimKey": "",
+                "_downEndAnimKey": "",
+                "_upAnimKey": "",
+                "_upEndAnimKey": "",
+                "_cooldown": 0.0,
+                "_cooldownKey": "duration",
+                "_preDelay": 0.0,
+                "_escapeTime": 0.0,
+                "_faceToTarget": 1,
+                "_faceToDefault": 0,
+                "_faceToFront": 0,
+                "_faceToFirstCastTarget": 0,
+                "_checkFaceToFirstCastTargetDownAttack": 0,
+                "_forceFaceToDirection": 0,
+                "_activeBuffs": [],
+                "_maxAnimScale": 1.0,
+                "_onlyPlayEndAnimWhenIsLastAbility": 0,
+                "_ignorePalsyInterrupt": 0,
+                "_affectedBySlowDown": 1,
+                "_atkScale": 1.0,
+                "_atkScaleKey": "atk_scale",
+                "_attackType": 0,
+                "_elementDamageType": 0,
+                "_epDamageRatio": 0.0,
+                "_useDynamicAttackType": 1,
+                "_deliveryParaWhenReplaceActionNode": 0,
+                "_projectileKey": "projectile_enemy_atkspd",
+                "_mountPointType": 2,
+                "_useMountGroup": 0,
+                "_mountGroup": {
+                  "loopType": 0,
+                  "mountPoints": []
+                },
+                "_damageType": 1,
+                "_waitForProjectileInvalid": 0,
+                "_notClearProjectileWhenCastEnd": 0,
+                "_fireAttackFinishWhenProjectileInvalid": 0,
+                "_minPostDelayWhenProjectileInvalid": 0.0,
+                "_waitForAnimEndWhenProjectileInvalid": 0,
+                "_projectileDestination": 0,
+                "_extraDamageType": 0,
+                "_emitToInputPosWhenTargetIsInvalid": 0,
+                "_emitToInputRootTileWhenTargetIsInvalid": 0,
+                "_useCachedAtkOnly": 0,
+                "_transferSource": 0,
+                "_extraProjectileKeys": [],
+                "_fireCreateProjectileEvent": 0,
+                "_additionalTimes": 1,
+                "_triggerDelta": 0.20000000298023224,
+                "_waitAttackEventForAllAttacks": 0,
+                "_additionalProjectile": "",
+                "_useMultiAdditionalProjectiles": 0,
+                "_additionalProjectiles": [],
+                "_enableMountPointGroup": 0,
+                "_mountPointGroup": [],
+                "_onlyFeedActionsToFirstOne": 0,
+                "_onlyTrigAudioSignalForFirstOne": 0,
+                "_limitToOneTargetAfterFirstRound": 0,
+                "_splitDamage": 1,
+                "_addSpellCntToSignalId": 0,
+                "_addSpellCntToLastSignalId": 0,
+                "_onlyFeedActiveBuffToLastOne": 0,
+                "_onlyFeedActiveBuffToFirstOne": 0,
+                "_refreshTimesOnCastStart": 0,
+                "_castToFirstRoundTargetLocationsAtProjectileBirth": 0,
+                "_hookTheLastProjectile": ""
+              }
+            }
+          ]
+        },
+        "nativeProjectileBindings": [
+          {
+            "asset": "dyn/battle/prefabs/[uc]projectiles/projectile_enemy_atkspd.prefab",
+            "root": {
+              "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+              "pathID": "6195346852166086629",
+              "class": "GameObject",
+              "rawSHA256": "08b434bb81f1e7749c9436a6b5f085c7bf07b15a7fb069075af58454539f7ae2"
+            },
+            "components": [
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "-3650590499118862363",
+                  "class": "Transform",
+                  "rawSHA256": "0330516b689fb7c1c40f3578ab1b8a216412fda9ebfd0fbc82a7f4176650b4ca"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "6195346852166086629"
+                  },
+                  "m_LocalRotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                  },
+                  "m_LocalPosition": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "m_LocalScale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                  },
+                  "m_Children": [
+                    {
+                      "m_FileID": 0,
+                      "m_PathID": "3873351501152235493"
+                    }
+                  ],
+                  "m_Father": {
+                    "m_FileID": 0,
+                    "m_PathID": "0"
+                  }
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "1976298064953126885",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "139c0e82fe60efa79dfeee46fe50a75b68c44fce97e32ca832746f812d802855"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "6195346852166086629"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "-8797129986015012478"
+                  },
+                  "m_Name": "",
+                  "_randomDelayToBorn": 0.0,
+                  "_randomDelayToBornKey": "",
+                  "_bodyTransform": {
+                    "m_FileID": 0,
+                    "m_PathID": "3873351501152235493"
+                  },
+                  "_keepAlreadyHitTime": -1.0,
+                  "_mainEffect": "enemy_atkspd_attack_trail_01",
+                  "_clearMainEffectWhenReached": 0,
+                  "_actionController": {
+                    "_detachBuffsWhenTargetLeave": 0,
+                    "_detachAllBuffsWhenStopped": 0,
+                    "_onlyAddBuffsToTraceTarget": 0,
+                    "_onlyAddBuffsToTargetOnce": 0,
+                    "_dontAddBuffs": 0,
+                    "_excludeAttachments": 0,
+                    "_useSelfBlackboard": 0,
+                    "_extraBuffsInTheEnd": [],
+                    "_useExtraBuffsWhenStopHit": 0,
+                    "_addExtraBuffsWhenReached": 0,
+                    "_detachAllExtraBuffsWhenStopped": 0
+                  },
+                  "_fixDealHitTargetLeft": 0,
+                  "_stopGraphicProjectileWhenClearMainEffect": 0,
+                  "_overrideAudioSignal": "",
+                  "_fireProjectileReachedEvent": 0,
+                  "_eliminatableStatus": 0,
+                  "_movementAdjustableStatus": 0,
+                  "_managedBySource": 0,
+                  "_projectileType": 0,
+                  "_containsChildrenBehaviours": 0,
+                  "_canHitSameTargetMultipleTimes": 0,
+                  "_lifeTimeType": 1,
+                  "_lifeTime": 10.0,
+                  "_getLifeTimeFromBB": 0,
+                  "_hitNumType": 2,
+                  "_maxHitNum": 1,
+                  "_getMaxHitNumFromBB": 0,
+                  "_maxHitNumBBKey": "",
+                  "_stopAfterMaxHit": 1,
+                  "_stopAfterFirstHit": 0,
+                  "_stopWhenSourceInvalid": 0,
+                  "_alwaysHitTraceTargetInTheEnd": 1,
+                  "_alwaysHitTraceTargetWhenReached": 0,
+                  "_alwaysReachInTheEnd": 0,
+                  "_limitedMaxHitNumToSourceBlockedCnt": 0,
+                  "_allowZeroBlockCntLimit": 0
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "463898152778444773",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "ea46ee4f6bfe35b7f66549c79f75eef328db03a0c6d5ade362c048fe898a40a0"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "6195346852166086629"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "6834194400804168919"
+                  },
+                  "m_Name": "",
+                  "_effectsWhenStart": [],
+                  "_effectsWhenReached": [],
+                  "_effectsWhenHit": [
+                    "enemy_atkspd_attack_hit"
+                  ],
+                  "_effectsToTargetWhenStart": [],
+                  "_effectsToTileWhenStart": [],
+                  "_effectsWhenStop": [],
+                  "_effectOnTrigger": [],
+                  "_replaceHitEffectAfterFirstHit": 0,
+                  "_repalceEffectsWhenHit": [],
+                  "_onlyPlayHitEffectOnTraceTarget": 1,
+                  "_onlyPlayHitEffectOnNotTraceTarget": 0,
+                  "_onlyPlayHitEffectOnce": 0,
+                  "_clearHitEffectOnStop": 0,
+                  "_clearPlayEffectOnStop": 0,
+                  "_clearEffectsOnTileOnStop": 0,
+                  "_clearReachedEffectWhenStop": 0,
+                  "_alwaysPlayStartEffects": 0,
+                  "_playStartEffectOnlyOnProjectile": 0,
+                  "_useSourceFaceVector": 0,
+                  "_useSourceFaceVectorOnHit": 0,
+                  "_useSourceFaceVectorOnStart": 0,
+                  "_forceReachTargetGround": 0,
+                  "_followTargetGround": 0,
+                  "_replaceMainEffectWhenReach": 0,
+                  "_mainEffectToReplace": "",
+                  "_useTraceTargetWhenReach": 0,
+                  "_setReachEffectOnProjectile": 0,
+                  "_syncEffectScaleViaProjectile": 0
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "-6248777229207097371",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "ec0f7bc7b0cdf0d4a6c408e3b937ce599de43f46577581e35b9efd4ddb115d5c"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "6195346852166086629"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "-3494225671239136090"
+                  },
+                  "m_Name": "",
+                  "_targetOptions": {
+                    "targetSide": 2,
+                    "targetMotion": 3,
+                    "targetCategory": 1,
+                    "enableAdvancedOptions": 1,
+                    "ignoreTargetFree": 0,
+                    "ignoreAllyTargetFree": 0,
+                    "ignoreHealFree": 0,
+                    "ignoreMotionMode": 0,
+                    "ignoreTargetSide": 0,
+                    "excludeSomeAbnormalFlags": 0,
+                    "containSomeAbnormalFlags": 0,
+                    "excludeAbnormalFlag": 0,
+                    "containAbnormalFlag": 0,
+                    "purposeMask": 0,
+                    "professionMask": 0,
+                    "checkUnitType": 0,
+                    "unitTypeMask": 0,
+                    "onlyIgnoreSomeOfTargetFreeCase": 0,
+                    "abnormalFlag": 0,
+                    "abnormalCombo": 0
+                  },
+                  "_goThroughWall": 1,
+                  "_onlyCheckHitWhenReachTarget": 1,
+                  "_onlyCheckHitWhenStop": 0,
+                  "_canFlyThroughTheDeathArea": 0,
+                  "_exceptTraceTarget": 0,
+                  "_overridePurposeMaskWithTargetOptions": 0,
+                  "_rangeToLoad": {
+                    "m_FileID": 0,
+                    "m_PathID": "0"
+                  },
+                  "_onlyTraceTarget": 0,
+                  "_ignoreCamouflage": 1,
+                  "_ignoreRangeScale": 0,
+                  "_exceptSource": 0,
+                  "_mergeTraceTargetMotion": 0,
+                  "_markReachedOnlyWhenTargetEnter": 0,
+                  "_exceptFlyCharacter": 0,
+                  "_dontCheckTargetLeft": 0,
+                  "_checkHitRange": 0,
+                  "_hitRangePurposeMask": 0
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "2411951811490983909",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "f72f2d41ba57657f9f0e243c93a8b18d2c81ed7ed4b82c1bee029a94795825dc"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "6195346852166086629"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "-1429203677512073985"
+                  },
+                  "m_Name": "",
+                  "_rotateToTarget": 1,
+                  "_forceReachedWhenTimeup": 1,
+                  "_useSourceDirection": 0,
+                  "_useTargetDirection": 0,
+                  "_useStartToTarget": 0,
+                  "_awayFromSourceAsDirection": 0,
+                  "_flyToTargetLocationOnly": 0,
+                  "_useSourceDirectionRandomArcAngleStart": 0,
+                  "_useSourceToTargetRandomArcAngleStart": 0,
+                  "_useSourceDirectionArcAngleWithRatio": 0,
+                  "_useSourceToTargetArcAngleWithRatio": 0,
+                  "_sourceDirectionArcAngleRatio": 0.0,
+                  "_sourceToTargetArcAngle": 0.0,
+                  "_adjustSourceToTargetArcAngleBySourceFace": 0,
+                  "_flyToPredefinedLocation": 0,
+                  "_predefinedLocation": 0,
+                  "_freezeRotationZ": 0,
+                  "_freezeRotationXY": 0,
+                  "_exactMatchCameraForward": 0,
+                  "_resetToTargetPosWhenReached": 0,
+                  "_resetToTracetargetMapPosV3": 0,
+                  "_handleWithIBuildableTarget": 0,
+                  "_forceResetToTargetPosWhenReached": 0,
+                  "_fixProjectileZWhenReached": 0,
+                  "_fixOnProjectileReached": 0,
+                  "_onlyReachedInTime": 0.0,
+                  "_moveType": 1,
+                  "_moveTypeData": {
+                    "data": []
+                  },
+                  "_speed": 5.0,
+                  "_speedKey": "",
+                  "_distance": 0.0,
+                  "_comeBack": 0,
+                  "_comeBackSpeedScale": 0.25,
+                  "_delayToStart": 0.0,
+                  "_delayAfterReached": 0.0,
+                  "_delayToReachAfterHit": 0.0,
+                  "_clearTraceTargetWhenReached": 1,
+                  "_updateDelayTimeOnlyOnce": 0,
+                  "_skipSmoothLerpDirection": 0,
+                  "_addInertia": 0,
+                  "_turnSpeed": 0.0,
+                  "_useDynamicSpeed": 0,
+                  "_deltaSpeedPerSec": 0.0,
+                  "_finalSpeed": 0.0,
+                  "_randomOffset": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "_forceUseTargetMountPoint": 0,
+                  "_rotateToTargetOnDelayToStart": 0,
+                  "_drawFuncTurnAndWaveDebugLine": 0,
+                  "_fixProjectileHasReached": 0
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "3812094750066454501",
+                  "class": "BoxCollider2D",
+                  "rawSHA256": "ecdc6f9e88ebdd8cecd621ee2523b8a057f9830e6943d202c5bd47ff62883b55"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "6195346852166086629"
+                  },
+                  "m_Enabled": 1,
+                  "m_Density": 1.0,
+                  "m_Material": {
+                    "m_FileID": 0,
+                    "m_PathID": "0"
+                  },
+                  "m_IsTrigger": false,
+                  "m_UsedByEffector": false,
+                  "m_UsedByComposite": false,
+                  "m_Offset": {
+                    "x": 0.0,
+                    "y": 0.0
+                  },
+                  "m_SpriteTilingProperty": {
+                    "border": {
+                      "x": 0.0,
+                      "y": 0.0,
+                      "z": 0.0,
+                      "w": 0.0
+                    },
+                    "pivot": {
+                      "x": 0.0,
+                      "y": 0.0
+                    },
+                    "oldSize": {
+                      "x": 0.0,
+                      "y": 0.0
+                    },
+                    "newSize": {
+                      "x": 0.0,
+                      "y": 0.0
+                    },
+                    "adaptiveTilingThreshold": 0.0,
+                    "drawMode": 0,
+                    "adaptiveTiling": false
+                  },
+                  "m_AutoTiling": false,
+                  "m_Size": {
+                    "x": 3.0,
+                    "y": 3.0
+                  },
+                  "m_EdgeRadius": 0.0
+                }
+              }
+            ],
+            "effectKeys": [
+              "enemy_atkspd_attack_hit",
+              "enemy_atkspd_attack_trail_01"
+            ]
+          }
+        ],
+        "textureReferences": [
+          "CAB-13405aaf0ee5c6a017a26b1c94d1c85a:-4231807521101442749",
+          "CAB-1512fc0efbde6852b5d5a28ec9cec589:4141639981369650052",
+          "CAB-38dfd52763d3e93a929240c854b1fb51:-2068775365030512164",
+          "CAB-3fcda8e432a735264d43b49ecbf8fbee:-1015004102777940569",
+          "CAB-3fcda8e432a735264d43b49ecbf8fbee:-1074696917881622342",
+          "CAB-3fcda8e432a735264d43b49ecbf8fbee:-5610505625847371847",
+          "CAB-3fcda8e432a735264d43b49ecbf8fbee:3799237385453018689",
+          "CAB-895a9c6afcb47c5c7f43c8589b1fe2fc:-6594314517349497333",
+          "CAB-967586173c51ac60f86de17c3e4b1a32:5681093337556782924",
+          "CAB-b2739f24071ea30492cad3b1c540173a:-5167899338068653716",
+          "CAB-c2c688f710a565b7cce0cc93f7bd219f:-1623490875746212900",
+          "CAB-c2c688f710a565b7cce0cc93f7bd219f:-7930891676403400560",
+          "CAB-c2c688f710a565b7cce0cc93f7bd219f:786820213512963680",
+          "CAB-fe644cd0cf84f312dc9d6de3bfc17d34:-1306121938919333102"
+        ],
+        "sourceIdentity": "PRTS enemy page model id agrees with local prefab / native handbook portrait id."
+      },
+      "limitations": [
+        "未接入游戏；未完整重建 Unity 粒子、混合材质、运动曲线或实际命中时序。",
+        "音效仅作原生同名候选，未试听，未确认音频事件与各阶段一一对应。",
+        "卡面头像为原生来源单位图鉴图标，不是原生弹体图标。",
+        "当前定向音频扫描未定位同名攻击/命中样本，需补查音频事件。"
+      ]
+    },
+    {
+      "id": "EP06",
+      "name": "深溟喷溅者的喷吐物",
+      "sourceURL": "https://prts.wiki/w/深溟喷溅者",
+      "original": "深溟喷溅者",
+      "enemyCode": "enemy_1233_dsshtr",
+      "sourceLocation": "特殊玩法·保全派驻/活动",
+      "description": "深溟喷溅者的远程喷吐；原作可同时攻击多个目标，能跨距离攻击溟痕上的单位。已定位单发弹体、轨迹和命中，原生弹速 10；溟痕规则不随贴图自动继承。",
+      "nativeRoots": [
+        {
+          "asset": "dyn/battle/prefabs/[uc]projectiles/projectile_enemy_dsshtr.prefab",
+          "bundle": "battle/prefabs/[uc]projectiles.ab",
+          "dependencyBundles": [
+            "[uc]shaders.ab",
+            "arts/[pack]common.ab",
+            "arts/ui/[uc]battlecommon.ab",
+            "arts/ui/[uc]fxcommon.ab",
+            "battle/[pack]common.ab",
+            "anon/6b47e416a75e403ef16a6730a1c790f0.bin",
+            "refs/fx/material.ab",
+            "refs/fx/texture/blood.ab",
+            "refs/fx/texture/fire.ab",
+            "refs/fx/texture/flipbook.ab",
+            "refs/fx/texture/flow.ab",
+            "refs/fx/texture/lighting.ab",
+            "refs/fx/texture/mask.ab",
+            "refs/fx/texture/object.ab",
+            "refs/fx/texture/ray.ab",
+            "refs/fx/texture/smoke.ab",
+            "refs/fx/texture/star.ab",
+            "refs/fx/texture/trail.ab",
+            "refs/fx/texture/vein.ab",
+            "refs/fx/texture/water.ab",
+            "anon/e553a7736ee5daa079938ed261d3d1ca.bin",
+            "anon/0b738100861f7f4eccf257f5451b2c15.bin"
+          ],
+          "root": {
+            "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+            "pathID": "-7530198892552810927",
+            "class": "GameObject",
+            "rawSHA256": "7561a71c5a2f02f069d160189b8ca8499d4e40d64279d39ae5510d7a8b18f52f"
+          },
+          "snapshot": {
+            "path": "art-source/hex005/enemy/original-prefabs.json.gz",
+            "sha256": "151acb9928b6ee8a393773793569661d21fd62d333ced7447a017f0f74de98d9",
+            "bytes": 306804
+          }
+        },
+        {
+          "asset": "dyn/battle/prefabs/effects/enemy_dsshtr_attack_hit.prefab",
+          "bundle": "pkgrps/btl_pfb_fx_enemy_4.ab",
+          "dependencyBundles": [
+            "[uc]shaders.ab",
+            "refs/fx/material.ab",
+            "refs/fx/sharedbattle.ab",
+            "refs/fx/texture.ab",
+            "refs/fx/texture/blood.ab",
+            "refs/fx/texture/color.ab",
+            "refs/fx/texture/fire.ab",
+            "refs/fx/texture/flipbook.ab",
+            "refs/fx/texture/flow.ab",
+            "refs/fx/texture/lighting.ab",
+            "refs/fx/texture/mask.ab",
+            "refs/fx/texture/object.ab",
+            "refs/fx/texture/overseas/char_003_kalts_sale#14.ab",
+            "refs/fx/texture/overseas/char_010_chen_sale#10.ab",
+            "refs/fx/texture/overseas/char_103_angel_sale#8.ab",
+            "refs/fx/texture/overseas/char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/overseas/live2d/dyn_char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/pattern.ab",
+            "refs/fx/texture/ray.ab",
+            "refs/fx/texture/smoke.ab",
+            "refs/fx/texture/star.ab",
+            "refs/fx/texture/trail.ab",
+            "refs/fx/texture/ui.ab",
+            "refs/fx/texture/vein.ab",
+            "refs/fx/texture/water.ab",
+            "anon/e553a7736ee5daa079938ed261d3d1ca.bin",
+            "anon/0b738100861f7f4eccf257f5451b2c15.bin"
+          ],
+          "root": {
+            "cab": "CAB-c70b194e693cc82ad5d0c38eab7b4097",
+            "pathID": "-2359970894795864982",
+            "class": "GameObject",
+            "rawSHA256": "f06440e11c17fda0005260e57eed0a5bcde09a07806f36c3df3b380f6ad16653"
+          },
+          "snapshot": {
+            "path": "art-source/hex005/enemy/original-prefabs.json.gz",
+            "sha256": "151acb9928b6ee8a393773793569661d21fd62d333ced7447a017f0f74de98d9",
+            "bytes": 306804
+          }
+        },
+        {
+          "asset": "dyn/battle/prefabs/effects/enemy_dsshtr_attack_trail.prefab",
+          "bundle": "pkgrps/btl_pfb_fx_enemy_4.ab",
+          "dependencyBundles": [
+            "[uc]shaders.ab",
+            "refs/fx/material.ab",
+            "refs/fx/sharedbattle.ab",
+            "refs/fx/texture.ab",
+            "refs/fx/texture/blood.ab",
+            "refs/fx/texture/color.ab",
+            "refs/fx/texture/fire.ab",
+            "refs/fx/texture/flipbook.ab",
+            "refs/fx/texture/flow.ab",
+            "refs/fx/texture/lighting.ab",
+            "refs/fx/texture/mask.ab",
+            "refs/fx/texture/object.ab",
+            "refs/fx/texture/overseas/char_003_kalts_sale#14.ab",
+            "refs/fx/texture/overseas/char_010_chen_sale#10.ab",
+            "refs/fx/texture/overseas/char_103_angel_sale#8.ab",
+            "refs/fx/texture/overseas/char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/overseas/live2d/dyn_char_1037_amiya3_sale#13.ab",
+            "refs/fx/texture/pattern.ab",
+            "refs/fx/texture/ray.ab",
+            "refs/fx/texture/smoke.ab",
+            "refs/fx/texture/star.ab",
+            "refs/fx/texture/trail.ab",
+            "refs/fx/texture/ui.ab",
+            "refs/fx/texture/vein.ab",
+            "refs/fx/texture/water.ab",
+            "anon/e553a7736ee5daa079938ed261d3d1ca.bin",
+            "anon/0b738100861f7f4eccf257f5451b2c15.bin"
+          ],
+          "root": {
+            "cab": "CAB-c70b194e693cc82ad5d0c38eab7b4097",
+            "pathID": "-57826495577114620",
+            "class": "GameObject",
+            "rawSHA256": "28f3ae31f7175c233df4627684346f27fe1fa052893be367b6af376b2c6cad38"
+          },
+          "snapshot": {
+            "path": "art-source/hex005/enemy/original-prefabs.json.gz",
+            "sha256": "151acb9928b6ee8a393773793569661d21fd62d333ced7447a017f0f74de98d9",
+            "bytes": 306804
+          }
+        }
+      ],
+      "preview": {
+        "path": "art-source/hex005/enemy/previews/EP06-source-textures.png",
+        "sha256": "8deab6a323e9d710d2d0158c5b6fcb2ad390bb092435d38150aa1a88cdf7aa96",
+        "bytes": 56201,
+        "kind": "native-flight-hit-texture-contact-sheet-not-rendered-particle-animation"
+      },
+      "icon": {
+        "path": "art-source/hex005/enemy/icons/enemy_1233_dsshtr.png",
+        "sha256": "c910d1e48f586baa7cbc63f5b39538f1bae7531cba8e309f5468a1f32a3c4ca0",
+        "bytes": 45452,
+        "cab": "CAB-590f959ae9527de7d681e325509a7674",
+        "pathID": "3518640854492554257",
+        "class": "Sprite",
+        "rawSHA256": "b7f9fa9d87b92a97df34b71981defbc78101b9be57f485efe2c600f6caeaf279",
+        "kind": "native-enemy-handbook-portrait-not-projectile-icon",
+        "sourceBundle": "spritepack/icon_enemies_2.ab",
+        "sourceBundleSHA256": "09954dbea0bf74d47e09e67b1418c673d365ad9466506229dd5f5b14b1f621fa"
+      },
+      "audio": [],
+      "proofs": {
+        "nativeEnemyAttack": {
+          "asset": "dyn/battle/prefabs/enemies/enemy_1233_dsshtr.prefab",
+          "bundle": "battle/enm_pfb_10.ab",
+          "bundleSHA256": "7d88a8815d0947b2836c8770c0ff3c2b92645696ec5e2c9d715d6d0b18148fbb",
+          "root": {
+            "cab": "CAB-6e182f87ba5d9c6cdcc10600b3a77870",
+            "pathID": "7069208619495614000",
+            "class": "GameObject",
+            "rawSHA256": "6b1560a33c027fe21861071e3aec680aa3ae15fb39310d88d44ab7aaaf77fa6a"
+          },
+          "attacks": [
+            {
+              "mode": {
+                "cab": "CAB-6e182f87ba5d9c6cdcc10600b3a77870",
+                "pathID": "274909013584995888",
+                "class": "MonoBehaviour",
+                "rawSHA256": "74ec67661b05c8fb2a86520ac08d237ff622bafb0cb0554cf39962eff3ca0625"
+              },
+              "attack": {
+                "cab": "CAB-6e182f87ba5d9c6cdcc10600b3a77870",
+                "pathID": "-7848004161057233360",
+                "class": "MonoBehaviour",
+                "rawSHA256": "ba82ef3e9998159f52b8d47ec8a35f845c5f33ee2bd7b563e65130887931b7ab"
+              },
+              "tree": {
+                "m_GameObject": {
+                  "m_FileID": 0,
+                  "m_PathID": "-2230335309855168976"
+                },
+                "m_Enabled": 1,
+                "m_Script": {
+                  "m_FileID": 1,
+                  "m_PathID": "4156651312234227407"
+                },
+                "m_Name": "",
+                "_selector": {
+                  "m_FileID": 0,
+                  "m_PathID": "4043228079393367600"
+                },
+                "_metadata": {
+                  "namedAsAlias": "",
+                  "blackboardPrefix": ""
+                },
+                "_overrideSignalId": "",
+                "_interruptAbilityOnDetach": 0,
+                "_attachPassiveBuffsOnDummy": 1,
+                "_ignoreIfOwnerDead": 0,
+                "_forceAsDmgOrHealAbility": 0,
+                "_waitForAttackEvent": 1,
+                "_interuptIfTargetDead": 0,
+                "_resetCdStrategy": 1,
+                "_selectTargetSource": 1,
+                "_selectTargetTiming": 0,
+                "_timeMode": 0,
+                "_alwaysIncludeTarget": 1,
+                "_allowNoTarget": 0,
+                "_animKey": "Attack",
+                "_endAnimKey": "Idle",
+                "_downAnimKey": "",
+                "_downEndAnimKey": "",
+                "_upAnimKey": "",
+                "_upEndAnimKey": "",
+                "_cooldown": 0.0,
+                "_cooldownKey": "duration",
+                "_preDelay": 0.0,
+                "_escapeTime": 0.0,
+                "_faceToTarget": 1,
+                "_faceToDefault": 0,
+                "_faceToFront": 0,
+                "_faceToFirstCastTarget": 0,
+                "_checkFaceToFirstCastTargetDownAttack": 0,
+                "_forceFaceToDirection": 0,
+                "_activeBuffs": [],
+                "_maxAnimScale": 1.0,
+                "_onlyPlayEndAnimWhenIsLastAbility": 0,
+                "_ignorePalsyInterrupt": 0,
+                "_affectedBySlowDown": 1,
+                "_atkScale": 1.0,
+                "_atkScaleKey": "atk_scale",
+                "_attackType": 1,
+                "_elementDamageType": 0,
+                "_epDamageRatio": 0.0,
+                "_useDynamicAttackType": 0,
+                "_deliveryParaWhenReplaceActionNode": 0,
+                "_projectileKey": "projectile_enemy_dsshtr",
+                "_mountPointType": 2,
+                "_useMountGroup": 0,
+                "_mountGroup": {
+                  "loopType": 0,
+                  "mountPoints": []
+                },
+                "_damageType": 1,
+                "_waitForProjectileInvalid": 0,
+                "_notClearProjectileWhenCastEnd": 0,
+                "_fireAttackFinishWhenProjectileInvalid": 0,
+                "_minPostDelayWhenProjectileInvalid": 0.0,
+                "_waitForAnimEndWhenProjectileInvalid": 0,
+                "_projectileDestination": 0,
+                "_extraDamageType": 0,
+                "_emitToInputPosWhenTargetIsInvalid": 0,
+                "_emitToInputRootTileWhenTargetIsInvalid": 0,
+                "_useCachedAtkOnly": 0,
+                "_transferSource": 0,
+                "_extraProjectileKeys": [],
+                "_fireCreateProjectileEvent": 0
+              }
+            }
+          ]
+        },
+        "nativeProjectileBindings": [
+          {
+            "asset": "dyn/battle/prefabs/[uc]projectiles/projectile_enemy_dsshtr.prefab",
+            "root": {
+              "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+              "pathID": "-7530198892552810927",
+              "class": "GameObject",
+              "rawSHA256": "7561a71c5a2f02f069d160189b8ca8499d4e40d64279d39ae5510d7a8b18f52f"
+            },
+            "components": [
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "-5991836483528978863",
+                  "class": "Transform",
+                  "rawSHA256": "2f6e277dd429cfd36a22bbfcddece23d93b40733075a5f47247d35cc811a6d86"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "-7530198892552810927"
+                  },
+                  "m_LocalRotation": {
+                    "x": -0.0,
+                    "y": -0.0,
+                    "z": -0.0,
+                    "w": 1.0
+                  },
+                  "m_LocalPosition": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "m_LocalScale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                  },
+                  "m_Children": [],
+                  "m_Father": {
+                    "m_FileID": 0,
+                    "m_PathID": "0"
+                  }
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "-8457068279068389807",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "4645f1921e85bb4e1e65d97038a05cd410aab010d7cd971829407f4b09ce90c4"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "-7530198892552810927"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "-8797129986015012478"
+                  },
+                  "m_Name": "",
+                  "_randomDelayToBorn": 0.0,
+                  "_randomDelayToBornKey": "",
+                  "_bodyTransform": {
+                    "m_FileID": 0,
+                    "m_PathID": "-5991836483528978863"
+                  },
+                  "_keepAlreadyHitTime": -1.0,
+                  "_mainEffect": "enemy_dsshtr_attack_trail",
+                  "_clearMainEffectWhenReached": 0,
+                  "_actionController": {
+                    "_detachBuffsWhenTargetLeave": 0,
+                    "_detachAllBuffsWhenStopped": 0,
+                    "_onlyAddBuffsToTraceTarget": 0,
+                    "_onlyAddBuffsToTargetOnce": 0,
+                    "_dontAddBuffs": 0,
+                    "_excludeAttachments": 0,
+                    "_useSelfBlackboard": 0,
+                    "_extraBuffsInTheEnd": [],
+                    "_useExtraBuffsWhenStopHit": 0,
+                    "_addExtraBuffsWhenReached": 0,
+                    "_detachAllExtraBuffsWhenStopped": 0
+                  },
+                  "_fixDealHitTargetLeft": 0,
+                  "_stopGraphicProjectileWhenClearMainEffect": 0,
+                  "_overrideAudioSignal": "",
+                  "_fireProjectileReachedEvent": 0,
+                  "_eliminatableStatus": 0,
+                  "_movementAdjustableStatus": 0,
+                  "_managedBySource": 0,
+                  "_projectileType": 0,
+                  "_containsChildrenBehaviours": 0,
+                  "_canHitSameTargetMultipleTimes": 0,
+                  "_lifeTimeType": 1,
+                  "_lifeTime": 5.0,
+                  "_getLifeTimeFromBB": 0,
+                  "_hitNumType": 1,
+                  "_maxHitNum": 1,
+                  "_getMaxHitNumFromBB": 0,
+                  "_maxHitNumBBKey": "",
+                  "_stopAfterMaxHit": 1,
+                  "_stopAfterFirstHit": 0,
+                  "_stopWhenSourceInvalid": 0,
+                  "_alwaysHitTraceTargetInTheEnd": 1,
+                  "_alwaysHitTraceTargetWhenReached": 0,
+                  "_alwaysReachInTheEnd": 0,
+                  "_limitedMaxHitNumToSourceBlockedCnt": 0,
+                  "_allowZeroBlockCntLimit": 0
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "8687191332253765201",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "11ff30c175b0a43a6cc21402395ad2cd12017e5471def75f680b718f3ca34214"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "-7530198892552810927"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "6834194400804168919"
+                  },
+                  "m_Name": "",
+                  "_effectsWhenStart": [],
+                  "_effectsWhenReached": [],
+                  "_effectsWhenHit": [
+                    "enemy_dsshtr_attack_hit"
+                  ],
+                  "_effectsToTargetWhenStart": [],
+                  "_effectsToTileWhenStart": [],
+                  "_effectsWhenStop": [],
+                  "_effectOnTrigger": [],
+                  "_replaceHitEffectAfterFirstHit": 0,
+                  "_repalceEffectsWhenHit": [],
+                  "_onlyPlayHitEffectOnTraceTarget": 0,
+                  "_onlyPlayHitEffectOnNotTraceTarget": 0,
+                  "_onlyPlayHitEffectOnce": 0,
+                  "_clearHitEffectOnStop": 0,
+                  "_clearPlayEffectOnStop": 0,
+                  "_clearEffectsOnTileOnStop": 0,
+                  "_clearReachedEffectWhenStop": 0,
+                  "_alwaysPlayStartEffects": 1,
+                  "_playStartEffectOnlyOnProjectile": 0,
+                  "_useSourceFaceVector": 0,
+                  "_useSourceFaceVectorOnHit": 0,
+                  "_useSourceFaceVectorOnStart": 0,
+                  "_forceReachTargetGround": 0,
+                  "_followTargetGround": 0,
+                  "_replaceMainEffectWhenReach": 0,
+                  "_mainEffectToReplace": "",
+                  "_useTraceTargetWhenReach": 0,
+                  "_setReachEffectOnProjectile": 0,
+                  "_syncEffectScaleViaProjectile": 0
+                }
+              },
+              {
+                "object": {
+                  "cab": "CAB-34af01ecb5d2ad63aca01b6e0d71279d",
+                  "pathID": "-2851382987048710575",
+                  "class": "MonoBehaviour",
+                  "rawSHA256": "861334f7691c6e3e8c5002ee3ef26fbb6f6ff906c5bb6a6839a07f481035e9e5"
+                },
+                "tree": {
+                  "m_GameObject": {
+                    "m_FileID": 0,
+                    "m_PathID": "-7530198892552810927"
+                  },
+                  "m_Enabled": 1,
+                  "m_Script": {
+                    "m_FileID": 1,
+                    "m_PathID": "-1429203677512073985"
+                  },
+                  "m_Name": "",
+                  "_rotateToTarget": 1,
+                  "_forceReachedWhenTimeup": 1,
+                  "_useSourceDirection": 0,
+                  "_useTargetDirection": 0,
+                  "_useStartToTarget": 0,
+                  "_awayFromSourceAsDirection": 0,
+                  "_flyToTargetLocationOnly": 0,
+                  "_useSourceDirectionRandomArcAngleStart": 0,
+                  "_useSourceToTargetRandomArcAngleStart": 0,
+                  "_useSourceDirectionArcAngleWithRatio": 0,
+                  "_useSourceToTargetArcAngleWithRatio": 0,
+                  "_sourceDirectionArcAngleRatio": 0.0,
+                  "_sourceToTargetArcAngle": 0.0,
+                  "_adjustSourceToTargetArcAngleBySourceFace": 0,
+                  "_flyToPredefinedLocation": 0,
+                  "_predefinedLocation": 0,
+                  "_freezeRotationZ": 0,
+                  "_freezeRotationXY": 0,
+                  "_exactMatchCameraForward": 0,
+                  "_resetToTargetPosWhenReached": 0,
+                  "_resetToTracetargetMapPosV3": 0,
+                  "_handleWithIBuildableTarget": 0,
+                  "_forceResetToTargetPosWhenReached": 0,
+                  "_fixProjectileZWhenReached": 0,
+                  "_fixOnProjectileReached": 0,
+                  "_onlyReachedInTime": 0.0,
+                  "_moveType": 1,
+                  "_moveTypeData": {
+                    "data": []
+                  },
+                  "_speed": 10.0,
+                  "_speedKey": "",
+                  "_distance": 0.0,
+                  "_comeBack": 0,
+                  "_comeBackSpeedScale": 0.25,
+                  "_delayToStart": 0.0,
+                  "_delayAfterReached": 0.0,
+                  "_delayToReachAfterHit": 0.0,
+                  "_clearTraceTargetWhenReached": 1,
+                  "_updateDelayTimeOnlyOnce": 0,
+                  "_skipSmoothLerpDirection": 0,
+                  "_addInertia": 0,
+                  "_turnSpeed": 0.0,
+                  "_useDynamicSpeed": 0,
+                  "_deltaSpeedPerSec": 0.0,
+                  "_finalSpeed": 0.0,
+                  "_randomOffset": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "_forceUseTargetMountPoint": 0,
+                  "_rotateToTargetOnDelayToStart": 0,
+                  "_drawFuncTurnAndWaveDebugLine": 0,
+                  "_fixProjectileHasReached": 0
+                }
+              }
+            ],
+            "effectKeys": [
+              "enemy_dsshtr_attack_hit",
+              "enemy_dsshtr_attack_trail"
+            ]
+          }
+        ],
+        "textureReferences": [
+          "CAB-3fcda8e432a735264d43b49ecbf8fbee:-1074696917881622342",
+          "CAB-3fcda8e432a735264d43b49ecbf8fbee:-6031550971575360200",
+          "CAB-967586173c51ac60f86de17c3e4b1a32:5681093337556782924",
+          "CAB-b2739f24071ea30492cad3b1c540173a:966414270833893286",
+          "CAB-fe644cd0cf84f312dc9d6de3bfc17d34:-7824191086867548184",
+          "CAB-fe644cd0cf84f312dc9d6de3bfc17d34:-7887427954279609538"
+        ],
+        "sourceIdentity": "PRTS enemy page model id agrees with local prefab / native handbook portrait id."
+      },
+      "limitations": [
+        "未接入游戏；未完整重建 Unity 粒子、混合材质、运动曲线或实际命中时序。",
+        "音效仅作原生同名候选，未试听，未确认音频事件与各阶段一一对应。",
+        "卡面头像为原生来源单位图鉴图标，不是原生弹体图标。",
+        "当前定向音频扫描未定位同名攻击/命中样本，需补查音频事件。"
+      ]
+    }
+  ],
+  "sourceManifest": {
+    "path": "art-source/hex005/enemy/source-manifest.json",
+    "sha256": "7a3b3d1be3c78459aeb4103ca5f789233c96915ab0d446c888a52b0f8f55c52a"
+  },
+  "exportBytes": 2438207
+}

@@ -27,6 +27,28 @@ if(-not$GameDir){$GameDir=Join-Path $repository 'game'}
 if(-not$OutputRoot){$OutputRoot=Join-Path $repository 'dist\android'}
 $gameRoot=[IO.Path]::GetFullPath($GameDir)
 $output=[IO.Path]::GetFullPath($OutputRoot)
+# Signed APKs are formal packages. Gate before staging, signing or compilation.
+if($Release){
+ $gateText=& $NodePath (Join-Path $repository 'tools\workflow.cjs') gate --phase=package ('--game='+$gameRoot) --platform=android
+ if($LASTEXITCODE -ne 0){throw 'Formal Android package workflow gate failed.'}
+ $packageApproval=($gateText -join "`n") | ConvertFrom-Json
+ $manifestSource=Join-Path $sourceRoot 'app\src\main\AndroidManifest.xml'
+ [xml]$nativeManifest=[IO.File]::ReadAllText($manifestSource)
+ $nativeVersion=$nativeManifest.manifest.GetAttribute('versionName','http://schemas.android.com/apk/res/android')
+ $nativeVersionCode=$nativeManifest.manifest.GetAttribute('versionCode','http://schemas.android.com/apk/res/android')
+ if($packageApproval.version -ne $nativeVersion -or $nativeVersion -ne '2.0.3' -or $nativeVersionCode -ne '2000300'){throw 'Approved candidate version differs from this versioned Android manifest/app source.'}
+ $appSource=[IO.File]::ReadAllText((Join-Path $sourceRoot 'app\src\main\java\cn\prts\arknightmoba\MainActivity.java'))
+ $proxySource=[IO.File]::ReadAllText((Join-Path $sourceRoot 'app\src\main\java\cn\prts\arknightmoba\CloudProxy199.java'))
+ $shellSource=[IO.File]::ReadAllText((Join-Path $sourceRoot 'app\src\main\assets\shell\index.html'))
+ if(-not $appSource.Contains(('v'+$nativeVersion+' ·')) -or -not $proxySource.Contains(('ArknightMOBA-Android/'+$nativeVersion+'"')) -or -not $shellSource.Contains(('MOBILE TERMINAL · v'+$nativeVersion))){throw 'Android app/shell release labels differ from its manifest.'}
+ $entryText=[IO.File]::ReadAllText((Join-Path $gameRoot 'moba_single.html'))
+ $runtimeFile=[regex]::Match($entryText,'data-runtime-05\s*=\s*["'']assets/([^"'']+)["'']').Groups[1].Value
+ if($runtimeFile -notmatch '^runtime-05-[a-f0-9]+\.js$'){throw 'Android entry has no approved runtime identity.'}
+ $runtimeSHA256=(Get-FileHash -LiteralPath (Join-Path $gameRoot ('assets\'+$runtimeFile)) -Algorithm SHA256).Hash.ToLowerInvariant()
+ if($runtimeSHA256 -ne $packageApproval.runtimeSHA256){throw 'Android game runtime differs from the approved candidate.'}
+}
+# Default/unsigned SDK builds are explicitly previews, never release artifacts.
+$previewBuild=-not [bool]$Release
 foreach($protected in @($sourceRoot,$gameRoot)){
  if($output -eq $protected -or $output.StartsWith($protected+'\',[StringComparison]::OrdinalIgnoreCase) -or $protected.StartsWith($output+'\',[StringComparison]::OrdinalIgnoreCase)){throw 'Output must be separate from Android and game sources.'}
 }
@@ -79,7 +101,7 @@ try{
  $normalized=Join-Path $build 'normalized.apk';$aligned=Join-Path $build 'aligned.apk'
  Invoke-AndroidTool $PythonPath @((Join-Path $sourceRoot 'normalize-apk.py'),'--build-root',$build,'--input',$raw,'--output',$normalized)
  Invoke-AndroidTool (Join-Path $tools 'zipalign.exe') @('-p','4',$normalized,$aligned)
- $mode=if($Release){'release'}else{'unsigned'};$apk=Join-Path $output ('outputs\Arknight-MOBA-v'+$version+'-android-'+$mode+'.apk')
+ $mode=if($Release){'release'}else{'unsigned'};$artifactKind=if($Release){'release'}else{'preview-unsigned'};$apk=Join-Path $output ('outputs\Arknight-MOBA-v'+$version+'-android-'+$artifactKind+'.apk')
  if($Release){
   Invoke-AndroidTool $java @('-jar',(Join-Path $tools 'lib\apksigner.jar'),'sign','--ks',$keystore,'--ks-key-alias',$KeyAlias,'--ks-pass',('env:'+$StorePassEnv),'--key-pass',('env:'+$KeyPassEnv),'--out',$apk,$aligned)
   Invoke-AndroidTool $java @('-jar',(Join-Path $tools 'lib\apksigner.jar'),'verify','--verbose','--print-certs',$apk)
@@ -88,9 +110,15 @@ try{
  Invoke-AndroidTool $NodePath @((Join-Path $sourceRoot 'prepare-assets.cjs'),'--verify','--game',$gameRoot,'--output-root',$output)
  $afterSource=Join-Path $verification 'source-after.json';Invoke-AndroidTool $NodePath @((Join-Path $sourceRoot 'source-info.cjs'),'--output',$afterSource)
  if((Get-FileHash -LiteralPath (Join-Path $verification 'source.json')).Hash -ne (Get-FileHash -LiteralPath $afterSource).Hash){throw 'Android source changed while building.'}
- @{version=$version;versionCode=$versionCode;mode=$mode;apk=$apk;bytes=(Get-Item -LiteralPath $apk).Length;sha256=(Get-FileHash -LiteralPath $apk -Algorithm SHA256).Hash.ToLowerInvariant();sourceRoot=$sourceRoot;game=$gameRoot;apiLevel=$ApiLevel;buildToolsVersion=$BuildToolsVersion;buildHost='Windows PowerShell 5.1';buildCLR=[Environment]::Version.ToString();sourceSnapshotSHA256=(Get-FileHash -LiteralPath (Join-Path $verification 'source.json') -Algorithm SHA256).Hash.ToLowerInvariant();assetSnapshotSHA256=(Get-FileHash -LiteralPath (Join-Path $verification 'asset-snapshot.json') -Algorithm SHA256).Hash.ToLowerInvariant();actualAndroidDeviceTested=$false}|ConvertTo-Json -Depth 8|Set-Content -LiteralPath (Join-Path $verification 'build.json') -Encoding UTF8
+ if($Release){
+  $finalGateText=& $NodePath (Join-Path $repository 'tools\workflow.cjs') gate --phase=package ('--game='+$gameRoot) --platform=android
+  if($LASTEXITCODE -ne 0){throw 'Android approved source failed the final read-only workflow check.'}
+  $finalApproval=($finalGateText -join "`n") | ConvertFrom-Json
+  if(($finalApproval.fingerprint | ConvertTo-Json -Compress) -ne ($packageApproval.fingerprint | ConvertTo-Json -Compress) -or $finalApproval.version -ne $packageApproval.version){throw 'Android approved source identity changed during compilation.'}
+ }
+ @{version=$version;versionCode=$versionCode;mode=$mode;preview=$previewBuild;packageKind=$(if($previewBuild){'preview'}else{'release'});workflowGate=$(if($Release){'package'}else{'preview-not-release'});workflowFingerprint=$(if($Release){$packageApproval.fingerprint}else{$null});apk=$apk;bytes=(Get-Item -LiteralPath $apk).Length;sha256=(Get-FileHash -LiteralPath $apk -Algorithm SHA256).Hash.ToLowerInvariant();sourceRoot=$sourceRoot;game=$gameRoot;apiLevel=$ApiLevel;buildToolsVersion=$BuildToolsVersion;buildHost='Windows PowerShell 5.1';buildCLR=[Environment]::Version.ToString();sourceSnapshotSHA256=(Get-FileHash -LiteralPath (Join-Path $verification 'source.json') -Algorithm SHA256).Hash.ToLowerInvariant();assetSnapshotSHA256=(Get-FileHash -LiteralPath (Join-Path $verification 'asset-snapshot.json') -Algorithm SHA256).Hash.ToLowerInvariant();actualAndroidDeviceTested=$false}|ConvertTo-Json -Depth 8|Set-Content -LiteralPath (Join-Path $verification 'build.json') -Encoding UTF8
  $verifyArgs=@((Join-Path $sourceRoot 'verify-apk.py'),'--output-root',$output,'--sdk',$SdkRoot,'--java',$java)
  if($ExpectedSignerSHA256){$verifyArgs+=@('--expected-signer-sha256',$ExpectedSignerSHA256)}
  Invoke-AndroidTool $PythonPath $verifyArgs
- Write-Output "APK ready ($mode): $apk"
+ Write-Output "APK ready ($artifactKind): $apk"
 }finally{$env:TEMP=$oldTemp;$env:TMP=$oldTmp}

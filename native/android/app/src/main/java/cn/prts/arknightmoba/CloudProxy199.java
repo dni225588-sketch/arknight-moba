@@ -21,8 +21,10 @@ public final class CloudProxy199 implements Closeable {
     public static final String PREFIX = "/__cloud199";
     public static final String ENDPOINT = ASSET_ORIGIN + PREFIX;
     public static final String UPSTREAM = "http://152.175.241.151";
+    public static final String CAPABILITY_HEADER = "X-Ark-Client-Capabilities";
+    private static final String CAPABILITY_PATTERN = "talulah202-v1-[a-f0-9]{16}-[a-f0-9]{16}";
     public static final int MAX_BODY = 8192, MAX_REPLY = 8 * 1024 * 1024;
-    private static final Set<String> GET = set("status", "lobby", "events", "spectator-stream");
+    private static final Set<String> GET = set("status", "lobby", "capabilities", "events", "spectator-stream");
     private static final Set<String> POST = set("create", "join", "ready", "start", "options", "heartbeat", "leave",
             "command", "loaded", "config", "draft149s", "spectate", "spectator-config", "spectator-heartbeat", "spectator-leave");
     private final URI upstream;
@@ -47,14 +49,17 @@ public final class CloudProxy199 implements Closeable {
         } catch (IllegalArgumentException ignored) { return false; }
     }
     public static final class Request {
-        public final String method, path, authorization;
+        public final String method, path, authorization, capability;
         public final byte[] body;
         public final boolean stream;
-        private Request(String method, String path, String authorization, byte[] body, boolean stream) {
-            this.method = method; this.path = path; this.authorization = authorization; this.body = body; this.stream = stream;
+        private Request(String method, String path, String authorization, String capability, byte[] body, boolean stream) {
+            this.method = method; this.path = path; this.authorization = authorization; this.capability = capability; this.body = body; this.stream = stream;
         }
     }
     public static Request request(String method, String rawPath, String authorization, byte[] body) {
+        return request(method, rawPath, authorization, "", body);
+    }
+    public static Request request(String method, String rawPath, String authorization, String capability, byte[] body) {
         if (!"GET".equals(method) && !"POST".equals(method)) throw new IllegalArgumentException("不支持的云接口方法");
         if (rawPath == null || rawPath.length() > 256 || !rawPath.startsWith(PREFIX + "/api/")
                 || rawPath.indexOf('%') >= 0 || rawPath.indexOf('#') >= 0 || rawPath.contains("//")
@@ -66,9 +71,22 @@ public final class CloudProxy199 implements Closeable {
         boolean replay = path.matches("/api/replays165(?:/[A-Za-z0-9-]{1,80}/(?:meta|[0-9]{1,8}))?");
         if ("GET".equals(method) ? !GET.contains(key) && !replay : !POST.contains(key))
             throw new IllegalArgumentException("该云接口不可用");
+        if (capability == null) capability = "";
+        if (!capability.isEmpty() && !capability.matches(CAPABILITY_PATTERN))
+            throw new IllegalArgumentException("云接口能力格式无效");
         if (value.contains("?")) {
-            if (!stream || !value.substring(value.indexOf('?') + 1).matches("token=(?:[a-f0-9]{48}|[a-f0-9]{64})"))
-                throw new IllegalArgumentException("云接口参数无效");
+            if (!stream) throw new IllegalArgumentException("云接口参数无效");
+            boolean tokenSeen = false, capabilitySeen = false;
+            for (String parameter : value.substring(value.indexOf('?') + 1).split("&", -1)) {
+                if (parameter.matches("token=(?:[a-f0-9]{48}|[a-f0-9]{64})") && !tokenSeen) tokenSeen = true;
+                else if (parameter.matches("cap202=" + CAPABILITY_PATTERN) && !capabilitySeen) {
+                    String queryCapability = parameter.substring("cap202=".length());
+                    if (!capability.isEmpty() && !capability.equals(queryCapability))
+                        throw new IllegalArgumentException("云接口能力不一致");
+                    capabilitySeen = true;
+                } else throw new IllegalArgumentException("云接口参数无效");
+            }
+            if (!tokenSeen) throw new IllegalArgumentException("缺少流凭据");
         } else if (stream) throw new IllegalArgumentException("缺少流凭据");
         if (authorization == null) authorization = "";
         if (!authorization.isEmpty() && !authorization.matches("Bearer (?:[a-f0-9]{48}|[a-f0-9]{64})"))
@@ -76,7 +94,7 @@ public final class CloudProxy199 implements Closeable {
         byte[] bytes = body == null ? new byte[0] : body;
         if (bytes.length > MAX_BODY || "GET".equals(method) && bytes.length != 0)
             throw new IllegalArgumentException("云请求正文过大");
-        return new Request(method, value, authorization, bytes, stream);
+        return new Request(method, value, authorization, capability, bytes, stream);
     }
     public static final class Cancellation {
         private boolean cancelled;
@@ -142,8 +160,9 @@ public final class CloudProxy199 implements Closeable {
             connection.setConnectTimeout(10000); connection.setReadTimeout(request.stream ? 35000 : 20000);
             connection.setRequestMethod(request.method);
             connection.setRequestProperty("Accept", request.stream ? "text/event-stream" : "application/json");
-            connection.setRequestProperty("User-Agent", "ArknightMOBA-Android/1.9.9");
+            connection.setRequestProperty("User-Agent", "ArknightMOBA-Android/2.0.3");
             if (!request.authorization.isEmpty()) connection.setRequestProperty("Authorization", request.authorization);
+            if (!request.capability.isEmpty()) connection.setRequestProperty(CAPABILITY_HEADER, request.capability);
             if ("POST".equals(request.method)) {
                 connection.setDoOutput(true); connection.setRequestProperty("Content-Type", "application/json; charset=utf-8");
                 connection.setFixedLengthStreamingMode(request.body.length);

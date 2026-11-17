@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "kind": "workflow-only",
+  "taskId": "WF-001",
+  "passed": true,
+  "createdAt": "2026-11-12T17:03:57.525Z",
+  "checks": [
+    {
+      "id": "WF-UNIT",
+      "name": "Workflow gates, metadata-only recovery and portable source fixtures",
+      "passed": true,
+      "cases": 18,
+      "command": "node --test tools/tests/workflow.test.cjs"
+    },
+    {
+      "id": "WF-ENTRY",
+      "name": "Native, delivery and deployment entrypoint contracts; PowerShell AST and bash syntax",
+      "passed": true,
+      "cases": 12,
+      "command": "node tools/test-workflow-entrypoints.cjs"
+    },
+    {
+      "id": "WF-PC-SOURCE",
+      "name": "Existing PC source contracts, placeholder compilation and read-only validation",
+      "passed": true,
+      "cases": 22,
+      "command": "node native/pc/test-source.cjs",
+      "fullGamePackaged": false
+    },
+    {
+      "id": "WF-REPOSITORY",
+      "name": "Manifest, file sizes, syntax and common credential-pattern scan",
+      "passed": true,
+      "files": 9743,
+      "assets": 3576,
+      "command": "node tools/check.cjs"
+    },
+    {
+      "id": "WF-BASELINE",
+      "name": "Unchanged 2.0.3 source, full inventory and maintained layer composition",
+      "passed": true,
+      "command": "node tools/release203-source.cjs --maintained",
+      "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+    },
+    {
+      "id": "WF-FULL-INVENTORY",
+      "name": "Read-only full workflow inventory check, including unlisted file rejection",
+      "passed": true,
+      "command": "require(\"./tools/workflow.cjs\").check({full:true})"
+    },
+    {
+      "id": "WF-REAL-REFUSAL",
+      "name": "Actual historical baseline cannot enter package phase without a new frozen candidate",
+      "passed": true,
+      "expectedFailure": "No frozen candidate. Historical baseline is not a new release approval."
+    }
+  ],
+  "subjects": {
+    "AGENTS.md": "0b319654552db98ad8cc2fc22de58e1a3bbc1161f2403cdcfb9f60ddd188276f",
+    "README.md": "8de889b9835c48ae45999ea4b175ebb356924156cf36213fe6c4003b6acf429e",
+    "docs/workflow.md": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "docs/operator-presentation.md": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "docs/acceptance-templates.json": "d5e89f3e83769d77bc3b923b47e4318e0eed9dd70faa0b4745ded1e1607b5e28",
+    "docs/acceptance/2.0.3.json": "175395f9fa3bbb0821e8c3d823075a74b3fc281e6b75d5412936de4ce11c4cb3",
+    "docs/releases/2.0.3-source.json": "59bf8acb663985ddab41224c3aec6014719bbbf3b2c7a30f06b0e4a0db6f80ab",
+    "docs/releases/2.0.3-files.json": "703f317d7cf3ab05acb752bcb20bad764c208da2eb3c003ea25afa9f54025ed1",
+    "docs/releases/2.0.3.json": "31e3c920f33fa990d4f31e0f8ff1afe0cea8219f3eec1109a455721175adf56e",
+    "package.json": "20f6485c42f454b19ebe8e1e2857c30d18ca2e2ef519c79442081568b3b1cd67",
+    ".github/workflows/ci.yml": "72db6ee65f5cc51da0ed9733729558f46dc3a869368c81e231808aff8201d31a",
+    "tools/workflow.cjs": "9ce97ac82a2a3c0e04b38e90bd8991005f5c73598e9e0bf6ebccf3b5626c0438",
+    "tools/tests/workflow.test.cjs": "980df5a48fac6488d8eb22f631827f4fe4613512c163e859d6cb907a2237c231",
+    "tools/test-workflow-entrypoints.cjs": "b5de78623689bb7a0edc036f1aad0792464c27f2ebef6c27d87d7f345109eba8",
+    "tools/build.cjs": "acdd06f1c2b20412ee99bdccf7283ed3ba9c2f88c504c5da519d6e677e5d7552",
+    "native/pc/build.ps1": "c203c3b574bfa5f61d91c06859751ecd499adb1dad89bb0cc034ee6148ce74ad",
+    "native/pc/test-source.cjs": "137037ed110e62e5f8bdddea9de72a133a1803dfbb3f791425a46d736fa484fb",
+    "native/android/build.ps1": "d0fc4dfa977e00a2a4929d66e179c44f06b45a14834f1178370833e382da991d",
+    "native/android/verify-apk.py": "7c69b4f75f833d05a5a4d670ee289fa7a3875375a4c1671a5baf6a127355a92e",
+    "native/android/README.md": "5c54d7b99aba7210811efa68feb06ab35b2f1fd31cc7a864afb7f964cb1adba4",
+    "deploy/network199/deploy.sh": "6f2e19b31bb32cc792ac34226dcdbf318ec72ef28fc95bf98ce54cd050c0da41",
+    "deploy/cloud199/deploy.sh": "2cfe14fdc3e78f147673e1eec863721b50a4716f8df6a9db01c917b5596a65d0",
+    "deploy/network199/workflow-gate.sh": "9870d9f6f89e248674cb1f86cb1da1bdab1ab927b658f1954360ee04ece47836",
+    "tools/deliver-release201.cjs": "69c713cc70b5720feb76e780fb7a37f3bf0cd801ac1ba0f79e344d3d56f6f915",
+    "tools/deliver-release202.cjs": "951aac6a66c1fbb388307a76311bb43b80486f68fb2fdbf9da91cc5aafa6f111",
+    "tools/deliver-release203.cjs": "f07e9a22890a307c0a950a8a0c83597942424ef0a793b44ad924393bd56c6bcf",
+    "tools/prepare-cloud202.cjs": "d2f17580ed18755dc52d8d8c87be711172b98d6b82072ded6bc22a09fb4c5440",
+    "tools/prepare-cloud203.cjs": "64ac15729a5d4f1c9b7077643145f5cb5b81d16198dbea91a5eccf3aa8ff2204",
+    "tools/build-android-release201.ps1": "d24d30c7ea9fb71dea163d79818e1b2c066ebda549a9eeae1e453db02600cdee",
+    "tools/build-android-release202.ps1": "4b8af75fd4e2c577649a86d9dba03ba73bd9a46d15f1d361c5022b5ce21cb037",
+    "tools/build-android-release203.ps1": "fe24889d998eb3d3df718dfa94e0e9f52fee20de1105667ff15ae31605c6177f",
+    "tools/deliver-optimization197.cjs": "c686d2368efc64a4a45b32a4f46d93ab6b4af96d35cb35efe18a9ca12ec4aa61",
+    "tools/finalize-release200.cjs": "dd52a71445f9336cd32651e45e02652a402d954f615c7bcc34465bff06338d40",
+    "tools/prepare-release200.cjs": "147a89186f49472a01ceed333181c6d26592a0dd04be046ca8c62fab56575a64",
+    "tools/prepare-release201.cjs": "e620afa564c7aa3ff83a2616dfa0f130577e4e25e51d77ae5d1d13fabb74a3de",
+    "tools/prepare-release202.cjs": "afcc281bd54ad311f1d12125582af7de0633b40ffb732ece666080b71a790623",
+    "tools/prepare-release203.cjs": "468a29afe71ffe175d8ce579b0ffca4b0e3a37b4eb84e2061aff246ccb99299e",
+    "tools/adopt-release201.cjs": "c922e2145a9aefca932c6b30d2c90a8a5f00a16e6f17589a92dcb62adda7547b",
+    "tools/patch-release193.cjs": "c3be0eceef5c7818c53a1ef05547d357d6c2a54d0192b8c60936b33f00990455",
+    "tools/patch-release194.cjs": "d7681d3fa171e71d79f92eb6ff561a702eeaef53cfe2a1ba16756e6d20ed03a7",
+    "tools/patch-release195.cjs": "a861ddc74424da6af391a9bba81f36463e61f47aecd63b25d0bf611cad2158b5",
+    "tools/patch-release1951.cjs": "c67527ba51cfc2421ffc942dd56140218ab83efc7b782c9c5d21426e34da7664",
+    "tools/patch-release1953.cjs": "5299d054c5a2e1ed6beda521632f00dcd64c0db12c1a1f1a299d1b68b3cfd844",
+    "tools/sync-staged-release194.cjs": "561decdf403bc0cf25e9c669f12253633f63a1954e0d1447167dcb2fe894b0fa",
+    "tools/deploy-cloud201.sh": "22897569d799040e60a7800527c69d608703659be572cd18cb54db2bea6dd499"
+  },
+  "evidence": [
+    {
+      "path": "reports/workflow/unit-tests.tap",
+      "sha256": "0eda8e210135bf439fa387520ea00dd36e5f452991f9904104306a47503a9a05"
+    },
+    {
+      "path": "reports/workflow/entrypoints-source.json",
+      "sha256": "9ba9aa74c69088628413b9458beffbd2861956953cf74ff595132afcc51afa02"
+    },
+    {
+      "path": "reports/workflow/entrypoints-audit.json",
+      "sha256": "8d8ce353d615a2b66c3276eaf8664f3b71af2a2c486b2429549a99e3e4f86995"
+    },
+    {
+      "path": "reports/workflow/verification-summary.json",
+      "sha256": "99405737991d3a0f04f05c39b09884ea9fe8d544a899eab40e168ad0c58e2814"
+    }
+  ],
+  "baselineVersion": "2.0.3",
+  "sourceFingerprint": {
+    "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7",
+    "coreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+    "configSHA256": "c2309c38c87baf606f2c85b4c929d19f8c8ec32278af81949959111e0e33dae5",
+    "manifestSHA256": "d77eb0614a9c4b770ddb8938d5e8ccecba43c2b50c66366eb4838dc415e9f7e8",
+    "inventorySHA256": "703f317d7cf3ab05acb752bcb20bad764c208da2eb3c003ea25afa9f54025ed1",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "talulah202-v1-fbbe15bd0471eafa-c2309c38c87baf60"
+  },
+  "limitations": [
+    "Clean-checkout and portable-build behavior were tested with independent small synthetic trees; no GitHub CI run or full real-game portable build was invoked.",
+    "PC compilation used placeholder resources; no distributable game package was built or reissued.",
+    "No game visuals, audio, physical Android, hardware performance or WAN performance were newly accepted."
+  ],
+  "boundaries": {
+    "gameContentChanged": false,
+    "releaseReissued": false,
+    "deployed": false,
+    "oldFilesCleaned": false,
+    "githubPushed": false,
+    "globalSettingsChanged": false
+  }
+}

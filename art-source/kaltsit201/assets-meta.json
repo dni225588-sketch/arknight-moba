@@ -1,0 +1,282 @@
+{
+  "hero": "kaltsit",
+  "operatorKey": "char_003_kalts",
+  "petKey": "token_10002_kalts_mon3tr",
+  "modelKeys": {
+    "battle": "kaltsit201",
+    "battleBack": "kaltsitBack201",
+    "walk": "kaltsitWalk201",
+    "petBattle": "kaltsitMon3tr201",
+    "petWalk": "kaltsitMon3tr201"
+  },
+  "models": {
+    "battle": {
+      "skel": "assets/cf7d424394eb283ecfc78c199f6576e6f983374e8d45a40bebee31d3503a6d2a.skel",
+      "atlas": "assets/01d4076edb9f1c4b9e9f80b68decd446e75c8053367042c5a59cf28cef6b9e91.atlas",
+      "png": "assets/50de0256ddde00edd3805a40ed91b1f0b1b20997a4d2ef2423f922385e7ff445.png"
+    },
+    "battleBack": {
+      "skel": "assets/28092520d391408d32e394dcd323c3c0bf5f93351db4fb3817c4f3aa5dcb94d7.skel",
+      "atlas": "assets/10a71d064be2f5ee069271803ba6c26b7af188a1a734a464eb29e3f9fb7f73ed.atlas",
+      "png": "assets/8ba06290b23569db472bb1bde2aca2a2687164c3dccda8b56539e8ac9742f3c3.png"
+    },
+    "walk": {
+      "skel": "assets/3f946202a188aadadd1adc1436f89891c545b50a210c12f3ac3e7a40f5bc4070.skel",
+      "atlas": "assets/cc245ca899d25df397a1aab19cf359c9851849dad8db3f8264f5aef725dc0a0d.atlas",
+      "png": "assets/4040c6a8d92015a3572f94fe129dba5bb9231aaa4f79b457ce46959311c7cf87.png"
+    },
+    "petBattle": {
+      "skel": "assets/05741d06435144ac2537788b0ced779c654d22ef2a984fc7a7af911d5c359bbb.skel",
+      "atlas": "assets/bb278fb7d60aa8088cc6b1114dd2b69a1973a4d647a668e4571a239643f2d042.atlas",
+      "png": "assets/48f02113dff8086907002b0915a738dd8842dd38c956b571886c61e7b290ebf4.png"
+    },
+    "petWalk": {
+      "skel": "assets/05741d06435144ac2537788b0ced779c654d22ef2a984fc7a7af911d5c359bbb.skel",
+      "atlas": "assets/bb278fb7d60aa8088cc6b1114dd2b69a1973a4d647a668e4571a239643f2d042.atlas",
+      "png": "assets/48f02113dff8086907002b0915a738dd8842dd38c956b571886c61e7b290ebf4.png"
+    }
+  },
+  "animationMap": {
+    "battle": {
+      "idle": "Idle",
+      "attack": "Attack",
+      "die": "Die",
+      "spawn": "Start"
+    },
+    "battleBack": {
+      "idle": "Idle",
+      "attack": "Attack",
+      "spawn": "Start",
+      "die": null
+    },
+    "walk": {
+      "idle": "Default",
+      "move": "Move"
+    },
+    "petBattle": {
+      "idle": "Idle",
+      "move": "Idle",
+      "attack": "Attack",
+      "die": "Die",
+      "spawn": "Start",
+      "e": "Skill",
+      "rAttack": "Skill_2"
+    },
+    "petWalk": {
+      "idle": "Idle",
+      "move": "Idle",
+      "attack": "Attack",
+      "die": "Die",
+      "spawn": "Start",
+      "e": "Skill",
+      "rAttack": "Skill_2"
+    }
+  },
+  "animationDurations": {
+    "battle": {
+      "Attack": 1,
+      "Default": 0,
+      "Die": 1,
+      "Idle": 9,
+      "Start": 1
+    },
+    "battleBack": {
+      "Attack": 1,
+      "Default": 0,
+      "Idle": 9,
+      "Start": 1
+    },
+    "walk": {
+      "Default": 0,
+      "Interact": 2.6666667461395264,
+      "Move": 4,
+      "Relax": 6.666666507720947,
+      "Sit": 2.6666667461395264,
+      "Sleep": 2.6666667461395264
+    },
+    "petBattle": {
+      "Attack": 0.9333333373069763,
+      "Default": 0,
+      "Die": 1,
+      "Idle": 1.3333333730697632,
+      "Skill": 1,
+      "Skill_2": 1.2666666507720947,
+      "Start": 1.6666666269302368
+    }
+  },
+  "attackContact": {
+    "doctor": 0.4333333373069763,
+    "pet": 0.23333333432674408,
+    "petSkill": 0.36666667461395264,
+    "petMeltdown": 0.6666666865348816
+  },
+  "avatar": "assets/6a64cf1f991db756140ce4914419670a97be0745bd9d207f5cdfcf9e14d5b64b.png",
+  "portrait": "assets/c529b11f1b118be9a5115994499e8f2db43251fd3052c7b3e50461dc8513ad8a.png",
+  "icons": {
+    "R": "assets/9bb3cc0d22644b5529945615e940cc5ccc930f8c1c189e4faafbb2b8f325b825.png",
+    "E": "assets/a491497b4326856fbfefc34cd95d33fb3fec398b427ddda698463fef991e091b.png",
+    "Q": "assets/f71ad3b3c12aa7fb6316df3757cac711afa21c02fdb1b5810784e794c44b52a7.png"
+  },
+  "portraitFraming": {
+    "width": 1024,
+    "height": 1024,
+    "faceCenter": [
+      501,
+      159
+    ],
+    "eye": [
+      503,
+      155
+    ],
+    "eyes": [
+      [
+        486,
+        160
+      ],
+      [
+        525,
+        150
+      ]
+    ],
+    "faceWidth": 80,
+    "faceBounds": [
+      460,
+      115,
+      543,
+      202
+    ],
+    "alphaBounds": [
+      384,
+      44,
+      655,
+      953
+    ],
+    "measurement": "Source 1024 native portrait canvas; eye/face values visually measured for card framing, not crop"
+  },
+  "calibration": {
+    "method": "31 evenly spaced source-animation samples, Skeleton.getBounds at native scale1; original skeleton/UV unchanged",
+    "doctorIdle": {
+      "minX": -140.4418649527248,
+      "minY": -2.5489679882842395,
+      "maxX": 143.32375077879047,
+      "maxY": 420.7741380456833,
+      "width": 283.76561573151525,
+      "height": 423.3231060339675
+    },
+    "doctorMove": {
+      "minX": -205.71340663787612,
+      "minY": -10.063720968287583,
+      "maxX": 106.04871637757611,
+      "maxY": 427.1712568390591,
+      "width": 311.76212301545223,
+      "height": 437.2349778073467
+    },
+    "petIdle": {
+      "minX": -242.17652322557984,
+      "minY": 56.008013230447446,
+      "maxX": 238.30666380873566,
+      "maxY": 572.8644034103427,
+      "width": 480.4831870343155,
+      "height": 516.8563901798952
+    },
+    "petToDoctorIdleHeight": 1.2209501036270451,
+    "doctorFootOffset": 2.5489679882842395,
+    "walkFootOffset": 10.063720968287583,
+    "petFootOffset": -56.008013230447446,
+    "commonNativeScale": 0.009999999776482582,
+    "proposedDoctorWorldHeight": 6.6,
+    "proposedSkeletonScale": 0.015590927841936449,
+    "proposedPetWorldHeight": 8.058270683938497,
+    "footOffsetConvention": "Add footOffset*skeletonScale to local Y before billboard projection; keep scale same for doctor and beast."
+  },
+  "warnings": [
+    "Traditional beast source has no authored Move: play its original Idle while translating, use separate skeleton instance per pet.",
+    "Back rig has no Die; death must route to front rig.",
+    "Native source Start includes a large deployment ingress offset and must not determine body scale.",
+    "Pet Skill/Skill_2 event mapping is provisional until original token ability source is audited; complete original clips are retained.",
+    "Standalone asset extraction is not proof of actual MOBA timing, shader, viewport or audio integration."
+  ],
+  "native": {
+    "particles": "assets/kaltsit201-runtime-particles-030d8a3f8a5480d8.json",
+    "ordinary": "assets/kaltsit201-runtime-ordinary-5150c79c6fbe81d5.json"
+  },
+  "audio": {
+    "p_aoe_Mon3tr2_n": {
+      "url": "assets/75a7da8d83f5f2ba30d229d6d5bba1ad0c7f3b812c785841849554a8aa032b4c.wav",
+      "bytes": 120684,
+      "sha256": "75a7da8d83f5f2ba30d229d6d5bba1ad0c7f3b812c785841849554a8aa032b4c",
+      "seconds": 1.3678004535147392,
+      "scheduled": true
+    },
+    "p_aoe_Mon3tr_n": {
+      "url": "assets/c77b7b8465163b00b3236c93d5034b0d459aa6141ece718112921a3dd8f2bfbd.wav",
+      "bytes": 84380,
+      "sha256": "c77b7b8465163b00b3236c93d5034b0d459aa6141ece718112921a3dd8f2bfbd",
+      "seconds": 0.9561904761904761,
+      "scheduled": true
+    },
+    "p_atk_healpistol_n": {
+      "url": "assets/0b489d48c23c488ea5ae7d153fa2f3445ec9896460744e10830a7ff911ea3538.wav",
+      "bytes": 71912,
+      "sha256": "0b489d48c23c488ea5ae7d153fa2f3445ec9896460744e10830a7ff911ea3538",
+      "seconds": 0.8148299319727891,
+      "scheduled": true
+    },
+    "p_atk_Mon3tr_n": {
+      "url": "assets/4c78e9aa01ba2f36f12574e29e8a3452b433a63af353a68cee8b5769d509a1b7.wav",
+      "bytes": 100428,
+      "sha256": "4c78e9aa01ba2f36f12574e29e8a3452b433a63af353a68cee8b5769d509a1b7",
+      "seconds": 1.138140589569161,
+      "scheduled": true
+    },
+    "p_imp_prick_n": {
+      "url": "assets/7ae7ac2938567371a87bc849ced76a95d4d2a8b5374bb88353a4742e4d1e37b6.wav",
+      "bytes": 86742,
+      "sha256": "7ae7ac2938567371a87bc849ced76a95d4d2a8b5374bb88353a4742e4d1e37b6",
+      "seconds": 0.9829705215419501,
+      "scheduled": true
+    },
+    "p_skill_Mon3trburst": {
+      "url": "assets/73f9d50c94c6d8d9a9bccbb567c8772f5199e85a054923838d2b88524ea8783f.wav",
+      "bytes": 740564,
+      "sha256": "73f9d50c94c6d8d9a9bccbb567c8772f5199e85a054923838d2b88524ea8783f",
+      "seconds": 4.197959183673469,
+      "scheduled": true
+    },
+    "b_char_atkboost": {
+      "url": "assets/c8d468288c9308cb56a496d24ede9b10ae15acb2b27c33bf48795241ef29c7e1.wav",
+      "bytes": 373568,
+      "sha256": "c8d468288c9308cb56a496d24ede9b10ae15acb2b27c33bf48795241ef29c7e1",
+      "seconds": 2.117482993197279,
+      "scheduled": true
+    },
+    "b_char_mon3terdieexplo_phase2": {
+      "url": "assets/d597caed309f1741425e74a94a2192c8fb02e82d6dea4b206650087eeebc4b24.wav",
+      "bytes": 347980,
+      "sha256": "d597caed309f1741425e74a94a2192c8fb02e82d6dea4b206650087eeebc4b24",
+      "seconds": 1.9724263038548753,
+      "scheduled": true
+    },
+    "b_char_defboost": {
+      "url": "assets/10466d6e1e40b9750e04e33831e11b538cc9a347d4299f7c71ce5b2fdca8dec0.wav",
+      "bytes": 393688,
+      "sha256": "10466d6e1e40b9750e04e33831e11b538cc9a347d4299f7c71ce5b2fdca8dec0",
+      "seconds": 2.2315419501133786,
+      "scheduled": true
+    },
+    "b_char_Mon3tr": {
+      "url": "assets/0aad1b4b1971f87826a9eb1dc9d40542517e9a5c6df7e75030d9641ae199bf42.wav",
+      "bytes": 537580,
+      "sha256": "0aad1b4b1971f87826a9eb1dc9d40542517e9a5c6df7e75030d9641ae199bf42",
+      "seconds": 3.0472562358276645,
+      "scheduled": true
+    },
+    "b_char_mon3terdieroar_phase0": {
+      "url": "assets/f57505d737f0ae73a4a1c044f8cacfa147c55f3a530585a60e3f0cebeec70649.wav",
+      "bytes": 756132,
+      "sha256": "f57505d737f0ae73a4a1c044f8cacfa147c55f3a530585a60e3f0cebeec70649",
+      "seconds": 4.286213151927438,
+      "scheduled": true
+    }
+  }
+}

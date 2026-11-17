@@ -1,0 +1,15 @@
+'use strict';
+// Read-only public readiness; never creates rooms, sessions or spectator seats.
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),crypto=require('node:crypto');
+const arg=n=>process.argv.find(v=>v.startsWith('--'+n+'='))?.slice(n.length+3),root=path.resolve(__dirname,'..'),base=(arg('base')||'http://152.175.241.151').replace(/\/$/,''),game=path.resolve(arg('game')||path.join(root,'game')),out=arg('out')||path.join(root,'reports/release201/cloud-ready.json'),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+(async()=>{const frozen=require('./release201-source.cjs').verify(game),checks=[];
+ async function get(p){const r=await fetch(base+p,{cache:'no-store',signal:AbortSignal.timeout(30000)});return r;}
+ async function json(p){const r=await get(p);assert.equal(r.status,200,p);return r.json();}
+ const status=await json('/api/status');assert.equal(status.build,'ark-moba-release-201');checks.push('release-201 authoritative status');
+ const caps=await json('/api/capabilities');assert.equal(caps.capability,frozen.meta.capability);assert(caps.requiredCapabilities.includes(frozen.meta.capability));checks.push('exact core/config battle capability');
+ for(const p of ['/api/lobby','/healthz']){const j=await json(p);assert.equal(j.publicMode,true);assert.equal(j.limits.rooms,2);assert.equal(j.limits.spectatorsPerRoom,1);assert.equal(j.limits.delaySeconds,10);checks.push(p+' public limits2/1/10');}
+ const assets=JSON.parse(fs.readFileSync(path.join(game,'assets-manifest.json'))),added=JSON.parse(fs.readFileSync(path.join(root,'art-source/release201/draft-presentation-copy-list.json'))).copyList.map(r=>r.file);
+ for(const n of ['moba_single.html','assets-manifest.json',...new Set([frozen.meta.runtime,frozen.meta.bootstrap,...added])].map(n=>n in assets?'assets/'+n:n)){const r=await get('/'+n);assert.equal(r.status,200,n);const b=Buffer.from(await r.arrayBuffer());assert.equal(sha(b),sha(fs.readFileSync(path.join(game,n))),n);checks.push('exact public '+n);}
+ for(const route of ['events','spectator-stream']){let r=await get('/api/'+route+'?cap202='+encodeURIComponent(frozen.meta.capability)+'&token=invalid-readonly-probe');assert.equal(r.status,401);r=await get('/api/'+route+'?cap202=talulah202-v1&token=invalid-readonly-probe');assert.equal(r.status,409);checks.push(route+' rejects invalid token and incompatible client');}
+ const report={passed:true,readOnly:true,mutations:0,version:'2.0.1',base,createdAt:new Date().toISOString(),runtime:frozen.meta.runtime,runtimeSHA256:frozen.meta.runtimeSHA256,capability:frozen.meta.capability,checks,limitations:['Read-only Internet readiness and exact-byte verification; not a physical-device or multi-player WAN performance result']};fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out,JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({passed:true,checks:checks.length,version:report.version,runtime:report.runtime}));
+})().catch(e=>{console.error(e.stack);process.exitCode=1;});

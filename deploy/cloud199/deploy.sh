@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Debian 12, run as root from this reviewed deployment directory.
+# Legacy limits/template: retained for history, not the recommended release entry.
+# Debian 12; the same standalone workflow gate is mandatory before installation.
 set -euo pipefail
 umask 027
 ROOT=/opt/ark-moba
@@ -18,8 +19,11 @@ TX_PATHS=(/etc/systemd/system/ark-moba.service /etc/ark-moba/server.env
     /etc/nginx/sites-available/ark-moba.conf /etc/nginx/sites-enabled/ark-moba.conf
     /etc/nginx/sites-enabled/default /etc/nginx/sites-available/default.ark-moba-before
     /opt/ark-moba/current /opt/ark-moba/previous /opt/ark-moba/runtime-current
-    /opt/ark-moba/deploy/deploy.sh /opt/ark-moba/deploy/readiness.sh)
+    /opt/ark-moba/deploy/deploy.sh /opt/ark-moba/deploy/readiness.sh /opt/ark-moba/deploy/workflow-gate.sh)
 SELF=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)
+# The historical cloud199 entry reuses the reviewed network199 checker.
+WORKFLOW_GATE_HELPER="$SELF/workflow-gate.sh"
+[[ -r "$WORKFLOW_GATE_HELPER" ]] || WORKFLOW_GATE_HELPER="$SELF/../network199/workflow-gate.sh"
 ACTION=${1:-help}
 [[ $# -gt 0 ]] && shift
 die(){ printf '%s\n' "ERROR: $*" >&2; exit 1; }
@@ -210,9 +214,12 @@ switch_release(){
     say "Backend ready: $version"
 }
 install_release(){
-    local source=${1:?game source directory required} version=${2:-1.9.9} stage target
+    local source=${1:?game source directory required} version=${2:-1.9.9} stage target bundle
+    source=$(readlink -f -- "$source")
+    bundle=${3:-"${source%/*}/workflow"}
+    [[ -r "$WORKFLOW_GATE_HELPER" ]] || die 'Standalone workflow gate helper is missing; installation is not permitted.'
+    bash "$WORKFLOW_GATE_HELPER" "$source" "$bundle"
     valid_version "$version";preflight;need_commands curl nginx rsync logrotate runuser
-    source=$(readlink -f "$source")
     for name in lan-server.cjs lan-core.cjs lan-config.json moba_single.html assets-manifest.json;do [[ -r "$source/$name" ]] || die "Missing release input $name";done
     [[ -d "$source/assets" ]] || die 'Missing assets directory'
     grep -Fq "server.listen(port,process.env.ARK_BIND_HOST||'0.0.0.0'," "$source/lan-server.cjs" || die 'The reviewed ARK_BIND_HOST listen expression must be installed before deployment.'
@@ -232,6 +239,7 @@ install_release(){
     # directory's ownership and mode instead of chmod/chown on a common path.
     if [[ ! -d /etc/nginx/snippets ]];then install -d -o root -g root -m 0755 /etc/nginx/snippets;fi
     for name in readiness.sh deploy.sh;do if [[ ! "$SELF/$name" -ef "$ROOT/deploy/$name" ]];then install -o root -g root -m 0755 "$SELF/$name" "$ROOT/deploy/$name";fi;done
+    if [[ ! "$WORKFLOW_GATE_HELPER" -ef "$ROOT/deploy/workflow-gate.sh" ]];then install -o root -g root -m 0755 "$WORKFLOW_GATE_HELPER" "$ROOT/deploy/workflow-gate.sh";fi
     install -o root -g root -m 0644 "$SELF/ark-moba.service" /etc/systemd/system/ark-moba.service
     install -o root -g ark-moba -m 0640 "$SELF/server.env" /etc/ark-moba/server.env
     install -o root -g root -m 0644 "$SELF/nginx-proxy.conf" /etc/nginx/snippets/ark-moba-proxy.conf
@@ -267,5 +275,5 @@ case "$ACTION" in
     install) need_root;install_release "$@";;
     switch) need_root;[[ $# -eq 1 ]] || die 'Usage: deploy.sh switch VERSION';preflight;switch_release "$1";;
     rollback) need_root;preflight;target=$(readlink -f "$ROOT/previous" 2>/dev/null || true);[[ "$target" == "$ROOT/releases/"* ]] || die 'No previous release recorded';switch_release "$(basename "$target")";;
-    *) say 'Usage: deploy.sh preflight | install-deps | install-node22 | install GAME_DIR [1.9.9] | switch VERSION | rollback';;
+    *) say 'Usage: deploy.sh preflight | install-deps | install-node22 | install GAME_DIR [VERSION] [WORKFLOW_BUNDLE] | switch VERSION | rollback';;
 esac

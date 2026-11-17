@@ -13,7 +13,7 @@ function resolvePlannedPath(file){
 function inspect(game){
  game=path.resolve(game);ordinary(game,true);ordinary(path.join(game,'assets'),true);
  const roots=ROOT_FILES.map(name=>{const file=path.join(game,name),stat=ordinary(file);return{name,bytes:stat.size,sha256:sha(fs.readFileSync(file))};});
- const config=readJson(path.join(game,'lan-config.json'));assert.equal(config.version,'1.9.9','This native source targets game 1.9.9');assert.equal(config.build,'ark-moba-release-199','This native source targets protocol build 199');
+ const config=readJson(path.join(game,'lan-config.json'));assert.equal(config.version,'2.0.3','This native source targets game 2.0.3');assert.equal(config.build,'ark-moba-release-203','This native source targets protocol build 203');
  const manifest=readJson(path.join(game,'assets-manifest.json'));assert(manifest&&typeof manifest==='object'&&!Array.isArray(manifest),'Manifest must be an object');
  const names=Object.keys(manifest).sort();assert(names.length,'Manifest must not be empty');
  const disk=fs.readdirSync(path.join(game,'assets'),{withFileTypes:true});
@@ -28,9 +28,9 @@ function inspect(game){
  const html=fs.readFileSync(path.join(game,'moba_single.html'),'utf8');
  const runtime=html.match(/data-runtime-05\s*=\s*["']assets\/(runtime-05-[a-f0-9]+\.js)["']/)?.[1];
  const loader=html.match(/src=["']assets\/(bootstrap199-[a-f0-9]+\.js)["']/)?.[1];
- assert(runtime&&loader,'The current game entry must reference build 199 runtime and loader');
+ assert(runtime&&loader,'The current game entry must reference content-hashed runtime and loader');
  for(const name of[runtime,loader]){const item=assets.find(entry=>entry.name===name);assert(item,'Entry script is absent from manifest: '+name);assert(item.sha256.startsWith(name.match(/-([a-f0-9]+)\.js$/)[1]),'Content-hashed entry script changed without renaming: '+name);new vm.Script(fs.readFileSync(path.join(game,'assets',name),'utf8'),{filename:name});}
- return{version:config.version,nativeVersion:'1.9.9.1',build:config.build,runtime,loader,roots,assets,assetBytes:assets.reduce((sum,item)=>sum+item.bytes,0)};
+ return{version:config.version,nativeVersion:'2.0.3.0',build:config.build,runtime,loader,roots,assets,assetBytes:assets.reduce((sum,item)=>sum+item.bytes,0)};
 }
 function verifyExtracted(game,inventory){
  for(const item of[...inventory.roots,...inventory.assets.map(entry=>({...entry,name:'assets/'+entry.name}))]){const file=path.join(game,item.name),stat=ordinary(file);assert.equal(stat.size,item.bytes,item.name);assert.equal(sha(fs.readFileSync(file)),item.sha256,item.name);}

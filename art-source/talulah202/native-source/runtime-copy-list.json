@@ -1,0 +1,522 @@
+{
+  "sourceSHA256": "65df2d6944edd9617f7e4b3e4aac7e0ae106086972025ff9ae5010c880dad3d1",
+  "sourceHashes": {
+    "particles/runtime-data.json": "65df2d6944edd9617f7e4b3e4aac7e0ae106086972025ff9ae5010c880dad3d1",
+    "boss-particles/runtime-data.json": "1694c6536385f376a5540ea3bc2366d365ce2befcb7e5fb5e046ad0997478170",
+    "ordinary/runtime-data.json": "2fcd36731c85530a8a33c4380d76acab7143e76bd5000f3e2efc9cfd0f845d44",
+    "boss-ordinary/runtime-data.json": "6d8cb5e31bd622c60cccaea98b19f58ba61d6b810552755f043ca6e5bc2db993"
+  },
+  "prefabs": [
+    "oxi_attack_start_01",
+    "oxi_attack_hit_01",
+    "oxi_skill_01_start_01",
+    "oxi_skill_01_hit_01",
+    "oxi_skill_02_buff_01",
+    "oxi_skill_03_start_01",
+    "oxi_skill_03_hit_01",
+    "enemy_bsnake_attack_01_start_02",
+    "enemy_bsnake_attack_01_hit"
+  ],
+  "particleLayers": 92,
+  "particlesAsset": "talulah202-native-particles-ef633553abe4e1dd.json",
+  "ordinaryAsset": "talulah202-native-ordinary-49fab13f88b1e39e.json",
+  "items": [
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\runtime-particles.json",
+      "file": "talulah202-native-particles-ef633553abe4e1dd.json",
+      "bytes": 1174670,
+      "sha256": "ef633553abe4e1ddd44a7efd0b70eba52f9ac5a3174c83a5f21890c7944a9c8d",
+      "mime": "application/json"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\23cfa62414c53572824883959081f46f7bc46bd66b632fd3dbf67d8e74003dad.png",
+      "file": "23cfa62414c53572824883959081f46f7bc46bd66b632fd3dbf67d8e74003dad.png",
+      "bytes": 14452,
+      "sha256": "23cfa62414c53572824883959081f46f7bc46bd66b632fd3dbf67d8e74003dad",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\018803343d99d9e5cd8c412b4a6bb0c4bd23470015fcf88d2ae9d2514767c6d8.png",
+      "file": "018803343d99d9e5cd8c412b4a6bb0c4bd23470015fcf88d2ae9d2514767c6d8.png",
+      "bytes": 48967,
+      "sha256": "018803343d99d9e5cd8c412b4a6bb0c4bd23470015fcf88d2ae9d2514767c6d8",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\4f94b3125235cfc860614bf20aa96ab13a134ab7707579aefd2bbc6f46037ddc.png",
+      "file": "4f94b3125235cfc860614bf20aa96ab13a134ab7707579aefd2bbc6f46037ddc.png",
+      "bytes": 14865,
+      "sha256": "4f94b3125235cfc860614bf20aa96ab13a134ab7707579aefd2bbc6f46037ddc",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\1e580f45b25d63bb8b5cc3edd5a45247553b8d6de832561bc2a2fd05f0bbdf0a.png",
+      "file": "1e580f45b25d63bb8b5cc3edd5a45247553b8d6de832561bc2a2fd05f0bbdf0a.png",
+      "bytes": 2503,
+      "sha256": "1e580f45b25d63bb8b5cc3edd5a45247553b8d6de832561bc2a2fd05f0bbdf0a",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\d3bd12fb44e1ecee67369852c464a1b5c7cde22f5f67700539282035a6dc135a.png",
+      "file": "d3bd12fb44e1ecee67369852c464a1b5c7cde22f5f67700539282035a6dc135a.png",
+      "bytes": 7339,
+      "sha256": "d3bd12fb44e1ecee67369852c464a1b5c7cde22f5f67700539282035a6dc135a",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\96b5b170841b5cd9be92a399b742313f0b5009e9d71eafbd312c0c1b922a8fe5.png",
+      "file": "96b5b170841b5cd9be92a399b742313f0b5009e9d71eafbd312c0c1b922a8fe5.png",
+      "bytes": 6290,
+      "sha256": "96b5b170841b5cd9be92a399b742313f0b5009e9d71eafbd312c0c1b922a8fe5",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\0711538fed75133c6bd6d2bcce3514af82f59b644e168e626f71d85a113a0a22.png",
+      "file": "0711538fed75133c6bd6d2bcce3514af82f59b644e168e626f71d85a113a0a22.png",
+      "bytes": 15913,
+      "sha256": "0711538fed75133c6bd6d2bcce3514af82f59b644e168e626f71d85a113a0a22",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\670ece14deff8025ff011c39b561431ed1f981bd794b54bd94d2e5ddc5996c6d.png",
+      "file": "670ece14deff8025ff011c39b561431ed1f981bd794b54bd94d2e5ddc5996c6d.png",
+      "bytes": 59289,
+      "sha256": "670ece14deff8025ff011c39b561431ed1f981bd794b54bd94d2e5ddc5996c6d",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\54077cf8ea5bd58731936430d58e15abd3941d3055eda70545c050d0f9b4d727.png",
+      "file": "54077cf8ea5bd58731936430d58e15abd3941d3055eda70545c050d0f9b4d727.png",
+      "bytes": 27943,
+      "sha256": "54077cf8ea5bd58731936430d58e15abd3941d3055eda70545c050d0f9b4d727",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\7a5256479425732906d9adb19112268c1e827493ab46da701334d3200bb7e331.png",
+      "file": "7a5256479425732906d9adb19112268c1e827493ab46da701334d3200bb7e331.png",
+      "bytes": 18912,
+      "sha256": "7a5256479425732906d9adb19112268c1e827493ab46da701334d3200bb7e331",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\c322db671dd040835c151ef74ff350b0beb82a6e5b74d049519f4896a54ceac6.png",
+      "file": "c322db671dd040835c151ef74ff350b0beb82a6e5b74d049519f4896a54ceac6.png",
+      "bytes": 2881,
+      "sha256": "c322db671dd040835c151ef74ff350b0beb82a6e5b74d049519f4896a54ceac6",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\340a92da74c216e50697493c70049104579f1726d7c2da024a501dc2872411c5.png",
+      "file": "340a92da74c216e50697493c70049104579f1726d7c2da024a501dc2872411c5.png",
+      "bytes": 46628,
+      "sha256": "340a92da74c216e50697493c70049104579f1726d7c2da024a501dc2872411c5",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\894fed33662bce6d65e083ecda96a0b008a71beff11a6bbe2f3da8283f8f8fbc.png",
+      "file": "894fed33662bce6d65e083ecda96a0b008a71beff11a6bbe2f3da8283f8f8fbc.png",
+      "bytes": 51538,
+      "sha256": "894fed33662bce6d65e083ecda96a0b008a71beff11a6bbe2f3da8283f8f8fbc",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\f74fe25ec860fd1893d58227f19ee76b6edd827f53f60f8f84801c934c5e71bc.png",
+      "file": "f74fe25ec860fd1893d58227f19ee76b6edd827f53f60f8f84801c934c5e71bc.png",
+      "bytes": 6284,
+      "sha256": "f74fe25ec860fd1893d58227f19ee76b6edd827f53f60f8f84801c934c5e71bc",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\415983ece431597272acd3c435aabf0f1be133b452203b0d406abc4191e80fbc.png",
+      "file": "415983ece431597272acd3c435aabf0f1be133b452203b0d406abc4191e80fbc.png",
+      "bytes": 74462,
+      "sha256": "415983ece431597272acd3c435aabf0f1be133b452203b0d406abc4191e80fbc",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\107be7c55edd1284329f7f673489f08d22434285499e9d9ea82e18bac10ccca1.png",
+      "file": "107be7c55edd1284329f7f673489f08d22434285499e9d9ea82e18bac10ccca1.png",
+      "bytes": 27309,
+      "sha256": "107be7c55edd1284329f7f673489f08d22434285499e9d9ea82e18bac10ccca1",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\8f577c725e9fdb48219a97fd95cd8d3bc08c9cc002ea43512fa7e378cbb6d181.png",
+      "file": "8f577c725e9fdb48219a97fd95cd8d3bc08c9cc002ea43512fa7e378cbb6d181.png",
+      "bytes": 9027,
+      "sha256": "8f577c725e9fdb48219a97fd95cd8d3bc08c9cc002ea43512fa7e378cbb6d181",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\c51a5a60e583cab6916c7da881b655e600864c387d2899158d2d0f40a44a98a4.png",
+      "file": "c51a5a60e583cab6916c7da881b655e600864c387d2899158d2d0f40a44a98a4.png",
+      "bytes": 32606,
+      "sha256": "c51a5a60e583cab6916c7da881b655e600864c387d2899158d2d0f40a44a98a4",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\c92ff00f870402ea4861beaba71b43cd874d6aa3c94964469b57ca36f56d8615.png",
+      "file": "c92ff00f870402ea4861beaba71b43cd874d6aa3c94964469b57ca36f56d8615.png",
+      "bytes": 84537,
+      "sha256": "c92ff00f870402ea4861beaba71b43cd874d6aa3c94964469b57ca36f56d8615",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\7a87943136295e3f088ce123e8699876c6832dbb55faa84c9a721f228decfa31.png",
+      "file": "7a87943136295e3f088ce123e8699876c6832dbb55faa84c9a721f228decfa31.png",
+      "bytes": 33084,
+      "sha256": "7a87943136295e3f088ce123e8699876c6832dbb55faa84c9a721f228decfa31",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\1d3dfd91c5a39ca6047dbfa23d4f4e8b608418a49c4fb7f1d84482c838497416.png",
+      "file": "1d3dfd91c5a39ca6047dbfa23d4f4e8b608418a49c4fb7f1d84482c838497416.png",
+      "bytes": 273581,
+      "sha256": "1d3dfd91c5a39ca6047dbfa23d4f4e8b608418a49c4fb7f1d84482c838497416",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\50b93585d0f14950ae8169faa696fa352a5893b1b7399367ed4d9a359c263c45.png",
+      "file": "50b93585d0f14950ae8169faa696fa352a5893b1b7399367ed4d9a359c263c45.png",
+      "bytes": 16486,
+      "sha256": "50b93585d0f14950ae8169faa696fa352a5893b1b7399367ed4d9a359c263c45",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\ba2578de41cd8635a369ecd70c430780c059c6b9e983cca846e1c91216abd25b.png",
+      "file": "ba2578de41cd8635a369ecd70c430780c059c6b9e983cca846e1c91216abd25b.png",
+      "bytes": 55853,
+      "sha256": "ba2578de41cd8635a369ecd70c430780c059c6b9e983cca846e1c91216abd25b",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\3f69bf49a139a3285e72af78d1ec1975565707b69e3fdc74cbbc27519da1fe5e.png",
+      "file": "3f69bf49a139a3285e72af78d1ec1975565707b69e3fdc74cbbc27519da1fe5e.png",
+      "bytes": 15481,
+      "sha256": "3f69bf49a139a3285e72af78d1ec1975565707b69e3fdc74cbbc27519da1fe5e",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\e416aca8f853860edcc0e3d0891ee514d0f38eb9aa22d20a22c4bde7cbaec2b8.png",
+      "file": "e416aca8f853860edcc0e3d0891ee514d0f38eb9aa22d20a22c4bde7cbaec2b8.png",
+      "bytes": 5916,
+      "sha256": "e416aca8f853860edcc0e3d0891ee514d0f38eb9aa22d20a22c4bde7cbaec2b8",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\d9da0337f10fcce93b7f86b477b369f90a516a1271ad38abd721228af2b3970d.png",
+      "file": "d9da0337f10fcce93b7f86b477b369f90a516a1271ad38abd721228af2b3970d.png",
+      "bytes": 49015,
+      "sha256": "d9da0337f10fcce93b7f86b477b369f90a516a1271ad38abd721228af2b3970d",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\8fa88e4669415409a9f135dd3c4a2bf7c41ec1981150b8061474e3d0377f783e.png",
+      "file": "8fa88e4669415409a9f135dd3c4a2bf7c41ec1981150b8061474e3d0377f783e.png",
+      "bytes": 13827,
+      "sha256": "8fa88e4669415409a9f135dd3c4a2bf7c41ec1981150b8061474e3d0377f783e",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\bdef79d3c0529febf94ef599703276f6503b743f402e083ffb0774f7a2283c71.png",
+      "file": "bdef79d3c0529febf94ef599703276f6503b743f402e083ffb0774f7a2283c71.png",
+      "bytes": 953,
+      "sha256": "bdef79d3c0529febf94ef599703276f6503b743f402e083ffb0774f7a2283c71",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\86964fd17c1399d7cdac00c07a0873a634d8653ac43391b03d25ba1f5e3c20d1.png",
+      "file": "86964fd17c1399d7cdac00c07a0873a634d8653ac43391b03d25ba1f5e3c20d1.png",
+      "bytes": 22581,
+      "sha256": "86964fd17c1399d7cdac00c07a0873a634d8653ac43391b03d25ba1f5e3c20d1",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\3781cb88f3a66a91f13457cc98dd7a19cab2fbab275a970974b20e9f41a861c0.png",
+      "file": "3781cb88f3a66a91f13457cc98dd7a19cab2fbab275a970974b20e9f41a861c0.png",
+      "bytes": 14100,
+      "sha256": "3781cb88f3a66a91f13457cc98dd7a19cab2fbab275a970974b20e9f41a861c0",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\9d62fa2212b07edac1813114fc4fb412a79f9331876480aa37534140dd61cf21.png",
+      "file": "9d62fa2212b07edac1813114fc4fb412a79f9331876480aa37534140dd61cf21.png",
+      "bytes": 51797,
+      "sha256": "9d62fa2212b07edac1813114fc4fb412a79f9331876480aa37534140dd61cf21",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\774723769f58c9d7ff45ecf929902b2ffa97c2e6f9779d4c8302d0f25389bb1d.png",
+      "file": "774723769f58c9d7ff45ecf929902b2ffa97c2e6f9779d4c8302d0f25389bb1d.png",
+      "bytes": 457,
+      "sha256": "774723769f58c9d7ff45ecf929902b2ffa97c2e6f9779d4c8302d0f25389bb1d",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\bf5fb2bb891f4cca29feb57b397feccb65e268b3f562067f528962e5f30d5989.png",
+      "file": "bf5fb2bb891f4cca29feb57b397feccb65e268b3f562067f528962e5f30d5989.png",
+      "bytes": 82109,
+      "sha256": "bf5fb2bb891f4cca29feb57b397feccb65e268b3f562067f528962e5f30d5989",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\6c22a6f954d9a8683aa5ee510528eed2777d1d8c8304e6bcf31b967a7149a580.png",
+      "file": "6c22a6f954d9a8683aa5ee510528eed2777d1d8c8304e6bcf31b967a7149a580.png",
+      "bytes": 52609,
+      "sha256": "6c22a6f954d9a8683aa5ee510528eed2777d1d8c8304e6bcf31b967a7149a580",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\72dea8ec35bea7255267114629ca8794f36329720db856e3708c1b2b1d477599.png",
+      "file": "72dea8ec35bea7255267114629ca8794f36329720db856e3708c1b2b1d477599.png",
+      "bytes": 165853,
+      "sha256": "72dea8ec35bea7255267114629ca8794f36329720db856e3708c1b2b1d477599",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\3f22a436d44ae44ef85c95b9d3075a15ce2629e85fc53a456197037f59f82f3d.png",
+      "file": "3f22a436d44ae44ef85c95b9d3075a15ce2629e85fc53a456197037f59f82f3d.png",
+      "bytes": 2278,
+      "sha256": "3f22a436d44ae44ef85c95b9d3075a15ce2629e85fc53a456197037f59f82f3d",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\8bfe3a45d38dc8e600f23891088563eb4d82bd733c64f0e17336e32dd974f73f.png",
+      "file": "8bfe3a45d38dc8e600f23891088563eb4d82bd733c64f0e17336e32dd974f73f.png",
+      "bytes": 7207,
+      "sha256": "8bfe3a45d38dc8e600f23891088563eb4d82bd733c64f0e17336e32dd974f73f",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\68e139b1a6bbcdc3c43c7de46b53912b5bd828c3013f97368d668f645a0debe0.png",
+      "file": "68e139b1a6bbcdc3c43c7de46b53912b5bd828c3013f97368d668f645a0debe0.png",
+      "bytes": 28255,
+      "sha256": "68e139b1a6bbcdc3c43c7de46b53912b5bd828c3013f97368d668f645a0debe0",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\c6cd559a1c1035ecf299e69b41bed72ea3cd887c57e8770354945dafda7cff83.png",
+      "file": "c6cd559a1c1035ecf299e69b41bed72ea3cd887c57e8770354945dafda7cff83.png",
+      "bytes": 40336,
+      "sha256": "c6cd559a1c1035ecf299e69b41bed72ea3cd887c57e8770354945dafda7cff83",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\c5dc0a102ee4b7d7175e0994df01d2ace73894822c4aa1c485b43b4938433f32.png",
+      "file": "c5dc0a102ee4b7d7175e0994df01d2ace73894822c4aa1c485b43b4938433f32.png",
+      "bytes": 1551,
+      "sha256": "c5dc0a102ee4b7d7175e0994df01d2ace73894822c4aa1c485b43b4938433f32",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\152d6e2f2e8fd703ecd0e51f99a6af982b2abb406503941704578475d7edad2b.png",
+      "file": "152d6e2f2e8fd703ecd0e51f99a6af982b2abb406503941704578475d7edad2b.png",
+      "bytes": 4171,
+      "sha256": "152d6e2f2e8fd703ecd0e51f99a6af982b2abb406503941704578475d7edad2b",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\d0e519a1e8330b2d9bf253a26f8c36441db5d59ec2493573f6de5a42211149ff.png",
+      "file": "d0e519a1e8330b2d9bf253a26f8c36441db5d59ec2493573f6de5a42211149ff.png",
+      "bytes": 10432,
+      "sha256": "d0e519a1e8330b2d9bf253a26f8c36441db5d59ec2493573f6de5a42211149ff",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\703073fc0c61f479397bf7a8289bbe28e99a11ee7593f1a7505517d642e527d6.png",
+      "file": "703073fc0c61f479397bf7a8289bbe28e99a11ee7593f1a7505517d642e527d6.png",
+      "bytes": 43295,
+      "sha256": "703073fc0c61f479397bf7a8289bbe28e99a11ee7593f1a7505517d642e527d6",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\particles\\textures\\25e633dac1caa3838b8e3316bce242efffb2e0dcb4a1561eab3bea705ba341bb.png",
+      "file": "25e633dac1caa3838b8e3316bce242efffb2e0dcb4a1561eab3bea705ba341bb.png",
+      "bytes": 12508,
+      "sha256": "25e633dac1caa3838b8e3316bce242efffb2e0dcb4a1561eab3bea705ba341bb",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\boss-particles\\textures\\65b15412b491ccbe1bc7d8b846214a608c9119b4b551250e53ade328a67977c9.png",
+      "file": "65b15412b491ccbe1bc7d8b846214a608c9119b4b551250e53ade328a67977c9.png",
+      "bytes": 7732,
+      "sha256": "65b15412b491ccbe1bc7d8b846214a608c9119b4b551250e53ade328a67977c9",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\boss-particles\\textures\\0bf636563ae62cf8d469af04a19dceaf6e5db66215f376fa19c3df091efbe24a.png",
+      "file": "0bf636563ae62cf8d469af04a19dceaf6e5db66215f376fa19c3df091efbe24a.png",
+      "bytes": 2915,
+      "sha256": "0bf636563ae62cf8d469af04a19dceaf6e5db66215f376fa19c3df091efbe24a",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\boss-particles\\textures\\a01b7c4cf4f73c008283dc31a7e9022eaa12da2b4d16f76f7f7fe7ecc2c8737a.png",
+      "file": "a01b7c4cf4f73c008283dc31a7e9022eaa12da2b4d16f76f7f7fe7ecc2c8737a.png",
+      "bytes": 104309,
+      "sha256": "a01b7c4cf4f73c008283dc31a7e9022eaa12da2b4d16f76f7f7fe7ecc2c8737a",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\boss-particles\\textures\\949cbdfd0ac62b26d17763e7e4cc39e8c7edafc3e019263987e7a2d806b74df9.png",
+      "file": "949cbdfd0ac62b26d17763e7e4cc39e8c7edafc3e019263987e7a2d806b74df9.png",
+      "bytes": 5578,
+      "sha256": "949cbdfd0ac62b26d17763e7e4cc39e8c7edafc3e019263987e7a2d806b74df9",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\boss-particles\\textures\\8346b145257086f7dee973b1c7ceb78b37fdf5a3d99aea0e21990d8c61538b3b.png",
+      "file": "8346b145257086f7dee973b1c7ceb78b37fdf5a3d99aea0e21990d8c61538b3b.png",
+      "bytes": 19403,
+      "sha256": "8346b145257086f7dee973b1c7ceb78b37fdf5a3d99aea0e21990d8c61538b3b",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\boss-particles\\textures\\a5df99d4ba549c605f14e8d423a40009366e056bb86f7664e6ba19cd165a2343.png",
+      "file": "a5df99d4ba549c605f14e8d423a40009366e056bb86f7664e6ba19cd165a2343.png",
+      "bytes": 4781,
+      "sha256": "a5df99d4ba549c605f14e8d423a40009366e056bb86f7664e6ba19cd165a2343",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\boss-particles\\textures\\acaad13bf20db7fa55cee4a49a9351db4b53415b01941ce1671a1a2f518b30e6.png",
+      "file": "acaad13bf20db7fa55cee4a49a9351db4b53415b01941ce1671a1a2f518b30e6.png",
+      "bytes": 21070,
+      "sha256": "acaad13bf20db7fa55cee4a49a9351db4b53415b01941ce1671a1a2f518b30e6",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\ordinary\\textures\\6cc25252dc29416e946ed7e8ec5de339e785797e4ffe171b5dd29263390dc450.png",
+      "file": "6cc25252dc29416e946ed7e8ec5de339e785797e4ffe171b5dd29263390dc450.png",
+      "bytes": 538,
+      "sha256": "6cc25252dc29416e946ed7e8ec5de339e785797e4ffe171b5dd29263390dc450",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\ordinary\\textures\\c3968497581a96f9e32526aa97801912c27443db9d4dab68bb349e582ae9501b.png",
+      "file": "c3968497581a96f9e32526aa97801912c27443db9d4dab68bb349e582ae9501b.png",
+      "bytes": 23410,
+      "sha256": "c3968497581a96f9e32526aa97801912c27443db9d4dab68bb349e582ae9501b",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\ordinary\\textures\\5009aae01ec4c0737c3cb67fbed4c49bd0ecbfd2204b7c5ce7a336955a2e6f7f.png",
+      "file": "5009aae01ec4c0737c3cb67fbed4c49bd0ecbfd2204b7c5ce7a336955a2e6f7f.png",
+      "bytes": 10241,
+      "sha256": "5009aae01ec4c0737c3cb67fbed4c49bd0ecbfd2204b7c5ce7a336955a2e6f7f",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\ordinary\\textures\\9b866961cbb7b76c81db36d3e00e57b098fd0bc89ce3c98ef450ae9c2a405c52.png",
+      "file": "9b866961cbb7b76c81db36d3e00e57b098fd0bc89ce3c98ef450ae9c2a405c52.png",
+      "bytes": 7290,
+      "sha256": "9b866961cbb7b76c81db36d3e00e57b098fd0bc89ce3c98ef450ae9c2a405c52",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\ordinary\\textures\\1942859830b2af5d720e4efb9fb5f01edacec51725da96902f76eb388de1ae94.png",
+      "file": "1942859830b2af5d720e4efb9fb5f01edacec51725da96902f76eb388de1ae94.png",
+      "bytes": 14145,
+      "sha256": "1942859830b2af5d720e4efb9fb5f01edacec51725da96902f76eb388de1ae94",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\ordinary\\textures\\872c2bee35226ec9c1ed3bae4c56607f2638165ec004666f54d6d88de8a4e1d6.png",
+      "file": "872c2bee35226ec9c1ed3bae4c56607f2638165ec004666f54d6d88de8a4e1d6.png",
+      "bytes": 97253,
+      "sha256": "872c2bee35226ec9c1ed3bae4c56607f2638165ec004666f54d6d88de8a4e1d6",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\ordinary\\textures\\7ef07c764b452834c9e9576f185e547a53ec8326145ecb65f7192f304dcb4b8a.png",
+      "file": "7ef07c764b452834c9e9576f185e547a53ec8326145ecb65f7192f304dcb4b8a.png",
+      "bytes": 21282,
+      "sha256": "7ef07c764b452834c9e9576f185e547a53ec8326145ecb65f7192f304dcb4b8a",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\ordinary\\textures\\ee8b2661684354b5ed82c7801d14be543444f5f3d6503171c63cd88b53b871c1.png",
+      "file": "ee8b2661684354b5ed82c7801d14be543444f5f3d6503171c63cd88b53b871c1.png",
+      "bytes": 43116,
+      "sha256": "ee8b2661684354b5ed82c7801d14be543444f5f3d6503171c63cd88b53b871c1",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\ordinary\\textures\\63331715af44f79326302915ef4af0ed9cab9bc7970019a9ca4b20931756ba87.png",
+      "file": "63331715af44f79326302915ef4af0ed9cab9bc7970019a9ca4b20931756ba87.png",
+      "bytes": 56364,
+      "sha256": "63331715af44f79326302915ef4af0ed9cab9bc7970019a9ca4b20931756ba87",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\ordinary\\textures\\181f8daeee27aa32f801d61292828237e744ef2352a262af3fff79af74accf32.png",
+      "file": "181f8daeee27aa32f801d61292828237e744ef2352a262af3fff79af74accf32.png",
+      "bytes": 865,
+      "sha256": "181f8daeee27aa32f801d61292828237e744ef2352a262af3fff79af74accf32",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\ordinary\\textures\\1f35b0ec1e300b271e6e473e391d3a2822cfcf0e7df06a0cf7718ce949b129ab.png",
+      "file": "1f35b0ec1e300b271e6e473e391d3a2822cfcf0e7df06a0cf7718ce949b129ab.png",
+      "bytes": 151599,
+      "sha256": "1f35b0ec1e300b271e6e473e391d3a2822cfcf0e7df06a0cf7718ce949b129ab",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\ordinary\\textures\\16ac3042f1ec6da19f9058e317cebdb271371236ccea707d386d2dcd900d9dcd.png",
+      "file": "16ac3042f1ec6da19f9058e317cebdb271371236ccea707d386d2dcd900d9dcd.png",
+      "bytes": 68215,
+      "sha256": "16ac3042f1ec6da19f9058e317cebdb271371236ccea707d386d2dcd900d9dcd",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\boss-ordinary\\textures\\576771fe06ac83ebb137fab52476536aca002d87f678662e6663c18318ca8dfc.png",
+      "file": "576771fe06ac83ebb137fab52476536aca002d87f678662e6663c18318ca8dfc.png",
+      "bytes": 25019,
+      "sha256": "576771fe06ac83ebb137fab52476536aca002d87f678662e6663c18318ca8dfc",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\boss-ordinary\\textures\\1a326c1119d9bab928cd52e12693bf544f73e05384a1083110cab2fd814dd940.png",
+      "file": "1a326c1119d9bab928cd52e12693bf544f73e05384a1083110cab2fd814dd940.png",
+      "bytes": 10525,
+      "sha256": "1a326c1119d9bab928cd52e12693bf544f73e05384a1083110cab2fd814dd940",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\boss-ordinary\\textures\\8b90b774e25851a512683495053b0741074ea44412c228c1fb5ca5c97069c55b.png",
+      "file": "8b90b774e25851a512683495053b0741074ea44412c228c1fb5ca5c97069c55b.png",
+      "bytes": 28733,
+      "sha256": "8b90b774e25851a512683495053b0741074ea44412c228c1fb5ca5c97069c55b",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\boss-ordinary\\textures\\1f8239454aa8c9958a980508c182f8c394570e1702a498a2810c275af8895445.png",
+      "file": "1f8239454aa8c9958a980508c182f8c394570e1702a498a2810c275af8895445.png",
+      "bytes": 37215,
+      "sha256": "1f8239454aa8c9958a980508c182f8c394570e1702a498a2810c275af8895445",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\boss-ordinary\\textures\\542f1b4230e8cedf24a784265814f4cabdc56407571400c4c83c4ab35644ffb3.png",
+      "file": "542f1b4230e8cedf24a784265814f4cabdc56407571400c4c83c4ab35644ffb3.png",
+      "bytes": 130915,
+      "sha256": "542f1b4230e8cedf24a784265814f4cabdc56407571400c4c83c4ab35644ffb3",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\boss-ordinary\\textures\\774e6add54922d0dd5085995140e908ed9bf90b105a036b7e4ba4324861af2db.png",
+      "file": "774e6add54922d0dd5085995140e908ed9bf90b105a036b7e4ba4324861af2db.png",
+      "bytes": 34642,
+      "sha256": "774e6add54922d0dd5085995140e908ed9bf90b105a036b7e4ba4324861af2db",
+      "mime": "image/png"
+    },
+    {
+      "source": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\talulah202\\native-source\\runtime-ordinary.json",
+      "file": "talulah202-native-ordinary-49fab13f88b1e39e.json",
+      "bytes": 243099,
+      "sha256": "49fab13f88b1e39e4fb2d03dba0efe8bde213b90a8db907a157e0c97b8bd6ae2",
+      "mime": "application/json"
+    }
+  ]
+}

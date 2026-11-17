@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "version": "2.0.3",
+  "build": "ark-moba-release-203",
+  "preview": true,
+  "formalRelease": false,
+  "developmentCandidate": true,
+  "previewId": "performance204",
+  "label": "性能审核预览 · 未正式发布",
+  "createdAt": "2026-11-13T05:29:54.548Z",
+  "game": ".local/performance204/game-b6",
+  "runtime": "runtime-05-4a70df0da856e8fcc43f.js",
+  "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55",
+  "bootstrap": "bootstrap199-4902f9a43eb43f0942cc.js",
+  "coreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+  "configSHA256": "c2309c38c87baf606f2c85b4c929d19f8c8ec32278af81949959111e0e33dae5",
+  "roots": {
+    "moba_single.html": {
+      "bytes": 921972,
+      "sha256": "80280a62c7b06169b9645d410f361f949f2d93e81b183039089e891d4cead29a"
+    },
+    "lan-server.cjs": {
+      "bytes": 97640,
+      "sha256": "142ca691678f99a552de21607e0b26527a3b551d20710f3269a9ff18d6f77fdf"
+    },
+    "lan-core.cjs": {
+      "bytes": 943437,
+      "sha256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982"
+    },
+    "lan-config.json": {
+      "bytes": 14695326,
+      "sha256": "c2309c38c87baf606f2c85b4c929d19f8c8ec32278af81949959111e0e33dae5"
+    },
+    "PRTS地图编辑器.html": {
+      "bytes": 4854361,
+      "sha256": "6aa7bd87ef25612b1b6c0ff76ec0dd1ebf2206095902a35020c34c87c681f72c"
+    },
+    "editor-map.js": {
+      "bytes": 59,
+      "sha256": "d77f8ee35df047e201dacf434a5e3c5a42510340ac0ed4bd8baa0cab6cf3c934"
+    },
+    "assets-manifest.json": {
+      "bytes": 396962,
+      "sha256": "993552e483d763aefd03c200fe87ebb02cc3ec44582028013e7569a97da394c3"
+    },
+    "地图工作室说明.txt": {
+      "bytes": 1917,
+      "sha256": "b6d518289d84206360c5114980072a5bfbb0cc0ac329480304a73b663fdfd771"
+    }
+  },
+  "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+  "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+  "capability": "talulah202-v1-fbbe15bd0471eafa-c2309c38c87baf60",
+  "assets": 3576,
+  "assetBytes": 553121159,
+  "fileInventorySHA256": "593e919ffe01d37354537bba007b39125bc64409d8d539c35644cd76726f1b2c",
+  "layers": [
+    {
+      "name": "art-source/performance204/movement.cjs",
+      "sha256": "cced9b0863492609059b497cb335ac77eb78b07ffd5547d5a4b137ef0427c34e"
+    },
+    {
+      "name": "art-source/performance204/warmup.cjs",
+      "sha256": "238eac09b53f5a41f8dc661571b61e1108b87fc3733b7669fae3f7773215a907"
+    }
+  ],
+  "inherited": {
+    "version": "2.0.3",
+    "source": "docs/releases/2.0.3-source.json",
+    "sourceSHA256": "59bf8acb663985ddab41224c3aec6014719bbbf3b2c7a30f06b0e4a0db6f80ab",
+    "inventory": "docs/releases/2.0.3-files.json",
+    "inventorySHA256": "703f317d7cf3ab05acb752bcb20bad764c208da2eb3c003ea25afa9f54025ed1",
+    "fingerprint": {
+      "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7",
+      "coreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+      "configSHA256": "c2309c38c87baf606f2c85b4c929d19f8c8ec32278af81949959111e0e33dae5",
+      "manifestSHA256": "d77eb0614a9c4b770ddb8938d5e8ccecba43c2b50c66366eb4838dc415e9f7e8",
+      "inventorySHA256": "703f317d7cf3ab05acb752bcb20bad764c208da2eb3c003ea25afa9f54025ed1",
+      "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+      "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+      "capability": "talulah202-v1-fbbe15bd0471eafa-c2309c38c87baf60"
+    },
+    "layers": [
+      {
+        "name": "avatar-patch.cjs",
+        "sha256": "1b832d382011ba2488176d1e61e1dc577253994b7f8a25980404c4a2de3485d3"
+      },
+      {
+        "name": "deployment-patch.cjs",
+        "sha256": "7b64ed61cb29a8ea7b67efcf17ed59bf0a0ebeacc3dbc09def2660836365e7e9"
+      }
+    ]
+  },
+  "sourceBuildInputs": {
+    "tools/build-performance204.cjs": "1392a1ede25a05918e8283b7f5d6f7c64780407e02a0a504544de8b07d8936cf",
+    "tools/start-performance204.cjs": "8c93dfae280fc25963553c6bb6a46cf097fa6d283d1816a4c30e5aa06ad2d13b",
+    "tools/test-performance204-build.cjs": "01d67f5c404c60539e1432f0ba3cd9804053836674d977de384be6f32462f6e9",
+    "tools/test-performance204-browser.cjs": "41c692bdcfb53539846b0a9778352872f708326daed184b62e601800e755d09c",
+    "art-source/performance204/movement-test.cjs": "95be3fe602062d2a64d4651b0ac2887ddcd2a457fb11f3c5c1ccdd19ed3716d3",
+    "art-source/performance204/warmup.test.cjs": "4193d684e3c031ea10a19cdb8e0402c82707b11cdba3a8ae680c8a1b76384283",
+    "art-source/performance204/spec.json": "2b71feb1078f6144f08d94ca60dedfceace89eece62e465119cf0f036cd32126",
+    "art-source/performance204/README.md": "41abdfb2570e836b8fc11a443f122f145404bad5fc66fd9f8b128466b0ea78bc",
+    "art-source/performance204/movement.cjs": "cced9b0863492609059b497cb335ac77eb78b07ffd5547d5a4b137ef0427c34e",
+    "art-source/performance204/warmup.cjs": "238eac09b53f5a41f8dc661571b61e1108b87fc3733b7669fae3f7773215a907"
+  },
+  "unchanged": [
+    "combat core",
+    "server and protocol",
+    "configuration and balance",
+    "map and collisions",
+    "existing art, effects and audio",
+    "inherited presentation overlays"
+  ],
+  "excludedExperiments": [
+    {
+      "source": "art-source/performance204/snapshot.cjs",
+      "evidence": "reports/perf002/snapshot.json",
+      "reason": "Equivalent snapshot output was verified, but repeated CPU samples did not show stable net benefit; not installed."
+    }
+  ]
+}

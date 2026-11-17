@@ -1,0 +1,1277 @@
+{
+  "schema": 1,
+  "id": "HUD-002",
+  "version": "2.0.4",
+  "status": "approved",
+  "fingerprint": {
+    "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef",
+    "coreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+    "configSHA256": "e0b6e4d6de86836f7adbb3c43aab53a89f44f84d4a7304cf6f243848f716d73e",
+    "manifestSHA256": "7d60bad4106c77a70bc56d522d61a28b1c340031fe999e91a205b977e566987b",
+    "inventorySHA256": "b0044a527fd2079d55b4c09e86ac3f045efd41d5ca07977012986c4e6c968982",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "talulah202-v1-fbbe15bd0471eafa-e0b6e4d6de86836f"
+  },
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "scope": [
+    {
+      "category": "ui-layout",
+      "targets": [
+        "talulah-skills"
+      ],
+      "requirements": [
+        "HUD-002-R1",
+        "HUD-002-R6"
+      ]
+    },
+    {
+      "category": "pc-performance",
+      "targets": [
+        "offline-client"
+      ],
+      "requirements": [
+        "HUD-002-R2"
+      ]
+    },
+    {
+      "category": "input-regression",
+      "targets": [
+        "movement"
+      ],
+      "requirements": [
+        "HUD-002-R3"
+      ]
+    },
+    {
+      "category": "platform",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "requirements": [
+        "HUD-002-R4"
+      ]
+    },
+    {
+      "category": "docs",
+      "targets": [
+        "release204"
+      ],
+      "requirements": [
+        "HUD-002-R5"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "ui-layout/talulah-skills/normal-entry/pc/prts",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex /root/hud002_impl",
+        "method": "visual",
+        "tool": "functions.view_image",
+        "note": "实看未学习、Q已学一级与满级三张实际截图；单格一致，五/三段条和等级文字可辨，未学灰态及主题黄金/信号/青色可辨，四格整栏与两侧信息及召唤技能无重叠。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "hardware",
+        "browser": "157.0.4341.46",
+        "simulated": false
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/ui-r2/report.json",
+          "sha256": "96bfd912ec0abbeb1f21e961fba9e4a1380a295be65e9ae032f82b77aadae096",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/visual-review.json",
+          "sha256": "5c3e3c112cab7e086214271c7376fb2bcac5d563e0f0b43eed5ee21c50c8ba17",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/pc-talulah-prts-unlearned.png",
+          "sha256": "6127238f88a03b6da8340ce3b09fb0e735f22f957c9bbf2f469be405b1f5778d",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/pc-talulah-prts-learned-q.png",
+          "sha256": "39b6cf1d78da21ad71842ef55de50180b96dc2ea4ed8d75b9f98f21c36ef0b9f",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/pc-talulah-prts-full-ranks.png",
+          "sha256": "2f491fc00dd4ff97d029c8a5f08e412ddd92e98231dde675c6d9ec62ca2c555e",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/normal-entry/pc/industrial",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex /root/hud002_impl",
+        "method": "visual",
+        "tool": "functions.view_image",
+        "note": "实看未学习、Q已学一级与满级三张实际截图；单格一致，五/三段条和等级文字可辨，未学灰态及主题黄金/信号/青色可辨，四格整栏与两侧信息及召唤技能无重叠。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "hardware",
+        "browser": "157.0.4341.46",
+        "simulated": false
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/ui-r2/report.json",
+          "sha256": "96bfd912ec0abbeb1f21e961fba9e4a1380a295be65e9ae032f82b77aadae096",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/visual-review.json",
+          "sha256": "5c3e3c112cab7e086214271c7376fb2bcac5d563e0f0b43eed5ee21c50c8ba17",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/pc-talulah-industrial-unlearned.png",
+          "sha256": "f35a1bf26a05709799cd1a04565a59c18e4ee9925bb7db5c11b7dea7b402efaf",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/pc-talulah-industrial-learned-q.png",
+          "sha256": "7c15d2dea86c42bdd0e6b4685f098d5cadcac3857181f09991050f5429fb2fbe",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/pc-talulah-industrial-full-ranks.png",
+          "sha256": "ed6f9cd4b5553cdd6a2f9f4a8522a6609ac84020550368366f9c1f70ebefdc20",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/normal-entry/pc/champion",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex /root/hud002_impl",
+        "method": "visual",
+        "tool": "functions.view_image",
+        "note": "实看未学习、Q已学一级与满级三张实际截图；单格一致，五/三段条和等级文字可辨，未学灰态及主题黄金/信号/青色可辨，四格整栏与两侧信息及召唤技能无重叠。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "hardware",
+        "browser": "157.0.4341.46",
+        "simulated": false
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/ui-r2/report.json",
+          "sha256": "96bfd912ec0abbeb1f21e961fba9e4a1380a295be65e9ae032f82b77aadae096",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/visual-review.json",
+          "sha256": "5c3e3c112cab7e086214271c7376fb2bcac5d563e0f0b43eed5ee21c50c8ba17",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/pc-talulah-champion-unlearned.png",
+          "sha256": "20353ea3f3f2520656144e6b62840c11f1b2b1b12f1c33e957b6431b8dfa271e",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/pc-talulah-champion-learned-q.png",
+          "sha256": "fbb66445bd16fc324f8acde5874ffa9339895d29780a67c97cc70bb3ce662179",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/pc-talulah-champion-full-ranks.png",
+          "sha256": "ee24649b0d70ad945dbc6ab86a0642bde7aea39a28ccedb67934bf064c0447ae",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/normal-entry/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex /root/hud002_impl",
+        "method": "visual",
+        "tool": "functions.view_image",
+        "note": "实看未学习、Q已学一级与满级三张实际截图；四个圆形技能及短分段条均在视口内，等级文字和Q/W/E五段、R三段可辨；R与费用分离，等级条未遮挡相邻按钮，主题颜色可辨。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "hardware",
+        "browser": "157.0.4341.46",
+        "simulated": true
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/ui-r2/report.json",
+          "sha256": "96bfd912ec0abbeb1f21e961fba9e4a1380a295be65e9ae032f82b77aadae096",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/visual-review.json",
+          "sha256": "5c3e3c112cab7e086214271c7376fb2bcac5d563e0f0b43eed5ee21c50c8ba17",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/mobile-simulated-talulah-prts-unlearned.png",
+          "sha256": "9011207be3e76c153b0ffbc0d266ea4247b9347d6a0d92a468db050cf59d428c",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/mobile-simulated-talulah-prts-learned-q.png",
+          "sha256": "a447dc3e23604dd0a400d8503a8ed92bdff9f1d30cea9915aaece5bf29affcdb",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/mobile-simulated-talulah-prts-full-ranks.png",
+          "sha256": "df515bd48360b6de28386fa7710a04e99b3f6225949b87bf3c9100ef511e5bf6",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/normal-entry/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex /root/hud002_impl",
+        "method": "visual",
+        "tool": "functions.view_image",
+        "note": "实看未学习、Q已学一级与满级三张实际截图；四个圆形技能及短分段条均在视口内，等级文字和Q/W/E五段、R三段可辨；R与费用分离，等级条未遮挡相邻按钮，主题颜色可辨。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "hardware",
+        "browser": "157.0.4341.46",
+        "simulated": true
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/ui-r2/report.json",
+          "sha256": "96bfd912ec0abbeb1f21e961fba9e4a1380a295be65e9ae032f82b77aadae096",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/visual-review.json",
+          "sha256": "5c3e3c112cab7e086214271c7376fb2bcac5d563e0f0b43eed5ee21c50c8ba17",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/mobile-simulated-talulah-industrial-unlearned.png",
+          "sha256": "ea0b9a9c346371a22b1b2923a74d88178b7a478c95976264030c6feb91932cad",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/mobile-simulated-talulah-industrial-learned-q.png",
+          "sha256": "03dbaaa92c479c5ed3eccac30453de8ff6e5910bed5c4869fe3be7fd3a81ee62",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/mobile-simulated-talulah-industrial-full-ranks.png",
+          "sha256": "1c4ccb5504a32083499c74184da4c9e76584afa8d1ab5489b5f9b0854ca441ff",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/normal-entry/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex /root/hud002_impl",
+        "method": "visual",
+        "tool": "functions.view_image",
+        "note": "实看未学习、Q已学一级与满级三张实际截图；四个圆形技能及短分段条均在视口内，等级文字和Q/W/E五段、R三段可辨；R与费用分离，等级条未遮挡相邻按钮，主题颜色可辨。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "hardware",
+        "browser": "157.0.4341.46",
+        "simulated": true
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/ui-r2/report.json",
+          "sha256": "96bfd912ec0abbeb1f21e961fba9e4a1380a295be65e9ae032f82b77aadae096",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/visual-review.json",
+          "sha256": "5c3e3c112cab7e086214271c7376fb2bcac5d563e0f0b43eed5ee21c50c8ba17",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/mobile-simulated-talulah-champion-unlearned.png",
+          "sha256": "87714873bb0a3e9c2e49a15170197a40d62b2c8f8ec45beff5fcfcf5385358ec",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/mobile-simulated-talulah-champion-learned-q.png",
+          "sha256": "f5be45c9cf4b6e1ee208aec61622cc0d4160a0b1877b0ad5f4f220a89c5a0bdf",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/mobile-simulated-talulah-champion-full-ranks.png",
+          "sha256": "f7392b71f4062123418ca6452a34e1844693cc836122c37f98afda0989e1f368",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/scale-and-overlap/pc/prts",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex /root/hud002_impl",
+        "method": "visual",
+        "tool": "functions.view_image",
+        "note": "实看未学习、Q已学一级与满级三张实际截图；单格一致，五/三段条和等级文字可辨，未学灰态及主题黄金/信号/青色可辨，四格整栏与两侧信息及召唤技能无重叠。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "hardware",
+        "browser": "157.0.4341.46",
+        "simulated": false
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/ui-r2/report.json",
+          "sha256": "96bfd912ec0abbeb1f21e961fba9e4a1380a295be65e9ae032f82b77aadae096",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/visual-review.json",
+          "sha256": "5c3e3c112cab7e086214271c7376fb2bcac5d563e0f0b43eed5ee21c50c8ba17",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/pc-talulah-prts-unlearned.png",
+          "sha256": "6127238f88a03b6da8340ce3b09fb0e735f22f957c9bbf2f469be405b1f5778d",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/pc-talulah-prts-learned-q.png",
+          "sha256": "39b6cf1d78da21ad71842ef55de50180b96dc2ea4ed8d75b9f98f21c36ef0b9f",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/pc-talulah-prts-full-ranks.png",
+          "sha256": "2f491fc00dd4ff97d029c8a5f08e412ddd92e98231dde675c6d9ec62ca2c555e",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/scale-and-overlap/pc/industrial",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex /root/hud002_impl",
+        "method": "visual",
+        "tool": "functions.view_image",
+        "note": "实看未学习、Q已学一级与满级三张实际截图；单格一致，五/三段条和等级文字可辨，未学灰态及主题黄金/信号/青色可辨，四格整栏与两侧信息及召唤技能无重叠。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "hardware",
+        "browser": "157.0.4341.46",
+        "simulated": false
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/ui-r2/report.json",
+          "sha256": "96bfd912ec0abbeb1f21e961fba9e4a1380a295be65e9ae032f82b77aadae096",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/visual-review.json",
+          "sha256": "5c3e3c112cab7e086214271c7376fb2bcac5d563e0f0b43eed5ee21c50c8ba17",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/pc-talulah-industrial-unlearned.png",
+          "sha256": "f35a1bf26a05709799cd1a04565a59c18e4ee9925bb7db5c11b7dea7b402efaf",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/pc-talulah-industrial-learned-q.png",
+          "sha256": "7c15d2dea86c42bdd0e6b4685f098d5cadcac3857181f09991050f5429fb2fbe",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/pc-talulah-industrial-full-ranks.png",
+          "sha256": "ed6f9cd4b5553cdd6a2f9f4a8522a6609ac84020550368366f9c1f70ebefdc20",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/scale-and-overlap/pc/champion",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex /root/hud002_impl",
+        "method": "visual",
+        "tool": "functions.view_image",
+        "note": "实看未学习、Q已学一级与满级三张实际截图；单格一致，五/三段条和等级文字可辨，未学灰态及主题黄金/信号/青色可辨，四格整栏与两侧信息及召唤技能无重叠。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "hardware",
+        "browser": "157.0.4341.46",
+        "simulated": false
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/ui-r2/report.json",
+          "sha256": "96bfd912ec0abbeb1f21e961fba9e4a1380a295be65e9ae032f82b77aadae096",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/visual-review.json",
+          "sha256": "5c3e3c112cab7e086214271c7376fb2bcac5d563e0f0b43eed5ee21c50c8ba17",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/pc-talulah-champion-unlearned.png",
+          "sha256": "20353ea3f3f2520656144e6b62840c11f1b2b1b12f1c33e957b6431b8dfa271e",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/pc-talulah-champion-learned-q.png",
+          "sha256": "fbb66445bd16fc324f8acde5874ffa9339895d29780a67c97cc70bb3ce662179",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/pc-talulah-champion-full-ranks.png",
+          "sha256": "ee24649b0d70ad945dbc6ab86a0642bde7aea39a28ccedb67934bf064c0447ae",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/scale-and-overlap/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex /root/hud002_impl",
+        "method": "visual",
+        "tool": "functions.view_image",
+        "note": "实看未学习、Q已学一级与满级三张实际截图；四个圆形技能及短分段条均在视口内，等级文字和Q/W/E五段、R三段可辨；R与费用分离，等级条未遮挡相邻按钮，主题颜色可辨。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "hardware",
+        "browser": "157.0.4341.46",
+        "simulated": true
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/ui-r2/report.json",
+          "sha256": "96bfd912ec0abbeb1f21e961fba9e4a1380a295be65e9ae032f82b77aadae096",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/visual-review.json",
+          "sha256": "5c3e3c112cab7e086214271c7376fb2bcac5d563e0f0b43eed5ee21c50c8ba17",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/mobile-simulated-talulah-prts-unlearned.png",
+          "sha256": "9011207be3e76c153b0ffbc0d266ea4247b9347d6a0d92a468db050cf59d428c",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/mobile-simulated-talulah-prts-learned-q.png",
+          "sha256": "a447dc3e23604dd0a400d8503a8ed92bdff9f1d30cea9915aaece5bf29affcdb",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/mobile-simulated-talulah-prts-full-ranks.png",
+          "sha256": "df515bd48360b6de28386fa7710a04e99b3f6225949b87bf3c9100ef511e5bf6",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/scale-and-overlap/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex /root/hud002_impl",
+        "method": "visual",
+        "tool": "functions.view_image",
+        "note": "实看未学习、Q已学一级与满级三张实际截图；四个圆形技能及短分段条均在视口内，等级文字和Q/W/E五段、R三段可辨；R与费用分离，等级条未遮挡相邻按钮，主题颜色可辨。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "hardware",
+        "browser": "157.0.4341.46",
+        "simulated": true
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/ui-r2/report.json",
+          "sha256": "96bfd912ec0abbeb1f21e961fba9e4a1380a295be65e9ae032f82b77aadae096",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/visual-review.json",
+          "sha256": "5c3e3c112cab7e086214271c7376fb2bcac5d563e0f0b43eed5ee21c50c8ba17",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/mobile-simulated-talulah-industrial-unlearned.png",
+          "sha256": "ea0b9a9c346371a22b1b2923a74d88178b7a478c95976264030c6feb91932cad",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/mobile-simulated-talulah-industrial-learned-q.png",
+          "sha256": "03dbaaa92c479c5ed3eccac30453de8ff6e5910bed5c4869fe3be7fd3a81ee62",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/mobile-simulated-talulah-industrial-full-ranks.png",
+          "sha256": "1c4ccb5504a32083499c74184da4c9e76584afa8d1ab5489b5f9b0854ca441ff",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/scale-and-overlap/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex /root/hud002_impl",
+        "method": "visual",
+        "tool": "functions.view_image",
+        "note": "实看未学习、Q已学一级与满级三张实际截图；四个圆形技能及短分段条均在视口内，等级文字和Q/W/E五段、R三段可辨；R与费用分离，等级条未遮挡相邻按钮，主题颜色可辨。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "hardware",
+        "browser": "157.0.4341.46",
+        "simulated": true
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/ui-r2/report.json",
+          "sha256": "96bfd912ec0abbeb1f21e961fba9e4a1380a295be65e9ae032f82b77aadae096",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/visual-review.json",
+          "sha256": "5c3e3c112cab7e086214271c7376fb2bcac5d563e0f0b43eed5ee21c50c8ba17",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/mobile-simulated-talulah-champion-unlearned.png",
+          "sha256": "87714873bb0a3e9c2e49a15170197a40d62b2c8f8ec45beff5fcfcf5385358ec",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/mobile-simulated-talulah-champion-learned-q.png",
+          "sha256": "f5be45c9cf4b6e1ee208aec61622cc0d4160a0b1877b0ad5f4f220a89c5a0bdf",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-r2/mobile-simulated-talulah-champion-full-ranks.png",
+          "sha256": "f7392b71f4062123418ca6452a34e1844693cc836122c37f98afda0989e1f368",
+          "kind": "image",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/talulah-skills/keyboard-and-touch/pc/prts",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "hardware",
+        "browser": "157.0.4341.46",
+        "simulated": false
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/ui-keys-final-r3/report.json",
+          "sha256": "6753b65c03f06048ad70ba33654594173f08a77c74ab8fdd62f44c2bef99c815",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-keys-final-r3/actions-summary.json",
+          "sha256": "327c469695e9bf21efacb16410c7c34857e87891451a03633be0ec7710f17335",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ],
+      "coverageCorrection": "已补齐真实PC/模拟手机逐主题两方案Q/护盾/E/R地图确认，取权威状态；旧报告不作为整套逐主题按键证明。"
+    },
+    {
+      "id": "ui-layout/talulah-skills/keyboard-and-touch/pc/industrial",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "hardware",
+        "browser": "157.0.4341.46",
+        "simulated": false
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/ui-keys-final-r3/report.json",
+          "sha256": "6753b65c03f06048ad70ba33654594173f08a77c74ab8fdd62f44c2bef99c815",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-keys-final-r3/actions-summary.json",
+          "sha256": "327c469695e9bf21efacb16410c7c34857e87891451a03633be0ec7710f17335",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ],
+      "coverageCorrection": "已补齐真实PC/模拟手机逐主题两方案Q/护盾/E/R地图确认，取权威状态；旧报告不作为整套逐主题按键证明。"
+    },
+    {
+      "id": "ui-layout/talulah-skills/keyboard-and-touch/pc/champion",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "hardware",
+        "browser": "157.0.4341.46",
+        "simulated": false
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/ui-keys-final-r3/report.json",
+          "sha256": "6753b65c03f06048ad70ba33654594173f08a77c74ab8fdd62f44c2bef99c815",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-keys-final-r3/actions-summary.json",
+          "sha256": "327c469695e9bf21efacb16410c7c34857e87891451a03633be0ec7710f17335",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ],
+      "coverageCorrection": "已补齐真实PC/模拟手机逐主题两方案Q/护盾/E/R地图确认，取权威状态；旧报告不作为整套逐主题按键证明。"
+    },
+    {
+      "id": "ui-layout/talulah-skills/keyboard-and-touch/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "hardware",
+        "browser": "157.0.4341.46",
+        "simulated": true
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/ui-keys-final-r3/report.json",
+          "sha256": "6753b65c03f06048ad70ba33654594173f08a77c74ab8fdd62f44c2bef99c815",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-keys-final-r3/actions-summary.json",
+          "sha256": "327c469695e9bf21efacb16410c7c34857e87891451a03633be0ec7710f17335",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ],
+      "coverageCorrection": "已补齐真实PC/模拟手机逐主题两方案Q/护盾/E/R地图确认，取权威状态；旧报告不作为整套逐主题按键证明。"
+    },
+    {
+      "id": "ui-layout/talulah-skills/keyboard-and-touch/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "hardware",
+        "browser": "157.0.4341.46",
+        "simulated": true
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/ui-keys-final-r3/report.json",
+          "sha256": "6753b65c03f06048ad70ba33654594173f08a77c74ab8fdd62f44c2bef99c815",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-keys-final-r3/actions-summary.json",
+          "sha256": "327c469695e9bf21efacb16410c7c34857e87891451a03633be0ec7710f17335",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ],
+      "coverageCorrection": "已补齐真实PC/模拟手机逐主题两方案Q/护盾/E/R地图确认，取权威状态；旧报告不作为整套逐主题按键证明。"
+    },
+    {
+      "id": "ui-layout/talulah-skills/keyboard-and-touch/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "talulah-skills",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "hardware",
+        "browser": "157.0.4341.46",
+        "simulated": true
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/ui-keys-final-r3/report.json",
+          "sha256": "6753b65c03f06048ad70ba33654594173f08a77c74ab8fdd62f44c2bef99c815",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        },
+        {
+          "path": "reports/hud002/ui-keys-final-r3/actions-summary.json",
+          "sha256": "327c469695e9bf21efacb16410c7c34857e87891451a03633be0ec7710f17335",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ],
+      "coverageCorrection": "已补齐真实PC/模拟手机逐主题两方案Q/护盾/E/R地图确认，取权威状态；旧报告不作为整套逐主题按键证明。"
+    },
+    {
+      "id": "pc-performance/offline-client/opening-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "offline-client",
+      "surface": "opening-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "browser": "157.0.4341.46",
+        "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU / ANGLE D3D11",
+        "viewport": "1920x1080; canvas2560x1440"
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/performance-final/report.json",
+          "sha256": "a537835d365d5b2f900f0836f12ed27dac0d686b19a887f1c72b6235258b5a3b",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/offline-client/walking-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "offline-client",
+      "surface": "walking-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "browser": "157.0.4341.46",
+        "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU / ANGLE D3D11",
+        "viewport": "1920x1080; canvas2560x1440"
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/performance-final/report.json",
+          "sha256": "a537835d365d5b2f900f0836f12ed27dac0d686b19a887f1c72b6235258b5a3b",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/offline-client/first-use-effects/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "offline-client",
+      "surface": "first-use-effects",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "browser": "157.0.4341.46",
+        "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU / ANGLE D3D11",
+        "viewport": "1920x1080; canvas2560x1440"
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/foreground-final/report.json",
+          "sha256": "7c8ce6f008e812fcd9b786e890f94fe82b521cfe2170061eb53f361f8fc6b142",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/offline-client/resource-lifecycle/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "offline-client",
+      "surface": "resource-lifecycle",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "browser": "157.0.4341.46",
+        "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU / ANGLE D3D11",
+        "viewport": "1920x1080; canvas2560x1440"
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/lifecycle-final/report.json",
+          "sha256": "5a0d75683d60a43c347df7242560e8a644d42030c5d00988e660f15547977e21",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "input-regression/movement/keyboard-directions/logic/default",
+      "category": "input-regression",
+      "target": "movement",
+      "surface": "keyboard-directions",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "runtime": "Node.js22; actual installed embedded senders and Match/navigation"
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/regression-acceptance.json",
+          "sha256": "d38d9fd7ddbfffe3b8842e2551e5125a09a88f76d74470711cf70b0b5be6bfac",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "input-regression/movement/point-and-click/logic/default",
+      "category": "input-regression",
+      "target": "movement",
+      "surface": "point-and-click",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "runtime": "Node.js22; actual installed embedded senders and Match/navigation"
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/regression-acceptance.json",
+          "sha256": "d38d9fd7ddbfffe3b8842e2551e5125a09a88f76d74470711cf70b0b5be6bfac",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "input-regression/movement/stop-cancel/logic/default",
+      "category": "input-regression",
+      "target": "movement",
+      "surface": "stop-cancel",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "runtime": "Node.js22; actual installed embedded senders and Match/navigation"
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/regression-acceptance.json",
+          "sha256": "d38d9fd7ddbfffe3b8842e2551e5125a09a88f76d74470711cf70b0b5be6bfac",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "input-regression/movement/obstacle-routes/logic/default",
+      "category": "input-regression",
+      "target": "movement",
+      "surface": "obstacle-routes",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "runtime": "Node.js22; actual installed embedded senders and Match/navigation"
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/regression-acceptance.json",
+          "sha256": "d38d9fd7ddbfffe3b8842e2551e5125a09a88f76d74470711cf70b0b5be6bfac",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "input-regression/movement/touch-direction/logic/default",
+      "category": "input-regression",
+      "target": "movement",
+      "surface": "touch-direction",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "runtime": "Node.js22; actual installed embedded senders and Match/navigation"
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/regression-acceptance.json",
+          "sha256": "d38d9fd7ddbfffe3b8842e2551e5125a09a88f76d74470711cf70b0b5be6bfac",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "input-regression/movement/online-heartbeat/logic/default",
+      "category": "input-regression",
+      "target": "movement",
+      "surface": "online-heartbeat",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "runtime": "Node.js22; actual installed embedded senders and Match/navigation"
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/regression-acceptance.json",
+          "sha256": "d38d9fd7ddbfffe3b8842e2551e5125a09a88f76d74470711cf70b0b5be6bfac",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "platform/pc/native-source/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "platform",
+        "platform": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/native-final-source.json",
+          "sha256": "843fb9b376a5f12030e96b2151d6f97febd62b6408037524b012eef933d1fbd5",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "platform/pc/package-integrity/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "deliver",
+      "status": "passed",
+      "environment": {
+        "device": "platform",
+        "platform": "pc",
+        "host": "actual Windows PE + bundled loopback Node"
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/pc-host-final/native-host.json",
+          "sha256": "5a4ebfdb9c2c55b24bc1c5b42245c6266d0796032cba68c57e888a7fff33197d",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "platform/android/native-source/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "platform",
+        "platform": "android"
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/native-final-source.json",
+          "sha256": "843fb9b376a5f12030e96b2151d6f97febd62b6408037524b012eef933d1fbd5",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "platform/android/package-integrity/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "deliver",
+      "status": "passed",
+      "environment": {
+        "device": "platform",
+        "platform": "android",
+        "host": "signed APK; independent zip/signature/upgrade verification; no physical device"
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/android-apk-integrity.json",
+          "sha256": "aa90b324cace478bda12f22e16249e67199a706d0241d63da8fb1d80af25da02",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    },
+    {
+      "id": "docs/release204/links-and-state/node/default",
+      "category": "docs",
+      "target": "release204",
+      "surface": "links-and-state",
+      "device": "node",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "node",
+        "runtime": "Node.js22"
+      },
+      "evidence": [
+        {
+          "path": "reports/hud002/final-candidate-metadata.json",
+          "sha256": "9b272f8a4fa3673d6173cdeb8ff7cd186a0fc2d22fe09b4dd6e8153715b615cc",
+          "kind": "report",
+          "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "模拟手机不代表安卓真机；未进行安卓真机性能测试。",
+    "本轮生成PC与签名Android包，不部署云端、不推送GitHub。",
+    "既有客户端/服务端攻击持续倍率差异CORE-PARITY-001保持不变，未在本轮改设计。"
+  ],
+  "approvedAt": "2026-11-13T14:57:55.342Z"
+}

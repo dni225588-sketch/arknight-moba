@@ -266,7 +266,7 @@ public final class MainActivity extends Activity {
             if (HOME.equals(targetUrl)) {
                 String fallback = "<!doctype html><html lang='zh-CN'><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
                         + "<style>body{background:#e9ede5;color:#1f272a;font:20px sans-serif;padding:7vw}h1{border-left:8px solid #d92b56;padding-left:20px}a,button{display:inline-block;padding:18px;background:#c9dc38;color:#1f272a;border:0;text-decoration:none;margin:12px 0}input{padding:16px;font-size:18px}</style>"
-                        + "<h1>PRTS / 手机作战终端</h1><p>v1.9.9 · 云联机 / 离线作战</p><a href='/cloud'>云端联机</a> <a href='/offline'>离线作战</a>"
+                        + "<h1>PRTS / 手机作战终端</h1><p>v2.0.3 · 云联机 / 离线作战</p><a href='/cloud'>云端联机</a> <a href='/offline'>离线作战</a>"
                         + "<form action='/connect'><input name='url' placeholder='电脑房主 IP:端口'><button>连接房主</button></form></html>";
                 web.loadDataWithBaseURL(HOME, fallback, "text/html", null, HOME);
             } else failure("无法读取安装包内的离线游戏。\n资源：game/moba_single.html\n原因：" + error.getClass().getSimpleName());
@@ -438,10 +438,16 @@ public final class MainActivity extends Activity {
             if (apiPath != null && apiPath.startsWith(CloudProxy199.PREFIX + "/")) {
                 CloudBridge199 bridge = cloudBridge;
                 if (bridge == null || request.isForMainFrame()) return response(403, "Forbidden");
-                String auth = ""; for (Map.Entry<String, String> header : request.getRequestHeaders().entrySet())
+                String auth = "", capability = ""; boolean capabilitySeen = false;
+                for (Map.Entry<String, String> header : request.getRequestHeaders().entrySet()) {
                     if ("Authorization".equalsIgnoreCase(header.getKey())) auth = header.getValue();
+                    if (CloudProxy199.CAPABILITY_HEADER.equalsIgnoreCase(header.getKey())) {
+                        capability = capabilitySeen ? capability + "," + header.getValue() : header.getValue();
+                        capabilitySeen = true;
+                    }
+                }
                 return bridge.intercept(request.getMethod(), uri.getEncodedPath()
-                        + (uri.getEncodedQuery() == null ? "" : "?" + uri.getEncodedQuery()), auth);
+                        + (uri.getEncodedQuery() == null ? "" : "?" + uri.getEncodedQuery()), auth, capability);
             }
             if (apiPath != null && (apiPath.startsWith("/api/") || apiPath.startsWith("/game/api/"))) {
                 boolean status = (apiPath.equals("/api/status") || apiPath.equals("/game/api/status")) && "GET".equals(request.getMethod());

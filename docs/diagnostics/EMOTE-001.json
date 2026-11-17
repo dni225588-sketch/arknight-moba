@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "id": "EMOTE-001",
+  "kind": "verified local emote feature candidate, not native release",
+  "passed": true,
+  "version": "2.0.4",
+  "preview": true,
+  "formalRelease": false,
+  "completedAt": "2026-11-14T08:18:52.422Z",
+  "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e",
+  "fingerprint": {
+    "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e",
+    "coreSHA256": "0c9d21b0b59134cfbe56c77f265504265bb217b9948b893558023b48570be42e",
+    "configSHA256": "e0b6e4d6de86836f7adbb3c43aab53a89f44f84d4a7304cf6f243848f716d73e",
+    "manifestSHA256": "4628e5a01db2e85cfe0e42b2bfb39ba5a4ec76efc38ab0dc0e747ede631693cb",
+    "inventorySHA256": "8d64c885aad4da8e56594d59d0026d0b1313874d2d97559c34c8c43af931a94f",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "talulah202-v1-0c9d21b0b59134cf-e0b6e4d6de86836f"
+  },
+  "source": {
+    "path": "docs/releases/EMOTE-001-b3-source.json",
+    "sha256": "8c54b174f8b2f385622c4449e4637dff1bba646a7ab86bd869f3ad03de7e09d1"
+  },
+  "inventory": {
+    "path": "docs/releases/EMOTE-001-b3-files.json",
+    "sha256": "8d64c885aad4da8e56594d59d0026d0b1313874d2d97559c34c8c43af931a94f"
+  },
+  "parent": {
+    "path": "docs/releases/HUD-003-b2-source.json",
+    "sha256": "80adc6cfb5e17a7e906d7991d4f7ec12178101df705fcc8a16cef31ac4846cac"
+  },
+  "acceptance": {
+    "path": "docs/acceptance/EMOTE-001.json",
+    "sha256": "263e4c0843763d647f9d4943496e33c9384f64757eb3e364b6769baa8133bf16",
+    "status": "draft",
+    "localValidationStatus": "passed",
+    "releaseApproval": false,
+    "cells": 27
+  },
+  "changes": [
+    "单按钮展开参考图六种原生终端表情：赞同、敬礼、胜利、酷、大哭、光环。电脑3×2；手机紧凑六格横排避让学习按钮。",
+    "电脑默认M打开，已有KeyM绑定时不争抢；点击/触摸、Esc/外部关闭，选择后释放UI焦点。鼠标/触摸抬起继续交给全局释放链。",
+    "实际服务端和嵌入内核同一装饰状态：2.5秒显示、5秒冷却，受认证、阶段、死亡/断线/结算规则约束，不改变战斗字段。",
+    "表情只附加到现有可见英雄快照，显式null到期增量；观战只读并保持原延时。",
+    "维持HUD-003加载守卫/技能等级修复、原先性能层及既有地图/资源/技能音效。"
+  ],
+  "assets": {
+    "source": "original Unity bundle StreamingAssets/ui/emoticon/theme/[uc]emoticon_autochess_basic_2.ab",
+    "sourceSHA256": "411120218ef5c07c60df20c307ba1aae9f658367091a5afd6ea7aba2a84bac1b",
+    "provenance": {
+      "path": "art-source/emote001/provenance.json",
+      "sha256": "26b13829e304a6afb660e3e3289e2f4d9b5d2e67671e959d9f1b9a8d81f8df17"
+    },
+    "catalog": {
+      "path": "art-source/emote001/catalog.json",
+      "sha256": "b86faceaa4d1df18657df799d26eb7d28fe16ffb98f425c34139e90892759d39"
+    },
+    "runtimeImages": [
+      {
+        "id": 0,
+        "label": "赞同",
+        "file": "emote001-0.png",
+        "sha256": "93c5339cb462eb60dee1959844ff4cc6d8d072053a26c8ba49c6fd07ba6c1762"
+      },
+      {
+        "id": 1,
+        "label": "敬礼",
+        "file": "emote001-1.png",
+        "sha256": "3adced9ebbdc441104c73f083837a8f3c33157f84c988ccb0f79178aa57f8694"
+      },
+      {
+        "id": 2,
+        "label": "胜利",
+        "file": "emote001-2.png",
+        "sha256": "b03fadc75e233c14e637608af7b072a2af05a91f16f1d5ed12dd597028bc0a6a"
+      },
+      {
+        "id": 3,
+        "label": "酷",
+        "file": "emote001-3.png",
+        "sha256": "8708093cdcf37aae89a64b5f85b3c174ba56a8442b7260732f061b89f380f35d"
+      },
+      {
+        "id": 4,
+        "label": "大哭",
+        "file": "emote001-4.png",
+        "sha256": "6dcebe632daec76665f3a26b0104515646642a12f355e6bbedec2fae3cf88095"
+      },
+      {
+        "id": 5,
+        "label": "光环",
+        "file": "emote001-5.png",
+        "sha256": "2cf5ac72208b6b4c6955d4ff95ef022a2e0794f7550fae864fa02c1d87b32823"
+      }
+    ],
+    "count": 6,
+    "newRuntimeImageBytes": 154655,
+    "redrawn": false
+  },
+  "validation": {
+    "core": {
+      "path": "reports/emote001/core-b3.json",
+      "sha256": "081af9f4c2214dd753948616ee9fdaca7cd32427b19df94d6bd451155f87ee25",
+      "passed": true,
+      "checks": 22,
+      "actualInstalledCandidateTested": true
+    },
+    "network": {
+      "path": "reports/emote001/network-b3/report.json",
+      "sha256": "b3614a61d2b8d6d41c3496724c2342cfa1b2e1f901a3f4b249b0ec574a3383d9",
+      "passed": true,
+      "checks": 22,
+      "scope": "public-mode loopback HTTP/SSE and delayed spectator; not WAN",
+      "spectatorObservedDelayMs": 10153
+    },
+    "ui": {
+      "path": "reports/emote001/ui-b3/report.json",
+      "sha256": "d2b587623950c289401665fc021765b4266659a4ccb5cefabec3bb0e3fdb37df",
+      "passed": true,
+      "contexts": 8,
+      "allSixSentByRealUI": true,
+      "extraMobilePRTSLevel6Viewports": [
+        "844x390",
+        "844x360"
+      ]
+    },
+    "visual": {
+      "path": "reports/emote001/visual-review-b3.json",
+      "sha256": "def8ffc4a9bd2195bac6d0b0cf4b87af5f62ffb8fee8052f17ed5bc2fbd6632f",
+      "passed": true,
+      "reviewer": "/root/emote_assets",
+      "contexts": 8,
+      "images": 78
+    },
+    "assembly": {
+      "path": "reports/emote001/assembly-b3.json",
+      "sha256": "61b670263823789920c22dd0966ed70897891dd2c38dc54e44e540994d44dee5",
+      "passed": true
+    },
+    "previewHost": {
+      "path": "reports/emote001/preview-host-b3.json",
+      "sha256": "7004a6d36c999555bd084bf0bd96bf02831b7a1fc2b0c141bd5d088820d8e203",
+      "passed": true
+    }
+  },
+  "priorResultsPreserved": [
+    {
+      "path": "reports/emote001/ui-b1/report.json",
+      "sha256": "28315760f0aa740f716d78bb58fa60b375c6b202967fda10d10816ac6cd24772",
+      "result": "failed",
+      "reason": "B1 harness deployment phase/hidden slot classification failure; failed report preserved, final B3 rerun fresh."
+    },
+    {
+      "path": "reports/emote001/visual-review-b2.json",
+      "sha256": "3f5257a25285005e930f97bec5018763d3166924998f0e30313369008cb6f6ff",
+      "result": "failed",
+      "finding": "EMOTE-001-VIS-01",
+      "reason": "B2 mobile 3x2 popup occluded ordinary hero E learning plus. B3 compact phone row fixes it; final harness includes all visible learning controls and real level6 390/360 screenshots."
+    }
+  ],
+  "previewEntry": {
+    "url": "http://127.0.0.1:19028/",
+    "command": "node tools/start-emote001.cjs --port=19028 --id=b3",
+    "method": "normal menu -> training -> emote button or default M",
+    "image": {
+      "path": "reports/emote001/preview-panel-b3.png",
+      "sha256": "0dccc9f1804d92c03815f7ef6f7a4f61d9598aaadaf80235f8e4347e512f4f1c"
+    },
+    "activeProcessMetadata": "reports/emote001/preview-b3-19028-process.json"
+  },
+  "packagesBuilt": false,
+  "cloudDeployed": false,
+  "githubPushed": false,
+  "preserved": [
+    "HUD-003 stage and learning fixes",
+    "all combat rules except new cosmetic emote intent",
+    "all prior image/model/audio/FX assets",
+    "map/collisions and game config",
+    "published native packages and historical receipts"
+  ],
+  "limitations": [
+    "本轮完成本地开发候选，不重发已发布2.0.4，不构建PC/Android安装包、不部署云端、不推送GitHub。",
+    "电脑UI为Headless Edge 157.0.4341.46 1440×900；触摸为844×390模拟手机，PRTS另测844×360与真实训练6级加点按钮。不是安卓真机或硬件性能验收。",
+    "联机证据为实际候选public模式的本机HTTP/SSE、两个同队认证测试客户端和一个延时观战；并非WAN、压力容量或云端实机验收。",
+    "未新增或验收音效；表情保持静音，原有声音资源保持。",
+    "视觉仅证明已审看画面中的操作控件及自身血蓝条避让；短暂选择面板可覆盖部分非交互世界标签。",
+    "PC释放回归证明mouseup正常向全局冒泡且无残留，但该PC样本未维持legacy hold38=true；手机已真实取得攻击触摸并在表情按钮上释放。",
+    "网络展示以现有可见性快照和延时观战数据验收；本轮没有在线浏览器双客户端/观战渲染实看或完整回放验收。"
+  ],
+  "nextAction": "本地候选已验证。下一正式版本必须从EMOTE-001 B3继承HUD-003，分配新正式版本身份并重新核对实际原生包/所需服务端；HEX-001继续待用户审核。"
+}

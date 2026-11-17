@@ -1,0 +1,194 @@
+{
+  "scope": "Windows D3D11 source program comparison; not browser visual acceptance",
+  "rows": [
+    {
+      "shader": "Legacy Shaders/Particles/Alpha Blended Premultiply",
+      "currentRawSHA256": "c76cb8fc014567e174feda13bcd57d4abe5f3eec42c80a88bc2a983dbf2a4e60",
+      "priorProof": false,
+      "compatible": false,
+      "reason": "No previous same-name shader proof; full source assembly retained for manual translation."
+    },
+    {
+      "shader": "Particles/Standard Unlit",
+      "currentRawSHA256": "ae43b5fe62bfc4e2c68fa37e9e7a4aa6bf7fc2aff8ad2de76300cf201d7d6f3c",
+      "priorProof": false,
+      "compatible": false,
+      "reason": "No previous same-name shader proof; full source assembly retained for manual translation."
+    },
+    {
+      "shader": "Torappu/Particles-L2D/Ram/Disturb(CustomData)",
+      "currentRawSHA256": "5a192105b1e7a96f86a6062a82ba2e33b522935acc3d7788a301f16f93e6c6c4",
+      "priorProof": false,
+      "compatible": false,
+      "reason": "No previous same-name shader proof; full source assembly retained for manual translation."
+    },
+    {
+      "shader": "Torappu/Particles/Additive",
+      "currentRawSHA256": "4058ec0542b4cfe948fd28c04f6b3ef77c022198a7c718f26b5154116cff6d10",
+      "priorRawSHA256": "4f897ef21361be25af8fadc4ebe27c62e5fc0afa3ab3882f183daba6e9719046",
+      "priorProof": true,
+      "programs": [
+        {
+          "type": 15,
+          "keywords": [],
+          "currentDXBCSHA256": "54c31e595d349f7b083a496cc0265ebdda11d372c69d36180ad47b0b51a0b5d1",
+          "priorDXBCSHA256": "54c31e595d349f7b083a496cc0265ebdda11d372c69d36180ad47b0b51a0b5d1"
+        },
+        {
+          "type": 17,
+          "keywords": [],
+          "currentDXBCSHA256": "df653fbf48cb40f70a0cafbdf3ebc4ae99331b812367bdb2c92b9a600b65e45b",
+          "priorDXBCSHA256": "df653fbf48cb40f70a0cafbdf3ebc4ae99331b812367bdb2c92b9a600b65e45b"
+        }
+      ],
+      "allCurrentDXBCIdentical": true,
+      "allPriorProgramsPresent": true,
+      "stateAndPropertiesIdentical": true,
+      "currentStateSHA256": "53c29ec98b732b6a20c07d08a62c19a1dd7339929dc93e09661da08d4494ebd3",
+      "priorStateSHA256": "53c29ec98b732b6a20c07d08a62c19a1dd7339929dc93e09661da08d4494ebd3",
+      "compatible": true
+    },
+    {
+      "shader": "Torappu/Particles/AlphaBlend",
+      "currentRawSHA256": "0eba0d42f0517d44362853af78bdbeb30f76c5cee5039265dedf81b4837b3c37",
+      "priorRawSHA256": "dc0828d18729b792950d0887a44fbf2ddd55021736a451a9013fbba618c4c0d4",
+      "priorProof": true,
+      "programs": [
+        {
+          "type": 15,
+          "keywords": [],
+          "currentDXBCSHA256": "9b6c692ed4c4d1fbfc56a9f1f95d47e0d6df4a6404f55274bf20f88fdac129d3",
+          "priorDXBCSHA256": "9b6c692ed4c4d1fbfc56a9f1f95d47e0d6df4a6404f55274bf20f88fdac129d3"
+        },
+        {
+          "type": 15,
+          "keywords": [
+            "HG_SPRITE_SHEET"
+          ],
+          "currentDXBCSHA256": "79fc0768194022a7ef65a85df5fba0f895e4b2dc70a555b694dbecffb70fa5c1",
+          "priorDXBCSHA256": "79fc0768194022a7ef65a85df5fba0f895e4b2dc70a555b694dbecffb70fa5c1"
+        },
+        {
+          "type": 15,
+          "keywords": [
+            "HG_SPRITE_SHEET_LERP"
+          ],
+          "currentDXBCSHA256": "79fc0768194022a7ef65a85df5fba0f895e4b2dc70a555b694dbecffb70fa5c1",
+          "priorDXBCSHA256": "79fc0768194022a7ef65a85df5fba0f895e4b2dc70a555b694dbecffb70fa5c1"
+        },
+        {
+          "type": 17,
+          "keywords": [],
+          "currentDXBCSHA256": "85d78a96bf4e50825fc0f6512d3cb0ffc90e7e9f568dc1fd5892960b872b53e8",
+          "priorDXBCSHA256": "85d78a96bf4e50825fc0f6512d3cb0ffc90e7e9f568dc1fd5892960b872b53e8"
+        },
+        {
+          "type": 17,
+          "keywords": [
+            "HG_SPRITE_SHEET"
+          ],
+          "currentDXBCSHA256": "f3cd10c0b4605948fdb2ce8819766884f0f8d950fbe4f40d86226ed7c0e01ccb",
+          "priorDXBCSHA256": "f3cd10c0b4605948fdb2ce8819766884f0f8d950fbe4f40d86226ed7c0e01ccb"
+        },
+        {
+          "type": 17,
+          "keywords": [
+            "HG_SPRITE_SHEET_LERP"
+          ],
+          "currentDXBCSHA256": "9278e598c1052edef8be03fadb680ceff4f623fb15e9663855c546d2080b20a0",
+          "priorDXBCSHA256": "9278e598c1052edef8be03fadb680ceff4f623fb15e9663855c546d2080b20a0"
+        }
+      ],
+      "allCurrentDXBCIdentical": true,
+      "allPriorProgramsPresent": true,
+      "stateAndPropertiesIdentical": true,
+      "currentStateSHA256": "d5aae05744eb59621519c40719c485d0368d91b48013585373dc32ba7163c8bd",
+      "priorStateSHA256": "d5aae05744eb59621519c40719c485d0368d91b48013585373dc32ba7163c8bd",
+      "compatible": true
+    },
+    {
+      "shader": "Torappu/Particles/Disturb/Disturb(CustomData)",
+      "currentRawSHA256": "a547781f2c0b2b35a203798a4ef61f5dfbde1dfc9a9570e6e0d0f5576c928adc",
+      "priorRawSHA256": "11f3b7f4e32235c25dbd02edcaa666d15a2a1a3c35ed6e841bf8e3104f253a25",
+      "priorProof": true,
+      "programs": [
+        {
+          "type": 15,
+          "keywords": [],
+          "currentDXBCSHA256": "a77bd0ba5a62e02463e6281e6818ec8fe6673355beeb4750c6641e29bce1f74c",
+          "priorDXBCSHA256": "a77bd0ba5a62e02463e6281e6818ec8fe6673355beeb4750c6641e29bce1f74c"
+        },
+        {
+          "type": 15,
+          "keywords": [
+            "_HGCUSTOMVERTEXSTREAM_ON"
+          ],
+          "currentDXBCSHA256": "a042efa56cfc77890dbc341242719501e8317a1ecdb4314f323024e67492b4a5",
+          "priorDXBCSHA256": "a042efa56cfc77890dbc341242719501e8317a1ecdb4314f323024e67492b4a5"
+        },
+        {
+          "type": 17,
+          "keywords": [],
+          "currentDXBCSHA256": "0d72c1cd717aecb4a3d842c3772409c4b743730f7134fca0f1001ae38935b105",
+          "priorDXBCSHA256": "0d72c1cd717aecb4a3d842c3772409c4b743730f7134fca0f1001ae38935b105"
+        },
+        {
+          "type": 17,
+          "keywords": [
+            "_HGCUSTOMVERTEXSTREAM_ON"
+          ],
+          "currentDXBCSHA256": "0d72c1cd717aecb4a3d842c3772409c4b743730f7134fca0f1001ae38935b105",
+          "priorDXBCSHA256": "0d72c1cd717aecb4a3d842c3772409c4b743730f7134fca0f1001ae38935b105"
+        }
+      ],
+      "allCurrentDXBCIdentical": true,
+      "allPriorProgramsPresent": true,
+      "stateAndPropertiesIdentical": true,
+      "currentStateSHA256": "a43be61543115f6e8190aa9085b0e7d50fc6807c15f995047eb16990ba3a0589",
+      "priorStateSHA256": "a43be61543115f6e8190aa9085b0e7d50fc6807c15f995047eb16990ba3a0589",
+      "compatible": true
+    },
+    {
+      "shader": "Torappu/Particles/Ram/Disturb(CustomData)",
+      "currentRawSHA256": "b5efdd3aec57b25b50fd7db08814cf464cc577a0f936584652a2f6d860280870",
+      "priorRawSHA256": "1af71fc71571f7c8e42cef0e36df32358dcb7b8cddeec42ccbd87c547fbdf2fe",
+      "priorProof": true,
+      "programs": [
+        {
+          "type": 15,
+          "keywords": [],
+          "currentDXBCSHA256": "f98404bd3d88a3001db6b113c9880931d88b743839dd6512ce2093c0a442a25f",
+          "priorDXBCSHA256": "f98404bd3d88a3001db6b113c9880931d88b743839dd6512ce2093c0a442a25f"
+        },
+        {
+          "type": 15,
+          "keywords": [
+            "_HGCUSTOMVERTEXSTREAM_ON"
+          ],
+          "currentDXBCSHA256": "df6d1dcfefdd185c4b7a43ba3ffcfc8592b9debcb84717e23cc3ceb0f1c3db36",
+          "priorDXBCSHA256": "df6d1dcfefdd185c4b7a43ba3ffcfc8592b9debcb84717e23cc3ceb0f1c3db36"
+        },
+        {
+          "type": 17,
+          "keywords": [],
+          "currentDXBCSHA256": "72b72a092e51df75b3d64aa33053c4420ae937e3f53e9a40acd67969a91cf2b5",
+          "priorDXBCSHA256": "72b72a092e51df75b3d64aa33053c4420ae937e3f53e9a40acd67969a91cf2b5"
+        }
+      ],
+      "allCurrentDXBCIdentical": true,
+      "allPriorProgramsPresent": true,
+      "stateAndPropertiesIdentical": true,
+      "currentStateSHA256": "d092e9daf0e6ed10765968efd4609e88d5889316f2c6c46bc72a9d9add8788bf",
+      "priorStateSHA256": "d092e9daf0e6ed10765968efd4609e88d5889316f2c6c46bc72a9d9add8788bf",
+      "compatible": true
+    },
+    {
+      "shader": "Torappu/Particles/Ram/VertexDisturb(CustomData)",
+      "currentRawSHA256": "6f2d24fa7f334a4620c85e575b4f0ab75419dedba2002344613e7d8df4e9d7a2",
+      "priorProof": false,
+      "compatible": false,
+      "reason": "No previous same-name shader proof; full source assembly retained for manual translation."
+    }
+  ],
+  "sourceModified": false
+}

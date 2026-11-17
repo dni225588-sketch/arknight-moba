@@ -1,0 +1,32 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),vm=require('node:vm');
+const BEGIN='/* PRESENTATION203_DEPLOYMENT_E2_BEGIN */',END='/* PRESENTATION203_DEPLOYMENT_E2_END */',ANCHOR='window.__EXPANSION.ready=true;scoreInit();';
+const provenance=JSON.parse(fs.readFileSync(path.join(__dirname,'deployment-provenance.json'),'utf8'));
+const focus={talulah:{pc:[47,72,2.2],mobile:[47,65,1.7]},viviana:{pc:[53,45,2],mobile:[53,40,1.6]},jian:{pc:[50,60,2.2],mobile:[50,50,1.7]},kaltsit:{pc:[55,86,2.4],mobile:[55,80,1.8]}};
+const eyes={talulah:[1540/3300,1665/3300],viviana:[.528,.345],jian:[.50,.435],kaltsit:[1400/2560,1550/2560]};
+const heroes=Object.fromEntries(provenance.records.map(r=>[r.hero,{elite:2,charId:r.charId,nativeCanvas:r.nativeCanvas,focus:focus[r.hero],eye:eyes[r.hero],faceTarget:{pc:[r.hero==='kaltsit'?.58:.5,.25],mobile:[r.hero==='kaltsit'?.56:.5,.28]},pc:r.variants.pc.url,mobile:r.variants.mobile.url}]));
+const bpFocus={viviana:{eye:[.528,.345],anchor:[.62,.20],pcPosition:'50% 20%',mobilePosition:'70% 0%'},jian:{eye:[.50,.435],anchor:[.65,.25],pcPosition:'50% 30%',mobilePosition:'70% 0%'}};
+function installDeploymentE2203(definitions,bpDefinitions){
+ 'use strict';
+ // Extend only the existing BP-private E2 table. Shared E1 portraits and the
+ // already-approved Talulah/Kaltsit BP framing remain byte/field identical.
+ const existingBP=window.__DRAFT_PRESENTATION_RELEASE201;
+ if(!existingBP?.portraits)throw Error('Existing BP-only E2 presentation table required');
+ const preservedBP={talulah:JSON.stringify(existingBP.portraits.talulah),kaltsit:JSON.stringify(existingBP.portraits.kaltsit)};
+ for(const [key,f]of Object.entries(bpDefinitions)){const art=definitions[key];existingBP.portraits[key]={portrait:MOBILE_BOOT177?art.mobile:art.pc,portraitPosition:MOBILE_BOOT177?f.mobilePosition:f.pcPosition,portraitOpacity:.55,elite:2,eye:f.eye,anchor:f.anchor};}
+ function mobile(){return (typeof MOBILE_BOOT177!=='undefined'&&MOBILE_BOOT177)||matchMedia('(pointer:coarse)').matches||innerWidth<=960;}
+ function apply(card){const key=card?.dataset?.hero,cfg=definitions[key],im=card?.querySelector('.deployArt164');if(!cfg||!im)return;const profile=mobile()?'mobile':'pc',f=cfg.focus[profile].slice(),src=cfg[profile],rect=card.getBoundingClientRect(),size=Math.max(rect.width,rect.height),target=cfg.faceTarget[profile];if(size>0){for(let i=0;i<2;i++){const span=i?rect.height:rect.width,denominator=span-f[2]*size;if(Math.abs(denominator)>1e-4)f[i]=Math.max(0,Math.min(100,100*(target[i]*span-f[2]*cfg.eye[i]*size)/denominator));}};if(im.getAttribute('src')!==src){im.setAttribute('src',src);card.classList.remove('artDecoded179');im.__decodeBound179=false;}card.dataset.deploymentElite203='2';card.dataset.deploymentProfile203=profile;card.style.setProperty('--art-x',f[0]+'%');card.style.setProperty('--art-y',f[1]+'%');card.style.setProperty('--art-zoom',f[2]);im.alt=(HEROES[key]?.name||key)+' · 精英二立绘';im.dataset.nativeFullArt203=cfg.charId+'_2';
+  // These inline priorities intentionally beat historical phone/theme !important
+  // zoom rules. Every source is a full native E2 canvas, never a face avatar.
+  for(const [name,value]of Object.entries({'object-fit':'cover','object-position':f[0]+'% '+f[1]+'%','transform':'scale('+f[2]+')','transform-origin':f[0]+'% '+f[1]+'%','opacity':'1','filter':'none'}))im.style.setProperty(name,value,'important');
+ }
+ const cardBase=deployCard;deployCard=function(p){const html=cardBase.apply(this,arguments);if(!definitions[p?.hero])return html;const template=document.createElement('template');template.innerHTML=html;apply(template.content.firstElementChild);return template.innerHTML;};
+ const mountBase=deploymentMount179;deploymentMount179=function(el){for(const card of el?.querySelectorAll('.deployCard')||[])apply(card);return mountBase.apply(this,arguments);};
+ function resize(){const el=document.getElementById('matchDeployment');if(el&&!el.hidden)deploymentMount179(el);}
+ window.addEventListener('resize',resize);
+ window.__DEPLOYMENT_E2203=Object.freeze({definitions,bpDefinitions,bpStatus:()=>({current:Object.fromEntries(Object.keys(definitions).map(k=>[k,existingBP.portraits[k]])),preserved:preservedBP,shared:Object.fromEntries(Object.keys(definitions).map(k=>[k,DRAFT_PRESENTATION149V.heroes[k]?.portrait]))}),status:()=>({mobile:mobile(),cards:[...document.querySelectorAll('#matchDeployment .deployCard[data-deployment-elite203="2"]')].map(card=>{const im=card.querySelector('.deployArt164'),s=getComputedStyle(im),r=card.getBoundingClientRect();return{hero:card.dataset.hero,elite:2,profile:card.dataset.deploymentProfile203,src:im.getAttribute('src'),nativeFullArt:im.dataset.nativeFullArt203,naturalWidth:im.naturalWidth,naturalHeight:im.naturalHeight,width:r.width,height:r.height,objectFit:s.objectFit,objectPosition:s.objectPosition,transform:s.transform};})})});
+}
+function block(){return '('+installDeploymentE2203.toString()+')('+JSON.stringify(heroes)+','+JSON.stringify(bpFocus)+');';}
+function stripRuntime(source){const a=source.indexOf(BEGIN);if(a<0){assert(!source.includes(END),'Orphan deployment203 marker');return source;}const b=source.indexOf(END,a);assert(b>=0&&source.indexOf(BEGIN,a+BEGIN.length)<0&&source.indexOf(END,b+END.length)<0,'Ambiguous deployment203 markers');assert(source[a-1]==='\n'&&source[b+END.length]==='\n','Deployment203 block boundary changed');return source.slice(0,a-1)+source.slice(b+END.length+1);}
+function patchRuntime(source){const existing=source.indexOf(BEGIN),expected=BEGIN+'\n'+block()+'\n'+END;if(existing>=0){const end=source.indexOf(END,existing);assert(end>=0,'Unclosed deployment203 block');if(source.slice(existing,end+END.length)===expected)return source;}const original=stripRuntime(source),at=original.indexOf(ANCHOR);assert(at>=0&&original.indexOf(ANCHOR,at+ANCHOR.length)<0,'Unique deployment203 startup anchor');for(const token of ['function deployCard(p)','function deploymentMount179(el,state)','DRAFT_PRESENTATION149V'])assert(original.includes(token),'Existing deployment contract missing '+token);const out=original.slice(0,at)+'\n'+expected+'\n'+original.slice(at);new vm.Script(out,{filename:'presentation203-deployment-runtime.js'});assert.equal(stripRuntime(out),original);return out;}
+module.exports={patchRuntime,stripRuntime,block,installDeploymentE2203,heroes,bpFocus,provenance,BEGIN,END};

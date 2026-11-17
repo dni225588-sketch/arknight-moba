@@ -1,0 +1,4304 @@
+{
+  "schema": 1,
+  "meta": {
+    "id": "HEX-005",
+    "version": "review-v1",
+    "date": "2026-11-16",
+    "status": "review-preview",
+    "implemented": false,
+    "userReviewed": false,
+    "officialGameVersion": "2.0.5",
+    "count": 61
+  },
+  "categories": [
+    {
+      "id": "collectible",
+      "name": "肉鸽藏品类"
+    },
+    {
+      "id": "projectile",
+      "name": "子弹替换类"
+    },
+    {
+      "id": "covenant",
+      "name": "卫戍协议盟约类"
+    },
+    {
+      "id": "active",
+      "name": "额外技能类"
+    }
+  ],
+  "commonRules": [
+    "每局最多获得6个海克斯；0、3、6、9、12、15分钟各一次。",
+    "盟约、投掷物替换、额外技能、藏品四类；稀有度I–VI。",
+    "六阶概率26/22/18/15/11/8为此前调整的待审方案，未实装。",
+    "原20卡规则保留；新增17个盟约阶级、12件用户藏品、3件补充藏品和6种敌方弹体。",
+    "本页稀有度为MOBA建议；素材候选与负面藏品不自动进入刷新池。",
+    "卡框沿用可露希尔原生I–IV普通框、V框和VI框；VI字样为独立排版层，图标不改色。",
+    "本页审核记录独立存储，旧HEX001–004与其反馈不被覆盖。"
+  ],
+  "userCorrections": [
+    {
+      "target": "UC04",
+      "replaces": "早先误写p3",
+      "text": "第4图生还者合约：每击杀一名敌人永久叠加20%血攻。"
+    },
+    {
+      "target": "UC05",
+      "text": "每5源石锭替换为每5龙门币，未擅自换算500。"
+    },
+    {
+      "target": "UC06",
+      "text": "自身商店-50%，新增敌店+20%。"
+    },
+    {
+      "target": "UC10",
+      "text": "只保留单名随机敌方干员、本局永久一种随机排异。"
+    },
+    {
+      "target": "UC12",
+      "text": "正确友方猎潮骑士，跟随召唤者。"
+    }
+  ],
+  "inputHashes": {
+    "art-source/hex001/catalog.json": "c5cd4957256fff2d4c104a4db118213dbe4454fe70837446883b6b026766741a",
+    "art-source/hex001/user-series-proposals-20261114.json": "628005772bb04972b55ac6e0f35979fd33b0abeded6f37c5c4e12fbbb1fef883",
+    "art-source/hex002/mode-rules.json": "2ee5c73c1598d5e6b25862e6e0f1b174a12486097d505c99e91105397a59f509",
+    "art-source/hex003/card-manifest.json": "d1406fd9ce9c588092ce6e600af915c98802eb21f0c5f882813c758f8ce36548",
+    "art-source/hex004/catalog.json": "04ac015936edf791a44359c38280989aa690d5a8462e47780388321266d01dc9",
+    "art-source/hex005/icons/icon-map.json": "ac7772bdfa869eb0c4c355b61f018d46bf4c0d1e20a1baed2645b8c4ec0a47bb",
+    "art-source/hex005/collectibles/catalog.json": "d35c481400900ed1a1eeb346ded96db2b0d6beefd26dc397cc3222582aed6971",
+    "art-source/hex005/collectibles/addition-list.json": "52ba517c73d9b121cf09ee3a6504431e9742ddaf7dcbac8e1ea9149089cd7c44",
+    "art-source/hex005/enemy/candidates.json": "e4ce30af46b39e27c166cd9edee3b13df4bdbc29d887bc1cc9a6972ab8de1308"
+  },
+  "cards": [
+    {
+      "id": "C01",
+      "category": "collectible",
+      "name": "“迷醉荷谟伊”",
+      "rarity": 1,
+      "tagline": "把下一轮交锋，留给恢复后的自己。",
+      "description": "脱战5秒后，5秒内每秒回复1%最大生命，单跳最多20。CD18秒。",
+      "rules": [
+        "仅持有者本体生效；连续5秒既未对敌方干员造成任何归属自己的伤害、也未受到敌方干员及其召唤物/海克斯的伤害后，可以启动一次回复。小兵和野怪交战不打断资格。",
+        "一次启动共有5次回复，每秒1次；每次基础回复量为持有者当前最大生命值的1%，单次最终回复最多20点。回复受现有重伤和治疗增减修正，达到上限后不溢出为护盾。",
+        "18秒独立冷却从首跳回复时开始；持续脱战时，可在冷却结束后再次启动。再次与干员交战立即取消剩余回复，冷却不返还。",
+        "同名效果不叠加；无充能，不可手动刷新；死亡清除正在进行的回复，冷却保留。它不复制、生成或占用装备栏。",
+        "本卡回复标记为海克斯衍生回复，不触发装备、干员天赋或其他海克斯的治疗触发、回蓝、护盾、叠层与再触发效果；不影响原始普攻、技能本来应有的收益。",
+        "本卡不造成伤害；若未来扩展了附加伤害，其伤害收据、击杀/助攻和补刀收益必须归持有者，不归伪造单位。"
+      ],
+      "synergy": [
+        "适用：经常完成一轮换血后暂退的战士、坦克及消耗型远程。",
+        "可补充塔露拉、左乐等角色的回线续航，但不在贴身持续交战中提供额外回复。",
+        "不向M3或魂灵之影传递回复，不替代凯尔希对召唤物的治疗决策。"
+      ],
+      "source": {
+        "name": "PRTS：“迷醉荷谟伊”／傀影与猩红孤钻收藏品",
+        "url": "https://prts.wiki/w/%E2%80%9C%E8%BF%B7%E9%86%89%E8%8D%B7%E8%B0%9F%E4%BC%8A%E2%80%9D",
+        "original": "原作提供全体我方单位持续生命回复，速率为每秒2%最大生命值。"
+      },
+      "adaptation": "保留香氛带来的回复主题，改为仅本体、脱战后限时生效，并显著削减数值。I档是本MOBA草案自定稀有度，不是对原作收藏品稀有度的转录。",
+      "reviewQuestions": [
+        "是否接受把原作的战斗中持续回复改为I档脱战续航，还是希望升档保留战斗回复？"
+      ],
+      "fullDescription": "脱离干员交战5秒后，你在5秒内每秒回复1%最大生命值，每次回复最多20点，冷却18秒。",
+      "status": "draft",
+      "originalMechanicVerified": true,
+      "balanceStatus": "not-playtested",
+      "origin": "保留初稿",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "icon": {
+        "id": "C01",
+        "nativeItemId": "rogue_1_relic_n04",
+        "path": "art-source/hex005/collectibles/C01-rogue_1_relic_n04.png",
+        "sha256": "19b6421ee2bf6a8e74c34426242fcc9bca8094305606c194619c4c6dcdcdd134",
+        "bytes": 23330,
+        "width": 118,
+        "height": 175,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_1_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_1_0.ab",
+        "sourceBundleSHA256": "023c3377908835c19d2088abf7708dec47ed2a7be28314651cdecb5670182429",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_1_relic_n04.png",
+        "spriteObject": {
+          "pathId": "-4615383162774174612",
+          "name": "rogue_1_relic_n04",
+          "serializedSHA256": "af200f8e8432d335a59ce715b99fe3fe2b98e2e44cccce9dc7acff6aecf3f254"
+        },
+        "textureObject": {
+          "pathId": "2107199826194383980",
+          "name": "rogue_1_relic_n04",
+          "serializedSHA256": "ba35db0d4c163d95186cee4146e72dcdee86aea78ca0b1faf6c1f66d3268a7af",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_1_relic_n04.png"
+      },
+      "iconRole": "original-collectible",
+      "iconQualification": "原生藏品图标；玩法为MOBA改编。",
+      "cardFingerprint": "7b402cce979ed9c214d36503170491a9f837d365f61944371342616ea15a2474"
+    },
+    {
+      "id": "C02",
+      "category": "collectible",
+      "name": "国王的新枪",
+      "rarity": 2,
+      "tagline": "在最险的一步，抢回出手的机会。",
+      "description": "被干员打至35%以下生命，获得5秒30%基础攻速加成。CD20秒。",
+      "rules": [
+        "仅当来自敌方干员及其召唤物的一次有效生命伤害，使本体生命比例由高于35%变为35%或以下时触发；伤害先正常结算，死亡不能触发。",
+        "获得相当于基础攻速30%的额外攻速，持续5秒，计入既有攻速加算和总上限；不额外复制攻击、不追加伤害，也不改变攻击前摇保护规则。",
+        "20秒独立冷却从触发时开始；期间再次跨阈值不叠层、不延长。效果不因治疗回到阈值上方提前结束，但死亡立即清除效果，冷却保留。",
+        "自伤、耗血施法、生命上限变化、凯尔希/M3生命分配变化、小兵/野怪/建筑伤害不触发；护盾完全吸收的伤害也不触发。",
+        "不向召唤物再直接复制一份本卡攻速buff；角色原有的主人攻速继承/施放快照照常保留，不重复加成。刻俄伯E若在加成期间施放，仍按她既有的施放时攻速快照计算弹药，上限20发不变；加成到期不补弹、不重算已装弹药。",
+        "EW的E三连击仍按一次普通攻击积累被动，不因本卡多算；本卡不复制装备或突破任何技能的射击/攻击次数限制。",
+        "本卡本身不产生附加伤害；所有原始攻击与技能伤害仍按现有归属结算，召唤物击杀收益继续归其原持有者。",
+        "敌方干员拥有的海克斯伤害同样可造成合法低血触发；低血护盾/免死等防御结算不受攻击方反递归规则屏蔽。"
+      ],
+      "synergy": [
+        "适用：愿意承担低血风险换取反打窗口的普攻战士与射手。",
+        "左乐、刻俄伯和EW可利用短时出手节奏；需要先保证自己承受跨阈值那次伤害后仍存活。",
+        "不为塔露拉火雨、逻各斯持续咒言直接增加每秒发射次数，除非原技能本就明确受攻速影响。"
+      ],
+      "source": {
+        "name": "PRTS：国王的新枪／国王系列收藏品",
+        "url": "https://prts.wiki/w/%E5%9B%BD%E7%8E%8B%E7%9A%84%E6%96%B0%E6%9E%AA",
+        "original": "原作在关卡目标生命值为1时，为全体我方干员提供50点攻速属性加成。"
+      },
+      "adaptation": "保留国王藏品的绝境强化主题，把塔防的关卡目标生命条件改为持有者的个人低血反打；范围、触发、持续时间和数值均为本MOBA自定，不照搬基地残血判定。",
+      "reviewQuestions": [
+        "35%生命触发、5秒窗口的反打节奏是否合适，还是更倾向以本方基地低血触发的团队版本？"
+      ],
+      "fullDescription": "被敌方干员打至35%以下生命时，获得持续5秒的30%攻速加成，冷却20秒。",
+      "status": "draft",
+      "originalMechanicVerified": true,
+      "balanceStatus": "not-playtested",
+      "origin": "保留初稿",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "icon": {
+        "id": "C02",
+        "nativeItemId": "rogue_5_relic_return_23",
+        "path": "art-source/hex005/collectibles/C02-rogue_5_relic_return_23.png",
+        "sha256": "e30219087467de4527dacf80939bf61a11e1ea3009ba5d13e8b3d16a5a44ccb7",
+        "bytes": 35614,
+        "width": 171,
+        "height": 179,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_5_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_5_0.ab",
+        "sourceBundleSHA256": "a1e77a57b127587d390ba21b6068503f855dc0b1a8252fb85881816f52e1007a",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_5_relic_return_23.png",
+        "spriteObject": {
+          "pathId": "-8229954557637263525",
+          "name": "rogue_5_relic_return_23",
+          "serializedSHA256": "45b4a2c15d82418b24062ed7bc6044122a7d265370d105c3664743a00b6f7fbc"
+        },
+        "textureObject": {
+          "pathId": "-836492247095148709",
+          "name": "rogue_5_relic_return_23",
+          "serializedSHA256": "1121cca4e191ac0a4bbfecce6b362d38a9a09d7fc1b80633e87d2ea9b10c2f92",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_relic_return_23.png"
+      },
+      "iconRole": "original-collectible",
+      "iconQualification": "原生藏品图标；玩法为MOBA改编。",
+      "cardFingerprint": "b896cf5011bb4d3484f70748fb77b873721ab8d13101e3a24c6c565d54679f61"
+    },
+    {
+      "id": "C03",
+      "category": "collectible",
+      "name": "缠斗之手",
+      "rarity": 3,
+      "tagline": "靠近可以，离开要付出代价。",
+      "description": "贴身缠斗1.25秒后，震荡束缚附近两名干员0.6秒并造成法伤。CD10秒。",
+      "rules": [
+        "持有者本体存活且未被压制时，若半径150码内持续存在至少一名可见、可被选中且不隔阻挡墙的敌方干员，开始蓄势；条件连续满足1.25秒后触发。离开范围或失去可见目标会清空尚未完成的蓄势。",
+        "触发瞬间仅选择半径150码内最近至多2名有效敌方干员；每名受到35＋45%持有者总攻击力＋2%持有者额外最大生命值的法术伤害，单个目标本次基础伤害上限140。以1000生命、90攻击且无额外生命的低级英雄为例，基础伤害为75.5。",
+        "同时施加0.6秒束缚，仅限制移动，遵守目标既有韧性、控制免疫和不可阻挡规则；不打断免疫控制状态，不生成持续困住敌人的地形。",
+        "10秒持有者独立冷却在成功释放震荡时开始；同一次震荡不能反复命中，多个敌人不会减少冷却。只有本体蓄势，召唤物、分身与额外弹体不能分别计时。",
+        "本卡伤害标记为海克斯附加伤害，不暴击、不触发吸血、装备命中、干员攻击/技能被动、灼烧/凋亡标记或其他海克斯再触发；照常被法抗、护盾和既有伤害减免结算。",
+        "伤害收据、对应击杀/助攻与收益一律归持有者。它不对小兵、野怪或建筑造成额外伤害，也不能靠清线触发蓄势。",
+        "本卡不复制装备、技能或实体；近身资格只需检查现有可见敌方干员名单，首版检测不超过每秒10次，不增加逐帧全场单位扫描。"
+      ],
+      "synergy": [
+        "适用：愿意留在敌人近身范围的坦克、短手战士和保护后排的前排。",
+        "塔露拉、乌尔比安和左乐可用短暂控制接续原始技能，但本卡伤害不替他们叠技能标记或普攻计数。",
+        "对远程只提供被切近后的防御窗口；魂灵之影和M3的位置不能替本体蓄势。"
+      ],
+      "source": {
+        "name": "PRTS：缠斗之手／探索者的银凇止境收藏品",
+        "url": "https://prts.wiki/w/%E7%BC%A0%E6%96%97%E4%B9%8B%E6%89%8B",
+        "original": "原作使铁卫、驭法铁卫和决战者周期性束缚附近敌人；周期2秒、束缚1秒，并附带100%攻击力的真实伤害。"
+      },
+      "adaptation": "保留近身周期控制的识别点，改成可预警的贴身蓄势、至多两目标和10秒冷却；将原作真实伤害改为有限额法术伤害，避免MOBA中无限控场与无视防御的持续压制。",
+      "reviewQuestions": [
+        "更喜欢当前可通过拉开距离反制的蓄势束缚，还是希望改为连续普攻蓄满后触发？"
+      ],
+      "fullDescription": "与敌方干员贴身缠斗1.25秒后，震荡束缚附近最近两名敌方干员0.6秒并造成法术伤害，冷却10秒。",
+      "status": "draft",
+      "originalMechanicVerified": true,
+      "balanceStatus": "not-playtested",
+      "origin": "保留初稿",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "icon": {
+        "id": "C03",
+        "nativeItemId": "rogue_3_relic_hand_1",
+        "path": "art-source/hex005/collectibles/C03-rogue_3_relic_hand_1.png",
+        "sha256": "42c00a8e70b7d95f4abf7ed2dd56f1b5d40098308831f8acdf1b178571d44342",
+        "bytes": 41707,
+        "width": 148,
+        "height": 174,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_3_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_3_0.ab",
+        "sourceBundleSHA256": "8e7be78e090a7e05645312bfe661d61fefa3dbe6f0e75b21ae335b1a7335c866",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_3_relic_hand_1.png",
+        "spriteObject": {
+          "pathId": "5412186874500626494",
+          "name": "rogue_3_relic_hand_1",
+          "serializedSHA256": "faedc5a8ee8b6ad946bbdd931687a5da6765076b58f4a3533b4bffdcec0fefad"
+        },
+        "textureObject": {
+          "pathId": "-5577409538397882306",
+          "name": "rogue_3_relic_hand_1",
+          "serializedSHA256": "2961df1dddb1cb9d309f2fd6dbcd1ebc71abf68b54f97afd5eb83aaae47d9222",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_3_relic_hand_1.png"
+      },
+      "iconRole": "original-collectible",
+      "iconQualification": "原生藏品图标；玩法为MOBA改编。",
+      "cardFingerprint": "90532d12cee2ea9401f0096822b81bec12e93e034d9fbb69528587aaa4a55b2a"
+    },
+    {
+      "id": "C04",
+      "category": "collectible",
+      "name": "衍生者终端-超级改",
+      "rarity": 2,
+      "tagline": "把每次接敌，变成彼此的掩护。",
+      "description": "原生召唤物普攻命中干员，为你和该召唤物各提供3秒协同盾。CD12秒。",
+      "rules": [
+        "仅持有者拥有的原生存活召唤物（如M3、魂灵之影）的原始普通攻击，对可见敌方干员造成有效伤害后触发；持续伤害、死亡爆炸、反伤、技能弹幕、海克斯附加伤害与复制攻击不能触发。持有者必须存活。",
+        "持有者本体及造成该次攻击的那一只召唤物，各获得40＋持有者当前最大生命值4%的独立护盾；单个护盾上限160，持续3秒。最大生命值取触发时现有状态的实际值，不重新转移凯尔希/M3属性。",
+        "12秒冷却由持有者全体召唤物共享；EW同时有两只魂影也只有一个触发预算。若同一时刻有多个合法命中，按服务器既有伤害顺序只接受第一个。",
+        "同名协同护盾不相加；重新获得时仅取剩余量与新护盾量较大者，并将时长刷新至3秒。护盾不能治疗、复活召唤物，不重置召唤物持续时间，不清除召唤死亡惩罚。",
+        "不增加M3、魂影等召唤上限，不生成额外召唤物，不复制持有者装备、装备特效或海克斯。召唤物本来的属性继承及击杀收益规则保持不变。",
+        "协同护盾标记为海克斯衍生护盾，不触发复还之手或其他装备/海克斯的施盾、治疗、回蓝、附加伤害或再触发事件；仍正常吸收伤害并受既有破盾机制影响。",
+        "本卡不新增伤害；若后续版本加入附伤，伤害收据和击杀/助攻、补刀收益仍必须归持有者，不给衍生终端创建第二份收益。",
+        "抽卡资格只认角色本来具备的作战召唤能力；A05小节、S04诱饵、S02医疗探机等海克斯衍生单位不能触发本卡，获得它们也不会解锁本卡抽取资格。"
+      ],
+      "synergy": [
+        "适用：凯尔希与M3、EW与魂灵之影等需要本体与召唤物同时作战的干员。",
+        "鼓励召唤物攻击敌方干员换取双方防护，而不是通过刷小兵、野怪维持护盾。",
+        "不适用没有可控或可登记归属的真实召唤物的角色；卡池应按召唤物能力标签筛选，避免无效三选一。"
+      ],
+      "source": {
+        "name": "PRTS：衍生者终端-超级改／水月与深蓝之树收藏品",
+        "url": "https://prts.wiki/w/%E8%A1%8D%E7%94%9F%E8%80%85%E7%BB%88%E7%AB%AF-%E8%B6%85%E7%BA%A7%E6%94%B9",
+        "original": "原作强化召唤物，提供30%生命值、30%攻击力和30点攻速属性加成。"
+      },
+      "adaptation": "参考终端专门强化召唤体系的用途，改为命中干员后本体与召唤物互保的短盾，不照搬三项常驻属性，也不开放更多召唤数量。名称与来源为原作，协同护盾机制为本MOBA自定。",
+      "reviewQuestions": [
+        "是否接受用本体/召唤物双向护盾体现协同，而不是原作的三项常驻数值强化？"
+      ],
+      "fullDescription": "你的召唤物普攻命中敌方干员时，你与该召唤物各获得持续3秒的协同护盾，冷却12秒。",
+      "status": "draft",
+      "originalMechanicVerified": true,
+      "balanceStatus": "not-playtested",
+      "origin": "保留初稿",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "icon": {
+        "id": "C04",
+        "nativeItemId": "rogue_2_relic_fight_149",
+        "path": "art-source/hex005/collectibles/C04-rogue_2_relic_fight_149.png",
+        "sha256": "b5448b45b0322a55209006296ce4f8e7dc26d2063f2dd59369ba43641e510df8",
+        "bytes": 43465,
+        "width": 180,
+        "height": 178,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_2_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_2_0.ab",
+        "sourceBundleSHA256": "ece00765aa7e0975d63fb79212cd381759ae7490f8192ff7fa913364301c3932",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_2_relic_fight_149.png",
+        "spriteObject": {
+          "pathId": "2899355310321871425",
+          "name": "rogue_2_relic_fight_149",
+          "serializedSHA256": "7d661ce8fa43aee57b667534cb32312c023ad7d664111f92412fd11d6d3f60b5"
+        },
+        "textureObject": {
+          "pathId": "5972117828618791489",
+          "name": "rogue_2_relic_fight_149",
+          "serializedSHA256": "45388d3673bc69ae739402089ab3da958545f6088f799bb7a9ce6ac64e25a248",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_149.png"
+      },
+      "iconRole": "original-collectible",
+      "iconQualification": "原生藏品图标；玩法为MOBA改编。",
+      "cardFingerprint": "e30dff25837cc75d721acb56c95272f7d8a5efb0f0ebd55f78a42e7c9c221194"
+    },
+    {
+      "id": "C05",
+      "category": "collectible",
+      "name": "复还之手",
+      "rarity": 4,
+      "tagline": "先伸出的那只手，才来得及拦住死亡。",
+      "description": "原始治疗/护盾守护一名队友4秒，挡下一次致命伤并回复生命。每局最多3次。",
+      "rules": [
+        "仅本体原始普通攻击或主动技能，对另一名友方干员产生正值有效治疗或新护盾后，才能为其附加4秒复还守护；不保护自己、召唤物、小兵或建筑，不接受装备、海克斯、吸血、反伤回复等衍生事件触发。",
+        "持有者同一时刻最多守护1名队友；已有未过期目标时不能转移给另一人，对原目标的合法治疗/护盾只刷新至4秒。同一技能的持续治疗每次施放只在首次有效治疗时赋予一次守护；范围效果首次同时命中多名队友时，选择当前生命比例最低者，平手按服务器既有稳定顺序。",
+        "同一目标不能同时叠加多名持有者的复还守护；最早且未过期的一份保留，后来的守护不覆盖、不消耗次数。致命伤时持有者必须存活，且目标与持有者距离不超过500码，否则不能救援。",
+        "合法致命伤在伤害结算、目标尚未进入死亡状态时触发：令其保留1点生命，再恢复12%最大生命值，单次最终回复上限220；恢复受重伤和治疗增减修正。没有无敌、无法选中或额外减伤，后续伤害仍可将其击败。",
+        "本卡不拦截泉水伤害、地图越界/脚本死亡、明确标记的直接处决或自伤；不抵消技能自身的失败代价。游戏原有免死/复活优先结算，同一伤害包若已有其他免死成功，本卡不触发也不消耗。",
+        "成功救援后移除守护，启动100秒持有者共享冷却并消耗1次预算；每局最多成功3次，死亡、回城、断线重连不能恢复预算或清除冷却。被救援目标额外获得60秒复还排斥，同类卡在此期间不能再次救援该目标。",
+        "本卡产生的回复不再触发装备、天赋或任何海克斯的治疗、施盾、伤害、回蓝、叠层及救援事件；不会复活已经死亡的目标，不复制装备/召唤物或改变死亡掉落与原始收益规则。",
+        "本卡本身不产生伤害或击杀奖励；任何未来附伤及其伤害收据必须归持有者，不因救援构造额外伤害来源。",
+        "已布置的守护可识别敌方干员、原生召唤物或海克斯实际造成的物理/法术/真实致命伤害；前述泉水、处决及脚本死亡排除规则优先。"
+      ],
+      "synergy": [
+        "适用：能主动为队友治疗或施盾、愿意在危险前预先保护的辅助与保护型战士。",
+        "凯尔希的原始治疗普攻与塔露拉对队友的E护盾可准备救援；M3不能被保护，也不能代替本体制造守护。",
+        "衍生者终端的协同护盾与其他海克斯治疗不触发本卡，避免自动护盾与救援互相循环。"
+      ],
+      "source": {
+        "name": "PRTS：复还之手／探索者的银凇止境收藏品",
+        "url": "https://prts.wiki/w/%E5%A4%8D%E8%BF%98%E4%B9%8B%E6%89%8B",
+        "original": "原作使群愈师、链愈师和行医攻击范围内的干员在致命伤时恢复满生命；每名干员在同一作战中最多触发一次。"
+      },
+      "adaptation": "保留医疗体系的救命时机，改为需要提前治疗/施盾的一名队友守护，取消满血恢复，加入短持续、距离、持有者冷却、目标排斥与每局次数上限；不是无限复活或死亡后拉起。IV档及所有MOBA数值均为审核草案。",
+      "reviewQuestions": [
+        "IV档仅能救队友、100秒冷却且每局最多3次的强度是否可接受，还是希望首版改成一次性救援？"
+      ],
+      "fullDescription": "你的原始治疗或护盾可守护一名附近队友4秒，替其挡下一次致命伤并回复12%最大生命；冷却100秒，每局最多3次。",
+      "status": "draft",
+      "originalMechanicVerified": true,
+      "balanceStatus": "not-playtested",
+      "origin": "保留初稿",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "icon": {
+        "id": "C05",
+        "nativeItemId": "rogue_3_relic_hand_5",
+        "path": "art-source/hex005/collectibles/C05-rogue_3_relic_hand_5.png",
+        "sha256": "be308f55c5ecef370aaf4f7f0f4ac494e389ee771f3d2c9ae8ab8e2411a11692",
+        "bytes": 43566,
+        "width": 152,
+        "height": 180,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_3_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_3_0.ab",
+        "sourceBundleSHA256": "8e7be78e090a7e05645312bfe661d61fefa3dbe6f0e75b21ae335b1a7335c866",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_3_relic_hand_5.png",
+        "spriteObject": {
+          "pathId": "5770502682982133063",
+          "name": "rogue_3_relic_hand_5",
+          "serializedSHA256": "3cf2a222447dedd476691b2d7557f96a5d02f9f72c71247797ba74c28adb9673"
+        },
+        "textureObject": {
+          "pathId": "-8446336079082705593",
+          "name": "rogue_3_relic_hand_5",
+          "serializedSHA256": "cfc6f0c497ed887029097b54077d2cf52bb7ebbd5e0c51cfc272b2801c9b3fe4",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_3_relic_hand_5.png"
+      },
+      "iconRole": "original-collectible",
+      "iconQualification": "原生藏品图标；玩法为MOBA改编。",
+      "cardFingerprint": "86eecb4684207fb580681a5db75ae048b2f7a1899b3e3fbd76f83ae05e56aea7"
+    },
+    {
+      "id": "P01",
+      "category": "projectile",
+      "name": "奎隆·托生莲座",
+      "rarity": 4,
+      "tagline": "三次载魂，归航护身。",
+      "description": "普攻化为托生莲座；同目标连中3轮追加60＋40%攻击力法伤，返航带回短盾。CD6秒。",
+      "rules": [
+        "审核初稿，未实装。所有数值都是本MOBA拟定值；AD指总攻击力，额外AD和额外生命指基础属性之外的增量，等级取干员当前1—18级。",
+        "仅远程、伤害型且本来具有飞行弹体的基础普攻可抽到。近战、治疗普攻、召唤指令普攻过滤；临时切成不合格形态时停用。不作用于召唤物的攻击。",
+        "保留原普攻的主目标、攻击距离、发射/命中时点、命中判定、原始伤害、暴击及原有攻击特效回调；莲座只替换弹体外观，不用它的飞行时间延迟或重复结算主命中。",
+        "默认不替换技能弹道或被技能改写的普攻，也不由其积累层数。提丰R明确保持现有效果；仅增攻速/攻击力而未改写普攻形态的增益仍可帮助普通普攻积累。",
+        "只在主目标受到本次原普攻的生命或护盾实际伤害后记一轮。天然多段/多弹的同一次普攻按同一attackId最多计一轮；分裂副弹、溅射、回放弹和其他海克斯附伤不计轮，前摇取消或完全闪避/无敌不计。",
+        "对同一敌方干员连续积累3轮；切换主目标或5秒没有合法主命中则清空。第三轮在原普攻之后独立追加60+40%AD法术伤害，并消耗全部载荷。对小兵、野怪和建筑仍可显示莲座弹体，但不积累载荷、不产护盾。",
+        "第三轮命中后，返航视觉在0.45秒后完成，给自己60+6×等级+35%额外AD+3%额外生命的护盾，持续2.5秒；第三轮已击杀目标也可返航。触发后冷却6秒，冷却内不重新积累，冷却不受技能急速影响。持有者在返航前阵亡则不获得护盾，绝不复活或免疫致命伤。",
+        "附加伤害是独立海克斯伤害包：不暴击、不吸血、不再触发普攻命中效果、装备/海克斯连锁或本牌计数；承伤护盾、减伤和常规击杀归属照常处理。原普攻主伤害不因此被削减。",
+        "莲座是纯视觉弹体/挂件，不创建可选中、可攻击、有生命、会挡路或提供视野的单位，不装载/隐藏真实干员，不改变复活、再部署、仇恨或经济收益。最多一个返航效果，阵亡/退出对局清理；不能因视觉降级漏掉已确认伤害。",
+        "暂按单一弹体替换槽设计；同类新牌与已有牌二选一替换，不能叠出五种弹体递归触发。该互斥规则也属于待审核项。",
+        "返航护盾基础值上限220；这是海克斯衍生护盾，不能触发复还之手、坚守的进攻联动或任何新的海克斯触发链。"
+      ],
+      "synergy": [
+        "提丰的基础普攻与远程持续点射；不修改提丰R。",
+        "攻速能更快凑齐三轮，但无法突破6秒护盾触发冷却。",
+        "适合需要顶住一次反打的远程输出；切目标会断载荷，团战中存在取舍。"
+      ],
+      "source": {
+        "name": "托生莲座；奎隆，摩诃萨埵权化的承三身召唤物",
+        "url": "https://prts.wiki/w/托生莲座",
+        "original": "PRTS记载它是飞行、不进行普攻的敌人，能够接驳最多三名干员，装载后减速；装载涉及干员离场和再部署。其敌人模型标识为enemy_2090_skzjbc。奎隆条目记载承三身会召唤托生莲座，萨卡兹的无终奇语结局页将授法关联至第四结局遁入阇那。"
+      },
+      "adaptation": "只借用莲座造型与载运/归航意象，把它缩成基础普攻视觉弹体；三次命中、附伤、返航护盾均是MOBA改编，原作没有莲座射击或攻击护盾技能。原作敌人模型不等于可直接接入的弹道资源；尚未导出、试听、验收其行进/出场素材，不编造原版攻击动画或攻击音效。原作交叉核查：https://prts.wiki/w/奎隆，摩诃萨埵权化 及 https://prts.wiki/w/萨卡兹的无终奇语#结局 。",
+      "reviewQuestions": [
+        "是否接受莲座的主玩法是三轮点射后返航护盾，而非强制抓取或搬运敌人？",
+        "是否维持只换普通普攻、明确不碰提丰R的边界？",
+        "莲座缩为箭弹大小、第三次命中才展开与返航，是否足够醒目且不挡视野？",
+        "子弹替换类暂定互斥槽；是否允许以后另做同类组合版本？"
+      ],
+      "fullDescription": "普通箭弹换成缩小的托生莲座。连续用三轮基础普攻命中同一敌方干员，第三轮追加一次法术伤害，莲座随后返航，为你带回短时护盾。适合提丰在持续点射与退守之间选择节奏。",
+      "status": "draft",
+      "originalMechanicVerified": true,
+      "balanceStatus": "not-playtested",
+      "origin": "保留初稿",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "icon": {
+        "path": "art-source/hex005/icons/enemies/enemy_2090_skzjbc.png",
+        "bytes": 45055,
+        "sha256": "0c9ab1a09241f489f10c8faa7688c9b2536bf99d315364b0c2427ebaa1f2b1a8",
+        "name": "enemy_2090_skzjbc",
+        "sourceAsset": "original-enemy-handbook-icon",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\icon_enemies_5.ab",
+        "sourceBundleSHA256": "b765d38658208207d8e1dab056aef5b6898d0c2e14b012356df47fe0ffb652b8",
+        "sourceObject": {
+          "cab": "CAB-f9c522ab1ac0cfb2372a2a37d50cc7a1",
+          "pathID": "2128966236553980909",
+          "class": "Sprite",
+          "rawSHA256": "2f8fdd6517437697e90a33dae0a0939d1558c16eb44732896000bac1d4a92380"
+        },
+        "operation": "Exact existing HEX004 original enemy handbook PNG bytes copied."
+      },
+      "iconRole": "original-enemy-handbook-icon",
+      "iconQualification": "图鉴图标仅作卡面图标，不是飞行/命中效果。",
+      "material": {
+        "id": "P01",
+        "name": "托生莲座",
+        "theme": "移动载具 / 高辨识度造型",
+        "readiness": "原生移动模型已提取",
+        "class": "model-adaptation",
+        "priority": 5,
+        "cost": "中–高",
+        "use": "特色高阶弹体；缩小莲座模型作为飞行载体。",
+        "sourceURL": "https://prts.wiki/w/托生莲座",
+        "original": "原作是不进行普通攻击的飞行接驳单位。",
+        "flight": "未找到原生攻击弹体；已导出Idle/Move/Start/Die模型动作。",
+        "impact": "没有专用射击/命中特效记录；需要另行匹配。",
+        "preview": {
+          "path": "art-source/hex004/previews/lotus-move.png",
+          "sha256": "97ccbb00a35ded71d8099b27e612070c3c395b5278e18ab9cd031c9d462b0c5a",
+          "kind": "原生骨骼Move动作渲染",
+          "background": "#162935"
+        },
+        "animation": {
+          "path": "art-source/hex004/previews/lotus-move.gif",
+          "sha256": "17a8128b174b30fb9caa68007a1816e6af21a17a63fbe0897f4f901d155ff948",
+          "kind": "原生Move循环，非弹道动画"
+        },
+        "audio": [],
+        "proofs": [
+          {
+            "path": "art-source/hex004/enemy/source-manifest.json",
+            "sha256": "964fe0255009bc89b89c9851387fcdd994872df16228872c2f7bc43f36b8e6c4"
+          },
+          {
+            "path": "art-source/hex004/enemy/animations.json",
+            "sha256": "51f517bee2f766571adda13d8197043acb1d37680fb0256dd540ee3bfc277ffa"
+          }
+        ],
+        "nativeRoots": [
+          "enemy_2090_skzjbc"
+        ],
+        "limits": [
+          "不继承原敌人AI、接驳与关卡离场逻辑。",
+          "命中附伤、返回护盾都属于MOBA规则，不是素材自带效果。",
+          "高攻速应缓存图集/复用实例，不能每发重新加载骨骼。"
+        ]
+      },
+      "cardFingerprint": "65119bead6335f6c8bbfadd5c6e34fe52c8ff234c69dbde63a2a2b449e17e76d"
+    },
+    {
+      "id": "P02",
+      "category": "projectile",
+      "name": "源石虫酸液",
+      "rarity": 1,
+      "tagline": "先蚀护甲，再收猎物。",
+      "description": "普攻化为酸液；附加少量法伤并叠腐蚀，最多降低目标6%护甲。",
+      "rules": [
+        "审核初稿，未实装；以下百分比、伤害和持续时间均为MOBA初版数值，AD为总攻击力。",
+        "仅进入具有远程、伤害型基础普攻飞行弹体的干员卡池；近战、治疗、纯召唤指令普攻及召唤物本身不适用。技能弹道和被技能改写的普攻不替换、不触发。",
+        "只换弹体外观；原普攻主命中及原有伤害、类型、暴击、命中时点和原有命中回调全部保留。额外效果在主命中之后独立结算。",
+        "每一轮基础普攻对主目标造成生命或护盾实际伤害时，可追加8+5%AD法术伤害并加1层腐蚀。每名持有者最多每0.75秒触发一次；同一attackId的多段、多弹只算一次，副目标/溅射/额外弹不重复触发。",
+        "每层使目标护甲降低2%，最多3层、合计6%，持续6秒；新层刷新本牌全部层数的持续时间。只改护甲、不改法抗，不降低到负护甲。多个持有者的本牌腐蚀只采用最高层，不重复相乘。",
+        "腐蚀可作用于敌方干员、小兵和普通野怪；对建筑不产生附伤或腐蚀，领袖野怪遵守其既有减益免疫。不是原作永久减防，持续时间结束恢复。",
+        "附加伤害不暴击、不吸血、不触发原干员普攻效果、装备/其他海克斯命中连锁或本牌计数；击杀/助攻按持有者归属，减伤和护盾照常生效。",
+        "使用单一弹体槽，与其他子弹替换牌互斥。仅特效挂件，不生成真正源石虫；视觉数量可合并，不能吞掉已确认的主命中。"
+      ],
+      "synergy": [
+        "物理射手与需要队友集中输出的阵容。",
+        "天然多段普攻仍只叠一层，不会瞬间叠满。",
+        "对低护甲目标收益较小，属于稳定铺垫而非爆发斩杀。"
+      ],
+      "source": {
+        "name": "酸液源石虫；源石虫酸液",
+        "url": "https://prts.wiki/w/酸液源石虫",
+        "original": "PRTS将酸液源石虫列为远程物理攻击敌人，其普通攻击能够给目标叠加腐蚀防御的酸液效果。条目敌人模型为enemy_1004_mslime。原作的减防可以持续累积，本稿没有照搬其无限累积规则。"
+      },
+      "adaptation": "以酸液攻击/命中表现替换远程基础普攻弹体，保留命中后腐蚀护甲的识别感；6%封顶、6秒恢复、0.75秒节流与额外法伤都是MOBA改编。尚未导出或验证液滴粒子、命中贴花及音效，不声称已接入素材。",
+      "reviewQuestions": [
+        "是否接受I级牌定位为小额持续附伤加有限团队蚀甲？",
+        "腐蚀改为6秒可恢复，是否比原作永久无限减防更适合对局？"
+      ],
+      "fullDescription": "基础普攻弹体换成酸液源石虫的腐蚀液滴。主命中之后追加少量法术伤害并逐层腐蚀护甲，让连续点射也能为队友打开缺口。",
+      "status": "draft",
+      "originalMechanicVerified": true,
+      "balanceStatus": "not-playtested",
+      "origin": "保留初稿",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "icon": {
+        "path": "art-source/hex005/icons/enemies/enemy_1004_mslime.png",
+        "bytes": 43451,
+        "sha256": "a9377103ca00c2f767bf87db8dac2dac840b852e28a48897cc6357cc03309358",
+        "name": "enemy_1004_mslime",
+        "sourceAsset": "original-enemy-handbook-icon",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\icon_enemies_0.ab",
+        "sourceBundleSHA256": "a1c51297359efbb9c701113a7d91b6e44ccd1fdccfef8490084b915d63acf7a0",
+        "sourceObject": {
+          "cab": "CAB-b322b8078f2d24ae0363edb252912d63",
+          "pathID": "8668844947733567797",
+          "class": "Sprite",
+          "rawSHA256": "29cb6ccd43fca7a6a4731cc05e74bf223b89af232d7ef4c72e4ff939df8b626b"
+        },
+        "operation": "Exact existing HEX004 original enemy handbook PNG bytes copied."
+      },
+      "iconRole": "original-enemy-handbook-icon",
+      "iconQualification": "图鉴图标仅作卡面图标，不是飞行/命中效果。",
+      "material": {
+        "id": "P02",
+        "name": "源石虫酸液",
+        "theme": "液滴 / 腐蚀",
+        "readiness": "原生独立弹体＋飞行＋命中",
+        "class": "native-projectile",
+        "priority": 3,
+        "cost": "低–中",
+        "use": "低中阶腐蚀或溅射主题。",
+        "sourceURL": "https://prts.wiki/w/酸液源石虫",
+        "original": "原作是远程攻击敌人，命中带腐蚀防御效果。",
+        "flight": "projectile_mslime → mslime_attack_01_trail；原参数speed5、raiseHeight0.6。",
+        "impact": "mslime_attack_01_hit；5张依赖纹理与完整组件快照已导出。",
+        "preview": {
+          "path": "art-source/hex004/enemy/acid/source-textures-contact.png",
+          "sha256": "a9e8b81c602c1e44a8057ac6321d8d43b79b835f9672ba87d9dff5f012e49faa",
+          "kind": "原始粒子纹理总览，不是成品酸液弹",
+          "background": "#191f2c"
+        },
+        "audio": [
+          {
+            "name": "e_atk_mslime_n",
+            "path": "art-source/hex004/enemy/acid/audio/e_atk_mslime_n.wav",
+            "sha256": "1f46e3a963c25c02123fefad42da512029e8384f8b5615c3f6f93786cdff3a44",
+            "listened": false,
+            "sourceEvents": []
+          },
+          {
+            "name": "e_imp_mslime_n",
+            "path": "art-source/hex004/enemy/acid/audio/e_imp_mslime_n.wav",
+            "sha256": "de27043eba8aa31fcc444e2f5edfdd4d0210be96f709870ee2b5f127d2db4e72",
+            "listened": false,
+            "sourceEvents": []
+          }
+        ],
+        "proofs": [
+          {
+            "path": "art-source/hex004/enemy/source-manifest.json",
+            "sha256": "964fe0255009bc89b89c9851387fcdd994872df16228872c2f7bc43f36b8e6c4"
+          },
+          {
+            "path": "art-source/hex004/enemy/acid/original-prefabs.json",
+            "sha256": "5311281ac9f46dc5ad475973dd37ddac069321003e2c709f90aaa1e176e4c485"
+          }
+        ],
+        "nativeRoots": [
+          "projectile_mslime",
+          "mslime_attack_01_trail",
+          "mslime_attack_01_hit"
+        ],
+        "limits": [
+          "尚未重建Unity粒子和材质最终表现。",
+          "减防上限、节流和持续时间需按海克斯规则定义。"
+        ]
+      },
+      "cardFingerprint": "0819f7fe50d76d37db4e463d0cc6cf6e00138a11bd03bb9fdae84d9497b56370"
+    },
+    {
+      "id": "P03",
+      "category": "projectile",
+      "name": "箭矢·追猎",
+      "rarity": 2,
+      "tagline": "第一箭归你，后两箭追敌。",
+      "description": "普攻化为追猎箭；每3轮命中追加两跳28%/18%攻击力弹射，不回到主目标。",
+      "rules": [
+        "审核初稿，未实装；伤害、距离和节流为MOBA拟定值，AD为总攻击力，距离按本稿设计码展示，原稿4世界单位换算为200设计码。",
+        "仅具有远程伤害型基础普攻弹体的干员能抽到；近战、治疗、召唤指令普攻过滤。技能弹道、被技能改写的普攻、召唤物攻击不参与，提丰R保持原状。",
+        "原普攻主目标、主伤害及原有回调完全保留。计轮发生在主目标受到本次生命或护盾实际伤害后；多段、多弹同一attackId只记一轮，取消前摇/完全无伤不计，原生副弹与溅射不额外计数。",
+        "累计3轮后消耗计数，产生最多2次附加跳射；5秒没有合法主命中清空计数。整条跳射最多每1秒产生一次，冷却内计数停在2，下一次合法主命中才触发。",
+        "第一次跳向原主目标200码内的另一名可见敌人，造成28%AD物理伤害；再从该位置向200码内另一名可见敌人跳射，造成18%AD物理伤害。每段优先干员，再小兵、再野怪，同类选最近；两段都不能回到原主目标或重复选已选单位。",
+        "每一跳需要有效视野、可受伤目标及未被地图实体阻隔的连线；没有下一目标就结束，不扩大视野、不攻击隐匿单位、建筑或无敌单位。单挑孤立目标时不补偿不存在的弹射伤害。",
+        "每段附伤均为独立海克斯伤害，不暴击、不吸血、不带原普攻/原生溅射/装备/其他海克斯命中效果，不再为任何弹体计数；不会复制空弦原作的五次攻击。",
+        "使用单一弹体替换槽，同类互斥；最多一条未结束跳射链。附加链在持有者阵亡或退出时清理，原本已发出的主普攻继续按既有规则处理。"
+      ],
+      "synergy": [
+        "清兵、敌人抱团或队友聚怪；孤立单挑效果弱，选牌有明确场景。",
+        "提丰基础普攻、能天使普通攻击节奏；不把多弹数量当成多轮计数。",
+        "搭配减速让目标维持在跳射距离内，但不会额外复制控制。"
+      ],
+      "source": {
+        "name": "空弦二技能：箭矢·追猎",
+        "url": "https://prts.wiki/w/空弦#技能",
+        "original": "PRTS记载箭矢·追猎会对目标进行多次箭矢攻击，并向附近未被选过的敌人弹射；弹射后攻击次数递减。原作有专门的弹射距离和攻击间隔规则，并不是普通的全场自动追踪。"
+      },
+      "adaptation": "借用真实的箭矢/跳射/命中表现，改成基础普攻周期触发的两段独立附伤。触发三轮、28%/18%倍率和200设计码是本MOBA数值；没有将原作五连击倍率套给普攻。素材导出及原音效对应仍需审核后验证。",
+      "reviewQuestions": [
+        "是否接受只有其他敌人存在时才产生收益，保留这张牌的清线/团战特色？",
+        "两次跳射是否足够，还是希望提高稀有度后增加第三跳？"
+      ],
+      "fullDescription": "基础普攻换成空弦的追猎箭表现。每三轮主命中，额外箭矢在两名其他敌人之间依次跳射；敌人挤在一起时获益，孤立单挑时不凭空增加一次主伤害。",
+      "status": "draft",
+      "originalMechanicVerified": true,
+      "balanceStatus": "not-playtested",
+      "origin": "保留初稿",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "icon": {
+        "path": "art-source/hex005/icons/skills/skill_icon_skchr_archet_2.png",
+        "bytes": 18652,
+        "sha256": "aaca8c375a232c6642157017094db1fb5ac9005bdf811a8c4bf594750e9ad7a0",
+        "name": "skill_icon_skchr_archet_2",
+        "width": 128,
+        "height": 128,
+        "sourceAsset": "dyn/arts/skills/skill_icon_skchr_archet_2.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\skill_icons_0.ab",
+        "sourceBundleSHA256": "35db8bb94a5e15acfd61036d4b8f154cb57c60af7bc07d342e67abfb485494ac",
+        "sourceObject": {
+          "cab": "CAB-8238f9e7512983140dbd97bc8bf810d9",
+          "pathID": "6373167343211361470",
+          "type": "Sprite",
+          "rawSHA256": "204c2f2bd67b1ea45f997d254d223511fcee472c05259fafb72d6de2f733c1a2"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-skill-icon",
+      "iconQualification": "原版箭矢·追猎技能图标，用于该投掷物卡；不是弹体截图。",
+      "material": {
+        "id": "P03",
+        "name": "空弦·箭矢追猎",
+        "theme": "细箭 / 弹射",
+        "readiness": "原生S2独立弹体＋双拖尾＋命中",
+        "class": "native-projectile",
+        "priority": 2,
+        "cost": "中",
+        "use": "连击、弹射、追猎主题。",
+        "sourceURL": "https://prts.wiki/w/空弦#技能",
+        "original": "原作S2箭矢会向未选过的邻近敌人弹射。",
+        "flight": "projectile_chr_archet_s2[_graphic/_logic]；archet_skill_02_trail_01/02。",
+        "impact": "archet_skill_02_hit；网格、粒子、尾迹与动画参数已提取。",
+        "preview": {
+          "path": "art-source/hex004/operators/native-v2/archet/textures/archet_01---3742956587324753874.png",
+          "sha256": "81b0511ba98ff16fc1bcaceadf5c9e8b5f04bad949dfe9d2546d717778932d35",
+          "kind": "原始archet_01纹理，需组合网格/粒子材质",
+          "background": "#172739"
+        },
+        "audio": [
+          {
+            "name": "p_skill_archet",
+            "path": "art-source/hex004/operators/native-v2/archet/audio/p_skill_archet.wav",
+            "sha256": "e5e1274c065fb78cb3131413c1f35a6719f5ab6c0f3a77af523e86dffaa3be55",
+            "listened": false,
+            "sourceEvents": [
+              "battle.ON_ABILITY_START.skchr_archet_2"
+            ]
+          },
+          {
+            "name": "p_skill_archet_imp",
+            "path": "art-source/hex004/operators/native-v2/archet/audio/p_skill_archet_imp.wav",
+            "sha256": "b2f2b9af525ed450df68b34e1a7c1c72962182e50ff99511197342815822851b",
+            "listened": false,
+            "sourceEvents": [
+              "battle.ON_PROJECTILE_HIT.projectile_chr_archet_s2",
+              "battle.ON_PROJECTILE_HIT.projectile_chr_archet_s3"
+            ]
+          },
+          {
+            "name": "p_skill_archet_shot",
+            "path": "art-source/hex004/operators/native-v2/archet/audio/p_skill_archet_shot.wav",
+            "sha256": "5aa930a1bccf13a64613e051859e97ede2303b6707bf35f29142c05633fdd32f",
+            "listened": false,
+            "sourceEvents": [
+              "battle.ON_ABILITY_HIT.skchr_archet_2"
+            ]
+          }
+        ],
+        "proofs": [
+          {
+            "path": "art-source/hex004/operators/native-v2/operator-summary.json",
+            "sha256": "b0325c67d52adf09b53c4650b77bf594923b5972c3ac1a106e547a394eb4da0b"
+          },
+          {
+            "path": "art-source/hex004/operators/native-v2/archet/effects-prefab-graph.json",
+            "bytes": 1117671,
+            "sha256": "b1be7b16f5246bd1103d0706354d6655268053d3c4b342e7ca885d94e9583463"
+          },
+          {
+            "path": "art-source/hex004/operators/native-v2/archet/projectile-prefab-graph.json",
+            "bytes": 39756,
+            "sha256": "8dba81a37f746ea3b38e6c6679dc2bb3e2d9328c847edda3f9b326a2ad5cdc43"
+          }
+        ],
+        "nativeRoots": [
+          "projectile_chr_archet_s2",
+          "archet_skill_02_trail_01",
+          "archet_skill_02_trail_02",
+          "archet_skill_02_hit"
+        ],
+        "limits": [
+          "不能把单张黄色纹理当作完整追猎箭画面。",
+          "弹射目标去重、链数和伤害仍需单独接入。"
+        ]
+      },
+      "cardFingerprint": "2693ef9a558752b8a0170b4d1aadc9694da0296e1715a41fb7196d26efef943b"
+    },
+    {
+      "id": "P04",
+      "category": "projectile",
+      "name": "凝武",
+      "rarity": 3,
+      "tagline": "人能离开，飞刃还在。",
+      "description": "普攻化为回旋飞镖；每4轮在落点留下1.2秒旋刃，造成3跳法伤与15%减速。",
+      "rules": [
+        "审核初稿，未实装；以下伤害、半径和时长是MOBA初版值，AD指总攻击力，距离统一为设计码。",
+        "仅对具有远程伤害型基础普攻弹体的本体生效；近战、治疗、纯召唤指令形态过滤。技能弹道、技能改写普攻、召唤物和附加分裂弹不参与。",
+        "原普攻主命中的判定、时序、伤害类型、暴击和原有命中效果保持原样；普通弹体只改外观，不因飞镖停留而延迟原主命中。",
+        "每4轮对主目标造成生命或护盾实际伤害后生成旋刃；同一次普攻的多段/多弹只计一次。5秒没有合法主命中清空计数；产圈冷却3秒，冷却内计数最多停在3，待下一次合法命中触发。",
+        "旋刃固定在触发命中的实际地面落点，不跟随目标；半径110码，存在1.2秒，出现后第0.4/0.8/1.2秒各造成10+8%AD法术伤害。每次伤害附带15%减速0.45秒；离开区域即可躲开后续跳伤。",
+        "每名持有者最多一个旋刃，新圈替换旧圈；多个持有者的减速只采用最高值，不叠加锁死。旋刃只影响可见、可受伤的敌方干员/小兵/野怪，不伤建筑，不获得草内视野，不跨地图阻隔伤害另一侧单位。",
+        "持续附伤不暴击、不吸血、不触发普攻被动、装备/其他海克斯命中效果或本牌计数；每圈每目标最多3次伤害，不按渲染帧数结算。",
+        "使用单一弹体槽，与其他替换牌互斥。旋刃只是粒子/区域判定，不是可攻击召唤物；持有者阵亡、退出或区域到时清理。"
+      ],
+      "synergy": [
+        "卡路口、保护退路、与队友的控制区域衔接。",
+        "攻速帮助凑四轮，但3秒产圈节流防止满地堆叠。",
+        "适合让敌人进入圈内的阵容；对高机动敌人追击收益较低。"
+      ],
+      "source": {
+        "name": "白雪二技能：凝武",
+        "url": "https://prts.wiki/w/白雪#技能",
+        "original": "PRTS记载凝武把攻击改为回旋大飞镖，使目标减速并持续受到法术伤害；备注还列出飞镖能伤害其移动路径中的敌人。素材来源是白雪真实技能，不是新增敌人。"
+      },
+      "adaptation": "借用大飞镖外形、回旋与减速持续伤害的视觉识别，改成一枚固定地面旋刃的小区域玩法；本稿不声称原作就是这个固定圈、半径或三跳规则。原作技能通常改变攻击形态，本海克斯仍先完整保留MOBA普攻，再独立附加区域。素材与音效尚未导出验收。",
+      "reviewQuestions": [
+        "是否接受把追着目标的持续效果改成可走开的地面区域，以增加走位对抗？",
+        "是否维持每人只留一个圈，优先保证视觉清晰与性能？"
+      ],
+      "fullDescription": "基础普攻弹体换成白雪的回旋大飞镖。每四轮主命中，在落点留下一枚短时旋刃，造成小范围持续法伤和减速；敌人可以离开区域躲开后续伤害。",
+      "status": "draft",
+      "originalMechanicVerified": true,
+      "balanceStatus": "not-playtested",
+      "origin": "保留初稿",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "icon": {
+        "path": "art-source/hex005/icons/skills/skill_icon_skchr_yuki_2.png",
+        "bytes": 20486,
+        "sha256": "8a470d13a5b2b6b6204453d58d220e73d056ab0a5a21340ef13be20433897821",
+        "name": "skill_icon_skchr_yuki_2",
+        "width": 128,
+        "height": 128,
+        "sourceAsset": "dyn/arts/skills/skill_icon_skchr_yuki_2.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\skill_icons_1.ab",
+        "sourceBundleSHA256": "0836e10c1c12e8896313086074aa34dd5f3e14c93200f93bdc8b35a341cfd7bb",
+        "sourceObject": {
+          "cab": "CAB-15d2913536238c2975adceba9a1a5343",
+          "pathID": "-140907091443910953",
+          "type": "Sprite",
+          "rawSHA256": "9d1881a6fa130c1f44e15fe2a63abb966368ea3f0abec3aba9c6761f764fe845"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-skill-icon",
+      "iconQualification": "原版凝武技能图标，用于该投掷物卡；不是粒子录像。",
+      "material": {
+        "id": "P04",
+        "name": "白雪·凝武飞镖",
+        "theme": "旋刃 / 到达后滞留",
+        "readiness": "原生S2独立弹体＋旋刃图元",
+        "class": "native-projectile",
+        "priority": 1,
+        "cost": "低–中",
+        "use": "回旋、驻留小区域、减速主题；第一批优先。",
+        "sourceURL": "https://prts.wiki/w/白雪#技能",
+        "original": "原作S2以回旋大飞镖改变攻击，附带减速和持续法伤。",
+        "flight": "projectile_yuki_s2[_graphic/_logic]；原参数速度8，到达后延迟2秒。",
+        "impact": "common_cuting_hit_01及到达/切割声音事件；具体图结构见原参数。",
+        "preview": {
+          "path": "art-source/hex004/operators/native-v2/yuki/textures/huixuanbiao_02--979183509147053550.png",
+          "sha256": "181eb6aca72889aa7b74f3c3e5195e11034b2cc29b400dd1f1f46c1da2709d82",
+          "kind": "原生huixuanbiao_02旋刃纹理，非完整粒子录像",
+          "background": "#aebcc4"
+        },
+        "audio": [
+          {
+            "name": "p_atk_throw_n",
+            "path": "art-source/hex004/operators/native-v2/yuki/audio/p_atk_throw_n.wav",
+            "sha256": "18e458c8f0b7a0e78a4b5e96d6b260ac033b05b55ad1d5ab246d16c0b2f60347",
+            "listened": false,
+            "sourceEvents": [
+              "battle.ON_ABILITY_ON.char_118_yuki.attack"
+            ]
+          },
+          {
+            "name": "p_imp_slice_n",
+            "path": "art-source/hex004/operators/native-v2/yuki/audio/p_imp_slice_n.wav",
+            "sha256": "39e398e617afeb74d34760a54fc6a32242b3898e727a5aaf4bb2392f44a20e1f",
+            "listened": false,
+            "sourceEvents": [
+              "battle.ON_PROJECTILE_REACH.projectile_yuki_dart",
+              "battle.ON_PROJECTILE_HIT.projectile_yuki_s2"
+            ]
+          },
+          {
+            "name": "p_skill_dartstay",
+            "path": "art-source/hex004/operators/native-v2/yuki/audio/p_skill_dartstay.wav",
+            "sha256": "1e111988753d34250d5ea452c255ccd6ee5ab5b90f7514315202af3831695d51",
+            "listened": false,
+            "sourceEvents": [
+              "battle.ON_PROJECTILE_REACH.projectile_yuki_s2"
+            ]
+          }
+        ],
+        "proofs": [
+          {
+            "path": "art-source/hex004/operators/native-v2/operator-summary.json",
+            "sha256": "b0325c67d52adf09b53c4650b77bf594923b5972c3ac1a106e547a394eb4da0b"
+          },
+          {
+            "path": "art-source/hex004/operators/native-v2/yuki/effects-prefab-graph.json",
+            "bytes": 1194496,
+            "sha256": "7c3e2d9fe66b9b0efdbbf8ae259cac61d050abffa868739527160a0cdf64e34e"
+          },
+          {
+            "path": "art-source/hex004/operators/native-v2/yuki/projectile-prefab-graph.json",
+            "bytes": 35470,
+            "sha256": "db94770bf0949ba419a53cb47802fa92fba0fb123bdd1be921ed91782885675f"
+          }
+        ],
+        "nativeRoots": [
+          "projectile_yuki_s2",
+          "huixuanbiao_02",
+          "Special_yuki_01",
+          "common_cuting_hit_01"
+        ],
+        "limits": [
+          "原生滞留能力不自动等于MOBA地面圈和三跳伤害。",
+          "需要保留真实普攻伤害和命中归属，避免重复触发。"
+        ]
+      },
+      "cardFingerprint": "bca370a8a95b5897e7d36b1cc46aff174651e61b0efbcacee3b05f1dc09ad36b"
+    },
+    {
+      "id": "P05",
+      "category": "projectile",
+      "name": "花式回旋",
+      "rarity": 3,
+      "tagline": "改变站位，拉出回程。",
+      "description": "普攻化为悠悠球；每4轮拉回一道回收线，侧移调整方向，首次命中的干员被短暂束缚。",
+      "rules": [
+        "审核初稿，未实装；以下数值与回程规则为MOBA适配，额外AD指基础攻击力之外的增量，距离统一为设计码。",
+        "卡池只向具有远程伤害型基础普攻弹体的干员开放；近战、治疗和纯召唤指令普攻过滤。这里借用伊桑的武器素材，不把持有者改成伊桑的近战群攻职业，也不给召唤物继承。",
+        "原普攻主命中完全照旧，含伤害、暴击、判定与原有回调；悠悠球外观不得改变原弹速或把原主伤害推迟至回程。技能弹道与被技能改写的普攻不替换，提丰R不受影响。",
+        "每4轮合法基础普攻主命中触发一次回程，5秒未命中清空。一个attackId的多段、多弹只计一轮，副弹/溅射/海克斯伤害不计；触发冷却4秒，冷却内计数最多停在3。",
+        "触发主命中后延迟0.2秒，从实际落点向此刻持有者位置形成一条回收直线；回收终点随后固定，不每帧追踪。最大长度900码、宽80码、飞行0.6秒，玩家可以利用这0.2秒侧移改变回程方向。",
+        "回程最多命中3个可见、可受伤的敌人，按沿途先后，每个目标最多一次独立的25+30%额外AD物理伤害；允许原主目标被回程再命中一次，但其已离开线段就不会追踪补中。遇实体阻隔截断，不穿墙、不提供视野，不伤建筑。",
+        "第一名被回程命中的敌方干员额外受到0.35秒束缚；仅限制移动，不眩晕、不沉默，不重置其攻击或施法。每次回程最多束缚一人；小兵/野怪不会消耗这次干员束缚名额。",
+        "附伤不暴击、不吸血、不复制原普攻、装备或其他海克斯命中效果，不累计普攻轮数。单次回程绝不反弹生成下一枚球；普通主命中仍完整保留。",
+        "使用唯一弹体槽，与本类其他牌互斥；最多一枚回程悠悠球。离场、阵亡或0.6秒结束清理球与线，线没有碰撞体/生命值，不会牵引或搬运角色。"
+      ],
+      "synergy": [
+        "边走边打的远程输出；横移拉斜线增加收益，站桩并非唯一最优解。",
+        "队友把敌人聚在线路上时可穿过多人，但不会无限穿透。",
+        "攻速帮助凑齐四轮，4秒节流与短束缚避免连控；多段普攻无法跳过四轮要求。"
+      ],
+      "source": {
+        "name": "伊桑：悠悠球武器、花式回旋技能与缠绕天赋",
+        "url": "https://prts.wiki/w/Ethan#技能",
+        "original": "PRTS的伊桑条目确认其信物为金属悠悠球；花式回旋让普攻附带持续法伤，缠绕天赋可令目标受到束缚。原版是伏击客的群体攻击，不能把本稿的直线返程、四轮触发或0.35秒确定束缚当成原作技能数据。"
+      },
+      "adaptation": "用真实悠悠球武器/攻击视觉做弹体与回收线，玩法新增可通过走位改变的返程线；短束缚只保留缠绕的意象，没有复制原作的长时间概率束缚，也没有移植花式回旋原有DOT数值。后续需验证武器部件能否独立导出、投掷/回收/命中声音如何配合；本稿不代表素材已经可用或已实装。",
+      "reviewQuestions": [
+        "是否接受悠悠球从弹道落点返程、用0.2秒走位窗口改变线路的操作特色？",
+        "0.35秒短束缚是否保留，或改成较长软减速来进一步降低连控感？"
+      ],
+      "fullDescription": "基础普攻弹体换成伊桑的悠悠球。每四轮主命中，悠悠球从落点朝你当前的位置拉回；用横向走位让回程穿过敌人，可追加伤害并短暂束缚第一名命中的敌方干员。",
+      "status": "draft",
+      "originalMechanicVerified": true,
+      "balanceStatus": "not-playtested",
+      "origin": "保留初稿",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "icon": {
+        "path": "art-source/hex005/icons/skills/skill_icon_skchr_ethan_1.png",
+        "bytes": 16442,
+        "sha256": "a8e9fc84d12adfcba8ec06d795373e032db4ca6e4f31146975dd8eae50f84cc1",
+        "name": "skill_icon_skchr_ethan_1",
+        "width": 128,
+        "height": 128,
+        "sourceAsset": "dyn/arts/skills/skill_icon_skchr_ethan_1.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\skill_icons_0.ab",
+        "sourceBundleSHA256": "35db8bb94a5e15acfd61036d4b8f154cb57c60af7bc07d342e67abfb485494ac",
+        "sourceObject": {
+          "cab": "CAB-8238f9e7512983140dbd97bc8bf810d9",
+          "pathID": "-5643862633071713392",
+          "type": "Sprite",
+          "rawSHA256": "afc5bd5616f0bc2c6861010c8adf81f570fa02c137e3202b979d2d3b8d23da71"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-skill-icon",
+      "iconQualification": "原版花式回旋图标；自由飞行/返程不是原生攻击行为。",
+      "material": {
+        "id": "P05",
+        "name": "伊桑·悠悠球",
+        "theme": "悠悠球 / 返程线",
+        "readiness": "原生武器部件＋群攻命中特效",
+        "class": "weapon-adaptation",
+        "priority": 6,
+        "cost": "中–高",
+        "use": "可以通过走位调整返程方向的技巧型弹体。",
+        "sourceURL": "https://prts.wiki/w/伊桑",
+        "original": "原作是范围攻击；悠悠球武器与缠绕意象可借用。",
+        "flight": "未找到原生自由弹体；从角色atlas导出C_Yoyo_A/B两块29×29部件。",
+        "impact": "ethan_attack_01_start/hit、ethan_skill_01_buff及4段声音。",
+        "preview": {
+          "path": "art-source/hex004/operators/native-v2/ethan/yoyo-C_Yoyo_A.png",
+          "sha256": "57a5c0cb1e778dedc277e3c789049402a6ed64af9ec877fb737e61fdb94001d3",
+          "kind": "原角色atlas悠悠球部件，原生29×29",
+          "background": "#ccd5d9"
+        },
+        "audio": [
+          {
+            "name": "p_atk_yoyo_h",
+            "path": "art-source/hex004/operators/native-v2/ethan/audio/p_atk_yoyo_h.wav",
+            "sha256": "c412eae44f5fd6757553ceb3cf441bef5083e5b0755680a9f6658bf034278fe6",
+            "listened": false,
+            "sourceEvents": [
+              "battle.ON_ABILITY_ON.char_355_ethan.attack.2"
+            ]
+          },
+          {
+            "name": "p_atk_yoyo_n",
+            "path": "art-source/hex004/operators/native-v2/ethan/audio/p_atk_yoyo_n.wav",
+            "sha256": "db3367ed0cdbafa71b450c76266f5d780b69aad575d28e0992307ef03fd25b11",
+            "listened": false,
+            "sourceEvents": [
+              "battle.ON_ABILITY_ON.char_355_ethan.attack"
+            ]
+          },
+          {
+            "name": "p_imp_yoyo_n",
+            "path": "art-source/hex004/operators/native-v2/ethan/audio/p_imp_yoyo_n.wav",
+            "sha256": "5573fef3b725542a97721b3b73cb549db672aade864cd0d5f553c418104f95c0",
+            "listened": false,
+            "sourceEvents": [
+              "battle.ON_ABILITY_HIT.char_355_ethan.attack"
+            ]
+          },
+          {
+            "name": "p_imp_yoyo_h",
+            "path": "art-source/hex004/operators/native-v2/ethan/audio/p_imp_yoyo_h.wav",
+            "sha256": "18f215f3060f220aba5c497cba3afa5af40981283a3b892c9e9ea71592f09b43",
+            "listened": false,
+            "sourceEvents": [
+              "battle.ON_ABILITY_HIT.char_355_ethan.attack.2"
+            ]
+          }
+        ],
+        "proofs": [
+          {
+            "path": "art-source/hex004/operators/native-v2/operator-summary.json",
+            "sha256": "b0325c67d52adf09b53c4650b77bf594923b5972c3ac1a106e547a394eb4da0b"
+          },
+          {
+            "path": "art-source/hex004/operators/native-v2/ethan/effects-prefab-graph.json",
+            "bytes": 1257027,
+            "sha256": "dc9cd2e965a6d9c7bb4522d1cedb8965acb616e94e0d567d2965742cd8ecc0fc"
+          },
+          {
+            "path": "art-source/hex004/operators/native-v2/ethan/yoyo-atlas-parts.json",
+            "sha256": "c2335c8848edd3230dfbe8fb0e408e4565cd458b97fd36703b3e1360655381fc"
+          }
+        ],
+        "nativeRoots": [
+          "C_Yoyo_A",
+          "C_Yoyo_B",
+          "ethan_attack_01_hit"
+        ],
+        "limits": [
+          "飞行、回收线和确定束缚属于新增MOBA规则。",
+          "原图较小，不宜放大成大范围巨型弹体。"
+        ]
+      },
+      "cardFingerprint": "061b0b9d80cd934fa6e2e0956426208cc0c80f1927ecd5d1d55b4d68f8844bbd"
+    },
+    {
+      "id": "A01",
+      "category": "covenant",
+      "name": "盟约·远见",
+      "rarity": 1,
+      "tagline": "用稳定补刀兑现自己的长期合同。",
+      "description": "每6次补刀积1层契约；每3层兑现40金币，满12层获得8技能急速。",
+      "rules": [
+        "全部数值为审核初稿；本卡不要求队友、指定阵营或指定干员，获得时立即开始个人计数。",
+        "只有本人直接造成最终一击的小兵或野怪计入补刀进度；自己的召唤物补刀可归属本人，但分身、召唤物本身不能再拥有此卡或独立计数。敌方干员击败不计作6次补刀中的一刀。",
+        "进度每满6次清零并获得1层契约，契约上限12；3、6、9、12层的金币奖励各只能兑现一次，全局总额最多160金币，不受金币增幅效果影响。",
+        "12层获得的8技能急速只加给本人，不改变召唤师技能、装备主动和海克斯本身的内部冷却；不能通过出售物品或重新选择重复领取奖励。",
+        "死亡保留契约、未满6次的补刀进度以及已兑现记录；复活不重新发放金币。对局结束全部清空，无跨局成长。",
+        "达到12层后停止积累与联动，不把溢出层数换成无限金币；没有额外视野、传送或队伍全局增幅。",
+        "只在前两次强化选择中出现；不回溯已经完成的补刀。"
+      ],
+      "synergy": [
+        "600码内最近一名同盟约队友与你直接参与同一次敌方干员击败时，双方可各获得1层契约；双方60秒联动CD必须都就绪，同一事件每人只能配对一次。",
+        "联动只能把本人推至既定12层上限，首次越过3的倍数层时正常兑现该档奖励；不复制队友总层数，不让联动再次触发联动，也不提高160金币总上限。"
+      ],
+      "source": {
+        "name": "PRTS：卫戍协议·规程／远见盟约",
+        "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录#附加盟约",
+        "original": "原版以盟约叠层换取资金，并在门槛降低该盟约干员的购买费用。"
+      },
+      "adaptation": "2026-11-14联网核查当前《卫戍协议·规程》记录。保留逐步兑现与长期筹划主题，改成可由单人补刀完成的12层合同；不照搬原版80／150层、调度中心或人数激活机制。金币和急速均为MOBA提案，不是原版数据；码数为评审用MOBA距离，实装前再换算为本项目世界单位。",
+      "reviewQuestions": [
+        "Ⅰ阶的长期价值更适合保留8技能急速，还是改为一笔可见的最终金币奖励？"
+      ],
+      "offering": "只在前两次强化选择中出现；不回溯已经完成的补刀。",
+      "fullDescription": "每完成6次小兵或野怪补刀，获得1层个人契约，最多12层。每首次达到3的倍数层，获得40金币；达到12层后，额外获得8技能急速。",
+      "status": "draft",
+      "originalMechanicVerified": true,
+      "balanceStatus": "not-playtested",
+      "origin": "保留初稿",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "icon": {
+        "path": "art-source/hex005/icons/covenants/icon_visiship.png",
+        "bytes": 3095,
+        "sha256": "d21d9bd36efedfed70451f698cc09dfc30011f8f2a35651fb2f990e0803d79aa",
+        "name": "icon_visiShip",
+        "width": 100,
+        "height": 94,
+        "sourceAsset": "dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_visiship.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\[uc]autochesscommon.ab",
+        "sourceBundleSHA256": "7ec4f2cabee908c50cd9b3f7414462e72333c20932e740bd31f2bb61035e5d0b",
+        "sourceObject": {
+          "cab": "CAB-0dba3d44166169e7647c99b2ca17dd95",
+          "pathID": "8033852042765779956",
+          "type": "Sprite",
+          "rawSHA256": "15d907c8f807a7ac8d8c594d4498c6762d1223596407f8dd05af1a33fe983892"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-autochess-covenant-icon",
+      "iconQualification": "仅借用对应原盟约图标；MOBA各阶效果不是原版原数值。",
+      "cardFingerprint": "c4187e8f608df0d95b1c144e9c9dc8b3608ca76e23686cf7853ae8d744023068"
+    },
+    {
+      "id": "A02",
+      "category": "covenant",
+      "name": "盟约·谢拉格",
+      "rarity": 2,
+      "tagline": "自己留下冻痕，再用连续攻击将其击碎。",
+      "description": "首击留下冻痕与减速，4.5秒内再命中两轮击碎，造成法伤并积契约。",
+      "rules": [
+        "全部数值为审核初稿；无需队友提供寒冷或控制，首次命中就能由本人建立连击窗口。",
+        "冻痕只标记一个敌方干员，8秒内部冷却自首次附着时开始；冷却未结束不能换目标重新标记。4.5秒内未完成后续两次命中，标记消失，不获得契约。",
+        "击碎伤害为18＋3×自身等级＋3×当前契约层数＋0.18×额外攻击力＋0.12×法术强度，结算为单次法术伤害；不能暴击，不触发其他攻击特效或本卡的新标记。击碎后再获得该次契约，避免同一击提前享受新层数。",
+        "三连击、多弹丸、弹射和范围强化普攻的一次完整攻击指令，只为选定干员计一次连击；持续伤害、反伤、分身及召唤物不推进连击。",
+        "冻痕减速只影响移动速度，与其他减速按现有最高值规则处理，不额外附加冻结、缴械或施法减速。",
+        "死亡保留最多8层契约，清除当前冻痕和连击计数；内部冷却按正常时间流逝，复活不重置。对局结束清空契约。"
+      ],
+      "synergy": [
+        "击碎冻痕时，使450码内最近一名持有同盟约的存活队友获得5%移速，持续1.5秒；每名接收者8秒内最多得到一次。没有同盟约队友时，本卡所有连击和伤害效果完整生效。",
+        "该移速不转移冻痕、不分享契约、不推进队友连击；同类联动取最高值并刷新，不叠加，也不重新触发盟约。"
+      ],
+      "source": {
+        "name": "PRTS：卫戍协议·规程／谢拉格盟约",
+        "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录#核心盟约",
+        "original": "原版突出对寒冷、冻结敌人的增伤；完整阵容另有雪山巨人。"
+      },
+      "adaptation": "2026-11-14联网核查。提取对冰冻状态追击获益的主题，改成自己建立冻痕、选择追击或放弃的普攻窗口；不要求先选控制队友，不召唤原版雪山巨人，不复制六名干员条件。冻痕、连击、层数和伤害均为独立MOBA初稿。",
+      "reviewQuestions": [
+        "希望谢拉格更偏三次攻击的追击玩法，还是改为技能命中也能推进的通用冰系玩法？"
+      ],
+      "fullDescription": "每8秒，你的首次普攻命中敌方干员会留下4.5秒冻痕并使其减速18%，持续1.5秒。随后亲自再普攻命中两次可击碎冻痕，造成额外法术伤害，并永久积累1层个人契约，最多8层。",
+      "status": "draft",
+      "originalMechanicVerified": true,
+      "balanceStatus": "not-playtested",
+      "origin": "保留初稿",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "icon": {
+        "path": "art-source/hex005/icons/covenants/icon_kjeragship.png",
+        "bytes": 4526,
+        "sha256": "e925558fdcdca568e120f90bf38fc2cbaa8ad811f64bd81a5e6a1275f9b00830",
+        "name": "icon_kjeragShip",
+        "width": 101,
+        "height": 101,
+        "sourceAsset": "dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_kjeragship.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\[uc]autochesscommon.ab",
+        "sourceBundleSHA256": "7ec4f2cabee908c50cd9b3f7414462e72333c20932e740bd31f2bb61035e5d0b",
+        "sourceObject": {
+          "cab": "CAB-0dba3d44166169e7647c99b2ca17dd95",
+          "pathID": "-1144012552197194700",
+          "type": "Sprite",
+          "rawSHA256": "9c7dc6f6579f8ed9de4b24cd6b2e5b8f575e7889fe41b745ea687d1d75687d57"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-autochess-covenant-icon",
+      "iconQualification": "仅借用对应原盟约图标；MOBA各阶效果不是原版原数值。",
+      "cardFingerprint": "7eebb87e1f25ec3a08b76db7bcfd3a18b8261ef0829d2a078a7b6026e2441e5a"
+    },
+    {
+      "id": "A03",
+      "category": "covenant",
+      "name": "盟约·坚守",
+      "rarity": 2,
+      "tagline": "承受真实压力，逐渐筑成自己的防线。",
+      "description": "承受干员生命伤害积契约；2秒内损失8%生命时获得成长护盾。CD20秒。",
+      "rules": [
+        "全部数值为审核初稿；护盾始终保护本人，不需要绑定队友或由另一名坦克分摊伤害。",
+        "来自敌方干员及其召唤物的实际生命损失累计达到本人最大生命值的10%时，获得1层契约并清空该次进度；契约获取内部冷却2.5秒，上限8层。冷却中受到的伤害不预存到下一次。",
+        "护盾触发使用独立的2秒滚动受击窗口，阈值为当前最大生命值的8%；伤害先正常结算，存活后才生成护盾，不能抵消已经发生的致命伤害。",
+        "护盾量为80＋4×自身等级＋3%最大生命值＋8×当前契约层数，持续3秒；触发后20秒内部冷却，从生成护盾时开始，不受技能急速影响。",
+        "只统计实际扣除生命的敌方干员伤害；护盾吸收、环境和防御塔伤害、小兵野怪伤害、自损、生命消耗以及反伤不积累契约，也不触发本卡护盾。",
+        "死亡保留最多8层契约，但清除未结算的承伤进度、2秒窗口及本卡护盾；内部冷却正常流逝。对局结束全部清空。"
+      ],
+      "synergy": [
+        "本人触发护盾时，给450码内生命百分比最低的一名同盟约队友附加相当于本次护盾30%的3秒护盾；每名接收者20秒内最多接受一次。相同比例时选距离最近者。",
+        "接收的联动护盾不触发新的坚守护盾、反伤、契约或二次传递；同类联动取最高盾量，不相加，不从本人血量扣除。"
+      ],
+      "source": {
+        "name": "PRTS：卫戍协议·规程／坚守盟约",
+        "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录#附加盟约",
+        "original": "原版提供生命成长；多人激活后承担友军伤害并反击伤害来源。"
+      },
+      "adaptation": "2026-11-14联网核查。保留站住承压与有限护友的辨识度，改成个人受击成长和有明显空窗的护盾；不照搬全队增益、多人分伤或高频脆弱反击，也不借此抵消防御塔惩罚。此处所有护盾和阈值都是MOBA初稿。",
+      "reviewQuestions": [
+        "Ⅱ阶先使用受击护盾是否合适，还是更偏好低比例反击；首版建议不同时给两种收益。"
+      ],
+      "fullDescription": "承受敌方干员造成的实际生命损失可积累个人契约，最多8层。你在2秒内损失至少8%最大生命值时，获得一面随契约成长的3秒护盾；内部冷却20秒。",
+      "status": "draft",
+      "originalMechanicVerified": true,
+      "balanceStatus": "not-playtested",
+      "origin": "保留初稿",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "icon": {
+        "path": "art-source/hex005/icons/covenants/icon_steadship.png",
+        "bytes": 2449,
+        "sha256": "201c39a4b06ddd9dbae5f2c0014ab7e958c8703e626f38cadbfc9827092654f1",
+        "name": "icon_steadShip",
+        "width": 96,
+        "height": 100,
+        "sourceAsset": "dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_steadship.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\[uc]autochesscommon.ab",
+        "sourceBundleSHA256": "7ec4f2cabee908c50cd9b3f7414462e72333c20932e740bd31f2bb61035e5d0b",
+        "sourceObject": {
+          "cab": "CAB-0dba3d44166169e7647c99b2ca17dd95",
+          "pathID": "-2214795086345968413",
+          "type": "Sprite",
+          "rawSHA256": "b51ca2115fb9b2134a0cf6e5aafcb6996f7c6179b4140248975d5d24d7833b3c"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-autochess-covenant-icon",
+      "iconQualification": "仅借用对应原盟约图标；MOBA各阶效果不是原版原数值。",
+      "cardFingerprint": "3829b1adc94455426b54bdad2e0bc42a99e09a578d2da68f6b8b0223de75e141"
+    },
+    {
+      "id": "A04",
+      "category": "covenant",
+      "name": "盟约·萨尔贡",
+      "rarity": 3,
+      "tagline": "把有效施法编进攻击节奏，最终唤起脚下流沙。",
+      "description": "有效施法积战鼓：最多3层攻速。每3次触发积契约，满层再解锁短时流沙。",
+      "rules": [
+        "全部数值为审核初稿；本人即可建立战鼓与契约，不要求其他萨尔贡干员或同盟约队友施法。",
+        "一次完整主动战斗技能首次造成有效伤害、实际治疗、护盾实际吸收伤害或解除控制时，算作一次有效触发；同一施放编号只计一次，本人统一内部冷却3秒。空放、过量治疗、未吸收伤害的空盾不计数。",
+        "召唤师技能、装备主动、海克斯、自损、光环、召唤物自行施法以及持续技能的后续跳数不独立触发；强化普攻类技能在该次强化攻击实际命中时计一次，切换或取消姿态不能刷层。",
+        "战鼓每次触发增加1层并把整组持续时间刷新为5秒，上限3层；每层攻速为4%＋0.2%×当前契约层数，满契约最多每层6%、总计18%，各层相加，不与队友乘算。",
+        "每3次有效触发获得1层契约并清空这3次进度；契约上限10。满契约后，主动技能首次命中敌方干员时在命中点生成半径150码、持续1.5秒的流沙，敌人移速降低15%，内部冷却18秒。",
+        "流沙不造成伤害、不束缚、不降低攻速或技能冷却速度，不提供视野；同名区域只取最高减速且不重复结算。",
+        "死亡保留10层契约和未满4次的成长进度，清除战鼓及自己的流沙；内部冷却正常流逝。对局结束清空。",
+        "只在前两次强化选择中出现；每3次有效技能触发积累1层，最多10层。"
+      ],
+      "synergy": [
+        "600码内最近一名同盟约队友有效触发战鼓时，你可额外获得1层战鼓，每名接收者12秒内最多一次；该收益不计入你的3次契约成长进度，也不能触发流沙。",
+        "队友联动不再向任何人传递，不提高3层战鼓上限，不共享契约层数；没有同盟约队友时个人完整成长路径不变。"
+      ],
+      "source": {
+        "name": "PRTS：卫戍协议·规程／萨尔贡盟约",
+        "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录#核心盟约",
+        "original": "原版通过盟约干员开技能积累攻速；完整阵容还能制造流沙地面。"
+      },
+      "adaptation": "2026-11-14联网核查。保留施法推动攻速、流沙作为成长节点的两段体验，改成3层短期战鼓与10层个人长期契约；放弃原版高攻速上限、六人激活和同时放慢多种时间速度的迟钝，避免5v5技能循环滚雪球。所有战鼓、契约与流沙数值均为MOBA初稿。",
+      "reviewQuestions": [
+        "Ⅲ阶是否保留满契约的小流沙，还是只强调施法接普攻，换取更简单的说明和反馈？"
+      ],
+      "offering": "只在前两次强化选择中出现；每3次有效技能触发积累1层，最多10层。",
+      "fullDescription": "有效使用主动战斗技能可获得战鼓，最多3层，每层提供4%攻速并持续5秒。每累计3次有效触发积累1层个人契约，最多10层；契约提高战鼓强度，满层后额外解锁有冷却的流沙区域。",
+      "status": "draft",
+      "originalMechanicVerified": true,
+      "balanceStatus": "not-playtested",
+      "origin": "保留初稿",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "icon": {
+        "path": "art-source/hex005/icons/covenants/icon_sargonship.png",
+        "bytes": 2664,
+        "sha256": "f06b037bb39a0dbb7494ff8caf84900fb37db3d3147465ac32f2eef073406892",
+        "name": "icon_sargonShip",
+        "width": 92,
+        "height": 101,
+        "sourceAsset": "dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_sargonship.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\[uc]autochesscommon.ab",
+        "sourceBundleSHA256": "7ec4f2cabee908c50cd9b3f7414462e72333c20932e740bd31f2bb61035e5d0b",
+        "sourceObject": {
+          "cab": "CAB-0dba3d44166169e7647c99b2ca17dd95",
+          "pathID": "7432744348983805334",
+          "type": "Sprite",
+          "rawSHA256": "07b1ed26be3141272e20f47713b7acadebdc1e04e51c37f3711949b0fa08ea5e"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-autochess-covenant-icon",
+      "iconQualification": "仅借用对应原盟约图标；MOBA各阶效果不是原版原数值。",
+      "cardFingerprint": "55f6484e52787d8f2a13e7bdcbb40143b928836046a813bfcfadb8792460e2d8"
+    },
+    {
+      "id": "A05",
+      "category": "covenant",
+      "name": "盟约·莱塔尼亚",
+      "rarity": 4,
+      "tagline": "让亲手取得的战果化作有限的随行乐部。",
+      "description": "补刀或参与击败生成定点小节，最多2个；战斗成长后将一个升为提供攻速的乐部。",
+      "rules": [
+        "全部数值为审核初稿；召唤与契约都由本人行动获得，不要求拥有指定召唤型队友。召唤内部冷却6秒，冷却中的召唤事件不排队、不储存次数。",
+        "亲自击杀4个敌方小兵或野怪可尝试召唤1个小节，并清空这4次计数；本人在600码内直接参与一次敌方干员击败也可尝试召唤1个。达到2个存活上限时只刷新剩余时间最短的1个小节至8秒，不生成第三个。",
+        "对敌方干员的直接普攻或主动技能首次有效命中积累1次作战记录，内部冷却1秒；每累计4次获得1层契约，最多12层。一次完整普攻、一次完整施法最多记录一次，持续伤害后续跳数不重复计入。",
+        "小节是可击破的定点海克斯投影：在持有者100码内可行走、己方可见位置生成，存在8秒；生命60＋8×等级，双抗0，不接受治疗或护盾，不移动/不导航/不追击。每秒攻击一次450码内己方可见且不隔墙的目标，优先本人合法攻击目标，再干员、小兵、普通野怪；不攻击建筑和史诗野怪。",
+        "每次小节攻击造成10＋1.5×自身等级＋0.06×额外攻击力＋0.04×法术强度的法术伤害。每层个人契约使小节的生命和该基础伤害提高1%，相加至最多12%，不再继承其他装备、暴击、攻击特效、技能特效或海克斯。",
+        "达到12层后，下一次正常召唤把本人的一个小节升级为乐部；本人同时最多1个乐部，仍占用2个召唤物总上限。乐部不额外增加伤害，但存续期间为本人提供8%攻速，同名加成取最高，不因多个召唤物叠加。",
+        "小节与乐部不阻挡、不提供视野/反隐/探草；持有者距离其超过650码时立即消散，不传送回主人身边。客户端复用至多2个投影对象，没有追踪寻路AI。",
+        "召唤物伤害、补刀与击败收益归本人，但召唤物产生的伤害和击杀不能反过来生成本卡记录、召唤物或其他召唤连锁；来源事件必须保留主人与召唤来源标记。 所有小节伤害/击杀属于海克斯衍生，不能触发C04协同盾、A01补刀契约、A02冻痕、A04战鼓、A05自身叠层。正常金钱经验和击杀收益仍归主人，绝不再发第二份。",
+        "死亡保留最多12层契约，但立刻清除自己的全部小节、乐部、未完成的4次补刀及作战记录；内部冷却正常流逝，复活不免费召唤。对局结束全部清空。"
+      ],
+      "synergy": [
+        "你新召唤小节时，可使600码内最近一名同盟约队友现有的一个小节额外存在1秒；每个小节一生最多接受一次，且总寿命最多9秒。没有可联动小节则不补发其他收益。",
+        "延长寿命不复制召唤物、不提高双方2个上限、不传递契约、不触发新的召唤事件；乐部的8%攻速也只属于其主人，不变为全队光环。"
+      ],
+      "source": {
+        "name": "PRTS：卫戍协议·规程／莱塔尼亚盟约",
+        "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录#核心盟约",
+        "original": "原版会在敌人倒下时生成小节，完整阵容有概率形成乐部并增加召唤上限。"
+      },
+      "adaptation": "2026-11-14联网核查。保留战果化为小节、成长后出现乐部的主题，移除全场死亡扫描和随机升级，改为本人的补刀、近距离参与击败与个人作战记录；两只上限、8秒寿命、独立冷却和来源隔离限制召唤开销与收益循环。契约、确定性升级及全部MOBA数值为审核提案，尚未实装。",
+      "reviewQuestions": [
+        "是否接受可击破但不移动的定点小节？这样保留召唤玩法而不增加追踪寻路压力。"
+      ],
+      "fullDescription": "击杀4个小兵/野怪或附近参与一次干员击败，生成8秒定点小节，最多2个；战斗成长后可将一个升级为提供攻速的乐部。",
+      "status": "draft",
+      "originalMechanicVerified": true,
+      "balanceStatus": "not-playtested",
+      "origin": "保留初稿",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "icon": {
+        "path": "art-source/hex005/icons/covenants/icon_lethaniaship.png",
+        "bytes": 4492,
+        "sha256": "fe80527ea2cbf0d39a5dce53bf3ef842eeac841142ec990c784d12d32fb0efe3",
+        "name": "icon_lethaniaShip",
+        "width": 111,
+        "height": 92,
+        "sourceAsset": "dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_lethaniaship.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\[uc]autochesscommon.ab",
+        "sourceBundleSHA256": "7ec4f2cabee908c50cd9b3f7414462e72333c20932e740bd31f2bb61035e5d0b",
+        "sourceObject": {
+          "cab": "CAB-0dba3d44166169e7647c99b2ca17dd95",
+          "pathID": "2387239770356265897",
+          "type": "Sprite",
+          "rawSHA256": "3fea1e3bd32260def38fd78f15c0324cb1890962d9f162adc65da1a876327aab"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-autochess-covenant-icon",
+      "iconQualification": "仅借用对应原盟约图标；MOBA各阶效果不是原版原数值。",
+      "cardFingerprint": "04e8f9bab05876a74b2d241b3b798812b47b9207c74a6bd64b355274bcb80331"
+    },
+    {
+      "id": "S01",
+      "category": "active",
+      "name": "高压水炮",
+      "rarity": 1,
+      "tagline": "把贴脸的敌人推回安全距离。",
+      "description": "向前喷射水炮，对扇形内敌人造成45＋25%攻击力的物理伤害，并击退125码。冷却30秒。",
+      "rules": [
+        "前摇0.2秒，前方90°、长度300码；击退持续0.25秒，不额外附带眩晕。",
+        "施放距离以角色位置为起点；击退受墙体阻挡，不能推穿地形。不对建筑造成海克斯伤害；史诗野怪免疫位移，仍可承受一次正常物理伤害。",
+        "消耗30法力；无蓝条干员不消耗法力但不获得额外收益。CD从水炮喷出时开始；无合法方向的取消不消耗。",
+        "伤害属于海克斯主动伤害，不触发普攻被动、弹体替换、装备攻击特效或其他海克斯的触发效果。",
+        "角色自带沉默、眩晕、压制及持续引导限制正常生效；本卡不能用于解除控制。"
+      ],
+      "synergy": [
+        "远程射手的近身自保",
+        "保护己方后排",
+        "将追击者推入已有地形区域"
+      ],
+      "source": {
+        "name": "阿消·高压水炮",
+        "url": "https://prts.wiki/w/Shaw",
+        "original": "原技能向前方范围喷射水炮，造成物理伤害并推开敌人。"
+      },
+      "adaptation": "保留喷射与击退表现；300码、125码击退、伤害及30秒冷却均为本MOBA审核初稿，不采用原作推力等级公式。",
+      "reviewQuestions": [
+        "最低档主动应主打击退自保，还是增加少量减速？"
+      ],
+      "fullDescription": "向前喷射水炮，对扇形内敌人造成45＋25%攻击力的物理伤害，并击退125码。冷却30秒。",
+      "status": "draft",
+      "originalMechanicVerified": true,
+      "balanceStatus": "not-playtested",
+      "origin": "保留初稿",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "icon": {
+        "path": "art-source/hex005/icons/skills/skill_icon_skchr_sqrrel_2.png",
+        "bytes": 18342,
+        "sha256": "6fccd4ab9caf58d5a97cadd27d1f495383ac43d1a7eb0280b9875c33077c4882",
+        "name": "skill_icon_skchr_sqrrel_2",
+        "width": 128,
+        "height": 128,
+        "sourceAsset": "dyn/arts/skills/skill_icon_skchr_sqrrel_2.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\skill_icons_1.ab",
+        "sourceBundleSHA256": "0836e10c1c12e8896313086074aa34dd5f3e14c93200f93bdc8b35a341cfd7bb",
+        "sourceObject": {
+          "cab": "CAB-15d2913536238c2975adceba9a1a5343",
+          "pathID": "-3982121127827109754",
+          "type": "Sprite",
+          "rawSHA256": "7042f6fa9a880950fcf63441904382df5a774aa44cc3496cdb27eb185da8e7b6"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-skill-icon",
+      "iconQualification": "阿消原版高压水炮图标。",
+      "cardFingerprint": "c8aadf418dac2bc033562e0586c64ff6cf971ccaab028c05f5f69759ffb74734"
+    },
+    {
+      "id": "S02",
+      "category": "active",
+      "name": "医疗无人机",
+      "rarity": 2,
+      "tagline": "让治疗覆盖你够不到的位置。",
+      "description": "向600码内投放一台医疗探机，持续4秒，每秒为250码内最多3名友方干员回复30＋8%法强生命。冷却55秒。",
+      "rules": [
+        "消耗50法力；部署在可行走且己方可见位置，0.35秒投放预警。每1秒治疗1次，共4次，优先生命百分比最低者，同一目标每轮只治疗一次。",
+        "持有者最多1台；探机为不可攻击、无碰撞的限时治疗装置，不是作战召唤物，不占角色本来召唤物上限。",
+        "计入自己、队友，不治疗小兵、建筑或M3等召唤物；满血不会产生有效治疗。",
+        "受减疗与禁疗正常影响；不复制原作可能绕过禁疗的生命回复速度实现。",
+        "治疗标记为海克斯衍生治疗，不能为C05复还之手布置救援，也不能为任何盟约或其他藏品叠层；离开区域立即停止后续治疗。",
+        "持有者死亡后探机结束；CD从投放成功开始；没有库存充能。"
+      ],
+      "synergy": [
+        "占点与守塔续航",
+        "队伍缺少持续治疗时补足功能",
+        "治疗范围与角色自身站位分离"
+      ],
+      "source": {
+        "name": "赫默·医疗无人机 / 医疗探机",
+        "url": "https://prts.wiki/w/医疗探机",
+        "original": "原版医疗探机不会受到攻击，部署后持续恢复周围友方生命，10秒后撤退。"
+      },
+      "adaptation": "保留原无人机外观和远程投放治疗；本稿缩短为4秒并限制3名干员，数值、受减疗及死亡清理为MOBA自定义。",
+      "reviewQuestions": [
+        "首版是否允许它治疗M3？本稿先限定干员以避免同时提高召唤体系续航。"
+      ],
+      "fullDescription": "向600码内投放一台医疗探机，持续4秒，每秒为250码内最多3名友方干员回复30＋8%法强生命。冷却55秒。",
+      "status": "draft",
+      "originalMechanicVerified": true,
+      "balanceStatus": "not-playtested",
+      "origin": "保留初稿",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "icon": {
+        "path": "art-source/hex005/icons/skills/skill_icon_skchr_silent_2.png",
+        "bytes": 14814,
+        "sha256": "feab739781088548474e435384a100e65e0fed7c815e4ca436abb73ae6f1185d",
+        "name": "skill_icon_skchr_silent_2",
+        "width": 128,
+        "height": 128,
+        "sourceAsset": "dyn/arts/skills/skill_icon_skchr_silent_2.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\skill_icons_1.ab",
+        "sourceBundleSHA256": "0836e10c1c12e8896313086074aa34dd5f3e14c93200f93bdc8b35a341cfd7bb",
+        "sourceObject": {
+          "cab": "CAB-15d2913536238c2975adceba9a1a5343",
+          "pathID": "6337727763963593763",
+          "type": "Sprite",
+          "rawSHA256": "f752f38e5f338e30a7ff451b830c2c2a6d7a34d9c104c4442d1ef1eeb0caab19"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-skill-icon",
+      "iconQualification": "赫默原版医疗无人机图标。",
+      "cardFingerprint": "59c5b69e73be4bf75bf6adea154fea7647fd3b1cf1c5e78c5ec47f4fe3fb22eb"
+    },
+    {
+      "id": "S03",
+      "category": "active",
+      "name": "应急支援·狼群",
+      "rarity": 3,
+      "tagline": "一次落点，制造一次反打窗口。",
+      "description": "在600码内呼叫红的突袭残影。0.45秒后对200码圆形区域造成70＋40%额外攻击力物理伤害，并眩晕0.6秒。冷却70秒。",
+      "rules": [
+        "消耗60法力；只可指定己方已见位置，清楚显示敌我均可见的落点预警。",
+        "造成伤害后残影立即消失，不创建可攻击或自主索敌的红，不继承持有者被动、装备及普攻。",
+        "同一目标同次只命中一次；眩晕受韧性影响，史诗野怪只受伤害且不受眩晕，建筑免疫。",
+        "施法没有位移和无敌，不能借此让持有者穿墙或解除控制；空放同样进入完整冷却。",
+        "衍生伤害与眩晕不为盟约、藏品、弹体或其他海克斯提供新的触发次数。"
+      ],
+      "synergy": [
+        "补控制后接技能",
+        "反打突进角色",
+        "与队友预判配合而不是无预警必中"
+      ],
+      "source": {
+        "name": "红·狼群",
+        "url": "https://prts.wiki/w/Projekt_Red",
+        "original": "原版二技能在红部署时对周围敌人造成物理伤害与眩晕。"
+      },
+      "adaptation": "借用红的部署突袭与范围眩晕表现；落点呼叫、0.45秒预警、0.6秒控制及所有数值均为MOBA适配，不召唤完整干员。",
+      "reviewQuestions": [
+        "更希望作为远程支援落点，还是改成仅在自身周围触发的近身反制？"
+      ],
+      "fullDescription": "在600码内呼叫红的突袭残影。0.45秒后对200码圆形区域造成70＋40%额外攻击力物理伤害，并眩晕0.6秒。冷却70秒。",
+      "status": "draft",
+      "originalMechanicVerified": true,
+      "balanceStatus": "not-playtested",
+      "origin": "保留初稿",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "icon": {
+        "path": "art-source/hex005/icons/skills/skill_icon_skchr_red_2.png",
+        "bytes": 9224,
+        "sha256": "8e144f2485687a92edd07a1385b302f1d77c26a68fffd6c5b1bd94e04d02662d",
+        "name": "skill_icon_skchr_red_2",
+        "width": 128,
+        "height": 128,
+        "sourceAsset": "dyn/arts/skills/skill_icon_skchr_red_2.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\skill_icons_1.ab",
+        "sourceBundleSHA256": "0836e10c1c12e8896313086074aa34dd5f3e14c93200f93bdc8b35a341cfd7bb",
+        "sourceObject": {
+          "cab": "CAB-15d2913536238c2975adceba9a1a5343",
+          "pathID": "5972746116838479943",
+          "type": "Sprite",
+          "rawSHA256": "f2d6441885aa2c1051844f4555447786b9159e4a07597ab1ce3e78114cdda2fb"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-skill-icon",
+      "iconQualification": "红原版狼群图标。",
+      "cardFingerprint": "a512d4c1f67e73d9d70c954cfb3ec59123ec2791137f4f546a6d0b4f5964bc76"
+    },
+    {
+      "id": "S04",
+      "category": "active",
+      "name": "镜中虚影",
+      "rarity": 3,
+      "tagline": "先留下退路，再决定是否换位。",
+      "description": "在400码内放置持续3秒的虚影；再次施放可与虚影交换位置。虚影被击破则失去换位机会。冷却65秒。",
+      "rules": [
+        "首段消耗50法力，二段无消耗。放置点必须己方可见且可行走；虚影固定不动、不攻击。",
+        "虚影生命为施放时自身最大生命的15%，护甲与法抗均为0，不接受治疗或护盾，没有金钱及经验收益；最多1个。",
+        "两次位置之间必须处于同一可达区域且直线不跨阻挡墙体；二段距离上限600码，超出范围不允许交换。",
+        "受眩晕、沉默、压制或正在引导时不能二段；交换没有无敌、不清除锁定与飞行中的追踪弹，不等于净化。",
+        "首段成功即开始65秒冷却；二段窗口结束、虚影死亡、本人死亡或换卡均清理虚影，不刷新冷却。",
+        "虚影属于海克斯诱饵，不是原生召唤物，不触发C04协同护盾或盟约叠层。",
+        "二段需要至少0.25秒再施放间隔，并受束缚、缚地、禁位移及其他原有位移锁限制。完成时再次核对两端落点、600码距离和墙体阻挡；失败不交换、不返还CD。诱饵不算干员，不给任何击败或契约进度。"
+      ],
+      "synergy": [
+        "近战角色试探进场",
+        "给射手预置撤退位置",
+        "让敌人决定先压本体还是拆虚影"
+      ],
+      "source": {
+        "name": "傀影·镜中虚影",
+        "url": "https://prts.wiki/w/傀影",
+        "original": "原版天赋允许使用一个拥有相同技能、再部署时间独立的虚影。"
+      },
+      "adaptation": "只借用虚影的原版模型与本体/幻影主题；预置换位是本稿新玩法，原作天赋本身不提供本体交换位置。",
+      "reviewQuestions": [
+        "是否允许穿越薄墙？本稿先禁用，避免额外主动完全替代闪现。"
+      ],
+      "fullDescription": "在400码内放置持续3秒的虚影；再次施放可与虚影交换位置。虚影被击破则失去换位机会。冷却65秒。",
+      "status": "draft",
+      "originalMechanicVerified": true,
+      "balanceStatus": "not-playtested",
+      "origin": "保留初稿",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "icon": {
+        "path": "art-source/hex005/icons/skills/skill_icon_sktok_phatom_2.png",
+        "bytes": 9799,
+        "sha256": "7b5d6eeffa9fe145d59c6a99f8fb1c66821525544f1e1759510123634e793a81",
+        "name": "skill_icon_sktok_phatom_2",
+        "width": 128,
+        "height": 128,
+        "sourceAsset": "dyn/arts/skills/skill_icon_sktok_phatom_2.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\skill_icons_1.ab",
+        "sourceBundleSHA256": "0836e10c1c12e8896313086074aa34dd5f3e14c93200f93bdc8b35a341cfd7bb",
+        "sourceObject": {
+          "cab": "CAB-15d2913536238c2975adceba9a1a5343",
+          "pathID": "-763145373243050697",
+          "type": "Sprite",
+          "rawSHA256": "eef385ec80c8d161b39d8e9a5238ecf6490318245868d069a59b4e23fc06b632"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-skill-icon",
+      "iconQualification": "借用傀影镜像的原版技能图标作虚影主题，不是独立天赋或MOBA换位技能的官方专用图标。",
+      "cardFingerprint": "137c65e2ad1167fae2cb1b484dc8e63a62a3d584e7e483cbca74d389056ca0c4"
+    },
+    {
+      "id": "S05",
+      "category": "active",
+      "name": "狐火渺然",
+      "rarity": 4,
+      "tagline": "停下输出，换一片全队的反攻阵地。",
+      "description": "原地引导4秒，展开半径350码狐火领域：敌人减速30%并受到8%额外物理/法术伤害；每秒为区域内最多3名友方干员回复30＋8%法强生命。冷却100秒。",
+      "rules": [
+        "消耗100法力；以施法点固定圆心，持有者停止移动、普攻与施放其他技能，可主动取消；受硬控制、沉默、死亡立即结束。",
+        "首次施法只有领域预警，0.3秒后生效；每0.25秒更新范围状态，生命回复在第1/2/3/4秒结算。",
+        "减速与同名海克斯领域取最高，不逐层乘算；8%易伤只影响物理/法术伤害，不放大真伤。同名多个狐火领域不叠加。",
+        "治疗优先生命百分比最低的3名干员，受禁疗/减疗影响；不治疗召唤物与建筑，满血治疗不计有效量。",
+        "范围没有全图或草丛透视；未被己方看见的敌人不因选择/播放本技能而暴露。",
+        "全部效果均为海克斯衍生事件，不触发C05、成长盟约或其他海克斯；CD自开始施法计算，取消不返还CD。",
+        "8%易伤仅修正最终物理/法术伤害，不放大真伤、直接处决或生命流失。同类海克斯易伤取最高，角色原有不同机制仍走既有伤害管线；本卡没有额外施加减疗。"
+      ],
+      "synergy": [
+        "辅助型干员的团战窗口",
+        "队友先手后接领域",
+        "牺牲自身输出换取团队阵地优势"
+      ],
+      "source": {
+        "name": "铃兰·狐火渺然",
+        "url": "https://prts.wiki/w/铃兰",
+        "original": "原版三技能停止攻击、扩大范围，提供停顿、脆弱和范围生命回复。"
+      },
+      "adaptation": "保留停止攻击与狐火大范围支援主题；原地4秒引导、30%减速、8%易伤与治疗上限均为MOBA自定义，非原作倍率。",
+      "reviewQuestions": [
+        "最高档主动更偏团队支援，是否保留引导风险，还是改成可移动但缩小范围？"
+      ],
+      "fullDescription": "原地引导4秒，展开半径350码狐火领域：敌人减速30%并受到8%额外物理/法术伤害；每秒为区域内最多3名友方干员回复30＋8%法强生命。冷却100秒。",
+      "status": "draft",
+      "originalMechanicVerified": true,
+      "balanceStatus": "not-playtested",
+      "origin": "保留初稿",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "icon": {
+        "path": "art-source/hex005/icons/skills/skill_icon_skchr_lisa_3.png",
+        "bytes": 21565,
+        "sha256": "bd548081297269cf76cd5009a1036ab24f525d86ffbbd337fd68ea52fdc39cd7",
+        "name": "skill_icon_skchr_lisa_3",
+        "width": 128,
+        "height": 128,
+        "sourceAsset": "dyn/arts/skills/skill_icon_skchr_lisa_3.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\skill_icons_0.ab",
+        "sourceBundleSHA256": "35db8bb94a5e15acfd61036d4b8f154cb57c60af7bc07d342e67abfb485494ac",
+        "sourceObject": {
+          "cab": "CAB-8238f9e7512983140dbd97bc8bf810d9",
+          "pathID": "-6049881326083540422",
+          "type": "Sprite",
+          "rawSHA256": "4632707cfdeaab69a17ee8fd170f6cba95d099903fb9da15076a50d8b2f34722"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-skill-icon",
+      "iconQualification": "铃兰原版狐火渺然图标。",
+      "cardFingerprint": "f1dc9f72d6ca10931b29e35abb4a803bee93dffb681d91ee7f5dbe762eb1f529"
+    },
+    {
+      "id": "UP01-I",
+      "family": "UP01",
+      "category": "covenant",
+      "name": "坚守 I",
+      "rarity": 1,
+      "tagline": "用户盟约系列",
+      "description": "获得一定比例的最大生命、护甲和法抗。",
+      "rules": [
+        "I-II各阶提供一定比例的生命值和双抗",
+        "III可与一定范围队友分担伤害",
+        "IV可在受到伤害时反弹一定比例伤害",
+        "各阶比例、范围与未给定数值保留待定；本页阶级是审核展示，不表示已纳入刷新池。",
+        "与原A03坚守分别保留；两者如何取舍或同族互斥仍待审核。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 卫戍协议盟约；用户MOBA设定",
+        "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录",
+        "original": "借用对应原生盟约图标；本页效果按用户新设定，不冒充原版各阶数值。"
+      },
+      "adaptation": "保留用户给定方向；未指定参数不代填批准。",
+      "reviewQuestions": [
+        "III的分担方向、人数、总上限",
+        "III/IV是否继承II基础数值",
+        "分担与反伤事件如何防止循环"
+      ],
+      "icon": {
+        "path": "art-source/hex005/icons/covenants/icon_steadship.png",
+        "bytes": 2449,
+        "sha256": "201c39a4b06ddd9dbae5f2c0014ab7e958c8703e626f38cadbfc9827092654f1",
+        "name": "icon_steadShip",
+        "width": 96,
+        "height": 100,
+        "sourceAsset": "dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_steadship.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\[uc]autochesscommon.ab",
+        "sourceBundleSHA256": "7ec4f2cabee908c50cd9b3f7414462e72333c20932e740bd31f2bb61035e5d0b",
+        "sourceObject": {
+          "cab": "CAB-0dba3d44166169e7647c99b2ca17dd95",
+          "pathID": "-2214795086345968413",
+          "type": "Sprite",
+          "rawSHA256": "b51ca2115fb9b2134a0cf6e5aafcb6996f7c6179b4140248975d5d24d7833b3c"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-autochess-covenant-icon",
+      "iconQualification": "仅借用对应原盟约图标；MOBA各阶效果不是原版原数值。",
+      "origin": "用户系列",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "d1b231b8cfa884d7d145de3ea7fea92cb77eb751338e8e9a6a921df1f3145a3b"
+    },
+    {
+      "id": "UP01-II",
+      "family": "UP01",
+      "category": "covenant",
+      "name": "坚守 II",
+      "rarity": 2,
+      "tagline": "用户盟约系列",
+      "description": "获得比I阶更高比例的最大生命、护甲和法抗。",
+      "rules": [
+        "I-II各阶提供一定比例的生命值和双抗",
+        "III可与一定范围队友分担伤害",
+        "IV可在受到伤害时反弹一定比例伤害",
+        "各阶比例、范围与未给定数值保留待定；本页阶级是审核展示，不表示已纳入刷新池。",
+        "与原A03坚守分别保留；两者如何取舍或同族互斥仍待审核。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 卫戍协议盟约；用户MOBA设定",
+        "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录",
+        "original": "借用对应原生盟约图标；本页效果按用户新设定，不冒充原版各阶数值。"
+      },
+      "adaptation": "保留用户给定方向；未指定参数不代填批准。",
+      "reviewQuestions": [
+        "III的分担方向、人数、总上限",
+        "III/IV是否继承II基础数值",
+        "分担与反伤事件如何防止循环"
+      ],
+      "icon": {
+        "path": "art-source/hex005/icons/covenants/icon_steadship.png",
+        "bytes": 2449,
+        "sha256": "201c39a4b06ddd9dbae5f2c0014ab7e958c8703e626f38cadbfc9827092654f1",
+        "name": "icon_steadShip",
+        "width": 96,
+        "height": 100,
+        "sourceAsset": "dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_steadship.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\[uc]autochesscommon.ab",
+        "sourceBundleSHA256": "7ec4f2cabee908c50cd9b3f7414462e72333c20932e740bd31f2bb61035e5d0b",
+        "sourceObject": {
+          "cab": "CAB-0dba3d44166169e7647c99b2ca17dd95",
+          "pathID": "-2214795086345968413",
+          "type": "Sprite",
+          "rawSHA256": "b51ca2115fb9b2134a0cf6e5aafcb6996f7c6179b4140248975d5d24d7833b3c"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-autochess-covenant-icon",
+      "iconQualification": "仅借用对应原盟约图标；MOBA各阶效果不是原版原数值。",
+      "origin": "用户系列",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "ff55b2c7af4998899acef4c4c66369d23c8eda3e60c248eef695dc757876a743"
+    },
+    {
+      "id": "UP01-III",
+      "family": "UP01",
+      "category": "covenant",
+      "name": "坚守 III",
+      "rarity": 3,
+      "tagline": "用户盟约系列",
+      "description": "可以与一定范围内的队友分担伤害。",
+      "rules": [
+        "I-II各阶提供一定比例的生命值和双抗",
+        "III可与一定范围队友分担伤害",
+        "IV可在受到伤害时反弹一定比例伤害",
+        "各阶比例、范围与未给定数值保留待定；本页阶级是审核展示，不表示已纳入刷新池。",
+        "与原A03坚守分别保留；两者如何取舍或同族互斥仍待审核。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 卫戍协议盟约；用户MOBA设定",
+        "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录",
+        "original": "借用对应原生盟约图标；本页效果按用户新设定，不冒充原版各阶数值。"
+      },
+      "adaptation": "保留用户给定方向；未指定参数不代填批准。",
+      "reviewQuestions": [
+        "III的分担方向、人数、总上限",
+        "III/IV是否继承II基础数值",
+        "分担与反伤事件如何防止循环"
+      ],
+      "icon": {
+        "path": "art-source/hex005/icons/covenants/icon_steadship.png",
+        "bytes": 2449,
+        "sha256": "201c39a4b06ddd9dbae5f2c0014ab7e958c8703e626f38cadbfc9827092654f1",
+        "name": "icon_steadShip",
+        "width": 96,
+        "height": 100,
+        "sourceAsset": "dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_steadship.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\[uc]autochesscommon.ab",
+        "sourceBundleSHA256": "7ec4f2cabee908c50cd9b3f7414462e72333c20932e740bd31f2bb61035e5d0b",
+        "sourceObject": {
+          "cab": "CAB-0dba3d44166169e7647c99b2ca17dd95",
+          "pathID": "-2214795086345968413",
+          "type": "Sprite",
+          "rawSHA256": "b51ca2115fb9b2134a0cf6e5aafcb6996f7c6179b4140248975d5d24d7833b3c"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-autochess-covenant-icon",
+      "iconQualification": "仅借用对应原盟约图标；MOBA各阶效果不是原版原数值。",
+      "origin": "用户系列",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "cfc28cbb71f0c9fb00837647bd8c06efe2bb08a4d5af55c841339e1ea8e389f7"
+    },
+    {
+      "id": "UP01-IV",
+      "family": "UP01",
+      "category": "covenant",
+      "name": "坚守 IV",
+      "rarity": 4,
+      "tagline": "用户盟约系列",
+      "description": "受到伤害时，反弹一定比例的伤害。",
+      "rules": [
+        "I-II各阶提供一定比例的生命值和双抗",
+        "III可与一定范围队友分担伤害",
+        "IV可在受到伤害时反弹一定比例伤害",
+        "各阶比例、范围与未给定数值保留待定；本页阶级是审核展示，不表示已纳入刷新池。",
+        "与原A03坚守分别保留；两者如何取舍或同族互斥仍待审核。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 卫戍协议盟约；用户MOBA设定",
+        "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录",
+        "original": "借用对应原生盟约图标；本页效果按用户新设定，不冒充原版各阶数值。"
+      },
+      "adaptation": "保留用户给定方向；未指定参数不代填批准。",
+      "reviewQuestions": [
+        "III的分担方向、人数、总上限",
+        "III/IV是否继承II基础数值",
+        "分担与反伤事件如何防止循环"
+      ],
+      "icon": {
+        "path": "art-source/hex005/icons/covenants/icon_steadship.png",
+        "bytes": 2449,
+        "sha256": "201c39a4b06ddd9dbae5f2c0014ab7e958c8703e626f38cadbfc9827092654f1",
+        "name": "icon_steadShip",
+        "width": 96,
+        "height": 100,
+        "sourceAsset": "dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_steadship.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\[uc]autochesscommon.ab",
+        "sourceBundleSHA256": "7ec4f2cabee908c50cd9b3f7414462e72333c20932e740bd31f2bb61035e5d0b",
+        "sourceObject": {
+          "cab": "CAB-0dba3d44166169e7647c99b2ca17dd95",
+          "pathID": "-2214795086345968413",
+          "type": "Sprite",
+          "rawSHA256": "b51ca2115fb9b2134a0cf6e5aafcb6996f7c6179b4140248975d5d24d7833b3c"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-autochess-covenant-icon",
+      "iconQualification": "仅借用对应原盟约图标；MOBA各阶效果不是原版原数值。",
+      "origin": "用户系列",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "ef905fbe696f5a3ba70962afd3de31db51a06ed283725581eb563f2b8c5d8c40"
+    },
+    {
+      "id": "UP02-V",
+      "family": "UP02",
+      "category": "covenant",
+      "name": "独行 V",
+      "rarity": 5,
+      "tagline": "用户盟约系列",
+      "description": "一定范围内没有队友时，大幅提高最大生命与攻击力。",
+      "rules": [
+        "一定范围没有队友时大幅增加生命值和攻击力",
+        "各阶比例、范围与未给定数值保留待定；本页阶级是审核展示，不表示已纳入刷新池。",
+        "同族升阶替换、领取和叠加规则仍待审核。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 卫戍协议盟约；用户MOBA设定",
+        "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录",
+        "original": "借用对应原生盟约图标；本页效果按用户新设定，不冒充原版各阶数值。"
+      },
+      "adaptation": "保留用户给定方向；未指定参数不代填批准。",
+      "reviewQuestions": [
+        "检测范围与进出延迟",
+        "只检测存活友方干员，召唤物是否排除",
+        "生命上限变化是否保持当前生命百分比",
+        "输出属性只加攻击力还是采用适应属性"
+      ],
+      "icon": {
+        "path": "art-source/hex005/icons/covenants/icon_soloship.png",
+        "bytes": 2502,
+        "sha256": "8618352133625bd9f38fcd3d36cff0ccaa816d6d9a616e5534c249fa5362cbb8",
+        "name": "icon_soloShip",
+        "width": 107,
+        "height": 107,
+        "sourceAsset": "dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_soloship.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\[uc]autochesscommon.ab",
+        "sourceBundleSHA256": "7ec4f2cabee908c50cd9b3f7414462e72333c20932e740bd31f2bb61035e5d0b",
+        "sourceObject": {
+          "cab": "CAB-0dba3d44166169e7647c99b2ca17dd95",
+          "pathID": "-2432162437368224807",
+          "type": "Sprite",
+          "rawSHA256": "755001350c5a7905ce240c807aa1d760d7392f16c64e29ed5e8e0b31b216759a"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-autochess-covenant-icon",
+      "iconQualification": "仅借用对应原盟约图标；MOBA各阶效果不是原版原数值。",
+      "origin": "用户系列",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "d78cfb42afaa5c40905f43cc49db293e22e16ffa4bdfbccb03c149dd28ffc021"
+    },
+    {
+      "id": "UP03-I",
+      "family": "UP03",
+      "category": "covenant",
+      "name": "投资人 I",
+      "rarity": 1,
+      "tagline": "用户盟约系列",
+      "description": "立即获得一笔龙门币；金额随阶级提高。",
+      "rules": [
+        "立即获得大量龙门币",
+        "数量随海克斯阶级提升",
+        "各阶比例、范围与未给定数值保留待定；本页阶级是审核展示，不表示已纳入刷新池。",
+        "同族升阶替换、领取和叠加规则仍待审核。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 卫戍协议盟约；用户MOBA设定",
+        "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录",
+        "original": "借用对应原生盟约图标；本页效果按用户新设定，不冒充原版各阶数值。"
+      },
+      "adaptation": "保留用户给定方向；未指定参数不代填批准。",
+      "reviewQuestions": [
+        "每阶金币与发牌阶段/装备价格的关系",
+        "升阶补差额还是可再次领取全额",
+        "一次性领取防重复结算"
+      ],
+      "icon": {
+        "path": "art-source/hex005/icons/covenants/icon_investship.png",
+        "bytes": 1982,
+        "sha256": "796e267a28c48cf1b9aa8c98a286ec93c98ac966b8069cb5139148aab24e8a7b",
+        "name": "icon_investShip",
+        "width": 98,
+        "height": 98,
+        "sourceAsset": "dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_investship.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\[uc]autochesscommon.ab",
+        "sourceBundleSHA256": "7ec4f2cabee908c50cd9b3f7414462e72333c20932e740bd31f2bb61035e5d0b",
+        "sourceObject": {
+          "cab": "CAB-0dba3d44166169e7647c99b2ca17dd95",
+          "pathID": "-8872933813648620399",
+          "type": "Sprite",
+          "rawSHA256": "1bbc3a84348ac0e31836fe73b8f88140241e19dbf6962e290825dab895a7f132"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-autochess-covenant-icon",
+      "iconQualification": "仅借用对应原盟约图标；MOBA各阶效果不是原版原数值。",
+      "origin": "用户系列",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "577673a06cbc6f1819f5bf13ff2337304bd29b67cd286393298308e4664ee15e"
+    },
+    {
+      "id": "UP03-II",
+      "family": "UP03",
+      "category": "covenant",
+      "name": "投资人 II",
+      "rarity": 2,
+      "tagline": "用户盟约系列",
+      "description": "立即获得一笔龙门币；金额随阶级提高。",
+      "rules": [
+        "立即获得大量龙门币",
+        "数量随海克斯阶级提升",
+        "各阶比例、范围与未给定数值保留待定；本页阶级是审核展示，不表示已纳入刷新池。",
+        "同族升阶替换、领取和叠加规则仍待审核。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 卫戍协议盟约；用户MOBA设定",
+        "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录",
+        "original": "借用对应原生盟约图标；本页效果按用户新设定，不冒充原版各阶数值。"
+      },
+      "adaptation": "保留用户给定方向；未指定参数不代填批准。",
+      "reviewQuestions": [
+        "每阶金币与发牌阶段/装备价格的关系",
+        "升阶补差额还是可再次领取全额",
+        "一次性领取防重复结算"
+      ],
+      "icon": {
+        "path": "art-source/hex005/icons/covenants/icon_investship.png",
+        "bytes": 1982,
+        "sha256": "796e267a28c48cf1b9aa8c98a286ec93c98ac966b8069cb5139148aab24e8a7b",
+        "name": "icon_investShip",
+        "width": 98,
+        "height": 98,
+        "sourceAsset": "dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_investship.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\[uc]autochesscommon.ab",
+        "sourceBundleSHA256": "7ec4f2cabee908c50cd9b3f7414462e72333c20932e740bd31f2bb61035e5d0b",
+        "sourceObject": {
+          "cab": "CAB-0dba3d44166169e7647c99b2ca17dd95",
+          "pathID": "-8872933813648620399",
+          "type": "Sprite",
+          "rawSHA256": "1bbc3a84348ac0e31836fe73b8f88140241e19dbf6962e290825dab895a7f132"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-autochess-covenant-icon",
+      "iconQualification": "仅借用对应原盟约图标；MOBA各阶效果不是原版原数值。",
+      "origin": "用户系列",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "e57ee11a373cb5832777a5366b9861f330923330ccd177b01bfa83d87018b625"
+    },
+    {
+      "id": "UP03-III",
+      "family": "UP03",
+      "category": "covenant",
+      "name": "投资人 III",
+      "rarity": 3,
+      "tagline": "用户盟约系列",
+      "description": "立即获得一笔龙门币；金额随阶级提高。",
+      "rules": [
+        "立即获得大量龙门币",
+        "数量随海克斯阶级提升",
+        "各阶比例、范围与未给定数值保留待定；本页阶级是审核展示，不表示已纳入刷新池。",
+        "同族升阶替换、领取和叠加规则仍待审核。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 卫戍协议盟约；用户MOBA设定",
+        "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录",
+        "original": "借用对应原生盟约图标；本页效果按用户新设定，不冒充原版各阶数值。"
+      },
+      "adaptation": "保留用户给定方向；未指定参数不代填批准。",
+      "reviewQuestions": [
+        "每阶金币与发牌阶段/装备价格的关系",
+        "升阶补差额还是可再次领取全额",
+        "一次性领取防重复结算"
+      ],
+      "icon": {
+        "path": "art-source/hex005/icons/covenants/icon_investship.png",
+        "bytes": 1982,
+        "sha256": "796e267a28c48cf1b9aa8c98a286ec93c98ac966b8069cb5139148aab24e8a7b",
+        "name": "icon_investShip",
+        "width": 98,
+        "height": 98,
+        "sourceAsset": "dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_investship.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\[uc]autochesscommon.ab",
+        "sourceBundleSHA256": "7ec4f2cabee908c50cd9b3f7414462e72333c20932e740bd31f2bb61035e5d0b",
+        "sourceObject": {
+          "cab": "CAB-0dba3d44166169e7647c99b2ca17dd95",
+          "pathID": "-8872933813648620399",
+          "type": "Sprite",
+          "rawSHA256": "1bbc3a84348ac0e31836fe73b8f88140241e19dbf6962e290825dab895a7f132"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-autochess-covenant-icon",
+      "iconQualification": "仅借用对应原盟约图标；MOBA各阶效果不是原版原数值。",
+      "origin": "用户系列",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "f71e8c45f7c6449b813554a36d13ef90e4fae0667149ebfbdcfbae4bd6385aa0"
+    },
+    {
+      "id": "UP03-IV",
+      "family": "UP03",
+      "category": "covenant",
+      "name": "投资人 IV",
+      "rarity": 4,
+      "tagline": "用户盟约系列",
+      "description": "立即获得一笔龙门币；金额随阶级提高。",
+      "rules": [
+        "立即获得大量龙门币",
+        "数量随海克斯阶级提升",
+        "各阶比例、范围与未给定数值保留待定；本页阶级是审核展示，不表示已纳入刷新池。",
+        "同族升阶替换、领取和叠加规则仍待审核。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 卫戍协议盟约；用户MOBA设定",
+        "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录",
+        "original": "借用对应原生盟约图标；本页效果按用户新设定，不冒充原版各阶数值。"
+      },
+      "adaptation": "保留用户给定方向；未指定参数不代填批准。",
+      "reviewQuestions": [
+        "每阶金币与发牌阶段/装备价格的关系",
+        "升阶补差额还是可再次领取全额",
+        "一次性领取防重复结算"
+      ],
+      "icon": {
+        "path": "art-source/hex005/icons/covenants/icon_investship.png",
+        "bytes": 1982,
+        "sha256": "796e267a28c48cf1b9aa8c98a286ec93c98ac966b8069cb5139148aab24e8a7b",
+        "name": "icon_investShip",
+        "width": 98,
+        "height": 98,
+        "sourceAsset": "dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_investship.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\[uc]autochesscommon.ab",
+        "sourceBundleSHA256": "7ec4f2cabee908c50cd9b3f7414462e72333c20932e740bd31f2bb61035e5d0b",
+        "sourceObject": {
+          "cab": "CAB-0dba3d44166169e7647c99b2ca17dd95",
+          "pathID": "-8872933813648620399",
+          "type": "Sprite",
+          "rawSHA256": "1bbc3a84348ac0e31836fe73b8f88140241e19dbf6962e290825dab895a7f132"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-autochess-covenant-icon",
+      "iconQualification": "仅借用对应原盟约图标；MOBA各阶效果不是原版原数值。",
+      "origin": "用户系列",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "9dd67b4017f853211cc44d391c5877b09b732cf6705a1b980b5c896c0ac66f84"
+    },
+    {
+      "id": "UP03-V",
+      "family": "UP03",
+      "category": "covenant",
+      "name": "投资人 V",
+      "rarity": 5,
+      "tagline": "用户盟约系列",
+      "description": "立即获得一笔龙门币；金额随阶级提高。",
+      "rules": [
+        "立即获得大量龙门币",
+        "数量随海克斯阶级提升",
+        "各阶比例、范围与未给定数值保留待定；本页阶级是审核展示，不表示已纳入刷新池。",
+        "同族升阶替换、领取和叠加规则仍待审核。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 卫戍协议盟约；用户MOBA设定",
+        "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录",
+        "original": "借用对应原生盟约图标；本页效果按用户新设定，不冒充原版各阶数值。"
+      },
+      "adaptation": "保留用户给定方向；未指定参数不代填批准。",
+      "reviewQuestions": [
+        "每阶金币与发牌阶段/装备价格的关系",
+        "升阶补差额还是可再次领取全额",
+        "一次性领取防重复结算"
+      ],
+      "icon": {
+        "path": "art-source/hex005/icons/covenants/icon_investship.png",
+        "bytes": 1982,
+        "sha256": "796e267a28c48cf1b9aa8c98a286ec93c98ac966b8069cb5139148aab24e8a7b",
+        "name": "icon_investShip",
+        "width": 98,
+        "height": 98,
+        "sourceAsset": "dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_investship.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\[uc]autochesscommon.ab",
+        "sourceBundleSHA256": "7ec4f2cabee908c50cd9b3f7414462e72333c20932e740bd31f2bb61035e5d0b",
+        "sourceObject": {
+          "cab": "CAB-0dba3d44166169e7647c99b2ca17dd95",
+          "pathID": "-8872933813648620399",
+          "type": "Sprite",
+          "rawSHA256": "1bbc3a84348ac0e31836fe73b8f88140241e19dbf6962e290825dab895a7f132"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-autochess-covenant-icon",
+      "iconQualification": "仅借用对应原盟约图标；MOBA各阶效果不是原版原数值。",
+      "origin": "用户系列",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "59529dfd4004d9f7ab4fc5a83f8533fb730d9bcd33b8ef0ac236ce7fab879494"
+    },
+    {
+      "id": "UP04-I",
+      "family": "UP04",
+      "category": "covenant",
+      "name": "不屈 I",
+      "rarity": 1,
+      "tagline": "用户盟约系列",
+      "description": "被击败后，有概率立即原地复活；各阶概率待定。",
+      "rules": [
+        "被击败后有概率立即原地复活",
+        "各阶比例、范围与未给定数值保留待定；本页阶级是审核展示，不表示已纳入刷新池。",
+        "同族升阶替换、领取和叠加规则仍待审核。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 卫戍协议盟约；用户MOBA设定",
+        "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录",
+        "original": "借用对应原生盟约图标；本页效果按用户新设定，不冒充原版各阶数值。"
+      },
+      "adaptation": "保留用户给定方向；未指定参数不代填批准。",
+      "reviewQuestions": [
+        "每阶概率、成功后内部CD和复活血量",
+        "不重置技能、弹药与复活经济规则",
+        "泉水/处决/自伤例外与每次死亡仅一次判定"
+      ],
+      "icon": {
+        "path": "art-source/hex005/icons/covenants/icon_indomship.png",
+        "bytes": 3051,
+        "sha256": "0887f04942921cbc3ece04986cdcc24eabf50880eb8c8ab7fa3b370e13e20942",
+        "name": "icon_indomShip",
+        "width": 104,
+        "height": 93,
+        "sourceAsset": "dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_indomship.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\[uc]autochesscommon.ab",
+        "sourceBundleSHA256": "7ec4f2cabee908c50cd9b3f7414462e72333c20932e740bd31f2bb61035e5d0b",
+        "sourceObject": {
+          "cab": "CAB-0dba3d44166169e7647c99b2ca17dd95",
+          "pathID": "7401719993578664606",
+          "type": "Sprite",
+          "rawSHA256": "0557d94ef3e118594f7aa193c49eb699fcb958d68d4017b692e0df0d57066394"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-autochess-covenant-icon",
+      "iconQualification": "仅借用对应原盟约图标；MOBA各阶效果不是原版原数值。",
+      "origin": "用户系列",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "6129552c5cf62b447701c11901089885f5e7fcd5b9447175fa2cc25c81fe7353"
+    },
+    {
+      "id": "UP04-II",
+      "family": "UP04",
+      "category": "covenant",
+      "name": "不屈 II",
+      "rarity": 2,
+      "tagline": "用户盟约系列",
+      "description": "被击败后，有概率立即原地复活；各阶概率待定。",
+      "rules": [
+        "被击败后有概率立即原地复活",
+        "各阶比例、范围与未给定数值保留待定；本页阶级是审核展示，不表示已纳入刷新池。",
+        "同族升阶替换、领取和叠加规则仍待审核。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 卫戍协议盟约；用户MOBA设定",
+        "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录",
+        "original": "借用对应原生盟约图标；本页效果按用户新设定，不冒充原版各阶数值。"
+      },
+      "adaptation": "保留用户给定方向；未指定参数不代填批准。",
+      "reviewQuestions": [
+        "每阶概率、成功后内部CD和复活血量",
+        "不重置技能、弹药与复活经济规则",
+        "泉水/处决/自伤例外与每次死亡仅一次判定"
+      ],
+      "icon": {
+        "path": "art-source/hex005/icons/covenants/icon_indomship.png",
+        "bytes": 3051,
+        "sha256": "0887f04942921cbc3ece04986cdcc24eabf50880eb8c8ab7fa3b370e13e20942",
+        "name": "icon_indomShip",
+        "width": 104,
+        "height": 93,
+        "sourceAsset": "dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_indomship.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\[uc]autochesscommon.ab",
+        "sourceBundleSHA256": "7ec4f2cabee908c50cd9b3f7414462e72333c20932e740bd31f2bb61035e5d0b",
+        "sourceObject": {
+          "cab": "CAB-0dba3d44166169e7647c99b2ca17dd95",
+          "pathID": "7401719993578664606",
+          "type": "Sprite",
+          "rawSHA256": "0557d94ef3e118594f7aa193c49eb699fcb958d68d4017b692e0df0d57066394"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-autochess-covenant-icon",
+      "iconQualification": "仅借用对应原盟约图标；MOBA各阶效果不是原版原数值。",
+      "origin": "用户系列",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "608050985edd2961e3332a32dec1bfb8abc319b1661b53d4852bd4c382c3250f"
+    },
+    {
+      "id": "UP04-III",
+      "family": "UP04",
+      "category": "covenant",
+      "name": "不屈 III",
+      "rarity": 3,
+      "tagline": "用户盟约系列",
+      "description": "被击败后，有概率立即原地复活；各阶概率待定。",
+      "rules": [
+        "被击败后有概率立即原地复活",
+        "各阶比例、范围与未给定数值保留待定；本页阶级是审核展示，不表示已纳入刷新池。",
+        "同族升阶替换、领取和叠加规则仍待审核。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 卫戍协议盟约；用户MOBA设定",
+        "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录",
+        "original": "借用对应原生盟约图标；本页效果按用户新设定，不冒充原版各阶数值。"
+      },
+      "adaptation": "保留用户给定方向；未指定参数不代填批准。",
+      "reviewQuestions": [
+        "每阶概率、成功后内部CD和复活血量",
+        "不重置技能、弹药与复活经济规则",
+        "泉水/处决/自伤例外与每次死亡仅一次判定"
+      ],
+      "icon": {
+        "path": "art-source/hex005/icons/covenants/icon_indomship.png",
+        "bytes": 3051,
+        "sha256": "0887f04942921cbc3ece04986cdcc24eabf50880eb8c8ab7fa3b370e13e20942",
+        "name": "icon_indomShip",
+        "width": 104,
+        "height": 93,
+        "sourceAsset": "dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_indomship.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\[uc]autochesscommon.ab",
+        "sourceBundleSHA256": "7ec4f2cabee908c50cd9b3f7414462e72333c20932e740bd31f2bb61035e5d0b",
+        "sourceObject": {
+          "cab": "CAB-0dba3d44166169e7647c99b2ca17dd95",
+          "pathID": "7401719993578664606",
+          "type": "Sprite",
+          "rawSHA256": "0557d94ef3e118594f7aa193c49eb699fcb958d68d4017b692e0df0d57066394"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-autochess-covenant-icon",
+      "iconQualification": "仅借用对应原盟约图标；MOBA各阶效果不是原版原数值。",
+      "origin": "用户系列",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "ed7ada5fa271239d659397f6c7a2485e41d51fbec15334d95cf17cae8246648e"
+    },
+    {
+      "id": "UP05-I",
+      "family": "UP05",
+      "category": "covenant",
+      "name": "迅捷 I",
+      "rarity": 1,
+      "tagline": "用户盟约系列",
+      "description": "技能完整结束时，有概率返还一定比例的技能冷却；概率随阶级提高。",
+      "rules": [
+        "技能结束时概率返还一定比例技能CD",
+        "触发概率逐阶增长",
+        "各阶比例、范围与未给定数值保留待定；本页阶级是审核展示，不表示已纳入刷新池。",
+        "同族升阶替换、领取和叠加规则仍待审核。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 卫戍协议盟约；用户MOBA设定",
+        "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录",
+        "original": "借用对应原生盟约图标；本页效果按用户新设定，不冒充原版各阶数值。"
+      },
+      "adaptation": "保留用户给定方向；未指定参数不代填批准。",
+      "reviewQuestions": [
+        "返还基础CD还是剩余CD",
+        "持续/二段/切姿态/弹药技能的完整施法定义",
+        "R冷却返还上限及充能冷却规则"
+      ],
+      "icon": {
+        "path": "art-source/hex005/icons/covenants/icon_swiftship.png",
+        "bytes": 3212,
+        "sha256": "c1a130bc67184af75d613571249077d3c5fd72faa868c0e9fc2de9fe847e907e",
+        "name": "icon_swiftShip",
+        "width": 104,
+        "height": 102,
+        "sourceAsset": "dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_swiftship.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\[uc]autochesscommon.ab",
+        "sourceBundleSHA256": "7ec4f2cabee908c50cd9b3f7414462e72333c20932e740bd31f2bb61035e5d0b",
+        "sourceObject": {
+          "cab": "CAB-0dba3d44166169e7647c99b2ca17dd95",
+          "pathID": "8179491681083806710",
+          "type": "Sprite",
+          "rawSHA256": "4515458be089a141f0ab00d9a7e1d2930ede0f9fbabdeeb55bf11ad336d5bcc3"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-autochess-covenant-icon",
+      "iconQualification": "仅借用对应原盟约图标；MOBA各阶效果不是原版原数值。",
+      "origin": "用户系列",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "8f40fdc2dc01c56e7a10e0d1906be914e952f8fd6a22ff60003d90128f495fc9"
+    },
+    {
+      "id": "UP05-II",
+      "family": "UP05",
+      "category": "covenant",
+      "name": "迅捷 II",
+      "rarity": 2,
+      "tagline": "用户盟约系列",
+      "description": "技能完整结束时，有概率返还一定比例的技能冷却；概率随阶级提高。",
+      "rules": [
+        "技能结束时概率返还一定比例技能CD",
+        "触发概率逐阶增长",
+        "各阶比例、范围与未给定数值保留待定；本页阶级是审核展示，不表示已纳入刷新池。",
+        "同族升阶替换、领取和叠加规则仍待审核。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 卫戍协议盟约；用户MOBA设定",
+        "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录",
+        "original": "借用对应原生盟约图标；本页效果按用户新设定，不冒充原版各阶数值。"
+      },
+      "adaptation": "保留用户给定方向；未指定参数不代填批准。",
+      "reviewQuestions": [
+        "返还基础CD还是剩余CD",
+        "持续/二段/切姿态/弹药技能的完整施法定义",
+        "R冷却返还上限及充能冷却规则"
+      ],
+      "icon": {
+        "path": "art-source/hex005/icons/covenants/icon_swiftship.png",
+        "bytes": 3212,
+        "sha256": "c1a130bc67184af75d613571249077d3c5fd72faa868c0e9fc2de9fe847e907e",
+        "name": "icon_swiftShip",
+        "width": 104,
+        "height": 102,
+        "sourceAsset": "dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_swiftship.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\[uc]autochesscommon.ab",
+        "sourceBundleSHA256": "7ec4f2cabee908c50cd9b3f7414462e72333c20932e740bd31f2bb61035e5d0b",
+        "sourceObject": {
+          "cab": "CAB-0dba3d44166169e7647c99b2ca17dd95",
+          "pathID": "8179491681083806710",
+          "type": "Sprite",
+          "rawSHA256": "4515458be089a141f0ab00d9a7e1d2930ede0f9fbabdeeb55bf11ad336d5bcc3"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-autochess-covenant-icon",
+      "iconQualification": "仅借用对应原盟约图标；MOBA各阶效果不是原版原数值。",
+      "origin": "用户系列",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "8b7756425be4ca8dbb25f101306b14ea8ddb48b9d5e2d677613a0469ea9ab4f8"
+    },
+    {
+      "id": "UP05-III",
+      "family": "UP05",
+      "category": "covenant",
+      "name": "迅捷 III",
+      "rarity": 3,
+      "tagline": "用户盟约系列",
+      "description": "技能完整结束时，有概率返还一定比例的技能冷却；概率随阶级提高。",
+      "rules": [
+        "技能结束时概率返还一定比例技能CD",
+        "触发概率逐阶增长",
+        "各阶比例、范围与未给定数值保留待定；本页阶级是审核展示，不表示已纳入刷新池。",
+        "同族升阶替换、领取和叠加规则仍待审核。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 卫戍协议盟约；用户MOBA设定",
+        "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录",
+        "original": "借用对应原生盟约图标；本页效果按用户新设定，不冒充原版各阶数值。"
+      },
+      "adaptation": "保留用户给定方向；未指定参数不代填批准。",
+      "reviewQuestions": [
+        "返还基础CD还是剩余CD",
+        "持续/二段/切姿态/弹药技能的完整施法定义",
+        "R冷却返还上限及充能冷却规则"
+      ],
+      "icon": {
+        "path": "art-source/hex005/icons/covenants/icon_swiftship.png",
+        "bytes": 3212,
+        "sha256": "c1a130bc67184af75d613571249077d3c5fd72faa868c0e9fc2de9fe847e907e",
+        "name": "icon_swiftShip",
+        "width": 104,
+        "height": 102,
+        "sourceAsset": "dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_swiftship.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\[uc]autochesscommon.ab",
+        "sourceBundleSHA256": "7ec4f2cabee908c50cd9b3f7414462e72333c20932e740bd31f2bb61035e5d0b",
+        "sourceObject": {
+          "cab": "CAB-0dba3d44166169e7647c99b2ca17dd95",
+          "pathID": "8179491681083806710",
+          "type": "Sprite",
+          "rawSHA256": "4515458be089a141f0ab00d9a7e1d2930ede0f9fbabdeeb55bf11ad336d5bcc3"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-autochess-covenant-icon",
+      "iconQualification": "仅借用对应原盟约图标；MOBA各阶效果不是原版原数值。",
+      "origin": "用户系列",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "1c759818e98c5ff5552bd01ce9ded966d5edd913819a276505ab1b91be9020a0"
+    },
+    {
+      "id": "UP05-IV",
+      "family": "UP05",
+      "category": "covenant",
+      "name": "迅捷 IV",
+      "rarity": 4,
+      "tagline": "用户盟约系列",
+      "description": "技能完整结束时，有概率返还一定比例的技能冷却；概率随阶级提高。",
+      "rules": [
+        "技能结束时概率返还一定比例技能CD",
+        "触发概率逐阶增长",
+        "各阶比例、范围与未给定数值保留待定；本页阶级是审核展示，不表示已纳入刷新池。",
+        "同族升阶替换、领取和叠加规则仍待审核。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 卫戍协议盟约；用户MOBA设定",
+        "url": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录",
+        "original": "借用对应原生盟约图标；本页效果按用户新设定，不冒充原版各阶数值。"
+      },
+      "adaptation": "保留用户给定方向；未指定参数不代填批准。",
+      "reviewQuestions": [
+        "返还基础CD还是剩余CD",
+        "持续/二段/切姿态/弹药技能的完整施法定义",
+        "R冷却返还上限及充能冷却规则"
+      ],
+      "icon": {
+        "path": "art-source/hex005/icons/covenants/icon_swiftship.png",
+        "bytes": 3212,
+        "sha256": "c1a130bc67184af75d613571249077d3c5fd72faa868c0e9fc2de9fe847e907e",
+        "name": "icon_swiftShip",
+        "width": 104,
+        "height": 102,
+        "sourceAsset": "dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_swiftship.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\ui\\autochess\\[uc]autochesscommon.ab",
+        "sourceBundleSHA256": "7ec4f2cabee908c50cd9b3f7414462e72333c20932e740bd31f2bb61035e5d0b",
+        "sourceObject": {
+          "cab": "CAB-0dba3d44166169e7647c99b2ca17dd95",
+          "pathID": "8179491681083806710",
+          "type": "Sprite",
+          "rawSHA256": "4515458be089a141f0ab00d9a7e1d2930ede0f9fbabdeeb55bf11ad336d5bcc3"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-autochess-covenant-icon",
+      "iconQualification": "仅借用对应原盟约图标；MOBA各阶效果不是原版原数值。",
+      "origin": "用户系列",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "158ee5808b7db9977fdada2b07a8d23556984b41ec0b8cb87e9c49a8abe97aad"
+    },
+    {
+      "id": "UC01",
+      "category": "collectible",
+      "name": "紧急活性剂",
+      "rarity": 4,
+      "tagline": "低血量持续增益，适合以风险换取普攻效率。",
+      "description": "生命越低，攻速越高；30%生命时达到+60攻速的截图上限。",
+      "rules": [
+        "生命越低，攻速越高；30%生命时达到+60攻速的截图上限。",
+        "持有者/全队生效范围、MOBA攻速属性换算及曲线仍待审。",
+        "建议由既有攻速系统统一结算，避免额外复制普攻与弹体；此边界尚未批准。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 原作藏品",
+        "url": "https://prts.wiki/w/%E7%B4%A7%E6%80%A5%E6%B4%BB%E6%80%A7%E5%89%82",
+        "original": "低生命提高攻速，生命比例到30%时达到上限。用户截图对应的岁/萨卡兹/水月主题版本上限为60点攻速。"
+      },
+      "adaptation": "藏品图为原生图标。稀有度由本审核稿建议；新增玩法尚未实装。 用户指定修订已保留。",
+      "reviewQuestions": [
+        "持有者/全队生效范围、MOBA攻速属性换算及曲线仍待审。",
+        "建议由既有攻速系统统一结算，避免额外复制普攻与弹体；此边界尚未批准。"
+      ],
+      "icon": {
+        "id": "UC01",
+        "nativeItemId": "rogue_6_relic_legacy_102",
+        "path": "art-source/hex005/collectibles/UC01-rogue_6_relic_legacy_102.png",
+        "sha256": "5b132a6e7400f53e7bfb25cecf85d5b911809d06b599aedb491b9821dae2fd51",
+        "bytes": 31739,
+        "width": 180,
+        "height": 132,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "sourceBundleSHA256": "7ce8c9aedc9e0c61fd7352e2a3e16a4aceed38a484f7288825384af9e6ba2de6",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_6_relic_legacy_102.png",
+        "spriteObject": {
+          "pathId": "3071101868992375954",
+          "name": "rogue_6_relic_legacy_102",
+          "serializedSHA256": "f8747965a4b003c2eaeb16b96c3b676708b73c09b234ab4409e817a0498e96ea"
+        },
+        "textureObject": {
+          "pathId": "9045620528802770066",
+          "name": "rogue_6_relic_legacy_102",
+          "serializedSHA256": "a63114f00d0dc3677d8fca57cf69add66696d754b76b8b26b27608773774b08f",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_102.png"
+      },
+      "iconRole": "original-collectible",
+      "iconQualification": "原生Sprite图标，原作效果与MOBA设定分开说明。",
+      "nativeItemId": "rogue_6_relic_legacy_102",
+      "origin": "用户藏品",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "98bc496b084dbc8b8c0c2cb8beb9deb4baa51c3a64dadb96c919bdb5edffd72a"
+    },
+    {
+      "id": "UC02",
+      "category": "collectible",
+      "name": "《大静谧》",
+      "rarity": 5,
+      "tagline": "削弱敌方生命上限的团队型藏品。",
+      "description": "敌方单位最大生命-20%，沿用截图方向。",
+      "rules": [
+        "敌方单位最大生命-20%，沿用截图方向。",
+        "对干员/小兵/野怪/建筑的范围及获得时如何调整当前生命仍待审。",
+        "建议同名团队唯一、当前生命按比例调整，以避免多人叠成负生命；这是未批准补充。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 原作藏品",
+        "url": "https://prts.wiki/w/%E3%80%8A%E5%A4%A7%E9%9D%99%E8%B0%A7%E3%80%8B",
+        "original": "截图对应的多个早期主题使敌方全体最大生命降低20%，并非每次命中额外造成20%伤害。"
+      },
+      "adaptation": "藏品图为原生图标。稀有度由本审核稿建议；新增玩法尚未实装。 用户指定修订已保留。",
+      "reviewQuestions": [
+        "对干员/小兵/野怪/建筑的范围及获得时如何调整当前生命仍待审。",
+        "建议同名团队唯一、当前生命按比例调整，以避免多人叠成负生命；这是未批准补充。"
+      ],
+      "icon": {
+        "id": "UC02",
+        "nativeItemId": "rogue_6_relic_legacy_88",
+        "path": "art-source/hex005/collectibles/UC02-rogue_6_relic_legacy_88.png",
+        "sha256": "9837ca228c94c1dfd2de777fde76788d33bbe3e6f216ec4226066ab417242977",
+        "bytes": 42119,
+        "width": 147,
+        "height": 165,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "sourceBundleSHA256": "7ce8c9aedc9e0c61fd7352e2a3e16a4aceed38a484f7288825384af9e6ba2de6",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_6_relic_legacy_88.png",
+        "spriteObject": {
+          "pathId": "-5540883994966643996",
+          "name": "rogue_6_relic_legacy_88",
+          "serializedSHA256": "94b7d404a7652e70ea619b88f406086260fd748ec89ae145a28c8d6420f5e9d8"
+        },
+        "textureObject": {
+          "pathId": "-5987569476646491420",
+          "name": "rogue_6_relic_legacy_88",
+          "serializedSHA256": "955814ae35e0972d295b3e88e0936dec375443c02c9e8bebad55cc4f6cbb1ad7",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_88.png"
+      },
+      "iconRole": "original-collectible",
+      "iconQualification": "原生Sprite图标，原作效果与MOBA设定分开说明。",
+      "nativeItemId": "rogue_6_relic_legacy_88",
+      "origin": "用户藏品",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "c5ba40231d751cf96f94fb85229f805220c333a2413095a2b6f2a2891acfac06"
+    },
+    {
+      "id": "UC03",
+      "category": "collectible",
+      "name": "损坏的左轮弹巢",
+      "rarity": 5,
+      "tagline": "远程体系的团队攻击强化。",
+      "description": "我方远程单位攻击力+35%。",
+      "rules": [
+        "我方远程单位攻击力+35%。",
+        "MOBA中远程单位的资格标签与召唤物继承口径仍待审。",
+        "建议同名团队唯一，防止五人持有产生重复团队增幅；该补充尚未批准。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 原作藏品",
+        "url": "https://prts.wiki/w/%E6%8D%9F%E5%9D%8F%E7%9A%84%E5%B7%A6%E8%BD%AE%E5%BC%B9%E5%B7%A2",
+        "original": "截图与多数肉鸽主题：我方原始远程部署类型单位攻击力+35%。原作按部署类型筛选，不能直接等同于MOBA远程普攻标签。"
+      },
+      "adaptation": "藏品图为原生图标。稀有度由本审核稿建议；新增玩法尚未实装。 用户指定修订已保留。",
+      "reviewQuestions": [
+        "MOBA中远程单位的资格标签与召唤物继承口径仍待审。",
+        "建议同名团队唯一，防止五人持有产生重复团队增幅；该补充尚未批准。"
+      ],
+      "icon": {
+        "id": "UC03",
+        "nativeItemId": "rogue_6_relic_legacy_20",
+        "path": "art-source/hex005/collectibles/UC03-rogue_6_relic_legacy_20.png",
+        "sha256": "0f87e06de4cd98ad6d96faf833b514af87129906b39e27ea1a5ed70d9d22d155",
+        "bytes": 45463,
+        "width": 161,
+        "height": 175,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "sourceBundleSHA256": "7ce8c9aedc9e0c61fd7352e2a3e16a4aceed38a484f7288825384af9e6ba2de6",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_6_relic_legacy_20.png",
+        "spriteObject": {
+          "pathId": "3480798413876376693",
+          "name": "rogue_6_relic_legacy_20",
+          "serializedSHA256": "a1045e4b5f3dae29c6dc62e8d001c7a78b7bb294d52c5f3f29f84d64c8a30a3d"
+        },
+        "textureObject": {
+          "pathId": "1968763642575860853",
+          "name": "rogue_6_relic_legacy_20",
+          "serializedSHA256": "94d190c845e9202202b89df6bd77d40e8c67e98eca8d29ccaf1032cfb7f8da86",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_20.png"
+      },
+      "iconRole": "original-collectible",
+      "iconQualification": "原生Sprite图标，原作效果与MOBA设定分开说明。",
+      "nativeItemId": "rogue_6_relic_legacy_20",
+      "origin": "用户藏品",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "61e9cb3d1e1b124b8cf391f58d8743ea56b7800ed1b23dbb0fc81630c216cf10"
+    },
+    {
+      "id": "UC04",
+      "category": "collectible",
+      "name": "生还者合约",
+      "rarity": 6,
+      "tagline": "本局击杀成长核心；用户指定用血量与攻击替代原作的攻防成长。",
+      "description": "每击杀一名敌人，为自己永久叠加20%最大生命与20%攻击力。",
+      "rules": [
+        "用户更正：这是第4图生还者合约；不修改第3图左轮弹巢，也不修改旧P03/P04投掷物。",
+        "每击杀一名敌人，为自己永久叠加20%最大生命与20%攻击力。",
+        "击杀口径（干员或所有敌方单位）未定，不把任一口径写成已批准。",
+        "20%取值基准、层间加算/乘算、继承与击杀归属仍待审；不擅加封顶或降低20%。",
+        "永久按用户的每局海克斯语境理解为本局保留；跨局成长若要加入需单独确认。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 原作藏品",
+        "url": "https://prts.wiki/w/%E7%94%9F%E8%BF%98%E8%80%85%E5%90%88%E7%BA%A6",
+        "original": "原作在战斗开始时随机指定一名干员，提高其攻击与防御20%；后续每场战斗再累计20%。萨卡兹/水月为战斗结束后累计，岁主题写为胜利后累计。原作不是击杀叠血攻。"
+      },
+      "adaptation": "藏品图为原生图标。稀有度由本审核稿建议；新增玩法尚未实装。 用户指定修订已保留。 20%完整保留，不加隐藏上限；击杀口径、加算/乘算基准仍待定。",
+      "reviewQuestions": [
+        "击杀口径（干员或所有敌方单位）未定，不把任一口径写成已批准。",
+        "20%取值基准、层间加算/乘算、继承与击杀归属仍待审；不擅加封顶或降低20%。",
+        "永久按用户的每局海克斯语境理解为本局保留；跨局成长若要加入需单独确认。"
+      ],
+      "icon": {
+        "id": "UC04",
+        "nativeItemId": "rogue_5_relic_return_7",
+        "path": "art-source/hex005/collectibles/UC04-rogue_5_relic_return_7.png",
+        "sha256": "8c4657a170a093232513349bfac53f9faff273cfd188ddb776d329c8d7884c1d",
+        "bytes": 34509,
+        "width": 169,
+        "height": 154,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_5_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_5_0.ab",
+        "sourceBundleSHA256": "a1e77a57b127587d390ba21b6068503f855dc0b1a8252fb85881816f52e1007a",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_5_relic_return_7.png",
+        "spriteObject": {
+          "pathId": "-6729681597525853089",
+          "name": "rogue_5_relic_return_7",
+          "serializedSHA256": "0e19a31a968f7dee64e8169a4b396956fb11e98f4bda610a61be2d384cfaca82"
+        },
+        "textureObject": {
+          "pathId": "-2552990246787089313",
+          "name": "rogue_5_relic_return_7",
+          "serializedSHA256": "05aeaff7fa9a6a08f39d17e368cbb63363138bb3bdf1fc5aa071f8043ec2c2b7",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_relic_return_7.png"
+      },
+      "iconRole": "original-collectible",
+      "iconQualification": "原生Sprite图标，原作效果与MOBA设定分开说明。",
+      "nativeItemId": "rogue_5_relic_return_7",
+      "origin": "用户藏品",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "c8a46b0c6b0a3daddc550c38867337a09e6085728f1e005daa0409cc1700e317"
+    },
+    {
+      "id": "UC05",
+      "category": "collectible",
+      "name": "骑士戒律·新编",
+      "rarity": 5,
+      "tagline": "保留现金换取团队攻速，以购买装备和积累龙门币形成取舍。",
+      "description": "每持有5龙门币，所有我方单位攻击速度+5。",
+      "rules": [
+        "每持有5龙门币，所有我方单位攻击速度+5。",
+        "此处仅替换币种，保留5币/+5的字面规则；不静默换成500币。",
+        "经济量级折算、攻速上限、同名是否团队唯一及召唤物范围均待审；任何调整必须另列建议。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 原作藏品",
+        "url": "https://prts.wiki/w/%E9%AA%91%E5%A3%AB%E6%88%92%E5%BE%8B%C2%B7%E6%96%B0%E7%BC%96",
+        "original": "傀影/水月/萨卡兹主题：每持有5源石锭，为我方全体提供5点攻速。"
+      },
+      "adaptation": "藏品图为原生图标。稀有度由本审核稿建议；新增玩法尚未实装。 用户指定修订已保留。 字面保留每5龙门币/+5攻速；任何经济换算另行审核。",
+      "reviewQuestions": [
+        "此处仅替换币种，保留5币/+5的字面规则；不静默换成500币。",
+        "经济量级折算、攻速上限、同名是否团队唯一及召唤物范围均待审；任何调整必须另列建议。"
+      ],
+      "icon": {
+        "id": "UC05",
+        "nativeItemId": "rogue_4_relic_legacy_175",
+        "path": "art-source/hex005/collectibles/UC05-rogue_4_relic_legacy_175.png",
+        "sha256": "67c9df5b86ee2479e21a179e739717cf4a046270496f39036c6381bc142c13d9",
+        "bytes": 34819,
+        "width": 180,
+        "height": 161,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_4_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_4_0.ab",
+        "sourceBundleSHA256": "4e0f97814ea1a10cad26d261deceacdc494ba9d2f73a0346f0031c5c3eb32124",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_4_relic_legacy_175.png",
+        "spriteObject": {
+          "pathId": "7745860615507975761",
+          "name": "rogue_4_relic_legacy_175",
+          "serializedSHA256": "0d95b055d3df398a51791190ba97b488fda247a0f3069683741f850d0713784e"
+        },
+        "textureObject": {
+          "pathId": "6263283361475108433",
+          "name": "rogue_4_relic_legacy_175",
+          "serializedSHA256": "d887972e75431791597d3dc1ff7827149ecd39b45f11a4f97f1981a548cbe855",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_4_relic_legacy_175.png"
+      },
+      "iconRole": "original-collectible",
+      "iconQualification": "原生Sprite图标，原作效果与MOBA设定分开说明。",
+      "nativeItemId": "rogue_4_relic_legacy_175",
+      "origin": "用户藏品",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "902c8dd5c0c82eac464ed4af956150b05462d3f3d5c3dcedc261e780df280da6"
+    },
+    {
+      "id": "NC01",
+      "category": "collectible",
+      "name": "皇帝的恩宠",
+      "rarity": 2,
+      "tagline": "为近战普攻体系补充简单、易理解的基础强化。",
+      "description": "建议：近战持有者攻击力+15%。把全队加成改为个人，作为II阶候选。",
+      "rules": [
+        "建议：近战持有者攻击力+15%。把全队加成改为个人，作为II阶候选。",
+        "全部数值、II阶与个人作用域均为未批准建议。",
+        "建议角色资格按开局基础标签固定；变身、召唤物和临时远程形态不重复继承。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 原作藏品",
+        "url": "https://prts.wiki/w/%E7%9A%87%E5%B8%9D%E7%9A%84%E6%81%A9%E5%AE%A0",
+        "original": "我方原始近战部署类型单位攻击力+15%，原作不是按当前站位或攻击距离临时判断。"
+      },
+      "adaptation": "藏品图为原生图标。稀有度由本审核稿建议；新增玩法尚未实装。",
+      "reviewQuestions": [
+        "全部数值、II阶与个人作用域均为未批准建议。",
+        "建议角色资格按开局基础标签固定；变身、召唤物和临时远程形态不重复继承。"
+      ],
+      "icon": {
+        "id": "NC01",
+        "nativeItemId": "rogue_6_relic_legacy_15",
+        "path": "art-source/hex005/collectibles/NC01-rogue_6_relic_legacy_15.png",
+        "sha256": "4b90d3b08dd790a427f5854c9c516eb52beb72270a333a79a0903edc97b69faf",
+        "bytes": 39546,
+        "width": 180,
+        "height": 178,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "sourceBundleSHA256": "7ce8c9aedc9e0c61fd7352e2a3e16a4aceed38a484f7288825384af9e6ba2de6",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_6_relic_legacy_15.png",
+        "spriteObject": {
+          "pathId": "-4580162744660307527",
+          "name": "rogue_6_relic_legacy_15",
+          "serializedSHA256": "9e7762fbd8375009da84119500748440295183e01221866d9ae9d5cae96b7433"
+        },
+        "textureObject": {
+          "pathId": "-5107944530529726023",
+          "name": "rogue_6_relic_legacy_15",
+          "serializedSHA256": "7ed4c88c1488374f5d1c090ba0751241454660fb45d1cac7b7cc1e1633945571",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_15.png"
+      },
+      "iconRole": "original-collectible",
+      "iconQualification": "原生Sprite图标，原作效果与MOBA设定分开说明。",
+      "nativeItemId": "rogue_6_relic_legacy_15",
+      "origin": "补充候选",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "116b9341ffac68f6780264e60e4b90209f57c725d66b7c4db40df6923ec924b1"
+    },
+    {
+      "id": "NC02",
+      "category": "collectible",
+      "name": "古旧乐谱残章",
+      "rarity": 1,
+      "tagline": "低阶、无复杂触发的攻速备选，可供普攻角色稳定过渡。",
+      "description": "建议：采用原作高难攻速支线，持有者获得+6攻速；MOBA不引入希望资源。",
+      "rules": [
+        "建议：采用原作高难攻速支线，持有者获得+6攻速；MOBA不引入希望资源。",
+        "+6攻速、I阶与个人作用域均为未批准建议。",
+        "不宣称原作提供技力回复或冷却返还；若后续改为急速，必须明确标为再改编。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 原作藏品",
+        "url": "https://prts.wiki/w/%E5%8F%A4%E6%97%A7%E4%B9%90%E8%B0%B1%E6%AE%8B%E7%AB%A0",
+        "original": "常见主题提供希望+4；萨卡兹/银凇/黑流高难版本另提供4至6点全队攻速。岁主题为希望+3，附远程攻击增幅。希望不是技力，也不是技能急速。"
+      },
+      "adaptation": "藏品图为原生图标。稀有度由本审核稿建议；新增玩法尚未实装。",
+      "reviewQuestions": [
+        "+6攻速、I阶与个人作用域均为未批准建议。",
+        "不宣称原作提供技力回复或冷却返还；若后续改为急速，必须明确标为再改编。"
+      ],
+      "icon": {
+        "id": "NC02",
+        "nativeItemId": "rogue_6_relic_legacy_45",
+        "path": "art-source/hex005/collectibles/NC02-rogue_6_relic_legacy_45.png",
+        "sha256": "dbd06ecadb87edc7492ce0e5472801e0fc13838660e1176a7535cef16a21d609",
+        "bytes": 43463,
+        "width": 177,
+        "height": 174,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "sourceBundleSHA256": "7ce8c9aedc9e0c61fd7352e2a3e16a4aceed38a484f7288825384af9e6ba2de6",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_6_relic_legacy_45.png",
+        "spriteObject": {
+          "pathId": "-6319605644297735532",
+          "name": "rogue_6_relic_legacy_45",
+          "serializedSHA256": "43100e315538a1b323563c873f593bd35ef5af2ced461155786d1023d36e9357"
+        },
+        "textureObject": {
+          "pathId": "5334252301670970004",
+          "name": "rogue_6_relic_legacy_45",
+          "serializedSHA256": "6af90b090e268d6894f5c9abca43896d10bcb18cc80eb1016522bf1795f09ede",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_45.png"
+      },
+      "iconRole": "original-collectible",
+      "iconQualification": "原生Sprite图标，原作效果与MOBA设定分开说明。",
+      "nativeItemId": "rogue_6_relic_legacy_45",
+      "origin": "补充候选",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "b3cd27715753cc8f90da71bfcfc4525abd41ba7aaeade6b3563eda5b0d25b63b"
+    },
+    {
+      "id": "NC03",
+      "category": "collectible",
+      "name": "湖中神盾",
+      "rarity": 4,
+      "tagline": "围绕护盾保持状态的坦克藏品，强调开战前准备。",
+      "description": "建议：脱战后获得一次护盾，护盾保持期间提供额外生存增益；把关卡护盾条件转换为英雄护盾条件。",
+      "rules": [
+        "建议：脱战后获得一次护盾，护盾保持期间提供额外生存增益；把关卡护盾条件转换为英雄护盾条件。",
+        "IV阶、护盾量、重置冷却与生存增益的具体属性/数值全部待审。",
+        "不直接移植全队+60%最大生命；也不把原作护盾值+1误写为1点英雄护盾。",
+        "建议只读本卡自身护盾状态，不让其他海克斯循环施盾触发；该边界未批准。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 原作藏品",
+        "url": "https://prts.wiki/w/%E6%B9%96%E4%B8%AD%E7%A5%9E%E7%9B%BE",
+        "original": "关卡护盾值+1；战斗开始时若仍有护盾值，我方全体最大生命+60%。这里是关卡容错用的护盾计数，不是干员护盾血量。"
+      },
+      "adaptation": "藏品图为原生图标。稀有度由本审核稿建议；新增玩法尚未实装。",
+      "reviewQuestions": [
+        "IV阶、护盾量、重置冷却与生存增益的具体属性/数值全部待审。",
+        "不直接移植全队+60%最大生命；也不把原作护盾值+1误写为1点英雄护盾。",
+        "建议只读本卡自身护盾状态，不让其他海克斯循环施盾触发；该边界未批准。"
+      ],
+      "icon": {
+        "id": "NC03",
+        "nativeItemId": "rogue_6_relic_legacy_57",
+        "path": "art-source/hex005/collectibles/NC03-rogue_6_relic_legacy_57.png",
+        "sha256": "f4266aaffb8b10ed919aba77291e4c1d7490281adea3ab696fe7423db5556077",
+        "bytes": 50748,
+        "width": 178,
+        "height": 171,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "sourceBundleSHA256": "7ce8c9aedc9e0c61fd7352e2a3e16a4aceed38a484f7288825384af9e6ba2de6",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_6_relic_legacy_57.png",
+        "spriteObject": {
+          "pathId": "6016423504541665387",
+          "name": "rogue_6_relic_legacy_57",
+          "serializedSHA256": "cee60b751391f702139af82dc339da41c007e6710af820733bd4a8db8360e604"
+        },
+        "textureObject": {
+          "pathId": "-3417894312546514837",
+          "name": "rogue_6_relic_legacy_57",
+          "serializedSHA256": "98aedfb82a4d4c4d7cade6fd111b85f786076ca238ffac9eed6c9b7c8ea07aad",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_57.png"
+      },
+      "iconRole": "original-collectible",
+      "iconQualification": "原生Sprite图标，原作效果与MOBA设定分开说明。",
+      "nativeItemId": "rogue_6_relic_legacy_57",
+      "origin": "补充候选",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "56e61bb67de8ac4cd07f6c9568f092a6acd978c9f1114952710fa989bd542078"
+    },
+    {
+      "id": "UC06",
+      "category": "collectible",
+      "name": "锈蚀的铁锤",
+      "rarity": 5,
+      "tagline": "压低自己的购装支出，同时抬高对面的装备成本。",
+      "description": "自己的商店购买价格-50%；敌方商店价格+20%。",
+      "rules": [
+        "自己的商店购买价格-50%；敌方商店价格+20%。",
+        "降价与涨价的生效对象、出售返还/撤销购买、同名团队叠加及取整待审；不把涨价说成原作效果。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 原作藏品",
+        "url": "https://prts.wiki/w/%E9%94%88%E8%9A%80%E7%9A%84%E9%93%81%E9%94%A4",
+        "original": "商店购买道具所耗源石锭减半；原作没有提高敌方商店价格的效果。"
+      },
+      "adaptation": "藏品图为原生图标。稀有度由本审核稿建议；新增玩法尚未实装。 用户指定修订已保留。",
+      "reviewQuestions": [
+        "降价与涨价的生效对象、出售返还/撤销购买、同名团队叠加及取整待审；不把涨价说成原作效果。"
+      ],
+      "icon": {
+        "id": "UC06",
+        "nativeItemId": "rogue_6_relic_legacy_111",
+        "path": "art-source/hex005/collectibles/UC06-rogue_6_relic_legacy_111.png",
+        "sha256": "bb3f2e6369b2bf4a81d92468843dcbe80c85f815af3689d49db7d6d316c6fde6",
+        "bytes": 27677,
+        "width": 144,
+        "height": 180,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "sourceBundleSHA256": "7ce8c9aedc9e0c61fd7352e2a3e16a4aceed38a484f7288825384af9e6ba2de6",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_6_relic_legacy_111.png",
+        "spriteObject": {
+          "pathId": "-1404396257731620858",
+          "name": "rogue_6_relic_legacy_111",
+          "serializedSHA256": "5d3d8ba8fd46265f00c0a1f2956a37033450c364cd4d7badb9ee48550c96bcd5"
+        },
+        "textureObject": {
+          "pathId": "-2392649777847218170",
+          "name": "rogue_6_relic_legacy_111",
+          "serializedSHA256": "cc0f393c6884f6f80770cb66530bf2e9af74e83f8a49937a222554f6f9ec580f",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_111.png"
+      },
+      "iconRole": "original-collectible",
+      "iconQualification": "原生Sprite图标，原作效果与MOBA设定分开说明。",
+      "nativeItemId": "rogue_6_relic_legacy_111",
+      "origin": "用户藏品",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "e26904c90e36b7e0745d551568fe19e0f4dc041364ae58c705e98eee73371c9b"
+    },
+    {
+      "id": "UC07",
+      "category": "collectible",
+      "name": "维多利亚“废铁”勋章",
+      "rarity": 2,
+      "tagline": "以经验增长换取更早的等级节奏。",
+      "description": "建议将指挥经验转为持有者对局经验+20%；转换方式仍待审。",
+      "rules": [
+        "建议将指挥经验转为持有者对局经验+20%；转换方式仍待审。",
+        "击杀、兵线共享、野怪与被动经验是否全部加成，由总稿明确，不把指挥经验当作已实装的MOBA经验。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 原作藏品",
+        "url": "https://prts.wiki/w/%E7%BB%B4%E5%A4%9A%E5%88%A9%E4%BA%9A%E2%80%9C%E5%BA%9F%E9%93%81%E2%80%9D%E5%8B%8B%E7%AB%A0",
+        "original": "战斗结束获得的指挥经验增加20%；这是肉鸽指挥等级经验，不是每名干员的养成经验。"
+      },
+      "adaptation": "藏品图为原生图标。稀有度由本审核稿建议；新增玩法尚未实装。 用户指定修订已保留。",
+      "reviewQuestions": [
+        "击杀、兵线共享、野怪与被动经验是否全部加成，由总稿明确，不把指挥经验当作已实装的MOBA经验。"
+      ],
+      "icon": {
+        "id": "UC07",
+        "nativeItemId": "rogue_6_relic_legacy_92",
+        "path": "art-source/hex005/collectibles/UC07-rogue_6_relic_legacy_92.png",
+        "sha256": "fa46c03f7847ee2e40cd4fc69082204c6ef32e8baa9f76fc4dafaafba4c36f05",
+        "bytes": 32296,
+        "width": 155,
+        "height": 177,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "sourceBundleSHA256": "7ce8c9aedc9e0c61fd7352e2a3e16a4aceed38a484f7288825384af9e6ba2de6",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_6_relic_legacy_92.png",
+        "spriteObject": {
+          "pathId": "3085174714623488557",
+          "name": "rogue_6_relic_legacy_92",
+          "serializedSHA256": "d7464a715ecf2f0847deb81c44482486559c46ef325f49bb041be0333d6aea08"
+        },
+        "textureObject": {
+          "pathId": "-7224872558063422931",
+          "name": "rogue_6_relic_legacy_92",
+          "serializedSHA256": "f1e37f0d68a8ea5bc7bdb1d2951ec4f52c4ef0029ed10e584913deb596592ebb",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_92.png"
+      },
+      "iconRole": "original-collectible",
+      "iconQualification": "原生Sprite图标，原作效果与MOBA设定分开说明。",
+      "nativeItemId": "rogue_6_relic_legacy_92",
+      "origin": "用户藏品",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "b2987d1fe9976c7520de75fff0072a95a597b6b9fa4ee46a8e959b4fb93dc838"
+    },
+    {
+      "id": "UC08",
+      "category": "collectible",
+      "name": "演出用香水",
+      "rarity": 4,
+      "tagline": "持续恢复型团队藏品，与脱战型迷醉荷谟伊区分。",
+      "description": "沿用持续恢复方向：我方全体每秒回复1%最大生命；范围与适配规则待审。",
+      "rules": [
+        "沿用持续恢复方向：我方全体每秒回复1%最大生命；范围与适配规则待审。",
+        "团队唯一、召唤物资格、重伤结算和持续战斗强度均待审；不得覆写C01既有脱战规则。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 原作藏品",
+        "url": "https://prts.wiki/w/%E6%BC%94%E5%87%BA%E7%94%A8%E9%A6%99%E6%B0%B4",
+        "original": "我方全体每秒恢复各自最大生命的1%。"
+      },
+      "adaptation": "藏品图为原生图标。稀有度由本审核稿建议；新增玩法尚未实装。 用户指定修订已保留。",
+      "reviewQuestions": [
+        "团队唯一、召唤物资格、重伤结算和持续战斗强度均待审；不得覆写C01既有脱战规则。"
+      ],
+      "icon": {
+        "id": "UC08",
+        "nativeItemId": "rogue_6_relic_legacy_91",
+        "path": "art-source/hex005/collectibles/UC08-rogue_6_relic_legacy_91.png",
+        "sha256": "8f3231602ab8fb57fae29ec8b03133b28438f8efdbaea5704c960ed5968988dd",
+        "bytes": 30226,
+        "width": 119,
+        "height": 175,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "sourceBundleSHA256": "7ce8c9aedc9e0c61fd7352e2a3e16a4aceed38a484f7288825384af9e6ba2de6",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_6_relic_legacy_91.png",
+        "spriteObject": {
+          "pathId": "-7780084854679097003",
+          "name": "rogue_6_relic_legacy_91",
+          "serializedSHA256": "56190f08d1831249047146cd6acbc60850edc4c339287d64c43fbac16cc20489"
+        },
+        "textureObject": {
+          "pathId": "-2309865017386487467",
+          "name": "rogue_6_relic_legacy_91",
+          "serializedSHA256": "7be7d38c238b4fbf1b7f9a71520a006ecd3726f9285b7122b058f9720c5d46f0",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_91.png"
+      },
+      "iconRole": "original-collectible",
+      "iconQualification": "原生Sprite图标，原作效果与MOBA设定分开说明。",
+      "nativeItemId": "rogue_6_relic_legacy_91",
+      "origin": "用户藏品",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "d7b730a4d8fd0dde533f535eaae755f009eec339c3e048b267bf196b436708b7"
+    },
+    {
+      "id": "UC09",
+      "category": "collectible",
+      "name": "半洗孤钻",
+      "rarity": 6,
+      "tagline": "原作是一件同时提高敌人强度、压低成长的负面藏品。",
+      "description": "负面藏品参考：敌方血攻防+25%，己方指挥经验-50%；是否进入可选池待审。",
+      "rules": [
+        "原作确为负面藏品，不自动把敌方增益翻转为己方增益。",
+        "如果按原作方向加入MOBA：敌方最大生命、攻击力、护甲+25%；持有者经验-50%是建议转换，尚未批准。",
+        "建议作为特殊事件/挑战候选，而非普通正收益六选之一；进入方式待审。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 原作藏品",
+        "url": "https://prts.wiki/w/%E5%8D%8A%E6%B4%97%E5%AD%A4%E9%92%BB",
+        "original": "我方持有的负面藏品：敌方攻击、防御、最大生命各增加25%，且战斗指挥经验减少50%。"
+      },
+      "adaptation": "藏品图为原生图标。稀有度由本审核稿建议；新增玩法尚未实装。 用户指定修订已保留。",
+      "reviewQuestions": [
+        "是否保留负面方向作为挑战事件？",
+        "指挥经验转对局经验的对象与范围是否接受？"
+      ],
+      "icon": {
+        "id": "UC09",
+        "nativeItemId": "rogue_1_relic_c05",
+        "path": "art-source/hex005/collectibles/UC09-rogue_1_relic_c05.png",
+        "sha256": "4ab1459ed90509259fcfa04778c1db22a5db7b69ad9de03da8812227cf89810f",
+        "bytes": 48006,
+        "width": 180,
+        "height": 164,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_1_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_1_0.ab",
+        "sourceBundleSHA256": "023c3377908835c19d2088abf7708dec47ed2a7be28314651cdecb5670182429",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_1_relic_c05.png",
+        "spriteObject": {
+          "pathId": "5085368789853098727",
+          "name": "rogue_1_relic_c05",
+          "serializedSHA256": "e5e69d466bee16ac813f7a202c25106c565d1cf623344e38c1c97b0052209acd"
+        },
+        "textureObject": {
+          "pathId": "3734276235554280167",
+          "name": "rogue_1_relic_c05",
+          "serializedSHA256": "01d37f53db42d9288bc3d31860e1a9b8bfb2ad8d68c3f5ed7d7745c1881eeec8",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_1_relic_c05.png"
+      },
+      "iconRole": "original-collectible",
+      "iconQualification": "原生Sprite图标，原作效果与MOBA设定分开说明。",
+      "nativeItemId": "rogue_1_relic_c05",
+      "origin": "用户藏品",
+      "stage": "reference",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "7786f79e794091c5e2bd8fefb809b553f130bb1fbe7eef79a58816dddb30274a"
+    },
+    {
+      "id": "UC10",
+      "category": "collectible",
+      "name": "深蓝之心",
+      "rarity": 6,
+      "tagline": "将一次不可逆的随机排异施加到对方核心单位。",
+      "description": "随机一名敌方干员永久获得随机一种排异；本局永久，排异清单由总稿单独核对。",
+      "rules": [
+        "获得时，仅随机指定一名敌方干员，并随机赋予一种排异反应。",
+        "该排异在本局永久保留，死亡不重新随机；灯火与结局效果删除。",
+        "建议随机池先采用标准四类；加强型和复合型仅作资料，不混入基础池。",
+        "建议由权威对局端抽取并保存目标、类型和触发状态，重连恢复；这些生命周期细节待审。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 原作藏品",
+        "url": "https://prts.wiki/w/%E6%B7%B1%E8%93%9D%E4%B9%8B%E5%BF%83",
+        "original": "获得时使一名随机己方干员发生排异，灯火减少50，并关联不同结局。"
+      },
+      "adaptation": "藏品图为原生图标。稀有度由本审核稿建议；新增玩法尚未实装。 用户指定修订已保留。",
+      "reviewQuestions": [
+        "随机池、抽中已有排异者、可见性与断线重连保留待审。",
+        "敌方对象与去掉灯火/结局属于用户改编；原作随机对象是己方。"
+      ],
+      "icon": {
+        "id": "UC10",
+        "nativeItemId": "rogue_2_relic_curse_8",
+        "path": "art-source/hex005/collectibles/UC10-rogue_2_relic_curse_8.png",
+        "sha256": "46bfe24fbb3b08f5931fbcac1c1215b39e18e386ec81abcea9f570c9bb4543c7",
+        "bytes": 53358,
+        "width": 180,
+        "height": 179,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_2_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_2_0.ab",
+        "sourceBundleSHA256": "ece00765aa7e0975d63fb79212cd381759ae7490f8192ff7fa913364301c3932",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_2_relic_curse_8.png",
+        "spriteObject": {
+          "pathId": "8133406605345286763",
+          "name": "rogue_2_relic_curse_8",
+          "serializedSHA256": "b6b9fd3115c77fd1de58a88caa2dcad6fa4e22181cb10a81cb4d7d380f0af5c9"
+        },
+        "textureObject": {
+          "pathId": "804952113291848299",
+          "name": "rogue_2_relic_curse_8",
+          "serializedSHA256": "2654cd2205eec5a77b84ada5ef7e19a95faf4f014f09f8819dd6a2b7cfa42158",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_curse_8.png"
+      },
+      "iconRole": "original-collectible",
+      "iconQualification": "原生Sprite图标，原作效果与MOBA设定分开说明。",
+      "nativeItemId": "rogue_2_relic_curse_8",
+      "origin": "用户藏品",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "research": "rejections",
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "f5299c20c1ea5d6fd70d9623a161f9319b640605e48a42053977184520e14a05"
+    },
+    {
+      "id": "UC11",
+      "category": "collectible",
+      "name": "“分浪”",
+      "rarity": 4,
+      "tagline": "牺牲生命上限，换取更短的回场等待。",
+      "description": "建议将再部署等待转换为被击败后的复活等待-50%，生命上限-25%；MOBA转换待审。",
+      "rules": [
+        "建议将再部署等待转换为被击败后的复活等待-50%，生命上限-25%；MOBA转换待审。",
+        "不是技能冷却-50%，也不是位移距离增益。",
+        "PRTS水月当前图鉴编号236；用户给的234与当前表不同，已按名称、长矛图像与原生资源确认，不能据编号误认成岁怒。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 原作藏品",
+        "url": "https://prts.wiki/w/%E2%80%9C%E5%88%86%E6%B5%AA%E2%80%9D",
+        "original": "水月主题：所有己方干员最大生命降低25%，再部署等待时间缩短50%；由传统技术事件中选择长矛获得。"
+      },
+      "adaptation": "藏品图为原生图标。稀有度由本审核稿建议；新增玩法尚未实装。 用户指定修订已保留。",
+      "reviewQuestions": [
+        "不是技能冷却-50%，也不是位移距离增益。",
+        "PRTS水月当前图鉴编号236；用户给的234与当前表不同，已按名称、长矛图像与原生资源确认，不能据编号误认成岁怒。"
+      ],
+      "icon": {
+        "id": "UC11",
+        "nativeItemId": "rogue_2_relic_fight_41",
+        "path": "art-source/hex005/collectibles/UC11-rogue_2_relic_fight_41.png",
+        "sha256": "9eb4585c881dcf2df37bddf6f457db79dc195a715a70caeb103e033051da0f2a",
+        "bytes": 19819,
+        "width": 122,
+        "height": 180,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_2_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_2_0.ab",
+        "sourceBundleSHA256": "ece00765aa7e0975d63fb79212cd381759ae7490f8192ff7fa913364301c3932",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_2_relic_fight_41.png",
+        "spriteObject": {
+          "pathId": "-6776209171269766413",
+          "name": "rogue_2_relic_fight_41",
+          "serializedSHA256": "8f359b6aaf87f594e794af212dc044a5b6922c0914c8bf36204fed867b006bd1"
+        },
+        "textureObject": {
+          "pathId": "-534207479473065229",
+          "name": "rogue_2_relic_fight_41",
+          "serializedSHA256": "99f3fa50a69a3a91ef04074508f298daad23efa2694925cc459ba7c4f6c1fc13",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_41.png"
+      },
+      "iconRole": "original-collectible",
+      "iconQualification": "原生Sprite图标，原作效果与MOBA设定分开说明。",
+      "nativeItemId": "rogue_2_relic_fight_41",
+      "origin": "用户藏品",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "3e94db6b87ff54d2d91889bb6ca98dce00dc00ef3cb449c79c5c79048992cf51"
+    },
+    {
+      "id": "UC12",
+      "category": "collectible",
+      "name": "海潮的气息",
+      "rarity": 6,
+      "tagline": "召出猎潮的骑士并跟随持有者作战。",
+      "description": "获得一名跟随召唤者的猎潮骑士召唤物；原作可部署人数+1不直接等同于MOBA召唤数量。",
+      "rules": [
+        "获得正确的友方“猎潮的骑士”召唤物，跟随召唤者；不是“最后的骑士”Boss。",
+        "移动时沿可通行路线跟随，在召唤者附近保持站位；没有合法视野时不穿草追敌。",
+        "战斗建议优先响应召唤者当前目标，攻击后归队；脱离随从半径时停止追击并返回。",
+        "召唤者死亡、骑士被击败后的去留与再次召唤规则待审。",
+        "原作部署人数+1不直接移植为MOBA额外英雄席位；不继承Boss冰冻、复活和数值。",
+        "原生动画、普攻/技能/音效和缺失移动动作见骑士资料页；本页没有实装召唤AI。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 原作藏品",
+        "url": "https://prts.wiki/w/%E6%B5%B7%E6%BD%AE%E7%9A%84%E6%B0%94%E6%81%AF",
+        "original": "水月主题：可同时部署的人数增加1；获得后友方猎潮的骑士出现在战场，持续到被击败。"
+      },
+      "adaptation": "藏品图为原生图标。稀有度由本审核稿建议；新增玩法尚未实装。 用户指定修订已保留。",
+      "reviewQuestions": [
+        "骑士被击败后本局永久消失，还是允许再召唤？",
+        "召唤者死亡时暂退、守尸或返回基地？",
+        "原作无Move时，是否接受另行适配跟随移动动作？"
+      ],
+      "icon": {
+        "id": "UC12",
+        "nativeItemId": "rogue_2_relic_grace_83",
+        "path": "art-source/hex005/collectibles/UC12-rogue_2_relic_grace_83.png",
+        "sha256": "f569aed94d292be3157f4188a9886310e3afb9ab279ae3711af462ee5f431c9b",
+        "bytes": 31898,
+        "width": 164,
+        "height": 177,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_2_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_2_0.ab",
+        "sourceBundleSHA256": "ece00765aa7e0975d63fb79212cd381759ae7490f8192ff7fa913364301c3932",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_2_relic_grace_83.png",
+        "spriteObject": {
+          "pathId": "-5975459061935472574",
+          "name": "rogue_2_relic_grace_83",
+          "serializedSHA256": "f6fcf84e0d265b87e26b5742e94e8619fe976e887d5585c638422c7b3aa78971"
+        },
+        "textureObject": {
+          "pathId": "-6186282531780067262",
+          "name": "rogue_2_relic_grace_83",
+          "serializedSHA256": "2c4fd145fd0163bcbb19142db668d183e3e957432ae2aa67ab1816cc8c6dedf1",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_83.png"
+      },
+      "iconRole": "original-collectible",
+      "iconQualification": "原生Sprite图标，原作效果与MOBA设定分开说明。",
+      "nativeItemId": "rogue_2_relic_grace_83",
+      "origin": "用户藏品",
+      "stage": "design",
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "research": "knight",
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "645f76af4bceab09e240bcb415dc9249597b647344d207b8b022391d25b85d89"
+    },
+    {
+      "id": "P06",
+      "category": "projectile",
+      "name": "刻俄柏·飞斧",
+      "rarity": 2,
+      "tagline": "实体武器 / 连续投掷",
+      "description": "清楚易认的旋转投掷物；另有飞刀和长矛可扩展。",
+      "rules": [
+        "cerber_attack_01_trail等4组根；现有MOBA已导出飞斧Sprite。",
+        "现有发射/命中音资源和原生来源链可复用。",
+        "飞行、旋转和命中需接现有轨迹/命中入口。",
+        "本轮没有新增动态或性能验收。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 来源干员与原生素材",
+        "url": "https://prts.wiki/w/刻俄柏",
+        "original": "借用其投掷武器视觉；不随图元附赠原技能控制效果。"
+      },
+      "adaptation": "仅素材候选；阶级为展示建议，具体替换规则待审。",
+      "reviewQuestions": [
+        "飞行、旋转和命中需接现有轨迹/命中入口。",
+        "本轮没有新增动态或性能验收。"
+      ],
+      "icon": {
+        "path": "art-source/hex005/icons/skills/skill_icon_skchr_cerber_1.png",
+        "bytes": 18762,
+        "sha256": "17452cf06ae1c856118526a543709435a6b2bee7968b9c637b64ece3b138285a",
+        "name": "skill_icon_skchr_cerber_1",
+        "width": 128,
+        "height": 128,
+        "sourceAsset": "dyn/arts/skills/skill_icon_skchr_cerber_1.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\skill_icons_0.ab",
+        "sourceBundleSHA256": "35db8bb94a5e15acfd61036d4b8f154cb57c60af7bc07d342e67abfb485494ac",
+        "sourceObject": {
+          "cab": "CAB-8238f9e7512983140dbd97bc8bf810d9",
+          "pathID": "-6207522733901404478",
+          "type": "Sprite",
+          "rawSHA256": "3724cb3e9de21daa77025829712d2559b5255b16e63c743b7c1bd4e8786c619d"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-skill-icon",
+      "iconQualification": "借用很冰的斧原技能图标作飞斧主题，海克斯不自动获得原技能束缚。",
+      "origin": "既有素材候选",
+      "stage": "material",
+      "material": {
+        "id": "P06",
+        "name": "刻俄柏·飞斧",
+        "theme": "实体武器 / 连续投掷",
+        "readiness": "已有运行图元及原生轨迹来源",
+        "class": "existing-runtime",
+        "priority": 4,
+        "cost": "低–中",
+        "use": "清楚易认的旋转投掷物；另有飞刀和长矛可扩展。",
+        "sourceURL": "https://prts.wiki/w/刻俄柏",
+        "original": "借用其投掷武器视觉；不随图元附赠原技能控制效果。",
+        "flight": "cerber_attack_01_trail等4组根；现有MOBA已导出飞斧Sprite。",
+        "impact": "现有发射/命中音资源和原生来源链可复用。",
+        "preview": {
+          "source": ".local/release205/game-b1/assets/29f4fdd2a4a5f34cc4a632e8502f4070a3aae2a49be22a84cb52a8aea554b91a.png",
+          "path": "art-source/hex004/existing/ceobe-axe.png",
+          "bytes": 21498,
+          "sha256": "29f4fdd2a4a5f34cc4a632e8502f4070a3aae2a49be22a84cb52a8aea554b91a",
+          "role": "existing MOBA exported sprite, not complete native particle rendering",
+          "kind": "现有MOBA导出的飞斧Sprite，不是完整粒子效果",
+          "background": "#aebcc4"
+        },
+        "audio": [
+          {
+            "name": "ceobe-shot.wav",
+            "path": "art-source/hex004/existing/ceobe-shot.wav",
+            "sha256": "841e2f12cc3feb7976225d2d03dd9431d5d4bd53b8b89bbc2174c02352d557f4",
+            "listened": false,
+            "sourceEvents": []
+          },
+          {
+            "name": "ceobe-hit.wav",
+            "path": "art-source/hex004/existing/ceobe-hit.wav",
+            "sha256": "d59f61da212d547d4ca541ebc0f7c7913ae5ea3cea4ef3ffa663c50d2be8c4e0",
+            "listened": false,
+            "sourceEvents": []
+          }
+        ],
+        "proofs": [
+          {
+            "path": "art-source/hex004/existing/source-links.json",
+            "sha256": "a4408ef01af0b51fa4123dd52ab6ac62d2d5407105287ed4fc3071e0fc16bd09"
+          },
+          {
+            "path": "art-source/vfx194/ranged/ceobe/projectile-placement-source.json",
+            "sha256": "4e0e28d4aec0a930762ee735cccb96915f4243f5e50f19041cab5c6d644eef0e"
+          }
+        ],
+        "nativeRoots": [
+          "cerber_attack_01_trail",
+          "cerber_skill_01_trail"
+        ],
+        "limits": [
+          "飞行、旋转和命中需接现有轨迹/命中入口。",
+          "本轮没有新增动态或性能验收。"
+        ]
+      },
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "197de97378ba231bdca48b3a5341838e4547480629f6f8e5de9d9c9546ffd49b"
+    },
+    {
+      "id": "P07",
+      "category": "projectile",
+      "name": "澄闪·蓝白电光",
+      "rarity": 3,
+      "tagline": "电光核心 / 追踪",
+      "description": "追踪、蓄能、弹射主题的魔法弹体。",
+      "rules": [
+        "gdglow_weapon_01（4个匹配粒子系统），现有蓝白核心Sprite。",
+        "gdglow_hit_01及现有发射/命中声音。",
+        "不继承原生浮游单元AI或全图锁敌。",
+        "控制命中闪光大小与持续时间，避免高攻速遮挡视野。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 来源干员与原生素材",
+        "url": "https://prts.wiki/w/澄闪",
+        "original": "原作有浮游单元；把电光改为普攻弹体是MOBA适配。"
+      },
+      "adaptation": "仅素材候选；阶级为展示建议，具体替换规则待审。",
+      "reviewQuestions": [
+        "不继承原生浮游单元AI或全图锁敌。",
+        "控制命中闪光大小与持续时间，避免高攻速遮挡视野。"
+      ],
+      "icon": {
+        "path": "art-source/hex005/icons/skills/skill_icon_skchr_gdglow_1.png",
+        "bytes": 18198,
+        "sha256": "196d8067c561bf0aa637f25416019d2cc152f90f24cc3b71c339c3175606c30e",
+        "name": "skill_icon_skchr_gdglow_1",
+        "width": 128,
+        "height": 128,
+        "sourceAsset": "dyn/arts/skills/skill_icon_skchr_gdglow_1.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\skill_icons_0.ab",
+        "sourceBundleSHA256": "35db8bb94a5e15acfd61036d4b8f154cb57c60af7bc07d342e67abfb485494ac",
+        "sourceObject": {
+          "cab": "CAB-8238f9e7512983140dbd97bc8bf810d9",
+          "pathID": "-7355243472420722278",
+          "type": "Sprite",
+          "rawSHA256": "438364bad1379dd21d3b00c5d070e716fddc42652aafd2c1a8bb9544b5a22578"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-skill-icon",
+      "iconQualification": "借用澄闪原技能图标作电光主题，不继承原浮游单元AI。",
+      "origin": "既有素材候选",
+      "stage": "material",
+      "material": {
+        "id": "P07",
+        "name": "澄闪·蓝白电光",
+        "theme": "电光核心 / 追踪",
+        "readiness": "已有运行图元及4组原生粒子来源",
+        "class": "existing-runtime",
+        "priority": 7,
+        "cost": "中",
+        "use": "追踪、蓄能、弹射主题的魔法弹体。",
+        "sourceURL": "https://prts.wiki/w/澄闪",
+        "original": "原作有浮游单元；把电光改为普攻弹体是MOBA适配。",
+        "flight": "gdglow_weapon_01（4个匹配粒子系统），现有蓝白核心Sprite。",
+        "impact": "gdglow_hit_01及现有发射/命中声音。",
+        "preview": {
+          "source": ".local/release205/game-b1/assets/8977d2755647f45c8ff3c328b3b5a0200efd6664034517f2530f86587dedb683.png",
+          "path": "art-source/hex004/existing/goldenglow-core.png",
+          "bytes": 40310,
+          "sha256": "8977d2755647f45c8ff3c328b3b5a0200efd6664034517f2530f86587dedb683",
+          "role": "existing MOBA exported sprite, not complete native particle rendering",
+          "kind": "现有MOBA电光核心Sprite，非完整原生粒子",
+          "background": "#192c42"
+        },
+        "audio": [
+          {
+            "name": "goldenglow-shot.wav",
+            "path": "art-source/hex004/existing/goldenglow-shot.wav",
+            "sha256": "6685376890f572f4e5668b555fc68e6ff2ee5fa2fce91b1b2ac35928e11ed976",
+            "listened": false,
+            "sourceEvents": []
+          },
+          {
+            "name": "goldenglow-hit.wav",
+            "path": "art-source/hex004/existing/goldenglow-hit.wav",
+            "sha256": "819bdef3ab915b718051093aeba6473bbae8830963e69507d03f558c7015dcbf",
+            "listened": false,
+            "sourceEvents": []
+          }
+        ],
+        "proofs": [
+          {
+            "path": "art-source/hex004/existing/source-links.json",
+            "sha256": "a4408ef01af0b51fa4123dd52ab6ac62d2d5407105287ed4fc3071e0fc16bd09"
+          },
+          {
+            "path": "art-source/vfx194/ranged/bound-native-source.json",
+            "sha256": "08834a0e6d667dbade03364aadd49a7e36f73b2ab7f00c72f210675792edff71"
+          }
+        ],
+        "nativeRoots": [
+          "gdglow_weapon_01",
+          "gdglow_hit_01"
+        ],
+        "limits": [
+          "不继承原生浮游单元AI或全图锁敌。",
+          "控制命中闪光大小与持续时间，避免高攻速遮挡视野。"
+        ]
+      },
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "73c3ac0e8ec114e0bdb664672adb94f0e9698625f1e86dd50d4cde69a143f2f4"
+    },
+    {
+      "id": "P08",
+      "category": "projectile",
+      "name": "艾雅法拉·夏日水球",
+      "rarity": 4,
+      "tagline": "水泡 / 水迹 / 溅射",
+      "description": "水泡、减速或溅射主题，补充冷色风格。",
+      "rules": [
+        "amgoat_attack_01_trail_summer#5；完整表现要组合原粒子和尾迹。",
+        "amgoat_attack_01_hit_summer#5已在既有来源中定位。",
+        "声音本轮未核对。",
+        "不能只把一张水滴纹理缩放后称为完整原版水球。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 来源干员与原生素材",
+        "url": "https://prts.wiki/w/艾雅法拉",
+        "original": "来源为艾雅法拉夏日皮肤，不是纯烬艾雅法拉。"
+      },
+      "adaptation": "仅素材候选；阶级为展示建议，具体替换规则待审。",
+      "reviewQuestions": [
+        "声音本轮未核对。",
+        "不能只把一张水滴纹理缩放后称为完整原版水球。"
+      ],
+      "icon": {
+        "path": "art-source/hex005/icons/portraits/char_180_amgoat_summer_5.png",
+        "bytes": 63653,
+        "sha256": "0159a7f6f3862136df800b9cf64afc286d766e20e79974d29346d0a1f23c836e",
+        "name": "char_180_amgoat_summer#5",
+        "width": 180,
+        "height": 180,
+        "sourceAsset": "dyn/arts/charavatars/skins/char_180_amgoat_summer#5.png",
+        "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_char_avatar_4.ab",
+        "sourceBundleSHA256": "fa7134bd2847788b404b7dce17e9965dadb8a0071e4fada6f44bd4b34dc975bc",
+        "sourceObject": {
+          "cab": "CAB-a10f35b4a405addb0699adc945bce52f",
+          "pathID": "-5786903907073097847",
+          "type": "Sprite",
+          "rawSHA256": "6ac1122bb6244e15607b5fce9730e4bbba325976224cb2b067b8a7e3e5240547"
+        },
+        "operation": "Original Sprite extraction as PNG. No recolor, redraw or upscale."
+      },
+      "iconRole": "original-summer-skin-avatar",
+      "iconQualification": "使用艾雅法拉夏日皮肤原头像作来源标记，不是水球弹体截图，也不是纯烬艾雅法拉。",
+      "origin": "既有素材候选",
+      "stage": "material",
+      "material": {
+        "id": "P08",
+        "name": "艾雅法拉·夏日水球",
+        "theme": "水泡 / 水迹 / 溅射",
+        "readiness": "原生粒子＋TrailRenderer来源已在库",
+        "class": "existing-runtime",
+        "priority": 8,
+        "cost": "中",
+        "use": "水泡、减速或溅射主题，补充冷色风格。",
+        "sourceURL": "https://prts.wiki/w/艾雅法拉",
+        "original": "来源为艾雅法拉夏日皮肤，不是纯烬艾雅法拉。",
+        "flight": "amgoat_attack_01_trail_summer#5；完整表现要组合原粒子和尾迹。",
+        "impact": "amgoat_attack_01_hit_summer#5已在既有来源中定位。",
+        "preview": {
+          "source": "art-source/vfx194/ranged/eyja/textures/fdbc9ffa8fb5847c09820cbf9c867133ba874bade99ed17e2fdb26b5fa4e214a.png",
+          "path": "art-source/hex004/existing/eyja-water-component.png",
+          "bytes": 25633,
+          "sha256": "fdbc9ffa8fb5847c09820cbf9c867133ba874bade99ed17e2fdb26b5fa4e214a",
+          "role": "original particle texture component, not assembled water projectile",
+          "kind": "原始water_32水泡图集，非成品水球截图",
+          "background": "#193246"
+        },
+        "audio": [],
+        "proofs": [
+          {
+            "path": "art-source/hex004/existing/source-links.json",
+            "sha256": "a4408ef01af0b51fa4123dd52ab6ac62d2d5407105287ed4fc3071e0fc16bd09"
+          },
+          {
+            "path": "art-source/vfx194/ranged/eyja/native-assets.json",
+            "sha256": "7adc9b7562417be8590cd646af1345f8255d9a493b36180c6e8ba337fa765dad"
+          },
+          {
+            "path": "art-source/vfx194/ranged/eyja/phase-mapping.json",
+            "sha256": "d203f847d6a77962b456e95f434c638ed16502ee7c8083b070e2fed4306a839c"
+          }
+        ],
+        "nativeRoots": [
+          "amgoat_attack_01_trail_summer#5",
+          "amgoat_attack_01_hit_summer#5"
+        ],
+        "limits": [
+          "声音本轮未核对。",
+          "不能只把一张水滴纹理缩放后称为完整原版水球。"
+        ]
+      },
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "aa0b0baecc6788b6dd7458bf41b83bd625396de710807cab9ba3efedb6659477"
+    },
+    {
+      "id": "EP01",
+      "category": "projectile",
+      "name": "萨卡兹迷宫劝导者的咒弹",
+      "rarity": 3,
+      "tagline": "肉鸽·萨卡兹的无终奇语",
+      "description": "萨卡兹肉鸽的远程法术咒弹；已找到独立飞行轨迹及命中纹理，原生弹速 10。可改造成单目标法术普攻，需要重建粒子混合与碰撞。",
+      "rules": [
+        "未接入游戏；未完整重建 Unity 粒子、混合材质、运动曲线或实际命中时序。",
+        "音效仅作原生同名候选，未试听，未确认音频事件与各阶段一一对应。",
+        "卡面头像为原生来源单位图鉴图标，不是原生弹体图标。",
+        "当前定向音频扫描未定位同名攻击/命中样本，需补查音频事件。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 萨卡兹迷宫劝导者",
+        "url": "https://prts.wiki/w/萨卡兹迷宫劝导者",
+        "original": "萨卡兹肉鸽的远程法术咒弹；已找到独立飞行轨迹及命中纹理，原生弹速 10。可改造成单目标法术普攻，需要重建粒子混合与碰撞。"
+      },
+      "adaptation": "图标为来源单位的原生图鉴头像，不是弹体独立图标；阶级仅为展示建议。原生Attack→projectile绑定已核对，完整粒子与音效仍有缺项。",
+      "reviewQuestions": [
+        "是否选择此素材进入弹体效果设计？",
+        "弹速、命中范围、附带效果与六阶分配均待审。"
+      ],
+      "icon": {
+        "path": "art-source/hex005/enemy/icons/enemy_2063_skzlch.png",
+        "sha256": "71e345ff26a3a9b85471bd40b7babe6b6f5af064d0e9b4f66f3c1f6b249f3fb1",
+        "bytes": 42579,
+        "cab": "CAB-2580951e66795716bc3cf55ae84300c3",
+        "pathID": "5377085698930396110",
+        "class": "Sprite",
+        "rawSHA256": "ef7c5a2a5927c973f45482183eafb2cc229f81d51c0fd74eae4fe2a7ebedeb29",
+        "kind": "native-enemy-handbook-portrait-not-projectile-icon",
+        "sourceBundle": "spritepack/icon_enemies_4.ab",
+        "sourceBundleSHA256": "186c4cb02c4a929eea05f723405f89eda47e53d5d3e59be30666adee05f818a7"
+      },
+      "iconRole": "original-enemy-handbook",
+      "iconQualification": "来源单位头像；具体弹体纹理另见素材预览。",
+      "origin": "新增敌方素材",
+      "stage": "material",
+      "material": {
+        "preview": {
+          "path": "art-source/hex005/enemy/previews/EP01-source-textures.png",
+          "sha256": "55cf3e116cbef711a785240f3cc64aec84c7531428c3c17940438b3af4c99087",
+          "bytes": 55139,
+          "kind": "native-flight-hit-texture-contact-sheet-not-rendered-particle-animation"
+        },
+        "audio": [],
+        "limits": [
+          "未接入游戏；未完整重建 Unity 粒子、混合材质、运动曲线或实际命中时序。",
+          "音效仅作原生同名候选，未试听，未确认音频事件与各阶段一一对应。",
+          "卡面头像为原生来源单位图鉴图标，不是原生弹体图标。",
+          "当前定向音频扫描未定位同名攻击/命中样本，需补查音频事件。"
+        ],
+        "nativeRoots": [
+          "dyn/battle/prefabs/[uc]projectiles/projectile_enemy_skzlch.prefab",
+          "dyn/battle/prefabs/effects/enemy_skzlch_attack_01_hit.prefab",
+          "dyn/battle/prefabs/effects/enemy_skzlch_attack_01_trail.prefab"
+        ],
+        "sourceLocation": "肉鸽·萨卡兹的无终奇语"
+      },
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "5de950cb4476971f4af3eb549d880d39f7b15c42f493d0511291e21d81d7c305"
+    },
+    {
+      "id": "EP02",
+      "category": "projectile",
+      "name": "萨卡兹迷宫织咒者的咒弹",
+      "rarity": 4,
+      "tagline": "肉鸽·萨卡兹的无终奇语",
+      "description": "萨卡兹肉鸽精英的远程咒弹；原生普攻单独绑定轨迹与命中效果，原生弹速 10。年代印痕是另一项持续施法，不能把整套技能当作普攻弹。",
+      "rules": [
+        "未接入游戏；未完整重建 Unity 粒子、混合材质、运动曲线或实际命中时序。",
+        "音效仅作原生同名候选，未试听，未确认音频事件与各阶段一一对应。",
+        "卡面头像为原生来源单位图鉴图标，不是原生弹体图标。",
+        "当前定向音频扫描未定位同名攻击/命中样本，需补查音频事件。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 萨卡兹迷宫织咒者",
+        "url": "https://prts.wiki/w/萨卡兹迷宫织咒者",
+        "original": "萨卡兹肉鸽精英的远程咒弹；原生普攻单独绑定轨迹与命中效果，原生弹速 10。年代印痕是另一项持续施法，不能把整套技能当作普攻弹。"
+      },
+      "adaptation": "图标为来源单位的原生图鉴头像，不是弹体独立图标；阶级仅为展示建议。原生Attack→projectile绑定已核对，完整粒子与音效仍有缺项。",
+      "reviewQuestions": [
+        "是否选择此素材进入弹体效果设计？",
+        "弹速、命中范围、附带效果与六阶分配均待审。"
+      ],
+      "icon": {
+        "path": "art-source/hex005/enemy/icons/enemy_2066_skzlcp.png",
+        "sha256": "c86ccfe64d0f7a9c2de94c3a08852300ee9828e5666c44f9cb729aa30e9d3974",
+        "bytes": 45189,
+        "cab": "CAB-2580951e66795716bc3cf55ae84300c3",
+        "pathID": "5122392018199219467",
+        "class": "Sprite",
+        "rawSHA256": "88fb81698a2d2c754c433667bcb784bd5e13b43852256c4b9e23bd4603537c46",
+        "kind": "native-enemy-handbook-portrait-not-projectile-icon",
+        "sourceBundle": "spritepack/icon_enemies_4.ab",
+        "sourceBundleSHA256": "186c4cb02c4a929eea05f723405f89eda47e53d5d3e59be30666adee05f818a7"
+      },
+      "iconRole": "original-enemy-handbook",
+      "iconQualification": "来源单位头像；具体弹体纹理另见素材预览。",
+      "origin": "新增敌方素材",
+      "stage": "material",
+      "material": {
+        "preview": {
+          "path": "art-source/hex005/enemy/previews/EP02-source-textures.png",
+          "sha256": "e9e78b316a953f5f6a344924c5be40d265bc7bd426f0edfaacf1e61845347f8e",
+          "bytes": 182821,
+          "kind": "native-flight-hit-texture-contact-sheet-not-rendered-particle-animation"
+        },
+        "audio": [],
+        "limits": [
+          "未接入游戏；未完整重建 Unity 粒子、混合材质、运动曲线或实际命中时序。",
+          "音效仅作原生同名候选，未试听，未确认音频事件与各阶段一一对应。",
+          "卡面头像为原生来源单位图鉴图标，不是原生弹体图标。",
+          "当前定向音频扫描未定位同名攻击/命中样本，需补查音频事件。"
+        ],
+        "nativeRoots": [
+          "dyn/battle/prefabs/[uc]projectiles/projectile_enemy_skzlcp.prefab",
+          "dyn/battle/prefabs/effects/enemy_skzlcp_attack_hit.prefab",
+          "dyn/battle/prefabs/effects/enemy_skzlcp_attack_trail.prefab"
+        ],
+        "sourceLocation": "肉鸽·萨卡兹的无终奇语"
+      },
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "949fd8acb40ef8c36bfe83617dacf917425bcb1232aa4e817c68092871f784c6"
+    },
+    {
+      "id": "EP03",
+      "category": "projectile",
+      "name": "萨米的意志·冰凌",
+      "rarity": 6,
+      "tagline": "肉鸽·探索者的银凇止境/卫戍协议·盟约",
+      "description": "萨米肉鸽首领的落下冰凌；原作对目标整列逐个落下，造成物理伤害。已提取冰凌与碎冰纹理、原网格及父子弹体关系，移植为普攻需另做投掷方向与落点。",
+      "rules": [
+        "未接入游戏；未完整重建 Unity 粒子、混合材质、运动曲线或实际命中时序。",
+        "音效仅作原生同名候选，未试听，未确认音频事件与各阶段一一对应。",
+        "卡面头像为原生来源单位图鉴图标，不是原生弹体图标。",
+        "这是父弹体生成落地子弹体的法术流程；没有可直接复用的自由飞行法球贴图，起始/范围/落地纹理不可冒充一个完整普攻飞行弹。",
+        "当前定向音频扫描未定位同名攻击/命中样本，需补查音频事件。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS “萨米的意志”",
+        "url": "https://prts.wiki/w/“萨米的意志”",
+        "original": "萨米肉鸽首领的落下冰凌；原作对目标整列逐个落下，造成物理伤害。已提取冰凌与碎冰纹理、原网格及父子弹体关系，移植为普攻需另做投掷方向与落点。"
+      },
+      "adaptation": "图标为来源单位的原生图鉴头像，不是弹体独立图标；阶级仅为展示建议。原生Attack→projectile绑定已核对，完整粒子与音效仍有缺项。",
+      "reviewQuestions": [
+        "是否选择此素材进入弹体效果设计？",
+        "弹速、命中范围、附带效果与六阶分配均待审。"
+      ],
+      "icon": {
+        "path": "art-source/hex005/enemy/icons/enemy_2054_smdeer.png",
+        "sha256": "e4b914c21bf49530abc916bdc869ae5694c91f9920de45f9c4f799434e751303",
+        "bytes": 47337,
+        "cab": "CAB-2580951e66795716bc3cf55ae84300c3",
+        "pathID": "-538048826326936062",
+        "class": "Sprite",
+        "rawSHA256": "dbc0d0be28dcfc9353d4cecd30fb5fa1db1a25dbb8b58205e145d3100ae6483d",
+        "kind": "native-enemy-handbook-portrait-not-projectile-icon",
+        "sourceBundle": "spritepack/icon_enemies_4.ab",
+        "sourceBundleSHA256": "186c4cb02c4a929eea05f723405f89eda47e53d5d3e59be30666adee05f818a7"
+      },
+      "iconRole": "original-enemy-handbook",
+      "iconQualification": "来源单位头像；具体弹体纹理另见素材预览。",
+      "origin": "新增敌方素材",
+      "stage": "material",
+      "material": {
+        "preview": {
+          "path": "art-source/hex005/enemy/previews/EP03-source-textures.png",
+          "sha256": "fcf57c0dc44e1b83b58187fd78a85af8793984cf36445b141cd67122e2a2820d",
+          "bytes": 211923,
+          "kind": "native-flight-hit-texture-contact-sheet-not-rendered-particle-animation"
+        },
+        "audio": [],
+        "limits": [
+          "未接入游戏；未完整重建 Unity 粒子、混合材质、运动曲线或实际命中时序。",
+          "音效仅作原生同名候选，未试听，未确认音频事件与各阶段一一对应。",
+          "卡面头像为原生来源单位图鉴图标，不是原生弹体图标。",
+          "这是父弹体生成落地子弹体的法术流程；没有可直接复用的自由飞行法球贴图，起始/范围/落地纹理不可冒充一个完整普攻飞行弹。",
+          "当前定向音频扫描未定位同名攻击/命中样本，需补查音频事件。"
+        ],
+        "nativeRoots": [
+          "dyn/battle/prefabs/[uc]projectiles/projectile_enemy_smdeer.prefab",
+          "dyn/battle/prefabs/[uc]projectiles/projectile_enemy_smdeer_2.prefab",
+          "dyn/battle/prefabs/effects/enemy_smdeer_attack_01_hit.prefab",
+          "dyn/battle/prefabs/effects/enemy_smdeer_attack_01_start.prefab",
+          "dyn/battle/prefabs/effects/enemy_smdeer_attack_01_range.prefab"
+        ],
+        "sourceLocation": "肉鸽·探索者的银凇止境/卫戍协议·盟约"
+      },
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "ff4382b95b686e7b0a34d99eddd96cc110103993fe6a1297d3f3ac5e08b0842a"
+    },
+    {
+      "id": "EP04",
+      "category": "projectile",
+      "name": "呼啸骑士团学徒的弩矢",
+      "rarity": 2,
+      "tagline": "特殊玩法·保全派驻/生息演算（亦见集成战略）",
+      "description": "呼啸骑士团学徒的远程物理弩矢；原生单体轨迹加命中效果，原生弹速 10。适合辨识清楚的细长快速普攻，须适配 MOBA 朝向和模型比例。",
+      "rules": [
+        "未接入游戏；未完整重建 Unity 粒子、混合材质、运动曲线或实际命中时序。",
+        "音效仅作原生同名候选，未试听，未确认音频事件与各阶段一一对应。",
+        "卡面头像为原生来源单位图鉴图标，不是原生弹体图标。",
+        "当前定向音频扫描未定位同名攻击/命中样本，需补查音频事件。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 呼啸骑士团学徒",
+        "url": "https://prts.wiki/w/呼啸骑士团学徒",
+        "original": "呼啸骑士团学徒的远程物理弩矢；原生单体轨迹加命中效果，原生弹速 10。适合辨识清楚的细长快速普攻，须适配 MOBA 朝向和模型比例。"
+      },
+      "adaptation": "图标为来源单位的原生图鉴头像，不是弹体独立图标；阶级仅为展示建议。原生Attack→projectile绑定已核对，完整粒子与音效仍有缺项。",
+      "reviewQuestions": [
+        "是否选择此素材进入弹体效果设计？",
+        "弹速、命中范围、附带效果与六阶分配均待审。"
+      ],
+      "icon": {
+        "path": "art-source/hex005/enemy/icons/enemy_1101_plkght.png",
+        "sha256": "3019b39251c0a1ac7e687d24162811dd0005c7eed4db3c720422a9dbc13b0705",
+        "bytes": 43670,
+        "cab": "CAB-590f959ae9527de7d681e325509a7674",
+        "pathID": "6931219508225408897",
+        "class": "Sprite",
+        "rawSHA256": "6e486130ac68869a7191ad7d0722365ff2e0c4f100c3994235b41d5c87dd0fe8",
+        "kind": "native-enemy-handbook-portrait-not-projectile-icon",
+        "sourceBundle": "spritepack/icon_enemies_2.ab",
+        "sourceBundleSHA256": "09954dbea0bf74d47e09e67b1418c673d365ad9466506229dd5f5b14b1f621fa"
+      },
+      "iconRole": "original-enemy-handbook",
+      "iconQualification": "来源单位头像；具体弹体纹理另见素材预览。",
+      "origin": "新增敌方素材",
+      "stage": "material",
+      "material": {
+        "preview": {
+          "path": "art-source/hex005/enemy/previews/EP04-source-textures.png",
+          "sha256": "68d19468fb5eb45c9aa0be59c172f511bd5c4ce35aa3d3c202ba912533cf1a6c",
+          "bytes": 29884,
+          "kind": "native-flight-hit-texture-contact-sheet-not-rendered-particle-animation"
+        },
+        "audio": [],
+        "limits": [
+          "未接入游戏；未完整重建 Unity 粒子、混合材质、运动曲线或实际命中时序。",
+          "音效仅作原生同名候选，未试听，未确认音频事件与各阶段一一对应。",
+          "卡面头像为原生来源单位图鉴图标，不是原生弹体图标。",
+          "当前定向音频扫描未定位同名攻击/命中样本，需补查音频事件。"
+        ],
+        "nativeRoots": [
+          "dyn/battle/prefabs/[uc]projectiles/projectile_enemy_plkght.prefab",
+          "dyn/battle/prefabs/effects/enemy_plkght_attack_01_hit.prefab",
+          "dyn/battle/prefabs/effects/enemy_plkght_attack_01_trail.prefab"
+        ],
+        "sourceLocation": "特殊玩法·保全派驻/生息演算（亦见集成战略）"
+      },
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "0f795a0bc1052ef9377a47796b7b954ce11b877430aee7351d31eab6b01f83be"
+    },
+    {
+      "id": "EP05",
+      "category": "projectile",
+      "name": "破片无人机的榴弹",
+      "rarity": 3,
+      "tagline": "肉鸽/特殊玩法·集成战略/保全派驻/遗尘漫步",
+      "description": "破片空援无人机的榴弹；原作一次攻击发射两枚，范围命中并削弱防御。已找到弹体、轨迹和爆点，原生弹速 5；改为普攻时范围/减防需单独设计。",
+      "rules": [
+        "未接入游戏；未完整重建 Unity 粒子、混合材质、运动曲线或实际命中时序。",
+        "音效仅作原生同名候选，未试听，未确认音频事件与各阶段一一对应。",
+        "卡面头像为原生来源单位图鉴图标，不是原生弹体图标。",
+        "当前定向音频扫描未定位同名攻击/命中样本，需补查音频事件。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 破片",
+        "url": "https://prts.wiki/w/破片",
+        "original": "破片空援无人机的榴弹；原作一次攻击发射两枚，范围命中并削弱防御。已找到弹体、轨迹和爆点，原生弹速 5；改为普攻时范围/减防需单独设计。"
+      },
+      "adaptation": "图标为来源单位的原生图鉴头像，不是弹体独立图标；阶级仅为展示建议。原生Attack→projectile绑定已核对，完整粒子与音效仍有缺项。",
+      "reviewQuestions": [
+        "是否选择此素材进入弹体效果设计？",
+        "弹速、命中范围、附带效果与六阶分配均待审。"
+      ],
+      "icon": {
+        "path": "art-source/hex005/enemy/icons/enemy_1145_atkspd.png",
+        "sha256": "d4772e3050930137e3b6e3b8601dc102b213daefd7d006fac80fea962f659e75",
+        "bytes": 43453,
+        "cab": "CAB-590f959ae9527de7d681e325509a7674",
+        "pathID": "5715143080107042167",
+        "class": "Sprite",
+        "rawSHA256": "9cf88ec8b696d7110ceb96f40e002fd849fe193ddeabe2d6ba502d744acde756",
+        "kind": "native-enemy-handbook-portrait-not-projectile-icon",
+        "sourceBundle": "spritepack/icon_enemies_2.ab",
+        "sourceBundleSHA256": "09954dbea0bf74d47e09e67b1418c673d365ad9466506229dd5f5b14b1f621fa"
+      },
+      "iconRole": "original-enemy-handbook",
+      "iconQualification": "来源单位头像；具体弹体纹理另见素材预览。",
+      "origin": "新增敌方素材",
+      "stage": "material",
+      "material": {
+        "preview": {
+          "path": "art-source/hex005/enemy/previews/EP05-source-textures.png",
+          "sha256": "c8f3cc2814b14e0c48c6c20798659fb3f7096f8b8bedc13f3ea0e2e975d56321",
+          "bytes": 155317,
+          "kind": "native-flight-hit-texture-contact-sheet-not-rendered-particle-animation"
+        },
+        "audio": [],
+        "limits": [
+          "未接入游戏；未完整重建 Unity 粒子、混合材质、运动曲线或实际命中时序。",
+          "音效仅作原生同名候选，未试听，未确认音频事件与各阶段一一对应。",
+          "卡面头像为原生来源单位图鉴图标，不是原生弹体图标。",
+          "当前定向音频扫描未定位同名攻击/命中样本，需补查音频事件。"
+        ],
+        "nativeRoots": [
+          "dyn/battle/prefabs/[uc]projectiles/projectile_enemy_atkspd.prefab",
+          "dyn/battle/prefabs/effects/enemy_atkspd_attack_hit.prefab",
+          "dyn/battle/prefabs/effects/enemy_atkspd_attack_trail_01.prefab"
+        ],
+        "sourceLocation": "肉鸽/特殊玩法·集成战略/保全派驻/遗尘漫步"
+      },
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "0e91b73d5bfdb2c1eeab2f33359ac935a5ba163034c42d88a1af5846aaaa8f20"
+    },
+    {
+      "id": "EP06",
+      "category": "projectile",
+      "name": "深溟喷溅者的喷吐物",
+      "rarity": 3,
+      "tagline": "特殊玩法·保全派驻/活动",
+      "description": "深溟喷溅者的远程喷吐；原作可同时攻击多个目标，能跨距离攻击溟痕上的单位。已定位单发弹体、轨迹和命中，原生弹速 10；溟痕规则不随贴图自动继承。",
+      "rules": [
+        "未接入游戏；未完整重建 Unity 粒子、混合材质、运动曲线或实际命中时序。",
+        "音效仅作原生同名候选，未试听，未确认音频事件与各阶段一一对应。",
+        "卡面头像为原生来源单位图鉴图标，不是原生弹体图标。",
+        "当前定向音频扫描未定位同名攻击/命中样本，需补查音频事件。"
+      ],
+      "synergy": [],
+      "source": {
+        "name": "PRTS 深溟喷溅者",
+        "url": "https://prts.wiki/w/深溟喷溅者",
+        "original": "深溟喷溅者的远程喷吐；原作可同时攻击多个目标，能跨距离攻击溟痕上的单位。已定位单发弹体、轨迹和命中，原生弹速 10；溟痕规则不随贴图自动继承。"
+      },
+      "adaptation": "图标为来源单位的原生图鉴头像，不是弹体独立图标；阶级仅为展示建议。原生Attack→projectile绑定已核对，完整粒子与音效仍有缺项。",
+      "reviewQuestions": [
+        "是否选择此素材进入弹体效果设计？",
+        "弹速、命中范围、附带效果与六阶分配均待审。"
+      ],
+      "icon": {
+        "path": "art-source/hex005/enemy/icons/enemy_1233_dsshtr.png",
+        "sha256": "c910d1e48f586baa7cbc63f5b39538f1bae7531cba8e309f5468a1f32a3c4ca0",
+        "bytes": 45452,
+        "cab": "CAB-590f959ae9527de7d681e325509a7674",
+        "pathID": "3518640854492554257",
+        "class": "Sprite",
+        "rawSHA256": "b7f9fa9d87b92a97df34b71981defbc78101b9be57f485efe2c600f6caeaf279",
+        "kind": "native-enemy-handbook-portrait-not-projectile-icon",
+        "sourceBundle": "spritepack/icon_enemies_2.ab",
+        "sourceBundleSHA256": "09954dbea0bf74d47e09e67b1418c673d365ad9466506229dd5f5b14b1f621fa"
+      },
+      "iconRole": "original-enemy-handbook",
+      "iconQualification": "来源单位头像；具体弹体纹理另见素材预览。",
+      "origin": "新增敌方素材",
+      "stage": "material",
+      "material": {
+        "preview": {
+          "path": "art-source/hex005/enemy/previews/EP06-source-textures.png",
+          "sha256": "8deab6a323e9d710d2d0158c5b6fcb2ad390bb092435d38150aa1a88cdf7aa96",
+          "bytes": 56201,
+          "kind": "native-flight-hit-texture-contact-sheet-not-rendered-particle-animation"
+        },
+        "audio": [],
+        "limits": [
+          "未接入游戏；未完整重建 Unity 粒子、混合材质、运动曲线或实际命中时序。",
+          "音效仅作原生同名候选，未试听，未确认音频事件与各阶段一一对应。",
+          "卡面头像为原生来源单位图鉴图标，不是原生弹体图标。",
+          "当前定向音频扫描未定位同名攻击/命中样本，需补查音频事件。"
+        ],
+        "nativeRoots": [
+          "dyn/battle/prefabs/[uc]projectiles/projectile_enemy_dsshtr.prefab",
+          "dyn/battle/prefabs/effects/enemy_dsshtr_attack_hit.prefab",
+          "dyn/battle/prefabs/effects/enemy_dsshtr_attack_trail.prefab"
+        ],
+        "sourceLocation": "特殊玩法·保全派驻/活动"
+      },
+      "implemented": false,
+      "userApproved": false,
+      "canOffer": false,
+      "balanceStatus": "not-playtested",
+      "cardFingerprint": "c4dbe01f8cad0021c83772b9b3d29a3a3f59ac4cf06cd8ba5515ed60edb94723"
+    }
+  ]
+}

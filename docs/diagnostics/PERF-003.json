@@ -1,0 +1,833 @@
+{
+  "schema": 1,
+  "id": "PERF-003-B3",
+  "taskId": "PERF-003",
+  "kind": "scoped PC sustained-work optimization",
+  "status": "verified-scoped-preview",
+  "passed": true,
+  "createdAt": "2026-11-13T12:35:47.002Z",
+  "runtimeSHA256": "44dd3adad9f34a27953fba224377c7e35bff53183dcab68eae5b5e6872946735",
+  "fingerprint": {
+    "runtimeSHA256": "44dd3adad9f34a27953fba224377c7e35bff53183dcab68eae5b5e6872946735",
+    "coreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+    "configSHA256": "c2309c38c87baf606f2c85b4c929d19f8c8ec32278af81949959111e0e33dae5",
+    "manifestSHA256": "16aaf11e66cc27e1a86703f85bd9cdc5f18acfdf9b1677cb19e0f2e27227640c",
+    "inventorySHA256": "ab5a2e0b65f5f5b8322b4c8279630679f46acc8610295ed48441e2a98d7be7c2",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "talulah202-v1-fbbe15bd0471eafa-c2309c38c87baf60"
+  },
+  "parent": {
+    "source": "docs/releases/2.0.4-preview-source.json",
+    "sourceSHA256": "9cffc9b6b797af9d12f47d7c8ae5ad189076f8dfbe925fe2f9824bf2b36b75a6",
+    "inventory": "docs/releases/2.0.4-preview-files.json",
+    "inventorySHA256": "593e919ffe01d37354537bba007b39125bc64409d8d539c35644cd76726f1b2c",
+    "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+  },
+  "candidate": {
+    "game": ".local/performance205/game-b3",
+    "source": "docs/releases/2.0.5-preview-source.json",
+    "sourceSHA256": "67bc265fffe8d2ebcb43541a23979aac0e83296869f0b9b64862d085a1e2fbd3",
+    "inventory": "docs/releases/2.0.5-preview-files.json",
+    "inventorySHA256": "ab5a2e0b65f5f5b8322b4c8279630679f46acc8610295ed48441e2a98d7be7c2",
+    "preview": true,
+    "formalRelease": false
+  },
+  "implementation": {
+    "layers": [
+      {
+        "name": "art-source/performance205/foreground.cjs",
+        "sha256": "fd7e71cada94bc3831d0beb7c26f84e3f1bd5c6612abda59787e6abdaa8d13ca"
+      },
+      {
+        "name": "art-source/performance205/replay.cjs",
+        "sha256": "1b7d839b3146db457a7450a631f4c1092c0aae603964803cd83c7a2d9d20415f"
+      },
+      {
+        "name": "art-source/performance205/separation.cjs",
+        "sha256": "99b686d4e8e64df2236b3f05e717278d3a9c088fcd3642b4b61fdefa394781a5"
+      }
+    ],
+    "foregroundIdleSkips": true,
+    "lastLiveFrameClearedOnce": true,
+    "codecWireFormatChanged": false,
+    "clientEmbeddedCoreOptimized": true,
+    "authoritativeServerCoreChanged": false,
+    "combatRulesChanged": false,
+    "configMapsCollisionDefinitionsChanged": false,
+    "artAudioBytesChanged": false,
+    "previousB6InputWarmupAndGpuOwnershipRetained": true
+  },
+  "results": {
+    "WASD60": {
+      "baseline": {
+        "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55",
+        "hardware": {
+          "vendor": "Google Inc. (NVIDIA)",
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        },
+        "canvas": {
+          "width": 2560,
+          "height": 1440,
+          "dpr": 1.3333333333333333
+        },
+        "scheme": "ark",
+        "elapsedFirstMs": 60018.09999999404,
+        "opening": {
+          "n": 7635,
+          "mean": 7.859358218729553,
+          "p50": 7,
+          "p95": 13.900000000001455,
+          "p99": 20.900000000001455,
+          "max": 62.5,
+          "over50": 2,
+          "over100": 0
+        },
+        "openingCPU": {
+          "n": 7636,
+          "mean": 5.50349659510757,
+          "p50": 4.200000002980232,
+          "p95": 14.299999997019768,
+          "p99": 20.5,
+          "max": 49.899999998509884,
+          "over50": 0,
+          "over100": 0
+        },
+        "walking": {
+          "n": 978,
+          "mean": 10.409406952965229,
+          "p50": 7,
+          "p95": 20.90000000000873,
+          "p99": 27.90000000000873,
+          "max": 41.70000000001164,
+          "over50": 0,
+          "over100": 0
+        },
+        "walkingCPU": {
+          "n": 979,
+          "mean": 9.07201225730658,
+          "p50": 6.200000002980232,
+          "p95": 22.399999998509884,
+          "p99": 27.799999997019768,
+          "max": 41.899999998509884,
+          "over50": 0,
+          "over100": 0
+        },
+        "movement": {
+          "netDistance": 12.277330976347821,
+          "maxDistance": 19.69398316974761,
+          "pathDistance": 59.41666666666819
+        },
+        "mapRectReads": [
+          7618,
+          979
+        ],
+        "foregroundClears": [
+          10143,
+          1160
+        ],
+        "unitCounts": [
+          {
+            "before": {
+              "players": 10,
+              "minions": 0,
+              "authoritativeUnits": 50,
+              "visibleUnits": 29,
+              "sceneChildren": 62,
+              "geometries": 88,
+              "textures": 346,
+              "dom": 3486
+            },
+            "after": {
+              "players": 10,
+              "minions": 49,
+              "authoritativeUnits": 101,
+              "visibleUnits": 68,
+              "sceneChildren": 67,
+              "geometries": 199,
+              "textures": 372,
+              "dom": 3487
+            }
+          },
+          {
+            "before": {
+              "players": 10,
+              "minions": 49,
+              "authoritativeUnits": 101,
+              "visibleUnits": 68,
+              "sceneChildren": 65,
+              "geometries": 211,
+              "textures": 372,
+              "dom": 3496
+            },
+            "after": {
+              "players": 10,
+              "minions": 38,
+              "authoritativeUnits": 89,
+              "visibleUnits": 64,
+              "sceneChildren": 66,
+              "geometries": 185,
+              "textures": 372,
+              "dom": 3491
+            }
+          }
+        ],
+        "shaderErrors": []
+      },
+      "candidate": {
+        "runtimeSHA256": "44dd3adad9f34a27953fba224377c7e35bff53183dcab68eae5b5e6872946735",
+        "hardware": {
+          "vendor": "Google Inc. (NVIDIA)",
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        },
+        "canvas": {
+          "width": 2560,
+          "height": 1440,
+          "dpr": 1.3333333333333333
+        },
+        "scheme": "ark",
+        "elapsedFirstMs": 60036.89999999851,
+        "opening": {
+          "n": 7916,
+          "mean": 7.581227892875197,
+          "p50": 7,
+          "p95": 13.89999999999418,
+          "p99": 20.69999999999709,
+          "max": 62.5,
+          "over50": 1,
+          "over100": 0
+        },
+        "openingCPU": {
+          "n": 7917,
+          "mean": 5.088467853980202,
+          "p50": 3.899999998509884,
+          "p95": 13,
+          "p99": 17.799999997019768,
+          "max": 55.599999994039536,
+          "over50": 1,
+          "over100": 0
+        },
+        "walking": {
+          "n": 1152,
+          "mean": 8.794878472222232,
+          "p50": 7,
+          "p95": 20.69999999999709,
+          "p99": 20.90000000000873,
+          "max": 48.69999999999709,
+          "over50": 0,
+          "over100": 0
+        },
+        "walkingCPU": {
+          "n": 1153,
+          "mean": 7.253946227398729,
+          "p50": 5.300000004470348,
+          "p95": 17.899999998509884,
+          "p99": 21.30000000447035,
+          "max": 46.399999998509884,
+          "over50": 0,
+          "over100": 0
+        },
+        "movement": {
+          "netDistance": 12.277330976347821,
+          "maxDistance": 19.69398316974761,
+          "pathDistance": 59.41666666666819
+        },
+        "mapRectReads": [
+          2743,
+          249
+        ],
+        "foregroundClears": [
+          5498,
+          499
+        ],
+        "unitCounts": [
+          {
+            "before": {
+              "players": 10,
+              "minions": 0,
+              "authoritativeUnits": 50,
+              "visibleUnits": 29,
+              "sceneChildren": 62,
+              "geometries": 88,
+              "textures": 346,
+              "dom": 3486
+            },
+            "after": {
+              "players": 10,
+              "minions": 49,
+              "authoritativeUnits": 101,
+              "visibleUnits": 68,
+              "sceneChildren": 66,
+              "geometries": 198,
+              "textures": 372,
+              "dom": 3487
+            }
+          },
+          {
+            "before": {
+              "players": 10,
+              "minions": 49,
+              "authoritativeUnits": 101,
+              "visibleUnits": 68,
+              "sceneChildren": 65,
+              "geometries": 212,
+              "textures": 372,
+              "dom": 3496
+            },
+            "after": {
+              "players": 10,
+              "minions": 38,
+              "authoritativeUnits": 89,
+              "visibleUnits": 64,
+              "sceneChildren": 65,
+              "geometries": 186,
+              "textures": 372,
+              "dom": 3491
+            }
+          }
+        ],
+        "shaderErrors": []
+      },
+      "walkingMeanRatio": 0.8448971696429755
+    },
+    "LOL30": {
+      "baselineAfterCandidate": {
+        "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55",
+        "hardware": {
+          "vendor": "Google Inc. (NVIDIA)",
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        },
+        "canvas": {
+          "width": 2560,
+          "height": 1440,
+          "dpr": 1.3333333333333333
+        },
+        "scheme": "lol",
+        "elapsedFirstMs": 30023.5,
+        "opening": {
+          "n": 3970,
+          "mean": 7.56007556675063,
+          "p50": 7,
+          "p95": 13.89999999999418,
+          "p99": 20.799999999999272,
+          "max": 48.700000000004366,
+          "over50": 0,
+          "over100": 0
+        },
+        "openingCPU": {
+          "n": 3971,
+          "mean": 4.629186602885824,
+          "p50": 3.2000000029802322,
+          "p95": 12.299999997019768,
+          "p99": 17.799999997019768,
+          "max": 52.29999999701977,
+          "over50": 1,
+          "over100": 0
+        },
+        "walking": {
+          "n": 1049,
+          "mean": 7.712202097235461,
+          "p50": 7,
+          "p95": 13.900000000001455,
+          "p99": 14,
+          "max": 27.799999999995634,
+          "over50": 0,
+          "over100": 0
+        },
+        "walkingCPU": {
+          "n": 1050,
+          "mean": 5.943142857090348,
+          "p50": 4.600000001490116,
+          "p95": 14.100000001490116,
+          "p99": 18.799999997019768,
+          "max": 31.19999999552965,
+          "over50": 0,
+          "over100": 0
+        },
+        "movement": {
+          "netDistance": 15.912538080371837,
+          "maxDistance": 19.072747396248566,
+          "pathDistance": 34.50000000000021
+        },
+        "mapRectReads": [
+          3961,
+          1047
+        ],
+        "foregroundClears": [
+          4993,
+          1908
+        ],
+        "unitCounts": [
+          {
+            "before": {
+              "players": 10,
+              "minions": 0,
+              "authoritativeUnits": 50,
+              "visibleUnits": 29,
+              "sceneChildren": 62,
+              "geometries": 88,
+              "textures": 346,
+              "dom": 3486
+            },
+            "after": {
+              "players": 10,
+              "minions": 24,
+              "authoritativeUnits": 74,
+              "visibleUnits": 51,
+              "sceneChildren": 63,
+              "geometries": 155,
+              "textures": 372,
+              "dom": 3486
+            }
+          },
+          {
+            "before": {
+              "players": 10,
+              "minions": 24,
+              "authoritativeUnits": 74,
+              "visibleUnits": 52,
+              "sceneChildren": 62,
+              "geometries": 153,
+              "textures": 372,
+              "dom": 3486
+            },
+            "after": {
+              "players": 10,
+              "minions": 45,
+              "authoritativeUnits": 95,
+              "visibleUnits": 67,
+              "sceneChildren": 65,
+              "geometries": 128,
+              "textures": 372,
+              "dom": 3486
+            }
+          }
+        ],
+        "shaderErrors": []
+      },
+      "candidate": {
+        "runtimeSHA256": "44dd3adad9f34a27953fba224377c7e35bff53183dcab68eae5b5e6872946735",
+        "hardware": {
+          "vendor": "Google Inc. (NVIDIA)",
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        },
+        "canvas": {
+          "width": 2560,
+          "height": 1440,
+          "dpr": 1.3333333333333333
+        },
+        "scheme": "lol",
+        "elapsedFirstMs": 30018.5,
+        "opening": {
+          "n": 3927,
+          "mean": 7.641074611662847,
+          "p50": 7,
+          "p95": 13.900000000001455,
+          "p99": 20.80000000000291,
+          "max": 48.69999999999709,
+          "over50": 0,
+          "over100": 0
+        },
+        "openingCPU": {
+          "n": 3928,
+          "mean": 4.8708248472470945,
+          "p50": 3.399999998509884,
+          "p95": 12.300000004470348,
+          "p99": 18.299999997019768,
+          "max": 48.600000001490116,
+          "over50": 0,
+          "over100": 0
+        },
+        "walking": {
+          "n": 997,
+          "mean": 8.114443329989976,
+          "p50": 7,
+          "p95": 14,
+          "p99": 20.80000000000291,
+          "max": 27.799999999995634,
+          "over50": 0,
+          "over100": 0
+        },
+        "walkingCPU": {
+          "n": 998,
+          "mean": 6.629458917861054,
+          "p50": 5.100000001490116,
+          "p95": 15.699999995529652,
+          "p99": 20.5,
+          "max": 31,
+          "over50": 0,
+          "over100": 0
+        },
+        "movement": {
+          "netDistance": 15.912538080371837,
+          "maxDistance": 19.072747396248566,
+          "pathDistance": 34.500000000000256
+        },
+        "mapRectReads": [
+          978,
+          811
+        ],
+        "foregroundClears": [
+          1960,
+          1627
+        ],
+        "unitCounts": [
+          {
+            "before": {
+              "players": 10,
+              "minions": 0,
+              "authoritativeUnits": 50,
+              "visibleUnits": 29,
+              "sceneChildren": 62,
+              "geometries": 88,
+              "textures": 346,
+              "dom": 3486
+            },
+            "after": {
+              "players": 10,
+              "minions": 24,
+              "authoritativeUnits": 74,
+              "visibleUnits": 51,
+              "sceneChildren": 63,
+              "geometries": 154,
+              "textures": 372,
+              "dom": 3486
+            }
+          },
+          {
+            "before": {
+              "players": 10,
+              "minions": 24,
+              "authoritativeUnits": 74,
+              "visibleUnits": 52,
+              "sceneChildren": 62,
+              "geometries": 152,
+              "textures": 372,
+              "dom": 3486
+            },
+            "after": {
+              "players": 10,
+              "minions": 45,
+              "authoritativeUnits": 95,
+              "visibleUnits": 67,
+              "sceneChildren": 65,
+              "geometries": 127,
+              "textures": 372,
+              "dom": 3486
+            }
+          }
+        ],
+        "shaderErrors": []
+      },
+      "stableUniversalFPSImprovementClaimed": false
+    },
+    "lifecycle": {
+      "rounds": 3,
+      "before": {
+        "memory": {
+          "geometries": 60,
+          "textures": 32
+        },
+        "programs": 46,
+        "contextLost": false
+      },
+      "after": [
+        {
+          "memory": {
+            "geometries": 60,
+            "textures": 32
+          },
+          "programs": 46,
+          "contextLost": false
+        },
+        {
+          "memory": {
+            "geometries": 60,
+            "textures": 32
+          },
+          "programs": 46,
+          "contextLost": false
+        },
+        {
+          "memory": {
+            "geometries": 60,
+            "textures": 32
+          },
+          "programs": 46,
+          "contextLost": false
+        }
+      ],
+      "ownedGpuTexturesAfter": [
+        0,
+        0,
+        0
+      ],
+      "cancelAfterCleanup": {
+        "queue": 0,
+        "leases": 0,
+        "ownedGpuTextures": 0
+      },
+      "afterCancelClear": {
+        "memory": {
+          "geometries": 60,
+          "textures": 32
+        },
+        "programs": 46,
+        "contextLost": false
+      }
+    },
+    "foreground": {
+      "schema": 1,
+      "taskId": "PERF-003",
+      "kind": "native foreground live/empty/resize scoped visual and real clear validation; not FPS",
+      "passed": true,
+      "runtimeSHA256": "44dd3adad9f34a27953fba224377c7e35bff53183dcab68eae5b5e6872946735",
+      "sourceReport": {
+        "path": "reports\\perf003\\foreground-b3-01\\report.json",
+        "sha256": "2de43620a2936835d2bfc702074f6636d429abbe4f49f2a27b37f528eab8f9d6"
+      },
+      "sourceReceiptSHA256": "67bc265fffe8d2ebcb43541a23979aac0e83296869f0b9b64862d085a1e2fbd3",
+      "toolSHA256": "d23ef5e1075fa72d58a77e2fef09647e6f3c1f05a4ba865b1a79ffd8a4af9650",
+      "hardware": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "normalEntry": {
+        "training": true,
+        "hero": "jian",
+        "local": true,
+        "online": false
+      },
+      "stages": [
+        {
+          "name": "idle-before",
+          "steps": 20,
+          "liveSteps": 0,
+          "idleSteps": 20,
+          "renderCalls": 0,
+          "idleLogicalClears": 0,
+          "idleNativeClears": 0,
+          "livePixels": null,
+          "emptyPixels": null,
+          "foregroundPNG": null
+        },
+        {
+          "name": "live-qSweep",
+          "steps": 10,
+          "liveSteps": 4,
+          "idleSteps": 6,
+          "renderCalls": 4,
+          "idleLogicalClears": 1,
+          "idleNativeClears": 1,
+          "livePixels": {
+            "width": 1280,
+            "height": 720,
+            "nonzeroAlpha": 5142,
+            "maxAlpha": 97
+          },
+          "emptyPixels": {
+            "width": 1280,
+            "height": 720,
+            "nonzeroAlpha": 0,
+            "maxAlpha": 0
+          },
+          "foregroundPNG": {
+            "path": "reports/perf003/foreground-b3-01/live-qSweep-foreground.png",
+            "sha256": "b764a2121689b7db07237a740884e5cdcf7a1c46c3bdc735f0ae4e2eed905705"
+          }
+        },
+        {
+          "name": "idle-after-qSweep",
+          "steps": 20,
+          "liveSteps": 0,
+          "idleSteps": 20,
+          "renderCalls": 0,
+          "idleLogicalClears": 0,
+          "idleNativeClears": 0,
+          "livePixels": null,
+          "emptyPixels": null,
+          "foregroundPNG": null
+        },
+        {
+          "name": "idle-after-resize",
+          "steps": 20,
+          "liveSteps": 0,
+          "idleSteps": 20,
+          "renderCalls": 0,
+          "idleLogicalClears": 0,
+          "idleNativeClears": 0,
+          "livePixels": null,
+          "emptyPixels": null,
+          "foregroundPNG": null
+        },
+        {
+          "name": "live-attack-resized",
+          "steps": 22,
+          "liveSteps": 2,
+          "idleSteps": 20,
+          "renderCalls": 2,
+          "idleLogicalClears": 1,
+          "idleNativeClears": 1,
+          "livePixels": {
+            "width": 1366,
+            "height": 768,
+            "nonzeroAlpha": 3443,
+            "maxAlpha": 70
+          },
+          "emptyPixels": {
+            "width": 1366,
+            "height": 768,
+            "nonzeroAlpha": 0,
+            "maxAlpha": 0
+          },
+          "foregroundPNG": {
+            "path": "reports/perf003/foreground-b3-01/live-attack-resized-foreground.png",
+            "sha256": "085f0e8784e33bcfda2976036fea7b1b7830c0b818f07b4c0c41c48b4f282610"
+          }
+        },
+        {
+          "name": "idle-final",
+          "steps": 20,
+          "liveSteps": 0,
+          "idleSteps": 20,
+          "renderCalls": 0,
+          "idleLogicalClears": 0,
+          "idleNativeClears": 0,
+          "livePixels": null,
+          "emptyPixels": null,
+          "foregroundPNG": null
+        }
+      ],
+      "finalScreenshot": {
+        "path": "reports/perf003/foreground-b3-01/normal-training-final.png",
+        "sha256": "88e40fcad921030e7ab2df1f89a4d955a792c2cf56439053447625644f16a914"
+      },
+      "review": {
+        "by": "Codex steady_client_audit",
+        "method": "visual",
+        "note": "Viewed both actual FG PNGs and the final normal training screenshot. The native gold angular slash is visible in both samples; the final game screenshot shows no residual slash. Scope is native prefab render sampling, clear and resize behavior, not complete learned-skill stages, damage, hit or audio acceptance."
+      },
+      "observedConsoleErrors": [
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "pageErrors": [],
+      "shaderErrors": [],
+      "limitations": [
+        "Headless Edge hardware GPU only; not native package or Android acceptance.",
+        "The normal menu selects Jian and starts offline training. Native qSweep and attack_start_01 factories demonstrate exact existing render assets; they are not a learned-skill/damage/hit/audio test.",
+        "ReadPixels and PNG capture execute synchronously after actual native render/clear and add overhead. This is not an FPS A/B.",
+        "The original factory stop API runs after a captured visible native render to deterministically verify the final image clears; no mesh/shader is fabricated."
+      ],
+      "productSourceUnchanged": true
+    },
+    "testCounts": {
+      "foreground": 5,
+      "replay": 8,
+      "separation": 3,
+      "finalSelectedEmbeddedSteps": 80,
+      "fullTeamViews": 240,
+      "wireFrames": 80,
+      "buildContractGroups": 7
+    },
+    "repositoryCheck": "Checked 9784 files, 3576 assets, 1901.3 MiB.\nManifest, file sizes, server/tool syntax, and common credential patterns passed.\n"
+  },
+  "evidence": {
+    "candidateWASD": {
+      "path": "reports/perf003/ab-b3-ark60-02/report.json",
+      "sha256": "71000a3a9eac013cd67fb4074ef7fef603fcbed08f65bd47841d5ee461902f2d",
+      "kind": "report",
+      "runtimeSHA256": "44dd3adad9f34a27953fba224377c7e35bff53183dcab68eae5b5e6872946735"
+    },
+    "candidateLOL": {
+      "path": "reports/perf003/ab-b3-lol-02/report.json",
+      "sha256": "a15b37c6e2a757e37dee6783c0c276592621cb5508a47c0e097eae39f5b5b00e",
+      "kind": "report",
+      "runtimeSHA256": "44dd3adad9f34a27953fba224377c7e35bff53183dcab68eae5b5e6872946735"
+    },
+    "baselineWASD": {
+      "path": "reports/perf003/ab-a3-ark60-02/report.json",
+      "sha256": "e7ada92a7749e968ca392dcf4e0a6140290a208673389d9a555da5685849ba35",
+      "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+    },
+    "baselineLOL": {
+      "path": "reports/perf003/ab-a2-lol-02/report.json",
+      "sha256": "9425724d7fa110d0a3c36ee53c169348ca946c956ef6e8029806a1d18f0e32a5",
+      "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+    },
+    "lifecycle": {
+      "path": "reports/perf003/lifecycle-b3-01/report.json",
+      "sha256": "f52b5e4557bc1693ff1e47d7c986a06e6217215c0b30d0c36204f340e5373c0f",
+      "kind": "report",
+      "runtimeSHA256": "44dd3adad9f34a27953fba224377c7e35bff53183dcab68eae5b5e6872946735"
+    },
+    "foreground": {
+      "path": "reports/perf003/foreground-b3-01/summary.json",
+      "sha256": "98e473170b06cacc120890d90bc1831b15711ce2066b04d05901d78e812999b2",
+      "kind": "report",
+      "runtimeSHA256": "44dd3adad9f34a27953fba224377c7e35bff53183dcab68eae5b5e6872946735"
+    },
+    "equivalence": {
+      "path": "reports/perf003/equivalence-b3.json",
+      "sha256": "2bdc0f13e3e75a9e8845c869bf61e00f9cd326ac4a010be7f05b1d84f7fce44c",
+      "kind": "report",
+      "runtimeSHA256": "44dd3adad9f34a27953fba224377c7e35bff53183dcab68eae5b5e6872946735"
+    },
+    "unit": {
+      "path": "reports/perf003/unit-b3.json",
+      "sha256": "108a4cd0cbd46fc075fdd27a25002cf343a4f6824e92ce4140b7ed540f6e9627",
+      "kind": "report",
+      "runtimeSHA256": "44dd3adad9f34a27953fba224377c7e35bff53183dcab68eae5b5e6872946735"
+    },
+    "repository": {
+      "path": "reports/perf003/repository-check-b3.json",
+      "sha256": "dc1ec7ec9976614a55ffccb508a62966f5f059f2efe1f2dd2fc8630ea7ebdc45",
+      "kind": "report",
+      "runtimeSHA256": "44dd3adad9f34a27953fba224377c7e35bff53183dcab68eae5b5e6872946735"
+    },
+    "contract": {
+      "path": "reports/perf003/build-contract-b3.json",
+      "sha256": "683c0471e8da56b68f1fc082dc7759d3ecddb778d2ecf45681a5d0967412166b",
+      "kind": "report",
+      "runtimeSHA256": "44dd3adad9f34a27953fba224377c7e35bff53183dcab68eae5b5e6872946735"
+    },
+    "preview": {
+      "path": "reports/perf003/preview-b3.json",
+      "sha256": "bf5bdc5136aac46d6cf4d48c309c4d2510259fe27eb9bbe2825e04229e5891c4",
+      "kind": "report",
+      "runtimeSHA256": "44dd3adad9f34a27953fba224377c7e35bff53183dcab68eae5b5e6872946735"
+    },
+    "replayExperiment": {
+      "path": "reports/perf003/replay-experiment-01.json",
+      "sha256": "972ebd8009316ce57fc9482a6ee78d9bc530fd9a938b9aec729e114fcba16bf0",
+      "claim": "captured-frame codec CPU only"
+    },
+    "separationPrototype": {
+      "path": "reports/perf003/separation-experiment-01.json",
+      "sha256": "97e216cc39cf5c581c872cdc0172eec816c4f3e16ee6934b4bcafd5ffa01b268",
+      "claim": "older no-missing-Jian-guard prototype, not relabelled as final source"
+    },
+    "separationFinalGuard": {
+      "path": "reports/perf003/separation-guard-equality-02.json",
+      "sha256": "79859edf77fa762394f8cf42c012122fe746fb99ca89c4f3059c3d2f64af544e",
+      "claim": "final-module missing-state/short real Match equality"
+    }
+  },
+  "qaFailuresPreserved": [
+    {
+      "path": "reports/perf003/ab-a3-ark60/report.json",
+      "reason": "runner failed during proxy close with HTTP_HEADERS_SENT; not used for acceptance, rerun with transparent robust proxy close handling"
+    },
+    {
+      "path": "reports/perf003/foreground-b1-01/report.json",
+      "reason": "QA URL auto-start chose wrong entry; fresh final B3 normal-menu run used instead"
+    }
+  ],
+  "limitations": [
+    "本机实际GPU、固定合法阵容/画布与路线的限定测试；不是所有机型、全地图、长局、安卓真机、原生安装包或满房WAN验收。",
+    "WASD60秒对照样本改善；LOL30秒反向对照有波动，新版平均8.11ms而基线7.71ms，不能承诺所有场景或固定百分比的FPS提升。浏览器真实dt可改变战斗时序，未宣称锁步战斗digest一致。",
+    "现有主线程战斗/视图同步/渲染仍有周期慢帧；只是减少重复计算，没有移到独立线程。",
+    "回放约62%局部收益来自真实1001帧编码交错测量；碰撞1.012→0.484ms来自加Jian缺状态回退前的原型120s测量，旧源码已归档。最终guard通过短真实等价及最终字节GPU复测，不把旧数值重标成新guard性能。",
+    "前景QA为原生prefab显示、透明清屏和缩放，不是完整技能伤害/音效验收。素材/音效字节及既有补充效果保留，硬件测试静音。",
+    "未覆盖的专用特效工厂沿用B6的uncovered，不宣称已补齐；6秒预热仍为软预算。",
+    "三轮维护run/clear属于同上下文私人QA接缝，正常退出另测为reload；GL删除/逻辑分配统计不等于物理显存测量。",
+    "既有客户端嵌入/服务端攻击持续倍率0.72/0.9差异已单列CORE-PARITY-001待核对，此次保持各自行为。",
+    "内部版本仍2.0.3，performance205只是独立性能预览；未打包、部署、清理或推送。"
+  ]
+}

@@ -2,6 +2,10 @@
 // Only self-contained checks that use source and assets shipped in this repo.
 const fs=require('node:fs'),path=require('node:path'),{spawnSync}=require('node:child_process');
 const root=path.resolve(__dirname,'..');
+if(['2.0.0','2.0.1','2.0.2','2.0.3'].includes(JSON.parse(fs.readFileSync(path.join(root,'game/lan-config.json'),'utf8')).version)){
+ const r=spawnSync(process.execPath,[path.join(root,'tools/ci-regression200.cjs'),...process.argv.slice(2)],{cwd:root,stdio:'inherit',windowsHide:true});
+ if(r.error)throw r.error;process.exit(r.status??1);
+}
 const U=require('./jian186-patch-utils.cjs'),game=path.join(root,'game'),runtime=U.linkedRuntime(fs.readFileSync(path.join(game,'moba_single.html'),'utf8')),runtimeSHA256=U.sha256(fs.readFileSync(path.join(game,'assets',runtime)));
 const tests=[
  {name:'test-upstream-pr6.cjs',installed:true},
@@ -11,7 +15,7 @@ const tests=[
  'tests/combat-polish200.test.cjs',
  {name:'test-pr8-compat1951.cjs',installed:true,label:'PR8 + 195 dual-engine compatibility'},
  'test-theresis.cjs','test-theresis-trial.cjs',
- 'test-theresis-attack191.cjs','test-theresis-audio.cjs','test-theresis-attack-audio193.cjs','test-theresis-q191.cjs',
+ 'test-theresis-attack191.cjs',{name:'test-theresis-audio.cjs',raw:true},'test-theresis-attack-audio193.cjs','test-theresis-q191.cjs',
  'test-theresis-q192.cjs','test-theresis-portrait192.cjs','test-chen190.cjs',
  'test-wang189-board.cjs','test-wang189-native.cjs',
  'test-theresis-e193.cjs','test-theresis-q193.cjs','test-jian193.cjs',
@@ -31,7 +35,7 @@ const tests=[
  'test-eyja-composite-alpha194.cjs','test-ranged-mesh-colors194.cjs','test-ranged-mobile-ui194.cjs',
  'test-ranged-body-space194.cjs','test-support-special194-fixtures.cjs','test-support-portable194.cjs',
  'test-support-anchors194.cjs','test-ranged-attachments194.cjs',
- 'test-summoners194.cjs','test-playerhud194.cjs','test-skill-icons1951.cjs',
+ 'test-summoners194.cjs',{name:'test-playerhud194.cjs',raw:true},'test-skill-icons1951.cjs',
  {name:'test-ammo-hud1951.cjs',installed:true},'test-shop194.cjs',
  'test-zuole-shield194.cjs','test-dionysus-qer194.cjs','test-zuole-e194.cjs','test-ceobe-e194.cjs',
  {name:'test-ines195.cjs',installed:true},{name:'test-ew195.cjs',installed:true},

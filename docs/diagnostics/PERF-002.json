@@ -1,0 +1,496 @@
+{
+  "schema": 1,
+  "id": "PERF-002-B6",
+  "taskId": "PERF-002",
+  "kind": "PC offline opening and movement implementation with bounded lifecycle",
+  "status": "verified-scoped-preview",
+  "passed": true,
+  "createdAt": "2026-11-13T05:44:45.882Z",
+  "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55",
+  "fingerprint": {
+    "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55",
+    "coreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+    "configSHA256": "c2309c38c87baf606f2c85b4c929d19f8c8ec32278af81949959111e0e33dae5",
+    "manifestSHA256": "993552e483d763aefd03c200fe87ebb02cc3ec44582028013e7569a97da394c3",
+    "inventorySHA256": "593e919ffe01d37354537bba007b39125bc64409d8d539c35644cd76726f1b2c",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "talulah202-v1-fbbe15bd0471eafa-c2309c38c87baf60"
+  },
+  "baseline": {
+    "version": "2.0.3",
+    "source": "docs/releases/2.0.3-source.json",
+    "sourceSHA256": "59bf8acb663985ddab41224c3aec6014719bbbf3b2c7a30f06b0e4a0db6f80ab",
+    "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7",
+    "publishedUnchanged": true,
+    "fullInverseAndInventoryVerified": true
+  },
+  "candidate": {
+    "game": ".local/performance204/game-b6",
+    "source": "docs/releases/2.0.4-preview-source.json",
+    "sourceSHA256": "9cffc9b6b797af9d12f47d7c8ae5ad189076f8dfbe925fe2f9824bf2b36b75a6",
+    "inventory": "docs/releases/2.0.4-preview-files.json",
+    "inventorySHA256": "593e919ffe01d37354537bba007b39125bc64409d8d539c35644cd76726f1b2c",
+    "preview": true,
+    "formalRelease": false
+  },
+  "hardware": {
+    "vendor": "Google Inc. (NVIDIA)",
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "browser": "157.0.4341.46",
+    "actualCanvas": {
+      "width": 2560,
+      "height": 1440,
+      "dpr": 1.3333333333333333
+    },
+    "headless": true,
+    "shaderChecksEnabled": true
+  },
+  "scenario": {
+    "controlledLegalRoster": [
+      {
+        "id": "local23",
+        "hero": "wisdel",
+        "team": "A",
+        "bot": false
+      },
+      {
+        "id": "qa204-1",
+        "hero": "nearl2",
+        "team": "A",
+        "bot": true
+      },
+      {
+        "id": "qa204-2",
+        "hero": "bagpipe",
+        "team": "A",
+        "bot": true
+      },
+      {
+        "id": "qa204-3",
+        "hero": "gladiia",
+        "team": "A",
+        "bot": true
+      },
+      {
+        "id": "qa204-4",
+        "hero": "silence2",
+        "team": "A",
+        "bot": true
+      },
+      {
+        "id": "qa204-5",
+        "hero": "jian",
+        "team": "E",
+        "bot": true
+      },
+      {
+        "id": "qa204-6",
+        "hero": "dionysus",
+        "team": "E",
+        "bot": true
+      },
+      {
+        "id": "qa204-7",
+        "hero": "exusiai",
+        "team": "E",
+        "bot": true
+      },
+      {
+        "id": "qa204-8",
+        "hero": "wisdel",
+        "team": "E",
+        "bot": true
+      },
+      {
+        "id": "qa204-9",
+        "hero": "ulpian",
+        "team": "E",
+        "bot": true
+      }
+    ],
+    "firstUseWallSeconds": 30,
+    "walkWallSeconds": 5,
+    "normalMenu": true,
+    "actualMovement": true,
+    "identicalCoreConfigMaps": true,
+    "simulationLockstepClaimed": false,
+    "limitations": "same seeded authority and legal roster; real frame dt and resulting combat schedule can differ"
+  },
+  "results": {
+    "baselineLOL": {
+      "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7",
+      "entryMs": 12219,
+      "firstUse": {
+        "n": 4862,
+        "mean": 6.172809543397779,
+        "p50": 4.200000000000728,
+        "p95": 12.60000000000582,
+        "p99": 20.900000000001455,
+        "max": 454.3000000000029,
+        "over50": 6,
+        "over100": 5
+      },
+      "walk": {
+        "n": 605,
+        "mean": 8.457355371900821,
+        "p50": 8.30000000000291,
+        "p95": 20.799999999995634,
+        "p99": 24.900000000001455,
+        "max": 37.400000000001455,
+        "over50": 0,
+        "over100": 0
+      },
+      "walkMovement": {
+        "netDistance": 15.355257737007367,
+        "maxDistance": 19.55793192882757,
+        "pathDistance": 29.811488519343484
+      },
+      "programQueries": 86,
+      "programQueryMs": 950.3999999985099,
+      "canvas": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1.3333333333333333
+      },
+      "scheme": "lol"
+    },
+    "baselineWASD": {
+      "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7",
+      "entryMs": 12347,
+      "firstUse": {
+        "n": 4882,
+        "mean": 6.147480540761982,
+        "p50": 4.200000000000728,
+        "p95": 12.600000000002183,
+        "p99": 20.900000000001455,
+        "max": 454.29999999999563,
+        "over50": 6,
+        "over100": 5
+      },
+      "walk": {
+        "n": 581,
+        "mean": 8.713253012048195,
+        "p50": 8.30000000000291,
+        "p95": 20.80000000000291,
+        "p99": 25,
+        "max": 37.599999999998545,
+        "over50": 0,
+        "over100": 0
+      },
+      "walkMovement": {
+        "netDistance": 6.2291666666667,
+        "maxDistance": 6.2291666666667,
+        "pathDistance": 6.2291666666667
+      },
+      "programQueries": 86,
+      "programQueryMs": 954.1000000275671,
+      "canvas": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1.3333333333333333
+      },
+      "scheme": "ark"
+    },
+    "candidateLOL": {
+      "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55",
+      "entryMs": 14568,
+      "firstUse": {
+        "n": 5055,
+        "mean": 5.932185954500495,
+        "p50": 4.200000000000728,
+        "p95": 12.69999999999709,
+        "p99": 20.89999999999418,
+        "max": 70.80000000000291,
+        "over50": 2,
+        "over100": 0
+      },
+      "walk": {
+        "n": 578,
+        "mean": 8.830622837370253,
+        "p50": 8.30000000000291,
+        "p95": 20.80000000000291,
+        "p99": 25.099999999998545,
+        "max": 41.80000000000291,
+        "over50": 0,
+        "over100": 0
+      },
+      "walkMovement": {
+        "netDistance": 15.912538080371837,
+        "maxDistance": 19.072747396248566,
+        "pathDistance": 34.50000000000023
+      },
+      "programQueries": 6,
+      "programQueryMs": 59.600000001490116,
+      "canvas": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1.3333333333333333
+      },
+      "scheme": "lol"
+    },
+    "candidateWASD": {
+      "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55",
+      "entryMs": 14008,
+      "firstUse": {
+        "n": 5123,
+        "mean": 5.856666016006248,
+        "p50": 4.200000000000728,
+        "p95": 12.599999999998545,
+        "p99": 20.900000000001455,
+        "max": 54.19999999999709,
+        "over50": 2,
+        "over100": 0
+      },
+      "walk": {
+        "n": 582,
+        "mean": 8.655670103092781,
+        "p50": 8.30000000000291,
+        "p95": 20.80000000000291,
+        "p99": 25,
+        "max": 41.80000000000291,
+        "over50": 0,
+        "over100": 0
+      },
+      "walkMovement": {
+        "netDistance": 6.2291666666667,
+        "maxDistance": 6.2291666666667,
+        "pathDistance": 6.2291666666667
+      },
+      "programQueries": 6,
+      "programQueryMs": 55.20000001043081,
+      "canvas": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1.3333333333333333
+      },
+      "scheme": "ark"
+    },
+    "lifecycle": {
+      "rounds": 3,
+      "mainBefore": {
+        "memory": {
+          "geometries": 60,
+          "textures": 32
+        },
+        "programs": 46,
+        "contextLost": false
+      },
+      "mainAfter": [
+        {
+          "memory": {
+            "geometries": 60,
+            "textures": 32
+          },
+          "programs": 46,
+          "contextLost": false
+        },
+        {
+          "memory": {
+            "geometries": 60,
+            "textures": 32
+          },
+          "programs": 46,
+          "contextLost": false
+        },
+        {
+          "memory": {
+            "geometries": 60,
+            "textures": 32
+          },
+          "programs": 46,
+          "contextLost": false
+        }
+      ],
+      "newGpuTextures": [
+        316,
+        316,
+        314
+      ],
+      "deletedGpuTextures": [
+        316,
+        316,
+        314
+      ],
+      "cpuNativeTextureObjects": [
+        677,
+        677,
+        677
+      ],
+      "ownedGpuTexturesAfter": [
+        0,
+        0,
+        0
+      ],
+      "cancellation": {
+        "pending": {
+          "leases": 3,
+          "ownedGpuTextures": 11,
+          "queue": 1
+        },
+        "afterCleanup": {
+          "leases": 0,
+          "ownedGpuTextures": 0,
+          "queue": 0,
+          "cleanupPending": false
+        },
+        "afterClearMain": {
+          "memory": {
+            "geometries": 60,
+            "textures": 32
+          },
+          "programs": 46,
+          "contextLost": false
+        }
+      }
+    },
+    "tests": {
+      "warmup": 24,
+      "inputAndRealCore": 12,
+      "workflow": 18,
+      "buildContractGroups": 7,
+      "repositoryOutput": "Checked 9763 files, 3576 assets, 1900.4 MiB.\nManifest, file sizes, server/tool syntax, and common credential patterns passed.\n"
+    }
+  },
+  "implementation": {
+    "layers": [
+      {
+        "name": "art-source/performance204/movement.cjs",
+        "sha256": "cced9b0863492609059b497cb335ac77eb78b07ffd5547d5a4b137ef0427c34e"
+      },
+      {
+        "name": "art-source/performance204/warmup.cjs",
+        "sha256": "238eac09b53f5a41f8dc661571b61e1108b87fc3733b7669fae3f7773215a907"
+      }
+    ],
+    "materialLeaseLimit": 48,
+    "softBudgetMs": 6000,
+    "newGpuTexturesReleasedOnClear": true,
+    "existingCpuTextureCachePreserved": true,
+    "mobileWarmupEnabled": false,
+    "onlineWarmupEnabled": false,
+    "shaderValidationDisabled": false,
+    "combatCoreChanged": false,
+    "configurationChanged": false,
+    "serverChanged": false,
+    "mapOrCollisionsChanged": false,
+    "artAudioAssetBytesChanged": false,
+    "snapshotCacheInjected": false
+  },
+  "evidence": {
+    "baselineLOL": {
+      "path": "reports/perf002/ab-a3-lol/report.json",
+      "sha256": "750bed3469c55e37265af1ded5bb00afadeace85aeb8cedd76092ee45c1832e0",
+      "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+    },
+    "baselineWASD": {
+      "path": "reports/perf002/ab-a1-ark/report.json",
+      "sha256": "b1a749e2a67d161ed2ca43f4ae31028fc58acf655fc81576c3846d3c952a64ed",
+      "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+    },
+    "candidateLOL": {
+      "path": "reports/perf002/ab-b6-lol/report.json",
+      "sha256": "c512b4c06bcfc2ecc4a32d4ea9a019515152b70cb96058a1aaea927cd0dbfe9e",
+      "kind": "report",
+      "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+    },
+    "candidateWASD": {
+      "path": "reports/perf002/ab-b6-ark/report.json",
+      "sha256": "992c064a85998976ebc237b889ae366529b0454a6a86942e1fd85113af8d8207",
+      "kind": "report",
+      "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+    },
+    "lifecycle": {
+      "path": "reports/perf002/lifecycle-b6-01/summary.json",
+      "sha256": "3806aee6e49e7f259c6d87ce758a23bece6b231597b66ff246c8b3ba848ec870",
+      "kind": "report",
+      "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+    },
+    "lifecycleRaw": {
+      "path": "reports/perf002/lifecycle-b6-01/report.json",
+      "sha256": "97f6cc7c7c5e1f0d9b5afba83d53ec9902efb068b62f79f3163761c687530f04",
+      "kind": "report",
+      "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+    },
+    "unit": {
+      "path": "reports/perf002/unit-b6.json",
+      "sha256": "bd025af4668277eefeb7e4d48ad67f858648f3bb9587d913f76df0062ae47e42",
+      "kind": "report",
+      "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+    },
+    "movement": {
+      "path": "reports/perf002/movement-candidate-b6.json",
+      "sha256": "592a66f130c4ac15162992f5b65d33f8168566177571aa944c45864c31ec12b0",
+      "kind": "report",
+      "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+    },
+    "buildContract": {
+      "path": "reports/perf002/build-contract-b6.json",
+      "sha256": "e23fe408479d7e1486b48965ae73e7ff59880e629e83e41e3031742654916af6",
+      "kind": "report",
+      "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+    },
+    "repository": {
+      "path": "reports/perf002/repository-check-b6.json",
+      "sha256": "f13dd95ff75e5bc6442b0f741495d57552f5fa0dd2014776fe7098859b82d910",
+      "kind": "report",
+      "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+    },
+    "normalEntryScreenshot": {
+      "path": "reports/perf002/ab-b6-lol/normal-game.png",
+      "sha256": "392c6717546a44a85f4b331b7722ace3eefa5d9485b2ecae980e6cc00f605422",
+      "kind": "image",
+      "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+    },
+    "preview": {
+      "path": "reports/perf002/local-preview-b6.json",
+      "sha256": "83653c475543e6c56520368587464cf30931bb622cc7f753b5a68d58e4c71d17",
+      "kind": "report",
+      "runtimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55"
+    },
+    "snapshotDecision": {
+      "path": "reports/perf002/snapshot-decision.json",
+      "sha256": "9d9e6f195ed7759b77d0ba419e6d9d93ab20e561f4e139366abae77821a7c282",
+      "injected": false
+    },
+    "handoff": {
+      "path": "docs/diagnostics/PERF-002.md",
+      "sha256": "d6c63167e2311aa1d504f73cf42b440e25fc372f9dae900d6078c1647ef8184d"
+    }
+  },
+  "normalEntryReview": {
+    "by": "Codex root",
+    "method": "visual",
+    "scope": "B6 LOL normal-game.png after actual movement only",
+    "note": "已查看正常局内截图，地图/角色/HUD正常显示，未见临时预热对象或遮罩残留；不外推全技能视觉/音频验收。"
+  },
+  "supersededAttempts": [
+    {
+      "path": "reports/perf002/ab-b1-lol/report.json",
+      "sha256": "a2cee8b8e2207451387760c19b69907dbd9915a16fd38e8981878aac7dd6a4a3",
+      "goalMet": false,
+      "reason": "Jian-only warmup left principal ~440ms stall"
+    },
+    {
+      "path": "reports/perf002/lifecycle-b5-01/report.json",
+      "sha256": "115f7a697cd6806bc3972a124cc3621aa5f3b1b8c766031d62d04d59545eda2a",
+      "goalMet": false,
+      "reason": "QA deterministic-covered assumption was invalid; diagnosis preserved separately"
+    },
+    {
+      "path": "reports/perf002/lifecycle-b5-resources-01/report.json",
+      "sha256": "7c0181fcf55eeaa5ef9379696c610372b6223409728a5b7e5228da49ed87f3d3",
+      "goalMet": false,
+      "reason": "actual late-cancel queue and GPU texture residency issues; corrected in B6 and retested"
+    }
+  ],
+  "limitations": [
+    "仅PC硬件固定合法阵容/画布、开局30秒与行走5秒；不代表所有干员/地图、低配、长局、PC原生包、安卓真机或满房WAN通过。",
+    "持续行走P95约20.8ms基本不变，主线程模拟/同步/渲染负担尚未系统性解决；本轮主要减少首次特效长停顿并修复LOL指令冲突。",
+    "当局专用自定义工厂及部分未保留行仍列为uncovered；酒神部分covered/uncovered归类变化原因未单独确认，相同718尝试集合不等于全部预热成功。",
+    "开局准备本机多约1.7至2.35秒；6秒为不能中断同步GPU调用的软预算。临时RGBA8纹理请求约74.7MB为逻辑分配，不是物理VRAM测量；手机和联机不进入此准备。",
+    "性能测试静音，normal-game.png仅有限正常对局画面检查，不构成全技能视听验收。资源/音效字节与基线相同，预热无额外播放；实际听音未新增验收。",
+    "同上下文clear/run为私人QA接缝；正常退出另测为文档reload。两者不混同，退休前景info旧计数不是物理显存计数。",
+    "候选内部仍2.0.3，performance204只是性能预览；未构建包、部署、清理文件或推送GitHub，正式发布门禁仍阻止复用已发布版本号。"
+  ]
+}

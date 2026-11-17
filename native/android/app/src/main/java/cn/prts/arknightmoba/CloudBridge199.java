@@ -54,8 +54,18 @@ public final class CloudBridge199 implements Closeable {
             if (paused) { reply(page, id, 503, "application/json", "{\"error\":\"应用已暂停，请恢复后重试\"}"); return; }
             if (!"request".equals(value.optString("kind")) || !"POST".equals(value.getString("method"))) throw new IllegalArgumentException("无效原生请求");
             JSONObject headers = value.optJSONObject("headers");
+            if (headers != null) {
+                java.util.Iterator<String> names = headers.keys();
+                while (names.hasNext()) {
+                    String name = names.next();
+                    if (!"authorization".equals(name) && !"x-ark-client-capabilities".equals(name))
+                        throw new IllegalArgumentException("不支持的云请求头");
+                    if (!(headers.get(name) instanceof String)) throw new IllegalArgumentException("请求头格式无效");
+                }
+            }
             String authorization = headers == null ? "" : headers.optString("authorization", "");
-            CloudProxy199.Request request = CloudProxy199.request("POST", value.getString("path"), authorization,
+            String capability = headers == null ? "" : headers.optString("x-ark-client-capabilities", "");
+            CloudProxy199.Request request = CloudProxy199.request("POST", value.getString("path"), authorization, capability,
                     value.optString("body", "").getBytes(StandardCharsets.UTF_8));
             Task task = new Task(id, page, request);
             if (tasks.putIfAbsent(id, task) != null) throw new IllegalArgumentException("请求编号已存在");
@@ -95,11 +105,14 @@ public final class CloudBridge199 implements Closeable {
         });
     }
     public WebResourceResponse intercept(String method, String path, String authorization) {
+        return intercept(method, path, authorization, "");
+    }
+    public WebResourceResponse intercept(String method, String path, String authorization, String capability) {
         if (!trusted || closed) return failure(403, "Forbidden");
         if (paused) return failure(503, "Service Unavailable");
         try {
             if (!"GET".equals(method)) return failure(405, "Method Not Allowed");
-            CloudProxy199.Exchange response = proxy.open(CloudProxy199.request(method, path, authorization, null));
+            CloudProxy199.Exchange response = proxy.open(CloudProxy199.request(method, path, authorization, capability, null));
             Map<String, String> headers = new HashMap<>(); headers.put("Cache-Control", "no-store");
             headers.put("X-Content-Type-Options", "nosniff"); headers.put("X-Accel-Buffering", "no");
             return new WebResourceResponse(response.mime, "UTF-8", response.status,

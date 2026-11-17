@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "id": "HEX-002",
+  "kind": "design-review-ready",
+  "passed": true,
+  "readyForUserReview": true,
+  "userApproved": false,
+  "implemented": false,
+  "date": "2026-11-16",
+  "createdAt": "2026-11-16T08:44:51.144Z",
+  "revision": "design-v2",
+  "subjects": {
+    "art-source/hex002/mode-rules.json": "5704b13a3410bce81d2d3f41ff955406bd2750baba5ad56faa531e81d346bf34",
+    "docs/design/hex-mode.md": "dfd91639fec491c704e3288808531593fa5b9a7724f14958f446e2b4464763fe",
+    "tools/export-hex002-review.cjs": "48b857c4007c3db56de2c0385a679137bbe719f6861cc3e568ef60c96a1bae20",
+    "art-source/hex001/catalog.json": "c5cd4957256fff2d4c104a4db118213dbe4454fe70837446883b6b026766741a",
+    "art-source/hex001/user-series-proposals-20261114.json": "628005772bb04972b55ac6e0f35979fd33b0abeded6f37c5c4e12fbbb1fef883",
+    "art-source/hex001/review.html": "3a24164cef30d3c5c4eb36097b38071c4c6bd21ae6cff0a2e25bfc18f267cd24",
+    "art-source/hex001/review.js": "59735fae848e5da2ac012ff9b0d44fc57e5e44d15eb153c6646da1572ad730cf",
+    "art-source/hex001/review.css": "e4d2b87b63c3a804d50491463cfd685051cb169f1a0f01601b5cd6948cea0337"
+  },
+  "confirmed": {
+    "maxSelectionsPerMatch": 6,
+    "openingSelection": true,
+    "selectionIntervalSeconds": 180,
+    "rounds": [
+      {
+        "id": "H1",
+        "atMatchSeconds": 0
+      },
+      {
+        "id": "H2",
+        "atMatchSeconds": 180
+      },
+      {
+        "id": "H3",
+        "atMatchSeconds": 360
+      },
+      {
+        "id": "H4",
+        "atMatchSeconds": 540
+      },
+      {
+        "id": "H5",
+        "atMatchSeconds": 720
+      },
+      {
+        "id": "H6",
+        "atMatchSeconds": 900
+      }
+    ],
+    "higherRarityIsLessLikely": true,
+    "rarities": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V",
+      "VI"
+    ],
+    "categories": [
+      {
+        "id": "covenant",
+        "label": "盟约类"
+      },
+      {
+        "id": "projectile",
+        "label": "投掷物替换类"
+      },
+      {
+        "id": "active",
+        "label": "额外技能类"
+      },
+      {
+        "id": "collectible",
+        "label": "藏品类"
+      }
+    ],
+    "cardArt": "卫戍协议可露希尔卡面；沿用原生卡框及徽记来源",
+    "separateOfflineEntry": true,
+    "onlineRoomModeSelectable": true
+  },
+  "supersedes": [
+    {
+      "source": "art-source/hex001/catalog.json#commonRules[2]",
+      "old": "发牌初案：4轮",
+      "new": "固定六次机会：0/3/6/9/12/15分钟，18分钟不再发牌",
+      "scope": "仅替代旧的四轮发牌初案；旧卡片、审核记录及其他约束保留"
+    },
+    {
+      "source": "art-source/hex001/catalog.json#commonRules[2].manual-rerolls",
+      "old": "少量刷新（旧提案）",
+      "new": "本稿建议首版不开放手动刷新；仍待审核，不把用户所说的刷新概率理解为已确认手动重抽",
+      "scope": "发牌规则建议；不影响旧卡片内容与反馈"
+    },
+    {
+      "source": "art-source/hex001/catalog.json#meta.rarities",
+      "old": "首批20张仅覆盖I–IV",
+      "new": "模式框架为I–VI；原20张仍是I–IV草案，不凭空补成六阶成品",
+      "scope": "框架沿用2026-11-14用户方向，不更改旧牌的稀有度"
+    }
+  ],
+  "scope": [
+    {
+      "category": "docs",
+      "targets": [
+        "hex-mode-design"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "docs/hex-mode-design/links-and-state/node/default",
+      "status": "passed",
+      "scope": "设定记录/导出/链接/台账，非游戏功能验收",
+      "evidence": [
+        {
+          "path": "reports/hex002/export-final.json",
+          "sha256": "92aeb3aec972844d2e26aeb918760914c01e8ec81b7d1fa944fc70dba35bb533",
+          "kind": "report"
+        },
+        {
+          "path": "reports/hex002/browser-final.json",
+          "sha256": "80a268e3a032f1ee04e76779fcaaf435b492a19eefa0ddabb16018a04ce7226d",
+          "kind": "report"
+        },
+        {
+          "path": "reports/hex002/game-unchanged-final.json",
+          "sha256": "07d0ea7403352d0514a68fb235c18df1f3abd5a8d8ecbb0e00583025ff3e6e1c",
+          "kind": "report"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "六轮0/3/6/9/12/15分钟，无第七轮",
+      "passed": true
+    },
+    {
+      "name": "六阶目标概率合计100且严格递减，明确未批准/未生效",
+      "passed": true
+    },
+    {
+      "name": "20张原稿与17个盟约阶级提案哈希保持",
+      "passed": true
+    },
+    {
+      "name": "旧20张独立审核页逐字节重建，存储键未改",
+      "passed": true
+    },
+    {
+      "name": "新审核页电脑/模拟手机表格无遮挡、反馈重载与JSON导出通过",
+      "passed": true
+    },
+    {
+      "name": "无外网请求、旧卡片链接可载入20项",
+      "passed": true
+    },
+    {
+      "name": "正式2.0.5冻结源码及祖先game字节完整性保持",
+      "passed": true
+    }
+  ],
+  "evidence": [
+    {
+      "path": "reports/hex002/export-final.json",
+      "sha256": "92aeb3aec972844d2e26aeb918760914c01e8ec81b7d1fa944fc70dba35bb533",
+      "kind": "report"
+    },
+    {
+      "path": "reports/hex002/browser-final.json",
+      "sha256": "80a268e3a032f1ee04e76779fcaaf435b492a19eefa0ddabb16018a04ce7226d",
+      "kind": "report"
+    },
+    {
+      "path": "reports/hex002/game-unchanged-final.json",
+      "sha256": "07d0ea7403352d0514a68fb235c18df1f3abd5a8d8ecbb0e00583025ff3e6e1c",
+      "kind": "report"
+    }
+  ],
+  "visualReview": {
+    "reviewer": "Codex primary agent",
+    "method": "view_image检查最终电脑/模拟手机首页、概率表及单机/联机流程六张截图",
+    "status": "passed",
+    "scope": "独立设定审核页，非游戏内入口或卡牌特效",
+    "htmlSHA256": "252f1b29183ab5a146012fef9c94aa0f8aff63a1a41f82db94b668c03cf87625",
+    "images": [
+      {
+        "path": "reports/hex002/pc-overview-final.png",
+        "sha256": "016e7bce4c31c6caf395191033dc586009206809d8c9b31724d0502dd14e7884"
+      },
+      {
+        "path": "reports/hex002/pc-probability-final.png",
+        "sha256": "c5dae0c83b41deb3fda3c9396fb5070136bb40dcff94345a4a33cfea65899878"
+      },
+      {
+        "path": "reports/hex002/pc-entry-final.png",
+        "sha256": "62d84a75822e11713d1214ecab9133a606e6e3771a69b8a14573a4c597d2202d"
+      },
+      {
+        "path": "reports/hex002/mobile-simulated-overview-final.png",
+        "sha256": "ca401d219380cf4bf3f0341f53ca2bf6d68080f40a3b9e4ed8c0c7fe047fded5"
+      },
+      {
+        "path": "reports/hex002/mobile-simulated-probability-final.png",
+        "sha256": "576b36d47fa53162efb536dd9958c50f0f8700bd4c5860d119abbd268bab985a"
+      },
+      {
+        "path": "reports/hex002/mobile-simulated-entry-final.png",
+        "sha256": "52376095b269ac7d4800d290a85951290e3e838e95d2a57e34e4908e820a7819"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "name": "海克斯模式_设定审核稿.html",
+      "bytes": 36219,
+      "sha256": "252f1b29183ab5a146012fef9c94aa0f8aff63a1a41f82db94b668c03cf87625",
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯模式设定审核\\海克斯模式_设定审核稿.html"
+    },
+    {
+      "name": "海克斯模式_完整规则.json",
+      "bytes": 8626,
+      "sha256": "5704b13a3410bce81d2d3f41ff955406bd2750baba5ad56faa531e81d346bf34",
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯模式设定审核\\海克斯模式_完整规则.json"
+    },
+    {
+      "name": "盟约系列_原始提案.json",
+      "bytes": 5211,
+      "sha256": "628005772bb04972b55ac6e0f35979fd33b0abeded6f37c5c4e12fbbb1fef883",
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯模式设定审核\\盟约系列_原始提案.json"
+    },
+    {
+      "name": "海克斯首批20项_审核稿.html",
+      "bytes": 260389,
+      "sha256": "e6c4e906d7798bd877d1b8a6c7cde7405a242f292fb5b8db491f9cf408052014",
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯模式设定审核\\海克斯首批20项_审核稿.html"
+    },
+    {
+      "name": "阅读说明.txt",
+      "bytes": 175,
+      "sha256": "d81176d34e58c2e48836a70200de46ee0684ae1553712ebb752357874c6beef8",
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯模式设定审核\\阅读说明.txt"
+    }
+  ],
+  "poolReady": false,
+  "rarityDraftCounts": [
+    4,
+    6,
+    6,
+    4,
+    0,
+    0
+  ],
+  "cardEffectsApproved": false,
+  "gameChanged": false,
+  "packagesBuilt": false,
+  "cloudDeployed": false,
+  "githubPushed": false,
+  "limitations": [
+    "概率/三选一/超时/模式锁定等补充规则是待审核建议。",
+    "当前卡池V/VI为空且部分角色合法选项不足，不可宣称具备六阶实战发牌。",
+    "未实现游戏入口/核心规则/同步/AI/观战；没有游戏、真机、平衡或性能验收。",
+    "独立审核页从维护源及原生徽记生成，不依赖本机忽略报告或旧导出作为构建输入。"
+  ]
+}

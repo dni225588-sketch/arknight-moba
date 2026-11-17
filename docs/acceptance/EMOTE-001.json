@@ -1,0 +1,1383 @@
+{
+  "schema": 1,
+  "id": "EMOTE-001",
+  "version": "2.0.4",
+  "status": "draft",
+  "preview": true,
+  "fingerprint": {
+    "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e",
+    "coreSHA256": "0c9d21b0b59134cfbe56c77f265504265bb217b9948b893558023b48570be42e",
+    "configSHA256": "e0b6e4d6de86836f7adbb3c43aab53a89f44f84d4a7304cf6f243848f716d73e",
+    "manifestSHA256": "4628e5a01db2e85cfe0e42b2bfb39ba5a4ec76efc38ab0dc0e747ede631693cb",
+    "inventorySHA256": "8d64c885aad4da8e56594d59d0026d0b1313874d2d97559c34c8c43af931a94f",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "talulah202-v1-0c9d21b0b59134cf-e0b6e4d6de86836f"
+  },
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "scope": [
+    {
+      "category": "ui-layout",
+      "targets": [
+        "emote-picker"
+      ],
+      "requirements": [
+        "EMOTE-001-R1"
+      ]
+    },
+    {
+      "category": "rules",
+      "targets": [
+        "emote-authority"
+      ],
+      "requirements": [
+        "EMOTE-001-R2"
+      ]
+    },
+    {
+      "category": "network",
+      "targets": [
+        "emote-sync"
+      ],
+      "requirements": [
+        "EMOTE-001-R3"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "ui-layout/emote-picker/normal-entry/pc/prts",
+      "category": "ui-layout",
+      "target": "emote-picker",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "/root/emote_assets",
+        "method": "visual",
+        "note": "独立审看实际B3正常入口图：加载、菜单、部署不出现表情栏；作战显示入口。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "browser": "Headless Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "renderer": "unverified",
+        "entry": "normal menu -> operator card -> training",
+        "physicalAndroid": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/ui-b3/report.json",
+          "sha256": "d2b587623950c289401665fc021765b4266659a4ccb5cefabec3bb0e3fdb37df",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/visual-review-b3.json",
+          "sha256": "def8ffc4a9bd2195bac6d0b0cf4b87af5f62ffb8fee8052f17ed5bc2fbd6632f",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-prts-loading.png",
+          "sha256": "e99af654edc6b855a03bd4f601db976dfefff50b6b2d00b0d677f3116b51cabd",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-prts-menu.png",
+          "sha256": "d7a7d6753007afb45e34cd535d92c0863c30365673e3ea03701141a8b7df6a24",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-prts-deployment.png",
+          "sha256": "a5cddcb2829b2b7f974b7e190ef070fb08cd3e8f3ee6ab3e8d49fc28620c5e4a",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-prts-warmup.png",
+          "sha256": "76bb8aade842c54243c4c03e44d9ba9dc8459b8d9d83ebe089c2ecdc3dda840d",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-prts-playing-zero.png",
+          "sha256": "c00a3c19109e1b12bbe47e00ac4b5082d3adc0ce52e051404ffcd32b029316cf",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "regressionContexts": [
+        "pc-wisdel-prts",
+        "mobile-simulated-wisdel-prts"
+      ]
+    },
+    {
+      "id": "ui-layout/emote-picker/normal-entry/pc/industrial",
+      "category": "ui-layout",
+      "target": "emote-picker",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "/root/emote_assets",
+        "method": "visual",
+        "note": "独立审看实际B3正常入口图：加载、菜单、部署不出现表情栏；作战显示入口。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "browser": "Headless Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "renderer": "unverified",
+        "entry": "normal menu -> operator card -> training",
+        "physicalAndroid": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/ui-b3/report.json",
+          "sha256": "d2b587623950c289401665fc021765b4266659a4ccb5cefabec3bb0e3fdb37df",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/visual-review-b3.json",
+          "sha256": "def8ffc4a9bd2195bac6d0b0cf4b87af5f62ffb8fee8052f17ed5bc2fbd6632f",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-industrial-loading.png",
+          "sha256": "d6d42f74e27753ee7407412c7bd1655ea9b963effec6d57d6a2f9417d9e1638a",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-industrial-menu.png",
+          "sha256": "4093196f6a3844301415f80bf7c41f8ca26a0dea937609c51b86460e228e4cef",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-industrial-deployment.png",
+          "sha256": "8e122224e5134030e3ac53fb0cbc7643057679e1cc150419f72ded5409780468",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-industrial-warmup.png",
+          "sha256": "946c93ac216ffd840b88e65bde6807452ea4167c682063f1814be857cb125ca1",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-industrial-playing-zero.png",
+          "sha256": "893c3eaa5b4a350cf7625f1e5f0cedc6690f4c6a257d90de9feb5d790882b74d",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false
+    },
+    {
+      "id": "ui-layout/emote-picker/normal-entry/pc/champion",
+      "category": "ui-layout",
+      "target": "emote-picker",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "/root/emote_assets",
+        "method": "visual",
+        "note": "独立审看实际B3正常入口图：加载、菜单、部署不出现表情栏；作战显示入口。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "browser": "Headless Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "renderer": "unverified",
+        "entry": "normal menu -> operator card -> training",
+        "physicalAndroid": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/ui-b3/report.json",
+          "sha256": "d2b587623950c289401665fc021765b4266659a4ccb5cefabec3bb0e3fdb37df",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/visual-review-b3.json",
+          "sha256": "def8ffc4a9bd2195bac6d0b0cf4b87af5f62ffb8fee8052f17ed5bc2fbd6632f",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-champion-loading.png",
+          "sha256": "561ad5f71449f10556d005778412e5a4ce94a355a19109e20147098716fa1cfb",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-champion-menu.png",
+          "sha256": "d0be25e2827283d3dfc5da3f964ce383d70dfef20f6e4e8015e0ac75e45d7cd3",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-champion-deployment.png",
+          "sha256": "8294036689fde79f8e947a299634a428dce6d2f998d4138160e9f18873906a1c",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-champion-warmup.png",
+          "sha256": "cbeeb067877354a4b12acfeff515f978f601960d80a5ebfc21972b87e6fddb3d",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-champion-playing-zero.png",
+          "sha256": "07811a78fcbf0ced86052ff4a433fa920329050f1fa16fdefc383ceb68ff47ff",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false
+    },
+    {
+      "id": "ui-layout/emote-picker/normal-entry/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "emote-picker",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "/root/emote_assets",
+        "method": "visual",
+        "note": "独立审看实际B3正常入口图：加载、菜单、部署不出现表情栏；作战显示入口。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Headless Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "renderer": "unverified",
+        "entry": "normal menu -> operator card -> training",
+        "physicalAndroid": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/ui-b3/report.json",
+          "sha256": "d2b587623950c289401665fc021765b4266659a4ccb5cefabec3bb0e3fdb37df",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/visual-review-b3.json",
+          "sha256": "def8ffc4a9bd2195bac6d0b0cf4b87af5f62ffb8fee8052f17ed5bc2fbd6632f",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-prts-loading.png",
+          "sha256": "a2ba1855e4e48eb71ffac5327f37558740814535186d3f7d8ff658506cd1276c",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-prts-menu.png",
+          "sha256": "7fd06d6ff5a612a83c2aeb52672d6973d4becfd0f40de2d1549bc3fd20eb8a76",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-prts-deployment.png",
+          "sha256": "45875981536351c64294d71211d506ed903b8de11907f3b501a749aa47cbce56",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-prts-playing-zero.png",
+          "sha256": "499fa2c39aa069af1022342f27f71710edd5713e12df623564640ac9fae28cfd",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "regressionContexts": [
+        "pc-wisdel-prts",
+        "mobile-simulated-wisdel-prts"
+      ]
+    },
+    {
+      "id": "ui-layout/emote-picker/normal-entry/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "emote-picker",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "/root/emote_assets",
+        "method": "visual",
+        "note": "独立审看实际B3正常入口图：加载、菜单、部署不出现表情栏；作战显示入口。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Headless Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "renderer": "unverified",
+        "entry": "normal menu -> operator card -> training",
+        "physicalAndroid": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/ui-b3/report.json",
+          "sha256": "d2b587623950c289401665fc021765b4266659a4ccb5cefabec3bb0e3fdb37df",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/visual-review-b3.json",
+          "sha256": "def8ffc4a9bd2195bac6d0b0cf4b87af5f62ffb8fee8052f17ed5bc2fbd6632f",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-industrial-loading.png",
+          "sha256": "77e6fdd42bc9db06bbbbe67bd1b0c934837153187c3cf3fc42db2ac493802709",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-industrial-menu.png",
+          "sha256": "d05edc9f5e1a12b3b39d2eeec2d8a507590f21a22e8d72db0daca30138deacdb",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-industrial-deployment.png",
+          "sha256": "e063d9057b8000b1537ab24dc70234a3bfffc2c0b9f98c68378fde2291d436b1",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-industrial-playing-zero.png",
+          "sha256": "eaacd0675134dc599003bbccd19f3527076acea783a9d4d55929fc0bbcaa31df",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false
+    },
+    {
+      "id": "ui-layout/emote-picker/normal-entry/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "emote-picker",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "/root/emote_assets",
+        "method": "visual",
+        "note": "独立审看实际B3正常入口图：加载、菜单、部署不出现表情栏；作战显示入口。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Headless Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "renderer": "unverified",
+        "entry": "normal menu -> operator card -> training",
+        "physicalAndroid": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/ui-b3/report.json",
+          "sha256": "d2b587623950c289401665fc021765b4266659a4ccb5cefabec3bb0e3fdb37df",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/visual-review-b3.json",
+          "sha256": "def8ffc4a9bd2195bac6d0b0cf4b87af5f62ffb8fee8052f17ed5bc2fbd6632f",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-champion-loading.png",
+          "sha256": "77e6fdd42bc9db06bbbbe67bd1b0c934837153187c3cf3fc42db2ac493802709",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-champion-menu.png",
+          "sha256": "a4c2d15052059c5c49b07e32bf2585d53cf4029309aeb9a5100756d38aba9e22",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-champion-deployment.png",
+          "sha256": "90b53e6db5fec2a84ce7edd6aaa2dec6e85d9614ac27152e1e3161f425877408",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-champion-playing-zero.png",
+          "sha256": "653879765937e33cc9fe6f7e555130cc7acad67e7f788e7cd4879a565556de88",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false
+    },
+    {
+      "id": "ui-layout/emote-picker/scale-and-overlap/pc/prts",
+      "category": "ui-layout",
+      "target": "emote-picker",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "/root/emote_assets",
+        "method": "visual",
+        "note": "独立审看实际B3选择框、原生表情气泡与技能区/自身血蓝条避让；PRTS手机另含训练6级、390/360高度。仅确认捕获范围。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "browser": "Headless Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "renderer": "unverified",
+        "entry": "normal menu -> operator card -> training",
+        "physicalAndroid": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/ui-b3/report.json",
+          "sha256": "d2b587623950c289401665fc021765b4266659a4ccb5cefabec3bb0e3fdb37df",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/visual-review-b3.json",
+          "sha256": "def8ffc4a9bd2195bac6d0b0cf4b87af5f62ffb8fee8052f17ed5bc2fbd6632f",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-prts-palette.png",
+          "sha256": "5954b7640efa15e08db71e21a199b1dbaeed7d02afd67523954efea6912e4f4b",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-prts-emote-0.png",
+          "sha256": "63f3971d51b91a0faebefb128731e34577612fe71522fde145b3c7e32b4543a5",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-prts-emote-1.png",
+          "sha256": "d4a36cac8caa03fb6777b90f2098a29a8260908aa1eac0f6035c1ae089657f5d",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-prts-emote-2.png",
+          "sha256": "96208999521aa441dca36ca75fd2884d8b4a69f128c527d30480a937eb065882",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-prts-emote-3.png",
+          "sha256": "5dc4b9bc78ed7de35a3977234f6de10d2f546b985caff707ce8e8c6cf6164d5e",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-prts-emote-4.png",
+          "sha256": "02136a7f2d78adf64c1a9e53f461905e380df7136e51e08b39ffdb142b078460",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-prts-emote-5.png",
+          "sha256": "ebe4eaf9e39f767df067ff037b9aa79a0198afdbf79b65704a5a5347bbe1fe1e",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-prts-expired.png",
+          "sha256": "e3a966592ab86ac528996e60308c0b43e7a28e2d62d8154337bd6207429de113",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-prts-learned.png",
+          "sha256": "3ce978391a6423115dc8741147ce6f456c838aef9c8b344a8a09ca9cccaf0d19",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "regressionContexts": [
+        "pc-wisdel-prts",
+        "mobile-simulated-wisdel-prts"
+      ]
+    },
+    {
+      "id": "ui-layout/emote-picker/scale-and-overlap/pc/industrial",
+      "category": "ui-layout",
+      "target": "emote-picker",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "/root/emote_assets",
+        "method": "visual",
+        "note": "独立审看实际B3选择框、原生表情气泡与技能区/自身血蓝条避让；PRTS手机另含训练6级、390/360高度。仅确认捕获范围。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "browser": "Headless Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "renderer": "unverified",
+        "entry": "normal menu -> operator card -> training",
+        "physicalAndroid": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/ui-b3/report.json",
+          "sha256": "d2b587623950c289401665fc021765b4266659a4ccb5cefabec3bb0e3fdb37df",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/visual-review-b3.json",
+          "sha256": "def8ffc4a9bd2195bac6d0b0cf4b87af5f62ffb8fee8052f17ed5bc2fbd6632f",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-industrial-palette.png",
+          "sha256": "d6b62342831192bfe1965d597b469a6d042ad8aed88ea88f4f389744c9a92334",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-industrial-emote-0.png",
+          "sha256": "75b3a275857cb992d56c9cd6216e4931a96af7df0a895a575757ccb7af273ecb",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-industrial-expired.png",
+          "sha256": "c2d8b6b6c3d3abf3f37bfc32d2d4ebf0756aace536deb907c12ef20982233c50",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-industrial-learned.png",
+          "sha256": "48cb8467a6ae99fabb75c4883165f6daa586fe893223e8c4037c7d8ed09dbe12",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false
+    },
+    {
+      "id": "ui-layout/emote-picker/scale-and-overlap/pc/champion",
+      "category": "ui-layout",
+      "target": "emote-picker",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "/root/emote_assets",
+        "method": "visual",
+        "note": "独立审看实际B3选择框、原生表情气泡与技能区/自身血蓝条避让；PRTS手机另含训练6级、390/360高度。仅确认捕获范围。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "browser": "Headless Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "renderer": "unverified",
+        "entry": "normal menu -> operator card -> training",
+        "physicalAndroid": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/ui-b3/report.json",
+          "sha256": "d2b587623950c289401665fc021765b4266659a4ccb5cefabec3bb0e3fdb37df",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/visual-review-b3.json",
+          "sha256": "def8ffc4a9bd2195bac6d0b0cf4b87af5f62ffb8fee8052f17ed5bc2fbd6632f",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-champion-palette.png",
+          "sha256": "a3b680a1a66b6d2771cbbefec38b25d124ef0f4d116b9d54c25d1e7a208fcc56",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-champion-emote-0.png",
+          "sha256": "15b6c3a959e8bccbb08a51ce00ac857f6d1134c443c785df99969bbce2afb0d4",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-champion-expired.png",
+          "sha256": "d6154638222c1ce414fb0e053db378f78280f7d2bd5f3afd8947a57925fb44f4",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/pc-talulah-champion-learned.png",
+          "sha256": "99f6ebd097b9fb1e17d289487375eb34cd15b84d7458a921092f41f5e333b11f",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false
+    },
+    {
+      "id": "ui-layout/emote-picker/scale-and-overlap/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "emote-picker",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "/root/emote_assets",
+        "method": "visual",
+        "note": "独立审看实际B3选择框、原生表情气泡与技能区/自身血蓝条避让；PRTS手机另含训练6级、390/360高度。仅确认捕获范围。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Headless Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "renderer": "unverified",
+        "entry": "normal menu -> operator card -> training",
+        "physicalAndroid": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/ui-b3/report.json",
+          "sha256": "d2b587623950c289401665fc021765b4266659a4ccb5cefabec3bb0e3fdb37df",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/visual-review-b3.json",
+          "sha256": "def8ffc4a9bd2195bac6d0b0cf4b87af5f62ffb8fee8052f17ed5bc2fbd6632f",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-prts-palette.png",
+          "sha256": "7f1412dab9c2e0a152546e8bc3d8b03ca645da5e879335bfceb43b82a66b200b",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-prts-emote-2.png",
+          "sha256": "51c2a792d7ec09784a571d1f104cc37ff5d69ca153e2a83b3f7b0b910fe95db1",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-prts-expired.png",
+          "sha256": "5eec6dbdfc4c3d8edf5d152ad57c532564eaf845545ca19eddc0aa93b8731340",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-prts-learned.png",
+          "sha256": "82783808f6c48ae304cd0cfa0d957e0f1e9ad226dbd41234973546ea2a93f73a",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-prts-level6-h390-palette.png",
+          "sha256": "021acd311db34e51a8fd450282fbb927ec049eb56b6b2bd025e9a2c5501ca4c5",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-prts-level6-h360-palette.png",
+          "sha256": "023d94d457551f1cd4087ea2552155565e77d022205d679e199b2f0bd8a20234",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "regressionContexts": [
+        "pc-wisdel-prts",
+        "mobile-simulated-wisdel-prts"
+      ]
+    },
+    {
+      "id": "ui-layout/emote-picker/scale-and-overlap/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "emote-picker",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "/root/emote_assets",
+        "method": "visual",
+        "note": "独立审看实际B3选择框、原生表情气泡与技能区/自身血蓝条避让；PRTS手机另含训练6级、390/360高度。仅确认捕获范围。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Headless Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "renderer": "unverified",
+        "entry": "normal menu -> operator card -> training",
+        "physicalAndroid": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/ui-b3/report.json",
+          "sha256": "d2b587623950c289401665fc021765b4266659a4ccb5cefabec3bb0e3fdb37df",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/visual-review-b3.json",
+          "sha256": "def8ffc4a9bd2195bac6d0b0cf4b87af5f62ffb8fee8052f17ed5bc2fbd6632f",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-industrial-palette.png",
+          "sha256": "dc257cc9bba4a393a3920a41daf609b7e2023ec3bb8626a6dce319291e8010ce",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-industrial-emote-2.png",
+          "sha256": "64729df6e73784d67d514227de9240ca362b402d58961e0323584c2f370d701b",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-industrial-expired.png",
+          "sha256": "f1a8970c55b2c21706d81db6e81f862f4cc19bfb0cac0e698350901b3db85c19",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-industrial-learned.png",
+          "sha256": "905b25b154e15c8acdd3cd283cbd718cd0533aa886a6d8b18be4915830c4aa16",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false
+    },
+    {
+      "id": "ui-layout/emote-picker/scale-and-overlap/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "emote-picker",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "/root/emote_assets",
+        "method": "visual",
+        "note": "独立审看实际B3选择框、原生表情气泡与技能区/自身血蓝条避让；PRTS手机另含训练6级、390/360高度。仅确认捕获范围。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Headless Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "renderer": "unverified",
+        "entry": "normal menu -> operator card -> training",
+        "physicalAndroid": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/ui-b3/report.json",
+          "sha256": "d2b587623950c289401665fc021765b4266659a4ccb5cefabec3bb0e3fdb37df",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/visual-review-b3.json",
+          "sha256": "def8ffc4a9bd2195bac6d0b0cf4b87af5f62ffb8fee8052f17ed5bc2fbd6632f",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-champion-palette.png",
+          "sha256": "f3c8a318db32fb7d63ac17ccfabf15eea420332585abc879eb414ba635cd859c",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-champion-emote-2.png",
+          "sha256": "240ed7f66ccaf1988a67daaef9bb717ec143ac2d58d50fbbec030beada4eda76",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-champion-expired.png",
+          "sha256": "ea53b9b1b669a48123c6fc57a5885839f99ec4990d66808424b7f9f3fa868166",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/mobile-simulated-talulah-champion-learned.png",
+          "sha256": "53d6a6293f4032b7bdfdf58aff0dd7e282746b3745204ecec3e60b6765de712a",
+          "kind": "image",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false
+    },
+    {
+      "id": "ui-layout/emote-picker/keyboard-and-touch/pc/prts",
+      "category": "ui-layout",
+      "target": "emote-picker",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "browser": "Headless Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "renderer": "unverified",
+        "entry": "normal menu -> operator card -> training",
+        "physicalAndroid": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/ui-b3/report.json",
+          "sha256": "d2b587623950c289401665fc021765b4266659a4ccb5cefabec3bb0e3fdb37df",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "note": "真实M/Esc/点击外部、六选一/冷却；原生mouseup冒泡、焦点释放。普通干员PRTS另真实Ctrl+Q加点并Q/Q施法。",
+      "regressionContexts": [
+        "pc-wisdel-prts",
+        "mobile-simulated-wisdel-prts"
+      ]
+    },
+    {
+      "id": "ui-layout/emote-picker/keyboard-and-touch/pc/industrial",
+      "category": "ui-layout",
+      "target": "emote-picker",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "browser": "Headless Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "renderer": "unverified",
+        "entry": "normal menu -> operator card -> training",
+        "physicalAndroid": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/ui-b3/report.json",
+          "sha256": "d2b587623950c289401665fc021765b4266659a4ccb5cefabec3bb0e3fdb37df",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "note": "真实M/Esc/点击外部、六选一/冷却；原生mouseup冒泡、焦点释放。普通干员PRTS另真实Ctrl+Q加点并Q/Q施法。"
+    },
+    {
+      "id": "ui-layout/emote-picker/keyboard-and-touch/pc/champion",
+      "category": "ui-layout",
+      "target": "emote-picker",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "browser": "Headless Edge 157.0.4341.46",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "renderer": "unverified",
+        "entry": "normal menu -> operator card -> training",
+        "physicalAndroid": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/ui-b3/report.json",
+          "sha256": "d2b587623950c289401665fc021765b4266659a4ccb5cefabec3bb0e3fdb37df",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "note": "真实M/Esc/点击外部、六选一/冷却；原生mouseup冒泡、焦点释放。普通干员PRTS另真实Ctrl+Q加点并Q/Q施法。"
+    },
+    {
+      "id": "ui-layout/emote-picker/keyboard-and-touch/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "emote-picker",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Headless Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "renderer": "unverified",
+        "entry": "normal menu -> operator card -> training",
+        "physicalAndroid": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/ui-b3/report.json",
+          "sha256": "d2b587623950c289401665fc021765b4266659a4ccb5cefabec3bb0e3fdb37df",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "note": "真实触摸选择、冷却和关闭；先取得攻击触摸所有权，再拖到表情按钮释放，确认全局touchend与所有权清除。",
+      "regressionContexts": [
+        "pc-wisdel-prts",
+        "mobile-simulated-wisdel-prts"
+      ]
+    },
+    {
+      "id": "ui-layout/emote-picker/keyboard-and-touch/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "emote-picker",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Headless Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "renderer": "unverified",
+        "entry": "normal menu -> operator card -> training",
+        "physicalAndroid": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/ui-b3/report.json",
+          "sha256": "d2b587623950c289401665fc021765b4266659a4ccb5cefabec3bb0e3fdb37df",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "note": "真实触摸选择、冷却和关闭；先取得攻击触摸所有权，再拖到表情按钮释放，确认全局touchend与所有权清除。"
+    },
+    {
+      "id": "ui-layout/emote-picker/keyboard-and-touch/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "emote-picker",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Headless Edge 157.0.4341.46",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "renderer": "unverified",
+        "entry": "normal menu -> operator card -> training",
+        "physicalAndroid": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/ui-b3/report.json",
+          "sha256": "d2b587623950c289401665fc021765b4266659a4ccb5cefabec3bb0e3fdb37df",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "note": "真实触摸选择、冷却和关闭；先取得攻击触摸所有权，再拖到表情按钮释放，确认全局touchend与所有权清除。"
+    },
+    {
+      "id": "rules/emote-authority/server-core/logic/default",
+      "category": "rules",
+      "target": "emote-authority",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "engines": "actual installed server-core and embedded-core",
+        "node": "22.14.0"
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/core-b3.json",
+          "sha256": "081af9f4c2214dd753948616ee9fdaca7cd32427b19df94d6bd451155f87ee25",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "note": "实际B3两内核各11项：白名单/时长/CD/无战斗副作用/真实视野过滤/死亡断开结束与房间隔离。"
+    },
+    {
+      "id": "rules/emote-authority/embedded-core/logic/default",
+      "category": "rules",
+      "target": "emote-authority",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "engines": "actual installed server-core and embedded-core",
+        "node": "22.14.0"
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/core-b3.json",
+          "sha256": "081af9f4c2214dd753948616ee9fdaca7cd32427b19df94d6bd451155f87ee25",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "note": "实际B3两内核各11项：白名单/时长/CD/无战斗副作用/真实视野过滤/死亡断开结束与房间隔离。"
+    },
+    {
+      "id": "rules/emote-authority/rank-growth/logic/default",
+      "category": "rules",
+      "target": "emote-authority",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "engines": "actual installed server-core and embedded-core",
+        "node": "22.14.0"
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/core-b3.json",
+          "sha256": "081af9f4c2214dd753948616ee9fdaca7cd32427b19df94d6bd451155f87ee25",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/ui-b3/report.json",
+          "sha256": "d2b587623950c289401665fc021765b4266659a4ccb5cefabec3bb0e3fdb37df",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "note": "表情本身没有等级成长。验证其不改变技能等级/点数/资源，真实普通Q学习施放及手机训练升6级既有等级UI正常；不虚构表情等级。"
+    },
+    {
+      "id": "rules/emote-authority/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "emote-authority",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "engines": "actual installed server-core and embedded-core",
+        "node": "22.14.0"
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/core-b3.json",
+          "sha256": "081af9f4c2214dd753948616ee9fdaca7cd32427b19df94d6bd451155f87ee25",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "note": "实际B3两内核各11项：白名单/时长/CD/无战斗副作用/真实视野过滤/死亡断开结束与房间隔离。"
+    },
+    {
+      "id": "network/emote-sync/command-and-delta/loopback/default",
+      "category": "network",
+      "target": "emote-sync",
+      "surface": "command-and-delta",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback",
+        "server": "actual B3 publicMode HTTP/SSE",
+        "clients": "2 authenticated same-team clients + 1 read-only delayed spectator",
+        "WAN": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/network-b3/report.json",
+          "sha256": "b3614a61d2b8d6d41c3496724c2342cfa1b2e1f901a3f4b249b0ec574a3383d9",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false
+    },
+    {
+      "id": "network/emote-sync/visibility/loopback/default",
+      "category": "network",
+      "target": "emote-sync",
+      "surface": "visibility",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback",
+        "server": "actual B3 publicMode HTTP/SSE",
+        "clients": "2 authenticated same-team clients + 1 read-only delayed spectator",
+        "WAN": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/network-b3/report.json",
+          "sha256": "b3614a61d2b8d6d41c3496724c2342cfa1b2e1f901a3f4b249b0ec574a3383d9",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        },
+        {
+          "path": "reports/emote001/core-b3.json",
+          "sha256": "081af9f4c2214dd753948616ee9fdaca7cd32427b19df94d6bd451155f87ee25",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "note": "本地公开端点按认证主体获取快照；敌方雾中表情不泄露由两个实际内核的真实fog过滤检查证明。未做云端敌对双浏览器渲染。"
+    },
+    {
+      "id": "network/emote-sync/control-expiry/loopback/default",
+      "category": "network",
+      "target": "emote-sync",
+      "surface": "control-expiry",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback",
+        "server": "actual B3 publicMode HTTP/SSE",
+        "clients": "2 authenticated same-team clients + 1 read-only delayed spectator",
+        "WAN": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/network-b3/report.json",
+          "sha256": "b3614a61d2b8d6d41c3496724c2342cfa1b2e1f901a3f4b249b0ec574a3383d9",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false
+    },
+    {
+      "id": "network/emote-sync/reconnect/loopback/default",
+      "category": "network",
+      "target": "emote-sync",
+      "surface": "reconnect",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback",
+        "server": "actual B3 publicMode HTTP/SSE",
+        "clients": "2 authenticated same-team clients + 1 read-only delayed spectator",
+        "WAN": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/network-b3/report.json",
+          "sha256": "b3614a61d2b8d6d41c3496724c2342cfa1b2e1f901a3f4b249b0ec574a3383d9",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false
+    },
+    {
+      "id": "network/emote-sync/spectator/loopback/default",
+      "category": "network",
+      "target": "emote-sync",
+      "surface": "spectator",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback",
+        "server": "actual B3 publicMode HTTP/SSE",
+        "clients": "2 authenticated same-team clients + 1 read-only delayed spectator",
+        "WAN": false
+      },
+      "evidence": [
+        {
+          "path": "reports/emote001/network-b3/report.json",
+          "sha256": "b3614a61d2b8d6d41c3496724c2342cfa1b2e1f901a3f4b249b0ec574a3383d9",
+          "kind": "report",
+          "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "note": "实际观战收到了延迟表情，测得10153ms，不能提交指令；未做观战浏览器视觉验收。"
+    }
+  ],
+  "limitations": [
+    "本轮完成本地开发候选，不重发已发布2.0.4，不构建PC/Android安装包、不部署云端、不推送GitHub。",
+    "电脑UI为Headless Edge 157.0.4341.46 1440×900；触摸为844×390模拟手机，PRTS另测844×360与真实训练6级加点按钮。不是安卓真机或硬件性能验收。",
+    "联机证据为实际候选public模式的本机HTTP/SSE、两个同队认证测试客户端和一个延时观战；并非WAN、压力容量或云端实机验收。",
+    "未新增或验收音效；表情保持静音，原有声音资源保持。",
+    "视觉仅证明已审看画面中的操作控件及自身血蓝条避让；短暂选择面板可覆盖部分非交互世界标签。",
+    "PC释放回归证明mouseup正常向全局冒泡且无残留，但该PC样本未维持legacy hold38=true；手机已真实取得攻击触摸并在表情按钮上释放。",
+    "网络展示以现有可见性快照和延时观战数据验收；本轮没有在线浏览器双客户端/观战渲染实看或完整回放验收。"
+  ],
+  "localValidationStatus": "passed",
+  "releaseApproval": false,
+  "completedAt": "2026-11-14T08:18:52.422Z",
+  "supplementaryReports": [
+    {
+      "path": "reports/emote001/assembly-b3.json",
+      "sha256": "61b670263823789920c22dd0966ed70897891dd2c38dc54e44e540994d44dee5",
+      "kind": "report",
+      "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+    },
+    {
+      "path": "reports/emote001/preview-host-b3.json",
+      "sha256": "7004a6d36c999555bd084bf0bd96bf02831b7a1fc2b0c141bd5d088820d8e203",
+      "kind": "report",
+      "runtimeSHA256": "7277127c79a940ee0e949f18a5d2cae52079fc52b98136ae22456ad5ff4e9d3e"
+    }
+  ]
+}

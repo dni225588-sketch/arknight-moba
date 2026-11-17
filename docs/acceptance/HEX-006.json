@@ -1,0 +1,1224 @@
+{
+  "schema": 1,
+  "id": "HEX-006-preview",
+  "version": "2.0.6",
+  "status": "draft",
+  "fingerprint": {
+    "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d",
+    "coreSHA256": "2d0876417d1523f05d5a8ce1611079deef6722e59f28b1a27965e40fb4088e4a",
+    "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+    "manifestSHA256": "95d0c1a60af44f550bcded43f15335ba4599a17b9779841193bc22cb92d4869f",
+    "inventorySHA256": "872e0e8777ca234a79704a5a1e872730edfb9f99a1f545d65d2f274e2a257891",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "hex206-v1-2d0876417d1523f0-c4b2bb935908db8e"
+  },
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "scope": [
+    {
+      "category": "rules",
+      "targets": [
+        "hex-mode-core"
+      ]
+    },
+    {
+      "category": "ui-layout",
+      "targets": [
+        "hex-mode-ui"
+      ]
+    },
+    {
+      "category": "network",
+      "targets": [
+        "hex-mode-network"
+      ]
+    },
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "hex-mode-effects"
+      ]
+    },
+    {
+      "category": "docs",
+      "targets": [
+        "hex-mode-core"
+      ]
+    }
+  ],
+  "requirements": [
+    "HEX-006-R1",
+    "HEX-006-R2",
+    "HEX-006-R3",
+    "HEX-006-R4",
+    "HEX-006-R5",
+    "HEX-006-R6",
+    "HEX-006-R7",
+    "HEX-006-R8"
+  ],
+  "cases": [
+    {
+      "id": "rules/hex-mode-core/server-core/logic/default",
+      "category": "rules",
+      "target": "hex-mode-core",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-authoritative-core-node",
+        "runtimeExecution": false
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/core-tests.json",
+          "sha256": "5a2d58820b0886618bcecf781eec02a4608a860d72641067e7c73f139c1b4f04",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "rules/hex-mode-core/embedded-core/logic/default",
+      "category": "rules",
+      "target": "hex-mode-core",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-embedded-core-node-module",
+        "runtimeExecution": false
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/integration.json",
+          "sha256": "2f6098244341146a720e50ec284e0dfe4c6ea9f5e658c60b646032f1fe85fe6c",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "rules/hex-mode-core/rank-growth/logic/default",
+      "category": "rules",
+      "target": "hex-mode-core",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-authoritative-core-node",
+        "runtimeExecution": false
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/core-tests.json",
+          "sha256": "5a2d58820b0886618bcecf781eec02a4608a860d72641067e7c73f139c1b4f04",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "rules/hex-mode-core/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "hex-mode-core",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-authoritative-core-node",
+        "runtimeExecution": false
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/core-tests.json",
+          "sha256": "5a2d58820b0886618bcecf781eec02a4608a860d72641067e7c73f139c1b4f04",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-mode-ui/normal-entry/pc/prts",
+      "category": "ui-layout",
+      "target": "hex-mode-ui",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "reviewer": "root and hex006_client",
+        "method": "Viewed final source-bound screenshots",
+        "result": "pass",
+        "conclusion": "Native icons/models legible; mobile card art and all three buttons unobstructed; controlled VFX visible. Scope limited to attached scene."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/client-normal-final-v2/report.json",
+          "sha256": "e3f37e8614c2558b412e892f8741e3dd75067b0617e6dfc2490a69a32c445773",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        },
+        {
+          "path": "reports/hex006/client-normal-final-v2/game-offer-prts.png",
+          "sha256": "a863a688ddb4423ab2d431cc96fdccb3698041574ca4520faabf321d6fdc2e43",
+          "kind": "image",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-mode-ui/normal-entry/pc/industrial",
+      "category": "ui-layout",
+      "target": "hex-mode-ui",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "reviewer": "root and hex006_client",
+        "method": "Viewed final source-bound screenshots",
+        "result": "pass",
+        "conclusion": "Native icons/models legible; mobile card art and all three buttons unobstructed; controlled VFX visible. Scope limited to attached scene."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/client-normal-final-v2/report.json",
+          "sha256": "e3f37e8614c2558b412e892f8741e3dd75067b0617e6dfc2490a69a32c445773",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        },
+        {
+          "path": "reports/hex006/client-normal-final-v2/game-offer-industrial.png",
+          "sha256": "c6fdbd5e86ab722beb9f2862d07cbd9fba9292bdd54756a352222c7fa3f80a5b",
+          "kind": "image",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-mode-ui/normal-entry/pc/champion",
+      "category": "ui-layout",
+      "target": "hex-mode-ui",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "reviewer": "root and hex006_client",
+        "method": "Viewed final source-bound screenshots",
+        "result": "pass",
+        "conclusion": "Native icons/models legible; mobile card art and all three buttons unobstructed; controlled VFX visible. Scope limited to attached scene."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/client-normal-final-v2/report.json",
+          "sha256": "e3f37e8614c2558b412e892f8741e3dd75067b0617e6dfc2490a69a32c445773",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        },
+        {
+          "path": "reports/hex006/client-normal-final-v2/game-offer-champion.png",
+          "sha256": "c9bd2b367a31fe07ffa57df4b7e7ce8b663336e3b397507a543824b38beaa312",
+          "kind": "image",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-mode-ui/normal-entry/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "hex-mode-ui",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "reviewer": "root and hex006_client",
+        "method": "Viewed final source-bound screenshots",
+        "result": "pass",
+        "conclusion": "Native icons/models legible; mobile card art and all three buttons unobstructed; controlled VFX visible. Scope limited to attached scene."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/client-mobile-final-v2/report.json",
+          "sha256": "af2725c8d7514d3c946c2aa189f0e2e0d92310f9ec4dd4ef7892aead953d3a5a",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        },
+        {
+          "path": "reports/hex006/client-mobile-final-v2/game-offer-prts.png",
+          "sha256": "8b7a9e92e074cdedd84bd655dc8635ce758cb58c87da4f6ad8245399d391f479",
+          "kind": "image",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-mode-ui/normal-entry/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "hex-mode-ui",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "reviewer": "root and hex006_client",
+        "method": "Viewed final source-bound screenshots",
+        "result": "pass",
+        "conclusion": "Native icons/models legible; mobile card art and all three buttons unobstructed; controlled VFX visible. Scope limited to attached scene."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/client-mobile-final-v2/report.json",
+          "sha256": "af2725c8d7514d3c946c2aa189f0e2e0d92310f9ec4dd4ef7892aead953d3a5a",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        },
+        {
+          "path": "reports/hex006/client-mobile-final-v2/game-offer-industrial.png",
+          "sha256": "5fc71313332a3883cbdd7d1f6442642bfaf23545e0655cca3d5e54c34de8d2b4",
+          "kind": "image",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-mode-ui/normal-entry/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "hex-mode-ui",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "reviewer": "root and hex006_client",
+        "method": "Viewed final source-bound screenshots",
+        "result": "pass",
+        "conclusion": "Native icons/models legible; mobile card art and all three buttons unobstructed; controlled VFX visible. Scope limited to attached scene."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/client-mobile-final-v2/report.json",
+          "sha256": "af2725c8d7514d3c946c2aa189f0e2e0d92310f9ec4dd4ef7892aead953d3a5a",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        },
+        {
+          "path": "reports/hex006/client-mobile-final-v2/game-offer-champion.png",
+          "sha256": "d9a19ca9ec9638d4531f4328270a0cd366eeaa84aa8a8c88641e8d69dcda9b9b",
+          "kind": "image",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-mode-ui/scale-and-overlap/pc/prts",
+      "category": "ui-layout",
+      "target": "hex-mode-ui",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "reviewer": "root and hex006_client",
+        "method": "Viewed final source-bound screenshots",
+        "result": "pass",
+        "conclusion": "Native icons/models legible; mobile card art and all three buttons unobstructed; controlled VFX visible. Scope limited to attached scene."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/client-normal-final-v2/report.json",
+          "sha256": "e3f37e8614c2558b412e892f8741e3dd75067b0617e6dfc2490a69a32c445773",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        },
+        {
+          "path": "reports/hex006/client-normal-final-v2/game-offer-prts.png",
+          "sha256": "a863a688ddb4423ab2d431cc96fdccb3698041574ca4520faabf321d6fdc2e43",
+          "kind": "image",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-mode-ui/scale-and-overlap/pc/industrial",
+      "category": "ui-layout",
+      "target": "hex-mode-ui",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "reviewer": "root and hex006_client",
+        "method": "Viewed final source-bound screenshots",
+        "result": "pass",
+        "conclusion": "Native icons/models legible; mobile card art and all three buttons unobstructed; controlled VFX visible. Scope limited to attached scene."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/client-normal-final-v2/report.json",
+          "sha256": "e3f37e8614c2558b412e892f8741e3dd75067b0617e6dfc2490a69a32c445773",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        },
+        {
+          "path": "reports/hex006/client-normal-final-v2/game-offer-industrial.png",
+          "sha256": "c6fdbd5e86ab722beb9f2862d07cbd9fba9292bdd54756a352222c7fa3f80a5b",
+          "kind": "image",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-mode-ui/scale-and-overlap/pc/champion",
+      "category": "ui-layout",
+      "target": "hex-mode-ui",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "reviewer": "root and hex006_client",
+        "method": "Viewed final source-bound screenshots",
+        "result": "pass",
+        "conclusion": "Native icons/models legible; mobile card art and all three buttons unobstructed; controlled VFX visible. Scope limited to attached scene."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/client-normal-final-v2/report.json",
+          "sha256": "e3f37e8614c2558b412e892f8741e3dd75067b0617e6dfc2490a69a32c445773",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        },
+        {
+          "path": "reports/hex006/client-normal-final-v2/game-offer-champion.png",
+          "sha256": "c9bd2b367a31fe07ffa57df4b7e7ce8b663336e3b397507a543824b38beaa312",
+          "kind": "image",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-mode-ui/scale-and-overlap/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "hex-mode-ui",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "reviewer": "root and hex006_client",
+        "method": "Viewed final source-bound screenshots",
+        "result": "pass",
+        "conclusion": "Native icons/models legible; mobile card art and all three buttons unobstructed; controlled VFX visible. Scope limited to attached scene."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/client-mobile-final-v2/report.json",
+          "sha256": "af2725c8d7514d3c946c2aa189f0e2e0d92310f9ec4dd4ef7892aead953d3a5a",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        },
+        {
+          "path": "reports/hex006/client-mobile-final-v2/game-offer-prts.png",
+          "sha256": "8b7a9e92e074cdedd84bd655dc8635ce758cb58c87da4f6ad8245399d391f479",
+          "kind": "image",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-mode-ui/scale-and-overlap/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "hex-mode-ui",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "reviewer": "root and hex006_client",
+        "method": "Viewed final source-bound screenshots",
+        "result": "pass",
+        "conclusion": "Native icons/models legible; mobile card art and all three buttons unobstructed; controlled VFX visible. Scope limited to attached scene."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/client-mobile-final-v2/report.json",
+          "sha256": "af2725c8d7514d3c946c2aa189f0e2e0d92310f9ec4dd4ef7892aead953d3a5a",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        },
+        {
+          "path": "reports/hex006/client-mobile-final-v2/game-offer-industrial.png",
+          "sha256": "5fc71313332a3883cbdd7d1f6442642bfaf23545e0655cca3d5e54c34de8d2b4",
+          "kind": "image",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-mode-ui/scale-and-overlap/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "hex-mode-ui",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "reviewer": "root and hex006_client",
+        "method": "Viewed final source-bound screenshots",
+        "result": "pass",
+        "conclusion": "Native icons/models legible; mobile card art and all three buttons unobstructed; controlled VFX visible. Scope limited to attached scene."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/client-mobile-final-v2/report.json",
+          "sha256": "af2725c8d7514d3c946c2aa189f0e2e0d92310f9ec4dd4ef7892aead953d3a5a",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        },
+        {
+          "path": "reports/hex006/client-mobile-final-v2/game-offer-champion.png",
+          "sha256": "d9a19ca9ec9638d4531f4328270a0cd366eeaa84aa8a8c88641e8d69dcda9b9b",
+          "kind": "image",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-mode-ui/keyboard-and-touch/pc/prts",
+      "category": "ui-layout",
+      "target": "hex-mode-ui",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/client-normal-final-v2/report.json",
+          "sha256": "e3f37e8614c2558b412e892f8741e3dd75067b0617e6dfc2490a69a32c445773",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        },
+        {
+          "path": "reports/hex006/client-normal-final-v2/game-offer-prts.png",
+          "sha256": "a863a688ddb4423ab2d431cc96fdccb3698041574ca4520faabf321d6fdc2e43",
+          "kind": "image",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-mode-ui/keyboard-and-touch/pc/industrial",
+      "category": "ui-layout",
+      "target": "hex-mode-ui",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/client-normal-final-v2/report.json",
+          "sha256": "e3f37e8614c2558b412e892f8741e3dd75067b0617e6dfc2490a69a32c445773",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        },
+        {
+          "path": "reports/hex006/client-normal-final-v2/game-offer-industrial.png",
+          "sha256": "c6fdbd5e86ab722beb9f2862d07cbd9fba9292bdd54756a352222c7fa3f80a5b",
+          "kind": "image",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-mode-ui/keyboard-and-touch/pc/champion",
+      "category": "ui-layout",
+      "target": "hex-mode-ui",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/client-normal-final-v2/report.json",
+          "sha256": "e3f37e8614c2558b412e892f8741e3dd75067b0617e6dfc2490a69a32c445773",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        },
+        {
+          "path": "reports/hex006/client-normal-final-v2/game-offer-champion.png",
+          "sha256": "c9bd2b367a31fe07ffa57df4b7e7ce8b663336e3b397507a543824b38beaa312",
+          "kind": "image",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-mode-ui/keyboard-and-touch/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "hex-mode-ui",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/client-mobile-final-v2/report.json",
+          "sha256": "af2725c8d7514d3c946c2aa189f0e2e0d92310f9ec4dd4ef7892aead953d3a5a",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        },
+        {
+          "path": "reports/hex006/client-mobile-final-v2/game-offer-prts.png",
+          "sha256": "8b7a9e92e074cdedd84bd655dc8635ce758cb58c87da4f6ad8245399d391f479",
+          "kind": "image",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-mode-ui/keyboard-and-touch/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "hex-mode-ui",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/client-mobile-final-v2/report.json",
+          "sha256": "af2725c8d7514d3c946c2aa189f0e2e0d92310f9ec4dd4ef7892aead953d3a5a",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        },
+        {
+          "path": "reports/hex006/client-mobile-final-v2/game-offer-industrial.png",
+          "sha256": "5fc71313332a3883cbdd7d1f6442642bfaf23545e0655cca3d5e54c34de8d2b4",
+          "kind": "image",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-mode-ui/keyboard-and-touch/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "hex-mode-ui",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/client-mobile-final-v2/report.json",
+          "sha256": "af2725c8d7514d3c946c2aa189f0e2e0d92310f9ec4dd4ef7892aead953d3a5a",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        },
+        {
+          "path": "reports/hex006/client-mobile-final-v2/game-offer-champion.png",
+          "sha256": "d9a19ca9ec9638d4531f4328270a0cd366eeaa84aa8a8c88641e8d69dcda9b9b",
+          "kind": "image",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "network/hex-mode-network/command-and-delta/loopback/default",
+      "category": "network",
+      "target": "hex-mode-network",
+      "surface": "command-and-delta",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-authenticated-loopback",
+        "publicMode": true,
+        "players": 2,
+        "spectatorDelaySeconds": 10
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/network-final-v2/report.json",
+          "sha256": "9a7e47a340b30cfbf88542410bd589a09deb6fc0c596c96ca5ab4d1ab9c1df05",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "network/hex-mode-network/visibility/loopback/default",
+      "category": "network",
+      "target": "hex-mode-network",
+      "surface": "visibility",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-authenticated-loopback",
+        "publicMode": true,
+        "players": 2,
+        "spectatorDelaySeconds": 10
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/network-final-v2/report.json",
+          "sha256": "9a7e47a340b30cfbf88542410bd589a09deb6fc0c596c96ca5ab4d1ab9c1df05",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "network/hex-mode-network/control-expiry/loopback/default",
+      "category": "network",
+      "target": "hex-mode-network",
+      "surface": "control-expiry",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "kind": "actual-authenticated-loopback",
+        "publicMode": true,
+        "players": 2,
+        "spectatorDelaySeconds": 10
+      },
+      "evidence": [],
+      "note": "Not established by this preview scope; retained for later formal validation."
+    },
+    {
+      "id": "network/hex-mode-network/reconnect/loopback/default",
+      "category": "network",
+      "target": "hex-mode-network",
+      "surface": "reconnect",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-authenticated-loopback",
+        "publicMode": true,
+        "players": 2,
+        "spectatorDelaySeconds": 10
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/network-final-v2/report.json",
+          "sha256": "9a7e47a340b30cfbf88542410bd589a09deb6fc0c596c96ca5ab4d1ab9c1df05",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "network/hex-mode-network/spectator/loopback/default",
+      "category": "network",
+      "target": "hex-mode-network",
+      "surface": "spectator",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-authenticated-loopback",
+        "publicMode": true,
+        "players": 2,
+        "spectatorDelaySeconds": 10
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/network-final-v2/report.json",
+          "sha256": "9a7e47a340b30cfbf88542410bd589a09deb6fc0c596c96ca5ab4d1ab9c1df05",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/hex-mode-effects/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "hex-mode-effects",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "reviewer": "root and hex006_client",
+        "method": "Viewed final source-bound screenshots",
+        "result": "pass",
+        "conclusion": "Native icons/models legible; mobile card art and all three buttons unobstructed; controlled VFX visible. Scope limited to attached scene."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "controlled-real-client-rendering",
+        "renderer": "software WebGL",
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/client-render-final-v2/report.json",
+          "sha256": "856305f91d3d661b373729a4e8d6e700cb300c42ec1504355725fd8bf09276be",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        },
+        {
+          "path": "reports/hex006/client-render-final-v2/knight-skill.png",
+          "sha256": "76d41d8ad9c218860182dbf96d44241ff364b404b4705e1bd0a64546e7870645",
+          "kind": "image",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/hex-mode-effects/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "hex-mode-effects",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "kind": "controlled-real-client-rendering",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated"
+      },
+      "evidence": [],
+      "note": "Not established by this preview scope; retained for later formal validation."
+    },
+    {
+      "id": "vfx-audio/hex-mode-effects/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "hex-mode-effects",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "reviewer": "root and hex006_client",
+        "method": "Viewed final source-bound screenshots",
+        "result": "pass",
+        "conclusion": "Native icons/models legible; mobile card art and all three buttons unobstructed; controlled VFX visible. Scope limited to attached scene."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "controlled-real-client-rendering",
+        "renderer": "software WebGL",
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/client-render-final-v2/report.json",
+          "sha256": "856305f91d3d661b373729a4e8d6e700cb300c42ec1504355725fd8bf09276be",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        },
+        {
+          "path": "reports/hex006/client-render-final-v2/native-projectiles-14.png",
+          "sha256": "90e7dd3a780e48d9f1344793f9e1186cb92ed71b76748a02d8172f0403a64a09",
+          "kind": "image",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/hex-mode-effects/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "hex-mode-effects",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "kind": "controlled-real-client-rendering",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated"
+      },
+      "evidence": [],
+      "note": "Not established by this preview scope; retained for later formal validation."
+    },
+    {
+      "id": "vfx-audio/hex-mode-effects/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "hex-mode-effects",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "reviewer": "root and hex006_client",
+        "method": "Viewed final source-bound screenshots",
+        "result": "pass",
+        "conclusion": "Native icons/models legible; mobile card art and all three buttons unobstructed; controlled VFX visible. Scope limited to attached scene."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "controlled-real-client-rendering",
+        "renderer": "software WebGL",
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/client-render-final-v2/report.json",
+          "sha256": "856305f91d3d661b373729a4e8d6e700cb300c42ec1504355725fd8bf09276be",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        },
+        {
+          "path": "reports/hex006/client-render-final-v2/knight-attack.png",
+          "sha256": "c7da6ced933098d38468cf89e38b1fed00d7b7e3614a00f10566f08c1d4897f2",
+          "kind": "image",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/hex-mode-effects/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "hex-mode-effects",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "kind": "controlled-real-client-rendering",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated"
+      },
+      "evidence": [],
+      "note": "Not established by this preview scope; retained for later formal validation."
+    },
+    {
+      "id": "vfx-audio/hex-mode-effects/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "hex-mode-effects",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "kind": "controlled-real-client-rendering",
+        "renderer": "software WebGL",
+        "device": "pc"
+      },
+      "evidence": [],
+      "note": "Not established by this preview scope; retained for later formal validation."
+    },
+    {
+      "id": "vfx-audio/hex-mode-effects/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "hex-mode-effects",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "kind": "controlled-real-client-rendering",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated"
+      },
+      "evidence": [],
+      "note": "Not established by this preview scope; retained for later formal validation."
+    },
+    {
+      "id": "vfx-audio/hex-mode-effects/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "hex-mode-effects",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "review": "audio",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "kind": "controlled-real-client-rendering",
+        "renderer": "software WebGL",
+        "device": "pc"
+      },
+      "evidence": [],
+      "note": "Sound events wired; no listening or battle timing acceptance."
+    },
+    {
+      "id": "vfx-audio/hex-mode-effects/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "hex-mode-effects",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "audio",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "kind": "controlled-real-client-rendering",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated"
+      },
+      "evidence": [],
+      "note": "Sound events wired; no listening or battle timing acceptance."
+    },
+    {
+      "id": "vfx-audio/hex-mode-effects/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "hex-mode-effects",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "controlled-real-client-rendering",
+        "renderer": "software WebGL",
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/client-render-final-v2/report.json",
+          "sha256": "856305f91d3d661b373729a4e8d6e700cb300c42ec1504355725fd8bf09276be",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        },
+        {
+          "path": "reports/hex006/client-render-final-v2/native-projectiles-14.png",
+          "sha256": "90e7dd3a780e48d9f1344793f9e1186cb92ed71b76748a02d8172f0403a64a09",
+          "kind": "image",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/hex-mode-effects/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "hex-mode-effects",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "kind": "controlled-real-client-rendering",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated"
+      },
+      "evidence": [],
+      "note": "Not established by this preview scope; retained for later formal validation."
+    },
+    {
+      "id": "docs/hex-mode-core/links-and-state/node/default",
+      "category": "docs",
+      "target": "hex-mode-core",
+      "surface": "links-and-state",
+      "device": "node",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "node-metadata-and-exact-files"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex006/freeze-equivalence.json",
+          "sha256": "0956d682056cfa27fc624dad4483f40c82b3ac3af8a60b120aa1c2e757faa93c",
+          "kind": "report",
+          "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Implementation preview only; not formal package approval.",
+    "Physical Android, hardware GPU performance, WAN and cloud deployment not tested.",
+    "Sound listening/timing and full mobile effects/range matrix remain unverified.",
+    "Preview controlled VFX scenes are not claimed as normal combat command playback."
+  ],
+  "exactGameEquivalence": {
+    "path": "reports/hex006/freeze-equivalence.json",
+    "sha256": "0956d682056cfa27fc624dad4483f40c82b3ac3af8a60b120aa1c2e757faa93c",
+    "kind": "report"
+  }
+}
