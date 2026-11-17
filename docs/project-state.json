@@ -89,12 +89,12 @@
   "task": {
     "id": "GITHUB-206",
     "kind": "source-control-publication",
-    "status": "in_progress",
-    "stage": "review-and-clean-checkout",
+    "status": "complete",
+    "stage": "source-pushed-to-existing-pr",
     "authorized": true,
     "reviewRequired": false,
     "userReviewed": false,
-    "authoredComplete": false,
+    "authoredComplete": true,
     "authorizationSource": "用户：github提交。",
     "summary": "提交完整2.0.x维护源、海克斯2.0.6预览及打包流程到GitHub，排除缓存/安装包/签名材料和历史实验副本，并提供可核验的206快照恢复入口。",
     "sourceBaseline": "docs/releases/HEX-007-b1-source.json",
@@ -117,7 +117,7 @@
           "coherent-source"
         ],
         "text": "纳入当前维护链/版本状态及必要原素材和历史game203基线，排除本机输出/私钥/旧审核备份。",
-        "status": "in_progress"
+        "status": "completed"
       },
       {
         "id": "GITHUB-206-R2",
@@ -126,7 +126,7 @@
           "clean-checkout"
         ],
         "text": "保留所有冻结字节并在干净检出核对工作流程、必要回归、206完整快照与恢复启动入口。",
-        "status": "in_progress"
+        "status": "completed"
       },
       {
         "id": "GITHUB-206-R3",
@@ -135,7 +135,7 @@
           "github-publication"
         ],
         "text": "创建新提交并推送既有GitHub origin的当前PR分支，更新现有PR #11的最终范围，记录commit/远端校验，不强推/不合并main/不部署。",
-        "status": "pending"
+        "status": "completed"
       }
     ],
     "affected": [
@@ -159,17 +159,42 @@
       "保留用户当前改动，历史实验目录只排除不删除，不force push或覆盖main"
     ],
     "remaining": [
-      "准备完整提交并核对索引原始字节和秘密扫描",
-      "干净检出执行必要检查及206恢复验证",
-      "提交/推送GitHub并核对远端提交"
+      "GitHub远端CI仍在运行；本地干净检出验证已全部通过。",
+      "自动审批拦截了本轮干净测试副本删除；副本与证据保留，未重试。"
     ],
-    "nextAction": "新增冻结快照恢复入口并完成Git索引与干净检出核验。",
+    "nextAction": "在PR #11审查2.0.6预览源码与打包流程，远端CI状态单独查看；不将源码提交等同正式发布或云部署。",
     "remote": {
       "repository": "dni225588-sketch/arknight-moba",
       "visibility": "private",
       "branch": "codex/release199-cloud-ui",
       "pullRequest": 11,
       "url": "https://github.com/dni225588-sketch/arknight-moba/pull/11"
+    },
+    "validation": {
+      "path": "docs/diagnostics/GITHUB-206.json",
+      "sha256": "ef8b95e7df07e6bcd50216689fcba5ff75e5fcd3c4c7833ea64fe64b1d2cdafa"
+    },
+    "results": {
+      "validation": {
+        "path": "docs/diagnostics/GITHUB-206.json",
+        "sha256": "ef8b95e7df07e6bcd50216689fcba5ff75e5fcd3c4c7833ea64fe64b1d2cdafa"
+      },
+      "sourceCommit": "4009a75bb3d573a5033f4f0048a2b6161fd9d602",
+      "remoteCommit": "4009a75bb3d573a5033f4f0048a2b6161fd9d602",
+      "pullRequest": 11,
+      "url": "https://github.com/dni225588-sketch/arknight-moba/pull/11",
+      "repository": "dni225588-sketch/arknight-moba",
+      "branch": "codex/release199-cloud-ui",
+      "cleanChecksPassed": true,
+      "githubCI": "running",
+      "mainMerged": false,
+      "cloudDeployed": false,
+      "scratchCleanup": {
+        "completed": false,
+        "rejectedByAutomaticApproval": true,
+        "target": "D:/CodexBuild/ark-moba-sync197/.local/github206-clean-b1",
+        "retried": false
+      }
     }
   },
   "maintenanceSources": [
@@ -491,6 +516,28 @@
       ],
       "verification": "Pinned source integrity, independently verified PC full extraction and real host, signed separate-ID Android subset checks.",
       "note": "Preview packaging only. Official205, formal release gates and frozen gameplay unchanged."
+    },
+    {
+      "area": "github206-portable-preview-source",
+      "paths": [
+        "AGENTS.md",
+        ".gitattributes",
+        ".gitignore",
+        ".github/workflows/ci.yml",
+        "package.json",
+        "README.md",
+        "CHANGELOG.md",
+        "tools/workflow.cjs",
+        "tools/build.cjs",
+        "tools/restore-hex206-snapshot.cjs",
+        "tools/start-hex206-from-repository.cjs",
+        "docs/releases/HEX-007-b1-source.json",
+        "docs/releases/HEX-007-b1-files.json",
+        "docs/diagnostics/GITHUB-206.json",
+        "frozen/hex206-preview/game"
+      ],
+      "verification": "Raw-byte index audit, complete clean-index base/latest tests and actual GitHub source push.",
+      "note": "Source only; preview packages and signing material excluded. Existing main/formal release/cloud untouched."
     }
   ],
   "approvedRequirements": [
@@ -3362,7 +3409,7 @@
       "continuedBy": "HEX-007"
     }
   ],
-  "nextAction": "新增冻结快照恢复入口并完成Git索引与干净检出核验。",
+  "nextAction": "在PR #11审查2.0.6预览源码与打包流程，远端CI状态单独查看；不将源码提交等同正式发布或云部署。",
   "latestPreviewDelivery": {
     "version": "2.0.6",
     "preview": true,
@@ -3389,5 +3436,29 @@
     ],
     "androidApplicationId": "cn.prts.arknightmoba.hexpreview",
     "cloudDeployed": false
+  },
+  "latestSourcePublication": {
+    "repository": "dni225588-sketch/arknight-moba",
+    "visibility": "private",
+    "branch": "codex/release199-cloud-ui",
+    "pullRequest": 11,
+    "url": "https://github.com/dni225588-sketch/arknight-moba/pull/11",
+    "sourcePushVerified": true,
+    "sourceCommit": "4009a75bb3d573a5033f4f0048a2b6161fd9d602",
+    "validation": {
+      "path": "docs/diagnostics/GITHUB-206.json",
+      "sha256": "ef8b95e7df07e6bcd50216689fcba5ff75e5fcd3c4c7833ea64fe64b1d2cdafa"
+    },
+    "sourceFingerprint": {
+      "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5",
+      "coreSHA256": "52230a66280db2316991e265c643f2f63307eeb9852efdc3312dd628eda08e4e",
+      "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+      "manifestSHA256": "a18995a46e0e732f3303e3efc1f01817b046ab50907b0552a5192f422c321013",
+      "inventorySHA256": "79c598938f54e3bde2c62940d4e5c5883ff59f6fc02316ac66dc04322b66f62e",
+      "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+      "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+      "capability": "hex206-v1-52230a66280db231-c4b2bb935908db8e"
+    },
+    "githubCI": "running"
   }
 }
