@@ -88,8 +88,8 @@
     "id": "RELEASE-213",
     "kind": "native-release",
     "authorized": true,
-    "stage": "publishing",
-    "status": "in_progress",
+    "stage": "delivered",
+    "status": "complete",
     "authorizationSource": "用户要求更新正式版并同步更新 GitHub。",
     "summary": "发布包含墙体碰撞、电脑离线首次特效与地图卡顿修复的 2.0.13 正式版，向项目 GitHub 同步正式源。",
     "sourceBaseline": "docs/releases/WARM-214-source.json",
@@ -157,13 +157,15 @@
     ],
     "publication": {
       "id": "RELEASE-213-GITHUB",
-      "status": "pending",
-      "text": "向项目原 GitHub 仓库提交并核验 2.0.13 的远端提交及正式版本信息。"
+      "status": "verified",
+      "text": "向项目原 GitHub 仓库提交并核验 2.0.13 的远端提交及正式版本信息。",
+      "sourceCommit": "125f6c285688ad0a1d6bcaa4559346f1e19dc5cf",
+      "tag": "v2.0.13",
+      "url": "https://github.com/dni225588-sketch/arknight-moba/releases/tag/v2.0.13",
+      "validation": "docs/diagnostics/GITHUB-213.json"
     },
-    "remaining": [
-      "在 GitHub 核验正式标签、源码和安装包"
-    ],
-    "nextAction": "核对 GitHub 上的正式源码提交与可下载安装包。"
+    "remaining": [],
+    "nextAction": "2.0.13 正式版已交付到桌面和 GitHub。十人中路团战长帧保留为已知问题，云服务器版本见 latestCloudDeployment。"
   },
   "maintenanceSources": [
     {
@@ -649,7 +651,7 @@
     "2.0.5 PC/安卓本地正式包已交付，云端未同步；当前源见latestNativeDelivery。baseline/game203为不可变祖先，禁止当当前维护源。",
     "HEX007本地浅灰UI及UC09/UC05已接入；凯尔希带攻击装备和血肉畸变时M3原有刷新顺序交叉需后续单列，未于本轮扩改。"
   ],
-  "updatedAt": "2026-12-02T13:07:47.040Z",
+  "updatedAt": "2026-12-02T13:29:00.492Z",
   "taskHistory": [
     {
       "id": "PERF-005",
@@ -5294,7 +5296,13 @@
       "summary": "当前引擎首次十人同屏交战仍会出现 333–383 毫秒长帧。 最终候选已定位到逻各斯 R 和维什戴尔浮游炮的部分战斗时材质组合。",
       "evidence": "reports/engine-fix214/comparison.json",
       "diagnostic": "reports/engine-fix214/trace/skirmish-final/skirmish-trace-0.json",
-      "diagnosticSHA256": "6870512748e828149def98fbc4afda8a78b50c8d073274b3e7059f11b5ad999e"
+      "diagnosticSHA256": "6870512748e828149def98fbc4afda8a78b50c8d073274b3e7059f11b5ad999e",
+      "formalVersion": "2.0.13",
+      "formalEvidence": "reports/release213/performance.json",
+      "formalPeakMs": [
+        462.6,
+        441.6
+      ]
     }
   ],
   "latestNativeDelivery": {
@@ -5913,7 +5921,7 @@
       }
     }
   ],
-  "nextAction": "核对 GitHub 上的正式源码提交与可下载安装包。",
+  "nextAction": "2.0.13 正式版已交付到桌面和 GitHub。十人中路团战长帧保留为已知问题，云服务器版本见 latestCloudDeployment。",
   "latestPreviewDelivery": {
     "version": "2.0.9",
     "preview": true,
@@ -5948,22 +5956,25 @@
     "pullRequest": 11,
     "url": "https://github.com/dni225588-sketch/arknight-moba/pull/11",
     "sourcePushVerified": true,
-    "sourceCommit": "4009a75bb3d573a5033f4f0048a2b6161fd9d602",
+    "sourceCommit": "125f6c285688ad0a1d6bcaa4559346f1e19dc5cf",
     "validation": {
-      "path": "docs/diagnostics/GITHUB-206.json",
-      "sha256": "ef8b95e7df07e6bcd50216689fcba5ff75e5fcd3c4c7833ea64fe64b1d2cdafa"
+      "path": "docs/diagnostics/GITHUB-213.json",
+      "sha256": "007a4126dd35975ffa0d82f47062e0da5829526b80392bd9fdfcbe563104ebe6"
     },
     "sourceFingerprint": {
-      "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5",
-      "coreSHA256": "52230a66280db2316991e265c643f2f63307eeb9852efdc3312dd628eda08e4e",
-      "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
-      "manifestSHA256": "a18995a46e0e732f3303e3efc1f01817b046ab50907b0552a5192f422c321013",
-      "inventorySHA256": "79c598938f54e3bde2c62940d4e5c5883ff59f6fc02316ac66dc04322b66f62e",
+      "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779",
+      "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+      "configSHA256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd",
+      "manifestSHA256": "69cd4c6baae3c8f1baf166b490a34f6ec94fb43d90ed55b0b7c1dd937022dd37",
+      "inventorySHA256": "4b1d00e57673759fc4bb2bfd38938d03b3477997d08e4e16a7f1eb02ef94b94c",
       "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
       "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
-      "capability": "hex206-v1-52230a66280db231-c4b2bb935908db8e"
+      "capability": "wall213-v1-f36695259beab3a4-2d1eb0d3b70a1638"
     },
-    "githubCI": "running"
+    "githubCI": "success",
+    "version": "2.0.13",
+    "tag": "v2.0.13",
+    "releaseUrl": "https://github.com/dni225588-sketch/arknight-moba/releases/tag/v2.0.13"
   },
   "nativeDeliveryHistory": [
     {
