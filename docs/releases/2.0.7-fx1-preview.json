@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "id": "FX-POS-002-PKG",
+  "version": "2.0.7",
+  "preview": true,
+  "formalRelease": false,
+  "passed": true,
+  "releaseApproval": false,
+  "directory": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.7_普攻特效修复预览版",
+  "source": {
+    "path": "docs/releases/FX-POS-002-b2-source.json",
+    "sha256": "e76e28287b9cfefc688b081c04db07ee1c940963f57aba0dea98ee5cb56ba36b"
+  },
+  "inventory": {
+    "path": "docs/releases/FX-POS-002-b2-files.json",
+    "sha256": "d13a23deeffd2c9597023fafc37e9017f430d718dfeac8bb7add09474d907ba5"
+  },
+  "testedSourceFingerprint": {
+    "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5",
+    "coreSHA256": "f1fbacc8de732ac2c413ea84f9ef5114259e063c59b8a450ecfe76734b7db716",
+    "configSHA256": "9759bf75ab425b5d52a562ace957d3f26fedf55d76c74b0aa64ac935eb9bb7f3",
+    "manifestSHA256": "0dda5e9da42de2a378d71d814bce66e69cbacd6667a4d1d674b231d04f7298fa",
+    "inventorySHA256": "d13a23deeffd2c9597023fafc37e9017f430d718dfeac8bb7add09474d907ba5",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "hex206-v1-f1fbacc8de732ac2-9759bf75ab425b5d"
+  },
+  "files": [
+    {
+      "platform": "pc",
+      "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.7_普攻特效修复预览版\\灰烬交汇_v2.0.7_普攻特效修复_PC预览版.zip",
+      "bytes": 435629681,
+      "sha256": "d7d69760b42ee114a5ec139a7a26259ad3929715e3a102ac89457cbf9b95f999"
+    },
+    {
+      "platform": "android",
+      "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.7_普攻特效修复预览版\\灰烬交汇_v2.0.7_普攻特效修复_安卓预览版.apk",
+      "bytes": 422992677,
+      "sha256": "27ee47618829ec9682b7326df8602e9f7bc2239f7e5a46dc9508e2760666c26c"
+    }
+  ],
+  "evidence": {
+    "pc": {
+      "path": "reports/fx-pos-002/package/pc-distribution-inventory.json",
+      "sha256": "dc0e049a5ad845dd25f0a657dda7b86651843f7fd0ade22895eb8e2bea494221"
+    },
+    "android": {
+      "path": "reports/fx-pos-002/package/android-distribution-inventory.json",
+      "sha256": "321aa48a7ff5c9d395110f8b389cc010d0fce7ab6de2ebe59fa93718fad21c54"
+    },
+    "host": {
+      "path": "reports/fx-pos-002/package/pc-host/native-host.json",
+      "sha256": "583d8e4c9fe49ef031d89e55b0b46529193af558a7d4eaa9e4ffafb269fea711"
+    },
+    "battle": {
+      "path": "reports/fx-pos-002/package/pc-battle.json",
+      "sha256": "28db4e6813dc47694c1545d4e85bc3655bc739d365bbf90166e199da1c015db2"
+    },
+    "apk": {
+      "path": "reports/fx-pos-002/package/android-proof.json",
+      "sha256": "ca194cbd87da4de38bb24b03d3d5b1a959bba837804c0ba97a455898e948d506"
+    }
+  },
+  "documents": {
+    "更新与使用说明.md": {
+      "path": "docs/releases/2.0.7-fx1-preview.md",
+      "sha256": "2f668d4870956cfbf064b21e41036b24578585386c603cdfa8475943f48599f2"
+    },
+    "2.0.7-fx1-source.json": {
+      "path": "docs/releases/FX-POS-002-b2-source.json",
+      "sha256": "e76e28287b9cfefc688b081c04db07ee1c940963f57aba0dea98ee5cb56ba36b"
+    },
+    "2.0.7-fx1-files.json": {
+      "path": "docs/releases/FX-POS-002-b2-files.json",
+      "sha256": "d13a23deeffd2c9597023fafc37e9017f430d718dfeac8bb7add09474d907ba5"
+    }
+  },
+  "gameAcceptance": {
+    "path": "docs/acceptance/FX-POS-002.json",
+    "sha256": "82cda3eef42f47256d8ed086c250ad17eb8c56f7d1b708644c08c423df6bbe5e",
+    "status": "draft"
+  },
+  "remainingFormalCases": [
+    "vfx-audio/talulah-blade/travel/pc/default",
+    "vfx-audio/talulah-blade/travel/mobile-simulated/default",
+    "vfx-audio/talulah-blade/audio/pc/default",
+    "vfx-audio/talulah-blade/audio/mobile-simulated/default",
+    "vfx-audio/talulah-blade/cleanup/pc/default",
+    "vfx-audio/talulah-blade/cleanup/mobile-simulated/default",
+    "vfx-audio/native-muzzle/audio/pc/default",
+    "vfx-audio/native-muzzle/audio/mobile-simulated/default",
+    "vfx-audio/native-muzzle/cleanup/pc/default",
+    "vfx-audio/native-muzzle/cleanup/mobile-simulated/default",
+    "vfx-audio/directed-ammo/cast/pc/default",
+    "vfx-audio/directed-ammo/cast/mobile-simulated/default",
+    "vfx-audio/directed-ammo/impact/pc/default",
+    "vfx-audio/directed-ammo/impact/mobile-simulated/default",
+    "vfx-audio/directed-ammo/audio/pc/default",
+    "vfx-audio/directed-ammo/audio/mobile-simulated/default"
+  ],
+  "android": {
+    "applicationId": "cn.prts.arknightmoba.hexpreview",
+    "nativeVersion": "2.0.7-fx1-preview",
+    "versionCode": 2000701,
+    "signerSHA256": "727dc5c837b5ae28b72f7d544e0027cd1aca55af9a9ebf33cdd6a5aeddca8d20",
+    "actualAndroidDeviceTested": false
+  },
+  "cloudDeployed": false,
+  "githubPushed": false
+}

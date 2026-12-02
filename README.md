@@ -1,6 +1,16 @@
 # 灰烬交汇 MOBA
 
-用于游戏开发与联机调试的私有协作仓库。**普通 `npm start` 启动的是保留在 `game/` 的2.0.3历史基线，不是最新海克斯预览。** 最新已交付正式安装版为2.0.5；最新本地安装预览为2.0.6，两者的来源与限制分别记录在 [2.0.5交付收据](docs/releases/2.0.5.json)、[2.0.6预览说明](docs/releases/2.0.6-preview.md) 和 [工程台账](docs/project-state.json)。云端并未随预览包自动更新。
+**当前正式版为 2.0.13。** 电脑和安卓安装包见 [v2.0.13 发布页](https://github.com/dni225588-sketch/arknight-moba/releases/tag/v2.0.13)，版本指纹与实测范围见 [正式交付收据](docs/releases/2.0.13.json) 和 [工程台账](docs/project-state.json)。
+
+使用 Node.js 22 在仓库根目录运行以下命令，可以从干净检出校验并启动正式版。浏览器打开 <http://127.0.0.1:19043/moba_single.html>。
+
+```sh
+node tools/restore-release213.cjs --start
+```
+
+命令按正式库存还原 3,806 个文件到 `.local/release213/game/`。其中 3,685 个沿用仓库内已有的冻结文件，其余 121 个从正式版差异目录读取。加 `--verify-only` 可以只核对仓库内的完整运行文件。原来的 `npm start` 仍用于启动 `game/` 下的 2.0.3 历史基线。
+
+### 历史海克斯预览
 
 准备 **Node.js 22** 后，干净检出也可直接启动2.0.6海克斯预览，无需作者电脑上的旧目录、安装包或被忽略的本机报告：
 

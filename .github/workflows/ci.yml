@@ -44,6 +44,9 @@ jobs:
       - name: Verify workflow state without local reports
         run: npm run workflow:check
 
+      - name: Verify shipped 2.0.13 game files from the clean checkout
+        run: node tools/restore-release213.cjs --verify-only
+
       # The tracked preview snapshot restores exact bytes, without rerunning a
       # freeze or granting visual/device/release acceptance.
       - name: Verify tracked 2.0.6 preview snapshot bytes

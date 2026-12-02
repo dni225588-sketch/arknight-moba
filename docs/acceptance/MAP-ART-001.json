@@ -1,0 +1,1427 @@
+{
+  "schema": 1,
+  "id": "MAP-ART-001-b4",
+  "version": "2.0.6",
+  "status": "draft",
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013",
+    "coreSHA256": "2c5c4226310a2e42e965b06849dd1bff2bbb5dcca86e848e63a200fc16752c4a",
+    "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+    "manifestSHA256": "d225f1aa66971c19733a5a04ad67a17212779eda89d97c1c99d6aff7f5148ebe",
+    "inventorySHA256": "69ff5a5ca4d2e616c28d9a60eca50e3ad1ac25e92125a7eed4f095e9216fe370",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "hex206-v1-2c5c4226310a2e42-c4b2bb935908db8e"
+  },
+  "scope": [
+    {
+      "category": "map",
+      "targets": [
+        "sanctuary"
+      ],
+      "requirements": [
+        "MAP-ART-001-R1",
+        "MAP-ART-001-R2",
+        "MAP-ART-001-R3",
+        "MAP-ART-001-R4",
+        "MAP-ART-001-R5"
+      ]
+    },
+    {
+      "category": "network",
+      "targets": [
+        "multiplayer"
+      ],
+      "requirements": [
+        "MAP-ART-001-R6"
+      ]
+    },
+    {
+      "category": "pc-performance",
+      "targets": [
+        "offline"
+      ],
+      "requirements": [
+        "MAP-ART-001-R7"
+      ]
+    },
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "talulah"
+      ],
+      "requirements": [
+        "MAP-ART-001-R8"
+      ]
+    },
+    {
+      "category": "avatar",
+      "targets": [
+        "bp-native-faces"
+      ],
+      "requirements": [
+        "MAP-ART-001-R9"
+      ]
+    },
+    {
+      "category": "docs",
+      "targets": [
+        "ui-review"
+      ],
+      "requirements": [
+        "MAP-ART-001-R10",
+        "MAP-ART-001-R11"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "map/sanctuary/collision-and-paths/pc/default",
+      "category": "map",
+      "target": "sanctuary",
+      "surface": "collision-and-paths",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/routes-b4.json",
+          "sha256": "fc1fec531b5a2fcdf07a870ca95153ea80691a1baea7b1d294f9abf46c9a6438",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "实际客户端与服务端的双边路径、封口和继承定义。"
+    },
+    {
+      "id": "map/sanctuary/collision-and-paths/mobile-simulated/default",
+      "category": "map",
+      "target": "sanctuary",
+      "surface": "collision-and-paths",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/sanctuary/three-base-entrances/pc/default",
+      "category": "map",
+      "target": "sanctuary",
+      "surface": "three-base-entrances",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/routes-b4.json",
+          "sha256": "fc1fec531b5a2fcdf07a870ca95153ea80691a1baea7b1d294f9abf46c9a6438",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "实际客户端与服务端的双边路径、封口和继承定义。"
+    },
+    {
+      "id": "map/sanctuary/three-base-entrances/mobile-simulated/default",
+      "category": "map",
+      "target": "sanctuary",
+      "surface": "three-base-entrances",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/sanctuary/occlusion/pc/default",
+      "category": "map",
+      "target": "sanctuary",
+      "surface": "occlusion",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "实看八机位和墙脚近景，检查正常镜头的墙体、通路与遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "hardware"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/b4/report.json",
+          "sha256": "843dde9aa0715c9879ddeb258a1aca80e72dcfdc69f101b93e88aff3d49caa6a",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/b4/wall-comparison.png",
+          "sha256": "3b5a0ae6146335e17532a030da41610a2c9f174cce5c303b2160badea0d4e08a",
+          "kind": "image",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/wall-player-b4-v2/report.json",
+          "sha256": "0a1b338437eb2d30badb8e9fc535cfdfe8099b3c8ecb7a949e6596fbb1a56b54",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "实看八机位和墙脚近景，检查正常镜头的墙体、通路与遮挡。"
+    },
+    {
+      "id": "map/sanctuary/occlusion/mobile-simulated/default",
+      "category": "map",
+      "target": "sanctuary",
+      "surface": "occlusion",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/sanctuary/walls-and-seams/pc/default",
+      "category": "map",
+      "target": "sanctuary",
+      "surface": "walls-and-seams",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "实看八机位和墙脚近景，检查正常镜头的墙体、通路与遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "hardware"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/b4/report.json",
+          "sha256": "843dde9aa0715c9879ddeb258a1aca80e72dcfdc69f101b93e88aff3d49caa6a",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/b4/wall-comparison.png",
+          "sha256": "3b5a0ae6146335e17532a030da41610a2c9f174cce5c303b2160badea0d4e08a",
+          "kind": "image",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/wall-player-b4-v2/report.json",
+          "sha256": "0a1b338437eb2d30badb8e9fc535cfdfe8099b3c8ecb7a949e6596fbb1a56b54",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "实看八机位和墙脚近景，检查正常镜头的墙体、通路与遮挡。"
+    },
+    {
+      "id": "map/sanctuary/walls-and-seams/mobile-simulated/default",
+      "category": "map",
+      "target": "sanctuary",
+      "surface": "walls-and-seams",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/sanctuary/old-maps-retained/pc/default",
+      "category": "map",
+      "target": "sanctuary",
+      "surface": "old-maps-retained",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/routes-b4.json",
+          "sha256": "fc1fec531b5a2fcdf07a870ca95153ea80691a1baea7b1d294f9abf46c9a6438",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "实际客户端与服务端的双边路径、封口和继承定义。"
+    },
+    {
+      "id": "map/sanctuary/old-maps-retained/mobile-simulated/default",
+      "category": "map",
+      "target": "sanctuary",
+      "surface": "old-maps-retained",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "network/multiplayer/command-and-delta/loopback/default",
+      "category": "network",
+      "target": "multiplayer",
+      "surface": "command-and-delta",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/spectator-b4/report.json",
+          "sha256": "c8d0a9016227866c809b277c3740e8295dc5366bf3d3e04d6622fce61ff79889",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/motion-1794944608977/compare-b4.json",
+          "sha256": "bcdde0516223325ec64df9928233c07b867373410423dee47e4c7d1456518035",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/room60-1794945061223/report.json",
+          "sha256": "63dd2dc9f302fffc75d490d63d9bfa1ed857198588d1df0d6c76c2465eb75e3c",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "回环服务真实玩家流及只读观战；正常与延迟重放分别记录。"
+    },
+    {
+      "id": "network/multiplayer/visibility/loopback/default",
+      "category": "network",
+      "target": "multiplayer",
+      "surface": "visibility",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/spectator-b4/report.json",
+          "sha256": "c8d0a9016227866c809b277c3740e8295dc5366bf3d3e04d6622fce61ff79889",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/motion-1794944608977/compare-b4.json",
+          "sha256": "bcdde0516223325ec64df9928233c07b867373410423dee47e4c7d1456518035",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/room60-1794945061223/report.json",
+          "sha256": "63dd2dc9f302fffc75d490d63d9bfa1ed857198588d1df0d6c76c2465eb75e3c",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "回环服务真实玩家流及只读观战；正常与延迟重放分别记录。"
+    },
+    {
+      "id": "network/multiplayer/control-expiry/loopback/default",
+      "category": "network",
+      "target": "multiplayer",
+      "surface": "control-expiry",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": []
+    },
+    {
+      "id": "network/multiplayer/reconnect/loopback/default",
+      "category": "network",
+      "target": "multiplayer",
+      "surface": "reconnect",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/spectator-b4/report.json",
+          "sha256": "c8d0a9016227866c809b277c3740e8295dc5366bf3d3e04d6622fce61ff79889",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/motion-1794944608977/compare-b4.json",
+          "sha256": "bcdde0516223325ec64df9928233c07b867373410423dee47e4c7d1456518035",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/room60-1794945061223/report.json",
+          "sha256": "63dd2dc9f302fffc75d490d63d9bfa1ed857198588d1df0d6c76c2465eb75e3c",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "回环服务真实玩家流及只读观战；正常与延迟重放分别记录。"
+    },
+    {
+      "id": "network/multiplayer/spectator/loopback/default",
+      "category": "network",
+      "target": "multiplayer",
+      "surface": "spectator",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/spectator-b4/report.json",
+          "sha256": "c8d0a9016227866c809b277c3740e8295dc5366bf3d3e04d6622fce61ff79889",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/motion-1794944608977/compare-b4.json",
+          "sha256": "bcdde0516223325ec64df9928233c07b867373410423dee47e4c7d1456518035",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/room60-1794945061223/report.json",
+          "sha256": "63dd2dc9f302fffc75d490d63d9bfa1ed857198588d1df0d6c76c2465eb75e3c",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "回环服务真实玩家流及只读观战；正常与延迟重放分别记录。"
+    },
+    {
+      "id": "pc-performance/offline/opening-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "offline",
+      "surface": "opening-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/walk-b4-final/report.json",
+          "sha256": "0068e0361b2c21b08b04bff4210fe6dc1740784acbf85aa2be4acc393ca47e0e",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "实际硬件端离线对局，8秒开局与8秒固定走动；这是采样通过，不代表达到了稳定帧率。"
+    },
+    {
+      "id": "pc-performance/offline/walking-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "offline",
+      "surface": "walking-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/walk-b4-final/report.json",
+          "sha256": "0068e0361b2c21b08b04bff4210fe6dc1740784acbf85aa2be4acc393ca47e0e",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "实际硬件端离线对局，8秒开局与8秒固定走动；这是采样通过，不代表达到了稳定帧率。"
+    },
+    {
+      "id": "pc-performance/offline/first-use-effects/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "offline",
+      "surface": "first-use-effects",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc-hardware"
+      },
+      "evidence": []
+    },
+    {
+      "id": "pc-performance/offline/resource-lifecycle/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "offline",
+      "surface": "resource-lifecycle",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc-hardware"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/talulah/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "talulah",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "塔露拉本地实际起手、剑身投影与目标命中，以及W/E/R发出和结束。其他干员按抽样范围单列。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/sword-b4/report.json",
+          "sha256": "4d2683d7b59a375f495e4fd02c53875567464cdf056bf08c471115b88e8326b1",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/sword-controls-b4/report.json",
+          "sha256": "f345d28ed8b9930855272a93cdc78e3faf003959b37823f64c7fdbd472cda55f",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/sword-b4/diagonal-q.png",
+          "sha256": "1cb0f4355830575990686de32549749b01e238eb9841bbcaedf7d2f10713830d",
+          "kind": "image",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "塔露拉本地实际起手、剑身投影与目标命中，以及W/E/R发出和结束。其他干员按抽样范围单列。"
+    },
+    {
+      "id": "vfx-audio/talulah/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "talulah",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/talulah/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "talulah",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "塔露拉本地实际起手、剑身投影与目标命中，以及W/E/R发出和结束。其他干员按抽样范围单列。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/sword-b4/report.json",
+          "sha256": "4d2683d7b59a375f495e4fd02c53875567464cdf056bf08c471115b88e8326b1",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/sword-controls-b4/report.json",
+          "sha256": "f345d28ed8b9930855272a93cdc78e3faf003959b37823f64c7fdbd472cda55f",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/sword-b4/diagonal-q.png",
+          "sha256": "1cb0f4355830575990686de32549749b01e238eb9841bbcaedf7d2f10713830d",
+          "kind": "image",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "塔露拉本地实际起手、剑身投影与目标命中，以及W/E/R发出和结束。其他干员按抽样范围单列。"
+    },
+    {
+      "id": "vfx-audio/talulah/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "talulah",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/talulah/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "talulah",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "塔露拉本地实际起手、剑身投影与目标命中，以及W/E/R发出和结束。其他干员按抽样范围单列。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/sword-b4/report.json",
+          "sha256": "4d2683d7b59a375f495e4fd02c53875567464cdf056bf08c471115b88e8326b1",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/sword-controls-b4/report.json",
+          "sha256": "f345d28ed8b9930855272a93cdc78e3faf003959b37823f64c7fdbd472cda55f",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/sword-b4/diagonal-q.png",
+          "sha256": "1cb0f4355830575990686de32549749b01e238eb9841bbcaedf7d2f10713830d",
+          "kind": "image",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "塔露拉本地实际起手、剑身投影与目标命中，以及W/E/R发出和结束。其他干员按抽样范围单列。"
+    },
+    {
+      "id": "vfx-audio/talulah/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "talulah",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/talulah/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "talulah",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "塔露拉本地实际起手、剑身投影与目标命中，以及W/E/R发出和结束。其他干员按抽样范围单列。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/sword-b4/report.json",
+          "sha256": "4d2683d7b59a375f495e4fd02c53875567464cdf056bf08c471115b88e8326b1",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/sword-controls-b4/report.json",
+          "sha256": "f345d28ed8b9930855272a93cdc78e3faf003959b37823f64c7fdbd472cda55f",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/sword-b4/diagonal-q.png",
+          "sha256": "1cb0f4355830575990686de32549749b01e238eb9841bbcaedf7d2f10713830d",
+          "kind": "image",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "塔露拉本地实际起手、剑身投影与目标命中，以及W/E/R发出和结束。其他干员按抽样范围单列。"
+    },
+    {
+      "id": "vfx-audio/talulah/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "talulah",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/talulah/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "talulah",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/talulah/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "talulah",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/talulah/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "talulah",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/sword-b4/report.json",
+          "sha256": "4d2683d7b59a375f495e4fd02c53875567464cdf056bf08c471115b88e8326b1",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/sword-controls-b4/report.json",
+          "sha256": "f345d28ed8b9930855272a93cdc78e3faf003959b37823f64c7fdbd472cda55f",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "塔露拉本地实际起手、剑身投影与目标命中，以及W/E/R发出和结束。其他干员按抽样范围单列。"
+    },
+    {
+      "id": "vfx-audio/talulah/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "talulah",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/select-avatar/pc/prts",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/select-avatar/pc/industrial",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/select-avatar/pc/champion",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/select-avatar/mobile-simulated/prts",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/select-avatar/mobile-simulated/industrial",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/select-avatar/mobile-simulated/champion",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/detail-avatar/pc/prts",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/detail-avatar/pc/industrial",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/detail-avatar/pc/champion",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/detail-avatar/mobile-simulated/prts",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/detail-avatar/mobile-simulated/industrial",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/detail-avatar/mobile-simulated/champion",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/bp-seat/pc/prts",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "同一最终运行版本中，实际双方席位的五名干员均已核对。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/bp-pc-b4-1794944920295/report.json",
+          "sha256": "828ba80ae5de7650ad8bf598af3911c449c53675bd003a231414ec226df0f7ac",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/bp-pc-b4-1794944920295/picked-prts.png",
+          "sha256": "6b2457c75891a1c97ecf7ac3718c25ee282b89955ea04afbb080dc3179e91388",
+          "kind": "image",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "同一最终运行版本中，实际双方席位的五名干员均已核对。"
+    },
+    {
+      "id": "avatar/bp-native-faces/bp-seat/pc/industrial",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "同一最终运行版本中，实际双方席位的五名干员均已核对。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/bp-pc-b4-1794944920295/report.json",
+          "sha256": "828ba80ae5de7650ad8bf598af3911c449c53675bd003a231414ec226df0f7ac",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/bp-pc-b4-1794944920295/picked-industrial.png",
+          "sha256": "7b695374b23a3e4f4b1744c6b2f45f0ad60064b32cc23f2aa0603d5ae71d9a03",
+          "kind": "image",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "同一最终运行版本中，实际双方席位的五名干员均已核对。"
+    },
+    {
+      "id": "avatar/bp-native-faces/bp-seat/pc/champion",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "同一最终运行版本中，实际双方席位的五名干员均已核对。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/bp-pc-b4-1794944920295/report.json",
+          "sha256": "828ba80ae5de7650ad8bf598af3911c449c53675bd003a231414ec226df0f7ac",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/bp-pc-b4-1794944920295/picked-champion.png",
+          "sha256": "85cd7f2e8e5e301314c26771e0876bcf1f4042c64088f00998a7964aad536b15",
+          "kind": "image",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "同一最终运行版本中，实际双方席位的五名干员均已核对。"
+    },
+    {
+      "id": "avatar/bp-native-faces/bp-seat/mobile-simulated/prts",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "同一最终运行版本中，实际双方席位的五名干员均已核对。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/bp-mobile-b4-1794944920364/report.json",
+          "sha256": "27b0fd5fe85b0655d978767de821efc9e630b71db6f726ac6cfa4970d96b08c6",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/bp-mobile-b4-1794944920364/picked-prts.png",
+          "sha256": "ef9b6e64359b8346fd2d77fee0cd5be17bf04c554ff4697ec9575aa4f83429b8",
+          "kind": "image",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "同一最终运行版本中，实际双方席位的五名干员均已核对。"
+    },
+    {
+      "id": "avatar/bp-native-faces/bp-seat/mobile-simulated/industrial",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "同一最终运行版本中，实际双方席位的五名干员均已核对。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/bp-mobile-b4-1794944920364/report.json",
+          "sha256": "27b0fd5fe85b0655d978767de821efc9e630b71db6f726ac6cfa4970d96b08c6",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/bp-mobile-b4-1794944920364/picked-industrial.png",
+          "sha256": "eb08f7534cdb4504919f9b85b1f3e9746c77e06ecccf226b7ce99945a25dfd0a",
+          "kind": "image",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "同一最终运行版本中，实际双方席位的五名干员均已核对。"
+    },
+    {
+      "id": "avatar/bp-native-faces/bp-seat/mobile-simulated/champion",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "同一最终运行版本中，实际双方席位的五名干员均已核对。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/bp-mobile-b4-1794944920364/report.json",
+          "sha256": "27b0fd5fe85b0655d978767de821efc9e630b71db6f726ac6cfa4970d96b08c6",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/bp-mobile-b4-1794944920364/picked-champion.png",
+          "sha256": "d9c2cd5c610c300d5288016956d0411d3fb1d7ec8bc956aa8399cb5bed8852a7",
+          "kind": "image",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "同一最终运行版本中，实际双方席位的五名干员均已核对。"
+    },
+    {
+      "id": "avatar/bp-native-faces/lobby-avatar/pc/prts",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/lobby-avatar/pc/industrial",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/lobby-avatar/pc/champion",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/lobby-avatar/mobile-simulated/prts",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/lobby-avatar/mobile-simulated/industrial",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/lobby-avatar/mobile-simulated/champion",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/minimap/pc/prts",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/minimap/pc/industrial",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/minimap/pc/champion",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/minimap/mobile-simulated/prts",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/minimap/mobile-simulated/industrial",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/bp-native-faces/minimap/mobile-simulated/champion",
+      "category": "avatar",
+      "target": "bp-native-faces",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "docs/ui-review/links-and-state/node/default",
+      "category": "docs",
+      "target": "ui-review",
+      "surface": "links-and-state",
+      "device": "node",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "node"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapart001/ui-review-b4-red-blue/review.json",
+          "sha256": "a4da067a6b449699bc4a6eae55fc906368f73b38a2214fd839dbc06b71c4a194",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/ui-review-b4-red-blue/战术禁选.png",
+          "sha256": "e4a9ad7c39fe4dc9693bbabd64795cdf3d09d733e4cbea03b5dbcfc68bf1dbc7",
+          "kind": "image",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        },
+        {
+          "path": "reports/mapart001/ui-review-b4-red-blue/界面审核样品.html",
+          "sha256": "bd12ac7e272e3bd73978da963a1c45e669fe8afd4b8b92c6121839dd30fd16e5",
+          "kind": "report",
+          "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013"
+        }
+      ],
+      "note": "独立样品已恢复左蓝右红对阵横幅与五人席位，等待用户审核。"
+    }
+  ],
+  "limitations": [
+    "UI样品等待用户审核。公网延迟、安卓真机、全阵容实战视听效果各自单列。"
+  ]
+}

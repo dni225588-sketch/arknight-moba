@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "id": "CLOUD-211",
+  "version": "2.0.11",
+  "status": "approved",
+  "approvedAt": "2026-11-26T04:44:29.424Z",
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c",
+    "coreSHA256": "c663d1535c2bfe2721352fa279ef1719d5705da9f22bfcf861591d0ac6f4031b",
+    "configSHA256": "24841d41108aa4350c428c918a9fdc24ee20a6bd26c590ce47158e125cd6596c",
+    "manifestSHA256": "81a5bbb2a49f6ea86a610495c4c6929cd5a3add78f7faddf6cc13b668962814e",
+    "inventorySHA256": "0bcd98768645f8a7fa0c03fedff7db07e56bf34db7d732c7045281bc7a86b6df",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "skadi210-v1-c663d1535c2bfe27-24841d41108aa435"
+  },
+  "scope": [
+    {
+      "category": "network",
+      "targets": [
+        "cloud211"
+      ],
+      "requirements": [
+        "CLOUD-211-R1"
+      ]
+    },
+    {
+      "category": "docs",
+      "targets": [
+        "formal211"
+      ],
+      "requirements": [
+        "CLOUD-211-R2"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "network/cloud211/command-and-delta/loopback/default",
+      "category": "network",
+      "target": "cloud211",
+      "surface": "command-and-delta",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/cloud211/preflight-room.json",
+          "sha256": "7a447f8588a0dd3da66be6e3ad735daa4055d88bb07eba8c8b53a6cbe8a681b0",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "network/cloud211/visibility/loopback/default",
+      "category": "network",
+      "target": "cloud211",
+      "surface": "visibility",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/cloud211/preflight-room.json",
+          "sha256": "7a447f8588a0dd3da66be6e3ad735daa4055d88bb07eba8c8b53a6cbe8a681b0",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "network/cloud211/control-expiry/loopback/default",
+      "category": "network",
+      "target": "cloud211",
+      "surface": "control-expiry",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/cloud211/preflight-room.json",
+          "sha256": "7a447f8588a0dd3da66be6e3ad735daa4055d88bb07eba8c8b53a6cbe8a681b0",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "network/cloud211/reconnect/loopback/default",
+      "category": "network",
+      "target": "cloud211",
+      "surface": "reconnect",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/cloud211/preflight-room.json",
+          "sha256": "7a447f8588a0dd3da66be6e3ad735daa4055d88bb07eba8c8b53a6cbe8a681b0",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "network/cloud211/spectator/loopback/default",
+      "category": "network",
+      "target": "cloud211",
+      "surface": "spectator",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/cloud211/preflight-room.json",
+          "sha256": "7a447f8588a0dd3da66be6e3ad735daa4055d88bb07eba8c8b53a6cbe8a681b0",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "docs/formal211/links-and-state/node/default",
+      "category": "docs",
+      "target": "formal211",
+      "surface": "links-and-state",
+      "device": "node",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "node"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/cloud211/native-handoff.json",
+          "sha256": "5c98dfca583ae81bda888ec307a98705e9ce509d472a1a4aa9821b506731ca2e",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "联网回归在部署前使用本地同源服务。切换、回滚目录、真实公网双端房间码加入、测试房间释放独立记录。"
+  ]
+}

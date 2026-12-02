@@ -1,0 +1,335 @@
+{
+  "id": "FX-POS-001",
+  "kind": "diagnostic",
+  "auditComplete": true,
+  "visualAcceptance": false,
+  "version": "2.0.7",
+  "fingerprint": {
+    "runtimeSHA256": "88dbf616217f2824272a6d7fdce268d79e3d34c86081f93e9bc34517fc75278e",
+    "coreSHA256": "f1fbacc8de732ac2c413ea84f9ef5114259e063c59b8a450ecfe76734b7db716",
+    "configSHA256": "9759bf75ab425b5d52a562ace957d3f26fedf55d76c74b0aa64ac935eb9bb7f3",
+    "manifestSHA256": "e722b708a5e0f164637a326001637257630c7cf8b185d17fd6cbc739b28add60",
+    "inventorySHA256": "f5e600f2f2e07d4254187a74e95ecdcbc4466fe314a1ce736102247d54cec5f5",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "hex206-v1-f1fbacc8de732ac2-9759bf75ab425b5d"
+  },
+  "source": "docs/releases/HEX-009-b2-source.json",
+  "delivery": "docs/releases/2.0.7-preview.json",
+  "output": "docs/diagnostics/FX-POS-001.md",
+  "sample": {
+    "operators": [
+      "texas2",
+      "theresis",
+      "jian",
+      "ulpian",
+      "wisdel",
+      "eyja",
+      "saria",
+      "ascln",
+      "hsguma",
+      "typhon",
+      "logos",
+      "surtr",
+      "zuole",
+      "mlynar",
+      "mon3tr",
+      "exusiai",
+      "dionysus",
+      "wang",
+      "ines",
+      "schwarz",
+      "ceobe",
+      "bagpipe",
+      "haruka",
+      "chen",
+      "swire2",
+      "silence2",
+      "mudrock",
+      "cqbw",
+      "gdglow",
+      "dusk",
+      "nearl2",
+      "gladiia",
+      "viviana",
+      "talulah",
+      "kaltsit"
+    ],
+    "excluded": [
+      "amiya"
+    ],
+    "eventsPerEngine": 140,
+    "movingPerEngine": 68,
+    "hexAmmoItems": 14,
+    "meleeScreenCases": [
+      {
+        "hero": "bagpipe",
+        "screenSide": "right",
+        "hitEventErrorXZ": 0,
+        "hitRootErrorXZ": 0
+      },
+      {
+        "hero": "bagpipe",
+        "screenSide": "left",
+        "hitEventErrorXZ": 0,
+        "hitRootErrorXZ": 0
+      },
+      {
+        "hero": "chen",
+        "screenSide": "right",
+        "hitEventErrorXZ": 0,
+        "hitRootErrorXZ": 0
+      },
+      {
+        "hero": "chen",
+        "screenSide": "left",
+        "hitEventErrorXZ": 0,
+        "hitRootErrorXZ": 0
+      }
+    ]
+  },
+  "issues": [
+    "塔露拉前摇开Q首刀的剑骨挂点与动作不匹配；软件低帧另见预设锚点短暂错位",
+    "提丰与艾雅法拉的独立弹体起点偏离武器上的闪光，新约能天使为近发射帧样本",
+    "EP04直飞弩矢贴图旋转未随目标转向"
+  ],
+  "limits": "输出为诊断。截图为受控桌面抽样；未测手机真机、WAN、音频、全干员所有形态的视觉效果。",
+  "evidence": [
+    {
+      "file": "reports/fx-pos-001/talulah-gpu/report.json",
+      "sha256": "97eb52dbeb01a3944da0d9e8509a7ae01a7a2a8f7bdd5827a54ff7b7ac686239"
+    },
+    {
+      "file": "reports/fx-pos-001/talulah-gpu/right.png",
+      "sha256": "0ced2a19fb1f878d11930b17fdbd4bf57e95530b37fd652725640f626a4cf25a"
+    },
+    {
+      "file": "reports/fx-pos-001/talulah-gpu/left.png",
+      "sha256": "4b589293f92bad9fa9b727d909498fd9639866701bc1ece071f26bca51bc06c9"
+    },
+    {
+      "file": "reports/fx-pos-001/talulah-gpu/depth.png",
+      "sha256": "bdc0c1195008b78740aa56d1b594fa95591b10fb067087e4303dea222eab2c45"
+    },
+    {
+      "file": "reports/fx-pos-001/talulah-gpu/diagonal-close.png",
+      "sha256": "46fde5540b214b7f832d34645d611f101819a9ebc93f8649f1fd1f7fb8bcd82c"
+    },
+    {
+      "file": "reports/fx-pos-001/talulah-gpu/q1.png",
+      "sha256": "baa458969e09a8b9afb9189a0b0ce3ea258674de2107dca08a21cafcde2dbae1"
+    },
+    {
+      "file": "reports/fx-pos-001/talulah-gpu/q2.png",
+      "sha256": "c984c12ffc236ed22882c69bf2a83407a6705ae1b24c47e30d11c53203060097"
+    },
+    {
+      "file": "reports/fx-pos-001/talulah-primed/report.json",
+      "sha256": "72837c13da612a80c51e6dcec022ba4bc4e0d31fd60ceacc8998f47cc330d26e"
+    },
+    {
+      "file": "reports/fx-pos-001/talulah-primed/q1.png",
+      "sha256": "45b093511d5e1dcbb3ec0b453a3a03171f37a66528b40d32ec6fdda773fffb36"
+    },
+    {
+      "file": "reports/fx-pos-001/talulah-primed/q2.png",
+      "sha256": "bd62a8f314a682b67b810b75c619a097f8a3266a24ca2030c8b6c2252d410a03"
+    },
+    {
+      "file": "reports/fx-pos-001/talulah-llvmpipe/report.json",
+      "sha256": "850d5cdf54dbb99eeab50cadae6352237859b63b117640d4ea7484cf287859fc"
+    },
+    {
+      "file": "reports/fx-pos-001/talulah-llvmpipe/right.png",
+      "sha256": "c594ddb793920bc16ee8137fbf4f7cb72791b81b1c58294e8c683e04909e51bd"
+    },
+    {
+      "file": "reports/fx-pos-001/talulah-llvmpipe/left.png",
+      "sha256": "a10784f6a8eba1a733465709449c012e62b266ff24c8ae6ed4a8e88e7ac20997"
+    },
+    {
+      "file": "reports/fx-pos-001/talulah-llvmpipe/depth.png",
+      "sha256": "7fff48b581d10961bd5f38d7231ad6654754f2fc5ee5483a6532abb11e1512b4"
+    },
+    {
+      "file": "reports/fx-pos-001/talulah-llvmpipe/diagonal-close.png",
+      "sha256": "f3464003ca11260b5597c7f0fc0083c08a13c25a1605d4cd016e021a5cfc0005"
+    },
+    {
+      "file": "reports/fx-pos-001/talulah-llvmpipe/q1.png",
+      "sha256": "0144882e414ef76a156e8b3fbff428e6b285c196a804f102d49491028ed0fcc1"
+    },
+    {
+      "file": "reports/fx-pos-001/talulah-llvmpipe/q2.png",
+      "sha256": "3f9f48eef74c4a18e9ff7f7b3342755442af92cd148e70e66538eb755bcf9045"
+    },
+    {
+      "file": "reports/fx-pos-001/ranged/observed/typhon-local-basic-0p12.png",
+      "sha256": "777c69a802dfbabfb6ba79763a8dc8abf93e74e43c9ff40d5be086bdbb8420e4"
+    },
+    {
+      "file": "reports/fx-pos-001/ranged/observed/typhon-local-basic-0p22.png",
+      "sha256": "6f60f0a899383f39511e4261eb8d47f4c10da2b47a2a83b933dee70193893f26"
+    },
+    {
+      "file": "reports/fx-pos-001/ranged/observed/typhon-local-basic-0p3.png",
+      "sha256": "44e956adba33763378c1692937edfdcae243db2f6a0fbc7b99d22dd4f5623166"
+    },
+    {
+      "file": "reports/fx-pos-001/ranged/observed/typhon-local-basic-0p38.png",
+      "sha256": "9141d704778020955ed35246b2c7179557859c21615c886e71c695cb731e0050"
+    },
+    {
+      "file": "reports/fx-pos-001/ranged/observed/typhon-local-basic-0p52.png",
+      "sha256": "02da2be4ef45a7202f4924cdb8643ff4132b5acb60a91e74447c30488d08cd2b"
+    },
+    {
+      "file": "reports/fx-pos-001/ranged/observed/typhon-local-basic-0p7.png",
+      "sha256": "5d6ef5098990e85ec1a6707f9e214138dd893eae520f15f08acee4b98ed61d77"
+    },
+    {
+      "file": "reports/fx-pos-001/ranged/observed/eyja-local-basic-0p12.png",
+      "sha256": "29fbf96c15c6749fd86ac88c59c730fc72f6b6112c78dd367fbe4349b13f436a"
+    },
+    {
+      "file": "reports/fx-pos-001/ranged/observed/eyja-local-basic-0p22.png",
+      "sha256": "11c8b1a6d7de3b5acf696fa14d025e87cddcb5f60a8c9617948bd4974f826e46"
+    },
+    {
+      "file": "reports/fx-pos-001/ranged/observed/eyja-local-basic-0p3.png",
+      "sha256": "7e80a4afaccbc3c3d6c3d1024dbef2afb4a7346da980788a12329fd20fe417c7"
+    },
+    {
+      "file": "reports/fx-pos-001/ranged/observed/eyja-local-basic-0p38.png",
+      "sha256": "6c38b8601f0246172749e9f8518e00b797222c16ec33f8b4bb93dcb0f5f3bd19"
+    },
+    {
+      "file": "reports/fx-pos-001/ranged/observed/eyja-local-basic-0p52.png",
+      "sha256": "bb0481ab80f6c6ce8251e3037564e8f367360de3026df373c5e72eda8996459e"
+    },
+    {
+      "file": "reports/fx-pos-001/ranged/observed/eyja-local-basic-0p7.png",
+      "sha256": "6aa819f973155f38ab73481db5200f1bd70ef34cb8ac8e9061c29f7ddd6f71c4"
+    },
+    {
+      "file": "reports/fx-pos-001/ranged/observed/exusiai-local-basic-0p12.png",
+      "sha256": "3b5ca5fffc7c90bc1f8f587ee75562a55f49b9466772dd4bf261b3e36891a94e"
+    },
+    {
+      "file": "reports/fx-pos-001/ranged/observed/exusiai-local-basic-0p22.png",
+      "sha256": "2deaff19414d176b705da5a0437b870c58d9c96bf76b0ad89aa2bae2bd4711cd"
+    },
+    {
+      "file": "reports/fx-pos-001/ranged/observed/exusiai-local-basic-0p3.png",
+      "sha256": "f02c8e3f24653ebd050c016c1c314d8d83339f8652b759ef3dabc403db68b20f"
+    },
+    {
+      "file": "reports/fx-pos-001/ranged/observed/exusiai-local-basic-0p38.png",
+      "sha256": "bcf38c81ccbceac79a6fed81cf16af1a885a56c9d207acbc037b69b4472dadb6"
+    },
+    {
+      "file": "reports/fx-pos-001/ranged/observed/exusiai-local-basic-0p52.png",
+      "sha256": "6cef4d7d347b0fd3f905004e8a3dcb73862829cba94abd325f3def1c5396d05f"
+    },
+    {
+      "file": "reports/fx-pos-001/ranged/observed/exusiai-local-basic-0p7.png",
+      "sha256": "58a4af2692d4aadce008f9946d50bfa137fba57e8d8382f1d73b606f15460f40"
+    },
+    {
+      "file": "reports/fx-pos-001/melee/bagpipe-right-550.png",
+      "sha256": "fe91829f38afc9fcf13a787ce3b0fa098ab0ae5cd24573c9d5b2a34c781f7329"
+    },
+    {
+      "file": "reports/fx-pos-001/melee/bagpipe-left-550.png",
+      "sha256": "2b15298a1e09dc497bf593b25e5bfa1878b028c33e6f37fa5cf3b1520c7509cd"
+    },
+    {
+      "file": "reports/fx-pos-001/melee/chen-right-300.png",
+      "sha256": "16284d30c4fe208764d4dab8e79f83411bddd4f88b83fe340baece10a114c08a"
+    },
+    {
+      "file": "reports/fx-pos-001/melee/chen-left-300.png",
+      "sha256": "db1aaef74488edcb57072706364ed69b1ad65d2d33b190eab9a7e5507a1f127d"
+    },
+    {
+      "file": "reports/fx-pos-001/melee/trace-bagpipe.json",
+      "sha256": "29ee4b3c67d305646987c3dbc654cc6ef5654673ef63a630da161566ac99b034"
+    },
+    {
+      "file": "reports/fx-pos-001/melee/trace-chen.json",
+      "sha256": "d12429f160144952db6699c06b3aecab376fce666dc74ec5602f1010d253e462"
+    },
+    {
+      "file": "reports/fx-pos-001/melee/review.jpg",
+      "sha256": "592064473ddd17d783397c121b65af696dc43054460d4d99c149e3c64083a401"
+    },
+    {
+      "file": "reports/fx-pos-001/melee/theresis-summary.json",
+      "sha256": "7f7cc20faae013de7cc657e6b6ff06f69f4b532741051aaee67618f6b342bde0"
+    },
+    {
+      "file": "reports/fx-pos-001/melee/trace-bagpipe-chen-theresis.json",
+      "sha256": "4315fb3d45a22bccf0463e2d576827840eb80b8f66261511ff4375aeb1e4c33f"
+    },
+    {
+      "file": "reports/fx-pos-001/melee/theresis-right-420.png",
+      "sha256": "885177ba6a6cad0781c96aceb0d5790f64ba2b99bdbdfe8850f151f00aaa2d7f"
+    },
+    {
+      "file": "reports/fx-pos-001/melee/theresis-left-420.png",
+      "sha256": "142bc69797f5717320af1461fbc564ad6af2bdba4552807a41f6634a0e1fd2ba"
+    },
+    {
+      "file": "reports/fx-pos-001/roster-events.json",
+      "sha256": "7b9e26477fdb8220694939f002cba5583fc8aee5a3eb0d1423dbabc21cf2d727"
+    },
+    {
+      "file": "reports/fx-pos-001/hex/turn.json",
+      "sha256": "d391692101f9729de18177199a16c1db9a1b01f0f816e3f741cb29a27a981660"
+    },
+    {
+      "file": "reports/fx-pos-001/hex/turn.png",
+      "sha256": "3b3c413c0c061aa90cb790e9e448ffc5a79b0e05641214019c6bb7cd38c97589"
+    },
+    {
+      "file": "reports/fx-pos-001/ranged/position-review.json",
+      "sha256": "ce16f2d7b83e3725238b1cc01e7f8ede6a8503d7dfe4c1378767b24a7758381d"
+    },
+    {
+      "file": "reports/fx-pos-001/ranged/observed/report.json",
+      "sha256": "9f7f9c0d7836b7edf2f00bd661fd118a9375d068cfe6004d5329202b04418c06"
+    },
+    {
+      "file": "reports/fx-pos-001/ranged/index.html",
+      "sha256": "0880a6320b28e264a67f79c573af2a3d1e68c5657eacd782d97fbd3cb7791153"
+    },
+    {
+      "file": "reports/fx-pos-001/talulah-gpu/anchors.json",
+      "sha256": "509444c5a8d17e1ae16ab0ccdc2102d6ff9f6cd0862ad5692dfd30dbb9081dba"
+    },
+    {
+      "file": "reports/fx-pos-001/talulah-gpu/compare.html",
+      "sha256": "fcefcf73ad896389640c7e1d7faa878dd0893fec4833ab9c2d85c1aaabfef16a"
+    },
+    {
+      "file": "reports/fx-pos-001/melee/report.json",
+      "sha256": "a265af2f83626c20761f7a4b8ea5873d1a4cd7c836404268c887de126ee55cd7"
+    },
+    {
+      "file": "docs/releases/HEX-009-b2-source.json",
+      "sha256": "c49ad14d9536fdc64f9275fdc6aa2dbba7438202edc911d9ff49ba2755b77c72"
+    },
+    {
+      "file": "docs/diagnostics/FX-POS-001.md",
+      "sha256": "8e4e1d6e986af9b61f88f4cd49d299dedca78a493035dc7ba7d4cd6559f6ee57"
+    },
+    {
+      "file": "tools/audit-fxpos001-events.cjs",
+      "sha256": "eaeb952032495791bc566b050062ef2535cc7b59d6f3d9dac5f4812029d08d84"
+    },
+    {
+      "file": "tools/audit-fxpos001-hex-turn.cjs",
+      "sha256": "a5c371aef49f96bd1fd2caa16b5cee452fd5a2b2c7cf9be6b25ef7c4d4c24542"
+    }
+  ]
+}

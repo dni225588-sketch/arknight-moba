@@ -1,0 +1,259 @@
+{
+  "schema": 1,
+  "id": "HEX-009-b1",
+  "version": "2.0.7",
+  "status": "draft",
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "35a6d1acf872f39be7db97089bb6479f21f9e7c52b2d56667083a9722e576053",
+    "coreSHA256": "c0cc3901867cee4ba35d65e6ba6ba0a2184f86c0f936c62757ea4fd09c6d6721",
+    "configSHA256": "9759bf75ab425b5d52a562ace957d3f26fedf55d76c74b0aa64ac935eb9bb7f3",
+    "manifestSHA256": "2f612247f546e6844945a7ef4b274a94d684954574a998fdc484b466d4e0059f",
+    "inventorySHA256": "05eff2e44a9e4e931568c88bda4711d58006687d41d3dedc81ef586bb0397548",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "hex206-v1-c0cc3901867cee4b-9759bf75ab425b5d"
+  },
+  "scope": [
+    {
+      "category": "rules",
+      "targets": [
+        "distance-relics"
+      ]
+    },
+    {
+      "category": "docs",
+      "targets": [
+        "relic-card-presentation"
+      ]
+    },
+    {
+      "category": "platform",
+      "targets": [
+        "pc",
+        "android"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "rules/distance-relics/server-core/logic/default",
+      "category": "rules",
+      "target": "distance-relics",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex009/rules.json",
+          "sha256": "9bfc22f209d5f1c66d78ac47cdc4a6a8789f810a147238a1abf57322d921dd8b",
+          "kind": "report",
+          "runtimeSHA256": "35a6d1acf872f39be7db97089bb6479f21f9e7c52b2d56667083a9722e576053"
+        },
+        {
+          "path": "reports/hex009/regression.json",
+          "sha256": "81457e0b90d44ca682e29a2e9fa2704563f0e670999501d5c8f4d3f3cbf2db55",
+          "kind": "report",
+          "runtimeSHA256": "35a6d1acf872f39be7db97089bb6479f21f9e7c52b2d56667083a9722e576053"
+        }
+      ]
+    },
+    {
+      "id": "rules/distance-relics/embedded-core/logic/default",
+      "category": "rules",
+      "target": "distance-relics",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex009/rules.json",
+          "sha256": "9bfc22f209d5f1c66d78ac47cdc4a6a8789f810a147238a1abf57322d921dd8b",
+          "kind": "report",
+          "runtimeSHA256": "35a6d1acf872f39be7db97089bb6479f21f9e7c52b2d56667083a9722e576053"
+        },
+        {
+          "path": "reports/hex009/regression.json",
+          "sha256": "81457e0b90d44ca682e29a2e9fa2704563f0e670999501d5c8f4d3f3cbf2db55",
+          "kind": "report",
+          "runtimeSHA256": "35a6d1acf872f39be7db97089bb6479f21f9e7c52b2d56667083a9722e576053"
+        }
+      ]
+    },
+    {
+      "id": "rules/distance-relics/rank-growth/logic/default",
+      "category": "rules",
+      "target": "distance-relics",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex009/rules.json",
+          "sha256": "9bfc22f209d5f1c66d78ac47cdc4a6a8789f810a147238a1abf57322d921dd8b",
+          "kind": "report",
+          "runtimeSHA256": "35a6d1acf872f39be7db97089bb6479f21f9e7c52b2d56667083a9722e576053"
+        },
+        {
+          "path": "reports/hex009/regression.json",
+          "sha256": "81457e0b90d44ca682e29a2e9fa2704563f0e670999501d5c8f4d3f3cbf2db55",
+          "kind": "report",
+          "runtimeSHA256": "35a6d1acf872f39be7db97089bb6479f21f9e7c52b2d56667083a9722e576053"
+        }
+      ]
+    },
+    {
+      "id": "rules/distance-relics/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "distance-relics",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex009/rules.json",
+          "sha256": "9bfc22f209d5f1c66d78ac47cdc4a6a8789f810a147238a1abf57322d921dd8b",
+          "kind": "report",
+          "runtimeSHA256": "35a6d1acf872f39be7db97089bb6479f21f9e7c52b2d56667083a9722e576053"
+        },
+        {
+          "path": "reports/hex009/regression.json",
+          "sha256": "81457e0b90d44ca682e29a2e9fa2704563f0e670999501d5c8f4d3f3cbf2db55",
+          "kind": "report",
+          "runtimeSHA256": "35a6d1acf872f39be7db97089bb6479f21f9e7c52b2d56667083a9722e576053"
+        }
+      ]
+    },
+    {
+      "id": "docs/relic-card-presentation/links-and-state/node/default",
+      "category": "docs",
+      "target": "relic-card-presentation",
+      "surface": "links-and-state",
+      "device": "node",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "node"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex009/cards-b1/report.json",
+          "sha256": "6f72ec3b4add1d04e1322374aba3f840869030d6e8dbb873773de6cdbeb224a7",
+          "kind": "report",
+          "runtimeSHA256": "35a6d1acf872f39be7db97089bb6479f21f9e7c52b2d56667083a9722e576053"
+        }
+      ]
+    },
+    {
+      "id": "platform/pc/native-source/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "platform"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex009/pc-preparation.json",
+          "sha256": "716522586cfc623ea9097c98f688f9a4acab6fd22c09ef6ec7fb8f2befce346f",
+          "kind": "report",
+          "runtimeSHA256": "35a6d1acf872f39be7db97089bb6479f21f9e7c52b2d56667083a9722e576053"
+        }
+      ]
+    },
+    {
+      "id": "platform/pc/package-integrity/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "deliver",
+      "status": "not_run",
+      "environment": {
+        "device": "platform"
+      },
+      "evidence": []
+    },
+    {
+      "id": "platform/android/native-source/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "platform"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex009/android-preparation.json",
+          "sha256": "eb7c2e05e6b0ee7669727c4c36c81f3487964af8b177a8eb37d97bc7c9779b83",
+          "kind": "report",
+          "runtimeSHA256": "35a6d1acf872f39be7db97089bb6479f21f9e7c52b2d56667083a9722e576053"
+        }
+      ]
+    },
+    {
+      "id": "platform/android/package-integrity/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "deliver",
+      "status": "not_run",
+      "environment": {
+        "device": "platform"
+      },
+      "evidence": []
+    }
+  ],
+  "limitations": [
+    "预览版。联机仅在本地环回验证。安卓真机与公网测试另行记录。"
+  ],
+  "results": {
+    "implementedCards": 63,
+    "regressionCases": 68
+  }
+}

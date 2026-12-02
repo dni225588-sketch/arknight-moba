@@ -4,8 +4,8 @@
     "id": "ark-moba",
     "name": "灰烬交汇 / Arknight MOBA",
     "repositoryHint": "D:/CodexBuild/ark-moba-sync197",
-    "currentDistributionVersion": "2.0.5",
-    "currentMaintenanceSource": "docs/releases/2.0.5-b1-source.json"
+    "currentDistributionVersion": "2.0.13",
+    "currentMaintenanceSource": "docs/releases/2.0.13-source.json"
   },
   "rules": {
     "workflow": "docs/workflow.md",
@@ -33,169 +33,137 @@
     }
   },
   "candidate": {
-    "version": "2.0.6",
-    "baseVersion": "2.0.5",
+    "version": "2.0.13",
+    "baseVersion": "2.0.3",
+    "previousFormal": "docs/releases/2.0.12-source.json",
+    "source": "docs/releases/2.0.13-source.json",
+    "sourceSHA256": "a345de4f23f961e83badba29a354ef2ed0b341268dc003828a1373e11a857545",
+    "inventory": "docs/releases/2.0.13-files.json",
+    "inventorySHA256": "4b1d00e57673759fc4bb2bfd38938d03b3477997d08e4e16a7f1eb02ef94b94c",
+    "game": ".local/release213/game",
+    "acceptance": "docs/acceptance/2.0.13.json",
     "status": "frozen",
-    "game": ".local/hex207/game-b1",
-    "source": "docs/releases/HEX-007-b1-source.json",
-    "sourceSHA256": "94f6d7a4e0348ba510af4ae5c30e52ec3e74725ae3b9e4acc6bf45fb2b30b26f",
-    "inventory": "docs/releases/HEX-007-b1-files.json",
-    "inventorySHA256": "79c598938f54e3bde2c62940d4e5c5883ff59f6fc02316ac66dc04322b66f62e",
-    "acceptance": "docs/acceptance/HEX-007.json",
-    "fingerprint": {
-      "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5",
-      "coreSHA256": "52230a66280db2316991e265c643f2f63307eeb9852efdc3312dd628eda08e4e",
-      "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
-      "manifestSHA256": "a18995a46e0e732f3303e3efc1f01817b046ab50907b0552a5192f422c321013",
-      "inventorySHA256": "79c598938f54e3bde2c62940d4e5c5883ff59f6fc02316ac66dc04322b66f62e",
-      "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
-      "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
-      "capability": "hex206-v1-52230a66280db231-c4b2bb935908db8e"
-    },
     "targets": [
-      "pc"
+      "pc",
+      "android"
     ],
+    "preview": false,
+    "formalRelease": true,
     "reviewRequired": false,
     "userReviewed": false,
-    "artifacts": [],
-    "preview": true,
-    "formalRelease": false,
-    "previewArtifacts": [
+    "artifacts": [
       {
         "platform": "pc",
-        "path": ".local/package206/pc-build-b1/灰烬交汇_v2.0.6_PC_海克斯预览.zip",
-        "bytes": 435457300,
-        "sha256": "00855251603d1bf6b70be2a9841b2b00ae2398f96bd8f3dfb6c560107b837f5c",
+        "path": ".local/release213/dist/灰烬交汇_v2.0.13_PC.zip",
+        "sha256": "a122790e1d5f6ab553f32ac984e5a54521b7f04427b77bafe10c2d7047d8c96f",
+        "bytes": 448560958,
         "proof": {
-          "path": "reports/package206/pc-proof.json",
-          "sha256": "21b9c477335d0fde7e8d266ef8646ec19887431b058dc715fcd9e014d0a4b124"
-        },
-        "preview": true
+          "path": "reports/release213/pc/proof.json",
+          "sha256": "065890e410d72d0fa3b96eafe2e6416949f1e998b6fb19ea680970fe616b0be8"
+        }
       },
       {
         "platform": "android",
-        "path": "D:\\CodexBuild\\ark-moba-sync197\\.local\\package206\\android-build-b1\\outputs\\Arknight-MOBA-v2.0.6-preview-android-preview-signed.apk",
-        "bytes": 422820494,
-        "sha256": "bef34c8dce1ce2172a1f1708d48bb4e26c909ffa2a3e96b85213f05265fdbc16",
+        "path": ".local/release213/dist/灰烬交汇_v2.0.13_安卓.apk",
+        "sha256": "75369cd6090f85599f1cca04ac61be4efcb6f32fdccb5cab71de8133eff85161",
+        "bytes": 437904837,
         "proof": {
-          "path": "reports/package206/android-proof.json",
-          "sha256": "033767da61bf072c4ae7993cbb9ae7dd603b5a5223787a979b6447ece0718104"
-        },
-        "preview": true
+          "path": "reports/release213/android/apk-integrity.json",
+          "sha256": "e5317af907396cafd596b41939032f125117d293f47e7bbafbaf5ef4c69d2095"
+        }
       }
     ],
-    "packagingAcceptance": "docs/acceptance/PACK-206.json"
-  },
-  "task": {
-    "id": "GITHUB-206",
-    "kind": "source-control-publication",
-    "status": "complete",
-    "stage": "source-pushed-to-existing-pr",
-    "authorized": true,
-    "reviewRequired": false,
-    "userReviewed": false,
-    "authoredComplete": true,
-    "authorizationSource": "用户：github提交。",
-    "summary": "提交完整2.0.x维护源、海克斯2.0.6预览及打包流程到GitHub，排除缓存/安装包/签名材料和历史实验副本，并提供可核验的206快照恢复入口。",
-    "sourceBaseline": "docs/releases/HEX-007-b1-source.json",
-    "sourceSHA256": "94f6d7a4e0348ba510af4ae5c30e52ec3e74725ae3b9e4acc6bf45fb2b30b26f",
-    "sourceFingerprint": {
-      "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5",
-      "coreSHA256": "52230a66280db2316991e265c643f2f63307eeb9852efdc3312dd628eda08e4e",
-      "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
-      "manifestSHA256": "a18995a46e0e732f3303e3efc1f01817b046ab50907b0552a5192f422c321013",
-      "inventorySHA256": "79c598938f54e3bde2c62940d4e5c5883ff59f6fc02316ac66dc04322b66f62e",
+    "fingerprint": {
+      "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779",
+      "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+      "configSHA256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd",
+      "manifestSHA256": "69cd4c6baae3c8f1baf166b490a34f6ec94fb43d90ed55b0b7c1dd937022dd37",
+      "inventorySHA256": "4b1d00e57673759fc4bb2bfd38938d03b3477997d08e4e16a7f1eb02ef94b94c",
       "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
       "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
-      "capability": "hex206-v1-52230a66280db231-c4b2bb935908db8e"
-    },
+      "capability": "wall213-v1-f36695259beab3a4-2d1eb0d3b70a1638"
+    }
+  },
+  "task": {
+    "id": "RELEASE-213",
+    "kind": "native-release",
+    "authorized": true,
+    "stage": "publishing",
+    "status": "in_progress",
+    "authorizationSource": "用户要求更新正式版并同步更新 GitHub。",
+    "summary": "发布包含墙体碰撞、电脑离线首次特效与地图卡顿修复的 2.0.13 正式版，向项目 GitHub 同步正式源。",
+    "sourceBaseline": "docs/releases/WARM-214-source.json",
+    "sourceSHA256": "f154e1127a9f070d233c62fc64e051b83841a677339500b5470c63eb2ce3a470",
     "requirements": [
       {
-        "id": "GITHUB-206-R1",
-        "category": "docs",
+        "category": "rules",
         "targets": [
-          "coherent-source"
+          "skill-displacement"
         ],
-        "text": "纳入当前维护链/版本状态及必要原素材和历史game203基线，排除本机输出/私钥/旧审核备份。",
-        "status": "completed"
+        "id": "WALL-213-LANDING",
+        "status": "verified",
+        "text": "技能或装备位移后落在当前地图可行走的位置；保留原有合法穿薄墙、开放场地距离和技能消耗，核对伊内丝 E 与 R、同源位移及离线与权威内核。"
       },
       {
-        "id": "GITHUB-206-R2",
-        "category": "workflow",
+        "category": "pc-performance",
         "targets": [
-          "clean-checkout"
+          "first-use-effects"
         ],
-        "text": "保留所有冻结字节并在干净检出核对工作流程、必要回归、206完整快照与恢复启动入口。",
-        "status": "completed"
+        "id": "WARM-214-FIRST-USE",
+        "status": "verified",
+        "text": "针对实测长帧修复当前渲染引擎；从正常菜单、相同名单与路线验证开局、移动帧时间、首次特效及资源清理。"
       },
       {
-        "id": "GITHUB-206-R3",
-        "category": "docs",
+        "category": "pc-performance",
         "targets": [
-          "github-publication"
+          "first-use-effects"
         ],
-        "text": "创建新提交并推送既有GitHub origin的当前PR分支，更新现有PR #11的最终范围，记录commit/远端校验，不强推/不合并main/不部署。",
-        "status": "completed"
+        "id": "WARM-214-PRESERVE",
+        "status": "verified",
+        "text": "保留既有技能画面、声音、战斗规则、联机协议和 2.0.13 卡墙修复。"
+      },
+      {
+        "id": "RELEASE-213-PACK",
+        "category": "platform",
+        "targets": [
+          "pc",
+          "android"
+        ],
+        "phase": "deliver",
+        "text": "交付可启动的 2.0.13 电脑正式包、保持原签名升级连续性的安卓正式包和完整源码，逐项核对交付哈希。",
+        "status": "verified"
       }
     ],
     "affected": [
       {
-        "category": "docs",
+        "category": "rules",
         "targets": [
-          "coherent-source",
-          "github-publication"
+          "skill-displacement"
         ]
       },
       {
-        "category": "workflow",
+        "category": "pc-performance",
         "targets": [
-          "clean-checkout"
+          "first-use-effects"
+        ]
+      },
+      {
+        "category": "platform",
+        "targets": [
+          "pc",
+          "android"
         ]
       }
     ],
-    "preserve": [
-      "不改HEX007/正式历史源和收据的已冻结字节/指纹",
-      "不提交安装包/私钥/密码/本机缓存/大型原始报告",
-      "保留用户当前改动，历史实验目录只排除不删除，不force push或覆盖main"
-    ],
+    "publication": {
+      "id": "RELEASE-213-GITHUB",
+      "status": "pending",
+      "text": "向项目原 GitHub 仓库提交并核验 2.0.13 的远端提交及正式版本信息。"
+    },
     "remaining": [
-      "GitHub远端CI仍在运行；本地干净检出验证已全部通过。",
-      "自动审批拦截了本轮干净测试副本删除；副本与证据保留，未重试。"
+      "在 GitHub 核验正式标签、源码和安装包"
     ],
-    "nextAction": "在PR #11审查2.0.6预览源码与打包流程，远端CI状态单独查看；不将源码提交等同正式发布或云部署。",
-    "remote": {
-      "repository": "dni225588-sketch/arknight-moba",
-      "visibility": "private",
-      "branch": "codex/release199-cloud-ui",
-      "pullRequest": 11,
-      "url": "https://github.com/dni225588-sketch/arknight-moba/pull/11"
-    },
-    "validation": {
-      "path": "docs/diagnostics/GITHUB-206.json",
-      "sha256": "ef8b95e7df07e6bcd50216689fcba5ff75e5fcd3c4c7833ea64fe64b1d2cdafa"
-    },
-    "results": {
-      "validation": {
-        "path": "docs/diagnostics/GITHUB-206.json",
-        "sha256": "ef8b95e7df07e6bcd50216689fcba5ff75e5fcd3c4c7833ea64fe64b1d2cdafa"
-      },
-      "sourceCommit": "4009a75bb3d573a5033f4f0048a2b6161fd9d602",
-      "remoteCommit": "4009a75bb3d573a5033f4f0048a2b6161fd9d602",
-      "pullRequest": 11,
-      "url": "https://github.com/dni225588-sketch/arknight-moba/pull/11",
-      "repository": "dni225588-sketch/arknight-moba",
-      "branch": "codex/release199-cloud-ui",
-      "cleanChecksPassed": true,
-      "githubCI": "running",
-      "mainMerged": false,
-      "cloudDeployed": false,
-      "scratchCleanup": {
-        "completed": false,
-        "rejectedByAutomaticApproval": true,
-        "target": "D:/CodexBuild/ark-moba-sync197/.local/github206-clean-b1",
-        "retried": false
-      }
-    }
+    "nextAction": "核对 GitHub 上的正式源码提交与可下载安装包。"
   },
   "maintenanceSources": [
     {
@@ -538,6 +506,74 @@
       ],
       "verification": "Raw-byte index audit, complete clean-index base/latest tests and actual GitHub source push.",
       "note": "Source only; preview packages and signing material excluded. Existing main/formal release/cloud untouched."
+    },
+    {
+      "area": "pc-performance206-experiments",
+      "paths": [
+        "art-source/performance206/vision.cjs",
+        "art-source/performance206/map.cjs",
+        "art-source/performance206/README.md",
+        "tools/build-performance206.cjs",
+        "tools/start-performance206.cjs",
+        "tools/test-performance206-vision.cjs",
+        "tools/test-performance206-map.cjs",
+        "tools/verify-performance206-core.cjs",
+        "tools/profile-mapperf206-browser.cjs",
+        "tools/test-performance206-map-browser.cjs",
+        "tools/summarize-performance206.cjs",
+        "docs/releases/PERF-004-b2-source.json",
+        "docs/diagnostics/PERF-004.md"
+      ],
+      "verification": "Source-bound actual-core equality,9 geometry contracts,6 static pixel views and all6 non-CDP hardware comparisons; see docs/diagnostics/PERF-004.json.",
+      "note": "Independent experimental candidate. No stable whole-frame gain established; no package/promotion/deploy. Existing HEX007 source and all resources retained."
+    },
+    {
+      "area": "perf005-targeting-and-rejected-experiments",
+      "paths": [
+        "art-source/perf005/targeting.cjs",
+        "art-source/perf005/snapshot.cjs",
+        "art-source/perf005/vision-distance.cjs",
+        "art-source/perf005/README.md",
+        "tools/build-perf005.cjs",
+        "tools/start-perf005.cjs",
+        "tools/measure-perf005-browser.cjs",
+        "tools/verify-perf005-core.cjs",
+        "tools/test-perf005-combined.cjs",
+        "tools/test-perf005-targeting.cjs",
+        "tools/probe-perf005-targeting-cpu.cjs",
+        "tools/test-perf005-targeting-overhead.cjs",
+        "tools/test-perf005-snapshot.cjs",
+        "tools/test-perf005-vision-distance.cjs",
+        "tools/test-perf005-spine-integrity.cjs",
+        "tools/summarize-perf005.cjs",
+        "docs/releases/PERF-005-b1-source.json",
+        "docs/diagnostics/PERF-005.md"
+      ],
+      "verification": "Actual core binding + four actual-engine comparisons + complete client/resource identity + four controlled hardware runs. See docs/diagnostics/PERF-005.json.",
+      "note": "Default selected layer is targeting only. Snapshot and vision-distance are negative experiments. No animation FPS reduction. Preview only, full release acceptance remains draft."
+    },
+    {
+      "area": "hex009-distance-relics",
+      "paths": [
+        "art-source/hex009/",
+        "tools/build-hex009-b2.cjs",
+        "tools/test-hex009-survivor.cjs",
+        "tools/test-hex009-resolved-scope.cjs",
+        "tools/test-hex009-resolved-distance.cjs",
+        "tools/test-hex009-card-ui.cjs",
+        "tools/build-hex009-b2-package.ps1",
+        "tools/hex209-b2-prepare.cjs",
+        "tools/hex209-b2-gate.cjs",
+        "tools/hex209-b2-proofs.cjs",
+        "tools/hex209-b2-host.cjs",
+        "tools/hex209-b2-product.cjs",
+        "tools/hex209-b2-android.py",
+        "tools/hex209-b2-deliver.cjs",
+        "tools/finalize-hex009-b2.cjs",
+        "docs/acceptance/HEX-009.json",
+        "docs/releases/2.0.7-preview.json"
+      ],
+      "verification": "冻结源码、成品验证及交付回执绑定同一2.0.7指纹。"
     }
   ],
   "approvedRequirements": [
@@ -591,6 +627,16 @@
       "id": "KEEP-HEX-HIGH-CHANCE",
       "source": "用户：高级概率太低了，准备整理一下I–VI的卡面。",
       "rule": "后续设定上调高阶出现机会并整理六阶可露希尔卡面；新百分比和样式供审核，不代填用户批准。"
+    },
+    {
+      "id": "KEEP-HEX-OPERATOR-TARGETS",
+      "source": "用户最新更正：生还者合约只有击杀干员时给增益；全体增益只给己方干员，不包括己方兵线。",
+      "rule": "全队增益不覆盖小兵、野怪或召唤物。每张卡的敌方受击目标按自身规则；只有归属持有者的敌方干员击杀可叠生还者合约。其他卡明确写出的补刀条件保留。"
+    },
+    {
+      "id": "KEEP-VERSIONED-PACKAGE-NAMES",
+      "source": "用户要求按之前的版本号命名；参照2.0.6、2.0.7预览的桌面目录及包名。",
+      "rule": "预览目录使用灰烬交汇_v<版本>_预览版，包名使用灰烬交汇_v<版本>_PC预览版.zip 和灰烬交汇_v<版本>_安卓预览版.apk。修复主题写入更新说明；文件名与安装版本一致。"
     }
   ],
   "knownLimitations": [
@@ -603,8 +649,167 @@
     "2.0.5 PC/安卓本地正式包已交付，云端未同步；当前源见latestNativeDelivery。baseline/game203为不可变祖先，禁止当当前维护源。",
     "HEX007本地浅灰UI及UC09/UC05已接入；凯尔希带攻击装备和血肉畸变时M3原有刷新顺序交叉需后续单列，未于本轮扩改。"
   ],
-  "updatedAt": "2026-11-16T10:37:49.393Z",
+  "updatedAt": "2026-12-02T13:07:47.040Z",
   "taskHistory": [
+    {
+      "id": "PERF-005",
+      "kind": "targeting-snapshot-and-spine-optimization",
+      "status": "complete",
+      "stage": "scoped-candidate-validated-hardware-observed",
+      "authorized": true,
+      "reviewRequired": false,
+      "userReviewed": false,
+      "authoredComplete": true,
+      "authorizationSource": "用户：按照你说的下一步来。承接PERF004结论，推进兵线索敌、快照与可见小人更新优化。",
+      "summary": "完成索敌/快照/可见动画三路审查。仅保留有序只读索敌的完整视野源复用；快照与距离试验因退化排除，动画原样保留。独立候选双核心等价、客户端/资源等价通过，限定PC两轮走动帧时间观测改善，首用/长局及其他设备未完成验收。",
+      "sourceBaseline": "docs/releases/PERF-004-b2-source.json",
+      "sourceSHA256": "1c91d52aa2ec68f559d804baf678d8a3fbc919cd9866f6ffbbe58db84f2fcede",
+      "sourceFingerprint": {
+        "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3",
+        "coreSHA256": "3e9865920667d0167d479ca7d6abc5e2d62efc9846af506fea3a53abd4cf35d5",
+        "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+        "manifestSHA256": "50326832d56fbb04cff1d40a129ec9f3a29beedb61d3efd31c46f1e417cccdb9",
+        "inventorySHA256": "31dbf26e2b2d7184b55f5770f77913b33be364dbb0980d6ede329e47c229e1ff",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "hex206-v1-3e9865920667d016-c4b2bb935908db8e"
+      },
+      "requirements": [
+        {
+          "id": "PERF-005-R1",
+          "category": "rules",
+          "targets": [
+            "target-selection"
+          ],
+          "text": "仅在无视野状态变更的兵线目标筛选及原生enemies只读索敌查询中复用当前最终视野源；不改变目标顺序、草丛/显形/死亡/召唤物规则，不跨移动、伤害或技能缓存。",
+          "status": "verified",
+          "note": "限定原生只读查询复用并清理；实际候选等价通过。Node净tick收益未建立，PC两轮走动观测改善，详见限制。"
+        },
+        {
+          "id": "PERF-005-R2",
+          "category": "rules",
+          "targets": [
+            "snapshot"
+          ],
+          "text": "减少快照扩展的重复查找，保留ID首次匹配、字段/顺序/事件/视野/JSON结果；分别验证实际服务端与离线嵌入核心。",
+          "status": "verified",
+          "note": "快照方案四组精确输出通过，但全路径交替计时退化约3%–10%，不纳入候选，保持父实现。"
+        },
+        {
+          "id": "PERF-005-R3",
+          "category": "pc-performance",
+          "targets": [
+            "frame-and-animation"
+          ],
+          "text": "减少可见小人的可证明重复更新，不降低可见动画帧率、不跳过攻击/事件/音效，不改模型比例或渲染层；无安全收益则明确保留该项。",
+          "status": "verified",
+          "note": "审计未发现值得改变可见动画时序的明显重复；保持Spine/客户端原字节，由候选完整性工具再绑定。"
+        },
+        {
+          "id": "PERF-005-R4",
+          "category": "docs",
+          "targets": [
+            "handoff-and-evidence"
+          ],
+          "text": "隔离可逆候选、正常入口实际核对；保持同阵容/路径/画质做前后测量，记录局部与整帧收益及所有未测项，不夸大软件/模拟设备证据。",
+          "status": "verified",
+          "note": "已保存全部前后测量、否决试验、来源及未测范围；不等同全面流畅或发布批准。"
+        }
+      ],
+      "affected": [
+        {
+          "category": "rules",
+          "targets": [
+            "target-selection",
+            "snapshot"
+          ]
+        },
+        {
+          "category": "pc-performance",
+          "targets": [
+            "frame-and-animation"
+          ]
+        },
+        {
+          "category": "docs",
+          "targets": [
+            "handoff-and-evidence"
+          ]
+        }
+      ],
+      "preserve": [
+        "PERF004/HEX007/正式版与历史源、验收和包字节不变",
+        "全部地图/碰撞/加厚草丛/墙脚、音画/角色/技能/海克斯/表情和视野缩放锁保留",
+        "不删除文件、不重试清理拒绝、不自动发包/部署/推送，不擅自关闭用户后台应用"
+      ],
+      "remaining": [
+        "首用特效/程序信息查询等待仍有160-285ms长帧，需后续补预热覆盖",
+        "长局、低配、实际海克斯GPU、手机/原生宿主/WAN尚未验",
+        "发包前必须完成对应矩阵与冻结门禁，本轮未发包或部署"
+      ],
+      "nextAction": "当前代码候选PERF-005-b1，现有交付仍HEX-007的2.0.6预览；先读取PERF-005诊断及限定测量，下一轮优先首用特效预热与长局/实际宿主验证，不合入被否决的快照/距离代码。",
+      "partialResults": {
+        "snapshot": {
+          "decision": "excluded-performance-regression",
+          "path": "reports/perf005/snapshot-decision-v1.json",
+          "sha256": "00207b67cc8676c371185fac87c14d9c8f284b18b6cbc7804b08566cd5ed71bd"
+        },
+        "spine": {
+          "decision": "preserved-no-new-client-layer",
+          "path": "reports/perf005/spine-audit.json",
+          "sha256": "1995ba2c73d00e4286e98d476c35dc2cd67f8081c14a7d3c0cb3338020adc19a"
+        }
+      },
+      "candidateSource": "docs/releases/PERF-005-b1-source.json",
+      "results": {
+        "diagnostics": {
+          "path": "docs/diagnostics/PERF-005.json",
+          "sha256": "bec1d0221fbd454e8fb3534dfa7215a75e4b74ff3173f1b9c7d1b6fc9d8b585d"
+        },
+        "humanReport": "docs/diagnostics/PERF-005.md",
+        "source": "docs/releases/PERF-005-b1-source.json",
+        "fingerprint": {
+          "runtimeSHA256": "c53b5bf8fca04a73ab8a93be88a7a9a193286b9e5582845360b26adc5eac9a54",
+          "coreSHA256": "2c5c4226310a2e42e965b06849dd1bff2bbb5dcca86e848e63a200fc16752c4a",
+          "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+          "manifestSHA256": "4f74de819099e88e7a1b1874f3fc0aaf6ad59c69e8519705704242f27421852e",
+          "inventorySHA256": "eb29b1e932eb840e6c683faefcda8879cdf1dcfe23c2974fc4c739637eb45bd2",
+          "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+          "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+          "capability": "hex206-v1-2c5c4226310a2e42-c4b2bb935908db8e"
+        },
+        "included": [
+          "art-source/perf005/targeting.cjs"
+        ],
+        "excluded": [
+          "art-source/perf005/snapshot.cjs",
+          "art-source/perf005/vision-distance.cjs"
+        ],
+        "scopedBrowserObservedImprovement": true,
+        "nodeStableFullTickGainEstablished": false,
+        "fullMatchAllDeviceGainEstablished": false,
+        "acceptanceStatus": "draft",
+        "packagesBuilt": false,
+        "cloudDeployed": false,
+        "githubPushed": false,
+        "filesDeleted": false,
+        "finalIntegrity": {
+          "path": "reports/perf005/final-integrity-b1.json",
+          "sha256": "2356b9745ab2a6c646dfa08651ea0f204b13930202cf18da6e9a400bedb2e789"
+        },
+        "acceptancePassedCases": 7,
+        "acceptanceTotalCases": 13,
+        "localPreview": {
+          "url": "http://127.0.0.1:19760/",
+          "source": "docs/releases/PERF-005-b1-source.json",
+          "hostProof": {
+            "path": "reports/perf005/local-preview-host-b1.json",
+            "sha256": "e912dd742e7fc94a12d5e7b75ed7356f598980cc25445b63b08e1e0836c4af85"
+          },
+          "boundAddress": "127.0.0.1"
+        }
+      }
+    },
     {
       "id": "WF-001",
       "status": "complete",
@@ -3296,6 +3501,1669 @@
         "githubPushed": false,
         "filesCleaned": false
       }
+    },
+    {
+      "id": "GITHUB-206",
+      "kind": "source-control-publication",
+      "status": "complete",
+      "stage": "source-pushed-to-existing-pr",
+      "authorized": true,
+      "reviewRequired": false,
+      "userReviewed": false,
+      "authoredComplete": true,
+      "authorizationSource": "用户：github提交。",
+      "summary": "提交完整2.0.x维护源、海克斯2.0.6预览及打包流程到GitHub，排除缓存/安装包/签名材料和历史实验副本，并提供可核验的206快照恢复入口。",
+      "sourceBaseline": "docs/releases/HEX-007-b1-source.json",
+      "sourceSHA256": "94f6d7a4e0348ba510af4ae5c30e52ec3e74725ae3b9e4acc6bf45fb2b30b26f",
+      "sourceFingerprint": {
+        "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5",
+        "coreSHA256": "52230a66280db2316991e265c643f2f63307eeb9852efdc3312dd628eda08e4e",
+        "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+        "manifestSHA256": "a18995a46e0e732f3303e3efc1f01817b046ab50907b0552a5192f422c321013",
+        "inventorySHA256": "79c598938f54e3bde2c62940d4e5c5883ff59f6fc02316ac66dc04322b66f62e",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "hex206-v1-52230a66280db231-c4b2bb935908db8e"
+      },
+      "requirements": [
+        {
+          "id": "GITHUB-206-R1",
+          "category": "docs",
+          "targets": [
+            "coherent-source"
+          ],
+          "text": "纳入当前维护链/版本状态及必要原素材和历史game203基线，排除本机输出/私钥/旧审核备份。",
+          "status": "completed"
+        },
+        {
+          "id": "GITHUB-206-R2",
+          "category": "workflow",
+          "targets": [
+            "clean-checkout"
+          ],
+          "text": "保留所有冻结字节并在干净检出核对工作流程、必要回归、206完整快照与恢复启动入口。",
+          "status": "completed"
+        },
+        {
+          "id": "GITHUB-206-R3",
+          "category": "docs",
+          "targets": [
+            "github-publication"
+          ],
+          "text": "创建新提交并推送既有GitHub origin的当前PR分支，更新现有PR #11的最终范围，记录commit/远端校验，不强推/不合并main/不部署。",
+          "status": "completed"
+        }
+      ],
+      "affected": [
+        {
+          "category": "docs",
+          "targets": [
+            "coherent-source",
+            "github-publication"
+          ]
+        },
+        {
+          "category": "workflow",
+          "targets": [
+            "clean-checkout"
+          ]
+        }
+      ],
+      "preserve": [
+        "不改HEX007/正式历史源和收据的已冻结字节/指纹",
+        "不提交安装包/私钥/密码/本机缓存/大型原始报告",
+        "保留用户当前改动，历史实验目录只排除不删除，不force push或覆盖main"
+      ],
+      "remaining": [
+        "GitHub远端CI仍在运行；本地干净检出验证已全部通过。",
+        "自动审批拦截了本轮干净测试副本删除；副本与证据保留，未重试。"
+      ],
+      "nextAction": "在PR #11审查2.0.6预览源码与打包流程，远端CI状态单独查看；不将源码提交等同正式发布或云部署。",
+      "remote": {
+        "repository": "dni225588-sketch/arknight-moba",
+        "visibility": "private",
+        "branch": "codex/release199-cloud-ui",
+        "pullRequest": 11,
+        "url": "https://github.com/dni225588-sketch/arknight-moba/pull/11"
+      },
+      "validation": {
+        "path": "docs/diagnostics/GITHUB-206.json",
+        "sha256": "ef8b95e7df07e6bcd50216689fcba5ff75e5fcd3c4c7833ea64fe64b1d2cdafa"
+      },
+      "results": {
+        "validation": {
+          "path": "docs/diagnostics/GITHUB-206.json",
+          "sha256": "ef8b95e7df07e6bcd50216689fcba5ff75e5fcd3c4c7833ea64fe64b1d2cdafa"
+        },
+        "sourceCommit": "4009a75bb3d573a5033f4f0048a2b6161fd9d602",
+        "remoteCommit": "4009a75bb3d573a5033f4f0048a2b6161fd9d602",
+        "pullRequest": 11,
+        "url": "https://github.com/dni225588-sketch/arknight-moba/pull/11",
+        "repository": "dni225588-sketch/arknight-moba",
+        "branch": "codex/release199-cloud-ui",
+        "cleanChecksPassed": true,
+        "githubCI": "running",
+        "mainMerged": false,
+        "cloudDeployed": false,
+        "scratchCleanup": {
+          "completed": false,
+          "rejectedByAutomaticApproval": true,
+          "target": "D:/CodexBuild/ark-moba-sync197/.local/github206-clean-b1",
+          "retried": false
+        }
+      }
+    },
+    {
+      "id": "CLEAN-206",
+      "kind": "local-generated-cache-cleanup",
+      "status": "blocked",
+      "stage": "deletion-rejected-by-automatic-approval",
+      "authorized": true,
+      "reviewRequired": false,
+      "userReviewed": false,
+      "authoredComplete": false,
+      "authorizationSource": "用户：删除一些不需要的文件。",
+      "summary": "仅清理PACK206已完成构建的可再生中间文件和测试解包缓存，保留全部源/最终包/证据，跳过此前被审批拒绝的路径。",
+      "sourceBaseline": "docs/releases/HEX-007-b1-source.json",
+      "sourceSHA256": "94f6d7a4e0348ba510af4ae5c30e52ec3e74725ae3b9e4acc6bf45fb2b30b26f",
+      "sourceFingerprint": {
+        "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5",
+        "coreSHA256": "52230a66280db2316991e265c643f2f63307eeb9852efdc3312dd628eda08e4e",
+        "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+        "manifestSHA256": "a18995a46e0e732f3303e3efc1f01817b046ab50907b0552a5192f422c321013",
+        "inventorySHA256": "79c598938f54e3bde2c62940d4e5c5883ff59f6fc02316ac66dc04322b66f62e",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "hex206-v1-52230a66280db231-c4b2bb935908db8e"
+      },
+      "requirements": [
+        {
+          "id": "CLEAN-206-R1",
+          "category": "docs",
+          "targets": [
+            "cleanup-plan"
+          ],
+          "text": "登记明确缓存白名单，核对链接/占用/引用；此前所有已知被拒绝目标不重试。",
+          "status": "verified"
+        },
+        {
+          "id": "CLEAN-206-R2",
+          "category": "workflow",
+          "targets": [
+            "cleanup-integrity"
+          ],
+          "text": "只对已核对PACK206可再生中间产物操作，验证绝对路径并保留原始源、桌面/本地最终包及全部证据；如审批拒绝立即停止。",
+          "status": "blocked-by-automatic-approval"
+        },
+        {
+          "id": "CLEAN-206-R3",
+          "category": "docs",
+          "targets": [
+            "cleanup-results"
+          ],
+          "text": "记录真实删除量和磁盘空闲变化，之后检查工作流程/最终包/当前冻结源；不自动提交或部署。",
+          "status": "integrity-verified-zero-deleted"
+        }
+      ],
+      "affected": [
+        {
+          "category": "docs",
+          "targets": [
+            "cleanup-plan",
+            "cleanup-results"
+          ]
+        },
+        {
+          "category": "workflow",
+          "targets": [
+            "cleanup-integrity"
+          ]
+        }
+      ],
+      "allowlistedDirectories": [
+        ".local/package206/pc-build-b1/intermediate",
+        ".local/package206/android-build-b1/build",
+        ".local/package206/android-build-b1/assets",
+        ".local/package206/temp/Arknight-MOBA-native-tests"
+      ],
+      "knownRejectedTargets": [
+        "D:/CodexBuild/ark-moba-sync197/.local/github206-clean-b1",
+        "D:/CodexArchive/Codex/.release200-stage/android",
+        "D:/CodexBuild/ark-moba-grass-soil-sample202",
+        "D:/CodexArchive/Codex/.release200-stage/pc/intermediate/assets.zip",
+        "D:\\CodexBuild\\ark-moba-sync197\\.local\\package206\\pc-build-b1\\intermediate\\assets.zip",
+        "D:\\CodexBuild\\ark-moba-sync197\\.local\\package206\\android-build-b1\\build\\raw.apk",
+        "D:\\CodexBuild\\ark-moba-sync197\\.local\\package206\\android-build-b1\\build\\normalized.apk",
+        "D:\\CodexBuild\\ark-moba-sync197\\.local\\package206\\android-build-b1\\build\\aligned.apk"
+      ],
+      "preserve": [
+        "game/frozen/art-source/docs/reports和所有release-source声明的game目录",
+        "桌面205/206交付、本地206 ZIP/EXE/APK、native准备源及verification证据",
+        "签名材料、用户设置/地图/存档/日志、ci-presentation197中的原素材",
+        "此前拒绝的github206-clean-b1整个树及其他已知历史拒绝目标"
+      ],
+      "remaining": [
+        "删除操作被自动审批拒绝；已停止，不更换命令/路径/工具重试。"
+      ],
+      "nextAction": "保留可核对的缓存清单及拒绝记录；源码、安装包与证据已验证完整，没有宣称清理成功。",
+      "results": {
+        "diagnostics": {
+          "path": "docs/diagnostics/CLEAN-206.json",
+          "sha256": "b3c3690f45c7cd70f4cd9721e2c32e6e7f0323ac5da76ace8f13019d5c32cf86"
+        },
+        "actualDeletedBytes": 0,
+        "actualDeletedFiles": 0,
+        "blockedByAutomaticApproval": true,
+        "reason": "blocked by policy",
+        "retried": false,
+        "currentFrozenGameVerified": true,
+        "deliveredPackagesVerified": true,
+        "candidateList": "C:/Users/20769/Documents/Codex/output/清理核对清单_2.0.6.txt"
+      }
+    },
+    {
+      "id": "PERF-004",
+      "kind": "map-and-frame-diagnosis-and-optimization",
+      "status": "complete",
+      "stage": "scoped-investigation-complete-unpromoted-preview",
+      "authorized": true,
+      "reviewRequired": false,
+      "userReviewed": false,
+      "authoredComplete": true,
+      "authorizationSource": "用户：地图能否继续优化 以及流畅度。沿用此前电脑端开局或走动卡顿反馈，先核当前206基线。",
+      "summary": "完成当前206地图/单机热点诊断，制作并核对两处视野优化及静态City裁剪试验；局部成本降低，整体长帧未建立稳定收益，保留试验候选而不推广为发布版。",
+      "sourceBaseline": "docs/releases/HEX-007-b1-source.json",
+      "sourceSHA256": "94f6d7a4e0348ba510af4ae5c30e52ec3e74725ae3b9e4acc6bf45fb2b30b26f",
+      "sourceFingerprint": {
+        "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5",
+        "coreSHA256": "52230a66280db2316991e265c643f2f63307eeb9852efdc3312dd628eda08e4e",
+        "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+        "manifestSHA256": "a18995a46e0e732f3303e3efc1f01817b046ab50907b0552a5192f422c321013",
+        "inventorySHA256": "79c598938f54e3bde2c62940d4e5c5883ff59f6fc02316ac66dc04322b66f62e",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "hex206-v1-52230a66280db231-c4b2bb935908db8e"
+      },
+      "requirements": [
+        {
+          "id": "PERF-004-R1",
+          "category": "pc-performance",
+          "targets": [
+            "map-and-walk"
+          ],
+          "text": "使用当前HEX007冻结字节区分开局加载、地图渲染、走动模拟/AI及海克斯额外开销；注明硬件/软件渲染、场景与测量范围。",
+          "status": "verified",
+          "note": "完成本轮限定范围；正式完整矩阵仍为draft，未测项保留。"
+        },
+        {
+          "id": "PERF-004-R2",
+          "category": "map",
+          "targets": [
+            "map-optimization"
+          ],
+          "text": "优化地图可读性或渲染开销时保留用户已确认的草丛加厚、墙脚去棱角、既有通路/碰撞、旧地图与补充特效；无实际证据不改玩法布局。",
+          "status": "verified",
+          "note": "完成本轮限定范围；正式完整矩阵仍为draft，未测项保留。"
+        },
+        {
+          "id": "PERF-004-R3",
+          "category": "rules",
+          "targets": [
+            "frame-preservation"
+          ],
+          "text": "按已确认热点制作隔离可逆候选，不覆盖冻结源；保持技能、视野、等级/装备、6轮海克斯、表情与视野缩放锁。",
+          "status": "verified",
+          "note": "完成本轮限定范围；正式完整矩阵仍为draft，未测项保留。"
+        },
+        {
+          "id": "PERF-004-R4",
+          "category": "docs",
+          "targets": [
+            "performance-evidence"
+          ],
+          "text": "用同阵容/路径/画质做前后对比，记录实际改动、收益/限制和下一步，不用Node tick或软件WebGL宣称真GPU/真机FPS改善。",
+          "status": "verified",
+          "note": "完成真实前后测量与限制记录，不宣称整体卡顿已解决。"
+        }
+      ],
+      "affected": [
+        {
+          "category": "pc-performance",
+          "targets": [
+            "map-and-walk"
+          ]
+        },
+        {
+          "category": "map",
+          "targets": [
+            "map-optimization"
+          ]
+        },
+        {
+          "category": "rules",
+          "targets": [
+            "frame-preservation"
+          ]
+        },
+        {
+          "category": "docs",
+          "targets": [
+            "performance-evidence"
+          ]
+        }
+      ],
+      "preserve": [
+        "HEX007-b1及正式/预览包、GitHub快照/历史来源字节不变",
+        "旧地图、当前地图草丛/墙体边界、通路/碰撞、已有模型/音效/技能/海克斯/UI等不回退",
+        "不删除任何文件，不重试已拒绝的清理，不自动打包/部署/推送"
+      ],
+      "remaining": [
+        "稳定后台环境重测整体长帧收益；地图裁剪不自动纳入发布",
+        "继续定位兵线只读索敌/快照/可见Spine的主线程开销",
+        "完整长局、低配、海克斯GPU、手机/原生包/WAN仍未验"
+      ],
+      "nextAction": "续接以PERF-004-b2为试验候选、HEX-007-b1为现有交付源；先读本轮诊断与收益限制，优先处理兵线查询/快照/Spine，不把本轮当作已解决卡顿或发布批准。",
+      "candidateSource": "docs/releases/PERF-004-b2-source.json",
+      "results": {
+        "diagnostics": {
+          "path": "docs/diagnostics/PERF-004.json",
+          "sha256": "39eb3233d90100c38454e33a7d4822029808c99db4dab7bdd41450fb097ff292"
+        },
+        "humanReport": "docs/diagnostics/PERF-004.md",
+        "source": "docs/releases/PERF-004-b2-source.json",
+        "fingerprint": {
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3",
+          "coreSHA256": "3e9865920667d0167d479ca7d6abc5e2d62efc9846af506fea3a53abd4cf35d5",
+          "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+          "manifestSHA256": "50326832d56fbb04cff1d40a129ec9f3a29beedb61d3efd31c46f1e417cccdb9",
+          "inventorySHA256": "31dbf26e2b2d7184b55f5770f77913b33be364dbb0980d6ede329e47c229e1ff",
+          "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+          "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+          "capability": "hex206-v1-3e9865920667d016-c4b2bb935908db8e"
+        },
+        "staticMapVisualExact": true,
+        "stableFullFrameGainEstablished": false,
+        "releasePromoted": false,
+        "packagesBuilt": false,
+        "cloudDeployed": false,
+        "githubPushed": false,
+        "filesDeleted": false,
+        "finalIntegrity": {
+          "path": "reports/mapperf206/final-integrity-v1.json",
+          "sha256": "2b840ec9c95e8e64339e8a38fbe64aa411d936add1c3a53ba2dd7308595541a8"
+        },
+        "acceptanceStatus": "draft",
+        "acceptancePassedCases": 5,
+        "acceptanceTotalCases": 19
+      }
+    },
+    {
+      "id": "MAP-ART-001",
+      "kind": "sanctuary-environment-art",
+      "status": "in_progress",
+      "stage": "local-preview",
+      "authorized": true,
+      "reviewRequired": false,
+      "userReviewed": false,
+      "authorizationSource": "用户：地图美术方面能不能进行一次全面大幅度优化；继续。",
+      "summary": "圣堂遗迹、联机与离线性能、BP头像、塔露拉刀光及独立UI样品。",
+      "sourceBaseline": "docs/releases/PERF-005-b1-source.json",
+      "sourceFingerprint": {
+        "runtimeSHA256": "c53b5bf8fca04a73ab8a93be88a7a9a193286b9e5582845360b26adc5eac9a54",
+        "coreSHA256": "2c5c4226310a2e42e965b06849dd1bff2bbb5dcca86e848e63a200fc16752c4a",
+        "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+        "manifestSHA256": "4f74de819099e88e7a1b1874f3fc0aaf6ad59c69e8519705704242f27421852e",
+        "inventorySHA256": "eb29b1e932eb840e6c683faefcda8879cdf1dcfe23c2974fc4c739637eb45bd2",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "hex206-v1-2c5c4226310a2e42-c4b2bb935908db8e"
+      },
+      "requirements": [
+        {
+          "id": "MAP-ART-001-R1",
+          "category": "map",
+          "targets": [
+            "sanctuary"
+          ],
+          "text": "以铺装、营地地面和水岸纹样区分行进区域，保留草丛和通路。"
+        },
+        {
+          "id": "MAP-ART-001-R2",
+          "category": "map",
+          "targets": [
+            "sanctuary"
+          ],
+          "text": "更新建筑、基地与墙面材质细节，保留既有轮廓、阵营和其他地图。"
+        },
+        {
+          "id": "MAP-ART-001-R3",
+          "category": "map",
+          "targets": [
+            "sanctuary"
+          ],
+          "text": "保留性能候选，实际入口同机位对照，验证规则与几何开销。"
+        },
+        {
+          "id": "MAP-ART-001-R4",
+          "category": "map",
+          "targets": [
+            "sanctuary"
+          ],
+          "text": "用户强调优先处理墙体。重点修整方形墙脚、连续墙身、墙顶转角以及目标坑辨识；同机位检查贴墙外形、入口和遮挡。"
+        },
+        {
+          "id": "MAP-ART-001-R5",
+          "category": "map",
+          "targets": [
+            "sanctuary"
+          ],
+          "text": "加密草丛，强化拉特兰城墙与区域地标，保持藏身边界。"
+        },
+        {
+          "id": "MAP-ART-001-R6",
+          "category": "network",
+          "targets": [
+            "multiplayer"
+          ],
+          "text": "检查多人更新、重连、队伍视野和延迟。"
+        },
+        {
+          "id": "MAP-ART-001-R7",
+          "category": "pc-performance",
+          "targets": [
+            "offline"
+          ],
+          "text": "优化开局与走动并按相同路线实测。"
+        },
+        {
+          "id": "MAP-ART-001-R8",
+          "category": "vfx-audio",
+          "targets": [
+            "talulah"
+          ],
+          "text": "检查技能特效，实看左右挥剑并对齐刀光。"
+        },
+        {
+          "id": "MAP-ART-001-R9",
+          "category": "avatar",
+          "targets": [
+            "bp-native-faces"
+          ],
+          "text": "修复BP头像裁切，覆盖共享入口。"
+        },
+        {
+          "id": "MAP-ART-001-R10",
+          "category": "docs",
+          "targets": [
+            "ui-review"
+          ],
+          "text": "界面设计单独提供样品，审核后才能实装。"
+        },
+        {
+          "id": "MAP-ART-001-R11",
+          "category": "docs",
+          "targets": [
+            "ui-review"
+          ],
+          "text": "BP 审核样品保留赛事编组的左蓝右红大色块、双方席位和队伍横幅，继续等待用户审核。"
+        }
+      ],
+      "affected": [
+        {
+          "category": "map",
+          "targets": [
+            "sanctuary"
+          ]
+        },
+        {
+          "category": "network",
+          "targets": [
+            "multiplayer"
+          ]
+        },
+        {
+          "category": "pc-performance",
+          "targets": [
+            "offline"
+          ]
+        },
+        {
+          "category": "vfx-audio",
+          "targets": [
+            "talulah"
+          ]
+        },
+        {
+          "category": "avatar",
+          "targets": [
+            "bp-native-faces"
+          ]
+        },
+        {
+          "category": "docs",
+          "targets": [
+            "ui-review"
+          ]
+        }
+      ],
+      "remaining": [
+        "用户审核界面样品后才能应用视觉改版。",
+        "公网真实客户端、安卓真机和较长团战仍待实测。",
+        "全阵容技能的实际画面与听感尚未逐项验证，详见验收单。"
+      ],
+      "nextAction": "可从本地19773试玩，并单独审核战术禁选与作战准备样品。",
+      "uiReview": {
+        "status": "awaiting-user",
+        "requiredBeforeIntegration": true,
+        "sample": "reports/mapart001/ui-review-b4-red-blue/界面审核样品.html",
+        "report": "reports/mapart001/ui-review-b4-red-blue/review.json"
+      },
+      "evidence": "docs/diagnostics/MAP-ART-001.json",
+      "currentAudit": {
+        "id": "BAL-001",
+        "status": "audit-complete-findings-open",
+        "source": "docs/releases/MAP-ART-001-b4-source.json",
+        "requirements": [
+          {
+            "id": "BAL-001-R1",
+            "text": "核查全角色数值和异常成长、装备重算。"
+          },
+          {
+            "id": "BAL-001-R2",
+            "text": "核查海克斯选卡、实际效果和描述一致性。"
+          },
+          {
+            "id": "BAL-001-R3",
+            "text": "对比离线及联机核心，复查凯尔希召唤物与减益交互。"
+          }
+        ],
+        "affected": [
+          "角色数值",
+          "海克斯",
+          "召唤物",
+          "离线与联机核心"
+        ],
+        "report": "docs/diagnostics/BAL-001.md",
+        "receipt": "docs/diagnostics/BAL-001.json",
+        "nextAction": "优先修正加成生命被截断、召唤物属性与护盾、主动槽冷却和旧领域；使用原复现场景双端回归。"
+      },
+      "candidateSource": "docs/releases/MAP-ART-001-b4-source.json"
+    },
+    {
+      "id": "HEX-008",
+      "kind": "hex-operator-targeting",
+      "status": "complete",
+      "stage": "local-preview",
+      "authorized": true,
+      "reviewRequired": false,
+      "userReviewed": false,
+      "authorizationSource": "用户要求所有海克斯加成只对干员生效，并明确保留原有补刀触发。",
+      "summary": "统一海克斯作用对象与卡面，保留补刀条件、原生攻击和各干员玩法。",
+      "sourceBaseline": "docs/releases/MAP-ART-001-b4-source.json",
+      "sourceSHA256": "66127c9396ca87def1a394cfe87a2b1bcc16c83365d26aeab43da5549fc0d99b",
+      "sourceFingerprint": {
+        "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013",
+        "coreSHA256": "2c5c4226310a2e42e965b06849dd1bff2bbb5dcca86e848e63a200fc16752c4a",
+        "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+        "manifestSHA256": "d225f1aa66971c19733a5a04ad67a17212779eda89d97c1c99d6aff7f5148ebe",
+        "inventorySHA256": "69ff5a5ca4d2e616c28d9a60eca50e3ad1ac25e92125a7eed4f095e9216fe370",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "hex206-v1-2c5c4226310a2e42-c4b2bb935908db8e"
+      },
+      "requirements": [
+        {
+          "id": "HEX-008-R1",
+          "category": "rules",
+          "targets": [
+            "passive-targets"
+          ],
+          "text": "盟约和藏品的直接增减益、治疗、护盾与附加伤害只作用参战干员。保留远见、莱塔尼亚和生还者的原有补刀触发与正常兵线经济。"
+        },
+        {
+          "id": "HEX-008-R2",
+          "category": "rules",
+          "targets": [
+            "combat-targets"
+          ],
+          "text": "额外技能、投掷物、场地与海克斯召唤的额外作战效果只作用干员，保留基础攻击及原生召唤机制。"
+        },
+        {
+          "id": "HEX-008-R3",
+          "category": "docs",
+          "targets": [
+            "card-descriptions"
+          ],
+          "text": "同步现行61张卡牌说明，在独立候选核对服务端与离线内核。"
+        }
+      ],
+      "affected": [
+        {
+          "category": "rules",
+          "targets": [
+            "passive-targets",
+            "combat-targets"
+          ]
+        },
+        {
+          "category": "docs",
+          "targets": [
+            "card-descriptions"
+          ]
+        }
+      ],
+      "remaining": [],
+      "nextAction": "本机19774可试玩干员专属海克斯。继续跟踪 BAL-001 中其余已复现问题。",
+      "authoredComplete": true,
+      "evidence": "docs/acceptance/HEX-008.json",
+      "candidateSource": "docs/releases/HEX-008-b1-source.json"
+    },
+    {
+      "id": "HEX-009",
+      "kind": "collectible-release",
+      "stage": "delivered",
+      "status": "complete",
+      "authorized": true,
+      "reviewRequired": false,
+      "userReviewed": false,
+      "authorizationSource": "用户要求打包新版本，加入Scout的狙击镜与Blaze的电锯并校正拼写。",
+      "summary": "在2.0.6 HEX-008-b1基础上增加两种带原图标的藏品，构建2.0.7 Windows及Android预览安装包。",
+      "sourceBaseline": "docs/releases/HEX-008-b1-source.json",
+      "sourceSHA256": "a49c9ff7f155ef2b5a7d5a6ce1a4e8cdd25f3d15f8faf9b5b613b650e029c95e",
+      "sourceFingerprint": {
+        "runtimeSHA256": "4f4be74f385f9abe233e7ef5867c02144f0601dc5796ef3f06c37765c96a1137",
+        "coreSHA256": "e2053359de4b54efae2a6b0a8c412fa499dc9b2426b9a65460ca7c06dcff3a24",
+        "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+        "manifestSHA256": "736441f1e484aa5160739aa5228e9ab40e8e363499691e071ab30874c777507a",
+        "inventorySHA256": "dcfab6e9dd0e267a49c4835f73025950966cead19078c1e934350a6ed3e6fc89",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "hex206-v1-e2053359de4b54ef-c4b2bb935908db8e"
+      },
+      "requirements": [
+        {
+          "id": "HEX-009-R1",
+          "category": "rules",
+          "targets": [
+            "distance-relics"
+          ],
+          "text": "全队增益只给己方在场干员本体，小兵、野怪及召唤物不是团队增益接收者；敌方合法攻击目标按各卡规则。两种距离藏品作用于干员普攻、技能直伤，可打兵野。同名效果不重复。"
+        },
+        {
+          "id": "HEX-009-R2",
+          "category": "docs",
+          "targets": [
+            "relic-card-presentation"
+          ],
+          "text": "校对原名，加入相应藏品图标、说明与稀有度，核对正常卡面。"
+        },
+        {
+          "id": "HEX-009-R3",
+          "category": "platform",
+          "targets": [
+            "pc",
+            "android"
+          ],
+          "text": "沿用现有预览发行渠道，分别打包并验证Windows和Android成品与候选来源一致。"
+        },
+        {
+          "id": "HEX-009-R4",
+          "category": "rules",
+          "targets": [
+            "hex-targets"
+          ],
+          "text": "生还者合约仅计归属持有者的敌方干员击杀。补刀与助攻不计，20%血攻按取卡时快照加算。远见、莱塔尼亚的原补刀条件不变。"
+        }
+      ],
+      "affected": [
+        {
+          "category": "rules",
+          "targets": [
+            "distance-relics",
+            "hex-targets"
+          ]
+        },
+        {
+          "category": "docs",
+          "targets": [
+            "relic-card-presentation"
+          ]
+        },
+        {
+          "category": "platform",
+          "targets": [
+            "pc",
+            "android"
+          ]
+        }
+      ],
+      "remaining": [],
+      "nextAction": "2.0.7 双端本地预览已交付；安卓真机和公网联机仍未实测。",
+      "delivery": "docs/releases/2.0.7-preview.json"
+    },
+    {
+      "id": "FX-POS-001",
+      "kind": "diagnostic",
+      "stage": "diagnosed",
+      "status": "complete",
+      "authorized": true,
+      "authorizationSource": "用户要求进行一轮普攻特效位置核对检查。",
+      "summary": "检查2.0.7普攻出手、朝向、命中位置及偏移，单列塔露拉普通和强化攻击；此任务为诊断。",
+      "sourceBaseline": "docs/releases/HEX-009-b2-source.json",
+      "sourceSHA256": "c49ad14d9536fdc64f9275fdc6aa2dbba7438202edc911d9ff49ba2755b77c72",
+      "sourceFingerprint": {
+        "runtimeSHA256": "88dbf616217f2824272a6d7fdce268d79e3d34c86081f93e9bc34517fc75278e",
+        "coreSHA256": "f1fbacc8de732ac2c413ea84f9ef5114259e063c59b8a450ecfe76734b7db716",
+        "configSHA256": "9759bf75ab425b5d52a562ace957d3f26fedf55d76c74b0aa64ac935eb9bb7f3",
+        "manifestSHA256": "e722b708a5e0f164637a326001637257630c7cf8b185d17fd6cbc739b28add60",
+        "inventorySHA256": "f5e600f2f2e07d4254187a74e95ecdcbc4466fe314a1ce736102247d54cec5f5",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "hex206-v1-f1fbacc8de732ac2-9759bf75ab425b5d"
+      },
+      "requirements": [
+        {
+          "id": "FX-POS-001-R1",
+          "category": "vfx-audio",
+          "targets": [
+            "basic-attack-position"
+          ],
+          "text": "用实际版本测普攻攻击链和代表性近战、远程、塔露拉画面，区分实见偏移、逻辑位置、未测情况。"
+        }
+      ],
+      "affected": [
+        {
+          "category": "vfx-audio",
+          "targets": [
+            "basic-attack-position"
+          ]
+        }
+      ],
+      "remaining": [],
+      "nextAction": "优先修复塔露拉前摇开Q和远程弹体出手挂点；对照本轮相同攻击帧回归，再验证替换弩矢的转向。",
+      "evidence": "docs/diagnostics/FX-POS-001.json",
+      "evidenceSHA256": "617388198945473d397592a1da6392677cf09b97e7070f1632bda39de0348137"
+    },
+    {
+      "id": "FX-POS-002",
+      "kind": "visual-fix",
+      "stage": "preview_delivered",
+      "status": "complete",
+      "authorized": true,
+      "authorizationSource": "用户针对 FX-POS-001 的三项诊断要求开始修复。",
+      "summary": "修复 2.0.7 三处普攻特效定位并验证。",
+      "sourceBaseline": "docs/releases/HEX-009-b2-source.json",
+      "sourceSHA256": "c49ad14d9536fdc64f9275fdc6aa2dbba7438202edc911d9ff49ba2755b77c72",
+      "sourceFingerprint": {
+        "runtimeSHA256": "88dbf616217f2824272a6d7fdce268d79e3d34c86081f93e9bc34517fc75278e",
+        "coreSHA256": "f1fbacc8de732ac2c413ea84f9ef5114259e063c59b8a450ecfe76734b7db716",
+        "configSHA256": "9759bf75ab425b5d52a562ace957d3f26fedf55d76c74b0aa64ac935eb9bb7f3",
+        "manifestSHA256": "e722b708a5e0f164637a326001637257630c7cf8b185d17fd6cbc739b28add60",
+        "inventorySHA256": "f5e600f2f2e07d4254187a74e95ecdcbc4466fe314a1ce736102247d54cec5f5",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "hex206-v1-f1fbacc8de732ac2-9759bf75ab425b5d"
+      },
+      "requirements": [
+        {
+          "id": "FX-POS-002-R1",
+          "category": "vfx-audio",
+          "targets": [
+            "talulah-blade"
+          ],
+          "text": "强化开始时对齐本次动作和剑骨，覆盖前摇开Q和已强化两刀、普通攻击与低帧。",
+          "status": "verified"
+        },
+        {
+          "id": "FX-POS-002-R2",
+          "category": "vfx-audio",
+          "targets": [
+            "native-muzzle"
+          ],
+          "text": "原生远程普攻弹体使用同帧实际出手挂点，保持飞行和命中。",
+          "status": "verified"
+        },
+        {
+          "id": "FX-POS-002-R3",
+          "category": "vfx-audio",
+          "targets": [
+            "directed-ammo"
+          ],
+          "text": "有朝向的直飞海克斯弹随当帧屏幕航向转向，并保留其他弹药专用表现。",
+          "status": "verified"
+        }
+      ],
+      "affected": [
+        {
+          "category": "vfx-audio",
+          "targets": [
+            "talulah-blade"
+          ]
+        },
+        {
+          "category": "vfx-audio",
+          "targets": [
+            "native-muzzle"
+          ]
+        },
+        {
+          "category": "vfx-audio",
+          "targets": [
+            "directed-ammo"
+          ]
+        }
+      ],
+      "remaining": [],
+      "nextAction": "已交付 Windows 与安卓普攻修复预览包；转正式发布前须另核对正式基线并完成尚未验收的项目。",
+      "evidence": "docs/acceptance/FX-POS-002.json",
+      "evidenceSHA256": "82cda3eef42f47256d8ed086c250ad17eb8c56f7d1b708644c08c423df6bbe5e",
+      "regressionEvidence": [
+        {
+          "path": "reports/fx-pos-002/talulah-anchors.json",
+          "sha256": "69005db4b56710fb319dbbdb0ed1b73e43e03220fd731b30f9a88df4a985c8b3",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/ranged/summary.json",
+          "sha256": "8b328ff45aa3f8d51a0ac62f389c6063fbfb54a4d6dc4cacf9acf8711728c24d",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/b2/events.json",
+          "sha256": "25531bbc3a1607e178fb832a22086b5ab044c691449f84e31a0ab39968db4d37",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/b2/normal-entry.json",
+          "sha256": "c8f62e78d778943dc3cf46468483f4722336dbb6a05971b91aee98115c5abf6e",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/b2/normal-entry.png",
+          "sha256": "a9c5c3bc1241527f70fda002119d0062ad790dd04102f7071dacae4f36df9920",
+          "kind": "image",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        }
+      ],
+      "packageRequest": {
+        "id": "FX-POS-002-PKG",
+        "authorized": true,
+        "scope": [
+          "pc",
+          "android"
+        ],
+        "channel": "preview",
+        "status": "complete",
+        "requirements": [
+          {
+            "id": "FX-POS-002-PKG-PC",
+            "text": "Build the Windows ZIP, verify the extracted frozen inventory and start its native host."
+          },
+          {
+            "id": "FX-POS-002-PKG-APK",
+            "text": "Build a signed Android preview upgrade; verify the packaged inventory, app identity and signing continuity."
+          }
+        ],
+        "receipt": "docs/releases/2.0.7-fx1-preview.json",
+        "receiptSHA256": "22f6b778f70199a7576720cc1fd337759fdd83af64851d19e8d37527520524e0"
+      }
+    },
+    {
+      "id": "NAME-208",
+      "kind": "preview-version",
+      "stage": "preview_delivered",
+      "status": "complete",
+      "authorized": true,
+      "authorizationSource": "用户要求按之前的版本号命名。",
+      "summary": "按 2.0.6、2.0.7 的编号与文件名格式交付 2.0.8 修复预览，包内版本同步。",
+      "sourceBaseline": "docs/releases/FX-POS-002-b2-source.json",
+      "sourceSHA256": "e76e28287b9cfefc688b081c04db07ee1c940963f57aba0dea98ee5cb56ba36b",
+      "requirements": [
+        {
+          "id": "NAME-208-R1",
+          "category": "platform",
+          "targets": [
+            "pc",
+            "android"
+          ],
+          "text": "保持已交付的普攻修复，递增预览版本到2.0.8，文件夹、Windows ZIP、安卓 APK 及包内版本保持一致。",
+          "status": "verified"
+        }
+      ],
+      "affected": [
+        {
+          "category": "platform",
+          "targets": [
+            "pc",
+            "android"
+          ]
+        }
+      ],
+      "remaining": [],
+      "nextAction": "后续更新从 2.0.8 预览来源续接；正式发布及部署另行验收。",
+      "evidence": "docs/releases/2.0.8-preview.json",
+      "evidenceSHA256": "af0ff477d2bdc171f7357a7a8a264fceb4f3af4abd396315a925608526cb372d"
+    },
+    {
+      "id": "TRIO-209",
+      "kind": "operator-preview",
+      "stage": "preview_delivered",
+      "status": "complete",
+      "authorized": true,
+      "authorizationSource": "用户要求实装已选三名干员、适配特效并打包新版。",
+      "summary": "实装莱伊、麦哲伦、老鲤并打包 2.0.9 双端预览。 两个桌面主题的编成网格恢复内容行高。",
+      "sourceBaseline": "docs/releases/2.0.8-preview-source.json",
+      "sourceSHA256": "98bd887f092596e7164c937823d8d0a22f3d59848c93593ec640e1e42e292636",
+      "requirements": [
+        {
+          "id": "TRIO-209-R1",
+          "category": "operator",
+          "targets": [
+            "ray",
+            "magallan",
+            "lee"
+          ],
+          "text": "三名干员的编成、头像、语音、精二BP和部署、原版小人、技能栏与键位。",
+          "status": "implemented"
+        },
+        {
+          "id": "TRIO-209-R2",
+          "category": "rules",
+          "targets": [
+            "ray",
+            "magallan",
+            "lee"
+          ],
+          "text": "按精选投稿实现三套技能、召唤、状态与AI，在离线和联机核心验证。",
+          "status": "implemented"
+        },
+        {
+          "id": "TRIO-209-R3",
+          "category": "vfx-audio",
+          "targets": [
+            "ray",
+            "magallan",
+            "lee"
+          ],
+          "text": "适配普攻出手位置、朝向、施法阶段、命中、特效寿命、低特效显示与音效。",
+          "status": "implemented"
+        },
+        {
+          "id": "TRIO-209-R4",
+          "category": "network",
+          "targets": [
+            "ray",
+            "magallan",
+            "lee"
+          ],
+          "text": "通过既有联机入口验证新干员选择、状态、表现与视野同步。",
+          "status": "implemented"
+        },
+        {
+          "id": "TRIO-209-R5",
+          "category": "platform",
+          "targets": [
+            "pc",
+            "android"
+          ],
+          "text": "按历次预览版本号构建 Windows ZIP 与已签名安卓 APK，由产物校验内容。",
+          "status": "verified"
+        }
+      ],
+      "affected": [
+        {
+          "category": "operator",
+          "targets": [
+            "ray",
+            "magallan",
+            "lee"
+          ]
+        },
+        {
+          "category": "rules",
+          "targets": [
+            "ray",
+            "magallan",
+            "lee"
+          ]
+        },
+        {
+          "category": "vfx-audio",
+          "targets": [
+            "ray",
+            "magallan",
+            "lee"
+          ]
+        },
+        {
+          "category": "network",
+          "targets": [
+            "ray",
+            "magallan",
+            "lee"
+          ]
+        },
+        {
+          "category": "platform",
+          "targets": [
+            "pc",
+            "android"
+          ]
+        }
+      ],
+      "remaining": [
+        "正式发布的未测矩阵项见 docs/acceptance/TRIO-209-b2.json，包括安卓真机与真机外放。"
+      ],
+      "nextAction": "下一次从 2.0.9 双端预览的冻结来源续接。",
+      "evidence": "docs/releases/2.0.9-preview.json",
+      "evidenceSHA256": "8c0bf5bf9a8911f7d2a33c06f1152125e5d8fd1dc826b685d00eaa7530f8d2b3"
+    },
+    {
+      "id": "SKADI-210",
+      "kind": "operator-implementation",
+      "stage": "playable_candidate",
+      "authorized": true,
+      "authorizationSource": "用户明确指定实装小米笔记稿。",
+      "status": "complete",
+      "summary": "斯卡蒂本体：小米笔记稿战斗、角色展示与视听适配。",
+      "sourceBaseline": "docs/releases/TRIO-209-b2-source.json",
+      "sourceSHA256": "80f51fa50745697a53eda938b5d6e5954768e80c61b5929ebda5f19436b19ed2",
+      "requirements": [
+        {
+          "id": "SKADI-210-R1",
+          "category": "operator",
+          "text": "斯卡蒂本体的选人头像、精二BP与部署、原版小人、编队语音与三技能图标。",
+          "targets": [
+            "skadi"
+          ],
+          "status": "verified"
+        },
+        {
+          "id": "SKADI-210-R2",
+          "category": "rules",
+          "text": "仅实装小米笔记稿的迅捷掠食者、猎人的无畏、跃浪击、潮涌悲歌；保留5%逐目标回血，R开唱刷新Q及双盾。",
+          "targets": [
+            "skadi"
+          ],
+          "status": "verified"
+        },
+        {
+          "id": "SKADI-210-R3",
+          "category": "vfx-audio",
+          "text": "普攻挥剑、加速、三段扇斩命中、吟唱护盾与传送的分阶段动作、音效、清理。",
+          "targets": [
+            "skadi"
+          ],
+          "status": "verified"
+        },
+        {
+          "id": "SKADI-210-R4",
+          "category": "network",
+          "text": "离线与联机使用同套新规则；正常房间选人施法、目标合法性和重连视野。",
+          "targets": [
+            "skadi"
+          ],
+          "status": "verified"
+        }
+      ],
+      "affected": [
+        {
+          "category": "operator",
+          "targets": [
+            "skadi"
+          ]
+        },
+        {
+          "category": "rules",
+          "targets": [
+            "skadi"
+          ]
+        },
+        {
+          "category": "vfx-audio",
+          "targets": [
+            "skadi"
+          ]
+        },
+        {
+          "category": "network",
+          "targets": [
+            "skadi"
+          ]
+        }
+      ],
+      "remaining": [],
+      "nextAction": "本地打开 tools/启动斯卡蒂试玩.cmd，在干员编成选择斯卡蒂。正式包、原生设备和公网不在本次实装交付范围。",
+      "implementation": {
+        "path": "docs/releases/SKADI-210-b2-implementation.json",
+        "sha256": "0e5a4e0b34321a8219bf32b9d7059c363cd621ada9885a8bdda97767ab14aa12"
+      }
+    },
+    {
+      "id": "SKADI-210-FORMAL",
+      "kind": "native-release",
+      "stage": "delivered",
+      "status": "complete",
+      "authorized": true,
+      "authorizationSource": "用户要求实装正式版并检查技能等级成长。",
+      "summary": "斯卡蒂正式版 2.0.10 和逐级战斗数值核对。",
+      "sourceBaseline": "docs/releases/SKADI-210-b2-source.json",
+      "sourceSHA256": "726562f0408f7215049e39962658f524b27e5d5e0431e13e48f8c042c3c4adff",
+      "requirements": [
+        {
+          "id": "SKADI-210-FORMAL-R1",
+          "category": "operator",
+          "targets": [
+            "skadi"
+          ],
+          "text": "在正式运行文件中复查斯卡蒂的原版素材、六组展示入口、语音与键位。",
+          "status": "verified"
+        },
+        {
+          "id": "SKADI-210-FORMAL-R2",
+          "category": "rules",
+          "targets": [
+            "skadi"
+          ],
+          "text": "通过正常加点链在固定面板下核实 Q/E/R 每级的实战数值，提示与实战一致，保留稿中固定比例。",
+          "status": "verified"
+        },
+        {
+          "id": "SKADI-210-FORMAL-R3",
+          "category": "vfx-audio",
+          "targets": [
+            "skadi"
+          ],
+          "text": "在正式运行文件上复查键鼠和触控施法、剑轨、护盾、音效和清场。",
+          "status": "verified"
+        },
+        {
+          "id": "SKADI-210-FORMAL-R4",
+          "category": "network",
+          "targets": [
+            "skadi"
+          ],
+          "text": "复核正式服内核与离线内核、同机联机重连和观战。",
+          "status": "verified"
+        },
+        {
+          "id": "SKADI-210-FORMAL-R5",
+          "category": "platform",
+          "targets": [
+            "pc",
+            "android"
+          ],
+          "text": "生成正式 Windows ZIP 与正式渠道同签名 Android APK，核验宿主与包内字节。",
+          "status": "verified",
+          "phase": "deliver"
+        }
+      ],
+      "affected": [
+        {
+          "category": "operator",
+          "targets": [
+            "skadi"
+          ]
+        },
+        {
+          "category": "rules",
+          "targets": [
+            "skadi"
+          ]
+        },
+        {
+          "category": "vfx-audio",
+          "targets": [
+            "skadi"
+          ]
+        },
+        {
+          "category": "network",
+          "targets": [
+            "skadi"
+          ]
+        },
+        {
+          "category": "platform",
+          "targets": [
+            "pc",
+            "android"
+          ]
+        }
+      ],
+      "remaining": [],
+      "nextAction": "2.0.10 正式版已本地交付，可从桌面交付目录使用。云端状态另行维护。"
+    },
+    {
+      "id": "RAY-211",
+      "kind": "native-release",
+      "stage": "delivered",
+      "status": "complete",
+      "authorized": true,
+      "authorizationSource": "用户要求修复并打包新版本，同时清理老版本。",
+      "summary": "莱伊 Q 冷却详情、2.0.11 正式包与旧版本清理。",
+      "sourceBaseline": "docs/releases/2.0.10-source.json",
+      "sourceSHA256": "ad303544d2a4682fc8326d10d09735fc084b342171ae362034ff69bd69826863",
+      "requirements": [
+        {
+          "id": "RAY-211-R1",
+          "category": "rules",
+          "targets": [
+            "ray"
+          ],
+          "text": "实测莱伊 Q 正常召回的五级基础冷却，并验证离线与服务端战斗规则及非法输入。",
+          "status": "verified"
+        },
+        {
+          "id": "RAY-211-R2",
+          "category": "ui-layout",
+          "targets": [
+            "ray-q"
+          ],
+          "text": "正常开局核对莱伊 Q 未学习及各级详情。核对电脑、触控和三个主题的显示与输入。",
+          "status": "verified"
+        },
+        {
+          "id": "RAY-211-R3",
+          "category": "platform",
+          "targets": [
+            "pc",
+            "android"
+          ],
+          "text": "按原命名交付新版 Windows 和 Android；核对实际安装内容、正式签名和升级连续性。",
+          "status": "verified",
+          "phase": "deliver"
+        },
+        {
+          "id": "RAY-211-R4",
+          "category": "docs",
+          "targets": [
+            "old-build-cleanup"
+          ],
+          "text": "清理已确认的旧交付物和可再生成中间文件，记录删除范围、空间和保留项。",
+          "status": "verified",
+          "phase": "deliver"
+        }
+      ],
+      "affected": [
+        {
+          "category": "rules",
+          "targets": [
+            "ray"
+          ]
+        },
+        {
+          "category": "ui-layout",
+          "targets": [
+            "ray-q"
+          ]
+        },
+        {
+          "category": "platform",
+          "targets": [
+            "pc",
+            "android"
+          ]
+        },
+        {
+          "category": "docs",
+          "targets": [
+            "old-build-cleanup"
+          ]
+        }
+      ],
+      "remaining": [],
+      "nextAction": "2.0.11 已交付，可从桌面版本目录启动。",
+      "cleanup": {
+        "path": "reports/ray211/cleanup.json",
+        "sha256": "fb39fc49d4bf76cba8c977957eab6067d323cda43bb31861138aa48fd52d9e26",
+        "kind": "report",
+        "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+      }
+    },
+    {
+      "id": "CLOUD-211",
+      "summary": "同步 2.0.11 云大厅，实测安卓入口凭码联机，并制作启动界面三款审核稿。",
+      "authorized": true,
+      "authorizationSource": "用户要求将云服务器更新至 2.0.11，测试手机开房、朋友凭码加入，界面先出稿审核。",
+      "kind": "cloud-release",
+      "status": "complete",
+      "stage": "cloud_verified_and_drafts_delivered",
+      "sourceBaseline": "docs/releases/2.0.11-source.json",
+      "requirements": [
+        {
+          "id": "CLOUD-211-R1",
+          "text": "将已交付的 2.0.11 源用于云大厅，切换前验证建房、准备、视野、重连和观战。",
+          "category": "network",
+          "targets": [
+            "cloud211"
+          ],
+          "status": "verified"
+        },
+        {
+          "id": "CLOUD-211-R2",
+          "text": "重新核对正式双端交付与服务端同源，生成可在服务器独立验证的部署胶囊。",
+          "category": "docs",
+          "targets": [
+            "formal211"
+          ],
+          "status": "verified"
+        }
+      ],
+      "affected": [
+        {
+          "category": "network",
+          "targets": [
+            "cloud211"
+          ]
+        },
+        {
+          "category": "docs",
+          "targets": [
+            "formal211"
+          ]
+        }
+      ],
+      "followup": [
+        {
+          "id": "CLOUD-211-LIVE",
+          "text": "核对切换前后目录、哈希、回滚与公网版本。",
+          "status": "verified"
+        },
+        {
+          "id": "CLOUD-211-ROOM",
+          "text": "从两个独立客户端实测手机开房及凭码入房，并在测试后退出。",
+          "status": "tested-with-findings",
+          "evidence": "reports/cloud211/mobile-public.json"
+        },
+        {
+          "id": "CLOUD-211-UI",
+          "text": "交付三款启动界面修改稿供审核，再决定实装。",
+          "status": "revision-requested",
+          "evidence": "reports/cloud211/launcher-review.json",
+          "supersededBy": "LAUNCH-211-R2"
+        },
+        {
+          "id": "LAUNCH-211-R2",
+          "text": "以《明日方舟》的美术风格重新设计一版《灰烬交汇》桌面启动界面，交付独立审核稿供用户审阅。",
+          "supersedes": [
+            "CLOUD-211-UI"
+          ],
+          "status": "awaiting-user-review",
+          "reviewRequired": true,
+          "userApproved": false,
+          "source": "docs/releases/2.0.11-source.json",
+          "affected": [
+            {
+              "category": "ui-layout",
+              "targets": [
+                "pc-launcher-review"
+              ]
+            }
+          ],
+          "requirements": [
+            {
+              "id": "LAUNCH-211-R2-ART",
+              "text": "以正式版桌面启动窗口为画幅制作一个全新的美术方案，提供可打开的高清画面和加载演示。"
+            },
+            {
+              "id": "LAUNCH-211-R2-REVIEW",
+              "text": "历史三稿归档，本次仅交付视觉审核稿，实装需用户明确同意。"
+            }
+          ],
+          "evidence": "docs/diagnostics/LAUNCH-211-R2.json",
+          "evidenceSHA256": "932b85a3ad94b0d06adaa27708035231927470f564a810504e49466b29c8c63c"
+        }
+      ],
+      "remaining": [],
+      "nextAction": "用户审核 LAUNCH-211-R2 桌面启动稿；正式版和云端沿用 2.0.11。安卓短横屏滚动与准备状态问题见 openIssues。",
+      "completionReceipt": "docs/releases/2.0.11-cloud.json"
+    },
+    {
+      "id": "EQUIP-212",
+      "kind": "gameplay-ui",
+      "authorized": true,
+      "status": "complete",
+      "stage": "local-playable",
+      "authorizationSource": "用户要求双端面板加入主动装备栏，手机版参考右手操作布局，并增加装备特效和音效。",
+      "summary": "电脑与手机战斗主动装备栏、装备特效与声音，以及手机普攻剑图水平对齐。",
+      "sourceBaseline": "docs/releases/2.0.11-source.json",
+      "sourceSHA256": "d445660632b1622a83c901e776a7ff9ccc454c12d9b9900de0edcb9971259917",
+      "requirements": [
+        {
+          "id": "EQUIP-212-HUD",
+          "category": "ui-layout",
+          "targets": [
+            "equipment-panel"
+          ],
+          "text": "电脑和移动战斗面板根据实际背包显示主动装备。手机沿右手战斗区放置，不遮挡原按键，保留槽位、冷却、死亡例外与取消瞄准。",
+          "status": "verified"
+        },
+        {
+          "id": "EQUIP-212-AV",
+          "category": "vfx-audio",
+          "targets": [
+            "equipment-feedback"
+          ],
+          "text": "按成功施放事件、实际目标和阶段为主动装备播放对应特效及音效；遵循声音开关及可见性，失败不误播，结束清理。",
+          "status": "verified"
+        },
+        {
+          "id": "EQUIP-212-CORE",
+          "category": "rules",
+          "targets": [
+            "equipment-events"
+          ],
+          "text": "离线和服务端使用同源的装备表现事件，保留现有装备触发条件、数值及独立冷却。",
+          "status": "verified"
+        },
+        {
+          "id": "EQUIP-212-ATTACK",
+          "category": "ui-layout",
+          "targets": [
+            "equipment-panel"
+          ],
+          "text": "手机普攻按钮的剑图和「攻击」文字在圆框内水平居中，保持剑原有朝向、按钮热区及按键布局。",
+          "status": "verified"
+        }
+      ],
+      "affected": [
+        {
+          "category": "ui-layout",
+          "targets": [
+            "equipment-panel"
+          ]
+        },
+        {
+          "category": "vfx-audio",
+          "targets": [
+            "equipment-feedback"
+          ]
+        },
+        {
+          "category": "rules",
+          "targets": [
+            "equipment-events"
+          ]
+        }
+      ],
+      "remaining": [],
+      "nextAction": "可用本机试玩入口体验主动装备和手机普攻按钮。正式交付前需继续核验草稿收据列出的未验项。",
+      "acceptance": {
+        "path": "docs/acceptance/EQUIP-212.json",
+        "sha256": "6e4140ace6e8202ec025a059ba6866511c12dfb355f32eb66d7bd01f993af30a"
+      },
+      "playEntry": "tools/启动主动装备试玩.cmd",
+      "limitations": [
+        "手机使用 Edge 触屏模拟、软件渲染；真机手感、扬声器与公网联机体验仍待实测。",
+        "音效以真实播放输出及施放事件验证，未逐项人工听审。"
+      ]
+    },
+    {
+      "id": "RELEASE-212",
+      "kind": "native-release",
+      "authorized": true,
+      "stage": "delivered",
+      "status": "complete",
+      "authorizationSource": "用户要求打包新版本并删除不需要的老版包。",
+      "summary": "主动装备双端栏位、视听表现和手机普攻按钮对齐的 2.0.12 正式交付，以及旧包清理。",
+      "sourceBaseline": "docs/releases/EQUIP-212-source.json",
+      "sourceSHA256": "c1c4194102322c3860cb5815c94390b2d8cfd4ebde77a6d8757a3c57adf16fd2",
+      "requirements": [
+        {
+          "id": "EQUIP-212-HUD",
+          "category": "ui-layout",
+          "targets": [
+            "equipment-panel"
+          ],
+          "text": "电脑和移动战斗面板根据实际背包显示主动装备。手机沿右手战斗区放置，不遮挡原按键，保留槽位、冷却、死亡例外与取消瞄准。",
+          "status": "verified"
+        },
+        {
+          "id": "EQUIP-212-AV",
+          "category": "vfx-audio",
+          "targets": [
+            "equipment-feedback"
+          ],
+          "text": "按成功施放事件、实际目标和阶段为主动装备播放对应特效及音效；遵循声音开关及可见性，失败不误播，结束清理。",
+          "status": "verified"
+        },
+        {
+          "id": "EQUIP-212-CORE",
+          "category": "rules",
+          "targets": [
+            "equipment-events"
+          ],
+          "text": "离线和服务端使用同源的装备表现事件，保留现有装备触发条件、数值及独立冷却。",
+          "status": "verified"
+        },
+        {
+          "id": "EQUIP-212-ATTACK",
+          "category": "ui-layout",
+          "targets": [
+            "equipment-panel"
+          ],
+          "text": "手机普攻按钮的剑图和「攻击」文字在圆框内水平居中，保持剑原有朝向、按钮热区及按键布局。",
+          "status": "verified"
+        },
+        {
+          "id": "RELEASE-212-PACK",
+          "category": "platform",
+          "targets": [
+            "pc",
+            "android"
+          ],
+          "phase": "deliver",
+          "text": "打包并核验 2.0.12 电脑、安卓正式版，保持原有命名、正式签名和升级连续性。",
+          "status": "verified"
+        },
+        {
+          "id": "RELEASE-212-CLEAN",
+          "category": "docs",
+          "targets": [
+            "old-build-cleanup"
+          ],
+          "phase": "deliver",
+          "text": "交付验证后，清理确认不再需要的旧版本安装包，并记录实际清理数量及字节。",
+          "status": "verified"
+        }
+      ],
+      "affected": [
+        {
+          "category": "ui-layout",
+          "targets": [
+            "equipment-panel"
+          ]
+        },
+        {
+          "category": "vfx-audio",
+          "targets": [
+            "equipment-feedback"
+          ]
+        },
+        {
+          "category": "rules",
+          "targets": [
+            "equipment-events"
+          ]
+        },
+        {
+          "category": "platform",
+          "targets": [
+            "pc",
+            "android"
+          ]
+        },
+        {
+          "category": "docs",
+          "targets": [
+            "old-build-cleanup"
+          ]
+        }
+      ],
+      "remaining": [],
+      "nextAction": "2.0.12 双端正式包已交付。云端版本见 latestCloudDeployment。",
+      "cleanup": {
+        "path": "reports/release212/cleanup.json",
+        "sha256": "a215f20c1740cea4d1a38c26a4a06a3ba24a069ea9d1b843ae11b68add8b0887",
+        "kind": "report",
+        "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+      }
+    },
+    {
+      "id": "WALL-213",
+      "kind": "gameplay-fix",
+      "stage": "local-preview-verified",
+      "status": "complete",
+      "authorized": true,
+      "authorizationSource": "用户反馈对墙使用技能会卡进墙内，并附伊内丝训练营截图。",
+      "summary": "修正位移、影哨与回返的墙体落点判定，验证贴墙后的正常移动。",
+      "sourceBaseline": "docs/releases/2.0.12-source.json",
+      "sourceSHA256": "7d56689939d34f7d2a6270dabff526ec412c23f6b70ecc6e48530828ad9dc335",
+      "affected": [
+        {
+          "category": "rules",
+          "targets": [
+            "skill-displacement"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "category": "rules",
+          "targets": [
+            "skill-displacement"
+          ],
+          "id": "WALL-213-LANDING",
+          "status": "verified",
+          "text": "技能或装备位移后落在当前地图可行走的位置；保留原有合法穿薄墙、开放场地距离和技能消耗，核对伊内丝 E 与 R、同源位移及离线与权威内核。"
+        }
+      ],
+      "remaining": [],
+      "nextAction": "从本地预览进入训练营可直接复测。后续正式发包时，使用本候选的维护层与验收结果，按正式指纹核对。",
+      "result": {
+        "source": "docs/releases/WALL-213-source.json",
+        "acceptance": "docs/acceptance/WALL-213.json",
+        "localURL": "http://127.0.0.1:28713/moba_single.html",
+        "launcher": "tools/启动位移修复试玩.cmd",
+        "checksPerCore": 26,
+        "mapSampleCastsPerCore": 6180,
+        "build": "ark-moba-wall213-preview"
+      }
+    },
+    {
+      "id": "WARM-214",
+      "kind": "performance",
+      "stage": "local-preview-verified",
+      "status": "complete",
+      "authorized": true,
+      "authorizationSource": "用户要求先修当前引擎。现有同机硬件测试在离线 5v5 复现约 22 秒的首次特效尖峰。",
+      "summary": "在保留卡墙修复的 2.0.13 本地候选上减少电脑离线对局首次使用特效时的长帧。",
+      "sourceBaseline": "docs/releases/WALL-213-source.json",
+      "sourceSHA256": "6833e3cc104e8b8a3431557f865f5ba63c1a5d18b44ddfe072c364d49764df80",
+      "affected": [
+        {
+          "category": "pc-performance",
+          "targets": [
+            "first-use-effects"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "category": "pc-performance",
+          "targets": [
+            "first-use-effects"
+          ],
+          "id": "WARM-214-FIRST-USE",
+          "status": "verified",
+          "text": "针对实测长帧修复当前渲染引擎；从正常菜单、相同名单与路线验证开局、移动帧时间、首次特效及资源清理。"
+        },
+        {
+          "category": "pc-performance",
+          "targets": [
+            "first-use-effects"
+          ],
+          "id": "WARM-214-PRESERVE",
+          "status": "verified",
+          "text": "保留既有技能画面、声音、战斗规则、联机协议和 2.0.13 卡墙修复。"
+        }
+      ],
+      "remaining": [],
+      "nextAction": "本机进入 2.0.13 性能修复试玩，后续重点为中路多人同时释放技能时残余的首次特效长帧。",
+      "result": {
+        "source": "docs/releases/WARM-214-source.json",
+        "acceptance": "docs/acceptance/WARM-214.json",
+        "comparison": "reports/engine-fix214/comparison.json",
+        "lifecycle": "reports/engine-fix214/lifecycle-final/report.json",
+        "url": "http://127.0.0.1:28714/moba_single.html",
+        "launcher": "tools/启动特效性能修复试玩.cmd",
+        "formalRelease": false
+      }
     }
   ],
   "openIssues": [
@@ -3354,27 +5222,100 @@
       "summary": "B2手机六格面板遮挡普通角色E学习＋；B3改紧凑横排并真实训练升6级，390/360高度验全部学习按钮通过。",
       "evidence": "docs/diagnostics/EMOTE-001.json",
       "implementationTask": "EMOTE-001"
+    },
+    {
+      "id": "PERF-004-LONG-FRAME",
+      "priority": "P2",
+      "status": "needs-followup",
+      "summary": "局部视野查询约30%和主Three三角提交约40%减少已测；整体帧时间波动且一轮回退，尚未证明稳定流畅度提升。",
+      "evidence": "docs/diagnostics/PERF-004.json",
+      "implementationTask": "PERF-004"
+    },
+    {
+      "id": "PERF-005-FIRST-USE",
+      "priority": "P2",
+      "status": "needs-followup",
+      "summary": "限定PC走动两轮观测改善，首用阶段仍160-285ms最大长帧；未改快照也有计时波动，不能外推统一FPS。",
+      "evidence": "docs/diagnostics/PERF-005.json",
+      "implementationTask": "PERF-005"
+    },
+    {
+      "id": "BAL-001-COMBAT",
+      "priority": "P1",
+      "status": "reproduced",
+      "summary": "角色永久生命、海克斯加血及召唤物生存数值异常，另有真实命中漏发盾、冷却/换卡差异。",
+      "evidence": "docs/diagnostics/BAL-001.json",
+      "implementationTask": "BAL-001",
+      "followup": {
+        "scope": "HEX-008",
+        "receipt": "docs/acceptance/HEX-008.json",
+        "note": "海克斯额外正向生命、召唤物适用范围及C04主人盾已复测，其余原审计事项继续跟踪。"
+      }
+    },
+    {
+      "id": "FX-POS-001",
+      "priority": "P2",
+      "status": "fixed-in-local-preview",
+      "summary": "普攻命中位置正确，塔露拉刀光、部分远程出手与一款替换弹朝向有可复现视觉偏差。",
+      "evidence": "docs/diagnostics/FX-POS-001.json",
+      "resolution": "docs/releases/FX-POS-002-b2-source.json",
+      "verification": "docs/acceptance/FX-POS-002.json"
+    },
+    {
+      "id": "RAY-Q-RANK-HUD",
+      "priority": "P2",
+      "status": "resolved",
+      "summary": "莱伊 Q 召回的满级实际基础冷却为 8 秒，旧技能详情显示 11.2 秒。",
+      "evidence": "reports/skadi210/formal/ray-diagnostic/rank-hud.json",
+      "implementationTask": "RAY-211",
+      "resolution": "docs/releases/2.0.11-source.json",
+      "verification": "docs/acceptance/2.0.11.json"
+    },
+    {
+      "id": "CLOUD211-MOBILE-SCROLL",
+      "priority": "P1",
+      "summary": "安卓默认短横屏的云房间表单不能手势滚到创建或凭码加入，调低系统显示密度可达；局部滚动样例在本地触屏模拟已验证。",
+      "evidence": "reports/cloud211/mobile-public.json",
+      "localPrototype": "reports/cloud211/scroll-review/result.json",
+      "status": "reproduced"
+    },
+    {
+      "id": "CLOUD211-MOBILE-READY",
+      "priority": "P2",
+      "summary": "安卓访客已准备后房主曾停留在 1/2 超过 40 秒，房主取消并重新准备后两端显示 2/2。",
+      "evidence": "reports/cloud211/mobile-public.json",
+      "diagnostic": "reports/cloud211/ready-state-diagnostic.json",
+      "status": "reproduced"
+    },
+    {
+      "id": "WARM-214-SKIRMISH",
+      "priority": "P1",
+      "status": "reproduced",
+      "summary": "当前引擎首次十人同屏交战仍会出现 333–383 毫秒长帧。 最终候选已定位到逻各斯 R 和维什戴尔浮游炮的部分战斗时材质组合。",
+      "evidence": "reports/engine-fix214/comparison.json",
+      "diagnostic": "reports/engine-fix214/trace/skirmish-final/skirmish-trace-0.json",
+      "diagnosticSHA256": "6870512748e828149def98fbc4afda8a78b50c8d073274b3e7059f11b5ad999e"
     }
   ],
   "latestNativeDelivery": {
-    "version": "2.0.5",
-    "receipt": "docs/releases/2.0.5.json",
-    "receiptSHA256": "0d64839909a7c16f1f8b9e62744e9aa25383de84d00e28c05dd1aa986f6c0f58",
-    "source": "docs/releases/2.0.5-b1-source.json",
-    "sourceSHA256": "8ba4a7416c83fc8dc7d8f889ebbe86e083f9f4f579f78fb86a7945b99c6d6c63",
-    "inventory": "docs/releases/2.0.5-b1-files.json",
-    "inventorySHA256": "92241a0c588b6c0be2e38685e926dd09f8e47c23ca32d13a341adb11450e19a7",
+    "version": "2.0.13",
+    "receipt": "docs/releases/2.0.13.json",
+    "receiptSHA256": "bf45b06a0c9a61720de4b86249721aedb1179cb73e952b1655b16ee7009e01c2",
+    "source": "docs/releases/2.0.13-source.json",
+    "sourceSHA256": "a345de4f23f961e83badba29a354ef2ed0b341268dc003828a1373e11a857545",
+    "inventory": "docs/releases/2.0.13-files.json",
+    "inventorySHA256": "4b1d00e57673759fc4bb2bfd38938d03b3477997d08e4e16a7f1eb02ef94b94c",
     "fingerprint": {
-      "runtimeSHA256": "6f5011272d8bad4bf8b126de9701612f5f47d5377cbf8dde9f9ee83586181c48",
-      "coreSHA256": "0c9d21b0b59134cfbe56c77f265504265bb217b9948b893558023b48570be42e",
-      "configSHA256": "1e7ae15757c9d7fd1a76d09131e2a31fc89807fa2ac192976acd6c47daa9383d",
-      "manifestSHA256": "6637d8de9d1be10956ef9e675290f25b9f3a775f468aa4a9a6b73d2a1bf397b4",
-      "inventorySHA256": "92241a0c588b6c0be2e38685e926dd09f8e47c23ca32d13a341adb11450e19a7",
+      "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779",
+      "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+      "configSHA256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd",
+      "manifestSHA256": "69cd4c6baae3c8f1baf166b490a34f6ec94fb43d90ed55b0b7c1dd937022dd37",
+      "inventorySHA256": "4b1d00e57673759fc4bb2bfd38938d03b3477997d08e4e16a7f1eb02ef94b94c",
       "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
       "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
-      "capability": "talulah202-v1-0c9d21b0b59134cf-1e7ae15757c9d7fd"
+      "capability": "wall213-v1-f36695259beab3a4-2d1eb0d3b70a1638"
     },
-    "directory": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.5",
+    "directory": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.13",
     "cloudDeployed": false
   },
   "localPreviewHistory": [
@@ -3407,28 +5348,591 @@
       "preview": true,
       "formalRelease": false,
       "continuedBy": "HEX-007"
+    },
+    {
+      "version": "2.0.6",
+      "baseVersion": "2.0.5",
+      "status": "frozen",
+      "game": ".local/hex207/game-b1",
+      "source": "docs/releases/HEX-007-b1-source.json",
+      "sourceSHA256": "94f6d7a4e0348ba510af4ae5c30e52ec3e74725ae3b9e4acc6bf45fb2b30b26f",
+      "inventory": "docs/releases/HEX-007-b1-files.json",
+      "inventorySHA256": "79c598938f54e3bde2c62940d4e5c5883ff59f6fc02316ac66dc04322b66f62e",
+      "acceptance": "docs/acceptance/HEX-007.json",
+      "fingerprint": {
+        "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5",
+        "coreSHA256": "52230a66280db2316991e265c643f2f63307eeb9852efdc3312dd628eda08e4e",
+        "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+        "manifestSHA256": "a18995a46e0e732f3303e3efc1f01817b046ab50907b0552a5192f422c321013",
+        "inventorySHA256": "79c598938f54e3bde2c62940d4e5c5883ff59f6fc02316ac66dc04322b66f62e",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "hex206-v1-52230a66280db231-c4b2bb935908db8e"
+      },
+      "targets": [
+        "pc"
+      ],
+      "reviewRequired": false,
+      "userReviewed": false,
+      "artifacts": [],
+      "preview": true,
+      "formalRelease": false,
+      "previewArtifacts": [
+        {
+          "platform": "pc",
+          "path": ".local/package206/pc-build-b1/灰烬交汇_v2.0.6_PC_海克斯预览.zip",
+          "bytes": 435457300,
+          "sha256": "00855251603d1bf6b70be2a9841b2b00ae2398f96bd8f3dfb6c560107b837f5c",
+          "proof": {
+            "path": "reports/package206/pc-proof.json",
+            "sha256": "21b9c477335d0fde7e8d266ef8646ec19887431b058dc715fcd9e014d0a4b124"
+          },
+          "preview": true
+        },
+        {
+          "platform": "android",
+          "path": "D:\\CodexBuild\\ark-moba-sync197\\.local\\package206\\android-build-b1\\outputs\\Arknight-MOBA-v2.0.6-preview-android-preview-signed.apk",
+          "bytes": 422820494,
+          "sha256": "bef34c8dce1ce2172a1f1708d48bb4e26c909ffa2a3e96b85213f05265fdbc16",
+          "proof": {
+            "path": "reports/package206/android-proof.json",
+            "sha256": "033767da61bf072c4ae7993cbb9ae7dd603b5a5223787a979b6447ece0718104"
+          },
+          "preview": true
+        }
+      ],
+      "packagingAcceptance": "docs/acceptance/PACK-206.json",
+      "continuedBy": "PERF-004"
+    },
+    {
+      "version": "2.0.6",
+      "baseVersion": "2.0.5",
+      "status": "development",
+      "game": ".local/performance206/game-b2",
+      "source": "docs/releases/PERF-004-b2-source.json",
+      "sourceSHA256": "1c91d52aa2ec68f559d804baf678d8a3fbc919cd9866f6ffbbe58db84f2fcede",
+      "inventory": "docs/releases/PERF-004-b2-files.json",
+      "inventorySHA256": "31dbf26e2b2d7184b55f5770f77913b33be364dbb0980d6ede329e47c229e1ff",
+      "acceptance": "docs/acceptance/PERF-004.json",
+      "fingerprint": {
+        "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3",
+        "coreSHA256": "3e9865920667d0167d479ca7d6abc5e2d62efc9846af506fea3a53abd4cf35d5",
+        "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+        "manifestSHA256": "50326832d56fbb04cff1d40a129ec9f3a29beedb61d3efd31c46f1e417cccdb9",
+        "inventorySHA256": "31dbf26e2b2d7184b55f5770f77913b33be364dbb0980d6ede329e47c229e1ff",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "hex206-v1-3e9865920667d016-c4b2bb935908db8e"
+      },
+      "targets": [
+        "pc"
+      ],
+      "reviewRequired": false,
+      "userReviewed": false,
+      "preview": true,
+      "formalRelease": false,
+      "artifacts": [],
+      "continuedBy": "PERF-005"
+    },
+    {
+      "version": "2.0.6",
+      "baseVersion": "2.0.5",
+      "status": "development",
+      "game": ".local/perf005/game-b1",
+      "source": "docs/releases/PERF-005-b1-source.json",
+      "sourceSHA256": "6c6ce83815f1d035d632dc4ee36b32a8a377b589441d3c79cbf5534486dee0ab",
+      "inventory": "docs/releases/PERF-005-b1-files.json",
+      "inventorySHA256": "eb29b1e932eb840e6c683faefcda8879cdf1dcfe23c2974fc4c739637eb45bd2",
+      "acceptance": "docs/acceptance/PERF-005.json",
+      "fingerprint": {
+        "runtimeSHA256": "c53b5bf8fca04a73ab8a93be88a7a9a193286b9e5582845360b26adc5eac9a54",
+        "coreSHA256": "2c5c4226310a2e42e965b06849dd1bff2bbb5dcca86e848e63a200fc16752c4a",
+        "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+        "manifestSHA256": "4f74de819099e88e7a1b1874f3fc0aaf6ad59c69e8519705704242f27421852e",
+        "inventorySHA256": "eb29b1e932eb840e6c683faefcda8879cdf1dcfe23c2974fc4c739637eb45bd2",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "hex206-v1-2c5c4226310a2e42-c4b2bb935908db8e"
+      },
+      "targets": [
+        "pc"
+      ],
+      "reviewRequired": false,
+      "userReviewed": false,
+      "preview": true,
+      "formalRelease": false,
+      "artifacts": [],
+      "continuedBy": "MAP-ART-001"
+    },
+    {
+      "version": "2.0.6",
+      "baseVersion": "2.0.5",
+      "status": "development",
+      "game": ".local/mapart001/game-b3",
+      "source": "docs/releases/MAP-ART-001-b3-source.json",
+      "sourceSHA256": "38bcfe1a833da0fb65e37d9d952f3c3992d850b41d9bdd56ef2fa3161632d60f",
+      "inventory": "docs/releases/MAP-ART-001-b3-files.json",
+      "inventorySHA256": "26baded936dc7b46deb39a0fa131cf7e7a803d147328e183f5bcdf6f4c17e409",
+      "acceptance": "docs/acceptance/MAP-ART-001.json",
+      "fingerprint": {
+        "runtimeSHA256": "45391aa3a7b552b4bf9a9b4a691f4379458c542cb6b2654d0b0f70f2b1904865",
+        "coreSHA256": "2c5c4226310a2e42e965b06849dd1bff2bbb5dcca86e848e63a200fc16752c4a",
+        "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+        "manifestSHA256": "130997bb61309b87ce23785f521375096521149333720d70da598f8c0d783c5f",
+        "inventorySHA256": "26baded936dc7b46deb39a0fa131cf7e7a803d147328e183f5bcdf6f4c17e409",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "hex206-v1-2c5c4226310a2e42-c4b2bb935908db8e"
+      },
+      "targets": [
+        "pc"
+      ],
+      "reviewRequired": false,
+      "userReviewed": false,
+      "preview": true,
+      "formalRelease": false,
+      "artifacts": [],
+      "continuedBy": "MAP-ART-001"
+    },
+    {
+      "version": "2.0.6",
+      "baseVersion": "2.0.5",
+      "status": "development",
+      "game": ".local/mapart001/game-b4",
+      "source": "docs/releases/MAP-ART-001-b4-source.json",
+      "sourceSHA256": "66127c9396ca87def1a394cfe87a2b1bcc16c83365d26aeab43da5549fc0d99b",
+      "inventory": "docs/releases/MAP-ART-001-b4-files.json",
+      "inventorySHA256": "69ff5a5ca4d2e616c28d9a60eca50e3ad1ac25e92125a7eed4f095e9216fe370",
+      "acceptance": "docs/acceptance/MAP-ART-001.json",
+      "fingerprint": {
+        "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013",
+        "coreSHA256": "2c5c4226310a2e42e965b06849dd1bff2bbb5dcca86e848e63a200fc16752c4a",
+        "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+        "manifestSHA256": "d225f1aa66971c19733a5a04ad67a17212779eda89d97c1c99d6aff7f5148ebe",
+        "inventorySHA256": "69ff5a5ca4d2e616c28d9a60eca50e3ad1ac25e92125a7eed4f095e9216fe370",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "hex206-v1-2c5c4226310a2e42-c4b2bb935908db8e"
+      },
+      "targets": [
+        "pc"
+      ],
+      "reviewRequired": false,
+      "userReviewed": false,
+      "preview": true,
+      "formalRelease": false,
+      "artifacts": []
+    },
+    {
+      "version": "2.0.6",
+      "baseVersion": "2.0.5",
+      "status": "development",
+      "game": ".local/hex008/game-b1",
+      "source": "docs/releases/HEX-008-b1-source.json",
+      "sourceSHA256": "a49c9ff7f155ef2b5a7d5a6ce1a4e8cdd25f3d15f8faf9b5b613b650e029c95e",
+      "inventory": "docs/releases/HEX-008-b1-files.json",
+      "inventorySHA256": "dcfab6e9dd0e267a49c4835f73025950966cead19078c1e934350a6ed3e6fc89",
+      "acceptance": "docs/acceptance/HEX-008.json",
+      "fingerprint": {
+        "runtimeSHA256": "4f4be74f385f9abe233e7ef5867c02144f0601dc5796ef3f06c37765c96a1137",
+        "coreSHA256": "e2053359de4b54efae2a6b0a8c412fa499dc9b2426b9a65460ca7c06dcff3a24",
+        "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+        "manifestSHA256": "736441f1e484aa5160739aa5228e9ab40e8e363499691e071ab30874c777507a",
+        "inventorySHA256": "dcfab6e9dd0e267a49c4835f73025950966cead19078c1e934350a6ed3e6fc89",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "hex206-v1-e2053359de4b54ef-c4b2bb935908db8e"
+      },
+      "targets": [
+        "pc"
+      ],
+      "reviewRequired": false,
+      "userReviewed": false,
+      "preview": true,
+      "formalRelease": false,
+      "artifacts": []
+    },
+    {
+      "version": "2.0.7",
+      "baseVersion": "2.0.6",
+      "status": "frozen",
+      "game": ".local/hex009/game-b2",
+      "source": "docs/releases/HEX-009-b2-source.json",
+      "sourceSHA256": "c49ad14d9536fdc64f9275fdc6aa2dbba7438202edc911d9ff49ba2755b77c72",
+      "inventory": "docs/releases/HEX-009-b2-files.json",
+      "inventorySHA256": "f5e600f2f2e07d4254187a74e95ecdcbc4466fe314a1ce736102247d54cec5f5",
+      "acceptance": "docs/acceptance/HEX-009.json",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "reviewRequired": false,
+      "userReviewed": false,
+      "preview": true,
+      "formalRelease": false,
+      "artifacts": [],
+      "fingerprint": {
+        "runtimeSHA256": "88dbf616217f2824272a6d7fdce268d79e3d34c86081f93e9bc34517fc75278e",
+        "coreSHA256": "f1fbacc8de732ac2c413ea84f9ef5114259e063c59b8a450ecfe76734b7db716",
+        "configSHA256": "9759bf75ab425b5d52a562ace957d3f26fedf55d76c74b0aa64ac935eb9bb7f3",
+        "manifestSHA256": "e722b708a5e0f164637a326001637257630c7cf8b185d17fd6cbc739b28add60",
+        "inventorySHA256": "f5e600f2f2e07d4254187a74e95ecdcbc4466fe314a1ce736102247d54cec5f5",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "hex206-v1-f1fbacc8de732ac2-9759bf75ab425b5d"
+      },
+      "previewArtifacts": [
+        {
+          "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.7_预览版\\灰烬交汇_v2.0.7_PC预览版.zip",
+          "sha256": "8b4747931d837510fe0a3b374c5bb2a033e5b2e60ee0251813bd2cd51339ca10",
+          "bytes": 435627820
+        },
+        {
+          "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.7_预览版\\灰烬交汇_v2.0.7_安卓预览版.apk",
+          "sha256": "f4687798895487f3c762602af6d7fcb4690abc64463aeb8ef0392bcceef503ad",
+          "bytes": 422988577
+        }
+      ],
+      "previewDelivery": "docs/releases/2.0.7-preview.json"
+    },
+    {
+      "version": "2.0.7",
+      "baseVersion": "2.0.7",
+      "status": "frozen",
+      "game": ".local/fxpos002/game-b2",
+      "source": "docs/releases/FX-POS-002-b2-source.json",
+      "sourceSHA256": "e76e28287b9cfefc688b081c04db07ee1c940963f57aba0dea98ee5cb56ba36b",
+      "inventory": "docs/releases/FX-POS-002-b2-files.json",
+      "inventorySHA256": "d13a23deeffd2c9597023fafc37e9017f430d718dfeac8bb7add09474d907ba5",
+      "acceptance": "docs/acceptance/FX-POS-002.json",
+      "fingerprint": {
+        "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5",
+        "coreSHA256": "f1fbacc8de732ac2c413ea84f9ef5114259e063c59b8a450ecfe76734b7db716",
+        "configSHA256": "9759bf75ab425b5d52a562ace957d3f26fedf55d76c74b0aa64ac935eb9bb7f3",
+        "manifestSHA256": "0dda5e9da42de2a378d71d814bce66e69cbacd6667a4d1d674b231d04f7298fa",
+        "inventorySHA256": "d13a23deeffd2c9597023fafc37e9017f430d718dfeac8bb7add09474d907ba5",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "hex206-v1-f1fbacc8de732ac2-9759bf75ab425b5d"
+      },
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "reviewRequired": false,
+      "userReviewed": false,
+      "preview": true,
+      "formalRelease": false,
+      "artifacts": [],
+      "previewDelivery": "docs/releases/2.0.7-fx1-preview.json",
+      "previewArtifacts": [
+        {
+          "platform": "pc",
+          "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.7_普攻特效修复预览版\\灰烬交汇_v2.0.7_普攻特效修复_PC预览版.zip",
+          "bytes": 435629681,
+          "sha256": "d7d69760b42ee114a5ec139a7a26259ad3929715e3a102ac89457cbf9b95f999"
+        },
+        {
+          "platform": "android",
+          "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.7_普攻特效修复预览版\\灰烬交汇_v2.0.7_普攻特效修复_安卓预览版.apk",
+          "bytes": 422992677,
+          "sha256": "27ee47618829ec9682b7326df8602e9f7bc2239f7e5a46dc9508e2760666c26c"
+        }
+      ]
+    },
+    {
+      "version": "2.0.8",
+      "baseVersion": "2.0.7",
+      "status": "frozen",
+      "game": ".local/name208/game",
+      "source": "docs/releases/2.0.8-preview-source.json",
+      "sourceSHA256": "98bd887f092596e7164c937823d8d0a22f3d59848c93593ec640e1e42e292636",
+      "inventory": "docs/releases/2.0.8-preview-files.json",
+      "inventorySHA256": "b423d7932472b5f388cc2e9fdf173925ac5a482278f79405b24774458cb611ac",
+      "acceptance": "docs/acceptance/NAME-208.json",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "reviewRequired": false,
+      "userReviewed": false,
+      "preview": true,
+      "formalRelease": false,
+      "artifacts": [],
+      "fingerprint": {
+        "runtimeSHA256": "04008045baaff40bf6c72413d892dd7e0efe311a25766b7eb3a02286b9d66898",
+        "coreSHA256": "f1fbacc8de732ac2c413ea84f9ef5114259e063c59b8a450ecfe76734b7db716",
+        "configSHA256": "bf1053c0dab66f37325247c8fba75dec6126c53da783306facc01cd3753a641a",
+        "manifestSHA256": "f32ad429a512679eaf525677ddb907683d5815b6c6773385c7bdf05cb85e244c",
+        "inventorySHA256": "b423d7932472b5f388cc2e9fdf173925ac5a482278f79405b24774458cb611ac",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "hex206-v1-f1fbacc8de732ac2-9759bf75ab425b5d"
+      },
+      "previewDelivery": "docs/releases/2.0.8-preview.json",
+      "previewArtifacts": [
+        {
+          "platform": "pc",
+          "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.8_预览版\\灰烬交汇_v2.0.8_PC预览版.zip",
+          "bytes": 435629516,
+          "sha256": "1cd5991d5b19bc2e720853859166a18de4e755dbf177b3ace8dd91f976cdc064"
+        },
+        {
+          "platform": "android",
+          "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.8_预览版\\灰烬交汇_v2.0.8_安卓预览版.apk",
+          "bytes": 422992669,
+          "sha256": "e254a66cbed1354764b029ed72bbbca85279670992b7b93e8741bfd54c642f4f"
+        }
+      ]
+    },
+    {
+      "version": "2.0.9",
+      "baseVersion": "2.0.8",
+      "status": "frozen",
+      "game": ".local/trio209/game",
+      "source": "docs/releases/2.0.9-preview-source.json",
+      "sourceSHA256": "b7943276f59cce38d02d5dfae9a721bce1e379ade28b4a36ff3cad9e77bd6f09",
+      "inventory": "docs/releases/2.0.9-preview-files.json",
+      "inventorySHA256": "6dfedb4b44932eff023aca9cf37eaf2ba905ae70aaa013bedf25259009f7baae",
+      "acceptance": "docs/acceptance/TRIO-209.json",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "reviewRequired": false,
+      "userReviewed": false,
+      "preview": true,
+      "formalRelease": false,
+      "artifacts": [],
+      "fingerprint": {
+        "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197",
+        "coreSHA256": "a49a6d5507df93aab7b956887d58861dae9fe367c748eadff3cf8d096a102a86",
+        "configSHA256": "62fbf913d07e065cab1b39eeba8edeb6a84d773073c2809fbf05b9c50ec43680",
+        "manifestSHA256": "560fdb7a319069a6b9bfb1d1db76285f89e81b8f017ca4a896573b811b8703fb",
+        "inventorySHA256": "6dfedb4b44932eff023aca9cf37eaf2ba905ae70aaa013bedf25259009f7baae",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "trio209-v1-a49a6d5507df93aa-62fbf913d07e065c"
+      }
+    },
+    {
+      "version": "2.0.9",
+      "baseVersion": "2.0.8",
+      "status": "frozen",
+      "game": ".local/trio209/game-b2",
+      "source": "docs/releases/TRIO-209-b2-source.json",
+      "sourceSHA256": "80f51fa50745697a53eda938b5d6e5954768e80c61b5929ebda5f19436b19ed2",
+      "inventory": "docs/releases/TRIO-209-b2-files.json",
+      "inventorySHA256": "acf37366d73a1cf38d4fd3c521111efd5bcf150e313e57c3bc0774af7ce099e4",
+      "acceptance": "docs/acceptance/TRIO-209-b2.json",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "reviewRequired": false,
+      "userReviewed": false,
+      "preview": true,
+      "formalRelease": false,
+      "artifacts": [],
+      "fingerprint": {
+        "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197",
+        "coreSHA256": "a49a6d5507df93aab7b956887d58861dae9fe367c748eadff3cf8d096a102a86",
+        "configSHA256": "62fbf913d07e065cab1b39eeba8edeb6a84d773073c2809fbf05b9c50ec43680",
+        "manifestSHA256": "560fdb7a319069a6b9bfb1d1db76285f89e81b8f017ca4a896573b811b8703fb",
+        "inventorySHA256": "acf37366d73a1cf38d4fd3c521111efd5bcf150e313e57c3bc0774af7ce099e4",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "trio209-v1-a49a6d5507df93aa-62fbf913d07e065c"
+      },
+      "previewDelivery": "docs/releases/2.0.9-preview.json",
+      "previewArtifacts": [
+        {
+          "platform": "pc",
+          "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.9_预览版\\灰烬交汇_v2.0.9_PC预览版.zip",
+          "bytes": 446664404,
+          "sha256": "5aa8adf55d992a58035caa36ef7eb202d4931e02dc5a47390f1be4f012a04ad7"
+        },
+        {
+          "platform": "android",
+          "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.9_预览版\\灰烬交汇_v2.0.9_安卓预览版.apk",
+          "bytes": 435743900,
+          "sha256": "6a55f01813e220caa2cadcde8f7f95cdf40fa3613b9a7eb3863fd35182e91f0f"
+        }
+      ]
+    },
+    {
+      "version": "2.0.10",
+      "baseVersion": "2.0.9",
+      "source": "docs/releases/SKADI-210-source.json",
+      "inventory": "docs/releases/SKADI-210-files.json",
+      "game": ".local/skadi210/game",
+      "acceptance": "docs/acceptance/SKADI-210.json",
+      "sourceSHA256": "c61240dc72afb6ca48bbb1fc4a828073c5487afa153518c98178fbe3507a032c",
+      "inventorySHA256": "b249be5be662ac73a572cd705c9212ae1fd954c35a536e3c896e68016090381f",
+      "status": "frozen",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "preview": true,
+      "formalRelease": false,
+      "reviewRequired": false,
+      "userReviewed": false,
+      "artifacts": [],
+      "fingerprint": {
+        "runtimeSHA256": "57715a813850683cb098d60e5c270949d3998cbe8f0cd4f3fe51c5e953c18904",
+        "coreSHA256": "c663d1535c2bfe2721352fa279ef1719d5705da9f22bfcf861591d0ac6f4031b",
+        "configSHA256": "7de1caa5dd14d9dec05500d5ed4cbd4012ea4236811d3927a9c93449c9b2a6af",
+        "manifestSHA256": "291b61f3119c3739f5a70b8f060d2c6e838be3e0f16c62dfb56659af7b3ddbba",
+        "inventorySHA256": "b249be5be662ac73a572cd705c9212ae1fd954c35a536e3c896e68016090381f",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "skadi210-v1-c663d1535c2bfe27-7de1caa5dd14d9de"
+      }
+    },
+    {
+      "version": "2.0.10",
+      "baseVersion": "2.0.9",
+      "source": "docs/releases/SKADI-210-b2-source.json",
+      "inventory": "docs/releases/SKADI-210-b2-files.json",
+      "game": ".local/skadi210/game-b2",
+      "acceptance": "docs/acceptance/SKADI-210-b2.json",
+      "sourceSHA256": "726562f0408f7215049e39962658f524b27e5d5e0431e13e48f8c042c3c4adff",
+      "inventorySHA256": "1231b5573b39f70abf8dc392eb76db263201ee45d0596a8baf5e39cf6a0594ba",
+      "status": "frozen",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "preview": true,
+      "formalRelease": false,
+      "reviewRequired": false,
+      "userReviewed": false,
+      "artifacts": [],
+      "fingerprint": {
+        "runtimeSHA256": "292b93350288f4f711e38f3d9278785e2418f14fcd780121bfc22dde67f50cb8",
+        "coreSHA256": "c663d1535c2bfe2721352fa279ef1719d5705da9f22bfcf861591d0ac6f4031b",
+        "configSHA256": "55ab6d8a2ecd745f5f943ef66593d5781553dcb8a26df0e130c1f4877f113909",
+        "manifestSHA256": "2710ba6703a84a14a260509dcd00f58b4534cebaa3e899d2dd5322432cf7440d",
+        "inventorySHA256": "1231b5573b39f70abf8dc392eb76db263201ee45d0596a8baf5e39cf6a0594ba",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "skadi210-v1-c663d1535c2bfe27-55ab6d8a2ecd745f"
+      }
+    },
+    {
+      "version": "2.0.12",
+      "baseVersion": "2.0.3",
+      "previousFormal": "docs/releases/2.0.11-source.json",
+      "source": "docs/releases/EQUIP-212-source.json",
+      "sourceSHA256": "c1c4194102322c3860cb5815c94390b2d8cfd4ebde77a6d8757a3c57adf16fd2",
+      "inventory": "docs/releases/EQUIP-212-files.json",
+      "inventorySHA256": "cc1ee4cdaf42c1d1538ddedcd4b972e8753329c4d8b0bf81bc646304bfff3829",
+      "game": ".local/equip212/game",
+      "acceptance": "docs/acceptance/EQUIP-212.json",
+      "status": "frozen",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "preview": true,
+      "formalRelease": false,
+      "reviewRequired": false,
+      "userReviewed": false,
+      "artifacts": [],
+      "fingerprint": {
+        "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5",
+        "coreSHA256": "79cf38f87b0d404a5c0b9a7c3c15619ac483650000aa559afc7cd0f091f85881",
+        "configSHA256": "7b9b3a0af9822a28a9ac16fdd2e1680b11a3070ea32e99340d64010350eb2e79",
+        "manifestSHA256": "ef3fccc07d0eb2e57f3a0e5e80ac45e3d8f4c78af031b158d329e94dc83b9c53",
+        "inventorySHA256": "cc1ee4cdaf42c1d1538ddedcd4b972e8753329c4d8b0bf81bc646304bfff3829",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "equip212-v1-79cf38f87b0d404a-7b9b3a0af9822a28"
+      }
+    },
+    {
+      "version": "2.0.13",
+      "baseVersion": "2.0.3",
+      "previousFormal": "docs/releases/2.0.12-source.json",
+      "source": "docs/releases/WALL-213-source.json",
+      "sourceSHA256": "6833e3cc104e8b8a3431557f865f5ba63c1a5d18b44ddfe072c364d49764df80",
+      "inventory": "docs/releases/WALL-213-files.json",
+      "inventorySHA256": "ddf988994dbdc6e5e6a5515438204a2ba9e75de78aea184915db7aca57c51999",
+      "game": ".local/wall213/game",
+      "acceptance": "docs/acceptance/WALL-213.json",
+      "status": "frozen",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "preview": true,
+      "formalRelease": false,
+      "reviewRequired": false,
+      "userReviewed": false,
+      "artifacts": [],
+      "fingerprint": {
+        "runtimeSHA256": "62f3763099f75b1b1597bacb81ac1fa53b02949121db0d69494f40818ea32b24",
+        "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+        "configSHA256": "e9b7449362cabdd250f5fceced9aba55874e877398966e96f1a4370ae488248c",
+        "manifestSHA256": "2bedcf11eeaa284037fb376a0f410abd3cffab5429a0003cb5e124f69602f69e",
+        "inventorySHA256": "ddf988994dbdc6e5e6a5515438204a2ba9e75de78aea184915db7aca57c51999",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "wall213-v1-f36695259beab3a4-e9b7449362cabdd2"
+      }
+    },
+    {
+      "version": "2.0.13",
+      "baseVersion": "2.0.3",
+      "previousFormal": "docs/releases/2.0.12-source.json",
+      "source": "docs/releases/WARM-214-source.json",
+      "sourceSHA256": "f154e1127a9f070d233c62fc64e051b83841a677339500b5470c63eb2ce3a470",
+      "inventory": "docs/releases/WARM-214-files.json",
+      "inventorySHA256": "c6a108d8eeaebc5c6d6a28dc72ce47dca7530b13deedecb4e40463f75925634a",
+      "game": ".local/warm214/game",
+      "acceptance": "docs/acceptance/WARM-214.json",
+      "status": "frozen",
+      "targets": [
+        "pc"
+      ],
+      "preview": true,
+      "formalRelease": false,
+      "reviewRequired": false,
+      "userReviewed": false,
+      "artifacts": [],
+      "fingerprint": {
+        "runtimeSHA256": "9a6c8f386f44cd3fc31ffeab0792592ddc0bb7206f87f3f464ceec9785797c63",
+        "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+        "configSHA256": "e9b7449362cabdd250f5fceced9aba55874e877398966e96f1a4370ae488248c",
+        "manifestSHA256": "df85d1ad3a59e197e086c8063156a538b472173084aa59f585f37acf06c807f3",
+        "inventorySHA256": "c6a108d8eeaebc5c6d6a28dc72ce47dca7530b13deedecb4e40463f75925634a",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "wall213-v1-f36695259beab3a4-e9b7449362cabdd2"
+      }
     }
   ],
-  "nextAction": "在PR #11审查2.0.6预览源码与打包流程，远端CI状态单独查看；不将源码提交等同正式发布或云部署。",
+  "nextAction": "核对 GitHub 上的正式源码提交与可下载安装包。",
   "latestPreviewDelivery": {
-    "version": "2.0.6",
+    "version": "2.0.9",
     "preview": true,
-    "receipt": "docs/releases/2.0.6-preview.json",
-    "receiptSHA256": "b4119db60688a29d67a0ff6aa91e2c80daeb2d48d75bb1b1323bf9137b3f3051",
-    "directory": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.6_预览版",
+    "receipt": "docs/releases/2.0.9-preview.json",
+    "receiptSHA256": "8c0bf5bf9a8911f7d2a33c06f1152125e5d8fd1dc826b685d00eaa7530f8d2b3",
+    "directory": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.9_预览版",
     "source": {
-      "path": "docs/releases/HEX-007-b1-source.json",
-      "sha256": "94f6d7a4e0348ba510af4ae5c30e52ec3e74725ae3b9e4acc6bf45fb2b30b26f"
+      "path": "docs/releases/TRIO-209-b2-source.json",
+      "sha256": "80f51fa50745697a53eda938b5d6e5954768e80c61b5929ebda5f19436b19ed2"
     },
     "testedSourceFingerprint": {
-      "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5",
-      "coreSHA256": "52230a66280db2316991e265c643f2f63307eeb9852efdc3312dd628eda08e4e",
-      "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
-      "manifestSHA256": "a18995a46e0e732f3303e3efc1f01817b046ab50907b0552a5192f422c321013",
-      "inventorySHA256": "79c598938f54e3bde2c62940d4e5c5883ff59f6fc02316ac66dc04322b66f62e",
+      "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197",
+      "coreSHA256": "a49a6d5507df93aab7b956887d58861dae9fe367c748eadff3cf8d096a102a86",
+      "configSHA256": "62fbf913d07e065cab1b39eeba8edeb6a84d773073c2809fbf05b9c50ec43680",
+      "manifestSHA256": "560fdb7a319069a6b9bfb1d1db76285f89e81b8f017ca4a896573b811b8703fb",
+      "inventorySHA256": "acf37366d73a1cf38d4fd3c521111efd5bcf150e313e57c3bc0774af7ce099e4",
       "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
       "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
-      "capability": "hex206-v1-52230a66280db231-c4b2bb935908db8e"
+      "capability": "trio209-v1-a49a6d5507df93aa-62fbf913d07e065c"
     },
     "platforms": [
       "pc",
@@ -3460,5 +5964,301 @@
       "capability": "hex206-v1-52230a66280db231-c4b2bb935908db8e"
     },
     "githubCI": "running"
+  },
+  "nativeDeliveryHistory": [
+    {
+      "version": "2.0.5",
+      "receipt": "docs/releases/2.0.5.json",
+      "receiptSHA256": "0d64839909a7c16f1f8b9e62744e9aa25383de84d00e28c05dd1aa986f6c0f58",
+      "source": "docs/releases/2.0.5-b1-source.json",
+      "sourceSHA256": "8ba4a7416c83fc8dc7d8f889ebbe86e083f9f4f579f78fb86a7945b99c6d6c63",
+      "inventory": "docs/releases/2.0.5-b1-files.json",
+      "inventorySHA256": "92241a0c588b6c0be2e38685e926dd09f8e47c23ca32d13a341adb11450e19a7",
+      "fingerprint": {
+        "runtimeSHA256": "6f5011272d8bad4bf8b126de9701612f5f47d5377cbf8dde9f9ee83586181c48",
+        "coreSHA256": "0c9d21b0b59134cfbe56c77f265504265bb217b9948b893558023b48570be42e",
+        "configSHA256": "1e7ae15757c9d7fd1a76d09131e2a31fc89807fa2ac192976acd6c47daa9383d",
+        "manifestSHA256": "6637d8de9d1be10956ef9e675290f25b9f3a775f468aa4a9a6b73d2a1bf397b4",
+        "inventorySHA256": "92241a0c588b6c0be2e38685e926dd09f8e47c23ca32d13a341adb11450e19a7",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "talulah202-v1-0c9d21b0b59134cf-1e7ae15757c9d7fd"
+      },
+      "directory": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.5",
+      "cloudDeployed": false
+    },
+    {
+      "version": "2.0.10",
+      "receipt": "docs/releases/2.0.10.json",
+      "receiptSHA256": "d80a8c0ccb1d6cfc119ae780a17b2238875255ac68aa27e04eaec862806c3ca2",
+      "source": "docs/releases/2.0.10-source.json",
+      "sourceSHA256": "ad303544d2a4682fc8326d10d09735fc084b342171ae362034ff69bd69826863",
+      "inventory": "docs/releases/2.0.10-files.json",
+      "inventorySHA256": "d090614b8c005aa142b73e2514f2128ea224dd52d90b86254e060eeb07be841f",
+      "fingerprint": {
+        "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d",
+        "coreSHA256": "c663d1535c2bfe2721352fa279ef1719d5705da9f22bfcf861591d0ac6f4031b",
+        "configSHA256": "8efa3b0001f020f027d86ebf6d1d2e29c8ea629e0f5b3423f4f2920b86c09e7a",
+        "manifestSHA256": "c1d3f3e5d0964c4ee94a3aaa251d87ce678a903d9746549ebf166e8a3536743e",
+        "inventorySHA256": "d090614b8c005aa142b73e2514f2128ea224dd52d90b86254e060eeb07be841f",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "skadi210-v1-c663d1535c2bfe27-8efa3b0001f020f0"
+      },
+      "directory": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.10",
+      "cloudDeployed": false
+    },
+    {
+      "version": "2.0.11",
+      "receipt": "docs/releases/2.0.11.json",
+      "receiptSHA256": "68d758a31c18a09256f8038d5fecc177c68b010c7789ed01faa9118d087078a3",
+      "source": "docs/releases/2.0.11-source.json",
+      "sourceSHA256": "d445660632b1622a83c901e776a7ff9ccc454c12d9b9900de0edcb9971259917",
+      "inventory": "docs/releases/2.0.11-files.json",
+      "inventorySHA256": "0bcd98768645f8a7fa0c03fedff7db07e56bf34db7d732c7045281bc7a86b6df",
+      "fingerprint": {
+        "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c",
+        "coreSHA256": "c663d1535c2bfe2721352fa279ef1719d5705da9f22bfcf861591d0ac6f4031b",
+        "configSHA256": "24841d41108aa4350c428c918a9fdc24ee20a6bd26c590ce47158e125cd6596c",
+        "manifestSHA256": "81a5bbb2a49f6ea86a610495c4c6929cd5a3add78f7faddf6cc13b668962814e",
+        "inventorySHA256": "0bcd98768645f8a7fa0c03fedff7db07e56bf34db7d732c7045281bc7a86b6df",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "skadi210-v1-c663d1535c2bfe27-24841d41108aa435"
+      },
+      "directory": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.11",
+      "cloudDeployed": true
+    },
+    {
+      "version": "2.0.12",
+      "receipt": "docs/releases/2.0.12.json",
+      "receiptSHA256": "94d80a41d9831c3a72dbcabf34b466fbed5a3c8f999096e5c2217db13209f263",
+      "source": "docs/releases/2.0.12-source.json",
+      "sourceSHA256": "7d56689939d34f7d2a6270dabff526ec412c23f6b70ecc6e48530828ad9dc335",
+      "inventory": "docs/releases/2.0.12-files.json",
+      "inventorySHA256": "910d6ae3985015e4d956734f637cfa1e7a4f99ccb35c29c585b1583612504196",
+      "fingerprint": {
+        "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d",
+        "coreSHA256": "79cf38f87b0d404a5c0b9a7c3c15619ac483650000aa559afc7cd0f091f85881",
+        "configSHA256": "24596ee361f71d91ed6b27e76096daed3f6f5d825e4303b8d912432343165315",
+        "manifestSHA256": "9d48b08f2ef91bb1a73b0fa8e2a2c311fee6d0ac0b72baa7edd0d957969bb38c",
+        "inventorySHA256": "910d6ae3985015e4d956734f637cfa1e7a4f99ccb35c29c585b1583612504196",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "equip212-v1-79cf38f87b0d404a-24596ee361f71d91"
+      },
+      "directory": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.12",
+      "cloudDeployed": false
+    }
+  ],
+  "formalCandidateHistory": [
+    {
+      "version": "2.0.10",
+      "baseVersion": "2.0.3",
+      "previousFormal": "docs/releases/2.0.5-b1-source.json",
+      "source": "docs/releases/2.0.10-source.json",
+      "inventory": "docs/releases/2.0.10-files.json",
+      "game": ".local/skadi210/formal-game",
+      "acceptance": "docs/acceptance/2.0.10.json",
+      "sourceSHA256": "ad303544d2a4682fc8326d10d09735fc084b342171ae362034ff69bd69826863",
+      "inventorySHA256": "d090614b8c005aa142b73e2514f2128ea224dd52d90b86254e060eeb07be841f",
+      "status": "frozen",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "preview": false,
+      "formalRelease": true,
+      "artifacts": [
+        {
+          "platform": "pc",
+          "path": ".local/skadi210/formal-dist/灰烬交汇_v2.0.10_PC.zip",
+          "bytes": 448548826,
+          "sha256": "9e9a09d34e134942c1f01cc1e4824d2c1910b8634f783dfda80bdc7d9af7ad13",
+          "proof": {
+            "path": "reports/skadi210/formal/pc/proof.json",
+            "sha256": "4aad1f4fcedc8eeec608df66c920f7c097fe02fce65fd36b74fb8e99762ee215"
+          }
+        },
+        {
+          "platform": "android",
+          "path": ".local/skadi210/formal-dist/灰烬交汇_v2.0.10_安卓.apk",
+          "bytes": 437892547,
+          "sha256": "8bd679987fec997b97c422be404d59c455e1bb98efabb0a4f1f406f2928e1f01",
+          "proof": {
+            "path": "reports/skadi210/formal/android/apk-integrity.json",
+            "sha256": "94d927e90b14439fc0a31898a7d97f503ced3994004f541f03afb0c46b40dfc7"
+          }
+        }
+      ],
+      "reviewRequired": false,
+      "userReviewed": false,
+      "fingerprint": {
+        "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d",
+        "coreSHA256": "c663d1535c2bfe2721352fa279ef1719d5705da9f22bfcf861591d0ac6f4031b",
+        "configSHA256": "8efa3b0001f020f027d86ebf6d1d2e29c8ea629e0f5b3423f4f2920b86c09e7a",
+        "manifestSHA256": "c1d3f3e5d0964c4ee94a3aaa251d87ce678a903d9746549ebf166e8a3536743e",
+        "inventorySHA256": "d090614b8c005aa142b73e2514f2128ea224dd52d90b86254e060eeb07be841f",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "skadi210-v1-c663d1535c2bfe27-8efa3b0001f020f0"
+      }
+    },
+    {
+      "version": "2.0.11",
+      "baseVersion": "2.0.3",
+      "previousFormal": "docs/releases/2.0.10-source.json",
+      "source": "docs/releases/2.0.11-source.json",
+      "sourceSHA256": "d445660632b1622a83c901e776a7ff9ccc454c12d9b9900de0edcb9971259917",
+      "inventory": "docs/releases/2.0.11-files.json",
+      "inventorySHA256": "0bcd98768645f8a7fa0c03fedff7db07e56bf34db7d732c7045281bc7a86b6df",
+      "game": ".local/ray211/game",
+      "acceptance": "docs/acceptance/2.0.11.json",
+      "status": "frozen",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "preview": false,
+      "formalRelease": true,
+      "reviewRequired": false,
+      "userReviewed": false,
+      "artifacts": [
+        {
+          "platform": "pc",
+          "path": ".local/ray211/dist/灰烬交汇_v2.0.11_PC.zip",
+          "bytes": 448549126,
+          "sha256": "9ad620af680ed8460d1e4692464fabaa6e883c6ac764cb3da2c5c5eb9e18a9af",
+          "proof": {
+            "path": "reports/ray211/pc/proof.json",
+            "sha256": "081604444ccd6de3c7b1c20f814bc631de7a541a51762345fab08f66f66f4b48"
+          }
+        },
+        {
+          "platform": "android",
+          "path": ".local/ray211/dist/灰烬交汇_v2.0.11_安卓.apk",
+          "bytes": 437892545,
+          "sha256": "375022de1d22a425f7712f40fad88cc183e604bc82c7a9ae9f91eea98518069c",
+          "proof": {
+            "path": "reports/ray211/android/apk-integrity.json",
+            "sha256": "41a6c34d1b706f3b17aacc9a125444948e7d4e50660adf8cb4e6d24fe8fb50e1"
+          }
+        }
+      ],
+      "fingerprint": {
+        "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c",
+        "coreSHA256": "c663d1535c2bfe2721352fa279ef1719d5705da9f22bfcf861591d0ac6f4031b",
+        "configSHA256": "24841d41108aa4350c428c918a9fdc24ee20a6bd26c590ce47158e125cd6596c",
+        "manifestSHA256": "81a5bbb2a49f6ea86a610495c4c6929cd5a3add78f7faddf6cc13b668962814e",
+        "inventorySHA256": "0bcd98768645f8a7fa0c03fedff7db07e56bf34db7d732c7045281bc7a86b6df",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "skadi210-v1-c663d1535c2bfe27-24841d41108aa435"
+      }
+    },
+    {
+      "version": "2.0.11",
+      "baseVersion": "2.0.3",
+      "previousFormal": "docs/releases/2.0.10-source.json",
+      "source": "docs/releases/2.0.11-source.json",
+      "sourceSHA256": "d445660632b1622a83c901e776a7ff9ccc454c12d9b9900de0edcb9971259917",
+      "inventory": "docs/releases/2.0.11-files.json",
+      "inventorySHA256": "0bcd98768645f8a7fa0c03fedff7db07e56bf34db7d732c7045281bc7a86b6df",
+      "game": ".local/ray211/game",
+      "acceptance": "docs/acceptance/CLOUD-211.json",
+      "status": "frozen",
+      "targets": [
+        "cloud"
+      ],
+      "preview": false,
+      "formalRelease": true,
+      "reviewRequired": false,
+      "userReviewed": false,
+      "artifacts": [],
+      "fingerprint": {
+        "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c",
+        "coreSHA256": "c663d1535c2bfe2721352fa279ef1719d5705da9f22bfcf861591d0ac6f4031b",
+        "configSHA256": "24841d41108aa4350c428c918a9fdc24ee20a6bd26c590ce47158e125cd6596c",
+        "manifestSHA256": "81a5bbb2a49f6ea86a610495c4c6929cd5a3add78f7faddf6cc13b668962814e",
+        "inventorySHA256": "0bcd98768645f8a7fa0c03fedff7db07e56bf34db7d732c7045281bc7a86b6df",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "skadi210-v1-c663d1535c2bfe27-24841d41108aa435"
+      },
+      "nativeDelivery": "docs/releases/2.0.11.json"
+    },
+    {
+      "version": "2.0.12",
+      "baseVersion": "2.0.3",
+      "previousFormal": "docs/releases/2.0.11-source.json",
+      "source": "docs/releases/2.0.12-source.json",
+      "sourceSHA256": "7d56689939d34f7d2a6270dabff526ec412c23f6b70ecc6e48530828ad9dc335",
+      "inventory": "docs/releases/2.0.12-files.json",
+      "inventorySHA256": "910d6ae3985015e4d956734f637cfa1e7a4f99ccb35c29c585b1583612504196",
+      "game": ".local/release212/game",
+      "acceptance": "docs/acceptance/2.0.12.json",
+      "status": "frozen",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "preview": false,
+      "formalRelease": true,
+      "reviewRequired": false,
+      "userReviewed": false,
+      "artifacts": [
+        {
+          "platform": "pc",
+          "path": ".local/release212/dist/灰烬交汇_v2.0.12_PC.zip",
+          "bytes": 448558748,
+          "sha256": "c69ceaa5c4d8b4fece4837fc52694494321bb4640aee7180fa2358a3c58bd4fb",
+          "proof": {
+            "path": "reports/release212/pc/proof.json",
+            "sha256": "bb3ab75657d71d845e03f87d076bc834bc4be5c8ef05f7ed18f1bcfd1612c5bd"
+          }
+        },
+        {
+          "platform": "android",
+          "path": ".local/release212/dist/灰烬交汇_v2.0.12_安卓.apk",
+          "bytes": 437900739,
+          "sha256": "fc2602b3dbb91606bbc708c0606fe64631069fb9930d3f96eec51ff311240c2b",
+          "proof": {
+            "path": "reports/release212/android/apk-integrity.json",
+            "sha256": "c6340ad93db977add69db6689ee6f3c3873f65abb619ae9c9f44c95d24cf34a6"
+          }
+        }
+      ],
+      "fingerprint": {
+        "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d",
+        "coreSHA256": "79cf38f87b0d404a5c0b9a7c3c15619ac483650000aa559afc7cd0f091f85881",
+        "configSHA256": "24596ee361f71d91ed6b27e76096daed3f6f5d825e4303b8d912432343165315",
+        "manifestSHA256": "9d48b08f2ef91bb1a73b0fa8e2a2c311fee6d0ac0b72baa7edd0d957969bb38c",
+        "inventorySHA256": "910d6ae3985015e4d956734f637cfa1e7a4f99ccb35c29c585b1583612504196",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "equip212-v1-79cf38f87b0d404a-24596ee361f71d91"
+      }
+    }
+  ],
+  "latestCloudDeployment": {
+    "version": "2.0.11",
+    "verifiedAt": "2026-11-26T04:48:38.122794+00:00",
+    "source": "docs/releases/2.0.11-source.json",
+    "sourceSHA256": "d445660632b1622a83c901e776a7ff9ccc454c12d9b9900de0edcb9971259917",
+    "fingerprint": {
+      "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c",
+      "coreSHA256": "c663d1535c2bfe2721352fa279ef1719d5705da9f22bfcf861591d0ac6f4031b",
+      "configSHA256": "24841d41108aa4350c428c918a9fdc24ee20a6bd26c590ce47158e125cd6596c",
+      "manifestSHA256": "81a5bbb2a49f6ea86a610495c4c6929cd5a3add78f7faddf6cc13b668962814e",
+      "inventorySHA256": "0bcd98768645f8a7fa0c03fedff7db07e56bf34db7d732c7045281bc7a86b6df",
+      "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+      "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+      "capability": "skadi210-v1-c663d1535c2bfe27-24841d41108aa435"
+    },
+    "report": "reports/cloud211/deploy.json",
+    "reportSHA256": "7b91e6598853541f74d16931e08d6917c2e1556caaab68b846f4dfd58c945dba",
+    "rollback": "/opt/ark-moba/releases/2.0.3",
+    "receipt": "docs/releases/2.0.11-cloud.json",
+    "receiptSHA256": "7a50b0997bbaefe8c8830880c699b0dd2238b945da7639ba167b96d0ab28fa71"
   }
 }

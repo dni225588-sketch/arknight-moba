@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "id": "CLEAN-206",
+  "status": "blocked",
+  "passed": false,
+  "selectionVerified": true,
+  "authorized": true,
+  "attempt": {
+    "action": "Delete four explicitly selected PACK206 intermediate ZIP/APK files",
+    "paths": [
+      "D:\\CodexBuild\\ark-moba-sync197\\.local\\package206\\pc-build-b1\\intermediate\\assets.zip",
+      "D:\\CodexBuild\\ark-moba-sync197\\.local\\package206\\android-build-b1\\build\\raw.apk",
+      "D:\\CodexBuild\\ark-moba-sync197\\.local\\package206\\android-build-b1\\build\\normalized.apk",
+      "D:\\CodexBuild\\ark-moba-sync197\\.local\\package206\\android-build-b1\\build\\aligned.apk"
+    ],
+    "rejectedByAutomaticApproval": true,
+    "reason": "blocked by policy",
+    "processWasNotStarted": true,
+    "retried": false
+  },
+  "actualDeletedFiles": 0,
+  "actualDeletedBytes": 0,
+  "estimatedRebuildableCacheBytes": 3548000991,
+  "fileChecks": [
+    {
+      "path": ".local/package206/pc-build-b1/intermediate/assets.zip",
+      "exists": true,
+      "bytesNow": 397477481,
+      "unchanged": true
+    },
+    {
+      "path": ".local/package206/android-build-b1/build/raw.apk",
+      "exists": true,
+      "bytesNow": 421765182,
+      "unchanged": true
+    },
+    {
+      "path": ".local/package206/android-build-b1/build/normalized.apk",
+      "exists": true,
+      "bytesNow": 422194092,
+      "unchanged": true
+    },
+    {
+      "path": ".local/package206/android-build-b1/build/aligned.apk",
+      "exists": true,
+      "bytesNow": 422199085,
+      "unchanged": true
+    }
+  ],
+  "sourceFingerprint": {
+    "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5",
+    "coreSHA256": "52230a66280db2316991e265c643f2f63307eeb9852efdc3312dd628eda08e4e",
+    "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+    "manifestSHA256": "a18995a46e0e732f3303e3efc1f01817b046ab50907b0552a5192f422c321013",
+    "inventorySHA256": "79c598938f54e3bde2c62940d4e5c5883ff59f6fc02316ac66dc04322b66f62e",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "hex206-v1-52230a66280db231-c4b2bb935908db8e"
+  },
+  "currentFrozenGameVerified": true,
+  "deliveredPackages": [
+    {
+      "path": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.6_预览版\\灰烬交汇_v2.0.6_PC预览版.zip",
+      "bytes": 435457300,
+      "sha256": "00855251603d1bf6b70be2a9841b2b00ae2398f96bd8f3dfb6c560107b837f5c",
+      "passed": true
+    },
+    {
+      "path": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.6_预览版\\灰烬交汇_v2.0.6_安卓预览版.apk",
+      "bytes": 422820494,
+      "sha256": "bef34c8dce1ce2172a1f1708d48bb4e26c909ffa2a3e96b85213f05265fdbc16",
+      "passed": true
+    }
+  ],
+  "allOldRejectedPathsSkipped": true,
+  "preserved": [
+    "Frozen/official/source game directories",
+    "Desktop and local final packages",
+    "Original materials and full evidence reports",
+    "Signing keys and user state"
+  ],
+  "nextAction": "No further deletion attempted. Verified candidate list retained for review; changing tools/paths/wrappers is not used to bypass rejection.",
+  "evidence": [
+    {
+      "path": "reports/cleanup206/plan.json",
+      "sha256": "ba67ce130a186328a78398c82252e5e566c5ff9fff6c7d511c8606f5b37bb30e"
+    },
+    {
+      "path": "reports/cleanup206/result.json",
+      "sha256": "075b0fc6e6aa2bb2cba0105a06f19636a316e060d0af02155b9f9a9807797a90"
+    }
+  ],
+  "candidateList": {
+    "path": "C:/Users/20769/Documents/Codex/output/清理核对清单_2.0.6.txt",
+    "sha256": "917b94e46d9563495c70140bf0f56dd9764672d8c9cbe0c16557d016857e69a6"
+  }
+}

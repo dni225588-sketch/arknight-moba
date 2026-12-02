@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "id": "TRIO-209",
+  "version": "2.0.9",
+  "passed": true,
+  "preview": true,
+  "formalRelease": false,
+  "releaseApproval": false,
+  "directory": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.9_预览版",
+  "source": {
+    "path": "docs/releases/TRIO-209-b2-source.json",
+    "sha256": "80f51fa50745697a53eda938b5d6e5954768e80c61b5929ebda5f19436b19ed2"
+  },
+  "inventory": {
+    "path": "docs/releases/TRIO-209-b2-files.json",
+    "sha256": "acf37366d73a1cf38d4fd3c521111efd5bcf150e313e57c3bc0774af7ce099e4"
+  },
+  "acceptance": {
+    "path": "docs/acceptance/TRIO-209-b2.json",
+    "sha256": "e3b5c3afd9ed0ef0bcfa065950a83fc38ba604bba8a4ca84bcc3c518ecade504"
+  },
+  "testedSourceFingerprint": {
+    "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197",
+    "coreSHA256": "a49a6d5507df93aab7b956887d58861dae9fe367c748eadff3cf8d096a102a86",
+    "configSHA256": "62fbf913d07e065cab1b39eeba8edeb6a84d773073c2809fbf05b9c50ec43680",
+    "manifestSHA256": "560fdb7a319069a6b9bfb1d1db76285f89e81b8f017ca4a896573b811b8703fb",
+    "inventorySHA256": "acf37366d73a1cf38d4fd3c521111efd5bcf150e313e57c3bc0774af7ce099e4",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "trio209-v1-a49a6d5507df93aa-62fbf913d07e065c"
+  },
+  "files": [
+    {
+      "platform": "pc",
+      "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.9_预览版\\灰烬交汇_v2.0.9_PC预览版.zip",
+      "bytes": 446664404,
+      "sha256": "5aa8adf55d992a58035caa36ef7eb202d4931e02dc5a47390f1be4f012a04ad7"
+    },
+    {
+      "platform": "android",
+      "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.9_预览版\\灰烬交汇_v2.0.9_安卓预览版.apk",
+      "bytes": 435743900,
+      "sha256": "6a55f01813e220caa2cadcde8f7f95cdf40fa3613b9a7eb3863fd35182e91f0f"
+    }
+  ],
+  "documents": {
+    "更新与使用说明.md": {
+      "path": "docs/releases/2.0.9-preview.md",
+      "sha256": "0fbd8cb964804a34b20b4ce772d20ced46d542f3c59b09257c14359d752b8d69"
+    },
+    "2.0.9-preview-source.json": {
+      "path": "docs/releases/TRIO-209-b2-source.json",
+      "sha256": "80f51fa50745697a53eda938b5d6e5954768e80c61b5929ebda5f19436b19ed2"
+    },
+    "2.0.9-preview-files.json": {
+      "path": "docs/releases/TRIO-209-b2-files.json",
+      "sha256": "acf37366d73a1cf38d4fd3c521111efd5bcf150e313e57c3bc0774af7ce099e4"
+    }
+  },
+  "evidence": {
+    "pc": {
+      "path": "reports/trio209/b2/package/pc-distribution-inventory.json",
+      "sha256": "ad3092f4b87969fe9f919bff6f1d9a5e4f9bebe905742fc78540c4a3fd4117f5"
+    },
+    "android": {
+      "path": "reports/trio209/b2/package/android-distribution-inventory.json",
+      "sha256": "d4e263803bcbdde771b0cf179e0bc9a95c8ae5d0ef0fd137d3c8591656ad035a"
+    },
+    "apk": {
+      "path": "reports/trio209/b2/package/android-proof.json",
+      "sha256": "6a3e48457563ef3d06b3e927d210271080f4bb33f4c7ce4b9e77449486d21d5c"
+    },
+    "host": {
+      "path": "reports/trio209/b2/package/pc-host/native-host.json",
+      "sha256": "f71e9175f16074ef4bdd2b75d60135bcd415d72ad75716ec1233f081534c297b"
+    },
+    "battle": {
+      "path": "reports/trio209/b2/package/pc-battle.json",
+      "sha256": "e2e2bf53b3eab70b3ea87366d16be1e4e38050758f086da2b0fba084f437ea8a"
+    },
+    "rules": {
+      "path": "reports/trio209/b2/rules-final.json",
+      "sha256": "8a4854b5a76203283d0274d4a32661c51c7040f3e607087c75b3beb3702f94dd"
+    },
+    "network": {
+      "path": "reports/trio209/b2/network/proof.json",
+      "sha256": "6e8b424a4950dc5c9b264ba8de43b7f2f127c89ecf8d01f3410f4a14f3a68e8c"
+    },
+    "combat-ray": {
+      "path": "reports/trio209/b2/client-final/ray-client.json",
+      "sha256": "f97faa6e1ce84e51df96f0df60178619aff14757787b3b85a743fe22913419e7"
+    },
+    "combat-magallan": {
+      "path": "reports/trio209/b2/client-final/magallan-client.json",
+      "sha256": "ea0b026fccff204555814ac6543bebcdadd895aff6f454d1141e23ff8066897f"
+    },
+    "combat-lee": {
+      "path": "reports/trio209/b2/client-final/lee-client.json",
+      "sha256": "3fe9f0a864d35999efdd92ed7ac0db57ea47c9dc5c3b599b2adc2a51e8ef483b"
+    },
+    "pcPresentation": {
+      "path": "reports/trio209/b2/presentation-final/pc/report.json",
+      "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5"
+    },
+    "mobilePresentation": {
+      "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+      "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef"
+    },
+    "reconnectSpectator": {
+      "path": "reports/trio209/b2/network/reconnect-spectator.json",
+      "sha256": "eddd73b0e78335205572969823dcfc0901424025885d1898b103eb29adf31912"
+    }
+  },
+  "android": {
+    "applicationId": "cn.prts.arknightmoba.hexpreview",
+    "nativeVersion": "2.0.9-preview",
+    "versionCode": 2000901,
+    "signerSHA256": "727dc5c837b5ae28b72f7d544e0027cd1aca55af9a9ebf33cdd6a5aeddca8d20",
+    "actualAndroidDeviceTested": false
+  },
+  "cloudDeployed": false,
+  "githubPushed": false
+}

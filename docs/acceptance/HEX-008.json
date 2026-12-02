@@ -1,0 +1,284 @@
+{
+  "schema": 1,
+  "id": "HEX-008-b1",
+  "version": "2.0.6",
+  "status": "draft",
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "4f4be74f385f9abe233e7ef5867c02144f0601dc5796ef3f06c37765c96a1137",
+    "coreSHA256": "e2053359de4b54efae2a6b0a8c412fa499dc9b2426b9a65460ca7c06dcff3a24",
+    "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+    "manifestSHA256": "736441f1e484aa5160739aa5228e9ab40e8e363499691e071ab30874c777507a",
+    "inventorySHA256": "dcfab6e9dd0e267a49c4835f73025950966cead19078c1e934350a6ed3e6fc89",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "hex206-v1-e2053359de4b54ef-c4b2bb935908db8e"
+  },
+  "scope": [
+    {
+      "category": "rules",
+      "targets": [
+        "passive-targets",
+        "combat-targets"
+      ],
+      "requirements": [
+        "HEX-008-R1",
+        "HEX-008-R2"
+      ]
+    },
+    {
+      "category": "docs",
+      "targets": [
+        "card-descriptions"
+      ],
+      "requirements": [
+        "HEX-008-R3"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "rules/passive-targets/server-core/logic/default",
+      "category": "rules",
+      "target": "passive-targets",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex008/passives-candidate.json",
+          "sha256": "569a428ea5d4eb13b6df3398b05709f04318547c1fc3c68a98384901ced46327",
+          "kind": "report",
+          "runtimeSHA256": "4f4be74f385f9abe233e7ef5867c02144f0601dc5796ef3f06c37765c96a1137"
+        }
+      ],
+      "note": "实际双端身份、团队及个人属性、补刀计数、归属与多卡、死亡场景。"
+    },
+    {
+      "id": "rules/passive-targets/embedded-core/logic/default",
+      "category": "rules",
+      "target": "passive-targets",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex008/passives-candidate.json",
+          "sha256": "569a428ea5d4eb13b6df3398b05709f04318547c1fc3c68a98384901ced46327",
+          "kind": "report",
+          "runtimeSHA256": "4f4be74f385f9abe233e7ef5867c02144f0601dc5796ef3f06c37765c96a1137"
+        }
+      ],
+      "note": "实际双端身份、团队及个人属性、补刀计数、归属与多卡、死亡场景。"
+    },
+    {
+      "id": "rules/passive-targets/rank-growth/logic/default",
+      "category": "rules",
+      "target": "passive-targets",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex008/passives-candidate.json",
+          "sha256": "569a428ea5d4eb13b6df3398b05709f04318547c1fc3c68a98384901ced46327",
+          "kind": "report",
+          "runtimeSHA256": "4f4be74f385f9abe233e7ef5867c02144f0601dc5796ef3f06c37765c96a1137"
+        }
+      ],
+      "note": "实际双端身份、团队及个人属性、补刀计数、归属与多卡、死亡场景。"
+    },
+    {
+      "id": "rules/passive-targets/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "passive-targets",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex008/passives-candidate.json",
+          "sha256": "569a428ea5d4eb13b6df3398b05709f04318547c1fc3c68a98384901ced46327",
+          "kind": "report",
+          "runtimeSHA256": "4f4be74f385f9abe233e7ef5867c02144f0601dc5796ef3f06c37765c96a1137"
+        }
+      ],
+      "note": "实际双端身份、团队及个人属性、补刀计数、归属与多卡、死亡场景。"
+    },
+    {
+      "id": "rules/combat-targets/server-core/logic/default",
+      "category": "rules",
+      "target": "combat-targets",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex008/combat.json",
+          "sha256": "4ea6f5bfc31435fa4bbf02bdaaf93d85b7deaf238ee1da7e2248dd5612ed70d5",
+          "kind": "report",
+          "runtimeSHA256": "4f4be74f385f9abe233e7ef5867c02144f0601dc5796ef3f06c37765c96a1137"
+        },
+        {
+          "path": "reports/hex008/room.json",
+          "sha256": "5c7c543eb2439481926afc1abb1ecf7415c9bffd6c1f7d7ede5e0a7490e03757",
+          "kind": "report",
+          "runtimeSHA256": "4f4be74f385f9abe233e7ef5867c02144f0601dc5796ef3f06c37765c96a1137"
+        }
+      ],
+      "note": "双端投掷物、额外技能、原生普攻、召唤目标和排异身份；错误非干员目标及轮次重复选择已检查。"
+    },
+    {
+      "id": "rules/combat-targets/embedded-core/logic/default",
+      "category": "rules",
+      "target": "combat-targets",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex008/combat.json",
+          "sha256": "4ea6f5bfc31435fa4bbf02bdaaf93d85b7deaf238ee1da7e2248dd5612ed70d5",
+          "kind": "report",
+          "runtimeSHA256": "4f4be74f385f9abe233e7ef5867c02144f0601dc5796ef3f06c37765c96a1137"
+        }
+      ],
+      "note": "双端投掷物、额外技能、原生普攻、召唤目标和排异身份；错误非干员目标及轮次重复选择已检查。"
+    },
+    {
+      "id": "rules/combat-targets/rank-growth/logic/default",
+      "category": "rules",
+      "target": "combat-targets",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex008/combat.json",
+          "sha256": "4ea6f5bfc31435fa4bbf02bdaaf93d85b7deaf238ee1da7e2248dd5612ed70d5",
+          "kind": "report",
+          "runtimeSHA256": "4f4be74f385f9abe233e7ef5867c02144f0601dc5796ef3f06c37765c96a1137"
+        },
+        {
+          "path": "reports/hex008/passives-candidate.json",
+          "sha256": "569a428ea5d4eb13b6df3398b05709f04318547c1fc3c68a98384901ced46327",
+          "kind": "report",
+          "runtimeSHA256": "4f4be74f385f9abe233e7ef5867c02144f0601dc5796ef3f06c37765c96a1137"
+        }
+      ],
+      "note": "召唤物原生数值和主人属性分离；本次未逐级重测所有干员的1–18级数值。"
+    },
+    {
+      "id": "rules/combat-targets/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "combat-targets",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex008/combat.json",
+          "sha256": "4ea6f5bfc31435fa4bbf02bdaaf93d85b7deaf238ee1da7e2248dd5612ed70d5",
+          "kind": "report",
+          "runtimeSHA256": "4f4be74f385f9abe233e7ef5867c02144f0601dc5796ef3f06c37765c96a1137"
+        }
+      ],
+      "note": "双端投掷物、额外技能、原生普攻、召唤目标和排异身份；错误非干员目标及轮次重复选择已检查。"
+    },
+    {
+      "id": "docs/card-descriptions/links-and-state/node/default",
+      "category": "docs",
+      "target": "card-descriptions",
+      "surface": "links-and-state",
+      "device": "node",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "node"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex008/card-copy.json",
+          "sha256": "052888b05ced22a0634be256e13c0d47aafa0cc6b3204152ba294692b0fa6935",
+          "kind": "report",
+          "runtimeSHA256": "4f4be74f385f9abe233e7ef5867c02144f0601dc5796ef3f06c37765c96a1137"
+        },
+        {
+          "path": "reports/hex008/menu-b1/report.json",
+          "sha256": "c7b0cca932465268f700a0b601c4ff86b53228a821d9d0bbdfb0203c2e0f91db",
+          "kind": "report",
+          "runtimeSHA256": "4f4be74f385f9abe233e7ef5867c02144f0601dc5796ef3f06c37765c96a1137"
+        }
+      ],
+      "note": "61张实际打入客户端的卡面及图标，全流程进入、选择与查看详情。"
+    }
+  ],
+  "limitations": [
+    "本机双端模拟和环回房间通过；非公网联机验收。",
+    "浏览器软渲染用于检查正常入口与卡面。",
+    "未发正式包、部署云端或复测所有干员各等级的任意六卡组合。"
+  ],
+  "results": {
+    "beneficiaries": "实际出战的玩家与AI干员",
+    "farming": "保留原补刀、经验和悬赏归属；普通兵线攻击照常结算。",
+    "passiveCases": 22,
+    "combatCases": 46,
+    "cards": 61,
+    "changedCardCopy": 40,
+    "roomAndBrowser": true
+  }
+}

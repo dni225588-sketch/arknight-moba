@@ -1,0 +1,947 @@
+{
+  "schema": 1,
+  "id": "FX-POS-002-b2",
+  "version": "2.0.7",
+  "status": "draft",
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5",
+    "coreSHA256": "f1fbacc8de732ac2c413ea84f9ef5114259e063c59b8a450ecfe76734b7db716",
+    "configSHA256": "9759bf75ab425b5d52a562ace957d3f26fedf55d76c74b0aa64ac935eb9bb7f3",
+    "manifestSHA256": "0dda5e9da42de2a378d71d814bce66e69cbacd6667a4d1d674b231d04f7298fa",
+    "inventorySHA256": "d13a23deeffd2c9597023fafc37e9017f430d718dfeac8bb7add09474d907ba5",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "hex206-v1-f1fbacc8de732ac2-9759bf75ab425b5d"
+  },
+  "scope": [
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "talulah-blade"
+      ],
+      "requirements": [
+        "FX-POS-002-R1"
+      ]
+    },
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "native-muzzle"
+      ],
+      "requirements": [
+        "FX-POS-002-R2"
+      ]
+    },
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "directed-ammo"
+      ],
+      "requirements": [
+        "FX-POS-002-R3"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "vfx-audio/talulah-blade/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "talulah-blade",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "Sword bone overlay reviewed."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "hardware"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx-pos-002/talulah-b2-gpu/report.json",
+          "sha256": "61186c438b83609aa19d31a421f0ad55c9dc9ea86834117e08e7a82ff9639604",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/talulah-b2-gpu/q1.png",
+          "sha256": "018df40a674082e4e1053110308c4d4ec28f54a0ff20f05b291ef62bb3e2017d",
+          "kind": "image",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/talulah-blade/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "talulah-blade",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "Sword bone overlay reviewed."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx-pos-002/talulah-b2-touch/report.json",
+          "sha256": "3e0632f294796f8dbbc248afdc05b2356ccacd0e02b4c0ce07a570dcdc98c175",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/talulah-b2-touch/q1.png",
+          "sha256": "cece41df22ff6d039d33186b81e03d5f8c66c1a39fc7639416d42e9e5b0730d9",
+          "kind": "image",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/talulah-blade/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "talulah-blade",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/talulah-blade/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "talulah-blade",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/talulah-blade/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "talulah-blade",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "Sword bone overlay reviewed."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "hardware"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx-pos-002/talulah-b2-gpu/report.json",
+          "sha256": "61186c438b83609aa19d31a421f0ad55c9dc9ea86834117e08e7a82ff9639604",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/talulah-b2-gpu/q1.png",
+          "sha256": "018df40a674082e4e1053110308c4d4ec28f54a0ff20f05b291ef62bb3e2017d",
+          "kind": "image",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/talulah-blade/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "talulah-blade",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "Sword bone overlay reviewed."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx-pos-002/talulah-b2-touch/report.json",
+          "sha256": "3e0632f294796f8dbbc248afdc05b2356ccacd0e02b4c0ce07a570dcdc98c175",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/talulah-b2-touch/q1.png",
+          "sha256": "cece41df22ff6d039d33186b81e03d5f8c66c1a39fc7639416d42e9e5b0730d9",
+          "kind": "image",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/talulah-blade/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "talulah-blade",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "Sword bone overlay reviewed."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "hardware"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx-pos-002/talulah-b2-gpu/report.json",
+          "sha256": "61186c438b83609aa19d31a421f0ad55c9dc9ea86834117e08e7a82ff9639604",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/talulah-b2-gpu/q1.png",
+          "sha256": "018df40a674082e4e1053110308c4d4ec28f54a0ff20f05b291ef62bb3e2017d",
+          "kind": "image",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/talulah-blade/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "talulah-blade",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "Sword bone overlay reviewed."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx-pos-002/talulah-b2-touch/report.json",
+          "sha256": "3e0632f294796f8dbbc248afdc05b2356ccacd0e02b4c0ce07a570dcdc98c175",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/talulah-b2-touch/q1.png",
+          "sha256": "cece41df22ff6d039d33186b81e03d5f8c66c1a39fc7639416d42e9e5b0730d9",
+          "kind": "image",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/talulah-blade/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "talulah-blade",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/talulah-blade/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "talulah-blade",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/talulah-blade/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "talulah-blade",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/talulah-blade/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "talulah-blade",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/native-muzzle/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "native-muzzle",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "Launch and impact compared to corresponding frame anchors."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx-pos-002/ranged/summary.json",
+          "sha256": "8b328ff45aa3f8d51a0ac62f389c6063fbfb54a4d6dc4cacf9acf8711728c24d",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/ranged/final-b2/typhon-local-basic-0p12.png",
+          "sha256": "8f3ffccdbbcd5610b58b9507ebb36283769b622f544c916385b7782ff7ea1526",
+          "kind": "image",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/native-muzzle/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "native-muzzle",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "Launch and impact compared to corresponding frame anchors."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx-pos-002/ranged/summary.json",
+          "sha256": "8b328ff45aa3f8d51a0ac62f389c6063fbfb54a4d6dc4cacf9acf8711728c24d",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/ranged/mobile2x-b2/eyja-local-basic-0p22.png",
+          "sha256": "8e1a38e29053059f3d33dc2461e55332fbc43fe549cdb631b193d963e0327076",
+          "kind": "image",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/native-muzzle/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "native-muzzle",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "Launch and impact compared to corresponding frame anchors."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx-pos-002/ranged/summary.json",
+          "sha256": "8b328ff45aa3f8d51a0ac62f389c6063fbfb54a4d6dc4cacf9acf8711728c24d",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/ranged/final-b2/typhon-local-basic-0p12.png",
+          "sha256": "8f3ffccdbbcd5610b58b9507ebb36283769b622f544c916385b7782ff7ea1526",
+          "kind": "image",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/native-muzzle/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "native-muzzle",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "Launch and impact compared to corresponding frame anchors."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx-pos-002/ranged/summary.json",
+          "sha256": "8b328ff45aa3f8d51a0ac62f389c6063fbfb54a4d6dc4cacf9acf8711728c24d",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/ranged/mobile2x-b2/eyja-local-basic-0p22.png",
+          "sha256": "8e1a38e29053059f3d33dc2461e55332fbc43fe549cdb631b193d963e0327076",
+          "kind": "image",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/native-muzzle/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "native-muzzle",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "Launch and impact compared to corresponding frame anchors."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx-pos-002/ranged/summary.json",
+          "sha256": "8b328ff45aa3f8d51a0ac62f389c6063fbfb54a4d6dc4cacf9acf8711728c24d",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/ranged/final-b2/typhon-local-basic-0p12.png",
+          "sha256": "8f3ffccdbbcd5610b58b9507ebb36283769b622f544c916385b7782ff7ea1526",
+          "kind": "image",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/native-muzzle/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "native-muzzle",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "Launch and impact compared to corresponding frame anchors."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx-pos-002/ranged/summary.json",
+          "sha256": "8b328ff45aa3f8d51a0ac62f389c6063fbfb54a4d6dc4cacf9acf8711728c24d",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/ranged/mobile2x-b2/eyja-local-basic-0p22.png",
+          "sha256": "8e1a38e29053059f3d33dc2461e55332fbc43fe549cdb631b193d963e0327076",
+          "kind": "image",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/native-muzzle/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "native-muzzle",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "Launch and impact compared to corresponding frame anchors."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx-pos-002/ranged/summary.json",
+          "sha256": "8b328ff45aa3f8d51a0ac62f389c6063fbfb54a4d6dc4cacf9acf8711728c24d",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/ranged/final-b2/typhon-local-basic-0p12.png",
+          "sha256": "8f3ffccdbbcd5610b58b9507ebb36283769b622f544c916385b7782ff7ea1526",
+          "kind": "image",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/native-muzzle/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "native-muzzle",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "Launch and impact compared to corresponding frame anchors."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx-pos-002/ranged/summary.json",
+          "sha256": "8b328ff45aa3f8d51a0ac62f389c6063fbfb54a4d6dc4cacf9acf8711728c24d",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/ranged/mobile2x-b2/eyja-local-basic-0p22.png",
+          "sha256": "8e1a38e29053059f3d33dc2461e55332fbc43fe549cdb631b193d963e0327076",
+          "kind": "image",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/native-muzzle/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "native-muzzle",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/native-muzzle/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "native-muzzle",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/native-muzzle/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "native-muzzle",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/native-muzzle/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "native-muzzle",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/directed-ammo/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "directed-ammo",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/directed-ammo/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "directed-ammo",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/directed-ammo/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "directed-ammo",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "Turning trajectory reviewed against screen-space tangent."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx-pos-002/hex/after-b2/report.json",
+          "sha256": "61e31e9575a2ad3298c0653d0f4ab02f30c59ff5d2985d389cec245fe9f3086f",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/hex/after-b2/turn.png",
+          "sha256": "8e0c818143df0510a1186c5c3d212543e1ded2a55010ee50955aba999b99953f",
+          "kind": "image",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/directed-ammo/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "directed-ammo",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "Turning trajectory reviewed against screen-space tangent."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx-pos-002/hex/after-b2-mobile/report.json",
+          "sha256": "3d97c7ed31e039b2c637066bdc4c2316627f24f5bb21ac1f0b82c5552f2c0490",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/hex/after-b2-mobile/turn.png",
+          "sha256": "33e44588e0acf3281c608df821e07c7b97367be2915d02265e0bf83b78bbdec9",
+          "kind": "image",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/directed-ammo/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "directed-ammo",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/directed-ammo/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "directed-ammo",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/directed-ammo/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "directed-ammo",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "Turning trajectory reviewed against screen-space tangent."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx-pos-002/hex/after-b2/report.json",
+          "sha256": "61e31e9575a2ad3298c0653d0f4ab02f30c59ff5d2985d389cec245fe9f3086f",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/hex/after-b2/turn.png",
+          "sha256": "8e0c818143df0510a1186c5c3d212543e1ded2a55010ee50955aba999b99953f",
+          "kind": "image",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/directed-ammo/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "directed-ammo",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "Turning trajectory reviewed against screen-space tangent."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx-pos-002/hex/after-b2-mobile/report.json",
+          "sha256": "3d97c7ed31e039b2c637066bdc4c2316627f24f5bb21ac1f0b82c5552f2c0490",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/hex/after-b2-mobile/turn.png",
+          "sha256": "33e44588e0acf3281c608df821e07c7b97367be2915d02265e0bf83b78bbdec9",
+          "kind": "image",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/directed-ammo/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "directed-ammo",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/directed-ammo/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "directed-ammo",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/directed-ammo/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "directed-ammo",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx-pos-002/hex/after-b2/report.json",
+          "sha256": "61e31e9575a2ad3298c0653d0f4ab02f30c59ff5d2985d389cec245fe9f3086f",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/hex/after-b2/turn.png",
+          "sha256": "8e0c818143df0510a1186c5c3d212543e1ded2a55010ee50955aba999b99953f",
+          "kind": "image",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/directed-ammo/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "directed-ammo",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx-pos-002/hex/after-b2-mobile/report.json",
+          "sha256": "3d97c7ed31e039b2c637066bdc4c2316627f24f5bb21ac1f0b82c5552f2c0490",
+          "kind": "report",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        },
+        {
+          "path": "reports/fx-pos-002/hex/after-b2-mobile/turn.png",
+          "sha256": "33e44588e0acf3281c608df821e07c7b97367be2915d02265e0bf83b78bbdec9",
+          "kind": "image",
+          "runtimeSHA256": "d480a46c0248a665a5406d9a2d5b4fec0f9f7f07aafe7f6c3c972a26e5838fd5"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "本次为本地普攻视觉修复候选。按实际回归记录，打包、真机及公网测试独立。"
+  ]
+}

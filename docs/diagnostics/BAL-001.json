@@ -1,0 +1,412 @@
+{
+  "schema": 1,
+  "id": "BAL-001",
+  "version": "2.0.6",
+  "status": "audit-complete-findings-open",
+  "source": {
+    "path": "docs/releases/MAP-ART-001-b4-source.json",
+    "sha256": "66127c9396ca87def1a394cfe87a2b1bcc16c83365d26aeab43da5549fc0d99b",
+    "bytes": 30337
+  },
+  "fingerprint": {
+    "runtimeSHA256": "f936c5cabfbf233948781dc9b438ef51f94887113b74857f7e21c9a1020ae013",
+    "coreSHA256": "2c5c4226310a2e42e965b06849dd1bff2bbb5dcca86e848e63a200fc16752c4a",
+    "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5"
+  },
+  "rules": {
+    "workflow": {
+      "path": "docs/workflow.md",
+      "sha256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+      "bytes": 11061
+    },
+    "presentation": {
+      "path": "docs/operator-presentation.md",
+      "sha256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+      "bytes": 2060
+    },
+    "templates": {
+      "path": "docs/acceptance-templates.json",
+      "sha256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337",
+      "bytes": 7951
+    }
+  },
+  "scope": [
+    {
+      "requirement": "BAL-001-R1",
+      "targets": [
+        "35名可出战干员",
+        "1—18级",
+        "常见装备、技能开局与加点"
+      ]
+    },
+    {
+      "requirement": "BAL-001-R2",
+      "targets": [
+        "61张卡牌",
+        "四类强化",
+        "实际命中、加成与换卡"
+      ]
+    },
+    {
+      "requirement": "BAL-001-R3",
+      "targets": [
+        "联机权威与内嵌离线核心",
+        "凯尔希、Mon3tr与排异/降血"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "area": "角色成长",
+      "status": "scoped-checks-with-findings",
+      "tested": 35,
+      "excluded": [
+        "amiya"
+      ],
+      "levelRange": [
+        1,
+        18
+      ],
+      "equipmentLevels": [
+        1,
+        9,
+        18
+      ],
+      "roleDifferences": [],
+      "specialDifferences": [
+        "adjacent",
+        "talulah"
+      ],
+      "evidence": "reports/bal001/hero-numeric-audit.json"
+    },
+    {
+      "area": "未学习技能",
+      "status": "scoped-checks",
+      "serverSlots": 105,
+      "detected": [],
+      "unavailablePositiveControls": [],
+      "evidence": "reports/bal001/unlearned.json"
+    },
+    {
+      "area": "盟约与藏品",
+      "status": "findings-open",
+      "count": 42,
+      "cardResults": [
+        {
+          "id": "C01",
+          "name": "“迷醉荷谟伊”",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "C02",
+          "name": "国王的新枪",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "C03",
+          "name": "缠斗之手",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "C04",
+          "name": "衍生者终端-超级改",
+          "status": "发现异常"
+        },
+        {
+          "id": "C05",
+          "name": "复还之手",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "A01",
+          "name": "盟约·远见",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "A02",
+          "name": "盟约·谢拉格",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "A03",
+          "name": "盟约·坚守",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "A04",
+          "name": "盟约·萨尔贡",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "A05",
+          "name": "盟约·莱塔尼亚",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "UP01-I",
+          "name": "坚守 I",
+          "status": "发现异常"
+        },
+        {
+          "id": "UP01-II",
+          "name": "坚守 II",
+          "status": "发现异常"
+        },
+        {
+          "id": "UP01-III",
+          "name": "坚守 III",
+          "status": "发现异常"
+        },
+        {
+          "id": "UP01-IV",
+          "name": "坚守 IV",
+          "status": "发现异常"
+        },
+        {
+          "id": "UP02-V",
+          "name": "独行 V",
+          "status": "发现异常"
+        },
+        {
+          "id": "UP03-I",
+          "name": "投资人 I",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "UP03-II",
+          "name": "投资人 II",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "UP03-III",
+          "name": "投资人 III",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "UP03-IV",
+          "name": "投资人 IV",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "UP03-V",
+          "name": "投资人 V",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "UP04-I",
+          "name": "不屈 I",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "UP04-II",
+          "name": "不屈 II",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "UP04-III",
+          "name": "不屈 III",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "UP05-I",
+          "name": "迅捷 I",
+          "status": "发现异常"
+        },
+        {
+          "id": "UP05-II",
+          "name": "迅捷 II",
+          "status": "发现异常"
+        },
+        {
+          "id": "UP05-III",
+          "name": "迅捷 III",
+          "status": "发现异常"
+        },
+        {
+          "id": "UP05-IV",
+          "name": "迅捷 IV",
+          "status": "发现异常"
+        },
+        {
+          "id": "UC01",
+          "name": "紧急活性剂",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "UC02",
+          "name": "《大静谧》",
+          "status": "发现异常"
+        },
+        {
+          "id": "UC03",
+          "name": "损坏的左轮弹巢",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "UC04",
+          "name": "生还者合约",
+          "status": "发现异常"
+        },
+        {
+          "id": "UC05",
+          "name": "骑士戒律·新编",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "NC01",
+          "name": "皇帝的恩宠",
+          "status": "发现异常"
+        },
+        {
+          "id": "NC02",
+          "name": "古旧乐谱残章",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "NC03",
+          "name": "湖中神盾",
+          "status": "发现异常"
+        },
+        {
+          "id": "UC06",
+          "name": "锈蚀的铁锤",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "UC07",
+          "name": "维多利亚“废铁”勋章",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "UC08",
+          "name": "演出用香水",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "UC09",
+          "name": "半洗孤钻",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "UC10",
+          "name": "深蓝之心",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "UC11",
+          "name": "“分浪”",
+          "status": "所列场景通过"
+        },
+        {
+          "id": "UC12",
+          "name": "海潮的气息",
+          "status": "所列场景通过"
+        }
+      ],
+      "serverCaseCount": 65,
+      "evidence": "reports/bal001/passives-r2.json"
+    },
+    {
+      "area": "弹体与主动",
+      "status": "findings-open",
+      "count": 19,
+      "boundaries": [
+        "lotusTargetSwitch",
+        "cannonForward",
+        "cannonBackward",
+        "projectileUpgrade",
+        "droneToWolf",
+        "mirrorToFox"
+      ],
+      "evidence": "reports/bal001/actives.json"
+    },
+    {
+      "area": "发牌、召唤物与生命顺序对照",
+      "status": "findings-open",
+      "selection": {
+        "completed": 108,
+        "roundPicks": 648,
+        "cardsInOffers": 61,
+        "differentCardsPicked": 61,
+        "absentFromOffers": [],
+        "notPicked": []
+      },
+      "comparison": true,
+      "evidence": "reports/bal001/selection-m3.json"
+    }
+  ],
+  "report": {
+    "path": "docs/diagnostics/BAL-001.md",
+    "sha256": "ca623147d5da34fb4a5b4a615e7b4d893fa6048a9b3133b27ee0ccffcac181eb",
+    "bytes": 7784
+  },
+  "evidence": [
+    {
+      "path": "reports/bal001/hero-numeric-audit.json",
+      "sha256": "a2aae5948e695fcd451af5feddaa3a7380dba3b0f1c5b1ef7b92cf93dba1c256",
+      "bytes": 256903
+    },
+    {
+      "path": "reports/bal001/unlearned.json",
+      "sha256": "6a9433d455088cd964589d6c6bdbf489e9a468e2ab8a24c57111ecfe78f3b824",
+      "bytes": 221637
+    },
+    {
+      "path": "reports/bal001/passives-r2.json",
+      "sha256": "68f7905d6cbf9a38d5e4dba7edb82d651a3ce1cc86d3c36481ee438e196e428b",
+      "bytes": 71516
+    },
+    {
+      "path": "reports/bal001/actives.json",
+      "sha256": "6dc5fbce4a951a508b34e859bff0f14e60b826648abd357eb3c0e9bc36039d77",
+      "bytes": 35308
+    },
+    {
+      "path": "reports/bal001/selection-m3.json",
+      "sha256": "5920db11476c1d5caa39c021410b07c18f84e65876bf835d21b3b5fb8a3a7e9a",
+      "bytes": 2700
+    }
+  ],
+  "reproduce": [
+    {
+      "path": "tools/audit-bal001-heroes.cjs",
+      "sha256": "f7d4d009575a898b00ab53f65e310a20580dd5927e4af50d4bba67afb8671f93",
+      "bytes": 13364,
+      "command": "node tools/audit-bal001-heroes.cjs"
+    },
+    {
+      "path": "tools/audit-bal001-unlearned.cjs",
+      "sha256": "17357b258e23c457755fc34cb0000b76b28e9678feb0399c01c2562edc6dce6e",
+      "bytes": 6660,
+      "command": "node tools/audit-bal001-unlearned.cjs"
+    },
+    {
+      "path": "tools/audit-bal001-passives.cjs",
+      "sha256": "df3a123af84032c8dc2fefb4851b72da2c59e947ecdb9357cfb2de65a606ab8f",
+      "bytes": 19519,
+      "command": "node tools/audit-bal001-passives.cjs"
+    },
+    {
+      "path": "tools/audit-bal001-actives.cjs",
+      "sha256": "6f0362b1c5d5bb0cb6b529887ddce860cb923c97e91bc0edb7d15a511a82a1cf",
+      "bytes": 13496,
+      "command": "node tools/audit-bal001-actives.cjs"
+    },
+    {
+      "path": "tools/audit-bal001-selection-m3.cjs",
+      "sha256": "3888258c8f4de06b68e0185ca71c36a07ffb608cdc726b69b5e0a4ecaad53b67",
+      "bytes": 6309,
+      "command": "node tools/audit-bal001-selection-m3.cjs"
+    }
+  ],
+  "executionNotes": [
+    "从仓库根目录执行；需要来源回执指向的已冻结 B4 文件。",
+    "passives 检测到现有缺陷时以状态码 1 结束；其原始报告区分已复现偏差、断言错误及通过。",
+    "每个脚本只在 reports/bal001 生成审计数据，报告正文中的修正方向尚待实装。"
+  ],
+  "limitations": [
+    "两端均为真实战斗核心在 Node 执行；未测正在运行的公网服、GPU画面、真实网络或移动设备。",
+    "测试包含人工设定的时间、位置、随机判定和定向授卡；逐卡未测范围记录于原始数据。",
+    "不涵盖所有英雄、装备、队伍和六卡组合。"
+  ]
+}

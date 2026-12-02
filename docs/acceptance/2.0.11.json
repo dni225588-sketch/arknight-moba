@@ -1,0 +1,1250 @@
+{
+  "schema": 1,
+  "id": "RAY-211",
+  "version": "2.0.11",
+  "status": "approved",
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c",
+    "coreSHA256": "c663d1535c2bfe2721352fa279ef1719d5705da9f22bfcf861591d0ac6f4031b",
+    "configSHA256": "24841d41108aa4350c428c918a9fdc24ee20a6bd26c590ce47158e125cd6596c",
+    "manifestSHA256": "81a5bbb2a49f6ea86a610495c4c6929cd5a3add78f7faddf6cc13b668962814e",
+    "inventorySHA256": "0bcd98768645f8a7fa0c03fedff7db07e56bf34db7d732c7045281bc7a86b6df",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "skadi210-v1-c663d1535c2bfe27-24841d41108aa435"
+  },
+  "scope": [
+    {
+      "category": "rules",
+      "targets": [
+        "ray"
+      ],
+      "requirements": [
+        "RAY-211-R1"
+      ]
+    },
+    {
+      "category": "ui-layout",
+      "targets": [
+        "ray-q"
+      ],
+      "requirements": [
+        "RAY-211-R2"
+      ]
+    },
+    {
+      "category": "platform",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "requirements": [
+        "RAY-211-R3"
+      ]
+    },
+    {
+      "category": "docs",
+      "targets": [
+        "old-build-cleanup"
+      ],
+      "requirements": [
+        "RAY-211-R4"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "rules/ray/server-core/logic/default",
+      "category": "rules",
+      "target": "ray",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/rules.json",
+          "sha256": "fb7dec4b34954e10259bba8c9b5f1bad6317b00d9350782d1c40bf9181db59ea",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/assembly.json",
+          "sha256": "3e12837b60e7308ddf4cd97f18041e1bb7e663212a691be453330ae0587e6293",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "rules/ray/embedded-core/logic/default",
+      "category": "rules",
+      "target": "ray",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/rules.json",
+          "sha256": "fb7dec4b34954e10259bba8c9b5f1bad6317b00d9350782d1c40bf9181db59ea",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/assembly.json",
+          "sha256": "3e12837b60e7308ddf4cd97f18041e1bb7e663212a691be453330ae0587e6293",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "rules/ray/rank-growth/logic/default",
+      "category": "rules",
+      "target": "ray",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/rules.json",
+          "sha256": "fb7dec4b34954e10259bba8c9b5f1bad6317b00d9350782d1c40bf9181db59ea",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/assembly.json",
+          "sha256": "3e12837b60e7308ddf4cd97f18041e1bb7e663212a691be453330ae0587e6293",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/pc/rank-hud.json",
+          "sha256": "5efb9d24c8d6953e747c2ef0c971863e0a09c3b4af93013924d6aae583f6ec80",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/rank-hud.json",
+          "sha256": "45ae5c6650ea94449fd335cdc47b29bbaa9d5fdc40c9164b985c05d27bc497b4",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/skadi-regression.json",
+          "sha256": "9d39fd78434fe792bc4947b94844bb4117a36a37fcbe55f2a945f66a8fe38061",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "rules/ray/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "ray",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/rules.json",
+          "sha256": "fb7dec4b34954e10259bba8c9b5f1bad6317b00d9350782d1c40bf9181db59ea",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/assembly.json",
+          "sha256": "3e12837b60e7308ddf4cd97f18041e1bb7e663212a691be453330ae0587e6293",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/local-room.json",
+          "sha256": "3c22c2497fb46b1645e1d9bdcc54cfef3d71c992db7ac5844a8782d7281f10a8",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/ray-q/normal-entry/pc/prts",
+      "category": "ui-layout",
+      "target": "ray-q",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "满级悬停框完整显示冷却 8.0 秒、等级 5/5，提示位于底部技能栏上方，各按键可见。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/hud/pc/rank-hud.json",
+          "sha256": "5efb9d24c8d6953e747c2ef0c971863e0a09c3b4af93013924d6aae583f6ec80",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/visual-review.json",
+          "sha256": "f5feb69a7a3b30f72d67047385d5d727bb92bab456414779c02ed486a6dbff01",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/pc/tooltip-prts-5.png",
+          "sha256": "450a6e6e4a19954df676a02db5fca028d0b11a8cb0f6b25b28fe225653667681",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/pc/tooltip-prts-5-screen.png",
+          "sha256": "65ba49d6c368548a2cb7533d19092f084812cbec196deff6bc76bee4086539c8",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/ray-q/normal-entry/pc/industrial",
+      "category": "ui-layout",
+      "target": "ray-q",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "满级悬停框完整显示冷却 8.0 秒、等级 5/5，提示位于底部技能栏上方，各按键可见。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/hud/pc/rank-hud.json",
+          "sha256": "5efb9d24c8d6953e747c2ef0c971863e0a09c3b4af93013924d6aae583f6ec80",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/visual-review.json",
+          "sha256": "f5feb69a7a3b30f72d67047385d5d727bb92bab456414779c02ed486a6dbff01",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/pc/tooltip-industrial-5.png",
+          "sha256": "d3f04df68c9b4156ae310584ab19198b772ef426234dfab317c9eacad2932129",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/pc/tooltip-industrial-5-screen.png",
+          "sha256": "fe69b6bd1330a6be4bc368e3e0c65fff4bd3cc3d56a419816edaa457550aba24",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/ray-q/normal-entry/pc/champion",
+      "category": "ui-layout",
+      "target": "ray-q",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "满级悬停框完整显示冷却 8.0 秒、等级 5/5，提示位于底部技能栏上方，各按键可见。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/hud/pc/rank-hud.json",
+          "sha256": "5efb9d24c8d6953e747c2ef0c971863e0a09c3b4af93013924d6aae583f6ec80",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/visual-review.json",
+          "sha256": "f5feb69a7a3b30f72d67047385d5d727bb92bab456414779c02ed486a6dbff01",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/pc/tooltip-champion-5.png",
+          "sha256": "5b447780b415dac623a9c0a793014b0eeafd5b8b9afe40e38a48cec6d05861b1",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/pc/tooltip-champion-5-screen.png",
+          "sha256": "90cec197c8bace882c2b0add50842fb15dd3053b9acd5414ab7767bcffea660f",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/ray-q/normal-entry/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "ray-q",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "横屏选人详情完整显示五档冷却；开局召回后 Q 按钮显示 8.0，旁边的技能和攻击键清晰可辨。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/hud/mobile/rank-hud.json",
+          "sha256": "45ae5c6650ea94449fd335cdc47b29bbaa9d5fdc40c9164b985c05d27bc497b4",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/visual-review.json",
+          "sha256": "f5feb69a7a3b30f72d67047385d5d727bb92bab456414779c02ed486a6dbff01",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/skill-description-prts-0.png",
+          "sha256": "b86ec2ca0e916d278584f5b74ee2d60f99551ef4d67f746b71acd211ef2c658c",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/skill-description-prts-0-screen.png",
+          "sha256": "bf8456ec5a83dc818cf8af88dd197bee42a881f6265a78c211836ddfe42d5023",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/cooldown-prts-5.png",
+          "sha256": "9d74faf2df821f6839e7da94df64c3032f20b102fe17b257a79015883964354a",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/cooldown-prts-5-screen.png",
+          "sha256": "a8362d7e036d85039e708536977e99ca868a2d20218a47b3c5ee663a124afe37",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/ray-q/normal-entry/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "ray-q",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "横屏选人详情完整显示五档冷却；开局召回后 Q 按钮显示 8.0，旁边的技能和攻击键清晰可辨。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/hud/mobile/rank-hud.json",
+          "sha256": "45ae5c6650ea94449fd335cdc47b29bbaa9d5fdc40c9164b985c05d27bc497b4",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/visual-review.json",
+          "sha256": "f5feb69a7a3b30f72d67047385d5d727bb92bab456414779c02ed486a6dbff01",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/skill-description-industrial-0.png",
+          "sha256": "5bc025790bd6417018af0c669baa5889d8ee75da2b979f48742a783339b1ef3e",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/skill-description-industrial-0-screen.png",
+          "sha256": "eccf8f6e36115d7efec79bd3468e2b3c9514be387c4eef158c0b03a1cac8ed9d",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/cooldown-industrial-5.png",
+          "sha256": "6bd170129dd23a74b608b309f926124208430d057411eee0c429ceaaa8f97daa",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/cooldown-industrial-5-screen.png",
+          "sha256": "1aa8ca135e79f2fae6546e76060a46eff5e075678266abb234ab1233130b7004",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/ray-q/normal-entry/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "ray-q",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "横屏选人详情完整显示五档冷却；开局召回后 Q 按钮显示 8.0，旁边的技能和攻击键清晰可辨。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/hud/mobile/rank-hud.json",
+          "sha256": "45ae5c6650ea94449fd335cdc47b29bbaa9d5fdc40c9164b985c05d27bc497b4",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/visual-review.json",
+          "sha256": "f5feb69a7a3b30f72d67047385d5d727bb92bab456414779c02ed486a6dbff01",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/skill-description-champion-0.png",
+          "sha256": "502435ba845cff14433a143b49685f12025c70a6bf3e0a99e93964357b7fbd6d",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/skill-description-champion-0-screen.png",
+          "sha256": "4924da165e65557d50d2e35583394e2fcfad354d23ebae49895a0e4718605c72",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/cooldown-champion-5.png",
+          "sha256": "250a7adb9c1852afb65ea8e48347a8beb65fb9bbf6fbb20afce22372fc1560eb",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/cooldown-champion-5-screen.png",
+          "sha256": "e222232d9d2b2ca7a8cd67d9c3052bb5f2e1b9817b92c63eab63dbcc9cf391f7",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/ray-q/scale-and-overlap/pc/prts",
+      "category": "ui-layout",
+      "target": "ray-q",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "满级悬停框完整显示冷却 8.0 秒、等级 5/5，提示位于底部技能栏上方，各按键可见。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/hud/pc/rank-hud.json",
+          "sha256": "5efb9d24c8d6953e747c2ef0c971863e0a09c3b4af93013924d6aae583f6ec80",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/visual-review.json",
+          "sha256": "f5feb69a7a3b30f72d67047385d5d727bb92bab456414779c02ed486a6dbff01",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/pc/tooltip-prts-5.png",
+          "sha256": "450a6e6e4a19954df676a02db5fca028d0b11a8cb0f6b25b28fe225653667681",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/pc/tooltip-prts-5-screen.png",
+          "sha256": "65ba49d6c368548a2cb7533d19092f084812cbec196deff6bc76bee4086539c8",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/ray-q/scale-and-overlap/pc/industrial",
+      "category": "ui-layout",
+      "target": "ray-q",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "满级悬停框完整显示冷却 8.0 秒、等级 5/5，提示位于底部技能栏上方，各按键可见。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/hud/pc/rank-hud.json",
+          "sha256": "5efb9d24c8d6953e747c2ef0c971863e0a09c3b4af93013924d6aae583f6ec80",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/visual-review.json",
+          "sha256": "f5feb69a7a3b30f72d67047385d5d727bb92bab456414779c02ed486a6dbff01",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/pc/tooltip-industrial-5.png",
+          "sha256": "d3f04df68c9b4156ae310584ab19198b772ef426234dfab317c9eacad2932129",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/pc/tooltip-industrial-5-screen.png",
+          "sha256": "fe69b6bd1330a6be4bc368e3e0c65fff4bd3cc3d56a419816edaa457550aba24",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/ray-q/scale-and-overlap/pc/champion",
+      "category": "ui-layout",
+      "target": "ray-q",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "满级悬停框完整显示冷却 8.0 秒、等级 5/5，提示位于底部技能栏上方，各按键可见。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/hud/pc/rank-hud.json",
+          "sha256": "5efb9d24c8d6953e747c2ef0c971863e0a09c3b4af93013924d6aae583f6ec80",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/visual-review.json",
+          "sha256": "f5feb69a7a3b30f72d67047385d5d727bb92bab456414779c02ed486a6dbff01",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/pc/tooltip-champion-5.png",
+          "sha256": "5b447780b415dac623a9c0a793014b0eeafd5b8b9afe40e38a48cec6d05861b1",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/pc/tooltip-champion-5-screen.png",
+          "sha256": "90cec197c8bace882c2b0add50842fb15dd3053b9acd5414ab7767bcffea660f",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/ray-q/scale-and-overlap/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "ray-q",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "横屏选人详情完整显示五档冷却；开局召回后 Q 按钮显示 8.0，旁边的技能和攻击键清晰可辨。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/hud/mobile/rank-hud.json",
+          "sha256": "45ae5c6650ea94449fd335cdc47b29bbaa9d5fdc40c9164b985c05d27bc497b4",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/visual-review.json",
+          "sha256": "f5feb69a7a3b30f72d67047385d5d727bb92bab456414779c02ed486a6dbff01",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/skill-description-prts-0.png",
+          "sha256": "b86ec2ca0e916d278584f5b74ee2d60f99551ef4d67f746b71acd211ef2c658c",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/skill-description-prts-0-screen.png",
+          "sha256": "bf8456ec5a83dc818cf8af88dd197bee42a881f6265a78c211836ddfe42d5023",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/cooldown-prts-5.png",
+          "sha256": "9d74faf2df821f6839e7da94df64c3032f20b102fe17b257a79015883964354a",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/cooldown-prts-5-screen.png",
+          "sha256": "a8362d7e036d85039e708536977e99ca868a2d20218a47b3c5ee663a124afe37",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/ray-q/scale-and-overlap/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "ray-q",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "横屏选人详情完整显示五档冷却；开局召回后 Q 按钮显示 8.0，旁边的技能和攻击键清晰可辨。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/hud/mobile/rank-hud.json",
+          "sha256": "45ae5c6650ea94449fd335cdc47b29bbaa9d5fdc40c9164b985c05d27bc497b4",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/visual-review.json",
+          "sha256": "f5feb69a7a3b30f72d67047385d5d727bb92bab456414779c02ed486a6dbff01",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/skill-description-industrial-0.png",
+          "sha256": "5bc025790bd6417018af0c669baa5889d8ee75da2b979f48742a783339b1ef3e",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/skill-description-industrial-0-screen.png",
+          "sha256": "eccf8f6e36115d7efec79bd3468e2b3c9514be387c4eef158c0b03a1cac8ed9d",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/cooldown-industrial-5.png",
+          "sha256": "6bd170129dd23a74b608b309f926124208430d057411eee0c429ceaaa8f97daa",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/cooldown-industrial-5-screen.png",
+          "sha256": "1aa8ca135e79f2fae6546e76060a46eff5e075678266abb234ab1233130b7004",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/ray-q/scale-and-overlap/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "ray-q",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "横屏选人详情完整显示五档冷却；开局召回后 Q 按钮显示 8.0，旁边的技能和攻击键清晰可辨。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/hud/mobile/rank-hud.json",
+          "sha256": "45ae5c6650ea94449fd335cdc47b29bbaa9d5fdc40c9164b985c05d27bc497b4",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/visual-review.json",
+          "sha256": "f5feb69a7a3b30f72d67047385d5d727bb92bab456414779c02ed486a6dbff01",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/skill-description-champion-0.png",
+          "sha256": "502435ba845cff14433a143b49685f12025c70a6bf3e0a99e93964357b7fbd6d",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/skill-description-champion-0-screen.png",
+          "sha256": "4924da165e65557d50d2e35583394e2fcfad354d23ebae49895a0e4718605c72",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/cooldown-champion-5.png",
+          "sha256": "250a7adb9c1852afb65ea8e48347a8beb65fb9bbf6fbb20afce22372fc1560eb",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/cooldown-champion-5-screen.png",
+          "sha256": "e222232d9d2b2ca7a8cd67d9c3052bb5f2e1b9817b92c63eab63dbcc9cf391f7",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/ray-q/keyboard-and-touch/pc/prts",
+      "category": "ui-layout",
+      "target": "ray-q",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/hud/pc/rank-hud.json",
+          "sha256": "5efb9d24c8d6953e747c2ef0c971863e0a09c3b4af93013924d6aae583f6ec80",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/visual-review.json",
+          "sha256": "f5feb69a7a3b30f72d67047385d5d727bb92bab456414779c02ed486a6dbff01",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/pc/tooltip-prts-5.png",
+          "sha256": "450a6e6e4a19954df676a02db5fca028d0b11a8cb0f6b25b28fe225653667681",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/pc/tooltip-prts-5-screen.png",
+          "sha256": "65ba49d6c368548a2cb7533d19092f084812cbec196deff6bc76bee4086539c8",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/ray-q/keyboard-and-touch/pc/industrial",
+      "category": "ui-layout",
+      "target": "ray-q",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/hud/pc/rank-hud.json",
+          "sha256": "5efb9d24c8d6953e747c2ef0c971863e0a09c3b4af93013924d6aae583f6ec80",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/visual-review.json",
+          "sha256": "f5feb69a7a3b30f72d67047385d5d727bb92bab456414779c02ed486a6dbff01",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/pc/tooltip-industrial-5.png",
+          "sha256": "d3f04df68c9b4156ae310584ab19198b772ef426234dfab317c9eacad2932129",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/pc/tooltip-industrial-5-screen.png",
+          "sha256": "fe69b6bd1330a6be4bc368e3e0c65fff4bd3cc3d56a419816edaa457550aba24",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/ray-q/keyboard-and-touch/pc/champion",
+      "category": "ui-layout",
+      "target": "ray-q",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/hud/pc/rank-hud.json",
+          "sha256": "5efb9d24c8d6953e747c2ef0c971863e0a09c3b4af93013924d6aae583f6ec80",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/visual-review.json",
+          "sha256": "f5feb69a7a3b30f72d67047385d5d727bb92bab456414779c02ed486a6dbff01",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/pc/tooltip-champion-5.png",
+          "sha256": "5b447780b415dac623a9c0a793014b0eeafd5b8b9afe40e38a48cec6d05861b1",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/pc/tooltip-champion-5-screen.png",
+          "sha256": "90cec197c8bace882c2b0add50842fb15dd3053b9acd5414ab7767bcffea660f",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/ray-q/keyboard-and-touch/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "ray-q",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/hud/mobile/rank-hud.json",
+          "sha256": "45ae5c6650ea94449fd335cdc47b29bbaa9d5fdc40c9164b985c05d27bc497b4",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/visual-review.json",
+          "sha256": "f5feb69a7a3b30f72d67047385d5d727bb92bab456414779c02ed486a6dbff01",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/skill-description-prts-0.png",
+          "sha256": "b86ec2ca0e916d278584f5b74ee2d60f99551ef4d67f746b71acd211ef2c658c",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/skill-description-prts-0-screen.png",
+          "sha256": "bf8456ec5a83dc818cf8af88dd197bee42a881f6265a78c211836ddfe42d5023",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/cooldown-prts-5.png",
+          "sha256": "9d74faf2df821f6839e7da94df64c3032f20b102fe17b257a79015883964354a",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/cooldown-prts-5-screen.png",
+          "sha256": "a8362d7e036d85039e708536977e99ca868a2d20218a47b3c5ee663a124afe37",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/ray-q/keyboard-and-touch/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "ray-q",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/hud/mobile/rank-hud.json",
+          "sha256": "45ae5c6650ea94449fd335cdc47b29bbaa9d5fdc40c9164b985c05d27bc497b4",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/visual-review.json",
+          "sha256": "f5feb69a7a3b30f72d67047385d5d727bb92bab456414779c02ed486a6dbff01",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/skill-description-industrial-0.png",
+          "sha256": "5bc025790bd6417018af0c669baa5889d8ee75da2b979f48742a783339b1ef3e",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/skill-description-industrial-0-screen.png",
+          "sha256": "eccf8f6e36115d7efec79bd3468e2b3c9514be387c4eef158c0b03a1cac8ed9d",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/cooldown-industrial-5.png",
+          "sha256": "6bd170129dd23a74b608b309f926124208430d057411eee0c429ceaaa8f97daa",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/cooldown-industrial-5-screen.png",
+          "sha256": "1aa8ca135e79f2fae6546e76060a46eff5e075678266abb234ab1233130b7004",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/ray-q/keyboard-and-touch/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "ray-q",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/hud/mobile/rank-hud.json",
+          "sha256": "45ae5c6650ea94449fd335cdc47b29bbaa9d5fdc40c9164b985c05d27bc497b4",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/visual-review.json",
+          "sha256": "f5feb69a7a3b30f72d67047385d5d727bb92bab456414779c02ed486a6dbff01",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/skill-description-champion-0.png",
+          "sha256": "502435ba845cff14433a143b49685f12025c70a6bf3e0a99e93964357b7fbd6d",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/skill-description-champion-0-screen.png",
+          "sha256": "4924da165e65557d50d2e35583394e2fcfad354d23ebae49895a0e4718605c72",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/cooldown-champion-5.png",
+          "sha256": "250a7adb9c1852afb65ea8e48347a8beb65fb9bbf6fbb20afce22372fc1560eb",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/hud/mobile/cooldown-champion-5-screen.png",
+          "sha256": "e222232d9d2b2ca7a8cd67d9c3052bb5f2e1b9817b92c63eab63dbcc9cf391f7",
+          "kind": "image",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "platform/pc/native-source/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "platform"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/pc/native-source.json",
+          "sha256": "16c0e55136355823d5696987a82d58d387c6d3faee1d50f27dfc98168a4f010c",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/assembly.json",
+          "sha256": "3e12837b60e7308ddf4cd97f18041e1bb7e663212a691be453330ae0587e6293",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "platform/pc/package-integrity/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "deliver",
+      "status": "passed",
+      "environment": {
+        "device": "platform",
+        "platform": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/pc/proof.json",
+          "sha256": "081604444ccd6de3c7b1c20f814bc631de7a541a51762345fab08f66f66f4b48",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "platform/android/native-source/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "platform"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/android/native-source.json",
+          "sha256": "e8a4aca43822cb074eb7b4097ec9a7873148e80457990f6430273b92559454ee",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/assembly.json",
+          "sha256": "3e12837b60e7308ddf4cd97f18041e1bb7e663212a691be453330ae0587e6293",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "platform/android/package-integrity/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "deliver",
+      "status": "passed",
+      "environment": {
+        "device": "platform",
+        "platform": "android"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/android/apk-integrity.json",
+          "sha256": "41a6c34d1b706f3b17aacc9a125444948e7d4e50660adf8cb4e6d24fe8fb50e1",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/android/apk-touch-entry.json",
+          "sha256": "67fc098886c9faf7eba9ed8db9d628810ac0f1a24325b77c0e814adfa7726a64",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    },
+    {
+      "id": "docs/old-build-cleanup/links-and-state/node/default",
+      "category": "docs",
+      "target": "old-build-cleanup",
+      "surface": "links-and-state",
+      "device": "node",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "node"
+      },
+      "evidence": [
+        {
+          "path": "reports/ray211/cleanup-scope.json",
+          "sha256": "398e21991a5b0685e28b5592990799901cc40128d70766e368533a8b4a1fe822",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        },
+        {
+          "path": "reports/ray211/cleanup.json",
+          "sha256": "fb39fc49d4bf76cba8c977957eab6067d323cda43bb31861138aa48fd52d9e26",
+          "kind": "report",
+          "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "电脑与横屏触控模拟均为软件渲染。真机、硬件性能及公网时延不在本次验收范围。"
+  ],
+  "approvedAt": "2026-11-25T08:09:32.384Z"
+}

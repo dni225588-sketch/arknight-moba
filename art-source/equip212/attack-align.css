@@ -1,0 +1,18 @@
+/* The sword occupies x=5..31 within its original 38-unit SVG. Anchor its
+   painted center (18/38) to the same axis as the caption and circular hitbox. */
+html.mobile149o.mobile151 #mobileControls149o #mobileAttack149o > .mobileSvg151 {
+  width: 42%;
+  height: 42%;
+  left: 50%;
+  top: 15%;
+  transform: translateX(-47.3684%);
+}
+
+html.mobile149o.mobile151 #mobileControls149o #mobileAttack149o > .mobileLabel149o {
+  left: 0;
+  right: 0;
+  bottom: 19%;
+  text-align: center;
+  /* Chinese tracking adds space after both characters, including the last. */
+  text-indent: 2px;
+}

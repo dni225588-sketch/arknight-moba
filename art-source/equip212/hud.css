@@ -1,0 +1,63 @@
+#dockActiveEquipment194.equipment212 {
+  --eq-bg:#152a2b; --eq-edge:#78958d; --eq-text:#e7f0e5; --eq-accent:#e5d49c;
+  color:var(--eq-text); isolation:isolate;
+}
+html.industrial20 #dockActiveEquipment194.equipment212 {--eq-bg:#222a32;--eq-edge:#8f9eae;--eq-accent:#e6d54b}
+html.champion23 #dockActiveEquipment194.equipment212 {--eq-bg:#162c37;--eq-edge:#829f9f;--eq-accent:#76dbc9}
+html:not(.mobile149o) #dockActiveEquipment194.equipment212 {
+  padding:3px 5px;border-left:1px solid var(--eq-edge);margin-left:2px;
+  min-width:0;max-width:95px;box-sizing:border-box;
+}
+html:not(.mobile149o) #dockActiveEquipment194.equipment212 .activeEquipmentButtons194 {
+  grid-template-columns:repeat(var(--active-equipment-columns194,1),31px);
+}
+#dockActiveEquipment194.equipment212 .equipSlot212 {
+  display:block;box-sizing:border-box;position:relative;touch-action:none;
+  width:31px;height:31px;padding:0;border:1px solid var(--eq-edge);background:var(--eq-bg);
+  color:var(--eq-text);cursor:pointer;overflow:hidden;user-select:none;
+}
+#dockActiveEquipment194 .equipSlot212 img {display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
+#dockActiveEquipment194 .equipSlot212 kbd {position:absolute;left:0;bottom:0;padding:1px 3px;color:var(--eq-accent);background:#112024ed;font:10px/11px Consolas,monospace}
+#dockActiveEquipment194 .equipSlot212 output {position:absolute;inset:0;display:grid;place-items:center;background:#14232bc9;color:white;font:650 14px/1 Consolas,monospace;pointer-events:none}
+#dockActiveEquipment194 .equipSlot212:disabled img {filter:grayscale(.7) brightness(.67)}
+#dockActiveEquipment194 .equipSlot212:focus-visible,#equipmentMore212:focus-visible,#equipmentCancel212:focus-visible {outline:2px solid #f2db91;outline-offset:2px}
+#dockActiveEquipment194 .equipSlot212:enabled:hover,#dockActiveEquipment194.aiming194 .equipSlot212[data-primary=true] {border-color:var(--eq-accent)}
+#dockActiveEquipment194 [hidden],#equipmentCancel212[hidden],#equipmentTarget212[hidden],#equipmentPoint212[hidden],html.mobile149o #dockActiveEquipment194.equipment212[hidden] {display:none!important}
+.equipName212 {display:none}
+#equipmentTarget212 {position:fixed;inset:0;z-index:5;cursor:crosshair;touch-action:none}
+#equipmentPoint212 {position:fixed;width:28px;height:16px;z-index:58;border:2px solid #e1eada;border-radius:50%;box-shadow:0 0 0 2px #284c49,0 0 12px #92d4b6;transform:translate(-50%,-50%);pointer-events:none}
+#equipmentCancel212 {position:fixed;z-index:265;top:max(13%,env(safe-area-inset-top));left:50%;transform:translateX(-50%);height:36px;padding:0 13px;border:1px solid #b4c4b9;border-left:3px solid #f0c980;color:#f5f6e9;background:#17292ef5;font:600 12px/1.2 "Microsoft YaHei",sans-serif;white-space:nowrap;touch-action:none;cursor:pointer}
+html.mobile149o #equipmentCancel212 {min-height:44px;top:max(6px,env(safe-area-inset-top))}
+html.mobile149o #dockActiveEquipment194.equipment212:not([hidden]) {
+  display:flex!important;position:fixed;z-index:90;left:var(--equipment-x212);top:var(--equipment-y212);
+  right:auto;bottom:auto;transform:none;margin:0;padding:0;box-sizing:border-box;
+  width:var(--equipment-width212);height:var(--equipment-size212);max-width:none;overflow:visible;
+  flex-direction:row-reverse;justify-content:space-between;align-items:center;
+  pointer-events:none;user-select:none;touch-action:none;
+}
+html.mobile149o #dockActiveEquipment194.equipment212 .activeEquipmentButtons194 {display:contents}
+html.mobile149o #dockActiveEquipment194.equipment212 .activeEquipmentCaption194 {display:none}
+html.mobile149o #dockActiveEquipment194.equipment212 .equipSlot212[data-primary=true] {
+  position:absolute;right:0;top:0;display:block;width:var(--equipment-size212);height:var(--equipment-size212);
+  pointer-events:auto;touch-action:none;border:2px solid var(--eq-edge);border-radius:50%;padding:3px;
+  background:var(--eq-bg);box-shadow:inset 0 0 0 1px #ffffff24,0 2px 5px #001216a6;
+}
+html.mobile149o #dockActiveEquipment194 .equipSlot212[data-primary=true] img {border-radius:50%}
+html.mobile149o #dockActiveEquipment194 .equipSlot212[data-primary=true] kbd {display:none}
+html.mobile149o #dockActiveEquipment194 .equipSlot212[data-primary=true]:after {content:'装备';position:absolute;bottom:0;left:0;right:0;padding:1px 0 2px;background:#152326de;color:var(--eq-text);font:600 9px/1 "Microsoft YaHei",sans-serif;text-align:center;pointer-events:none}
+html.mobile149o #dockActiveEquipment194 .equipSlot212[data-primary=true] output {z-index:1;border-radius:50%;font-size:19px}
+html.mobile149o #dockActiveEquipment194.equipment212 .equipSlot212[data-primary=false] {display:none}
+html.mobile149o #dockActiveEquipment194.equipExpanded212 .equipSlot212[data-primary=false] {
+  position:fixed;left:calc(var(--equipment-list-x212) + var(--equipment-col212));top:calc(var(--equipment-list-y212) + var(--equipment-row212));
+  display:block;pointer-events:auto;width:50px;height:48px;padding:2px 6px 13px;
+  background:var(--eq-bg);border:1px solid var(--eq-edge);border-radius:3px;box-shadow:0 2px 6px #11202499;
+}
+html.mobile149o #dockActiveEquipment194 .equipSlot212[data-primary=false] img {object-fit:contain}
+html.mobile149o #dockActiveEquipment194 .equipSlot212[data-primary=false] .equipName212 {display:block;position:absolute;left:2px;right:2px;bottom:2px;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;text-align:center;color:var(--eq-text);font:9px/12px "Microsoft YaHei",sans-serif}
+html.mobile149o #dockActiveEquipment194 .equipSlot212[data-primary=false] kbd {bottom:auto;top:0}
+html.mobile149o #dockActiveEquipment194.equipment212 #equipmentMore212 {
+  position:absolute;left:0;top:50%;transform:translateY(-50%);width:44px;height:44px;
+  border:0;border-radius:50%;padding:0;background:radial-gradient(circle,var(--eq-bg) 0 45%,var(--eq-edge) 47% 50%,transparent 52%);
+  color:var(--eq-text);font:700 12px/1 sans-serif;letter-spacing:1px;pointer-events:auto;touch-action:manipulation;
+}
+html.mobile149o #dockActiveEquipment194.equipExpanded212 #equipmentMore212 {color:var(--eq-accent)}

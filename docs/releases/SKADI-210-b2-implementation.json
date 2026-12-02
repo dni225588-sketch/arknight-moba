@@ -1,0 +1,95 @@
+{
+  "version": "2.0.10",
+  "build": "ark-moba-skadi210-b2-preview",
+  "status": "local-playable-preview",
+  "base": "docs/releases/TRIO-209-b2-source.json",
+  "source": "docs/releases/SKADI-210-b2-source.json",
+  "fingerprint": {
+    "runtimeSHA256": "292b93350288f4f711e38f3d9278785e2418f14fcd780121bfc22dde67f50cb8",
+    "coreSHA256": "c663d1535c2bfe2721352fa279ef1719d5705da9f22bfcf861591d0ac6f4031b",
+    "configSHA256": "55ab6d8a2ecd745f5f943ef66593d5781553dcb8a26df0e130c1f4877f113909",
+    "manifestSHA256": "2710ba6703a84a14a260509dcd00f58b4534cebaa3e899d2dd5322432cf7440d",
+    "inventorySHA256": "1231b5573b39f70abf8dc392eb76db263201ee45d0596a8baf5e39cf6a0594ba",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "skadi210-v1-c663d1535c2bfe27-55ab6d8a2ecd745f"
+  },
+  "design": {
+    "file": "art-source/skadi210/xiaomi-note.jpg",
+    "sha256": "cfc60dbae71ede1813b1754159d14cbbd6466b29beebb3e67d9362c75e63e2ed",
+    "selection": "斯卡蒂本体，小米笔记稿"
+  },
+  "acceptance": {
+    "path": "docs/acceptance/SKADI-210-b2.json",
+    "sha256": "e17da06dbb6f798c844b2c1f480e09f93788d5e0d5e9ecbe8c9db036a5bf5ddb",
+    "passed": 87,
+    "total": 87,
+    "unverified": []
+  },
+  "tests": [
+    {
+      "path": "reports/skadi210/b2/rules.json",
+      "sha256": "ac4e960a029cabad14a2d609bb199852282ccd2c622fbe9272cc639ec58e8407",
+      "kind": "report",
+      "runtimeSHA256": "292b93350288f4f711e38f3d9278785e2418f14fcd780121bfc22dde67f50cb8"
+    },
+    {
+      "path": "reports/skadi210/b2/network.json",
+      "sha256": "01ab4938f200aea8cd656efd5c9ccab7d6febf37058d15fb08bad2d8faf1fd80",
+      "kind": "report",
+      "runtimeSHA256": "292b93350288f4f711e38f3d9278785e2418f14fcd780121bfc22dde67f50cb8"
+    },
+    {
+      "path": "reports/skadi210/b2/client/client-battle.json",
+      "sha256": "bc2080042fe31ed41d01ccb05706b60794d28c42fd41f0dcc2d32523ed2f4954",
+      "kind": "report",
+      "runtimeSHA256": "292b93350288f4f711e38f3d9278785e2418f14fcd780121bfc22dde67f50cb8"
+    },
+    {
+      "path": "reports/skadi210/b2/touch/touch.json",
+      "sha256": "2d013ba7c1ad74005708d547becfb409393b172b4f8a0d16a788a0eaa2b7b6af",
+      "kind": "report",
+      "runtimeSHA256": "292b93350288f4f711e38f3d9278785e2418f14fcd780121bfc22dde67f50cb8"
+    },
+    {
+      "path": "reports/skadi210/b2/presentation/pc/report.json",
+      "sha256": "34a963472056d62be6011aa40f8701732cae9a9ea2e1c1c42790187e278170f5",
+      "kind": "report",
+      "runtimeSHA256": "292b93350288f4f711e38f3d9278785e2418f14fcd780121bfc22dde67f50cb8"
+    },
+    {
+      "path": "reports/skadi210/b2/presentation/mobile/report.json",
+      "sha256": "78a456d0d00f8e75803d8081bb2a0c3e4e0bec1c0541eda5c34b32459da4280d",
+      "kind": "report",
+      "runtimeSHA256": "292b93350288f4f711e38f3d9278785e2418f14fcd780121bfc22dde67f50cb8"
+    },
+    {
+      "path": "reports/skadi210/b2/entry.json",
+      "sha256": "0bd6e62e93265e92e120c1796107f5380e97bbb58865cad7d37bcaa3fbded89b",
+      "kind": "report",
+      "runtimeSHA256": "292b93350288f4f711e38f3d9278785e2418f14fcd780121bfc22dde67f50cb8"
+    },
+    {
+      "path": "reports/skadi210/b2/trio-regression.json",
+      "sha256": "2b1296c92ca67073ca33006baa60178a9a02f1436bb373387ecd25d3703bb657",
+      "kind": "report",
+      "runtimeSHA256": "292b93350288f4f711e38f3d9278785e2418f14fcd780121bfc22dde67f50cb8"
+    },
+    {
+      "path": "reports/skadi210/b2/presentation/visual-review.json",
+      "sha256": "c006ce557e10bc3f8003e4a2fd5e6169b698893da38fb3adf6cbd4003cf1f279",
+      "kind": "report",
+      "runtimeSHA256": "292b93350288f4f711e38f3d9278785e2418f14fcd780121bfc22dde67f50cb8"
+    }
+  ],
+  "usage": {
+    "launcher": "tools/启动斯卡蒂试玩.cmd",
+    "menu": "干员编成 → 斯卡蒂 → 快速演习"
+  },
+  "tuning": {
+    "e": "0.32秒后摇后开启1秒续斩窗口。每段35/50/65/80/95＋55%攻击力，110°扇形、距离6，踏步2.4。",
+    "r": "范围42，引导2秒，护盾按斯卡蒂最大生命12%/16%/20%。控制打断或参与方阵亡撤盾。"
+  },
+  "nativePackageProduced": false,
+  "cloudDeployed": false
+}

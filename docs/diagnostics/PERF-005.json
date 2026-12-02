@@ -1,0 +1,315 @@
+{
+  "schema": 1,
+  "id": "PERF-005-B1",
+  "taskId": "PERF-005",
+  "kind": "scoped-PC-targeting-optimization-evaluation",
+  "status": "verified-scoped-preview",
+  "passed": true,
+  "createdAt": "2026-11-17T17:02:25.541Z",
+  "runtimeSHA256": "c53b5bf8fca04a73ab8a93be88a7a9a193286b9e5582845360b26adc5eac9a54",
+  "fingerprint": {
+    "runtimeSHA256": "c53b5bf8fca04a73ab8a93be88a7a9a193286b9e5582845360b26adc5eac9a54",
+    "coreSHA256": "2c5c4226310a2e42e965b06849dd1bff2bbb5dcca86e848e63a200fc16752c4a",
+    "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+    "manifestSHA256": "4f74de819099e88e7a1b1874f3fc0aaf6ad59c69e8519705704242f27421852e",
+    "inventorySHA256": "eb29b1e932eb840e6c683faefcda8879cdf1dcfe23c2974fc4c739637eb45bd2",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "hex206-v1-2c5c4226310a2e42-c4b2bb935908db8e"
+  },
+  "passedMeaning": "Actual candidate source/engine equivalence, scoped normal entry, declared functional checks and hardware observation collection passed. This is not a universal causal/FPS or formal release approval.",
+  "source": {
+    "path": "docs/releases/PERF-005-b1-source.json",
+    "sha256": "6c6ce83815f1d035d632dc4ee36b32a8a377b589441d3c79cbf5534486dee0ab"
+  },
+  "inventory": {
+    "path": "docs/releases/PERF-005-b1-files.json",
+    "sha256": "eb29b1e932eb840e6c683faefcda8879cdf1dcfe23c2974fc4c739637eb45bd2"
+  },
+  "parent": {
+    "source": "docs/releases/PERF-004-b2-source.json",
+    "sourceSHA256": "1c91d52aa2ec68f559d804baf678d8a3fbc919cd9866f6ffbbe58db84f2fcede",
+    "inventory": "docs/releases/PERF-004-b2-files.json",
+    "inventorySHA256": "31dbf26e2b2d7184b55f5770f77913b33be364dbb0980d6ede329e47c229e1ff",
+    "fingerprint": {
+      "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3",
+      "coreSHA256": "3e9865920667d0167d479ca7d6abc5e2d62efc9846af506fea3a53abd4cf35d5",
+      "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+      "manifestSHA256": "50326832d56fbb04cff1d40a129ec9f3a29beedb61d3efd31c46f1e417cccdb9",
+      "inventorySHA256": "31dbf26e2b2d7184b55f5770f77913b33be364dbb0980d6ede329e47c229e1ff",
+      "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+      "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+      "capability": "hex206-v1-3e9865920667d016-c4b2bb935908db8e"
+    }
+  },
+  "included": [
+    "art-source/perf005/targeting.cjs"
+  ],
+  "excluded": [
+    {
+      "path": "art-source/perf005/snapshot.cjs",
+      "reason": "complete snapshot timing regresses approximately3-10%",
+      "decision": "reports/perf005/snapshot-decision-v1.json"
+    },
+    {
+      "path": "art-source/perf005/vision-distance.cjs",
+      "reason": "complete visibility timing approximately3.7x slower",
+      "decision": "reports/perf005/vision-distance-decision-v1.json"
+    }
+  ],
+  "preservation": {
+    "spineAndClientOutsideCoreExact": true,
+    "originalScriptLibraries": 27,
+    "actualNativeResourceInputs": 390,
+    "inheritedResourceInventoryEntries": 3682,
+    "mapAndSolidsUnchanged": true,
+    "artAudioAndUICodeUnchanged": true,
+    "animationCadenceChanged": false,
+    "wholeTickOrCrossQueryVisionCache": false,
+    "queryScopeEndsBeforeMutation": true
+  },
+  "functional": {
+    "actualServerEmbeddedByNormalAndSixCardComparisons": 4,
+    "actualCandidateOrderedFourTeamCheckpoints": 32,
+    "targetingFinalContracts": 8,
+    "sourceLifecycleScenariosPerEngine": 17,
+    "normalEntryImageReviewed": true,
+    "actualCandidateScopeCleanupConfirmed": true,
+    "authorityClientGeneralParityClaim": false
+  },
+  "results": {
+    "fullSourceConstructionCounts": {
+      "old": 2446,
+      "candidate": 2282,
+      "reductionFraction": 0.06704824202780049,
+      "scope": "separate32tick controlled diagnostic; notCPUorFPSpercent"
+    },
+    "nodeNormalTickMeanRatio": 1.0177480755162358,
+    "nodeSixCardTickMeanRatio": 0.9879778165452684,
+    "nodeStableFullTickGainEstablished": false,
+    "hardwareObservedDirectionInputImprovedInBothRuns": true,
+    "directionInput": {
+      "parent": {
+        "runs": 2,
+        "frameMeanMs": {
+          "min": 15.915735641227387,
+          "max": 16.257441673370877,
+          "meanOfRuns": 16.08658865729913
+        },
+        "frameP95Ms": {
+          "min": 34.60000000000582,
+          "max": 41.69999999999709,
+          "meanOfRuns": 38.150000000001455
+        },
+        "frameP99Ms": {
+          "min": 48.59999999999127,
+          "max": 48.69999999999709,
+          "meanOfRuns": 48.64999999999418
+        },
+        "tickMeanMs": {
+          "min": 11.102227724719755,
+          "max": 12.427114425903529,
+          "meanOfRuns": 11.764671075311643
+        },
+        "snapshotMeanMs": {
+          "min": 1.4425343814907936,
+          "max": 1.6616979280793773,
+          "meanOfRuns": 1.5521161547850855
+        },
+        "maxFrameMs": {
+          "min": 62.60000000000582,
+          "max": 83.29999999999563,
+          "meanOfRuns": 72.95000000000073
+        },
+        "over50Frames": [
+          7,
+          12
+        ]
+      },
+      "candidate": {
+        "runs": 2,
+        "frameMeanMs": {
+          "min": 10.021084037792141,
+          "max": 11.33995510662177,
+          "meanOfRuns": 10.680519572206956
+        },
+        "frameP95Ms": {
+          "min": 20.900000000001455,
+          "max": 21,
+          "meanOfRuns": 20.950000000000728
+        },
+        "frameP99Ms": {
+          "min": 27.80000000000291,
+          "max": 34.69999999999709,
+          "meanOfRuns": 31.25
+        },
+        "tickMeanMs": {
+          "min": 7.915384616508673,
+          "max": 8.668316832863459,
+          "meanOfRuns": 8.291850724686066
+        },
+        "snapshotMeanMs": {
+          "min": 1.063913471403375,
+          "max": 1.1649312369364417,
+          "meanOfRuns": 1.1144223541699083
+        },
+        "maxFrameMs": {
+          "min": 48.5,
+          "max": 55.599999999998545,
+          "meanOfRuns": 52.04999999999927
+        },
+        "over50Frames": [
+          0,
+          3
+        ]
+      }
+    },
+    "causalAttributionFullyIsolated": false,
+    "fullMatchAllDeviceGainEstablished": false,
+    "firstUseLongFramesRemain": true,
+    "releaseApproved": false
+  },
+  "environment": {
+    "device": "pc-hardware",
+    "renderer": "hardware D3D11 NVIDIA RTX4070 Laptop",
+    "processor": "i9-14900HX",
+    "browser": "Headless Edge",
+    "canvas": "2560x1440"
+  },
+  "evidence": [
+    {
+      "path": "reports/perf005/assembly-b1.json",
+      "sha256": "d28e36a4a25640b0f31f86869bf50f398c0b8d34f4c2e6975bd0150b149c3ad6"
+    },
+    {
+      "path": "reports/perf005/actual-core-b1.json",
+      "sha256": "6b37fabb0d8017cbc2d607b3f4476d66b3f341190c7fd5b6ac34b32382a77015"
+    },
+    {
+      "path": "reports/perf005/combined-b1.json",
+      "sha256": "de18ec1cb875aefbc76cab8c37115c440ca53865014f40300f72b91cbce1b7aa"
+    },
+    {
+      "path": "reports/perf005/targeting-v5.json",
+      "sha256": "6842cf398ee57f7ec906236dab6a52d7e7e06a5f77840cabbab0bf2e47829220"
+    },
+    {
+      "path": "reports/perf005/targeting-short-v1.json",
+      "sha256": "180ee3651188b097bc45f8e76c949746ec8fb1b2adc0f1e80a2c5ec597d8b428"
+    },
+    {
+      "path": "reports/perf005/targeting-overhead-v1.json",
+      "sha256": "d0477237f477d8a3de5358450de945780b46012be6fe3e5d553b3713f1ab815d"
+    },
+    {
+      "path": "reports/perf005/snapshot-equality-v1.json",
+      "sha256": "ece24f3c9f8f65e7027d28b5ad8439c1e71b21b6f8bbe1aed8314c6dea0ea44e"
+    },
+    {
+      "path": "reports/perf005/snapshot-timing-v1.json",
+      "sha256": "5411070fb294846d67820c56c0f29a2f74a07ecc6c05131a82d6760c1d6de202"
+    },
+    {
+      "path": "reports/perf005/snapshot-decision-v1.json",
+      "sha256": "00207b67cc8676c371185fac87c14d9c8f284b18b6cbc7804b08566cd5ed71bd"
+    },
+    {
+      "path": "reports/perf005/vision-distance-v1.json",
+      "sha256": "0c3712e5fb1390533cfd1b9cc374aed174c8b199b130f944e0b0519d6c022719"
+    },
+    {
+      "path": "reports/perf005/vision-distance-decision-v1.json",
+      "sha256": "483c199282fc77bce730b567b4424699d75aa1b5a2af5452c51bb0435b67e061"
+    },
+    {
+      "path": "reports/perf005/spine-audit.json",
+      "sha256": "1995ba2c73d00e4286e98d476c35dc2cd67f8081c14a7d3c0cb3338020adc19a"
+    },
+    {
+      "path": "reports/perf005/spine-integrity-b1.json",
+      "sha256": "68dc3fcb9b03400cd45a5e222e216466139f86c7ff4f9f2d411330cb44cd0957"
+    },
+    {
+      "path": "reports/perf005/hardware-comparison-v1.json",
+      "sha256": "4b25a1d2eeb5a4bedf414ed358bb271af387e08676bb253c35504fdae7885786"
+    },
+    {
+      "path": "reports/perf005/entry-review-b1.json",
+      "sha256": "2e5ed3218d6d09f2ae4cae8e837e1bb65dd467310cef62969873966cd2e347af"
+    },
+    {
+      "path": "reports/perf005/final-integrity-b1.json",
+      "sha256": "2356b9745ab2a6c646dfa08651ea0f204b13930202cf18da6e9a400bedb2e789"
+    },
+    {
+      "path": "reports/perf005/local-preview-host-b1.json",
+      "sha256": "e912dd742e7fc94a12d5e7b75ed7356f598980cc25445b63b08e1e0836c4af85"
+    }
+  ],
+  "images": [
+    {
+      "path": "reports/perf005/hardware-t2/normal-game.png",
+      "sha256": "d618dc1ff9387884c7d749bd78d9949c2d0523aee82faf57c02b9ed17ef8d5be"
+    }
+  ],
+  "subjects": {
+    "art-source/perf005/targeting.cjs": "632da81dc14ae4f58659632a91900d55714597109cc2ffd07ddf98f0e5657562",
+    "art-source/perf005/snapshot.cjs": "37e51e27cef8997b7ff706d96ad2a5137eaf04ddce859d7facfbc50ec6df005c",
+    "art-source/perf005/vision-distance.cjs": "6094b64d4b8b6c494bbce5c7c4b48b6a43e2a52f770c1ab9cbaedcadf373a4ee",
+    "art-source/perf005/README.md": "3f1a675670d914d801b0d3326675f94ad0a508d655f68da61d297e8fe9a2db1d",
+    "tools/build-perf005.cjs": "78a0e1cf43a8cd6e7099b74a299e0e4307ce2ee4959e4aa8831256529cdb701d",
+    "tools/start-perf005.cjs": "1695d00d3e8404d795cdd6de9a084ab4597956698645814984b53f6cd0409f86",
+    "tools/measure-perf005-browser.cjs": "a18d61d41c89a8d2453cbf56569172ccf4a0be4f233daa9835952308c27fa039",
+    "tools/verify-perf005-core.cjs": "02f07323736209a77e3b5f3a08c1115b3737ca7019c56dd2ec385f3925f9a2d4",
+    "tools/test-perf005-combined.cjs": "c2f2553120d3c71d50bec283cab904a2e754580c1081f15e8f5efab09e4b6889",
+    "tools/test-perf005-targeting.cjs": "29c314ce55dffa17ecb2a152a64d71b559fb95e8773254fa5194d4850e427b7d",
+    "tools/probe-perf005-targeting-cpu.cjs": "407b2738181523c33ce6ae9d6113e8581dd0db12757bbf836008722dbc7adbcd",
+    "tools/test-perf005-targeting-overhead.cjs": "cb463fb99f6c3af23281edb6856371b814f8e72fed63f2ec4fa91ef29e0347e7",
+    "tools/test-perf005-snapshot.cjs": "0a2e890486d6b964a991146b3eec975f7e70e287b9267d7116b1dbcb05be9e07",
+    "tools/test-perf005-vision-distance.cjs": "e09a9662ccef49d603edfc1459b2d372e58853ade49f02ec5ad8efa22e345123",
+    "tools/test-perf005-spine-integrity.cjs": "db41e4ef8c377a0fd07d81b681e9459e91a7304ce06e367c8548175f6b906dfd",
+    "tools/summarize-perf005.cjs": "a07fa45b591547dbbd4360cf612c1400ba0ae4e447e3e26c302c2f8ea86678d3",
+    "docs/releases/PERF-005-b1-source.json": "6c6ce83815f1d035d632dc4ee36b32a8a377b589441d3c79cbf5534486dee0ab",
+    "docs/releases/PERF-005-b1-files.json": "eb29b1e932eb840e6c683faefcda8879cdf1dcfe23c2974fc4c739637eb45bd2",
+    "docs/diagnostics/PERF-005.md": "d766440ae0702030d6eb925a617f446e5010ac4b1c88ba95295f752ea0ee0ed2"
+  },
+  "earlierFailedHarnessRuns": [
+    {
+      "path": "reports/perf005/targeting-v1.json",
+      "sha256": "d8ed46a3a9717eb92feec8f69126d5bf24df0e5bc914f0b2c0e3cc7a39e9a7d4",
+      "status": "failed-fixture",
+      "reason": "opening position guard invalidated the intended control-ward fixture; not counted passed"
+    },
+    {
+      "path": "reports/perf005/targeting-v2.json",
+      "sha256": "b8a541e1ab98c3bd56656130838b1a53408d269b0ff6fd6b913e2017d06b7c74",
+      "status": "failed-fixture",
+      "reason": "add forces alive=true; intended dead source was inadvertently alive; not counted passed"
+    }
+  ],
+  "limitations": [
+    "Only two runs per source, with fixed legal roster/native RNG and private timing wrappers. Background load, thermals, GC and variable real frame dt are not fully isolated.",
+    "Direction input follows a fountain-area route with blocked/stationary periods; it is not20seconds of continuous walking or a full-map match.",
+    "The unchanged snapshot path also measures faster in candidate runs. Do not attribute every measured difference solely to the visibility-source cache.",
+    "Node alternating fixed-step traces show roughly+1.8% normal/-1.2% hex CPU change, not a stable tick gain. Browser observations are recorded independently.",
+    "Opening still includes159–285ms maximum frames and driver/program-info waits. These are not claimed solved.",
+    "Timed scopes overlap. Main Three counters exclude separate Spine/foreground renderers. No native-package, low-spec, physical Android, full Hex GPU match, long-session or WAN acceptance.",
+    "Native ordinary simulation data and specified guarded instance/prototype method overrides only; not arbitrary side-effect proxies or global Array/Math monkeypatch equivalence.",
+    "Actual combined semantics cover eight measured simulation seconds per engine/mode after20second warmup; six cards and mid-lane placement are disclosed stress fixtures.",
+    "No new snapshot-index or distance-predicate patch is in B1, despite their code and negative evidence being retained.",
+    "Acceptance remains draft. Rank matrices, full first-use coverage, full resource lifetime, low-spec, long match, Android, native packages, actual Hex GPU play and WAN remain unverified."
+  ],
+  "packagesBuilt": false,
+  "cloudDeployed": false,
+  "githubPushed": false,
+  "filesDeleted": false,
+  "metadataAndFullInventoriesPassed": true,
+  "formalPackageGateRejected": true,
+  "localPreview": {
+    "url": "http://127.0.0.1:19760/",
+    "boundAddress": "127.0.0.1",
+    "servedRuntimeVerified": true,
+    "nativePackage": false,
+    "publicCloudDeployment": false
+  }
+}

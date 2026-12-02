@@ -1,0 +1,3445 @@
+{
+  "schema": 1,
+  "id": "SKADI-210-FORMAL",
+  "version": "2.0.10",
+  "status": "approved",
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d",
+    "coreSHA256": "c663d1535c2bfe2721352fa279ef1719d5705da9f22bfcf861591d0ac6f4031b",
+    "configSHA256": "8efa3b0001f020f027d86ebf6d1d2e29c8ea629e0f5b3423f4f2920b86c09e7a",
+    "manifestSHA256": "c1d3f3e5d0964c4ee94a3aaa251d87ce678a903d9746549ebf166e8a3536743e",
+    "inventorySHA256": "d090614b8c005aa142b73e2514f2128ea224dd52d90b86254e060eeb07be841f",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "skadi210-v1-c663d1535c2bfe27-8efa3b0001f020f0"
+  },
+  "scope": [
+    {
+      "category": "operator",
+      "targets": [
+        "skadi"
+      ],
+      "requirements": [
+        "SKADI-210-FORMAL-R1"
+      ]
+    },
+    {
+      "category": "rules",
+      "targets": [
+        "skadi"
+      ],
+      "requirements": [
+        "SKADI-210-FORMAL-R2"
+      ]
+    },
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "skadi"
+      ],
+      "requirements": [
+        "SKADI-210-FORMAL-R3"
+      ]
+    },
+    {
+      "category": "network",
+      "targets": [
+        "skadi"
+      ],
+      "requirements": [
+        "SKADI-210-FORMAL-R4"
+      ]
+    },
+    {
+      "category": "platform",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "requirements": [
+        "SKADI-210-FORMAL-R5"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "operator/skadi/select-avatar/pc/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，三主题编队卡内能看清双眼、银发、蓝黑帽及姓名。横屏模拟手机缩小后仍能辨认脸部。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/roster-prts.png",
+          "sha256": "eae1d9c9fa1d6326c475ea700c2a1e83b77fed7bdacd34c57c6cefc69519513d",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/select-avatar/pc/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，三主题编队卡内能看清双眼、银发、蓝黑帽及姓名。横屏模拟手机缩小后仍能辨认脸部。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/roster-industrial.png",
+          "sha256": "ad88babc1004844718ba87f6ef18cf1095afd9772dbdac94cb9143f1a790c897",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/select-avatar/pc/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，三主题编队卡内能看清双眼、银发、蓝黑帽及姓名。横屏模拟手机缩小后仍能辨认脸部。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/roster-champion.png",
+          "sha256": "0d7e68021029d7236ff1baf040cf9bae69cb882dc6ab9e15694b1e1713ece015",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/select-avatar/mobile-simulated/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，三主题编队卡内能看清双眼、银发、蓝黑帽及姓名。横屏模拟手机缩小后仍能辨认脸部。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/roster-prts.png",
+          "sha256": "439afe512488ceb872f21496207232615bb09bdbbe44913faa2c3556f360a95d",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/select-avatar/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，三主题编队卡内能看清双眼、银发、蓝黑帽及姓名。横屏模拟手机缩小后仍能辨认脸部。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/roster-industrial.png",
+          "sha256": "6996a20a1f2c0ca5f2662c4f0c8e0b3b8ef8141a151804983fcfada9e95e07e3",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/select-avatar/mobile-simulated/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，三主题编队卡内能看清双眼、银发、蓝黑帽及姓名。横屏模拟手机缩小后仍能辨认脸部。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/roster-champion.png",
+          "sha256": "aab481184596a88441b8792d6d315f063fe181bffd74e88932bb5ca37ecb5cce",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/detail-avatar/pc/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面正方头像与横屏手机详情条都让脸居中；可辨认黑帽、红眼和发梢。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/detail-prts.png",
+          "sha256": "d522f8cdd67e7a42dc3ea375d6ede895b218036cd4e67831a52723087c1c5a09",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/detail-avatar/pc/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面正方头像与横屏手机详情条都让脸居中；可辨认黑帽、红眼和发梢。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/detail-industrial.png",
+          "sha256": "d522f8cdd67e7a42dc3ea375d6ede895b218036cd4e67831a52723087c1c5a09",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/detail-avatar/pc/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面正方头像与横屏手机详情条都让脸居中；可辨认黑帽、红眼和发梢。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/detail-champion.png",
+          "sha256": "bdd9094baae053b34f8ac5170ae16bd498304af9afd2f917445bedf269fcf2d2",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/detail-avatar/mobile-simulated/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面正方头像与横屏手机详情条都让脸居中；可辨认黑帽、红眼和发梢。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/detail-prts.png",
+          "sha256": "c2d27e72e2d0e76efa05ecb2161e2407a02086f1ac7c0ab416cc2b778abc3be6",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/detail-avatar/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面正方头像与横屏手机详情条都让脸居中；可辨认黑帽、红眼和发梢。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/detail-industrial.png",
+          "sha256": "83935c82575ef9238a28a17d8c22a25f09c484bcd418c71ba8758ef29e1a3f09",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/detail-avatar/mobile-simulated/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面正方头像与横屏手机详情条都让脸居中；可辨认黑帽、红眼和发梢。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/detail-champion.png",
+          "sha256": "83935c82575ef9238a28a17d8c22a25f09c484bcd418c71ba8758ef29e1a3f09",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/bp-seat/pc/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，三种主题锁定席位均能看清头像、名称和锁定状态。为桌面工业主题重新取证，截取实际头像区域并检查头发亮部与帽子暗部，逐张复看。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/bp-seat-prts.png",
+          "sha256": "7f37d39e24a5d6f6317bebbffb559001d12a0682216a9e38d18d019ed46244dc",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/bp-seat/pc/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，三种主题锁定席位均能看清头像、名称和锁定状态。为桌面工业主题重新取证，截取实际头像区域并检查头发亮部与帽子暗部，逐张复看。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/bp-seat-industrial.png",
+          "sha256": "7f37d39e24a5d6f6317bebbffb559001d12a0682216a9e38d18d019ed46244dc",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/bp-seat/pc/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，三种主题锁定席位均能看清头像、名称和锁定状态。为桌面工业主题重新取证，截取实际头像区域并检查头发亮部与帽子暗部，逐张复看。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/bp-seat-champion.png",
+          "sha256": "e1aaa6ece5f2acb48aaa942ac0d8d1282ac66c2434a53862602f1a83d415446d",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/bp-seat/mobile-simulated/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，三种主题锁定席位均能看清头像、名称和锁定状态。为桌面工业主题重新取证，截取实际头像区域并检查头发亮部与帽子暗部，逐张复看。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/bp-seat-prts.png",
+          "sha256": "780e2d26b203f768565bff5c4390abaecabf46348d78d8f1c948840d6ce8bdb5",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/bp-seat/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，三种主题锁定席位均能看清头像、名称和锁定状态。为桌面工业主题重新取证，截取实际头像区域并检查头发亮部与帽子暗部，逐张复看。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/bp-seat-industrial.png",
+          "sha256": "a2094dc709a7da4406fc375f2c4ce0f3cbba8714d925e55ca734c1e131f53d48",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/bp-seat/mobile-simulated/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，三种主题锁定席位均能看清头像、名称和锁定状态。为桌面工业主题重新取证，截取实际头像区域并检查头发亮部与帽子暗部，逐张复看。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/bp-seat-champion.png",
+          "sha256": "ad4665a2b3685306023281e5f0fc1eab994f41d129901c4c2e90effe920842ab",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/lobby-avatar/pc/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，三套桌面房主席均显示头像、房主标记与准备状态。模拟手机的工业与 PRTS 主题以较窄的顶部头像条呈现，冠军主题头像在席位左侧。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/lobby-prts.png",
+          "sha256": "31b8c8171c71e7ccd031b29e5d797ff44258813cfd8f69eacb555b8d48aa97d3",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/lobby-avatar/pc/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，三套桌面房主席均显示头像、房主标记与准备状态。模拟手机的工业与 PRTS 主题以较窄的顶部头像条呈现，冠军主题头像在席位左侧。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/lobby-industrial.png",
+          "sha256": "d3b49a1cf6c70e6f39112d6118366cb3764560f7a273f847d6db5c4cdcfd2d2a",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/lobby-avatar/pc/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，三套桌面房主席均显示头像、房主标记与准备状态。模拟手机的工业与 PRTS 主题以较窄的顶部头像条呈现，冠军主题头像在席位左侧。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/lobby-champion.png",
+          "sha256": "6e5d995177f8d94e09c49ca44b2e62963f43fcbb2f436efc3cfa808607294fdc",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/lobby-avatar/mobile-simulated/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，三套桌面房主席均显示头像、房主标记与准备状态。模拟手机的工业与 PRTS 主题以较窄的顶部头像条呈现，冠军主题头像在席位左侧。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/lobby-prts.png",
+          "sha256": "c73725ff71fb16a0cf6392ae82b571d89ea0ad611779ad0981bf11e8c7fd287f",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/lobby-avatar/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，三套桌面房主席均显示头像、房主标记与准备状态。模拟手机的工业与 PRTS 主题以较窄的顶部头像条呈现，冠军主题头像在席位左侧。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/lobby-industrial.png",
+          "sha256": "77e4be12ad2f64492ab37b457a982b4849f541a51910d1d1f8737bfd98659e1c",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/lobby-avatar/mobile-simulated/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，三套桌面房主席均显示头像、房主标记与准备状态。模拟手机的工业与 PRTS 主题以较窄的顶部头像条呈现，冠军主题头像在席位左侧。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/lobby-champion.png",
+          "sha256": "9a8f8bea23fe64030d9b4d98f2ae08189ca59f9ec01e4702afd509f7dd0a69ae",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/minimap/pc/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，六张小地图均可见出发点处的圆形头像及己方描边。原图的绘制记录为桌面 16 像素、模拟手机 12 像素。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/minimap-prts.png",
+          "sha256": "18e0fd412fb5de1808c4972407edd0a4a77ced7c254e602b793b2252f3f08929",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/minimap/pc/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，六张小地图均可见出发点处的圆形头像及己方描边。原图的绘制记录为桌面 16 像素、模拟手机 12 像素。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/minimap-industrial.png",
+          "sha256": "18e0fd412fb5de1808c4972407edd0a4a77ced7c254e602b793b2252f3f08929",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/minimap/pc/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，六张小地图均可见出发点处的圆形头像及己方描边。原图的绘制记录为桌面 16 像素、模拟手机 12 像素。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/minimap-champion.png",
+          "sha256": "4348f4ea3e0d9759f527e6bcd928b872e3889224c15008e44436dd0c2dfb2e7b",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/minimap/mobile-simulated/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，六张小地图均可见出发点处的圆形头像及己方描边。原图的绘制记录为桌面 16 像素、模拟手机 12 像素。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/minimap-prts.png",
+          "sha256": "fba135b2efa0a5a35786c28772eea25bc76cb6d726f9c6c7d2fd288546cc9398",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/minimap/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，六张小地图均可见出发点处的圆形头像及己方描边。原图的绘制记录为桌面 16 像素、模拟手机 12 像素。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/minimap-industrial.png",
+          "sha256": "ccc79eca483399abcc7df850b76fdb1e8ebc5884e60f383507e0e9240280c59f",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/minimap/mobile-simulated/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，六张小地图均可见出发点处的圆形头像及己方描边。原图的绘制记录为桌面 16 像素、模拟手机 12 像素。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/minimap-champion.png",
+          "sha256": "357ecd84e5ba44b5fb0c1ed7c2c7f97941ac6158e044c91806d3d93016b569f9",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/bp-background/pc/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-background",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面蓝、红选人席分列两侧，中央为精二立绘与斯卡蒂小人；横屏手机裁切后仍能看到脸、背景图案以及独立的小人。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/bp-prts.png",
+          "sha256": "858d53f2c96fd3a9c7534dc22cb0f755e00f760290634ac9472b06eebdbcb043",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/bp-background/pc/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-background",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面蓝、红选人席分列两侧，中央为精二立绘与斯卡蒂小人；横屏手机裁切后仍能看到脸、背景图案以及独立的小人。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/bp-industrial.png",
+          "sha256": "63249f68a3e332114470c51d08ff0d94216e3b49963d3bdb37a1f04efa492e40",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/bp-background/pc/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-background",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面蓝、红选人席分列两侧，中央为精二立绘与斯卡蒂小人；横屏手机裁切后仍能看到脸、背景图案以及独立的小人。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/bp-champion.png",
+          "sha256": "e73db00928a5bbbca3e386d39e8906f12cd2d148448b1e84ca09e18febb9ce3c",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/bp-background/mobile-simulated/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-background",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面蓝、红选人席分列两侧，中央为精二立绘与斯卡蒂小人；横屏手机裁切后仍能看到脸、背景图案以及独立的小人。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/bp-prts.png",
+          "sha256": "6638b3173d75e5411d114f70afdaceb01415f262584a5dbc7ff1f336b71b5611",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/bp-background/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-background",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面蓝、红选人席分列两侧，中央为精二立绘与斯卡蒂小人；横屏手机裁切后仍能看到脸、背景图案以及独立的小人。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/bp-industrial.png",
+          "sha256": "d2c2c4ceabe1ac4eb683b211bdb524d1b07fc574967f02df6be691e329d35f75",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/bp-background/mobile-simulated/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-background",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面蓝、红选人席分列两侧，中央为精二立绘与斯卡蒂小人；横屏手机裁切后仍能看到脸、背景图案以及独立的小人。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/bp-champion.png",
+          "sha256": "e3a5325b20057f7bec5657fdf31e950409b2f22efab4f3d17b0a8ca95fe8955e",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/deployment/pc/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "deployment",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面纵卡和横屏紧凑卡均显示精二立绘，可辨认白发、脸部、武器和背景；姓名与召唤师技能位于卡片下方。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/deployment-prts.png",
+          "sha256": "c69c3b390d5e76a919badf769a53864739e4ab91dbc222fc8d1775b574691957",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/deployment/pc/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "deployment",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面纵卡和横屏紧凑卡均显示精二立绘，可辨认白发、脸部、武器和背景；姓名与召唤师技能位于卡片下方。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/deployment-industrial.png",
+          "sha256": "c69c3b390d5e76a919badf769a53864739e4ab91dbc222fc8d1775b574691957",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/deployment/pc/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "deployment",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面纵卡和横屏紧凑卡均显示精二立绘，可辨认白发、脸部、武器和背景；姓名与召唤师技能位于卡片下方。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/deployment-champion.png",
+          "sha256": "c50ed8ce0b432daad839f178ea6a2e44363120fe2782d10614923b5292f7e8b5",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/deployment/mobile-simulated/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "deployment",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面纵卡和横屏紧凑卡均显示精二立绘，可辨认白发、脸部、武器和背景；姓名与召唤师技能位于卡片下方。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/deployment-prts.png",
+          "sha256": "281bad7aa9fb339361a5335e3cc0d631ca1cf9865fd0f47b50a6ae39a89d551d",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/deployment/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "deployment",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面纵卡和横屏紧凑卡均显示精二立绘，可辨认白发、脸部、武器和背景；姓名与召唤师技能位于卡片下方。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/deployment-industrial.png",
+          "sha256": "281bad7aa9fb339361a5335e3cc0d631ca1cf9865fd0f47b50a6ae39a89d551d",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/deployment/mobile-simulated/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "deployment",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面纵卡和横屏紧凑卡均显示精二立绘，可辨认白发、脸部、武器和背景；姓名与召唤师技能位于卡片下方。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/deployment-champion.png",
+          "sha256": "281bad7aa9fb339361a5335e3cc0d631ca1cf9865fd0f47b50a6ae39a89d551d",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/original-chibi/pc/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "original-chibi",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，六张开局战场图均能在泉水处辨认斯卡蒂的帽子、银发、小人脚底与头顶血条。没有把上方头像或背景立绘当成实战小人。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/battle-prts.png",
+          "sha256": "6f6c652425c6584280fc8932b61379d6cc7d05fad8cd7f16938540970440dbf2",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/original-chibi/pc/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "original-chibi",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，六张开局战场图均能在泉水处辨认斯卡蒂的帽子、银发、小人脚底与头顶血条。没有把上方头像或背景立绘当成实战小人。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/battle-industrial.png",
+          "sha256": "008b4fd1f0b7255012554204db08ceba976d3da38039de885c368972a1cd6f9e",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/original-chibi/pc/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "original-chibi",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，六张开局战场图均能在泉水处辨认斯卡蒂的帽子、银发、小人脚底与头顶血条。没有把上方头像或背景立绘当成实战小人。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/battle-champion.png",
+          "sha256": "6acca3061ede97f3bd2a7297072adfaddbffd9d91d73070549878e839bd806c6",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/original-chibi/mobile-simulated/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "original-chibi",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，六张开局战场图均能在泉水处辨认斯卡蒂的帽子、银发、小人脚底与头顶血条。没有把上方头像或背景立绘当成实战小人。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/battle-prts.png",
+          "sha256": "e5a2a11079941b76914176a0e3b55d8a86a192805a15e7d8d198e0a7285eeac2",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/original-chibi/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "original-chibi",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，六张开局战场图均能在泉水处辨认斯卡蒂的帽子、银发、小人脚底与头顶血条。没有把上方头像或背景立绘当成实战小人。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/battle-industrial.png",
+          "sha256": "5ca2e4dddad91b7b488bd96460afd19acf5da2797941751fd010be2d77bde05c",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/original-chibi/mobile-simulated/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "original-chibi",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，六张开局战场图均能在泉水处辨认斯卡蒂的帽子、银发、小人脚底与头顶血条。没有把上方头像或背景立绘当成实战小人。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/battle-champion.png",
+          "sha256": "25d953ead13a9dd6a81e6d857e0ec1741b9c446453d2a2df82a1bba587609d26",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/selection-voice/pc/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "selection-voice",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "audio",
+        "note": "正常改选后选人语音播放一次，退出选人后停止。浏览器音频记录。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/selection-voice/pc/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "selection-voice",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "audio",
+        "note": "正常改选后选人语音播放一次，退出选人后停止。浏览器音频记录。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/selection-voice/pc/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "selection-voice",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "audio",
+        "note": "正常改选后选人语音播放一次，退出选人后停止。浏览器音频记录。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/selection-voice/mobile-simulated/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "selection-voice",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "audio",
+        "note": "正常改选后选人语音播放一次，退出选人后停止。浏览器音频记录。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/selection-voice/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "selection-voice",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "audio",
+        "note": "正常改选后选人语音播放一次，退出选人后停止。浏览器音频记录。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/selection-voice/mobile-simulated/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "selection-voice",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "audio",
+        "note": "正常改选后选人语音播放一次，退出选人后停止。浏览器音频记录。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/skill-icons/pc/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "skill-icons",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面显示 Q/E/R 三枚技能图标，模拟触屏右侧显示对应的三枚技能键。两端开局未学习时均为灰色，已学和升级数值的提示另见等级实测。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/hud-prts.png",
+          "sha256": "a7bb186656fd595ea3e4a5bc6ab07ec03fed8f728457d9d240bd43bad4389f88",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/skill-icons/pc/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "skill-icons",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面显示 Q/E/R 三枚技能图标，模拟触屏右侧显示对应的三枚技能键。两端开局未学习时均为灰色，已学和升级数值的提示另见等级实测。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/hud-industrial.png",
+          "sha256": "2010fe02a0985d76fa3bbca08c738235c4377190ada70af259ab4762013c216f",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/skill-icons/pc/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "skill-icons",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面显示 Q/E/R 三枚技能图标，模拟触屏右侧显示对应的三枚技能键。两端开局未学习时均为灰色，已学和升级数值的提示另见等级实测。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/hud-champion.png",
+          "sha256": "3889ab076ef54e438d2fa265709467e3ff094fd5aef1a458e262f2f19b63b979",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/skill-icons/mobile-simulated/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "skill-icons",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面显示 Q/E/R 三枚技能图标，模拟触屏右侧显示对应的三枚技能键。两端开局未学习时均为灰色，已学和升级数值的提示另见等级实测。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/hud-prts.png",
+          "sha256": "4db5f02c6b6b47f22d33aef6cc6d3a3d33993c58978fddb633efb1763c9081b3",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/skill-icons/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "skill-icons",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面显示 Q/E/R 三枚技能图标，模拟触屏右侧显示对应的三枚技能键。两端开局未学习时均为灰色，已学和升级数值的提示另见等级实测。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/hud-industrial.png",
+          "sha256": "5adad821bc2267f985f280f95c2383b9afd9ed34f0c8622228af44e92d655c32",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/skill-icons/mobile-simulated/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "skill-icons",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对正式版实际截图，桌面显示 Q/E/R 三枚技能图标，模拟触屏右侧显示对应的三枚技能键。两端开局未学习时均为灰色，已学和升级数值的提示另见等级实测。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/hud-champion.png",
+          "sha256": "64ae54e4e4b1e8036c9a22924d06d99e3b18d42494710d88ed1f325d96cadf3d",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/bindings/pc/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bindings",
+      "device": "pc",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/hud-prts.png",
+          "sha256": "a7bb186656fd595ea3e4a5bc6ab07ec03fed8f728457d9d240bd43bad4389f88",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/client/client-battle.json",
+          "sha256": "c9348357b1abe9c2b60501e134d466e5035820754dfe02a7d30781de19f6c1dd",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/bindings/pc/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bindings",
+      "device": "pc",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/hud-industrial.png",
+          "sha256": "2010fe02a0985d76fa3bbca08c738235c4377190ada70af259ab4762013c216f",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/client/client-battle.json",
+          "sha256": "c9348357b1abe9c2b60501e134d466e5035820754dfe02a7d30781de19f6c1dd",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/bindings/pc/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bindings",
+      "device": "pc",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/pc/report.json",
+          "sha256": "a79ab50567a7717f1b4e3d8ad5ecee335128d6ae6099e5430bc796f441f51a3c",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/pc/hud-champion.png",
+          "sha256": "3889ab076ef54e438d2fa265709467e3ff094fd5aef1a458e262f2f19b63b979",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/client/client-battle.json",
+          "sha256": "c9348357b1abe9c2b60501e134d466e5035820754dfe02a7d30781de19f6c1dd",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/bindings/mobile-simulated/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bindings",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/hud-prts.png",
+          "sha256": "4db5f02c6b6b47f22d33aef6cc6d3a3d33993c58978fddb633efb1763c9081b3",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/touch/touch.json",
+          "sha256": "3469dd38dd5e38f7838273d14f8ec61ce536b891987d1910bf9aa939975b3862",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/bindings/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bindings",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/hud-industrial.png",
+          "sha256": "5adad821bc2267f985f280f95c2383b9afd9ed34f0c8622228af44e92d655c32",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/touch/touch.json",
+          "sha256": "3469dd38dd5e38f7838273d14f8ec61ce536b891987d1910bf9aa939975b3862",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "operator/skadi/bindings/mobile-simulated/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bindings",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/report.json",
+          "sha256": "abd7dc221b35be81f394141579966d03d79a6a792deb8edb1322bc3bfb5fc858",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/presentation/mobile/hud-champion.png",
+          "sha256": "64ae54e4e4b1e8036c9a22924d06d99e3b18d42494710d88ed1f325d96cadf3d",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/touch/touch.json",
+          "sha256": "3469dd38dd5e38f7838273d14f8ec61ce536b891987d1910bf9aa939975b3862",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "rules/skadi/server-core/logic/default",
+      "category": "rules",
+      "target": "skadi",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/rules.json",
+          "sha256": "68a1347e74c6d4d6fe84259379fee6b31b2803755467bc8201afdf27b978c9ec",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/ranks.json",
+          "sha256": "5f70fb20c3b8d46ce5870b56f3bc2ad9c4c6b8df0b8c70c01dd2492d7ca4a188",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "rules/skadi/embedded-core/logic/default",
+      "category": "rules",
+      "target": "skadi",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/rules.json",
+          "sha256": "68a1347e74c6d4d6fe84259379fee6b31b2803755467bc8201afdf27b978c9ec",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/ranks.json",
+          "sha256": "5f70fb20c3b8d46ce5870b56f3bc2ad9c4c6b8df0b8c70c01dd2492d7ca4a188",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "rules/skadi/rank-growth/logic/default",
+      "category": "rules",
+      "target": "skadi",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/rules.json",
+          "sha256": "68a1347e74c6d4d6fe84259379fee6b31b2803755467bc8201afdf27b978c9ec",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/ranks.json",
+          "sha256": "5f70fb20c3b8d46ce5870b56f3bc2ad9c4c6b8df0b8c70c01dd2492d7ca4a188",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/rank-hud/rank-hud.json",
+          "sha256": "82c33741c34453fe00951d29e77229d9c91a1a55852eb531558b609c5f67f431",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "rules/skadi/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "skadi",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/rules.json",
+          "sha256": "68a1347e74c6d4d6fe84259379fee6b31b2803755467bc8201afdf27b978c9ec",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/ranks.json",
+          "sha256": "5f70fb20c3b8d46ce5870b56f3bc2ad9c4c6b8df0b8c70c01dd2492d7ca4a188",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/skadi/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "桌面河道战斗与模拟触屏的 Q、E、R 施法画面及实际事件一致；E 瞄准状态有释放/取消提示，R 引导时有附着在角色脚下的水色环。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/client/client-battle.json",
+          "sha256": "c9348357b1abe9c2b60501e134d466e5035820754dfe02a7d30781de19f6c1dd",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/client/skadi-channel.png",
+          "sha256": "f55f43921ebd938ae45098e74aba704a5fb9140369630876f92fa490e1020f3d",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/rules.json",
+          "sha256": "68a1347e74c6d4d6fe84259379fee6b31b2803755467bc8201afdf27b978c9ec",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/skadi/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "桌面河道战斗与模拟触屏的 Q、E、R 施法画面及实际事件一致；E 瞄准状态有释放/取消提示，R 引导时有附着在角色脚下的水色环。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/touch/touch.json",
+          "sha256": "3469dd38dd5e38f7838273d14f8ec61ce536b891987d1910bf9aa939975b3862",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/touch/touch-q.png",
+          "sha256": "f21b4b1dfc0daee762b446338c664e40312d0c1947048ccec6682f66a47c4ae0",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/rules.json",
+          "sha256": "68a1347e74c6d4d6fe84259379fee6b31b2803755467bc8201afdf27b978c9ec",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/skadi/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "E 的连斩扑向前方，桌面测试从世界坐标 x=4 移到 11.2、z 保持 -16；R 指向队友，经引导后到其落点，触屏结果记录终点距离 0。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/client/client-battle.json",
+          "sha256": "c9348357b1abe9c2b60501e134d466e5035820754dfe02a7d30781de19f6c1dd",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/client/skadi-channel.png",
+          "sha256": "f55f43921ebd938ae45098e74aba704a5fb9140369630876f92fa490e1020f3d",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/rules.json",
+          "sha256": "68a1347e74c6d4d6fe84259379fee6b31b2803755467bc8201afdf27b978c9ec",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/skadi/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "E 的连斩扑向前方，桌面测试从世界坐标 x=4 移到 11.2、z 保持 -16；R 指向队友，经引导后到其落点，触屏结果记录终点距离 0。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/touch/touch.json",
+          "sha256": "3469dd38dd5e38f7838273d14f8ec61ce536b891987d1910bf9aa939975b3862",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/touch/touch-r.png",
+          "sha256": "19882287272e584b15b66926212c92bdce8d668b7fd580a1e93994a0b1932690",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/rules.json",
+          "sha256": "68a1347e74c6d4d6fe84259379fee6b31b2803755467bc8201afdf27b978c9ec",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/skadi/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "接触帧可见挥剑弧线、叠在被击者上方的伤害数字，触屏 E 可见 128；两端事件都记录 E 第 1、2、3 段命中。R 施法者与目标各有护盾记录，结束时特效列表清空。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/client/client-battle.json",
+          "sha256": "c9348357b1abe9c2b60501e134d466e5035820754dfe02a7d30781de19f6c1dd",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/client/skadi-e-contact.png",
+          "sha256": "1fffae5fdcd91cc6f4d6116b6e2b3918220bbd45ef5037ad9a84a54e2f7eea1f",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/rules.json",
+          "sha256": "68a1347e74c6d4d6fe84259379fee6b31b2803755467bc8201afdf27b978c9ec",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/skadi/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "接触帧可见挥剑弧线、叠在被击者上方的伤害数字，触屏 E 可见 128；两端事件都记录 E 第 1、2、3 段命中。R 施法者与目标各有护盾记录，结束时特效列表清空。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/touch/touch.json",
+          "sha256": "3469dd38dd5e38f7838273d14f8ec61ce536b891987d1910bf9aa939975b3862",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/touch/touch-e.png",
+          "sha256": "9487856e29dac91e6ef6f69c72f8a9b52abdae2f6b05ebd44369619e3aacb873",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/rules.json",
+          "sha256": "68a1347e74c6d4d6fe84259379fee6b31b2803755467bc8201afdf27b978c9ec",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/skadi/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "瞄准图中的方向带从人物脚下向前，接触与数字在邻身目标处出现；扇形内外与墙面阻挡另由同一运行时的服务器及离线规则用例核对。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/client/client-battle.json",
+          "sha256": "c9348357b1abe9c2b60501e134d466e5035820754dfe02a7d30781de19f6c1dd",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/client/skadi-e-aim.png",
+          "sha256": "d05f3cc0057b19145caf521951a8f3e761dde63f073e9f331b76c1fff4d0da23",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/rules.json",
+          "sha256": "68a1347e74c6d4d6fe84259379fee6b31b2803755467bc8201afdf27b978c9ec",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/skadi/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "瞄准图中的方向带从人物脚下向前，接触与数字在邻身目标处出现；扇形内外与墙面阻挡另由同一运行时的服务器及离线规则用例核对。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/touch/touch.json",
+          "sha256": "3469dd38dd5e38f7838273d14f8ec61ce536b891987d1910bf9aa939975b3862",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/touch/touch-e-aim.png",
+          "sha256": "6fde584f7ce4b1770ee3587e299af488ce5130bb4522e1685d8d07369d9eab94",
+          "kind": "image",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/rules.json",
+          "sha256": "68a1347e74c6d4d6fe84259379fee6b31b2803755467bc8201afdf27b978c9ec",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/visual-review.json",
+          "sha256": "f4ec8e6867e8b91389974743a71a8567f23fa33dfa349ce59d61368b4c89d67e",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/skadi/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "audio",
+        "note": "实际解码、播放触发与错误列表核对。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/client/client-battle.json",
+          "sha256": "c9348357b1abe9c2b60501e134d466e5035820754dfe02a7d30781de19f6c1dd",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/skadi/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "audio",
+        "note": "实际解码、播放触发与错误列表核对。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/touch/touch.json",
+          "sha256": "3469dd38dd5e38f7838273d14f8ec61ce536b891987d1910bf9aa939975b3862",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/skadi/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/client/client-battle.json",
+          "sha256": "c9348357b1abe9c2b60501e134d466e5035820754dfe02a7d30781de19f6c1dd",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/network.json",
+          "sha256": "2ea9a3bed8e94b7241db5916924dc7efc0cb1e8638c36f91cdd660409b704c2a",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/skadi/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/touch/touch.json",
+          "sha256": "3469dd38dd5e38f7838273d14f8ec61ce536b891987d1910bf9aa939975b3862",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/network.json",
+          "sha256": "2ea9a3bed8e94b7241db5916924dc7efc0cb1e8638c36f91cdd660409b704c2a",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "network/skadi/command-and-delta/loopback/default",
+      "category": "network",
+      "target": "skadi",
+      "surface": "command-and-delta",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/network.json",
+          "sha256": "2ea9a3bed8e94b7241db5916924dc7efc0cb1e8638c36f91cdd660409b704c2a",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "network/skadi/visibility/loopback/default",
+      "category": "network",
+      "target": "skadi",
+      "surface": "visibility",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/network.json",
+          "sha256": "2ea9a3bed8e94b7241db5916924dc7efc0cb1e8638c36f91cdd660409b704c2a",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "network/skadi/control-expiry/loopback/default",
+      "category": "network",
+      "target": "skadi",
+      "surface": "control-expiry",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/network.json",
+          "sha256": "2ea9a3bed8e94b7241db5916924dc7efc0cb1e8638c36f91cdd660409b704c2a",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/rules.json",
+          "sha256": "68a1347e74c6d4d6fe84259379fee6b31b2803755467bc8201afdf27b978c9ec",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "network/skadi/reconnect/loopback/default",
+      "category": "network",
+      "target": "skadi",
+      "surface": "reconnect",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/network.json",
+          "sha256": "2ea9a3bed8e94b7241db5916924dc7efc0cb1e8638c36f91cdd660409b704c2a",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "network/skadi/spectator/loopback/default",
+      "category": "network",
+      "target": "skadi",
+      "surface": "spectator",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/network.json",
+          "sha256": "2ea9a3bed8e94b7241db5916924dc7efc0cb1e8638c36f91cdd660409b704c2a",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "platform/pc/native-source/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "platform"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/pc/native-source.json",
+          "sha256": "ed1515f3c0847472d6632b78ad7e239804b04fc60c3c918ab3a4a1559488aa58",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/assembly.json",
+          "sha256": "2b4a528de2a6f64dde4470ba8b519c87578c9122aa3c61fc24655e3f46b079b2",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "platform/pc/package-integrity/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "deliver",
+      "status": "passed",
+      "environment": {
+        "device": "platform",
+        "platform": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/pc/proof.json",
+          "sha256": "4aad1f4fcedc8eeec608df66c920f7c097fe02fce65fd36b74fb8e99762ee215",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "platform/android/native-source/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "platform"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/android/native-source.json",
+          "sha256": "95b440068daeddd821b3d0b7e3a5527c51002891b39c185673ebce57e04ce76f",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/assembly.json",
+          "sha256": "2b4a528de2a6f64dde4470ba8b519c87578c9122aa3c61fc24655e3f46b079b2",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    },
+    {
+      "id": "platform/android/package-integrity/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "deliver",
+      "status": "passed",
+      "environment": {
+        "device": "platform",
+        "platform": "android"
+      },
+      "evidence": [
+        {
+          "path": "reports/skadi210/formal/android/apk-integrity.json",
+          "sha256": "94d927e90b14439fc0a31898a7d97f503ced3994004f541f03afb0c46b40dfc7",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        },
+        {
+          "path": "reports/skadi210/formal/android/apk-touch-entry.json",
+          "sha256": "2d0dba7e59954c4da77e5de1fe43d62380de7dcd57de375fce157b33dfc99b19",
+          "kind": "report",
+          "runtimeSHA256": "91071d5eac33b9d6a33446a6068a916db3ab8745b5365d1d68dbd7d90571f27d"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "主要视觉检查使用 Edge 软件渲染、电脑与横屏触控模拟。本机 HTTP/SSE 测试不覆盖公网时延。物理设备及原生宿主结果以交付收据为准。"
+  ],
+  "approvedAt": "2026-11-25T07:39:14.659Z"
+}

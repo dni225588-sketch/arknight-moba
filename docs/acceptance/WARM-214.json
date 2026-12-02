@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "id": "WARM-214",
+  "version": "2.0.13",
+  "status": "approved",
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "9a6c8f386f44cd3fc31ffeab0792592ddc0bb7206f87f3f464ceec9785797c63",
+    "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+    "configSHA256": "e9b7449362cabdd250f5fceced9aba55874e877398966e96f1a4370ae488248c",
+    "manifestSHA256": "df85d1ad3a59e197e086c8063156a538b472173084aa59f585f37acf06c807f3",
+    "inventorySHA256": "c6a108d8eeaebc5c6d6a28dc72ce47dca7530b13deedecb4e40463f75925634a",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "wall213-v1-f36695259beab3a4-e9b7449362cabdd2"
+  },
+  "scope": [
+    {
+      "category": "pc-performance",
+      "targets": [
+        "first-use-effects"
+      ],
+      "requirements": [
+        "WARM-214-FIRST-USE",
+        "WARM-214-PRESERVE"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "pc-performance/first-use-effects/opening-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "first-use-effects",
+      "surface": "opening-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+        "browser": "Desktop Edge 158.0.4370.45, headless",
+        "backend": "D3D11"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/engine-fix214/comparison.json",
+          "sha256": "dfdcb8f6995481026ef84fd044ade4e70948d30836e0fc3536e55d04f4c1fe43",
+          "runtimeSHA256": "9a6c8f386f44cd3fc31ffeab0792592ddc0bb7206f87f3f464ceec9785797c63"
+        },
+        {
+          "kind": "image",
+          "path": "reports/engine-fix214/bench/final-b/normal-game.png",
+          "sha256": "27b6dd8a99bfcc93e03af903afd13905e1c10770ff3c2106458425f247b1b483",
+          "runtimeSHA256": "9a6c8f386f44cd3fc31ffeab0792592ddc0bb7206f87f3f464ceec9785797c63"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/first-use-effects/walking-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "first-use-effects",
+      "surface": "walking-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+        "browser": "Desktop Edge 158.0.4370.45, headless",
+        "backend": "D3D11"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/engine-fix214/comparison.json",
+          "sha256": "dfdcb8f6995481026ef84fd044ade4e70948d30836e0fc3536e55d04f4c1fe43",
+          "runtimeSHA256": "9a6c8f386f44cd3fc31ffeab0792592ddc0bb7206f87f3f464ceec9785797c63"
+        },
+        {
+          "kind": "report",
+          "path": "reports/engine-fix214/bench/final-a/report.json",
+          "sha256": "72a3703b3371c9f0ae35dbf4e8be911fe72a3ea847c112bf54cb22066c7e8eb2",
+          "runtimeSHA256": "9a6c8f386f44cd3fc31ffeab0792592ddc0bb7206f87f3f464ceec9785797c63"
+        },
+        {
+          "kind": "report",
+          "path": "reports/engine-fix214/bench/final-b/report.json",
+          "sha256": "110c7d976d0601b32b1f03cb236544fe8d64e41b5497d61bb82929a72400a0e6",
+          "runtimeSHA256": "9a6c8f386f44cd3fc31ffeab0792592ddc0bb7206f87f3f464ceec9785797c63"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/first-use-effects/first-use-effects/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "first-use-effects",
+      "surface": "first-use-effects",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+        "browser": "Desktop Edge 158.0.4370.45, headless",
+        "backend": "D3D11"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/engine-fix214/comparison.json",
+          "sha256": "dfdcb8f6995481026ef84fd044ade4e70948d30836e0fc3536e55d04f4c1fe43",
+          "runtimeSHA256": "9a6c8f386f44cd3fc31ffeab0792592ddc0bb7206f87f3f464ceec9785797c63"
+        },
+        {
+          "kind": "report",
+          "path": "reports/engine-fix214/assembly.json",
+          "sha256": "6f3f3c533e880f2ab939e2f01b1a35983d9bdcdcec12b6c1ebcbc44d57e37fea",
+          "runtimeSHA256": "9a6c8f386f44cd3fc31ffeab0792592ddc0bb7206f87f3f464ceec9785797c63"
+        },
+        {
+          "kind": "report",
+          "path": "reports/engine-fix214/final-wall-rules.json",
+          "sha256": "d5325448d4f30c85c932c985fd1f080015b3c37b0814c8f15b45658d6a1310ae",
+          "runtimeSHA256": "9a6c8f386f44cd3fc31ffeab0792592ddc0bb7206f87f3f464ceec9785797c63"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/first-use-effects/resource-lifecycle/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "first-use-effects",
+      "surface": "resource-lifecycle",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+        "browser": "Desktop Edge 158.0.4370.45, headless",
+        "backend": "D3D11"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/engine-fix214/lifecycle-final/report.json",
+          "sha256": "a08f19de2c1e1e593f3d1666c5dfd4cdb106e5c45ebf2598eedc120f2d061a11",
+          "runtimeSHA256": "9a6c8f386f44cd3fc31ffeab0792592ddc0bb7206f87f3f464ceec9785797c63"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "两次旧版和两次新版在同一台电脑的桌面 Edge 离线 5v5、同阵容与同移动路线下测量。原生桌面壳、安卓、联机、其他硬件及完整局未覆盖。",
+    "八秒中路交战采用固定起始阵容、位置与等级；各次 AI 行动和命中数会变化。修复后仍出现 333–383 毫秒长帧。",
+    "三次资源测试从正常菜单进入后，在同一渲染上下文内重复准备和清理并验证中途取消；正式返回菜单另由正常入口测试覆盖。"
+  ]
+}

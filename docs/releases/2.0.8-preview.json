@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "id": "NAME-208",
+  "version": "2.0.8",
+  "preview": true,
+  "formalRelease": false,
+  "releaseApproval": false,
+  "passed": true,
+  "directory": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.8_预览版",
+  "source": {
+    "path": "docs/releases/2.0.8-preview-source.json",
+    "sha256": "98bd887f092596e7164c937823d8d0a22f3d59848c93593ec640e1e42e292636"
+  },
+  "inventory": {
+    "path": "docs/releases/2.0.8-preview-files.json",
+    "sha256": "b423d7932472b5f388cc2e9fdf173925ac5a482278f79405b24774458cb611ac"
+  },
+  "acceptance": {
+    "path": "docs/acceptance/NAME-208.json",
+    "sha256": "a650ada9889c94994dd07b5cdf218bbab3b809fde8f852a82bf30aa897d3c6f9"
+  },
+  "testedSourceFingerprint": {
+    "runtimeSHA256": "04008045baaff40bf6c72413d892dd7e0efe311a25766b7eb3a02286b9d66898",
+    "coreSHA256": "f1fbacc8de732ac2c413ea84f9ef5114259e063c59b8a450ecfe76734b7db716",
+    "configSHA256": "bf1053c0dab66f37325247c8fba75dec6126c53da783306facc01cd3753a641a",
+    "manifestSHA256": "f32ad429a512679eaf525677ddb907683d5815b6c6773385c7bdf05cb85e244c",
+    "inventorySHA256": "b423d7932472b5f388cc2e9fdf173925ac5a482278f79405b24774458cb611ac",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "hex206-v1-f1fbacc8de732ac2-9759bf75ab425b5d"
+  },
+  "files": [
+    {
+      "platform": "pc",
+      "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.8_预览版\\灰烬交汇_v2.0.8_PC预览版.zip",
+      "bytes": 435629516,
+      "sha256": "1cd5991d5b19bc2e720853859166a18de4e755dbf177b3ace8dd91f976cdc064"
+    },
+    {
+      "platform": "android",
+      "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.8_预览版\\灰烬交汇_v2.0.8_安卓预览版.apk",
+      "bytes": 422992669,
+      "sha256": "e254a66cbed1354764b029ed72bbbca85279670992b7b93e8741bfd54c642f4f"
+    }
+  ],
+  "evidence": {
+    "pc": {
+      "path": "reports/name208/package/pc-distribution-inventory.json",
+      "sha256": "3acb3c85171b081b4b2d86ce12149b06e450a40690b08b3d2443bc70c4299edf"
+    },
+    "android": {
+      "path": "reports/name208/package/android-distribution-inventory.json",
+      "sha256": "209376c9fff279f058c1dfae2db26f50b25e81560bc0c39ce09d71e37acae967"
+    },
+    "host": {
+      "path": "reports/name208/package/pc-host/native-host.json",
+      "sha256": "273486b2be6337e6b3009368cc561e9de7abe951594c22e658344e1142de795c"
+    },
+    "battle": {
+      "path": "reports/name208/package/pc-battle.json",
+      "sha256": "8851742d9eedc611307d18525d7ad86409132df511dbcdbc8399f427a305abc6"
+    },
+    "apk": {
+      "path": "reports/name208/package/android-proof.json",
+      "sha256": "c94190441e9b9512640942326dc91f404a6d1ba7fa6450e0fe5cb2a4a615ca63"
+    },
+    "rules": {
+      "path": "reports/name208/events.json",
+      "sha256": "83c2129f046ac799693e64d447667425c6c4e2775551ff87b2b8b963a9987310"
+    },
+    "source": {
+      "path": "reports/name208/source-equivalence.json",
+      "sha256": "b3f7a84a896c382e41c897b8f1bdd2d40eb74ac3c56f487eb5ccfbb1ab83e490"
+    },
+    "pcNative": {
+      "path": "reports/name208/package/pc-native-source.json",
+      "sha256": "bef59f6aaf5e2d9752d1f9f342d07425dc4283ecfc19d9dd69414413b61905a2"
+    },
+    "androidNative": {
+      "path": "reports/name208/package/android-native-source.json",
+      "sha256": "d40c5c92e5b689416d59b3e7e5b7cb0f62bf6b83454df4f4722b770499fcb6aa"
+    }
+  },
+  "documents": {
+    "更新与使用说明.md": {
+      "path": "docs/releases/2.0.8-preview.md",
+      "sha256": "0132d6054e529d3f5342e6ada07fdfb1b7b539f277da1bb9360f0f39ced746f6"
+    },
+    "2.0.8-preview-source.json": {
+      "path": "docs/releases/2.0.8-preview-source.json",
+      "sha256": "98bd887f092596e7164c937823d8d0a22f3d59848c93593ec640e1e42e292636"
+    },
+    "2.0.8-preview-files.json": {
+      "path": "docs/releases/2.0.8-preview-files.json",
+      "sha256": "b423d7932472b5f388cc2e9fdf173925ac5a482278f79405b24774458cb611ac"
+    }
+  },
+  "android": {
+    "applicationId": "cn.prts.arknightmoba.hexpreview",
+    "signerSHA256": "727dc5c837b5ae28b72f7d544e0027cd1aca55af9a9ebf33cdd6a5aeddca8d20",
+    "versionCode": 2000800,
+    "nativeVersion": "2.0.8-preview",
+    "actualAndroidDeviceTested": false
+  },
+  "cloudDeployed": false,
+  "githubPushed": false
+}
