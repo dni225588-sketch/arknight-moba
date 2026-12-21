@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128">
+<title>闪现</title>
+<defs>
+<linearGradient id="base" x2="0" y2="1"><stop stop-color="#1c1a1d"/><stop offset=".74" stop-color="#3c393b"/><stop offset="1" stop-color="#615e60"/></linearGradient>
+<linearGradient id="color" x2=".15" y2="1"><stop stop-color="#b66508"/><stop offset=".58" stop-color="#f3ad19"/><stop offset="1" stop-color="#ffdb48"/></linearGradient>
+<filter id="lift" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.2"/></filter>
+<g id="glyph"><path d="M69 7 29 68 57 65 34 123 101 46 70 50 99 7Z"/>
+   <path d="M64 15C29 28 10 53 19 73L6 83 16 81C12 65 14 28 64 15ZM64 107C91 95 113 74 110 51L119 43 114 65 121 59C112 87 94 103 64 107Z"/>
+   <path d="M27 36 29 14 32 30 45 32 32 36 29 47ZM95 87 98 76 100 87 114 89 101 91 98 108 95 91 84 89Z"/>
+   <path d="M3 89 43 73 25 89ZM77 39 124 22 106 37Z"/></g>
+</defs>
+<path fill="url(#base)" d="M0 0H128V128H0Z"/>
+<path fill="url(#color)" d="M0 128 49 0H122L74 128Z"/>
+   <path fill="#fff4a5" opacity=".48" d="M4 128 90 0H63L0 113ZM60 128 120 15 84 128Z"/>
+   <path fill="#361500" opacity=".46" d="M0 64 73 55 112 0 53 52 0 49ZM30 128 53 74 41 81Z"/>
+   <path fill="#fba614" d="M0 96 34 23 0 74ZM128 17 88 103 128 47Z"/>
+<use href="#glyph" opacity=".65" transform="translate(0 3)" filter="url(#lift)"/>
+<use href="#glyph" fill="#fff"/>
+</svg>

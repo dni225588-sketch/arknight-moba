@@ -1,0 +1,15 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),W=require('./workflow.cjs');
+const root=path.resolve(__dirname,'..'),sfile=path.join(root,'docs/project-state.json'),s=JSON.parse(fs.readFileSync(sfile)),read=p=>JSON.parse(fs.readFileSync(path.resolve(root,p)));
+assert.equal(s.task.id,'NAME-208');assert.equal(s.candidate,null);
+const source='docs/releases/2.0.8-preview-source.json',inventory='docs/releases/2.0.8-preview-files.json',acceptance='docs/acceptance/NAME-208.json';
+const c={version:'2.0.8',baseVersion:'2.0.7',status:'frozen',game:'.local/name208/game',source,sourceSHA256:W.fileHash(path.resolve(root,source)),inventory,inventorySHA256:W.fileHash(path.resolve(root,inventory)),acceptance,targets:['pc','android'],reviewRequired:false,userReviewed:false,preview:true,formalRelease:false,artifacts:[]};
+const ctx=W.context(root,c);assert.equal(ctx.meta.baseSourceSHA256,s.task.sourceSHA256);W.verifyGame(path.resolve(root,c.game),ctx,{full:true});c.fingerprint=ctx.fp;
+const eq=read('reports/name208/source-equivalence.json');assert(eq.passed);assert.equal(eq.sourceSHA256,c.sourceSHA256);
+const scope=s.task.affected.map(x=>({...x,requirements:['NAME-208-R1']}));
+const cases=W.requiredCases(scope,read(s.rules.templates)).map(x=>({...x,status:'not_run',environment:{device:x.device},evidence:[]}));
+const receipt={schema:1,id:'NAME-208',version:c.version,status:'draft',rules:W.rulesFP(root,s),fingerprint:ctx.fp,scope,cases,limitations:['版本命名与包内容验收，仅预览渠道。原修复的视觉验收不扩展为正式发布批准。']};
+fs.writeFileSync(path.resolve(root,acceptance),JSON.stringify(receipt,null,2)+'\n',{flag:'wx'});
+s.candidate=c;s.task.stage='building_preview';s.updatedAt=new Date().toISOString();
+s.approvedRequirements.push({id:'KEEP-VERSIONED-PACKAGE-NAMES',source:'用户要求按之前的版本号命名；参照2.0.6、2.0.7预览的桌面目录及包名。',rule:'预览目录使用灰烬交汇_v<版本>_预览版，包名使用灰烬交汇_v<版本>_PC预览版.zip 和灰烬交汇_v<版本>_安卓预览版.apk。修复主题写入更新说明；文件名与安装版本一致。'});
+fs.writeFileSync(sfile,JSON.stringify(s,null,2)+'\n');assert(W.check({root}).passed);console.log(c.sourceSHA256);

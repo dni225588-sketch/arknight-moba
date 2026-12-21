@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "version": "2.0.13",
+  "build": "ark-moba-release-213",
+  "previewId": "PERF-217",
+  "preview": true,
+  "formalRelease": false,
+  "mutableDevelopment": false,
+  "createdAt": "2026-12-12T03:52:09.995Z",
+  "game": ".local/laterano216/l5/game",
+  "runtime": "laterano216-l5-67b34707311ef9b7.js",
+  "runtimeSHA256": "67b34707311ef9b7824cfb0999c3e950225ade6b09c72c952b00f16ebb7f1d8e",
+  "bootstrap": "laterano216-bootstrap-l5.js",
+  "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+  "configSHA256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd",
+  "roots": {
+    "moba_single.html": {
+      "bytes": 922009,
+      "sha256": "c1fdc6b1ab280059d1946e1498f1af99166ad6f1273cbdd8b0b767483c314194"
+    },
+    "lan-server.cjs": {
+      "bytes": 99649,
+      "sha256": "e4d749622edfc3223535e8eb92e19e5ea45f5308882802ee8f631206de99b909"
+    },
+    "lan-core.cjs": {
+      "bytes": 1066358,
+      "sha256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223"
+    },
+    "lan-config.json": {
+      "bytes": 34250687,
+      "sha256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd"
+    },
+    "PRTS地图编辑器.html": {
+      "bytes": 4854361,
+      "sha256": "6aa7bd87ef25612b1b6c0ff76ec0dd1ebf2206095902a35020c34c87c681f72c"
+    },
+    "editor-map.js": {
+      "bytes": 59,
+      "sha256": "d77f8ee35df047e201dacf434a5e3c5a42510340ac0ed4bd8baa0cab6cf3c934"
+    },
+    "assets-manifest.json": {
+      "bytes": 438033,
+      "sha256": "fdb63f1833ed94e982804dc44b3134f4e8b8f633b6e96113aa0b28068baf71ad"
+    },
+    "地图工作室说明.txt": {
+      "bytes": 1917,
+      "sha256": "b6d518289d84206360c5114980072a5bfbb0cc0ac329480304a73b663fdfd771"
+    }
+  },
+  "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+  "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+  "capability": "wall213-v1-f36695259beab3a4-2d1eb0d3b70a1638",
+  "assets": 3798,
+  "assetBytes": 574746772,
+  "fileInventorySHA256": "dcc8e9c1efd5c0f5b752f62bb0fec385f514a0388fbfce26998e7a39d148bacd",
+  "inherited": {
+    "version": "2.0.13",
+    "source": "docs/releases/MAP-216-l4-source.json",
+    "inventory": "docs/releases/MAP-216-l4-files.json",
+    "sourceSHA256": "766419f896c09c1cd5787ac893caa78f0eb3bc082a6f923af0339c5a246aa9c4",
+    "inventorySHA256": "974c475487421777dbb843bcdc60d17837d56ffb6b98642cd57f3af6ddb75f91"
+  },
+  "sourceBuildInputs": {
+    "tools/build-map217.cjs": "933e4c80587f9e7bdde10f495076761cb6f917d4411d05f42562e52a10c64c8b",
+    "art-source/perf217/patch.cjs": "8756041ff70f06352d4ff8ef3e6e271c777142cd84374cbc9c78d173f605d28b",
+    "art-source/perf217/partition.js": "39609647383be250fabb66aeed6f36f427091f4daf7a50f95822e962798382b9",
+    "art-source/perf217/cull.js": "c9e8ccc9e3faefb6b7e691b11b643e2f6902a8e2f68183e2d3b2541ac925d817",
+    "art-source/perf217/combat.cjs": "59bedb87274d53e8ed6c7915d55243eee9711d63ecd89aa2ffaa8e6e8430fcb9"
+  },
+  "mapArt": {
+    "id": "laterano216",
+    "name": "拉特兰·圣城之巅",
+    "parent": "sanctuary-forest-185",
+    "layoutChanged": false
+  }
+}

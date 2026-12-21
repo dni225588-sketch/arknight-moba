@@ -1,0 +1,1083 @@
+{
+  "archive": "arknights_skill_sfx_4ops.zip",
+  "sha256": "8af89ea3fd412a0627e1706ac4ef35e0dfc2a23bd557f101000571d0517cd01e",
+  "bytes": 5500400,
+  "transform": "Original WAV bytes. Identical files share a single URL.",
+  "sources": {
+    "README.md": "3dc68f6f27d34c7b342f109c73969097bf690a029dbce3783e0f327444ef940b",
+    "chongyue/events.json": "27d56bbcd1694f4aa6ee14cc707d845abdded1ff7b58505a22e613fcc4972785",
+    "crownslayer/events.json": "a8a4afe2dbcd29d38be3548b31a50f4982e8c4c2bc588247e50203493933b87e",
+    "hellagur/events.json": "14c1b3f031d8462653f2e0189219d96957eb9c25e164dd94571a35f9357f271d",
+    "manifest.json": "dde39a7210bc966667164eff19779cfaee5974d39c533e087c8f84b0cd868a73",
+    "qiubai/events.json": "76d20a350f190c708c6ad5dcef80a5c7f76ec205521468e21a2ce2904ef7b848"
+  },
+  "heroes": {
+    "qiubai": {
+      "charId": "char_4082_qiubai",
+      "sfx": {
+        "p_atk_swordfar_n": "assets/1bbe3cecfd52aef4ed5bfa02081218ea47902127f643e3c026f4fca7baf1a927.wav",
+        "p_imp_swordfar_n": "assets/6d69b94eddcc4f18dab827665e0230c37421c68a94a6c42f2035251ed6f09960.wav",
+        "p_atk_swordclosestab_n": "assets/cd67ffef5687a651e295284f77988e4392b23f9e3dcedbea277c23a8c5269f7f.wav",
+        "p_imp_swordclosestab_n": "assets/246558c1a43a630623d02944bf6478039cbe368584ed79c68a65fc38fe73f265.wav",
+        "p_atk_swordclose_n": "assets/1b433162cbe5e76e0041cfa6b6eff3edab87a8f8af6ff533fbe3d4044442bf11.wav",
+        "p_imp_swordclose_n": "assets/7f0d794d67cd27df0321c4386ccf398d77d711bafb5506d540f8210faafa6c59.wav",
+        "p_atk_swordcut_d": "assets/94cf6f5a0c87c568effc3e1181720a24aeedbad60642e2af83c4019a472ad847.wav",
+        "p_imp_swordcut_d": "assets/aa1dc5e9b310953beff1d7df01834817d859c098c875b1d284a59eda6e33b203.wav",
+        "p_imp_swordcutexplode": "assets/d7f7bcf96aadce833d035dad08123dac07c558a09021a0f592bbdd7f4752dc72.wav",
+        "b_char_atkboost": "assets/c8d468288c9308cb56a496d24ede9b10ae15acb2b27c33bf48795241ef29c7e1.wav",
+        "p_atk_swordfar_h": "assets/6bd5f8f6bb283ba6430dc556d11e823eef6bf0dc66bd04840a0361c6fcfaffff.wav",
+        "p_imp_swordfar_h": "assets/c17ba04ebc0fa5caebfe35b7ff6a61f101ac72da97a705986bc3e2a3182f0f80.wav",
+        "p_imp_swordtie": "assets/a2043e9fefb51556fe69e12e5ab41b0f95c1b3553150e9b68660f54ce0b72867.wav"
+      },
+      "events": [
+        {
+          "event": "battle.ON_ABILITY_START.char_4082_qiubai.attack.0",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_swordfar_n",
+          "clip": "p_atk_swordfar_n",
+          "wav": "p_atk_swordfar_n.wav"
+        },
+        {
+          "event": "battle.ON_PROJECTILE_HIT.projectile_chr_qiubai",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_swordfar_n",
+          "clip": "p_imp_swordfar_n",
+          "wav": "p_imp_swordfar_n.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_START.char_4082_qiubai.combat.0.1",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_swordclosestab_n",
+          "clip": "p_atk_swordclosestab_n",
+          "wav": "p_atk_swordclosestab_n.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_HIT.char_4082_qiubai.combat.0.1",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_swordclosestab_n",
+          "clip": "p_imp_swordclosestab_n",
+          "wav": "p_imp_swordclosestab_n.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_START.char_4082_qiubai.combat.0.2",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_swordclose_n",
+          "clip": "p_atk_swordclose_n",
+          "wav": "p_atk_swordclose_n.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_HIT.char_4082_qiubai.combat.0.2",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_swordclose_n",
+          "clip": "p_imp_swordclose_n",
+          "wav": "p_imp_swordclose_n.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_START.skchr_qiubai_2.1",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_swordcut_d",
+          "clip": "p_atk_swordcut_d",
+          "wav": "p_atk_swordcut_d.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_ON.skchr_qiubai_2.1",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_swordcut_d",
+          "clip": "p_imp_swordcut_d",
+          "wav": "p_imp_swordcut_d.wav"
+        },
+        {
+          "event": "battle.ON_SKILL_FINISH.skchr_qiubai_2",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_swordcutexplode",
+          "clip": "p_imp_swordcutexplode",
+          "wav": "p_imp_swordcutexplode.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_START.skchr_qiubai_3",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Battle/b_char/b_char_atkboost",
+          "clip": "b_char_atkboost",
+          "wav": "b_char_atkboost.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_START.char_4082_qiubai.attack.2",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_swordfar_h",
+          "clip": "p_atk_swordfar_h",
+          "wav": "p_atk_swordfar_h.wav"
+        },
+        {
+          "event": "battle.ON_PROJECTILE_HIT.projectile_chr_qiubai_s3",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_swordfar_h",
+          "clip": "p_imp_swordfar_h",
+          "wav": "p_imp_swordfar_h.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_START.skchr_qiubai_1",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_swordfar_n",
+          "clip": "p_atk_swordfar_n",
+          "wav": "p_atk_swordfar_n.wav"
+        },
+        {
+          "event": "battle.ON_PROJECTILE_HIT.projectile_chr_qiubai_s1",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_swordtie",
+          "clip": "p_imp_swordtie",
+          "wav": "p_imp_swordtie.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_START.char_4082_qiubai.attack.1",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_swordfar_n",
+          "clip": "p_atk_swordfar_n",
+          "wav": "p_atk_swordfar_n.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_START.char_4082_qiubai.combat.1.1",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_swordclosestab_n",
+          "clip": "p_atk_swordclosestab_n",
+          "wav": "p_atk_swordclosestab_n.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_HIT.char_4082_qiubai.combat.1.1",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_swordclosestab_n",
+          "clip": "p_imp_swordclosestab_n",
+          "wav": "p_imp_swordclosestab_n.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_START.char_4082_qiubai.combat.1.2",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_swordclose_n",
+          "clip": "p_atk_swordclose_n",
+          "wav": "p_atk_swordclose_n.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_HIT.char_4082_qiubai.combat.1.2",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_swordclose_n",
+          "clip": "p_imp_swordclose_n",
+          "wav": "p_imp_swordclose_n.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_START.char_4082_qiubai.combat.2",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_swordfar_h",
+          "clip": "p_atk_swordfar_h",
+          "wav": "p_atk_swordfar_h.wav"
+        }
+      ]
+    },
+    "hellagur": {
+      "charId": "char_188_helage",
+      "sfx": {
+        "p_atk_falchion_n": "assets/1a6bb27feb999019313d82ad518ab8ea1fc7a9b54755f308f870280ddc6c96d5.wav",
+        "p_imp_falchion_n": "assets/8b66e8a55b710231e138985a273060d50fae04d033a03138327cb0758178cdf6.wav",
+        "p_atk_falchion_h": "assets/d44b5cf0d5747e8481f244f3e53bbfb599ad861c98cb075fe369f24565eb0603.wav",
+        "b_char_atkboost": "assets/c8d468288c9308cb56a496d24ede9b10ae15acb2b27c33bf48795241ef29c7e1.wav",
+        "p_skill_huirenzhan": "assets/9eede9a7474516977a4b00c34cd5e686c00f4c5a57a827e9fb55a61f6728c820.wav",
+        "p_atk_falchion_s": "assets/756f02c1a0d698c19fe3daf7f3575c236c83bfc35f117b75689edb5f11f9d9cd.wav",
+        "p_imp_falchion_s": "assets/8b66e8a55b710231e138985a273060d50fae04d033a03138327cb0758178cdf6.wav"
+      },
+      "events": [
+        {
+          "event": "battle.ON_ABILITY_ON.char_188_helage.attack",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_falchion_n",
+          "clip": "p_atk_falchion_n",
+          "wav": "p_atk_falchion_n.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_HIT.char_188_helage.attack",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_falchion_n",
+          "clip": "p_imp_falchion_n",
+          "wav": "p_imp_falchion_n.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_ON.skchr_helage_1",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_falchion_h",
+          "clip": "p_atk_falchion_h",
+          "wav": "p_atk_falchion_h.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_HIT.skchr_helage_1",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_falchion_n",
+          "clip": "p_imp_falchion_n",
+          "wav": "p_imp_falchion_n.wav"
+        },
+        {
+          "event": "battle.ON_SKILL_START.skchr_helage_2",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Battle/b_char/b_char_atkboost",
+          "clip": "b_char_atkboost",
+          "wav": "b_char_atkboost.wav"
+        },
+        {
+          "event": "battle.ON_SKILL_START.skchr_helage_3",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Battle/b_char/b_char_atkboost",
+          "clip": "b_char_atkboost",
+          "wav": "b_char_atkboost.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_ON.char_188_helage.attack.2",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_skill/p_skill_huirenzhan",
+          "clip": "p_skill_huirenzhan",
+          "wav": "p_skill_huirenzhan.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_ON.char_188_helage.attack.1",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_falchion_s",
+          "clip": "p_atk_falchion_s",
+          "wav": "p_atk_falchion_s.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_HIT.char_188_helage.attack.1",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_falchion_s",
+          "clip": "p_imp_falchion_s",
+          "wav": "p_imp_falchion_s.wav"
+        }
+      ]
+    },
+    "chongyue": {
+      "charId": "char_2024_chyue",
+      "sfx": {
+        "p_atk_cypunch_n": "assets/a7bfb50245b8d00ddf7ae82ff76a135bd47ea5ac1326f40f633302b5ea80e65c.wav",
+        "p_imp_cypunch_n": "assets/c61aee09f2a34a10beccb900b3a32e707d0b3d8bdb16a03992e9455b3ad74ad9.wav",
+        "p_atk_cypunch_s1": "assets/88a665dea663a3ddc6b7512c6daf0cff616094246cf4291e2598429764bbde78.wav",
+        "p_atk_cypunch_h": "assets/e3078f0f210bc8766819d3d79e0b3e4a942646157ec425d3ec8fdac874ba97b1.wav",
+        "p_imp_cypunch_h": "assets/8960385f8700301ab70535a0fb325d092d0a4738ce1ff4bb5f8a673f6ca98275.wav",
+        "p_imp_cypunch_d": "assets/c2c9249c3e1b8ba576d82e984a05e6c0452493c7c0e7ea908e90820f4183f5a5.wav",
+        "p_atk_cypunch_d": "assets/db1bf2fd95771a38bda15a87ba75d61b8a62891ff128eb3f47a5c69f33f382ab.wav",
+        "b_char_atkboost": "assets/c8d468288c9308cb56a496d24ede9b10ae15acb2b27c33bf48795241ef29c7e1.wav",
+        "p_atk_cypunch_sboost": "assets/1b8b5e327370f09f2043ccd666b44c0b2a8e161ccb99cca30206146c2bf16217.wav",
+        "p_atk_cypunch_s": "assets/9f7fab58b20012bfdb97a051cbf4a0629d172d52fdbb1daa51c78056667838e0.wav",
+        "p_imp_cypunch_h1": "assets/cd76c17ae62216e5a86ce6ab838410258c49724d747545e3636bfd96f126c2aa.wav"
+      },
+      "events": [
+        {
+          "event": "battle.ON_ABILITY_START.char_2024_chyue.attack.1",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_cypunch_n",
+          "clip": "p_atk_cypunch_n",
+          "wav": "p_atk_cypunch_n.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_START.char_2024_chyue.attack.2",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_cypunch_n",
+          "clip": "p_atk_cypunch_n",
+          "wav": "p_atk_cypunch_n.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_HIT.char_2024_chyue.attack.1",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_cypunch_n",
+          "clip": "p_imp_cypunch_n",
+          "wav": "p_imp_cypunch_n.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_HIT.char_2024_chyue.attack.2",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_cypunch_n",
+          "clip": "p_imp_cypunch_n",
+          "wav": "p_imp_cypunch_n.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_ON.skchr_chyue_3.1",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_cypunch_s1",
+          "clip": "p_atk_cypunch_s1",
+          "wav": "p_atk_cypunch_s1.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_ON.skchr_chyue_2.1",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_cypunch_h",
+          "clip": "p_atk_cypunch_h",
+          "wav": "p_atk_cypunch_h.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_ON.skchr_chyue_2.2",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_cypunch_h",
+          "clip": "p_imp_cypunch_h",
+          "wav": "p_imp_cypunch_h.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_HIT.skchr_chyue_1.2",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_cypunch_d",
+          "clip": "p_imp_cypunch_d",
+          "wav": "p_imp_cypunch_d.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_HIT.skchr_chyue_1.1",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_cypunch_d",
+          "clip": "p_imp_cypunch_d",
+          "wav": "p_imp_cypunch_d.wav"
+        },
+        {
+          "event": "battle.ON_SKILL_START.skchr_chyue_1",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_cypunch_d",
+          "clip": "p_atk_cypunch_d",
+          "wav": "p_atk_cypunch_d.wav"
+        },
+        {
+          "event": "battle.ON_SKILL_START.skchr_chyue_2",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Battle/b_char/b_char_atkboost",
+          "clip": "b_char_atkboost",
+          "wav": "b_char_atkboost.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_ON.skchr_chyue_3.2",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_cypunch_sboost",
+          "clip": "p_atk_cypunch_sboost",
+          "wav": "p_atk_cypunch_sboost.wav"
+        },
+        {
+          "event": "battle.ON_PROJECTILE_HIT.projectile_chr_chyue_s_3",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_cypunch_s",
+          "clip": "p_atk_cypunch_s",
+          "wav": "p_atk_cypunch_s.wav"
+        },
+        {
+          "event": "battle.ON_BUFF_START.chyue_s_2_finish_levitate_audio",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_cypunch_h1",
+          "clip": "p_imp_cypunch_h1",
+          "wav": "p_imp_cypunch_h1.wav"
+        }
+      ]
+    },
+    "crownslayer": {
+      "charId": "char_1502_crosly",
+      "sfx": {
+        "p_atk_asndgr_n": "assets/ad396c10c13232eb2ba4f24fe4598e226e2f1515f3a90beba1bfbe1c12abe3f2.wav",
+        "p_imp_asndgr_n": "assets/2d51957072688acc3a8f3d5d307584cb5307b632a8ba40f2a874262a803894e9.wav",
+        "b_char_atkboost": "assets/c8d468288c9308cb56a496d24ede9b10ae15acb2b27c33bf48795241ef29c7e1.wav",
+        "p_atk_asndgr_d": "assets/f79fb54697fc8aa3d25a3c111782178886c5c8478b515d5c9d023b44ea8eda9c.wav",
+        "p_imp_asndgr_d": "assets/438880a5a99e37bb0776761bacace872d3c9d102e7d535c7e3b65b307758d53b.wav",
+        "p_skill_asndgrbm": "assets/54917d4c0f4e53ac71bbcf8dc8e67815cdc128d4d76a27dff32de8fa087135ff.wav",
+        "p_atk_asndgrbm": "assets/489530a5b492e5a6959f2e3926a79d3bf9296c9956d892120f6a0b562bf33e57.wav",
+        "p_imp_asndgrbm": "assets/2ff719b0451dc8c6ca03e77f878a11e79507a1cce237bcf0add9a16c3cb9b362.wav",
+        "p_skill_asndgrsmk": "assets/e5a1b733d7e4c3e597086d7683d5d7cf337aa973d63893219633b834e94ddd0e.wav",
+        "p_imp_asndgrsmk": "assets/aaa63b2026bab39055c8553f8f92af11c8379308c4074df4841e92940b802f12.wav",
+        "p_atk_asndgrflh": "assets/ca7173a70f9d4e02a07dfdd1944b3ae199a98a423e2b9b260815600812dd583e.wav"
+      },
+      "events": [
+        {
+          "event": "battle.ON_ABILITY_START.char_1502_crosly.attack.0.1",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_asndgr_n",
+          "clip": "p_atk_asndgr_n",
+          "wav": "p_atk_asndgr_n.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_HIT.char_1502_crosly.attack.0.1",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_asndgr_n",
+          "clip": "p_imp_asndgr_n",
+          "wav": "p_imp_asndgr_n.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_START.char_1502_crosly.attack.0.2",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_asndgr_n",
+          "clip": "p_atk_asndgr_n",
+          "wav": "p_atk_asndgr_n.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_HIT.char_1502_crosly.attack.0.2",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_asndgr_n",
+          "clip": "p_imp_asndgr_n",
+          "wav": "p_imp_asndgr_n.wav"
+        },
+        {
+          "event": "battle.ON_SKILL_START.skchr_crosly_1",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Battle/b_char/b_char_atkboost",
+          "clip": "b_char_atkboost",
+          "wav": "b_char_atkboost.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_START.char_1502_crosly.attack.1.1",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_asndgr_d",
+          "clip": "p_atk_asndgr_d",
+          "wav": "p_atk_asndgr_d.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_HIT.char_1502_crosly.attack.1.1",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_asndgr_d",
+          "clip": "p_imp_asndgr_d",
+          "wav": "p_imp_asndgr_d.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_START.char_1502_crosly.attack.1.2",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_asndgr_d",
+          "clip": "p_atk_asndgr_d",
+          "wav": "p_atk_asndgr_d.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_HIT.char_1502_crosly.attack.1.2",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_asndgr_d",
+          "clip": "p_imp_asndgr_d",
+          "wav": "p_imp_asndgr_d.wav"
+        },
+        {
+          "event": "battle.ON_SKILL_START.skchr_crosly_2",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Player/p_skill/p_skill_asndgrbm",
+          "clip": "p_skill_asndgrbm",
+          "wav": "p_skill_asndgrbm.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_START.char_1502_crosly.attack.4",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_asndgrbm",
+          "clip": "p_atk_asndgrbm",
+          "wav": "p_atk_asndgrbm.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_ON.char_1502_crosly.attack.4",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_asndgrbm",
+          "clip": "p_imp_asndgrbm",
+          "wav": "p_imp_asndgrbm.wav"
+        },
+        {
+          "event": "battle.ON_SKILL_START.skchr_crosly_3",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Player/p_skill/p_skill_asndgrsmk",
+          "clip": "p_skill_asndgrsmk",
+          "wav": "p_skill_asndgrsmk.wav"
+        },
+        {
+          "event": "battle.ON_ABILITY_HIT.char_1502_crosly.attack.3",
+          "scope": "attack",
+          "asset": "Audio/Sound_Beta_2/Player/p_imp/p_imp_asndgrsmk",
+          "clip": "p_imp_asndgrsmk",
+          "wav": "p_imp_asndgrsmk.wav"
+        },
+        {
+          "event": "battle.ON_SKILL_FINISH.skchr_crosly_3",
+          "scope": "skill",
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_asndgrflh",
+          "clip": "p_atk_asndgrflh",
+          "wav": "p_atk_asndgrflh.wav"
+        }
+      ]
+    }
+  },
+  "files": {
+    "1bbe3cecfd52aef4ed5bfa02081218ea47902127f643e3c026f4fca7baf1a927.wav": {
+      "mime": "audio/wav",
+      "bytes": 25672,
+      "sha256": "1bbe3cecfd52aef4ed5bfa02081218ea47902127f643e3c026f4fca7baf1a927",
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 12814,
+      "seconds": 0.26695833333333335,
+      "sources": [
+        {
+          "member": "qiubai/p_atk_swordfar_n.wav",
+          "bundle": "p_atk_3.8688e9.ab"
+        }
+      ]
+    },
+    "6d69b94eddcc4f18dab827665e0230c37421c68a94a6c42f2035251ed6f09960.wav": {
+      "mime": "audio/wav",
+      "bytes": 30314,
+      "sha256": "6d69b94eddcc4f18dab827665e0230c37421c68a94a6c42f2035251ed6f09960",
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 15135,
+      "seconds": 0.3153125,
+      "sources": [
+        {
+          "member": "qiubai/p_imp_swordfar_n.wav",
+          "bundle": "p_imp_0.5ce3d7.ab"
+        }
+      ]
+    },
+    "cd67ffef5687a651e295284f77988e4392b23f9e3dcedbea277c23a8c5269f7f.wav": {
+      "mime": "audio/wav",
+      "bytes": 31716,
+      "sha256": "cd67ffef5687a651e295284f77988e4392b23f9e3dcedbea277c23a8c5269f7f",
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 15836,
+      "seconds": 0.3299166666666667,
+      "sources": [
+        {
+          "member": "qiubai/p_atk_swordclosestab_n.wav",
+          "bundle": "p_atk_3.8688e9.ab"
+        }
+      ]
+    },
+    "246558c1a43a630623d02944bf6478039cbe368584ed79c68a65fc38fe73f265.wav": {
+      "mime": "audio/wav",
+      "bytes": 62788,
+      "sha256": "246558c1a43a630623d02944bf6478039cbe368584ed79c68a65fc38fe73f265",
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 31372,
+      "seconds": 0.6535833333333333,
+      "sources": [
+        {
+          "member": "qiubai/p_imp_swordclosestab_n.wav",
+          "bundle": "p_imp_1.3457ac.ab"
+        }
+      ]
+    },
+    "1b433162cbe5e76e0041cfa6b6eff3edab87a8f8af6ff533fbe3d4044442bf11.wav": {
+      "mime": "audio/wav",
+      "bytes": 28414,
+      "sha256": "1b433162cbe5e76e0041cfa6b6eff3edab87a8f8af6ff533fbe3d4044442bf11",
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 14185,
+      "seconds": 0.29552083333333334,
+      "sources": [
+        {
+          "member": "qiubai/p_atk_swordclose_n.wav",
+          "bundle": "p_atk_3.8688e9.ab"
+        }
+      ]
+    },
+    "7f0d794d67cd27df0321c4386ccf398d77d711bafb5506d540f8210faafa6c59.wav": {
+      "mime": "audio/wav",
+      "bytes": 42228,
+      "sha256": "7f0d794d67cd27df0321c4386ccf398d77d711bafb5506d540f8210faafa6c59",
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 21092,
+      "seconds": 0.4394166666666667,
+      "sources": [
+        {
+          "member": "qiubai/p_imp_swordclose_n.wav",
+          "bundle": "p_imp_1.3457ac.ab"
+        }
+      ]
+    },
+    "94cf6f5a0c87c568effc3e1181720a24aeedbad60642e2af83c4019a472ad847.wav": {
+      "mime": "audio/wav",
+      "bytes": 28728,
+      "sha256": "94cf6f5a0c87c568effc3e1181720a24aeedbad60642e2af83c4019a472ad847",
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 14342,
+      "seconds": 0.2987916666666667,
+      "sources": [
+        {
+          "member": "qiubai/p_atk_swordcut_d.wav",
+          "bundle": "p_atk_3.8688e9.ab"
+        }
+      ]
+    },
+    "aa1dc5e9b310953beff1d7df01834817d859c098c875b1d284a59eda6e33b203.wav": {
+      "mime": "audio/wav",
+      "bytes": 62900,
+      "sha256": "aa1dc5e9b310953beff1d7df01834817d859c098c875b1d284a59eda6e33b203",
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 31428,
+      "seconds": 0.65475,
+      "sources": [
+        {
+          "member": "qiubai/p_imp_swordcut_d.wav",
+          "bundle": "p_imp_0.5ce3d7.ab"
+        }
+      ]
+    },
+    "d7f7bcf96aadce833d035dad08123dac07c558a09021a0f592bbdd7f4752dc72.wav": {
+      "mime": "audio/wav",
+      "bytes": 63348,
+      "sha256": "d7f7bcf96aadce833d035dad08123dac07c558a09021a0f592bbdd7f4752dc72",
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 31652,
+      "seconds": 0.6594166666666667,
+      "sources": [
+        {
+          "member": "qiubai/p_imp_swordcutexplode.wav",
+          "bundle": "p_imp_2.637454.ab"
+        }
+      ]
+    },
+    "c8d468288c9308cb56a496d24ede9b10ae15acb2b27c33bf48795241ef29c7e1.wav": {
+      "mime": "audio/wav",
+      "bytes": 373568,
+      "sha256": "c8d468288c9308cb56a496d24ede9b10ae15acb2b27c33bf48795241ef29c7e1",
+      "channels": 2,
+      "sampleRate": 44100,
+      "frames": 93381,
+      "seconds": 2.117482993197279,
+      "sources": [
+        {
+          "member": "qiubai/b_char_atkboost.wav",
+          "bundle": "btl_snd_0.27e5e9.ab"
+        },
+        {
+          "member": "hellagur/b_char_atkboost.wav",
+          "bundle": "btl_snd_0.27e5e9.ab"
+        },
+        {
+          "member": "chongyue/b_char_atkboost.wav",
+          "bundle": "btl_snd_0.27e5e9.ab"
+        },
+        {
+          "member": "crownslayer/b_char_atkboost.wav",
+          "bundle": "btl_snd_0.27e5e9.ab"
+        }
+      ]
+    },
+    "6bd5f8f6bb283ba6430dc556d11e823eef6bf0dc66bd04840a0361c6fcfaffff.wav": {
+      "mime": "audio/wav",
+      "bytes": 63110,
+      "sha256": "6bd5f8f6bb283ba6430dc556d11e823eef6bf0dc66bd04840a0361c6fcfaffff",
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 31533,
+      "seconds": 0.6569375,
+      "sources": [
+        {
+          "member": "qiubai/p_atk_swordfar_h.wav",
+          "bundle": "p_atk_3.8688e9.ab"
+        }
+      ]
+    },
+    "c17ba04ebc0fa5caebfe35b7ff6a61f101ac72da97a705986bc3e2a3182f0f80.wav": {
+      "mime": "audio/wav",
+      "bytes": 70854,
+      "sha256": "c17ba04ebc0fa5caebfe35b7ff6a61f101ac72da97a705986bc3e2a3182f0f80",
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 35405,
+      "seconds": 0.7376041666666666,
+      "sources": [
+        {
+          "member": "qiubai/p_imp_swordfar_h.wav",
+          "bundle": "p_imp_2.637454.ab"
+        }
+      ]
+    },
+    "a2043e9fefb51556fe69e12e5ab41b0f95c1b3553150e9b68660f54ce0b72867.wav": {
+      "mime": "audio/wav",
+      "bytes": 22294,
+      "sha256": "a2043e9fefb51556fe69e12e5ab41b0f95c1b3553150e9b68660f54ce0b72867",
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 11125,
+      "seconds": 0.23177083333333334,
+      "sources": [
+        {
+          "member": "qiubai/p_imp_swordtie.wav",
+          "bundle": "p_imp_1.3457ac.ab"
+        }
+      ]
+    },
+    "1a6bb27feb999019313d82ad518ab8ea1fc7a9b54755f308f870280ddc6c96d5.wav": {
+      "mime": "audio/wav",
+      "bytes": 87402,
+      "sha256": "1a6bb27feb999019313d82ad518ab8ea1fc7a9b54755f308f870280ddc6c96d5",
+      "channels": 1,
+      "sampleRate": 44100,
+      "frames": 43679,
+      "seconds": 0.990453514739229,
+      "sources": [
+        {
+          "member": "hellagur/p_atk_falchion_n.wav",
+          "bundle": "p_atk_1.f46e27.ab"
+        }
+      ]
+    },
+    "8b66e8a55b710231e138985a273060d50fae04d033a03138327cb0758178cdf6.wav": {
+      "mime": "audio/wav",
+      "bytes": 30102,
+      "sha256": "8b66e8a55b710231e138985a273060d50fae04d033a03138327cb0758178cdf6",
+      "channels": 1,
+      "sampleRate": 44100,
+      "frames": 15029,
+      "seconds": 0.3407936507936508,
+      "sources": [
+        {
+          "member": "hellagur/p_imp_falchion_n.wav",
+          "bundle": "p_imp_1.3457ac.ab"
+        },
+        {
+          "member": "hellagur/p_imp_falchion_s.wav",
+          "bundle": "p_imp_0.5ce3d7.ab"
+        }
+      ]
+    },
+    "d44b5cf0d5747e8481f244f3e53bbfb599ad861c98cb075fe369f24565eb0603.wav": {
+      "mime": "audio/wav",
+      "bytes": 97064,
+      "sha256": "d44b5cf0d5747e8481f244f3e53bbfb599ad861c98cb075fe369f24565eb0603",
+      "channels": 1,
+      "sampleRate": 44100,
+      "frames": 48510,
+      "seconds": 1.1,
+      "sources": [
+        {
+          "member": "hellagur/p_atk_falchion_h.wav",
+          "bundle": "p_atk_1.f46e27.ab"
+        }
+      ]
+    },
+    "9eede9a7474516977a4b00c34cd5e686c00f4c5a57a827e9fb55a61f6728c820.wav": {
+      "mime": "audio/wav",
+      "bytes": 453724,
+      "sha256": "9eede9a7474516977a4b00c34cd5e686c00f4c5a57a827e9fb55a61f6728c820",
+      "channels": 2,
+      "sampleRate": 44100,
+      "frames": 113420,
+      "seconds": 2.5718820861678005,
+      "sources": [
+        {
+          "member": "hellagur/p_skill_huirenzhan.wav",
+          "bundle": "p_skill_7.d213ad.ab"
+        }
+      ]
+    },
+    "756f02c1a0d698c19fe3daf7f3575c236c83bfc35f117b75689edb5f11f9d9cd.wav": {
+      "mime": "audio/wav",
+      "bytes": 103998,
+      "sha256": "756f02c1a0d698c19fe3daf7f3575c236c83bfc35f117b75689edb5f11f9d9cd",
+      "channels": 1,
+      "sampleRate": 44100,
+      "frames": 51977,
+      "seconds": 1.1786167800453515,
+      "sources": [
+        {
+          "member": "hellagur/p_atk_falchion_s.wav",
+          "bundle": "p_atk_1.f46e27.ab"
+        }
+      ]
+    },
+    "a7bfb50245b8d00ddf7ae82ff76a135bd47ea5ac1326f40f633302b5ea80e65c.wav": {
+      "mime": "audio/wav",
+      "bytes": 12822,
+      "sha256": "a7bfb50245b8d00ddf7ae82ff76a135bd47ea5ac1326f40f633302b5ea80e65c",
+      "channels": 1,
+      "sampleRate": 44100,
+      "frames": 6389,
+      "seconds": 0.14487528344671202,
+      "sources": [
+        {
+          "member": "chongyue/p_atk_cypunch_n.wav",
+          "bundle": "p_atk_0.454a09.ab"
+        }
+      ]
+    },
+    "c61aee09f2a34a10beccb900b3a32e707d0b3d8bdb16a03992e9455b3ad74ad9.wav": {
+      "mime": "audio/wav",
+      "bytes": 71080,
+      "sha256": "c61aee09f2a34a10beccb900b3a32e707d0b3d8bdb16a03992e9455b3ad74ad9",
+      "channels": 1,
+      "sampleRate": 44100,
+      "frames": 35518,
+      "seconds": 0.8053968253968254,
+      "sources": [
+        {
+          "member": "chongyue/p_imp_cypunch_n.wav",
+          "bundle": "p_imp_2.637454.ab"
+        }
+      ]
+    },
+    "88a665dea663a3ddc6b7512c6daf0cff616094246cf4291e2598429764bbde78.wav": {
+      "mime": "audio/wav",
+      "bytes": 402144,
+      "sha256": "88a665dea663a3ddc6b7512c6daf0cff616094246cf4291e2598429764bbde78",
+      "channels": 2,
+      "sampleRate": 44100,
+      "frames": 100525,
+      "seconds": 2.2794784580498866,
+      "sources": [
+        {
+          "member": "chongyue/p_atk_cypunch_s1.wav",
+          "bundle": "p_atk_0.454a09.ab"
+        }
+      ]
+    },
+    "e3078f0f210bc8766819d3d79e0b3e4a942646157ec425d3ec8fdac874ba97b1.wav": {
+      "mime": "audio/wav",
+      "bytes": 116752,
+      "sha256": "e3078f0f210bc8766819d3d79e0b3e4a942646157ec425d3ec8fdac874ba97b1",
+      "channels": 1,
+      "sampleRate": 44100,
+      "frames": 58354,
+      "seconds": 1.3232199546485262,
+      "sources": [
+        {
+          "member": "chongyue/p_atk_cypunch_h.wav",
+          "bundle": "p_atk_0.454a09.ab"
+        }
+      ]
+    },
+    "8960385f8700301ab70535a0fb325d092d0a4738ce1ff4bb5f8a673f6ca98275.wav": {
+      "mime": "audio/wav",
+      "bytes": 267032,
+      "sha256": "8960385f8700301ab70535a0fb325d092d0a4738ce1ff4bb5f8a673f6ca98275",
+      "channels": 1,
+      "sampleRate": 44100,
+      "frames": 133494,
+      "seconds": 3.0270748299319727,
+      "sources": [
+        {
+          "member": "chongyue/p_imp_cypunch_h.wav",
+          "bundle": "p_imp_0.5ce3d7.ab"
+        }
+      ]
+    },
+    "c2c9249c3e1b8ba576d82e984a05e6c0452493c7c0e7ea908e90820f4183f5a5.wav": {
+      "mime": "audio/wav",
+      "bytes": 266020,
+      "sha256": "c2c9249c3e1b8ba576d82e984a05e6c0452493c7c0e7ea908e90820f4183f5a5",
+      "channels": 2,
+      "sampleRate": 44100,
+      "frames": 66494,
+      "seconds": 1.5078004535147391,
+      "sources": [
+        {
+          "member": "chongyue/p_imp_cypunch_d.wav",
+          "bundle": "p_imp_0.5ce3d7.ab"
+        }
+      ]
+    },
+    "db1bf2fd95771a38bda15a87ba75d61b8a62891ff128eb3f47a5c69f33f382ab.wav": {
+      "mime": "audio/wav",
+      "bytes": 105884,
+      "sha256": "db1bf2fd95771a38bda15a87ba75d61b8a62891ff128eb3f47a5c69f33f382ab",
+      "channels": 2,
+      "sampleRate": 44100,
+      "frames": 26460,
+      "seconds": 0.6,
+      "sources": [
+        {
+          "member": "chongyue/p_atk_cypunch_d.wav",
+          "bundle": "p_atk_0.454a09.ab"
+        }
+      ]
+    },
+    "1b8b5e327370f09f2043ccd666b44c0b2a8e161ccb99cca30206146c2bf16217.wav": {
+      "mime": "audio/wav",
+      "bytes": 524036,
+      "sha256": "1b8b5e327370f09f2043ccd666b44c0b2a8e161ccb99cca30206146c2bf16217",
+      "channels": 2,
+      "sampleRate": 44100,
+      "frames": 130998,
+      "seconds": 2.9704761904761905,
+      "sources": [
+        {
+          "member": "chongyue/p_atk_cypunch_sboost.wav",
+          "bundle": "p_atk_0.454a09.ab"
+        }
+      ]
+    },
+    "9f7fab58b20012bfdb97a051cbf4a0629d172d52fdbb1daa51c78056667838e0.wav": {
+      "mime": "audio/wav",
+      "bytes": 201094,
+      "sha256": "9f7fab58b20012bfdb97a051cbf4a0629d172d52fdbb1daa51c78056667838e0",
+      "channels": 1,
+      "sampleRate": 44100,
+      "frames": 100525,
+      "seconds": 2.2794784580498866,
+      "sources": [
+        {
+          "member": "chongyue/p_atk_cypunch_s.wav",
+          "bundle": "p_atk_0.454a09.ab"
+        }
+      ]
+    },
+    "cd76c17ae62216e5a86ce6ab838410258c49724d747545e3636bfd96f126c2aa.wav": {
+      "mime": "audio/wav",
+      "bytes": 153582,
+      "sha256": "cd76c17ae62216e5a86ce6ab838410258c49724d747545e3636bfd96f126c2aa",
+      "channels": 1,
+      "sampleRate": 44100,
+      "frames": 76769,
+      "seconds": 1.7407936507936508,
+      "sources": [
+        {
+          "member": "chongyue/p_imp_cypunch_h1.wav",
+          "bundle": "p_imp_1.3457ac.ab"
+        }
+      ]
+    },
+    "ad396c10c13232eb2ba4f24fe4598e226e2f1515f3a90beba1bfbe1c12abe3f2.wav": {
+      "mime": "audio/wav",
+      "bytes": 21812,
+      "sha256": "ad396c10c13232eb2ba4f24fe4598e226e2f1515f3a90beba1bfbe1c12abe3f2",
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 10884,
+      "seconds": 0.22675,
+      "sources": [
+        {
+          "member": "crownslayer/p_atk_asndgr_n.wav",
+          "bundle": "p_atk_4.68202a.ab"
+        }
+      ]
+    },
+    "2d51957072688acc3a8f3d5d307584cb5307b632a8ba40f2a874262a803894e9.wav": {
+      "mime": "audio/wav",
+      "bytes": 48930,
+      "sha256": "2d51957072688acc3a8f3d5d307584cb5307b632a8ba40f2a874262a803894e9",
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 24443,
+      "seconds": 0.5092291666666666,
+      "sources": [
+        {
+          "member": "crownslayer/p_imp_asndgr_n.wav",
+          "bundle": "p_imp_0.5ce3d7.ab"
+        }
+      ]
+    },
+    "f79fb54697fc8aa3d25a3c111782178886c5c8478b515d5c9d023b44ea8eda9c.wav": {
+      "mime": "audio/wav",
+      "bytes": 21812,
+      "sha256": "f79fb54697fc8aa3d25a3c111782178886c5c8478b515d5c9d023b44ea8eda9c",
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 10884,
+      "seconds": 0.22675,
+      "sources": [
+        {
+          "member": "crownslayer/p_atk_asndgr_d.wav",
+          "bundle": "p_atk_4.68202a.ab"
+        }
+      ]
+    },
+    "438880a5a99e37bb0776761bacace872d3c9d102e7d535c7e3b65b307758d53b.wav": {
+      "mime": "audio/wav",
+      "bytes": 74582,
+      "sha256": "438880a5a99e37bb0776761bacace872d3c9d102e7d535c7e3b65b307758d53b",
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 37269,
+      "seconds": 0.7764375,
+      "sources": [
+        {
+          "member": "crownslayer/p_imp_asndgr_d.wav",
+          "bundle": "p_imp_0.5ce3d7.ab"
+        }
+      ]
+    },
+    "54917d4c0f4e53ac71bbcf8dc8e67815cdc128d4d76a27dff32de8fa087135ff.wav": {
+      "mime": "audio/wav",
+      "bytes": 625888,
+      "sha256": "54917d4c0f4e53ac71bbcf8dc8e67815cdc128d4d76a27dff32de8fa087135ff",
+      "channels": 2,
+      "sampleRate": 48000,
+      "frames": 156461,
+      "seconds": 3.2596041666666666,
+      "sources": [
+        {
+          "member": "crownslayer/p_skill_asndgrbm.wav",
+          "bundle": "p_skill_16.c7a2d5.ab"
+        }
+      ]
+    },
+    "489530a5b492e5a6959f2e3926a79d3bf9296c9956d892120f6a0b562bf33e57.wav": {
+      "mime": "audio/wav",
+      "bytes": 132444,
+      "sha256": "489530a5b492e5a6959f2e3926a79d3bf9296c9956d892120f6a0b562bf33e57",
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 66200,
+      "seconds": 1.3791666666666667,
+      "sources": [
+        {
+          "member": "crownslayer/p_atk_asndgrbm.wav",
+          "bundle": "p_atk_4.68202a.ab"
+        }
+      ]
+    },
+    "2ff719b0451dc8c6ca03e77f878a11e79507a1cce237bcf0add9a16c3cb9b362.wav": {
+      "mime": "audio/wav",
+      "bytes": 248032,
+      "sha256": "2ff719b0451dc8c6ca03e77f878a11e79507a1cce237bcf0add9a16c3cb9b362",
+      "channels": 2,
+      "sampleRate": 48000,
+      "frames": 61997,
+      "seconds": 1.2916041666666667,
+      "sources": [
+        {
+          "member": "crownslayer/p_imp_asndgrbm.wav",
+          "bundle": "p_imp_2.637454.ab"
+        }
+      ]
+    },
+    "e5a1b733d7e4c3e597086d7683d5d7cf337aa973d63893219633b834e94ddd0e.wav": {
+      "mime": "audio/wav",
+      "bytes": 411052,
+      "sha256": "e5a1b733d7e4c3e597086d7683d5d7cf337aa973d63893219633b834e94ddd0e",
+      "channels": 2,
+      "sampleRate": 48000,
+      "frames": 102752,
+      "seconds": 2.1406666666666667,
+      "sources": [
+        {
+          "member": "crownslayer/p_skill_asndgrsmk.wav",
+          "bundle": "p_skill_16.c7a2d5.ab"
+        }
+      ]
+    },
+    "aaa63b2026bab39055c8553f8f92af11c8379308c4074df4841e92940b802f12.wav": {
+      "mime": "audio/wav",
+      "bytes": 118128,
+      "sha256": "aaa63b2026bab39055c8553f8f92af11c8379308c4074df4841e92940b802f12",
+      "channels": 2,
+      "sampleRate": 48000,
+      "frames": 29521,
+      "seconds": 0.6150208333333333,
+      "sources": [
+        {
+          "member": "crownslayer/p_imp_asndgrsmk.wav",
+          "bundle": "p_imp_3.5b68ea.ab"
+        }
+      ]
+    },
+    "ca7173a70f9d4e02a07dfdd1944b3ae199a98a423e2b9b260815600812dd583e.wav": {
+      "mime": "audio/wav",
+      "bytes": 90512,
+      "sha256": "ca7173a70f9d4e02a07dfdd1944b3ae199a98a423e2b9b260815600812dd583e",
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 45234,
+      "seconds": 0.942375,
+      "sources": [
+        {
+          "member": "crownslayer/p_atk_asndgrflh.wav",
+          "bundle": "p_atk_4.68202a.ab"
+        }
+      ]
+    }
+  },
+  "clipCount": 42,
+  "uniqueFiles": 38,
+  "uniqueBytes": 5591862
+}

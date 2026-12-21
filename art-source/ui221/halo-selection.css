@@ -1,0 +1,131 @@
+/* The upper gallery of the basilica. No animation or additional rendering
+   surfaces. Keep the actual portrait and E2 art independent. */
+@layer chapel221 {
+html.ui221 #select {
+  --metal:#ecd29c; --line221:#e5c99258; --cut:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%);
+  --u-line:#415363;--u-panel:#132337;--u-raised:#20364c;--u-sub:#b7cad8;
+  --face221:linear-gradient(118deg,#1e344acc,#102032ee);
+  background:
+   linear-gradient(0deg,#071322 0%,#0b1b2cdc 26%,#081527be 62%,#0c1f32d0 90%,#071426de),
+   radial-gradient(ellipse at 58% 4%,#e4ba7e54,transparent 36%),
+   var(--field221,var(--truss221)) center 30% / cover no-repeat,#0c1c30!important;
+  background-blend-mode:normal,normal,normal!important;
+}
+html.ui221:not(.industrial20):not(.champion23) #select{--u-accent:#7ff0dc}
+html.ui221 #select > h2,html.ui221 #select #mobileSelectHead152 {
+  border-color:var(--line221)!important;
+  background:linear-gradient(90deg,#0d1d304d,transparent,#09192a3d)!important;
+}
+html.ui221:not(.mobile149o) #select > h2::before {
+  content:""!important;position:absolute!important;inset:0 0 0 0!important;pointer-events:none!important;
+  background:var(--truss221) 44% 100% / auto 110% no-repeat!important;opacity:.18!important;
+  mask-image:linear-gradient(90deg,transparent 20%,black 39%,transparent 61%)!important;z-index:-1!important;
+}
+html.ui221:not(.mobile149o) #select > h2::after {
+  content:""!important;position:absolute!important;bottom:-7px!important;left:0!important;right:auto!important;top:auto!important;width:290px!important;height:14px!important;pointer-events:none!important;
+  background:var(--divider221) 0 0/100% 100% no-repeat!important;filter:drop-shadow(0 0 5px #ffd67e66)!important;
+}
+html.ui221 #select #uSeal221{filter:drop-shadow(0 0 9px #ffd79d6b)!important;color:#ffdf9e!important}
+html.ui221 #select #uTitle221 b{font-family:"STZhongsong","SimSun","Songti SC",serif!important;font-weight:900!important;letter-spacing:.095em!important;text-shadow:0 3px 7px #021426b0!important}
+html.ui221 #select #uTitle221 small{color:var(--metal)!important;font:600 clamp(10px,.84vw,14px) Georgia,serif!important;letter-spacing:.17em!important}
+html.ui221 #select :is(h2,#mobileSelectHead152) :is(button,select),html.ui221 #select :is(#uQuery221,#uFavorites221){
+  background:linear-gradient(120deg,#132338eb,#081727ca)!important;border-color:#d6ccaa4a!important;box-shadow:0 1px #f7da9714 inset!important;
+}
+html.ui221 #select h2 button svg{color:var(--metal)!important}
+html.ui221 #select :is(h2,#mobileSelectHead152) button:hover,html.ui221 #select #uQuery221:focus-within,html.ui221 #select #uFavorites221[aria-pressed=true] {
+  color:#fff2d3!important;border-color:var(--metal)!important;background:linear-gradient(110deg,#4c4537,#1f2935)!important;
+}
+html.ui221 #select #uFavorites221[aria-pressed=true] svg{fill:var(--metal)!important}
+html.ui221 #select #uRoles221 button{color:#d4e2eb!important;text-shadow:0 1px 5px #031328!important}
+html.ui221 #select #uRoles221 button[aria-pressed=true]{
+  background:linear-gradient(0deg,color-mix(in srgb,var(--u-accent) 28%,#13203590),#101e2c22)!important;
+  color:var(--u-accent)!important;box-shadow:0 -4px 20px #aeeaff0a inset!important;
+}
+@media (min-width:1280px) {
+ html.ui221:not(.mobile149o) #select #uRoles221 button{padding:0 clamp(7px,.65vw,14px)!important;display:flex!important;align-items:center!important;gap:6px!important}
+ html.ui221:not(.mobile149o) #uRoles221 button::before{content:''!important;background:currentColor!important;mask:var(--sigil221) center/contain no-repeat!important;width:16px!important;height:16px!important;opacity:.93!important;pointer-events:none!important}
+}
+@media(min-width:1280px) and (max-width:1420px){
+ html.ui221:not(.mobile149o) #select #uRoles221 button{padding-inline:5px!important;gap:4px!important}
+ html.ui221:not(.mobile149o) #select #uRoles221 button::before{width:14px!important;height:14px!important}
+}
+html.ui221 #select #uQuery221{min-width:0!important}
+html.ui221 #select #uRoles221{flex-shrink:0!important;max-width:calc(100% - 225px)!important}
+html.ui221.mobile149o #select #uRoles221{flex-shrink:1!important;max-width:none!important}
+/* Each roster entry is a continuous illustrated card. Reserve the low band for type. */
+html.ui221 #selectCards .heroCard {
+ --foil221:#7db8d5; --shade221:#1d3951;
+ border:1px solid #adc6cd62!important;border-radius:2px!important;
+ background:linear-gradient(140deg,var(--shade221),#0d1d30 92%)!important;
+ box-shadow:0 4px 10px #0004!important;
+}
+html.ui221 #selectCards .heroCard:nth-child(4n+2){--foil221:#ddc3a3;--shade221:#403443}
+html.ui221 #selectCards .heroCard:nth-child(4n+3){--foil221:#c4c1ed;--shade221:#303550}
+html.ui221 #selectCards .heroCard:nth-child(4n){--foil221:#91cec9;--shade221:#1b3e45}
+html.ui221 #selectCards .heroCard .portraitFrame19{
+  position:absolute!important;inset:0 0 auto!important;height:calc(100% - 24px)!important;
+  background:radial-gradient(ellipse at 49% 60%,color-mix(in srgb,var(--foil221) 76%,transparent),transparent 74%),
+             linear-gradient(121deg,transparent 28%,#ffffff13 28% 48%,transparent 48%),linear-gradient(156deg,var(--shade221),#132134)!important;
+  z-index:-1!important;
+}
+html.ui221 #selectCards .heroCard .portraitFrame19::before{
+  content:""!important;position:absolute!important;inset:0!important;pointer-events:none!important;
+  background:var(--rose221) center 21% / 124% auto no-repeat!important;opacity:.36!important;
+}
+html.ui221 #selectCards .heroCard .portraitFrame19::after{
+ background:linear-gradient(0deg,#112034 0%,#112034a8 11%,transparent 33%)!important;
+}
+html.ui221 #selectCards .heroCard .portraitFrame19 img.nativeAvatar1511{position:relative!important;z-index:0!important;filter:drop-shadow(0 3px 5px #07152866)!important}
+html.ui221 #selectCards .heroCard .hcName{color:#fffaf0!important;text-shadow:0 2px 5px #000,0 0 9px #031324!important}
+html.ui221 #selectCards .heroCard .hcRole{color:#bfced8!important}
+html.ui221 #selectCards .heroCard .prtsIndex{color:#f9dfb2!important;background:#091527ce!important;padding:4px 6px!important;border-right:1px solid #efdda532!important;border-bottom:1px solid #efdda532!important}
+html.ui221 #selectCards .heroCard:is(:hover,:focus-visible){border-color:var(--metal)!important}
+html.ui221 #selectCards .heroCard.sel{
+  --shade221:color-mix(in srgb,var(--u-accent) 45%,#0d2434);--foil221:var(--u-accent);
+  border-color:var(--u-accent)!important;box-shadow:0 0 0 1px var(--u-accent) inset,0 0 16px var(--u-halo)!important;
+}
+html.ui221 #selectCards .heroCard.sel::before{content:""!important;inset:0!important;position:absolute!important;box-shadow:0 0 0 1px var(--u-accent) inset,0 -19px 26px var(--u-halo) inset!important;pointer-events:none!important;z-index:1!important}
+html.ui221 #selectCards .heroCard.sel .hcName{color:var(--u-accent)!important}
+@media(min-height:670px){
+ html.ui221:not(.mobile149o) #select #selectCards{--gap221:clamp(7px,.68vw,12px);grid-auto-rows:max(108px,calc((100% - 2 * var(--gap221)) / 3))!important;gap:var(--gap221)!important}
+}
+html.ui221.mobile149o #selectCards .heroCard .portraitFrame19{height:calc(100% - 16px)!important}
+html.ui221 #select #selDetail{
+  background:linear-gradient(130deg,#172d42f7,#0a182afa)!important;
+  border-color:#e5c68873!important;box-shadow:0 10px 28px #03102077,0 2px 0 #c8b080 inset!important;
+}
+html.ui221 #uBanner221{
+  background:var(--rose221) 58% 45% / auto 115% no-repeat,
+   radial-gradient(circle at 55% 42%,#b3a681,#416577 38%,#15293e 77%)!important;
+}
+html.ui221:not(.mobile149o) #uBanner221{height:clamp(172px,28vh,355px)!important}
+html.ui221 #uBanner221::before{background:linear-gradient(0deg,#0d1e30 0%,#09172b99 22%,transparent 57%),linear-gradient(120deg,#0c172e80,transparent 55%)!important}
+html.ui221 #uBanner221::after{content:""!important;position:absolute!important;inset:0!important;pointer-events:none!important;box-shadow:inset 0 2px var(--metal)!important}
+html.ui221 #selDetail .ddName{font-family:"STZhongsong","SimSun",serif!important;letter-spacing:.07em!important;color:#fff5de!important;text-shadow:0 2px 6px #040d1d!important}
+html.ui221 #selDetail img.big{border-color:var(--metal)!important;box-shadow:0 0 0 3px #0b1926aa,0 0 0 4px #efd48f59!important}
+html.ui221 #selDetail .ddSec{
+ background:linear-gradient(95deg,#d4a96a25,transparent 80%)!important;color:var(--metal)!important;border-color:var(--metal)!important;letter-spacing:.17em!important
+}
+html.ui221 #selDetail .recommendPreview17 img{background:linear-gradient(124deg,#263648,#0e1b29)!important;border-color:#cda66b78!important}
+html.ui221 #select :is(#summonPick,#mobilePrep152 button){background:linear-gradient(90deg,#1a3044ed,#0a1729ed)!important;border-color:#a8bed646!important}
+html.ui221 #select #summonPick{border-left:2px solid #efcf96!important}
+html.ui221 #select button.mapCard17{
+ background:linear-gradient(105deg,#061325fa,#08162c9c 58%,transparent),linear-gradient(0deg,#08132485,transparent 63%),var(--art221) center center/cover!important;
+ border-color:#d7c09061!important;box-shadow:0 3px 8px #0003!important;
+}
+html.ui221 #select button.mapCard17:is(.selected,:hover){
+ border-color:var(--u-accent)!important;box-shadow:0 0 0 1px var(--u-accent) inset,0 0 22px var(--u-halo) inset!important
+}
+html.ui221 #select #hex206-entry{
+ background:linear-gradient(110deg,#271f36fc,#25203444 62%,#8e604c42),var(--rose221) 84% 42% / auto 209% no-repeat,linear-gradient(108deg,#21203c,#755040)!important;
+ border-color:#dbb681a1!important;
+}
+html.ui221 #select .prtsSelectActions>button{background:var(--face221)!important;border-color:#abbaca66!important}
+html.ui221 #select .prtsSelectActions>button:is(:hover,:focus-visible){border-color:var(--metal)!important}
+html.ui221 #select .prtsSelectActions #draftQuick149s{color:var(--u-accent)!important;background:linear-gradient(110deg,#102134,var(--u-halo)),#0d1a2a!important;border-color:var(--u-accent)!important}
+html.ui221 #select .prtsSelectActions #startBtn{
+ color:#162133!important;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px)!important;
+ background:linear-gradient(117deg,transparent 67%,#fffbdf47 67% 73%,transparent 73% 75%,#fff6d528 75% 77%,transparent 77%),linear-gradient(112deg,#d7ac70,#ffeaad 56%,#e4bb78)!important;
+ border-color:#fbe6aa!important;box-shadow:inset 0 0 0 3px #edcc86,inset 0 0 0 4px #997747ab!important;
+}
+}

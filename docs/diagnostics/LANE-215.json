@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "id": "LANE-215",
+  "version": "2.0.13",
+  "status": "controlled-comparisons-complete-original-match-unverified",
+  "scope": [
+    {"id": "LANE-215-RULES", "text": "核对正式版离线与权威内核的红蓝干员属性、基础兵线、防御塔和援军规则。"},
+    {"id": "LANE-215-WAVES", "text": "在两张 5V5 地图上关闭干员干预，观察中路外塔、二塔及高地塔的实际推进顺序。"},
+    {"id": "LANE-215-ROSTER", "text": "在同一地图固定分路和随机种子，将两套阵容整体换边，记录中路塔的首个损失。"}
+  ],
+  "source": "docs/releases/2.0.13-source.json",
+  "sourceSHA256": "a345de4f23f961e83badba29a354ef2ed0b341268dc003828a1373e11a857545",
+  "reportedMatch": {"evidence": "用户提供的聊天截图与录像缩略图", "video": "2026-12-02 22-49-52.mp4", "reviewedVideo": false, "map": null, "mode": null, "version": null},
+  "fingerprint": {
+    "serverCore": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+    "offlineCore": "0746a3e6c2783e5ec1d5fcb39856faa7e6017061e7e935d37ade01300cba1c7d",
+    "config": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd"
+  },
+  "rules": "两套内核分别核对39名可出场干员1、9、18级的18项属性。三图同类建筑、0/6/15分钟生成的同兵种与经济规则均未检出固定阵营加成。",
+  "waves": {
+    "setup": "两张5V5地图，每张3场自然出兵、1场仅互换小兵队列顺序。保留完整三路、野区与防御塔，无干员。自然场前20分钟的不同种子轨迹重合，不能据此估算胜率。",
+    "sanctuary": "30:00结束。红在24:07.90拆掉蓝中高地塔，红中外塔截至30:00剩853/3750。",
+    "kazimierz": "红在20:43.75先拆蓝中外塔。蓝在26:45.40、28:25.75、29:20.15连拆红中三塔，29:54.05摧毁红方基地，自身仅丢一座中塔。",
+    "allLanesAtFirstHighGroundHit": "卡西米尔无人长局在28:56.90蓝方第一次打到红方中高地塔，此刻统计整张图蓝方已拆6塔，红方已拆2塔（中、上各一座）。",
+    "order": "只交换同波双方小兵在更新队列中的位置，两图第一波中路首个命中方都反转，塔血轨迹也随之变化。"
+  },
+  "roster": {
+    "allLanesHighGround": "用相同种子21502重跑正反两局，核对原来的全部20个分钟快照与中高地事件。艾雅法拉阵容在红方时，首次打到中高地的7:24.55全图拆塔蓝0红2，8:43.00拆掉时蓝0红4。在蓝方时，9:01.20首次打到红中高地，全图蓝4红0，9:59.00拆掉时蓝5红0。全图只统计防御塔。",
+    "setup": "圣堂遗迹；正式服务器内核20Hz；十个AI，固定五个分路。每个种子正反两场，各到10:00。仅用中塔受击和倒塔比较推进，不折算成对局胜率。",
+    "team1": [
+      "乌尔比安",
+      "伊内丝",
+      "逻各斯",
+      "新约能天使",
+      "赛雷娅"
+    ],
+    "team2": [
+      "左乐",
+      "阿斯卡伦",
+      "艾雅法拉",
+      "提丰",
+      "淬羽赫默"
+    ],
+    "firstMidTower": "以艾雅法拉为中单的队伍四场均先拆对方中外塔。种子21501在红/蓝方首拆用时分别326.55/302.85秒；种子21502分别253.15/246.95秒。到10分钟两个种子分别拆了两座、三座中塔，对手各自零座。"
+  },
+  "reinforcement": "双方各75费用且均有存活AI时，46.05秒全AI队花50费用预约强化兵线，有真人的一方为真人预留费用。真人换边后购买方互换。",
+  "limits": [
+    "未取得投稿录像，地图、版本、双方阵容、实际玩家操作与援军购买情况均未知。",
+    "核心内模拟不等于线上对局回放。两组换边对照与两张地图的无人兵线不能代表全角色全地图的阵营胜率。"
+  ],
+  "next": "取得原录像或游戏回放后，以中路第一座外塔首次受击前后的兵种、援军购买和干员参战记录定位该局。",
+  "evidence": [
+    {"path":"reports/lane215/roster/highground-21502-0.json","sha256":"36e01a171951a1267589ad2cfd168f1a134940cf53e0a09c7dc219d8835eefc7"},
+    {"path":"reports/lane215/roster/highground-21502-1.json","sha256":"67f17eb254d8874cb181a0158c5ef4ce90e228b144c2dc7e6dd0b6c3bcb2f951"},
+    {"path":"reports/lane215/roster/highground.cjs","sha256":"8c5bf12fedfdeca0e9f384e7eac47891ddf93efb07831f6142427bf071c76277"},
+    {"path":"reports/lane215/roster/README.md","sha256":"5206a4c0882a6797d0ddeafd5c1b108588a767b25ddd7f5d7f312b00fa091f51"},
+    {
+      "path": "reports/lane215/roster/21501-0.json",
+      "sha256": "3a501a4fff65e47f60ff6d448e40aa15f9ca2ee6755c8a938da9eac98d1c1b0f"
+    },
+    {
+      "path": "reports/lane215/roster/21501-1.json",
+      "sha256": "f49db20f4746f24cae5e1ab78c175766c9358e8455d6dfe993991460f22608d0"
+    },
+    {
+      "path": "reports/lane215/roster/21502-0.json",
+      "sha256": "41cb03d77dc820f50204aa0a57ddb2bb95a9336b232239751af4eea8081452f9"
+    },
+    {
+      "path": "reports/lane215/roster/21502-1.json",
+      "sha256": "768d2a2ff262ad2f4d24dbada992d2ce0077d5e73c8810aa1987d5fe23ce959a"
+    },
+    {
+      "path": "reports/lane215/roster/swap.cjs",
+      "sha256": "a4d7f3d75034c04d01af2f943bcd4a71a20d4c7ffba06bf3964cb2b918756fe5"
+    },
+    {
+      "path": "reports/lane215/rules/check.cjs",
+      "sha256": "d6a2d5b4014afec7e29e6390289ee6c88e95ab6e07ce6e8c23d9ce0fd5194eeb"
+    },
+    {
+      "path": "reports/lane215/rules/rules.json",
+      "sha256": "62e976e216cab0abf80dd8ba3e2fac2b9b66c5caa5eed9b08ce1ab2ae5c77931"
+    },
+    {
+      "path": "reports/lane215/waves/pure-waves.cjs",
+      "sha256": "3f40dc63bcee0ca8375d5990b6188625c9d0167c014eeb3bc8bafc91d9ff923c"
+    },
+    {
+      "path": "reports/lane215/waves/sanctuary-forest-185-natural-1200s-seed51-f36695259bea.json",
+      "sha256": "a8c4ca69683df069f4197d7abdf8fbac1cf8250e21fa6638ea674f5a9a449bbc"
+    },
+    {
+      "path": "reports/lane215/waves/sanctuary-forest-185-natural-1200s-seed913-f36695259bea.json",
+      "sha256": "1aba5be715916f663d09c18ebabdfe35885140d379d1d89fad9a93950b5857df"
+    },
+    {
+      "path": "reports/lane215/waves/sanctuary-forest-185-natural-1800s-seed20261202-f36695259bea.json",
+      "sha256": "50056b5476375fc194252574232290a17596d113ef78be2d341b9a9f98f53b20"
+    },
+    {
+      "path": "reports/lane215/waves/sanctuary-forest-185-reverse-1200s-seed51-f36695259bea.json",
+      "sha256": "24b317ad89ef452569d0b8a084b4180e06b871ccb836d6669a3b8bfb94f0bad9"
+    },
+    {
+      "path": "reports/lane215/waves/summary.md",
+      "sha256": "a7fecf77a6fc41352391e3ebb9aea5a3432cbf90df54298a6db14f8a3574a9d3"
+    },
+    {
+      "path": "reports/lane215/waves/summoners-rift-14-1-natural-1200s-seed51-f36695259bea.json",
+      "sha256": "a723b71f8fdc5a7b76fe1bd2af0b662f7617dc3ccadc1862b2cf22b78b9a28ee"
+    },
+    {
+      "path": "reports/lane215/waves/summoners-rift-14-1-natural-1200s-seed913-f36695259bea.json",
+      "sha256": "79e74c1f387dc4b82c95c0d29021ef48c6a3d997c4a55223984879bd6aadf545"
+    },
+    {
+      "path": "reports/lane215/waves/summoners-rift-14-1-natural-1800s-seed20261202-f36695259bea.json",
+      "sha256": "fbe8b94a7fc3bde30146a4d4e45ff2b2671bda1948ce20332f545cb40785e7c2"
+    },
+    {
+      "path": "reports/lane215/waves/summoners-rift-14-1-reverse-1200s-seed51-f36695259bea.json",
+      "sha256": "b5a372687c6723f09e172d4cd2a34833c41b9b0b0220cf08829783c45eee50b8"
+    }
+  ]
+}

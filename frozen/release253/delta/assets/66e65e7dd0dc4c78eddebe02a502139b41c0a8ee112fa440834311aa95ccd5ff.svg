@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128">
+<title>治疗</title>
+<defs>
+<linearGradient id="base" x2="0" y2="1"><stop stop-color="#1c1a1d"/><stop offset=".74" stop-color="#3c393b"/><stop offset="1" stop-color="#615e60"/></linearGradient>
+<linearGradient id="color" x2=".15" y2="1"><stop stop-color="#047665"/><stop offset=".58" stop-color="#0cc482"/><stop offset="1" stop-color="#7cee8c"/></linearGradient>
+<filter id="lift" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.2"/></filter>
+<g id="glyph"><path d="M51 25H77V46H98V72H77V94H51V72H30V46H51Z"/>
+   <path d="M11 56C18 80 47 74 62 105L51 94Q37 85 26 83L45 94Q53 98 58 112C30 109 10 88 11 56ZM117 56C110 80 81 74 66 105L77 94Q91 85 102 83L83 94Q75 98 70 112C98 109 118 88 117 56Z"/>
+   <path d="M21 23 25 7 29 23 43 27 29 31 25 46 21 31 7 27ZM95 23 98 13 101 23 111 26 101 29 98 39 95 29 85 26ZM64 105 71 113 64 122 57 113Z"/></g>
+</defs>
+<path fill="url(#base)" d="M0 0H128V128H0Z"/>
+<path fill="url(#color)" d="M64 0 119 32V97L64 128 9 97V32Z"/>
+   <path fill="#e3ffb1" opacity=".36" d="M64 0 89 15 89 95 64 128ZM9 32 28 21 28 104 9 80Z"/>
+   <path fill="#064a4b" opacity=".56" d="M0 89 64 128 128 89 128 118 66 128H22ZM64 103 104 79 104 30 64 8 115 31 115 87Z"/>
+   <path fill="#4fe9a0" d="M0 17 38 0H50L0 27ZM128 110 93 128H78L128 101Z"/>
+<use href="#glyph" opacity=".65" transform="translate(0 3)" filter="url(#lift)"/>
+<use href="#glyph" fill="#fff"/>
+</svg>

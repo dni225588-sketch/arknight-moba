@@ -1,0 +1,149 @@
+/* Cathedral windows, a compass star and folded wings. The framing only
+   paints the existing panel surfaces. All original hit regions stay live. */
+@layer haloPanels221 {
+ html.ui221 {
+   --hp-rosette:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22240%22%20height%3D%22240%22%20viewBox%3D%220%200%20240%20240%22%20fill%3D%22none%22%20stroke%3D%22%23e5c58d%22%3E%3Cg%20transform%3D%22translate(120%20120)%22%20stroke-width%3D%221.05%22%3E%3Ccircle%20r%3D%22113%22%2F%3E%3Ccircle%20r%3D%22109%22%2F%3E%3Ccircle%20r%3D%2291%22%2F%3E%3Ccircle%20r%3D%2284%22%2F%3E%3Ccircle%20r%3D%2256%22%2F%3E%3Ccircle%20r%3D%2231%22%2F%3E%3Ccircle%20r%3D%2224%22%2F%3E%3Cg%20transform%3D%22rotate(0)%22%3E%3Cpath%20d%3D%22M0-119%204-108%200-97%20-4-108Z%20M0-85%20Q26-58%200-33%20Q-26-58%200-85Z%20M0-91%20V-27%20M12-95%20L19-81%22%2F%3E%3Cpath%20d%3D%22M0-78%20Q14-56%200-47%20Q-14-56%200-78Z%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22rotate(30)%22%3E%3Cpath%20d%3D%22M0-119%204-108%200-97%20-4-108Z%20M0-85%20Q26-58%200-33%20Q-26-58%200-85Z%20M0-91%20V-27%20M12-95%20L19-81%22%2F%3E%3Cpath%20d%3D%22M0-78%20Q14-56%200-47%20Q-14-56%200-78Z%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22rotate(60)%22%3E%3Cpath%20d%3D%22M0-119%204-108%200-97%20-4-108Z%20M0-85%20Q26-58%200-33%20Q-26-58%200-85Z%20M0-91%20V-27%20M12-95%20L19-81%22%2F%3E%3Cpath%20d%3D%22M0-78%20Q14-56%200-47%20Q-14-56%200-78Z%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22rotate(90)%22%3E%3Cpath%20d%3D%22M0-119%204-108%200-97%20-4-108Z%20M0-85%20Q26-58%200-33%20Q-26-58%200-85Z%20M0-91%20V-27%20M12-95%20L19-81%22%2F%3E%3Cpath%20d%3D%22M0-78%20Q14-56%200-47%20Q-14-56%200-78Z%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22rotate(120)%22%3E%3Cpath%20d%3D%22M0-119%204-108%200-97%20-4-108Z%20M0-85%20Q26-58%200-33%20Q-26-58%200-85Z%20M0-91%20V-27%20M12-95%20L19-81%22%2F%3E%3Cpath%20d%3D%22M0-78%20Q14-56%200-47%20Q-14-56%200-78Z%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22rotate(150)%22%3E%3Cpath%20d%3D%22M0-119%204-108%200-97%20-4-108Z%20M0-85%20Q26-58%200-33%20Q-26-58%200-85Z%20M0-91%20V-27%20M12-95%20L19-81%22%2F%3E%3Cpath%20d%3D%22M0-78%20Q14-56%200-47%20Q-14-56%200-78Z%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22rotate(180)%22%3E%3Cpath%20d%3D%22M0-119%204-108%200-97%20-4-108Z%20M0-85%20Q26-58%200-33%20Q-26-58%200-85Z%20M0-91%20V-27%20M12-95%20L19-81%22%2F%3E%3Cpath%20d%3D%22M0-78%20Q14-56%200-47%20Q-14-56%200-78Z%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22rotate(210)%22%3E%3Cpath%20d%3D%22M0-119%204-108%200-97%20-4-108Z%20M0-85%20Q26-58%200-33%20Q-26-58%200-85Z%20M0-91%20V-27%20M12-95%20L19-81%22%2F%3E%3Cpath%20d%3D%22M0-78%20Q14-56%200-47%20Q-14-56%200-78Z%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22rotate(240)%22%3E%3Cpath%20d%3D%22M0-119%204-108%200-97%20-4-108Z%20M0-85%20Q26-58%200-33%20Q-26-58%200-85Z%20M0-91%20V-27%20M12-95%20L19-81%22%2F%3E%3Cpath%20d%3D%22M0-78%20Q14-56%200-47%20Q-14-56%200-78Z%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22rotate(270)%22%3E%3Cpath%20d%3D%22M0-119%204-108%200-97%20-4-108Z%20M0-85%20Q26-58%200-33%20Q-26-58%200-85Z%20M0-91%20V-27%20M12-95%20L19-81%22%2F%3E%3Cpath%20d%3D%22M0-78%20Q14-56%200-47%20Q-14-56%200-78Z%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22rotate(300)%22%3E%3Cpath%20d%3D%22M0-119%204-108%200-97%20-4-108Z%20M0-85%20Q26-58%200-33%20Q-26-58%200-85Z%20M0-91%20V-27%20M12-95%20L19-81%22%2F%3E%3Cpath%20d%3D%22M0-78%20Q14-56%200-47%20Q-14-56%200-78Z%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22rotate(330)%22%3E%3Cpath%20d%3D%22M0-119%204-108%200-97%20-4-108Z%20M0-85%20Q26-58%200-33%20Q-26-58%200-85Z%20M0-91%20V-27%20M12-95%20L19-81%22%2F%3E%3Cpath%20d%3D%22M0-78%20Q14-56%200-47%20Q-14-56%200-78Z%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M0-34%205-6%2034%200%205%206%200%2034%20-5%206%20-34%200%20-5-6Z%22%20fill%3D%22%23dcbc84%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+   --hp-star:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2286%22%20height%3D%2286%22%20viewBox%3D%220%200%2086%2086%22%20fill%3D%22none%22%20stroke%3D%22%23e5c58d%22%3E%3Cg%20transform%3D%22translate(43%2043)%22%3E%3Ccircle%20r%3D%2233%22%20stroke-opacity%3D%22.52%22%2F%3E%3Ccircle%20r%3D%2230%22%2F%3E%3Ccircle%20r%3D%2221%22%20stroke-opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M0-40%206-22%200-16%20-6-22Z%20M0%2040%206%2022%200%2016%20-6%2022Z%20M-41%200%20-28%20-3%20-18%200%20-28%203Z%20M41%200%2028%20-3%2018%200%2028%203Z%22%2F%3E%3Cpath%20d%3D%22M0-27%204-6%2016-16%206-4%2026%200%206%204%2016%2016%204%206%200%2027%20-4%206%20-16%2016%20-6%204%20-26%200%20-6-4%20-16-16%20-4-6Z%22%20fill%3D%22%23efd49c%22%2F%3E%3Cpath%20d%3D%22M0-9%205%200%200%209%20-5%200Z%22%20fill%3D%22%231a3040%22%2F%3E%3Cpath%20d%3D%22M-35-17%20L-24-24%20-17-35%20M35-17%20L24-24%2017-35%20M-35%2017%20L-24%2024%20-17%2035%20M35%2017%20L24%2024%2017%2035%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+   --hp-wings:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22346%22%20height%3D%2278%22%20viewBox%3D%220%200%20346%2078%22%20fill%3D%22none%22%20stroke%3D%22%23e5c58d%22%3E%3Cg%20transform%3D%22translate(173%2039)%22%3E%3Cg%20transform%3D%22%22%3E%3Cpath%20d%3D%22M53-4%2066-17%20158-17%20129-12%2073-12%2065-4%2067%200%2072-5%20124-5%20110-1%2078-1%2069%207%2079%207%2093%207%2080%2012%2072%2012%2063%2020%2058%2013Z%22%20fill%3D%22%23dcb878%22%20fill-opacity%3D%22.28%22%2F%3E%3Cpath%20d%3D%22M59-23%20H137%20M63%2023%20H103%20L131%2014%20H164%20M105-10%20H152%22%20stroke-opacity%3D%22.58%22%2F%3E%3Cpath%20d%3D%22M46-1%2049-6%2052-1%2049%204Z%20M133%2014%20137%2011%20141%2014%20137%2017Z%22%20fill%3D%22%23e5c58d%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22scale(-1%201)%22%3E%3Cpath%20d%3D%22M53-4%2066-17%20158-17%20129-12%2073-12%2065-4%2067%200%2072-5%20124-5%20110-1%2078-1%2069%207%2079%207%2093%207%2080%2012%2072%2012%2063%2020%2058%2013Z%22%20fill%3D%22%23dcb878%22%20fill-opacity%3D%22.28%22%2F%3E%3Cpath%20d%3D%22M59-23%20H137%20M63%2023%20H103%20L131%2014%20H164%20M105-10%20H152%22%20stroke-opacity%3D%22.58%22%2F%3E%3Cpath%20d%3D%22M46-1%2049-6%2052-1%2049%204Z%20M133%2014%20137%2011%20141%2014%20137%2017Z%22%20fill%3D%22%23e5c58d%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M-54%2030%20H-6%20L0%2025%206%2030%20H54%20M-54-30%20H-6%20L0-25%206-30%20H54%22%20stroke-opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M0-29%203-32%200-35%20-3-32Z%20M0%2029%203%2032%200%2035%20-3%2032Z%22%20fill%3D%22%23e5c58d%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+   --hp-panel:linear-gradient(112deg,#182f40 0%,#102335 47%,#0b1929 100%);
+   --hp-edge:color-mix(in srgb,var(--u-gold) 39%,#254052);
+   --hp-bright:#f4d59d;
+   --hp-trim:linear-gradient(90deg,#966d3a00,#aa8557 10%,#ffebbe 33%,#af854d 55%,#ffdf9f 82%,#9d713600);
+ }
+ html.ui221 :is(#matchBoard,#shop.open,#settings21 .st21box){
+   border-color:var(--hp-edge)!important;
+   border-top-color:var(--u-gold)!important;
+   border-radius:5px!important;
+ }
+ html.ui221 #matchBoard {
+   background:var(--hp-trim) top center / 100% 1px no-repeat,
+     radial-gradient(ellipse 42% 135px at 50% 0%,#39526d66,transparent),
+     linear-gradient(118deg,#102332f5,#11283fbd 57%,#102231ed 86%),
+     var(--hp-rosette) right 13% top -91px / 202px auto no-repeat,#081521!important;
+   box-shadow:0 0 0 100vmax #030b164f,0 20px 72px #010712bd,inset 0 0 24px #061221a6!important;
+ }
+ html.ui221 #matchBoard h2,html.ui221 #shop>h3,
+ html.ui221 #settings21 .st22identity h2{
+   color:#fff6df!important;letter-spacing:.095em!important;
+   text-shadow:0 2px 5px #07121a99!important;
+ }
+ html.ui221 #matchBoard h2:before,html.ui221 #shop>h3:before,
+ html.ui221 #settings21 .st22identity>small{
+   color:var(--u-gold)!important;font-weight:600!important;letter-spacing:.18em!important;
+ }
+ html.ui221 #matchBoard[data-outcome221="失败"]{border-top-color:var(--u-danger)!important}
+ html.ui221 #matchBoard #scoreRows h3{
+   border-bottom:1px solid #adc7d115!important;
+   font-variant-numeric:tabular-nums;letter-spacing:.08em!important;
+ }
+ html.ui221 #matchBoard #scoreRows h3:before{
+   content:'';display:inline-block;width:.54em;height:.54em;
+   transform:rotate(45deg);margin-right:.68em;vertical-align:.09em;
+   border:1px solid currentColor;box-shadow:inset 0 0 0 2px #142d40;
+   background:currentColor;
+ }
+ html.ui221 #matchBoard #scoreRows h3.blue{background:linear-gradient(96deg,#1e506c 0%,#1c445abb 27%,#12283d55 88%)!important}
+ html.ui221 #matchBoard #scoreRows h3.red{background:linear-gradient(96deg,#693a43 0%,#512f39ad 27%,#29233133 88%)!important}
+ html.ui221 #matchBoard #scoreRows th{background:#091828!important;color:#acc5d5!important}
+ html.ui221 #matchBoard #scoreRows tbody tr:not(.me):not(:hover){background:#13263aab!important}
+ html.ui221 #matchBoard #scoreRows tbody tr.me{
+   background:linear-gradient(90deg,color-mix(in srgb,var(--u-accent) 17%,#132740),#162c3e)!important;
+ }
+ html.ui221 #matchBoard #scoreRows :is(.econCell91,td:nth-child(3)){font-variant-numeric:tabular-nums;letter-spacing:.025em}
+ html.ui221 #matchBoard #scoreRows .econCell91{color:var(--hp-bright)!important}
+ html.ui221 #matchBoard #scoreRows>small {color:#9db4c5!important}
+ @media(min-width:720px){
+   html.ui221 #matchBoard:is([data-outcome221="胜利"],[data-outcome221="失败"]) h2:after{
+     position:absolute!important;z-index:1!important;left:50%!important;top:12px!important;
+     width:min(32vw,326px)!important;height:74px!important;line-height:74px!important;
+     transform:translateX(-50%)!important;box-sizing:border-box!important;
+     text-align:center!important;pointer-events:none!important;margin:0!important;border:0!important;
+     padding:0 0 0 .22em!important;letter-spacing:.22em!important;
+     font-family:"STZhongsong","SimSun","Songti SC",serif!important;font-size:clamp(21px,2vw,30px)!important;
+     font-weight:800!important;text-shadow:0 0 21px color-mix(in srgb,var(--outcome221) 55%,transparent),0 2px 5px #090e15!important;
+     background:var(--hp-wings) center / contain no-repeat!important;
+   }
+   html.ui221 #matchBoard[data-outcome221="胜利"] h2:after{color:var(--hp-bright)!important}
+   html.ui221.mobile149o #matchBoard:is([data-outcome221="胜利"],[data-outcome221="失败"]) h2:after{
+     top:6px!important;line-height:57px!important;height:57px!important;width:244px!important;font-size:22px!important;
+   }
+ }
+ @media(min-width:1000px) and (min-height:710px) {
+   html.ui221:not(.mobile149o) #matchBoard h2{
+     padding-left:63px!important;background:var(--hp-star) left center / 54px auto no-repeat!important;
+   }
+   html.ui221:not(.mobile149o) #matchBoard #scoreRows:has(tr[data-score-id156]:only-child) td{padding-block:11px!important}
+ }
+ html.ui221 :is(#matchBoard #scoreClose,#shop .storeClose,#settings21 .st21x):not(:hover){
+   background:linear-gradient(#243b50,#15283b)!important;color:#edd8b2!important;
+   border-color:#b79a6d75!important;box-shadow:inset 0 1px #edce8824!important;
+ }
+ html.ui221 #shop.open{
+   background:var(--hp-trim) top center / 100% 1px no-repeat,
+     linear-gradient(100deg,#162d41f5,#192d40c4 39%,#0d1e30f9 58%),
+     var(--hp-rosette) 36% -128px / 251px auto no-repeat,#0e2034!important;
+ }
+ html.ui221 #shop #shopGold,html.ui221 #shop #storeDetail .prtsItemCopy small,
+ html.ui221 #shop .storeCard .lmdAmount8{color:var(--hp-bright)!important;font-variant-numeric:tabular-nums}
+ html.ui221 #shop .storeTabs{border-bottom:1px solid #c6ac765c!important}
+ html.ui221 #shop .storeTabs button:not(.storeClose,.selected,:hover){background:#091b2eaa!important;color:#bacedb!important}
+ html.ui221 #shop .storeCard:not(.selected,:hover){
+   background:linear-gradient(117deg,#20394d,#11243a 58%,#0d2032)!important;
+   box-shadow:inset 0 1px #ffffff09,0 3px 8px #040d173d!important;border-color:#344d62!important;
+ }
+ html.ui221 #shop .storeCard:not(.selected) b{color:#f7f1e3!important}
+ html.ui221 #shop .storeCard:is(:hover,.selected) {
+   background:linear-gradient(112deg,color-mix(in srgb,var(--u-accent) 15%,#183046),#132840)!important;
+ }
+ html.ui221 #shop .storeCard img,html.ui221 #shop .detailIcon{
+   border-radius:3px!important;background:radial-gradient(ellipse at 50% 80%,#486176,#0a1928)!important;
+   box-shadow:0 0 0 1px #c4ac7285,0 2px 5px #0004!important;
+ }
+ html.ui221 #shop .storeCard small{color:#b6c8d8!important}
+ html.ui221 #shop #storeDetail{
+   background:linear-gradient(180deg,#192f41,#0b192a 34%)!important;
+   border-color:#a98f615e!important;box-shadow:inset 0 2px #d9bd8670!important;
+ }
+ html.ui221 #shop #storeDetail h4{color:#fff1d4!important;letter-spacing:.035em!important}
+ html.ui221 #shop #storeDetail #storePurchase:enabled{
+   background:linear-gradient(114deg,#d7ac65,#f8e2b0 42%,#e3bb7c 98%)!important;
+   color:#182236!important;box-shadow:inset 0 0 0 1px #ffe8b8!important;
+ }
+ html.ui221 #shop #storeDetail #storePurchase:disabled{
+   background:#23394e!important;color:#b9cbd8!important;box-shadow:inset 0 1px #98acc027;
+ }
+ html.ui221 #shop #shopSearch160{background:#091727!important;border-color:#3c566c!important}
+ html.ui221 #shop .storeInventory {border-top-color:#bc9e675c!important}
+ html.ui221 #shop .emptyGear{background:#0a172699!important;color:#9caabb!important}
+ @media(min-width:1080px) and (min-height:710px) {
+   html.ui221:not(.mobile149o) #shop>h3 {background:var(--hp-star) left center / 42px auto no-repeat!important;padding-left:50px!important}
+   html.ui221:not(.mobile149o) #shop .storeGrid {gap:10px!important}
+   html.ui221:not(.mobile149o) #shop .storeCard {padding:12px!important;column-gap:10px!important}
+   html.ui221:not(.mobile149o) #shop .storeCard .lmdAmount8 {font-size:12px!important;font-weight:600!important}
+ }
+ html.ui221 #settings21 .st22mast {
+   background:var(--hp-trim) bottom center / 100% 1px no-repeat,
+      linear-gradient(103deg,#152e42f7,#1f3a4bc2 55%,#0b1b2fec),
+      var(--hp-rosette) 63% center / 213px auto no-repeat,#0d2032!important;
+ }
+ html.ui221 #settings21 .st22mast:after{background:none!important}
+ html.ui221 #settings21 .st22rail{background:linear-gradient(178deg,#0a192a 15%,#122337 81%,#0d1d2e)!important}
+ html.ui221 #settings21 .st21body{background:var(--hp-panel)!important}
+ html.ui221 #settings21 footer{background:#0f2135!important;border-top-color:#ba9a6554!important}
+ html.ui221 #settings21 .st22pageHeading{border-bottom-color:#b490586b!important}
+ html.ui221 #settings21 .st22pageNo{color:var(--hp-bright)!important;opacity:1!important}
+ html.ui221 #settings21 .st21row{border-color:#34485a!important}
+ html.ui221 #settings21 .st21row>em{color:#b1c4d4!important}
+ html.ui221 #settings21 .st21row>span:first-child{color:#f3eddd!important}
+ html.ui221 #settings21 .st21seg:not(.on,:hover){
+   background:#112338!important;border-color:#40566a!important;color:#c2d1dd!important;
+ }
+ html.ui221 #settings21 .st21seg.on{box-shadow:inset 0 -2px var(--u-accent)!important}
+ html.ui221 #settings21 .st21row select{background:#0a1929!important;border-color:#415b70!important}
+ @media(min-width:940px){
+   html.ui221:not(.mobile149o) #settings21 .st22identity {
+     background:var(--hp-star) left center / 62px auto no-repeat!important;padding-left:74px!important;
+   }
+   html.ui221:not(.mobile149o) #settings21 .st22identity h2{font-family:"STZhongsong","SimSun",serif!important;font-weight:750!important}
+ }
+}

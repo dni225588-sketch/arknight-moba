@@ -1,0 +1,250 @@
+/* UI-221-01 • preparation surfaces. The named game dialogs apply theme
+   overrides after boot, so scope specificity stays local to each dialog.
+   Do not move or crop the operator art, faces or deployment portraits. */
+
+/* Startup. Retain the game's own illustration under a directional wash. */
+html.ui221 #deploymentLoad#deploymentLoad{
+  background:linear-gradient(90deg,#091721 3%,#0c202aeb 29%,#0b202c6b 66%,#0d25305e),
+    linear-gradient(0deg,#0b1820ee,transparent 56%),var(--industrial-art20,none) center/cover no-repeat,var(--u-bg)!important;
+  color:var(--u-ink)!important;font-family:var(--u-font)!important
+}
+html.ui221 #deploymentLoad#deploymentLoad::after{color:#d6f8fa20!important;letter-spacing:-.055em!important}
+html.ui221 #deploymentLoad#deploymentLoad .loadCopy{top:clamp(72px,21vh,280px)!important;max-width:65%!important}
+html.ui221 #deploymentLoad#deploymentLoad .loadEyebrow{
+  display:inline-block!important;padding:5px 12px!important;color:var(--u-gold)!important;
+  background:#09172166!important;letter-spacing:.27em!important;
+  font:600 clamp(10px,.86vw,13px) Consolas,monospace!important;border-left:3px solid var(--u-gold)!important
+}
+html.ui221 #deploymentLoad#deploymentLoad h1{
+  margin:clamp(15px,3vh,34px) 0 18px!important;letter-spacing:.058em!important;
+  color:var(--u-ink)!important;font-size:clamp(34px,4.4vw,80px)!important;line-height:1.25!important
+}
+html.ui221 #deploymentLoad#deploymentLoad .loadSub{background:transparent!important;border:0!important;padding:0!important;color:#b8d1d4!important;font-size:clamp(12px,1.03vw,18px)!important}
+html.ui221 #deploymentLoad#deploymentLoad .loadTag{
+  background:#091721a6!important;color:var(--u-accent)!important;border:1px solid var(--u-line)!important;
+  font-size:clamp(11px,.9vw,15px)!important;letter-spacing:.06em!important
+}
+html.ui221 #deploymentLoad#deploymentLoad .loadBottom{
+  background:#0b1922ed!important;border:1px solid var(--u-line)!important;border-left:3px solid var(--u-accent)!important;
+  box-shadow:var(--u-shadow)!important;padding:clamp(14px,2vh,24px) 2vw!important;left:7%!important;right:7%!important;bottom:8%!important
+}
+html.ui221 #deploymentLoad#deploymentLoad .loadMeta{color:var(--u-ink)!important;font-size:clamp(12px,1vw,16px)!important}
+html.ui221 #deploymentLoad#deploymentLoad #loadPercent{color:var(--u-accent)!important;font:600 clamp(24px,2.35vw,40px)/1 Consolas,monospace!important;font-variant-numeric:tabular-nums!important}
+html.ui221 #deploymentLoad#deploymentLoad #loadTrack{height:5px!important;background:var(--u-line)!important}
+html.ui221 #deploymentLoad#deploymentLoad #loadFill{background:linear-gradient(90deg,#448a91,var(--u-accent))!important}
+html.ui221 #deploymentLoad#deploymentLoad #loadHint{color:var(--u-sub)!important;font-size:clamp(11px,.88vw,15px)!important;line-height:1.54!important}
+html.ui221 #deploymentLoad#deploymentLoad #loadRetry{color:var(--u-bg)!important;background:var(--u-gold)!important}
+@media(max-height:580px){
+ html.ui221 #deploymentLoad#deploymentLoad .loadCopy{top:9%!important}
+ html.ui221 #deploymentLoad#deploymentLoad .loadSub{line-height:1.45!important;font-size:11px!important}
+ html.ui221 #deploymentLoad#deploymentLoad .loadTag{margin-top:12px!important;padding:5px 8px!important}
+ html.ui221 #deploymentLoad#deploymentLoad h1{margin:8px 0!important;font-size:clamp(21px,6vh,34px)!important}
+ html.ui221 #deploymentLoad#deploymentLoad .loadBottom{bottom:5%!important;padding:10px 15px!important}
+ html.ui221 #deploymentLoad#deploymentLoad .loadMeta{margin-bottom:7px!important}
+ html.ui221 #deploymentLoad#deploymentLoad #loadHint{margin-top:8px!important;font-size:10px!important}
+}
+@media(max-height:375px){html.ui221 #deploymentLoad#deploymentLoad .loadSub{display:none!important}}
+
+/* First-run chooser. Cards are the actual buttons, including keyboard focus. */
+html.ui221 #schemePick21{
+ --u21-paper:var(--u-panel)!important;--u21-ink:var(--u-ink)!important;--u21-muted:var(--u-sub)!important;
+ --u21-line:var(--u-line)!important;--u21-accent:var(--u-accent)!important;--u21-card:var(--u-bg)!important;
+ --u21-dark:var(--u-raised)!important;--u21-soft:var(--u-raised)!important;
+ background:radial-gradient(ellipse at 60% 25%,#18363ecc,#071219ed 75%)!important;
+ font-family:var(--u-font)!important
+}
+html.ui221 #schemePick21 .u21pick{border:1px solid var(--u-line)!important;border-top:3px solid var(--u-gold)!important;box-shadow:var(--u-shadow)!important}
+html.ui221 #schemePick21 .u21mast{background:linear-gradient(115deg,var(--u-panel),#173640)!important;padding:22px 26px 18px!important;border-bottom:1px solid var(--u-line)!important}
+html.ui221 #schemePick21 .u21identity small{color:var(--u-gold)!important;font-size:11px!important;letter-spacing:.18em!important}
+html.ui221 #schemePick21 .u21identity h2{color:var(--u-ink)!important;letter-spacing:.06em!important}
+html.ui221 #schemePick21 .u21identity h2 span{color:var(--u-sub)!important}
+html.ui221 #schemePick21 .u21pickNote{font-size:13px!important;line-height:1.7!important;color:var(--u-sub)!important;margin:16px 24px 0!important;padding:5px 10px!important}
+html.ui221 #schemePick21 .u21opts{padding:18px 24px 24px!important;gap:18px!important}
+html.ui221 #schemePick21 .u21opt{border:1px solid var(--u-line)!important;border-top:3px solid var(--u-accent)!important;padding:20px!important;gap:16px!important;position:relative;border-radius:3px}
+html.ui221 #schemePick21 .u21opt:nth-child(2){border-top-color:var(--u-gold)!important}
+html.ui221 #schemePick21 .u21optHead{border-bottom:1px solid var(--u-line);padding-bottom:12px}
+html.ui221 #schemePick21 .u21optHead b{font-size:19px!important}
+html.ui221 #schemePick21 .u21optHead small{font-size:12px!important;color:var(--u-accent)!important}
+html.ui221 #schemePick21 .u21opt:nth-child(2) .u21optHead small{color:var(--u-gold)!important}
+html.ui221 #schemePick21 .u21keys{gap:10px!important}
+html.ui221 #schemePick21 .u21keys li{font-size:12px!important}
+html.ui221 #schemePick21 .u21keys span{color:#dae3e3!important}
+html.ui221 #schemePick21 .u21keys kbd{line-height:1.4!important;color:var(--u-ink)!important;background:#203842!important;border-color:#43636d!important;border-radius:3px}
+html.ui221 #schemePick21 .u21optTag{font:12px/1.5 var(--u-font)!important;letter-spacing:.02em!important}
+html.ui221 #schemePick21 .u21optTag::after{content:"↗";float:right;color:var(--u-gold);font-size:17px;line-height:1}
+html.ui221 #schemePick21 .u21pickFoot{font-size:12px!important}
+html.ui221 #schemePick21 .u21pickFoot button{border-color:var(--u-line)!important;background:var(--u-raised)!important;color:var(--u-ink)!important}
+html.ui221 #schemePick21 button:is(:hover,:focus-visible){outline:2px solid var(--u-accent)!important;outline-offset:-2px!important;background:var(--u-raised)!important}
+@media (max-height:670px){
+ html.ui221 #schemePick21 .u21mast{padding:9px 20px!important}
+ html.ui221 #schemePick21 .u21pickNote{margin:8px 18px 0!important}
+ html.ui221 #schemePick21 .u21opts{padding:12px 18px!important}
+ html.ui221 #schemePick21 .u21opt{padding:12px!important;gap:8px!important}
+ html.ui221 #schemePick21 .u21keys{gap:6px!important}
+ html.ui221 #schemePick21 .u21pickFoot{padding:7px 18px!important}
+}
+
+/* Broadcast and compact drafts share tokens, team colors stay semantic. */
+html.ui221 #draftPanel149s#draftPanel149s{
+ --draft-bg:var(--u-bg)!important;--draft-panel:var(--u-panel)!important;--draft-ink:var(--u-ink)!important;
+ --draft-muted:var(--u-sub)!important;--draft-line:var(--u-line)!important;
+ --draft-blue:#67dae0!important;--draft-red:#ff9480!important;--draft-accent:var(--u-accent)!important;
+ background:var(--u-bg)!important;color:var(--u-ink)!important;font-family:var(--u-font)!important;
+ color-scheme:dark;scrollbar-width:thin;scrollbar-color:#49717a #0a1821
+}
+html.ui221 #draftPanel149s#draftPanel149s :is(.draftHeader149s,.draftFooter149s){background:var(--u-bg)!important;border-color:var(--u-line)!important}
+html.ui221 #draftPanel149s#draftPanel149s :is(.draftHeaderTools149s button,.draftHeaderTools149s select,.draftSummons149s select,.draftSummon149s,.draftSearch149s,.draftPoolToggle1518){
+ background:var(--u-panel)!important;color:var(--u-ink)!important;border:1px solid var(--u-line)!important;border-radius:3px!important
+}
+html.ui221 #draftPanel149s#draftPanel149s .draftHeaderTools149s button:enabled:hover,html.ui221 #draftPanel149s#draftPanel149s .draftHeaderTools149s select:hover,html.ui221 #draftPanel149s#draftPanel149s .draftSummon149s:hover{border-color:var(--u-accent)!important;background:var(--u-raised)!important}
+html.ui221 #draftPanel149s#draftPanel149s :is(.draftBrand149s h1,.draftSlotInfo149s b,.draftTurnBar149s strong,.draftPoolHeader149s h2,.draftHeroName149s,.draftTeamTitle149s){color:var(--u-ink)!important}
+html.ui221 #draftPanel149s#draftPanel149s :is(.draftHeaderTools149s label,.draftBrand149s p,#draftStatus149s,#draftTurnHint149s,.draftSlotInfo149s span,.draftSlotInfo149s em,.draftSearch149s input::placeholder,.draftLoadoutLabel149s small){color:var(--u-sub)!important}
+html.ui221 #draftPanel149s#draftPanel149s :is(.draftBrand149s>small,#draftRound149s,#draftAvailable149s,.draftClock149s small){color:var(--u-gold)!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftTurnBar149s{color:var(--u-ink)!important;border-color:var(--u-line)!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftClock149s{
+ color:var(--u-gold)!important;background:#213039!important;border:1px solid #8e7854!important;
+ border-radius:3px!important;align-items:center!important;justify-content:center!important;flex-flow:row nowrap!important;
+ min-width:0!important;padding:0!important;box-sizing:border-box!important
+}
+html.ui221 #draftPanel149s#draftPanel149s .draftClock149s b{line-height:1!important;font-variant-numeric:tabular-nums}
+html.ui221 #draftPanel149s#draftPanel149s #bpArenaBar1516{background:#0a171f!important;border-bottom:1px solid var(--u-line)!important}
+html.ui221 #draftPanel149s#draftPanel149s .bpArenaBlue1516,html.ui221 #draftPanel149s#draftPanel149s .draftTeam149s.blue,html.ui221 #draftPanel149s#draftPanel149s .draftFooterTeam149s.blue{--side:#6cd8e1;--wash:#1d535f}
+html.ui221 #draftPanel149s#draftPanel149s .bpArenaRed1516,html.ui221 #draftPanel149s#draftPanel149s .draftTeam149s.red,html.ui221 #draftPanel149s#draftPanel149s .draftFooterTeam149s.red{--side:#ff9984;--wash:#603536}
+html.ui221 #draftPanel149s#draftPanel149s .bpArenaBlue1516{background:linear-gradient(110deg,#155469,#133440 64%,#0a171f)!important}
+html.ui221 #draftPanel149s#draftPanel149s .bpArenaRed1516{background:linear-gradient(-110deg,#753934,#40262d 64%,#0a171f)!important}
+html.ui221 #draftPanel149s#draftPanel149s :is(.bpArenaBlue1516,.bpArenaRed1516){color:var(--u-ink)!important}
+html.ui221 #draftPanel149s#draftPanel149s .isTurn1516::after{background:var(--side)!important;height:3px!important}
+html.ui221 #draftPanel149s#draftPanel149s .bpTeamName1516 small{color:var(--side)!important;opacity:1!important}
+html.ui221 #draftPanel149s#draftPanel149s .bpArenaMark1516{clip-path:none!important;padding:0!important;background:transparent!important;color:var(--u-gold)!important}
+html.ui221 #draftPanel149s#draftPanel149s .bpArenaMark1516 span{letter-spacing:.2em!important;color:var(--u-sub)!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftBan149s{border:1px solid color-mix(in srgb,var(--side) 48%,transparent)!important;background:#0b161dbb!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftBan149s>i{color:var(--side)!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftTeam149s{background:#09151e!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftSlot149s{
+ background:linear-gradient(105deg,#10232d 8%,color-mix(in srgb,var(--wash) 65%,#11242c))!important;
+ color:var(--u-ink)!important;border-color:color-mix(in srgb,var(--side) 56%,#172934)!important
+}
+html.ui221 #draftPanel149s#draftPanel149s .draftTeam149s.red .draftSlot149s{background:linear-gradient(-105deg,#1d232a 8%,#41292e)!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftSlot149s.turn{outline:2px solid var(--side)!important;outline-offset:-2px!important;box-shadow:inset 0 0 25px color-mix(in srgb,var(--side) 20%,transparent)!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftSlot149s.mine:not(.turn){border-color:var(--u-gold)!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftSlotInfo149s small{color:var(--side)!important;letter-spacing:.03em!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftSlot149s.mine small{color:var(--u-gold)!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftEmptyPortrait149s{color:color-mix(in srgb,var(--side) 22%,transparent)!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftPoolHeader149s,html.ui221 #draftPanel149s#draftPanel149s .draftFilters149s{background:#0e202af2!important;border-color:var(--u-line)!important;color:var(--u-ink)!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftSearch149s input{color:var(--u-ink)!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftSearch149s:focus-within{border-color:var(--u-accent)!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftFilters149s button{color:var(--u-sub)!important;background:transparent!important;border-radius:2px}
+html.ui221 #draftPanel149s#draftPanel149s .draftFilters149s button:is(.active,[aria-pressed="true"]){color:var(--u-bg)!important;background:var(--u-accent)!important;font-weight:700!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftFilters149s button:hover:not(.active){background:var(--u-raised)!important;color:var(--u-ink)!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftGrid149s{background:#09151ee8!important;scrollbar-color:#48717a #0e202a;scrollbar-width:thin}
+html.ui221 #draftPanel149s#draftPanel149s .draftHero149s{background:var(--u-panel)!important;border-color:var(--u-line)!important;color:var(--u-ink)!important;border-radius:3px!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftHero149s:enabled:hover{border-color:var(--u-gold)!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftHero149s.selected{outline:2px solid var(--u-accent)!important;outline-offset:-2px!important;border-color:var(--u-accent)!important;box-shadow:none!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftHeroName149s{background:#0b1922ec!important}
+html.ui221 #draftPanel149s#draftPanel149s .selected .draftHeroName149s{background:var(--u-accent)!important;color:var(--u-bg)!important;text-shadow:none!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftPrimary149s{background:var(--u-accent)!important;color:var(--u-bg)!important;border:0!important;border-radius:3px!important;letter-spacing:.03em!important;font-weight:750!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftPrimary149s:enabled:hover{background:color-mix(in srgb,var(--u-accent),white 22%)!important}
+html.ui221 #draftPanel149s#draftPanel149s .draftPrimary149s:disabled{background:#243943!important;color:#a0b1b7!important;opacity:1!important}
+html.ui221 #draftPanel149s#draftPanel149s :is(button,select,input):focus-visible{outline:2px solid var(--u-gold)!important;outline-offset:-2px!important}
+@media(min-width:1101px) and (min-height:651px){
+ html.ui221:not(.mobile149o) #draftPanel149s#draftPanel149s.bpBroadcast1516{grid-template-rows:78px 94px minmax(0,1fr) 90px!important}
+ html.ui221 #draftPanel149s#draftPanel149s.bpBroadcast1516 .draftHeader149s{padding:6px 18px!important}
+ html.ui221 #draftPanel149s#draftPanel149s.bpBroadcast1516 .draftHeaderTools149s{gap:5px 6px!important;max-width:474px!important}
+ html.ui221 #draftPanel149s#draftPanel149s.bpBroadcast1516 .draftHeaderTools149s :is(button,select){font-size:11px!important;min-height:27px!important}
+ html.ui221 #draftPanel149s#draftPanel149s.bpBroadcast1516 .draftClock149s{width:68px!important;height:46px!important}
+ html.ui221 #draftPanel149s#draftPanel149s.bpBroadcast1516 .draftClock149s b{font:600 28px/1 Consolas,monospace!important}
+ html.ui221 #draftPanel149s#draftPanel149s :is(.draftSlotInfo149s em,#draftRound149s,#draftTurnHint149s,.draftBrand149s p){font-size:10px!important}
+ html.ui221 #draftPanel149s#draftPanel149s .draftSlotInfo149s small{font-size:9px!important;letter-spacing:0!important;white-space:nowrap!important}
+ html.ui221 #draftPanel149s#draftPanel149s :is(.draftFilters149s button,.draftSearch149s input,.draftSlotInfo149s span,.draftHeroName149s){font-size:11px!important}
+ html.ui221 #draftPanel149s#draftPanel149s .draftBrand149s h1{margin:2px 0!important}
+ html.ui221 #draftPanel149s#draftPanel149s .draftBans149s>b{font-size:10px!important}
+}
+
+/* The compact mobile draft must fit the 48px header while the three
+   selectors remain reachable through the existing horizontal scroller. */
+html.ui221.mobile149o #draftPanel149s#draftPanel149s .draftBrand149s>small{
+  font-size:7px!important;letter-spacing:.4px!important;white-space:nowrap!important;line-height:12px!important;
+}
+html.ui221.mobile149o #draftPanel149s#draftPanel149s .draftBrand149s h1{margin:1px 0!important}
+html.ui221.mobile149o #draftPanel149s#draftPanel149s .draftClock149s{height:35px!important;width:40px!important}
+html.ui221.mobile149o #draftPanel149s#draftPanel149s .draftClock149s b{font-size:21px!important}
+html.ui221.mobile149o #draftPanel149s#draftPanel149s :is(.bpArenaBlue1516,.bpArenaRed1516){
+  min-height:0!important;max-height:100%!important;overflow:hidden!important
+}
+html.ui221.mobile149o #draftPanel149s#draftPanel149s .bpTeamName1516 b{font-size:13px!important}
+html.ui221.mobile149o #draftPanel149s#draftPanel149s .bpTeamName1516 img{max-height:29px!important;max-width:29px!important;object-fit:contain!important}
+@media(min-width:760px){
+ html.ui221.mobile149o #draftPanel149s#draftPanel149s .draftHeader149s{grid-template-columns:100px minmax(150px,1fr) 430px!important}
+}
+
+/* Native deployment uses seven repeated IDs on its theme tokens. Only
+   change its borders, status contrast and team markers, never the art. */
+html.ui221 #matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment{
+  background:radial-gradient(ellipse at 50% 37%,#234451,#102632 54%,#07151f)!important;
+  color:var(--u-ink)!important;font-family:var(--u-font)!important
+}
+html.ui221 #matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment>header{background:linear-gradient(100deg,#183340aa,#12273155)!important;border-color:var(--u-line)!important;border-left-color:var(--u-gold)!important}
+html.ui221 #matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment>header h2,html.ui221 #matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment .deployInfo h3{color:var(--u-ink)!important}
+html.ui221 #matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment>header :is(small,span),html.ui221 #matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment #deploymentStatus{color:var(--u-sub)!important}
+html.ui221 #matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment>header>small{color:var(--u-gold)!important}
+html.ui221 #matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment .deployRow{--team164:#68d9e3!important;--team179:#68d9e3!important}
+html.ui221 #matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment .deployRow.red{--team164:#ff967e!important;--team179:#ff967e!important}
+html.ui221 #matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment .deployCard{border-top-color:var(--team179)!important;border-radius:3px!important}
+html.ui221 #matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment .deployCard.mine{border-color:var(--u-gold)!important;box-shadow:inset 0 0 0 1px #efca8544!important}
+html.ui221 #matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment .deployCard.mine::before{background:var(--u-gold)!important;color:var(--u-bg)!important}
+html.ui221 #matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment .deployCard::after{background:linear-gradient(0deg,#07151ff9,#07151fd4 13%,#07151f3d 32%,transparent 48%)!important}
+html.ui221 #matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment .deployInfo h3{text-shadow:0 1px 4px #020c13!important}
+html.ui221 #matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment .deployReady179{background:#091821de!important}
+html.ui221 #matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment .deployCard.loaded.artDecoded179 .deployReady179::before{background:#85f1bc!important}
+html.ui221 #matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment .deployCard.loaded.artDecoded179 .deployReady179::after{color:#a0f2cd!important}
+html.ui221 #matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment .deployVersus>b{color:var(--u-gold)!important}
+html.ui221 #matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment .deployTrack{background:#273c46!important}
+html.ui221 #matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment#matchDeployment .deploySummons>span{background:#112837!important;border-color:#79969d!important;border-radius:2px!important}
+
+/* Both the directory and the party room retain native seat geometry. */
+html.ui221 #lanPanel#lanPanel{
+  background:radial-gradient(ellipse at 70% 0,#183845,var(--u-bg) 65%)!important;
+  color:var(--u-ink)!important;font-family:var(--u-font)!important;color-scheme:dark;
+  scrollbar-width:thin;scrollbar-color:#49717a #0a1821
+}
+html.ui221 #lanPanel#lanPanel .roomHeader{
+  background:linear-gradient(110deg,#16303c,#0b182280)!important;border:0!important;
+  border-bottom:1px solid var(--u-line)!important;box-shadow:none!important;color:var(--u-ink)!important
+}
+html.ui221 #lanPanel#lanPanel :is(.roomHeader h1,.roomTeam b,.seatCaption strong,.cloudRoom199 h3,h2,h3,.cloudLayout199 strong,.roomFacts b,.roomSidebar strong){color:var(--u-ink)!important}
+html.ui221 #lanPanel#lanPanel :is(.roomHeader small,.cloudEyebrow199,.roomCode b,#lanStatus,.cloudRoom199 h3 small){color:var(--u-gold)!important}
+html.ui221 #lanPanel#lanPanel :is(.roomNote,.roomHeader p,.seatCaption span,.roomMode,.roomFacts,.seatState,.cloudRoomMeta199,.cloudNote199,.cloudLayout199 label,.roomFooter>span,.roomHeader .themeControl20,.roomSidebar label,.cloudEmpty199){color:var(--u-sub)!important}
+html.ui221 #lanPanel#lanPanel :is(.roomSidebar,.seatCaption,.seatState,.roomMode,.roomFooter,.roomNote,.roomFacts,.roomCode,.roomFormation,.cloudEmpty199){
+ background:var(--u-panel)!important;color:var(--u-sub)!important;border-color:var(--u-line)!important;box-shadow:none!important
+}
+html.ui221 #lanPanel#lanPanel :is(.roomCode,.roomFacts,.roomNote,.cloudRoom199){border-radius:3px!important}
+html.ui221 #lanPanel#lanPanel :is(button,input,select,textarea){
+  border:1px solid var(--u-line)!important;border-radius:3px!important;background:var(--u-raised)!important;
+  color:var(--u-ink)!important;box-shadow:none!important
+}
+html.ui221 #lanPanel#lanPanel :is(input,textarea){background:#0b1921!important}
+html.ui221 #lanPanel#lanPanel input::placeholder{color:#94aab1!important}
+html.ui221 #lanPanel#lanPanel :is(.primary,#lanStart,#lanCreate,#lanReady,.cloudRoomActions199 button[data-join199]):enabled{
+ background:var(--u-accent)!important;border-color:var(--u-accent)!important;color:var(--u-bg)!important;font-weight:700!important
+}
+html.ui221 #lanPanel#lanPanel button:disabled{opacity:.55!important}
+html.ui221 #lanPanel#lanPanel button:enabled:hover{border-color:var(--u-accent)!important;filter:brightness(1.13)}
+html.ui221 #lanPanel#lanPanel :is(button,select,input,textarea):focus-visible{outline:2px solid var(--u-gold)!important;outline-offset:-2px!important}
+html.ui221 #lanPanel#lanPanel .roomTeam.blue{--side:#6cd8e1}
+html.ui221 #lanPanel#lanPanel .roomTeam.red{--side:#ff9984}
+html.ui221 #lanPanel#lanPanel .roomTeam :is(.teamLabel,.teamLabel b){color:var(--side)!important;background:transparent!important;border-color:var(--side)!important}
+html.ui221 #lanPanel#lanPanel .roomSeat{
+  border-color:var(--u-line)!important;border-top-color:var(--side)!important;background:#142933!important;
+  color:var(--u-ink)!important;box-shadow:none!important
+}
+html.ui221 #lanPanel#lanPanel .roomSeat.mine{border-color:var(--u-gold)!important}
+html.ui221 #lanPanel#lanPanel :is(.seatIndex,.hostBadge){background:#0a1923d9!important;color:var(--side)!important}
+html.ui221 #lanPanel#lanPanel .hostBadge{color:var(--u-gold)!important}
+html.ui221 #lanPanel#lanPanel .emptyCross{color:#536e78!important}
+html.ui221 #lanPanel#lanPanel .emptyLabel{color:#bacbd0!important}
+html.ui221 #lanPanel#lanPanel .roomSeat.vacant .seatArt{background:linear-gradient(115deg,#162832,#0e2029)!important}
+html.ui221 #lanPanel#lanPanel .seatState.ready,html.ui221 #lanPanel#lanPanel .phase199{color:#8be6bc!important}
+html.ui221 #lanPanel#lanPanel .cloudRoom199{background:linear-gradient(115deg,#16313d,#10222e)!important;border-color:var(--u-line)!important;border-left-color:var(--u-accent)!important}
+html.ui221 #lanPanel#lanPanel .cloudRoom199:hover{background:var(--u-raised)!important}
+html.ui221 #lanPanel#lanPanel :is(.cloudForm199,.cloudDirectory199>header,.cloudSummary199,.cloudFooter199,#lanStatus){border-color:var(--u-line)!important}
+

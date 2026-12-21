@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "id": "BOSS-234-16",
+  "version": "2.1.1",
+  "passed": true,
+  "preview": true,
+  "formalRelease": false,
+  "releaseApproval": false,
+  "directory": "C:/Users/20769/Desktop/项目/Arknight MOBA/灰烬交汇_v2.1.1_预览版",
+  "source": {
+    "path": "docs/releases/BOSS-234-b13-source.json",
+    "sha256": "2cef322df111b405e9f6eb60544ddbbce5fd47c671536e0311570346fe0a2034"
+  },
+  "inventory": {
+    "path": "docs/releases/BOSS-234-b13-files.json",
+    "sha256": "d38425a6dca11c46adfb5bd1383fb1932c16f60756ea5f8dff2d56e7e07ad63c"
+  },
+  "acceptance": {
+    "path": "docs/acceptance/BOSS-234-b13.json",
+    "sha256": "f5a6484c175ac11c6b5d0a9ebef35a22fe2f18fe34e15014da4e388b350bc46a"
+  },
+  "testedSourceFingerprint": {
+    "runtimeSHA256": "a22133ff6a84d1584997295a5d279ca3c56c74a1813a5c391196c35cffdd6451",
+    "coreSHA256": "381bb0e97161c8c7516ec680d7c63de347d4ee099282fa7279b648333009c54f",
+    "configSHA256": "97808f099765c61790130819e4544adf6dcbbab00723af353b6a98f54d1c6fb5",
+    "manifestSHA256": "919028354f4558ce2f139d37c44769f0b6558a998b6a76b7a35cd4d359a98f49",
+    "inventorySHA256": "d38425a6dca11c46adfb5bd1383fb1932c16f60756ea5f8dff2d56e7e07ad63c",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "duke234-v1-381bb0e97161c8c7-97808f099765c617"
+  },
+  "files": [
+    {
+      "platform": "pc",
+      "sha256": "3f6425df3bad9ff9582a9f0cdabd436657b178b7e4271add56ebf756a5b6fb73",
+      "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.1.1_预览版\\灰烬交汇_v2.1.1_PC预览版.zip",
+      "bytes": 452285452
+    },
+    {
+      "platform": "android",
+      "sha256": "91a3a6798bab050f88bb242fdcdddad5ca1222fbc1054090b68cb19fee66eef9",
+      "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.1.1_预览版\\灰烬交汇_v2.1.1_安卓预览版.apk",
+      "bytes": 444816093
+    }
+  ],
+  "documents": {
+    "更新与使用说明.md": {
+      "path": "docs/releases/2.1.1-preview.md",
+      "sha256": "4e2f7c14dfcd60d83ac827be8d1e6ed4739a22dbc196bb13391bc15152f955c8"
+    },
+    "2.1.1-preview-source.json": {
+      "path": "docs/releases/BOSS-234-b13-source.json",
+      "sha256": "2cef322df111b405e9f6eb60544ddbbce5fd47c671536e0311570346fe0a2034"
+    },
+    "2.1.1-preview-files.json": {
+      "path": "docs/releases/BOSS-234-b13-files.json",
+      "sha256": "d38425a6dca11c46adfb5bd1383fb1932c16f60756ea5f8dff2d56e7e07ad63c"
+    },
+    "试炼入口.png": {
+      "path": "reports/duke234/b13/entries-pc/1797609937390/prts-1440.png",
+      "sha256": "2deecf929d9f09bb3bf4c5e0262feb4b5a644ffc7d0ccd0b74e25fe9dc25dea0"
+    }
+  },
+  "evidence": {
+    "splash": {
+      "path": "reports/duke234/b13/package/splash/report.json",
+      "sha256": "8a36d4ab5bde791b890f85140d81f10db91033ff148ae9b29594ccca8d10d3df"
+    },
+    "pc": {
+      "path": ".local/duke234-pack/b13/pc-build-r2/build-proof-preview.json",
+      "sha256": "962df8d4f58cee46cb2677cde3bb2a5cb675ffe7820f8e2e9788c7c3d48d8239"
+    },
+    "host": {
+      "path": "reports/duke234/b13/package/pc-host/1797610400794/native-host.json",
+      "sha256": "a36510a1432c183e245ff0bca23ebf03146d164390f2d854c58539b2413795ce"
+    },
+    "pcEntry": {
+      "path": "reports/duke234/b13/package/pc-host/1797610400794/entry.json",
+      "sha256": "1d6e7e39becc0d614b135f54bdeb56808379a2e8691071aba161a07fa1f28b9b"
+    },
+    "apk": {
+      "path": "reports/duke234/b13/package/android-proof.json",
+      "sha256": "29b9f7b317298750822d9c9b0563987fe346c33fce1ad747f6f3e6da2ee246ba"
+    },
+    "apkEntry": {
+      "path": "reports/duke234/b13/package/apk-assets/1797610380561/entry.json",
+      "sha256": "069c9601dd3750f70b367ebc846c4e67619cc4a3b994a02d0386d625f88128c7"
+    }
+  },
+  "android": {
+    "applicationId": "cn.prts.arknightmoba.hexpreview",
+    "nativeVersion": "2.1.1-preview",
+    "versionCode": 2010100,
+    "signerSHA256": "727dc5c837b5ae28b72f7d544e0027cd1aca55af9a9ebf33cdd6a5aeddca8d20",
+    "actualAndroidDeviceTested": false
+  },
+  "cloudDeployed": false,
+  "githubPushed": false
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:,">
+<title>灰烬交汇 2.5.2</title>
+<style>
+html,body,#game252{margin:0;padding:0;width:100%;height:100%;border:0;display:block;overflow:hidden;background:#0b1116}
+</style>
+</head>
+<body>
+<iframe id="game252" title="灰烬交汇" allow="autoplay; fullscreen; gamepad" allowfullscreen></iframe>
+<script>
+'use strict';
+// The fullscreen owner must outlive map changes. No game engine, clock or audio
+// context lives here. A navigation still destroys the old playfield completely.
+const game = document.getElementById('game252');
+function syncScreen() {
+  const doc = game.contentDocument;
+  if (doc) doc.dispatchEvent(new Event('ark-screen252'));
+}
+game.addEventListener('load', () => {
+  const doc = game.contentDocument;
+  if (!doc || doc.location.pathname !== '/play252.html') return;
+  // Keep copied links and refresh on the public URL, including the active map.
+  history.replaceState(null, '', location.pathname + doc.location.search + doc.location.hash);
+  if (document.activeElement !== game) game.focus({preventScroll:true});
+  syncScreen();
+});
+document.addEventListener('fullscreenchange', syncScreen);
+game.src = '/play252.html' + location.search + location.hash;
+</script>
+</body>
+</html>

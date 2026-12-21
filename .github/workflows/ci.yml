@@ -44,6 +44,9 @@ jobs:
       - name: Verify workflow state without local reports
         run: npm run workflow:check
 
+      - name: Verify shipped 2.5.3 game files and build inputs from the clean checkout
+        run: node tools/restore-release253.cjs --verify-only
+
       - name: Verify shipped 2.0.13 game files from the clean checkout
         run: node tools/restore-release213.cjs --verify-only
 

@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "passed": true,
+  "version": "2.1.0",
+  "revision": "2.1.0+pc.1",
+  "createdAt": "2026-12-12T17:18:07.775Z",
+  "directory": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.1.0_PC_R1",
+  "source": "docs/releases/2.1.0-source.json",
+  "sourceSHA256": "20bbf0217120b8d4eb990be358ddfbfd3f0799dd681631f20254e975c0d87e23",
+  "inventory": "docs/releases/2.1.0-files.json",
+  "inventorySHA256": "5c61ca10951f55ab444483951fbfb4c6af41dda4fd9ebf705f82ad3ee9f50520",
+  "nativeSource": "docs/releases/PC-226-source.json",
+  "nativeSourceSHA256": "a1bfef6791337ec3fabb7adef35a4c7bddc20c18d31643cb6bb78c017201dec1",
+  "fingerprint": {
+    "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+    "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+    "configSHA256": "3e3aa30ac29650bcfdee18087f5d4401706375a1da5631c9535f439ba04c5bbc",
+    "manifestSHA256": "fdcb33e11c69f4907c61589140c0a7581aab83231bd974e2b04de4a9ec035ffb",
+    "inventorySHA256": "5c61ca10951f55ab444483951fbfb4c6af41dda4fd9ebf705f82ad3ee9f50520",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "wall213-v1-f36695259beab3a4-3e3aa30ac29650bc"
+  },
+  "acceptance": "docs/acceptance/PC-226.json",
+  "acceptanceSHA256": "2cedf451728acf05dc6e7ce696c67f5d2fa94df34462501e2384dfd08d805499",
+  "original": "docs/releases/2.1.0.json",
+  "platforms": {
+    "pc": {
+      "platform": "pc",
+      "path": ".local/pc226/dist/灰烬交汇_v2.1.0_PC_R1.zip",
+      "sha256": "4b2929bec092b59bd1e01e0295fc4182e711391b9f29fd926171f9b28ee48461",
+      "bytes": 450176803,
+      "proof": {
+        "path": "reports/pc226/pc/proof.json",
+        "sha256": "a340ae243eabc8608194b9dc0474b9bcaea731574dfc37fceb741898b00eea67"
+      },
+      "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.1.0_PC_R1\\灰烬交汇_v2.1.0_PC_R1.zip",
+      "exe": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.1.0_PC_R1\\灰烬交汇_v2.1.0_PC.exe",
+      "exeSHA256": "3da92f0aa766b8dedf0d24e3447aa48f00afcb4cb78a6f363d1b87ae8d95a04c",
+      "nativeVersion": "2.1.0.0"
+    }
+  },
+  "cache": [
+    {
+      "pass": 0,
+      "files": 3806,
+      "completed": 3806,
+      "ms": 8252,
+      "repaired": false
+    },
+    {
+      "pass": 1,
+      "files": 3806,
+      "completed": 3806,
+      "ms": 1925,
+      "repaired": false
+    },
+    {
+      "pass": 2,
+      "files": 3806,
+      "completed": 3806,
+      "ms": 1992,
+      "repaired": true
+    }
+  ],
+  "checks": {
+    "retiredPosterRemoved": true,
+    "productVersionVerified": true,
+    "embeddedResourceHashes": true,
+    "actualExeExtraction": true,
+    "allExtractedAssetHashes": true,
+    "nativeFromZip": true,
+    "actualHost": true,
+    "normalOfflineEntry": true,
+    "rayRecallRankTooltip": true
+  },
+  "cloudDeployed": false,
+  "limitations": [
+    "仅重打 Windows 启动器，联机协议和游戏内容与 2.1.0 保持一致。未重新打包安卓或更新服务器。",
+    "在独立临时目录测试实际 EXE 的原生窗口、资源校验和本地服务。通过受控 Edge 使用软件渲染验证离线入口，未接管个人浏览器，未测试公网联机或硬件性能。"
+  ]
+}

@@ -1,14 +1,16 @@
 # 灰烬交汇 MOBA
 
-**当前正式版为 2.0.13。** 电脑和安卓安装包见 [v2.0.13 发布页](https://github.com/dni225588-sketch/arknight-moba/releases/tag/v2.0.13)，版本指纹与实测范围见 [正式交付收据](docs/releases/2.0.13.json) 和 [工程台账](docs/project-state.json)。
+**当前正式版为 2.5.3。** 本分支提供可运行的源码快照，更新内容见[版本说明](docs/releases/2.5.3-notes.md)，交付范围见[正式交付收据](docs/releases/2.5.3.json)和[工程台账](docs/project-state.json)。
 
-使用 Node.js 22 在仓库根目录运行以下命令，可以从干净检出校验并启动正式版。浏览器打开 <http://127.0.0.1:19043/moba_single.html>。
+使用 Node.js 22，在仓库根目录运行以下命令，然后打开 <http://127.0.0.1:19053/moba_single.html>。
 
 ```sh
-node tools/restore-release213.cjs --start
+node tools/restore-release253.cjs --start
 ```
 
-命令按正式库存还原 3,806 个文件到 `.local/release213/game/`。其中 3,685 个沿用仓库内已有的冻结文件，其余 121 个从正式版差异目录读取。加 `--verify-only` 可以只核对仓库内的完整运行文件。原来的 `npm start` 仍用于启动 `game/` 下的 2.0.3 历史基线。
+启动时会校验 149 项构建输入，按[正式库存](docs/releases/2.5.3-files.json)还原 3,974 个文件到 `.local/rel253/b1/game/`。其中 3,798 个文件复用仓库内的冻结快照，176 个来自本版增量。已有目录只做校验，不覆盖本地修改。
+
+只做校验可运行 `node tools/restore-release253.cjs --verify-only`。历史版本 2.0.13 可用 `node tools/restore-release213.cjs --start` 启动，安装包见 [v2.0.13 发布页](https://github.com/dni225588-sketch/arknight-moba/releases/tag/v2.0.13)。
 
 ### 历史海克斯预览
 
@@ -29,7 +31,7 @@ npm run preview:hex206
 
 ## 启动
 
-下面的 `npm start` 用于运行 `game/` 内的2.0.3历史基线和既有回归；要看最新2.0.6请使用上面的 `preview:hex206`。2.0.3历史展示重建工具为 `node tools/build-presentation203.cjs`，对应预览为 `node tools/start-presentation203.cjs`，地址 <http://127.0.0.1:19004/>。展示维护层位于 `art-source/presentation203/`；2.0.2反馈维护层位于 `art-source/feedback201/`，`build:kaltsit`／`preview:kaltsit` 用于凯尔希原始接入工程，不要以历史工程覆盖当前正式包或新预览。各基线以固定文件和共享资源保留，重建不会覆盖历史发行包。
+下面的 `npm start` 用于运行 `game/` 内的2.0.3历史基线和既有回归；当前正式版请使用上面的 `restore-release253.cjs --start`。2.0.3历史展示重建工具为 `node tools/build-presentation203.cjs`，对应预览为 `node tools/start-presentation203.cjs`，地址 <http://127.0.0.1:19004/>。展示维护层位于 `art-source/presentation203/`；2.0.2反馈维护层位于 `art-source/feedback201/`，`build:kaltsit`／`preview:kaltsit` 用于凯尔希原始接入工程，不要以历史工程覆盖当前正式包或新预览。各基线以固定文件和共享资源保留，重建不会覆盖历史发行包。
 
 准备 Node.js 22 LTS 和 Git；CI 也使用 Node.js 22。维护者本机的 Node.js 24 曾在处理大型特效运行时数据时异常退出，因此构建与回归优先使用已验证的 22.x。在仓库目录执行：
 

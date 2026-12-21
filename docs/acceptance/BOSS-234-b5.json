@@ -1,0 +1,2427 @@
+{
+  "schema": 1,
+  "id": "BOSS-234-b5",
+  "version": "2.1.0",
+  "status": "draft",
+  "scope": [
+    {
+      "category": "map",
+      "targets": [
+        "sanguine231"
+      ],
+      "requirements": [
+        "BOSS-234-01"
+      ]
+    },
+    {
+      "category": "rules",
+      "targets": [
+        "duke234"
+      ],
+      "requirements": [
+        "BOSS-234-04"
+      ]
+    },
+    {
+      "category": "operator",
+      "targets": [
+        "duke234"
+      ],
+      "requirements": [
+        "BOSS-234-03",
+        "BOSS-234-05"
+      ]
+    },
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "duke234"
+      ],
+      "requirements": [
+        "BOSS-234-02",
+        "BOSS-234-06"
+      ]
+    },
+    {
+      "category": "input-regression",
+      "targets": [
+        "duke234"
+      ],
+      "requirements": [
+        "BOSS-234-03"
+      ]
+    },
+    {
+      "category": "network",
+      "targets": [
+        "duke234"
+      ],
+      "requirements": [
+        "BOSS-234-04"
+      ]
+    },
+    {
+      "category": "ui-layout",
+      "targets": [
+        "duke234"
+      ],
+      "requirements": [
+        "BOSS-234-03"
+      ]
+    }
+  ],
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51",
+    "coreSHA256": "be1e5ab073a2bb58642d1d2cb1655f664c010a7562bf7a9e496a66fbcd82fbca",
+    "configSHA256": "6064fe301dbeaf282df92c2649b531ac985eceb30d128b3b7331ba237f556b46",
+    "manifestSHA256": "4c54c7afaadb555058dcfe3f90e8352c50540a3e1e55d20d1eede419b756f505",
+    "inventorySHA256": "2bae51eeaff8b35468e7619da2d20a4bef44e302d26dbb1a8dc4f0e6c0ef4937",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "duke234-v1-be1e5ab073a2bb58-6064fe301dbeaf28"
+  },
+  "cases": [
+    {
+      "id": "map/sanguine231/collision-and-paths/pc/default",
+      "category": "map",
+      "target": "sanguine231",
+      "surface": "collision-and-paths",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Shared duel geometry / two Match engines and browser entry"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/trial-d39587b1b394/engines.json",
+          "sha256": "74156157106d946df626e88d39716e8435e1e2493648167804635091d6d76887",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/trial-d39587b1b394/pc.json",
+          "sha256": "42f19f23f12f84bf92dd813b5cf1b260f569d72b8e600956cc7804c523902361",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ]
+    },
+    {
+      "id": "map/sanguine231/collision-and-paths/mobile-simulated/default",
+      "category": "map",
+      "target": "sanguine231",
+      "surface": "collision-and-paths",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Shared duel geometry / two Match engines and browser entry"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/trial-d39587b1b394/engines.json",
+          "sha256": "74156157106d946df626e88d39716e8435e1e2493648167804635091d6d76887",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/trial-d39587b1b394/mobile.json",
+          "sha256": "41f9555510fd53ab37c971a8857443b71ad992516e2b435e4554556887908df2",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ]
+    },
+    {
+      "id": "map/sanguine231/three-base-entrances/pc/default",
+      "category": "map",
+      "target": "sanguine231",
+      "surface": "three-base-entrances",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/sanguine231/three-base-entrances/mobile-simulated/default",
+      "category": "map",
+      "target": "sanguine231",
+      "surface": "three-base-entrances",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/sanguine231/occlusion/pc/default",
+      "category": "map",
+      "target": "sanguine231",
+      "surface": "occlusion",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/sanguine231/occlusion/mobile-simulated/default",
+      "category": "map",
+      "target": "sanguine231",
+      "surface": "occlusion",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/sanguine231/walls-and-seams/pc/default",
+      "category": "map",
+      "target": "sanguine231",
+      "surface": "walls-and-seams",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/sanguine231/walls-and-seams/mobile-simulated/default",
+      "category": "map",
+      "target": "sanguine231",
+      "surface": "walls-and-seams",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/sanguine231/old-maps-retained/pc/default",
+      "category": "map",
+      "target": "sanguine231",
+      "surface": "old-maps-retained",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Shared duel geometry / two Match engines and browser entry"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/trial-d39587b1b394/engines.json",
+          "sha256": "74156157106d946df626e88d39716e8435e1e2493648167804635091d6d76887",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/trial-d39587b1b394/pc.json",
+          "sha256": "42f19f23f12f84bf92dd813b5cf1b260f569d72b8e600956cc7804c523902361",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ]
+    },
+    {
+      "id": "map/sanguine231/old-maps-retained/mobile-simulated/default",
+      "category": "map",
+      "target": "sanguine231",
+      "surface": "old-maps-retained",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Shared duel geometry / two Match engines and browser entry"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/trial-d39587b1b394/engines.json",
+          "sha256": "74156157106d946df626e88d39716e8435e1e2493648167804635091d6d76887",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/trial-d39587b1b394/mobile.json",
+          "sha256": "41f9555510fd53ab37c971a8857443b71ad992516e2b435e4554556887908df2",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ]
+    },
+    {
+      "id": "rules/duke234/server-core/logic/default",
+      "category": "rules",
+      "target": "duke234",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "mode": "Node / Match authority and embedded offline engine"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/core-b5.json",
+          "sha256": "4194fc400a307e5bb9ac060e6658399abe791acbd95d60030a364159de27842a",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/roster-b5.json",
+          "sha256": "316442d08ff30f9e956c99f06973db8b419651ba97a88bedf68395ef739f02eb",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/trial-d39587b1b394/engines.json",
+          "sha256": "74156157106d946df626e88d39716e8435e1e2493648167804635091d6d76887",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/theresis-b5.json",
+          "sha256": "025e0e04c37a13b354889f752837296f9b1d8c3705113f36ea5f33db0c594e85",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ]
+    },
+    {
+      "id": "rules/duke234/embedded-core/logic/default",
+      "category": "rules",
+      "target": "duke234",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "mode": "Node / Match authority and embedded offline engine"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/core-b5.json",
+          "sha256": "4194fc400a307e5bb9ac060e6658399abe791acbd95d60030a364159de27842a",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/roster-b5.json",
+          "sha256": "316442d08ff30f9e956c99f06973db8b419651ba97a88bedf68395ef739f02eb",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/trial-d39587b1b394/engines.json",
+          "sha256": "74156157106d946df626e88d39716e8435e1e2493648167804635091d6d76887",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/theresis-b5.json",
+          "sha256": "025e0e04c37a13b354889f752837296f9b1d8c3705113f36ea5f33db0c594e85",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ]
+    },
+    {
+      "id": "rules/duke234/rank-growth/logic/default",
+      "category": "rules",
+      "target": "duke234",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "mode": "Node / Match authority and embedded offline engine"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/core-b5.json",
+          "sha256": "4194fc400a307e5bb9ac060e6658399abe791acbd95d60030a364159de27842a",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/roster-b5.json",
+          "sha256": "316442d08ff30f9e956c99f06973db8b419651ba97a88bedf68395ef739f02eb",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/trial-d39587b1b394/engines.json",
+          "sha256": "74156157106d946df626e88d39716e8435e1e2493648167804635091d6d76887",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/theresis-b5.json",
+          "sha256": "025e0e04c37a13b354889f752837296f9b1d8c3705113f36ea5f33db0c594e85",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ]
+    },
+    {
+      "id": "rules/duke234/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "duke234",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "mode": "Node / Match authority and embedded offline engine"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/core-b5.json",
+          "sha256": "4194fc400a307e5bb9ac060e6658399abe791acbd95d60030a364159de27842a",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/roster-b5.json",
+          "sha256": "316442d08ff30f9e956c99f06973db8b419651ba97a88bedf68395ef739f02eb",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/trial-d39587b1b394/engines.json",
+          "sha256": "74156157106d946df626e88d39716e8435e1e2493648167804635091d6d76887",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/theresis-b5.json",
+          "sha256": "025e0e04c37a13b354889f752837296f9b1d8c3705113f36ea5f33db0c594e85",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ]
+    },
+    {
+      "id": "operator/duke234/select-avatar/pc/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/select-avatar/pc/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/select-avatar/pc/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/select-avatar/mobile-simulated/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/select-avatar/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/select-avatar/mobile-simulated/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/detail-avatar/pc/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/detail-avatar/pc/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/detail-avatar/pc/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/detail-avatar/mobile-simulated/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/detail-avatar/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/detail-avatar/mobile-simulated/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/bp-seat/pc/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/bp-seat/pc/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/bp-seat/pc/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/bp-seat/mobile-simulated/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/bp-seat/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/bp-seat/mobile-simulated/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/lobby-avatar/pc/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/lobby-avatar/pc/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/lobby-avatar/pc/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/lobby-avatar/mobile-simulated/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/lobby-avatar/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/lobby-avatar/mobile-simulated/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/minimap/pc/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/minimap/pc/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/minimap/pc/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/minimap/mobile-simulated/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/minimap/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/minimap/mobile-simulated/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/bp-background/pc/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-background",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/bp-background/pc/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-background",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/bp-background/pc/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-background",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/bp-background/mobile-simulated/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-background",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/bp-background/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-background",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/bp-background/mobile-simulated/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-background",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/deployment/pc/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "deployment",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/deployment/pc/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "deployment",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/deployment/pc/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "deployment",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/deployment/mobile-simulated/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "deployment",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/deployment/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "deployment",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/deployment/mobile-simulated/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "deployment",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/original-chibi/pc/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "original-chibi",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/original-chibi/pc/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "original-chibi",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/original-chibi/pc/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "original-chibi",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/original-chibi/mobile-simulated/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "original-chibi",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/original-chibi/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "original-chibi",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/original-chibi/mobile-simulated/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "original-chibi",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/selection-voice/pc/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "selection-voice",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/selection-voice/pc/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "selection-voice",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/selection-voice/pc/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "selection-voice",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/selection-voice/mobile-simulated/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "selection-voice",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/selection-voice/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "selection-voice",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/selection-voice/mobile-simulated/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "selection-voice",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/skill-icons/pc/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "skill-icons",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Headless Edge / local preview"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b5/hud-pc/1797599917259/report.json",
+          "sha256": "a5d0bd347a35f57692ab1a5532a7ee3ad57709be14cbfa48533367fbad9dbd87",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/b5/hud-pc/1797599917259/restore.png",
+          "kind": "image",
+          "sha256": "e648fe839b493cd09c3fe0cd74fe0a9d75e75840e2c5e77115ac34c28f273f59",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "支配结束后 Q、E、R 图标与猩红资源条已恢复。只检查占位预览。"
+      }
+    },
+    {
+      "id": "operator/duke234/skill-icons/pc/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "skill-icons",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/skill-icons/pc/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "skill-icons",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/skill-icons/mobile-simulated/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "skill-icons",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Headless Edge / local preview"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b5/hud-mobile/1797599963786/report.json",
+          "sha256": "c4547a7799bcaa576ab5299a682323a85be15fc4ce50429344c09b10cdcf4be2",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/b5/hud-mobile/1797599963786/restore.png",
+          "kind": "image",
+          "sha256": "8445d0710aca8613e4160b06ef01e92c04f7aa4a10f46ddb30cd65d1ef7d1908",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "支配结束后 Q、E、R 图标与猩红资源条已恢复。只检查占位预览。"
+      }
+    },
+    {
+      "id": "operator/duke234/skill-icons/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "skill-icons",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/skill-icons/mobile-simulated/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "skill-icons",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/bindings/pc/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bindings",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/bindings/pc/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bindings",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/bindings/pc/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bindings",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/bindings/mobile-simulated/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bindings",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/bindings/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bindings",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/bindings/mobile-simulated/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bindings",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/duke234/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / temporary models"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b5/visual-pc/1797599908379/report.json",
+          "sha256": "1b91e3d217cd15cfc4587b3458f8039329f8e357fed879f02e573429728eba74",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/b5/visual-pc/1797599908379/fog.png",
+          "kind": "image",
+          "sha256": "4e2c3c592aa4f034225c6ce3b5bacfcfc27c594368a0a2539a8070bcd0f6a18d",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/b5/visual-pc/1797599908379/r.png",
+          "kind": "image",
+          "sha256": "bcdbb86374b13202203e94adf74c5d5f992575d113ecf8e9f9bc4a08676f67f4",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "血雾范围可辨，已看到自制红金血柱。蓄力与主光束均观测到绘制，支配提示存在。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / temporary models"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b5/visual-mobile/1797599951034/report.json",
+          "sha256": "5efb8751747f5fddb023d7018f6b97547d36abf9282c6f5a23a869b6ecf71554",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/b5/visual-mobile/1797599951034/fog.png",
+          "kind": "image",
+          "sha256": "a30e8e6fa23a04f72a7e506164aa84867db79445e96f39f04ae60e78d3a981a7",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/b5/visual-mobile/1797599951034/r.png",
+          "kind": "image",
+          "sha256": "79c835eb02e01edaa9652896d4cc4048ed4bb0765121637193c88de61e5b1c09",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "血雾范围可辨，已看到自制红金血柱。蓄力与主光束均观测到绘制，支配提示存在。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "已看自制 R，尚未覆盖全部技能与原版模型"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b5/visual-pc/1797599908379/report.json",
+          "sha256": "1b91e3d217cd15cfc4587b3458f8039329f8e357fed879f02e573429728eba74",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/b5/visual-pc/1797599908379/r.png",
+          "kind": "image",
+          "sha256": "bcdbb86374b13202203e94adf74c5d5f992575d113ecf8e9f9bc4a08676f67f4",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/column-b5.json",
+          "sha256": "baa16c40886c4c002f161863bea03fd181fbd2354a0af8fd037d30a4a072d645",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/duke234/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "已看自制 R，尚未覆盖全部技能与原版模型"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b5/visual-mobile/1797599951034/report.json",
+          "sha256": "5efb8751747f5fddb023d7018f6b97547d36abf9282c6f5a23a869b6ecf71554",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/b5/visual-mobile/1797599951034/r.png",
+          "kind": "image",
+          "sha256": "79c835eb02e01edaa9652896d4cc4048ed4bb0765121637193c88de61e5b1c09",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/column-b5.json",
+          "sha256": "baa16c40886c4c002f161863bea03fd181fbd2354a0af8fd037d30a4a072d645",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/duke234/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "已看自制 R，尚未覆盖全部技能与原版模型"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b5/visual-pc/1797599908379/report.json",
+          "sha256": "1b91e3d217cd15cfc4587b3458f8039329f8e357fed879f02e573429728eba74",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/b5/visual-pc/1797599908379/r.png",
+          "kind": "image",
+          "sha256": "bcdbb86374b13202203e94adf74c5d5f992575d113ecf8e9f9bc4a08676f67f4",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/column-b5.json",
+          "sha256": "baa16c40886c4c002f161863bea03fd181fbd2354a0af8fd037d30a4a072d645",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/duke234/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "已看自制 R，尚未覆盖全部技能与原版模型"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b5/visual-mobile/1797599951034/report.json",
+          "sha256": "5efb8751747f5fddb023d7018f6b97547d36abf9282c6f5a23a869b6ecf71554",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/b5/visual-mobile/1797599951034/r.png",
+          "kind": "image",
+          "sha256": "79c835eb02e01edaa9652896d4cc4048ed4bb0765121637193c88de61e5b1c09",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/column-b5.json",
+          "sha256": "baa16c40886c4c002f161863bea03fd181fbd2354a0af8fd037d30a4a072d645",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/duke234/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "已看自制 R，尚未覆盖全部技能与原版模型"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b5/visual-pc/1797599908379/report.json",
+          "sha256": "1b91e3d217cd15cfc4587b3458f8039329f8e357fed879f02e573429728eba74",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/b5/visual-pc/1797599908379/r.png",
+          "kind": "image",
+          "sha256": "bcdbb86374b13202203e94adf74c5d5f992575d113ecf8e9f9bc4a08676f67f4",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/column-b5.json",
+          "sha256": "baa16c40886c4c002f161863bea03fd181fbd2354a0af8fd037d30a4a072d645",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/duke234/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "已看自制 R，尚未覆盖全部技能与原版模型"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b5/visual-mobile/1797599951034/report.json",
+          "sha256": "5efb8751747f5fddb023d7018f6b97547d36abf9282c6f5a23a869b6ecf71554",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/b5/visual-mobile/1797599951034/r.png",
+          "kind": "image",
+          "sha256": "79c835eb02e01edaa9652896d4cc4048ed4bb0765121637193c88de61e5b1c09",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/column-b5.json",
+          "sha256": "baa16c40886c4c002f161863bea03fd181fbd2354a0af8fd037d30a4a072d645",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/duke234/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/duke234/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/duke234/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "WebAudio and overlay counters, synthetic batched event expiry"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b5/visual-pc/1797599908379/report.json",
+          "sha256": "1b91e3d217cd15cfc4587b3458f8039329f8e357fed879f02e573429728eba74",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/column-b5.json",
+          "sha256": "baa16c40886c4c002f161863bea03fd181fbd2354a0af8fd037d30a4a072d645",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/duke234/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "WebAudio and overlay counters, synthetic batched event expiry"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b5/visual-mobile/1797599951034/report.json",
+          "sha256": "5efb8751747f5fddb023d7018f6b97547d36abf9282c6f5a23a869b6ecf71554",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/column-b5.json",
+          "sha256": "baa16c40886c4c002f161863bea03fd181fbd2354a0af8fd037d30a4a072d645",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ]
+    },
+    {
+      "id": "input-regression/duke234/keyboard-directions/logic/default",
+      "category": "input-regression",
+      "target": "duke234",
+      "surface": "keyboard-directions",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "logic",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "input-regression/duke234/point-and-click/logic/default",
+      "category": "input-regression",
+      "target": "duke234",
+      "surface": "point-and-click",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "logic",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "input-regression/duke234/stop-cancel/logic/default",
+      "category": "input-regression",
+      "target": "duke234",
+      "surface": "stop-cancel",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "logic",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "input-regression/duke234/obstacle-routes/logic/default",
+      "category": "input-regression",
+      "target": "duke234",
+      "surface": "obstacle-routes",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "logic",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "input-regression/duke234/touch-direction/logic/default",
+      "category": "input-regression",
+      "target": "duke234",
+      "surface": "touch-direction",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "logic",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "input-regression/duke234/online-heartbeat/logic/default",
+      "category": "input-regression",
+      "target": "duke234",
+      "surface": "online-heartbeat",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "logic",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "network/duke234/command-and-delta/loopback/default",
+      "category": "network",
+      "target": "duke234",
+      "surface": "command-and-delta",
+      "device": "loopback",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback",
+        "mode": "Localhost HTTP / SSE"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/network-b5.json",
+          "sha256": "46665ba614f8034fb101cc4705322229edc903367e5f1ba880ea1ed38232c127",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ]
+    },
+    {
+      "id": "network/duke234/visibility/loopback/default",
+      "category": "network",
+      "target": "duke234",
+      "surface": "visibility",
+      "device": "loopback",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback",
+        "mode": "Localhost HTTP / SSE"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/network-b5.json",
+          "sha256": "46665ba614f8034fb101cc4705322229edc903367e5f1ba880ea1ed38232c127",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ]
+    },
+    {
+      "id": "network/duke234/control-expiry/loopback/default",
+      "category": "network",
+      "target": "duke234",
+      "surface": "control-expiry",
+      "device": "loopback",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "loopback",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "network/duke234/reconnect/loopback/default",
+      "category": "network",
+      "target": "duke234",
+      "surface": "reconnect",
+      "device": "loopback",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback",
+        "mode": "Localhost HTTP / SSE"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/network-b5.json",
+          "sha256": "46665ba614f8034fb101cc4705322229edc903367e5f1ba880ea1ed38232c127",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ]
+    },
+    {
+      "id": "network/duke234/spectator/loopback/default",
+      "category": "network",
+      "target": "duke234",
+      "surface": "spectator",
+      "device": "loopback",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback",
+        "mode": "Localhost HTTP / SSE"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/network-b5.json",
+          "sha256": "46665ba614f8034fb101cc4705322229edc903367e5f1ba880ea1ed38232c127",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/duke234/normal-entry/pc/prts",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duke234/normal-entry/pc/industrial",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duke234/normal-entry/pc/champion",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duke234/normal-entry/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "failed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "部署加载叠层短暂显示天律长廊，实际试炼为猩红长廊"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/trial-d39587b1b394/mobile.json",
+          "sha256": "41f9555510fd53ab37c971a8857443b71ad992516e2b435e4554556887908df2",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/trial-d39587b1b394/mobile-deploy.png",
+          "kind": "image",
+          "sha256": "3e14e956675646949f5336e75818ebf941252d7407aa34e60731e1e7b9d46108",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/duke234/normal-entry/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duke234/normal-entry/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duke234/scale-and-overlap/pc/prts",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duke234/scale-and-overlap/pc/industrial",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duke234/scale-and-overlap/pc/champion",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duke234/scale-and-overlap/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "failed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "模拟手机 BP 折叠栏遮挡立绘"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b5/bp-mobile/1797600058830/report.json",
+          "sha256": "86652e8d3b9219bf91dafa6d70683f1d6266ffd879ed42a1b9c63b08626af424",
+          "kind": "report",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        },
+        {
+          "path": "reports/duke234/b5/bp-mobile/1797600058830/seat-prts.png",
+          "kind": "image",
+          "sha256": "6daa8581913c4bb17bdf2aad980246d0f6de8bb3a2ea51fd2ae41af7554ca0fa",
+          "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/duke234/scale-and-overlap/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duke234/scale-and-overlap/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duke234/keyboard-and-touch/pc/prts",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duke234/keyboard-and-touch/pc/industrial",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duke234/keyboard-and-touch/pc/champion",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duke234/keyboard-and-touch/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duke234/keyboard-and-touch/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duke234/keyboard-and-touch/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    }
+  ],
+  "limitations": [
+    "五组原件只登记现有文件指纹及动画表。角色、小人、兵线和音效为原创占位，R 为自制。",
+    "只测 PC 和模拟触屏，音频仅为 WebAudio 启动和非零采样。",
+    "模拟手机 BP 等待阶段仍有遮挡，击杀浮字重叠。手机试炼加载叠层短暂显示天律长廊，实际为猩红长廊。",
+    "本机回环测试，未验证公网或安卓真机。未打包、部署或推送。"
+  ],
+  "checks": {
+    "core": {
+      "path": "reports/duke234/core-b5.json",
+      "sha256": "4194fc400a307e5bb9ac060e6658399abe791acbd95d60030a364159de27842a",
+      "kind": "report",
+      "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+    },
+    "theresis": {
+      "path": "reports/duke234/theresis-b5.json",
+      "sha256": "025e0e04c37a13b354889f752837296f9b1d8c3705113f36ea5f33db0c594e85",
+      "kind": "report",
+      "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+    },
+    "roster": {
+      "path": "reports/duke234/roster-b5.json",
+      "sha256": "316442d08ff30f9e956c99f06973db8b419651ba97a88bedf68395ef739f02eb",
+      "kind": "report",
+      "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+    },
+    "network": {
+      "path": "reports/duke234/network-b5.json",
+      "sha256": "46665ba614f8034fb101cc4705322229edc903367e5f1ba880ea1ed38232c127",
+      "kind": "report",
+      "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+    },
+    "column": {
+      "path": "reports/duke234/column-b5.json",
+      "sha256": "baa16c40886c4c002f161863bea03fd181fbd2354a0af8fd037d30a4a072d645",
+      "kind": "report",
+      "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+    },
+    "engines": {
+      "path": "reports/duke234/trial-d39587b1b394/engines.json",
+      "sha256": "74156157106d946df626e88d39716e8435e1e2493648167804635091d6d76887",
+      "kind": "report",
+      "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+    },
+    "trial-pc": {
+      "path": "reports/duke234/trial-d39587b1b394/pc.json",
+      "sha256": "42f19f23f12f84bf92dd813b5cf1b260f569d72b8e600956cc7804c523902361",
+      "kind": "report",
+      "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+    },
+    "visual-pc": {
+      "path": "reports/duke234/b5/visual-pc/1797599908379/report.json",
+      "sha256": "1b91e3d217cd15cfc4587b3458f8039329f8e357fed879f02e573429728eba74",
+      "kind": "report",
+      "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+    },
+    "hud-pc": {
+      "path": "reports/duke234/b5/hud-pc/1797599917259/report.json",
+      "sha256": "a5d0bd347a35f57692ab1a5532a7ee3ad57709be14cbfa48533367fbad9dbd87",
+      "kind": "report",
+      "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+    },
+    "bp-pc": {
+      "path": "reports/duke234/b5/bp-pc/1797600008668/report.json",
+      "sha256": "3f4f40b85093b172a3b0b375cefd3f927bbb9d1eea6c30495bd72b45e79738ca",
+      "kind": "report",
+      "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+    },
+    "trial-mobile": {
+      "path": "reports/duke234/trial-d39587b1b394/mobile.json",
+      "sha256": "41f9555510fd53ab37c971a8857443b71ad992516e2b435e4554556887908df2",
+      "kind": "report",
+      "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+    },
+    "visual-mobile": {
+      "path": "reports/duke234/b5/visual-mobile/1797599951034/report.json",
+      "sha256": "5efb8751747f5fddb023d7018f6b97547d36abf9282c6f5a23a869b6ecf71554",
+      "kind": "report",
+      "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+    },
+    "hud-mobile": {
+      "path": "reports/duke234/b5/hud-mobile/1797599963786/report.json",
+      "sha256": "c4547a7799bcaa576ab5299a682323a85be15fc4ce50429344c09b10cdcf4be2",
+      "kind": "report",
+      "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+    },
+    "bp-mobile": {
+      "path": "reports/duke234/b5/bp-mobile/1797600058830/report.json",
+      "sha256": "86652e8d3b9219bf91dafa6d70683f1d6266ffd879ed42a1b9c63b08626af424",
+      "kind": "report",
+      "runtimeSHA256": "d39587b1b39495bebf4ed7047f7ef6e4242111bd3d2db1308fb8bf4579d03e51"
+    }
+  }
+}

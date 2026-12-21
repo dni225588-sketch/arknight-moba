@@ -1,0 +1,747 @@
+{
+  "schema": 1,
+  "id": "FX-228",
+  "version": "2.1.0",
+  "status": "draft",
+  "scope": [
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "talulah-basic"
+      ],
+      "requirements": [
+        "FX-228-01"
+      ]
+    }
+  ],
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58",
+    "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+    "configSHA256": "3e3aa30ac29650bcfdee18087f5d4401706375a1da5631c9535f439ba04c5bbc",
+    "manifestSHA256": "4f31037a0e7ca87c68e0587d95f3233675c9fda03f3ed50d83d897965e110870",
+    "inventorySHA256": "ae698e50edb0427b6ff5299bce2fb60ecc2f979d21e338a61e5719654fc377e0",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "wall213-v1-f36695259beab3a4-3e3aa30ac29650bc"
+  },
+  "cases": [
+    {
+      "id": "vfx-audio/talulah-basic/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "talulah-basic",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "正常菜单进入快速演习，右键或触屏攻击键，未学 Q，双向前摇无残留火弧。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "browser": "Edge",
+        "map": "laterano216",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [
+        {
+          "path": "reports/tal228/smoke-t1-pc/report.json",
+          "kind": "report",
+          "sha256": "aef4beea5bcddc113d5c59c083e2173608d851c606767b9ac02d3aa1638033f9",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-pc/windup.png",
+          "kind": "image",
+          "sha256": "55023a6c15c95a1b7c7872a8778fdfeb92cdcbffd10fb293418b8bd843aec9dc",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-pc-left/report.json",
+          "kind": "report",
+          "sha256": "c7dc4236d88b00c97eb24fd5ad25f48fcaf9b3007ac4ec2fd3a81a02660779b9",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-pc-left/windup.png",
+          "kind": "image",
+          "sha256": "5165925d494e0ca1280d748e21f3104fbe2e4588afb245a1756f58f5750cae90",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/talulah-basic/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "talulah-basic",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "正常菜单进入快速演习，右键或触屏攻击键，未学 Q，双向前摇无残留火弧。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Edge",
+        "map": "laterano216",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [
+        {
+          "path": "reports/tal228/smoke-t1-mobile/report.json",
+          "kind": "report",
+          "sha256": "3fa564b65fd4a974c52147e6e4e0c28436e8593def113a4971883e432e09c810",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-mobile/windup.png",
+          "kind": "image",
+          "sha256": "99a552dbc3e60d20b6205c797965d8adfdd4da29df2cda9f77c783e843a1a94d",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-mobile-left/report.json",
+          "kind": "report",
+          "sha256": "858b59a977c295caaa45197c35b4de45c66c98440670944abae1e4ddc058044d",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-mobile-left/windup.png",
+          "kind": "image",
+          "sha256": "c9e9335e0affd481a9f6fa7a26104153f57359eb15578c948e9de775e58572a6",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/talulah-basic/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "talulah-basic",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "实拍检查两侧挥剑，火弧在持剑侧，转身同步镜像。原生粒子展开阶段有渐显，收笔接剑尖。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "browser": "Edge",
+        "map": "laterano216",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [
+        {
+          "path": "reports/tal228/smoke-t1-pc/report.json",
+          "kind": "report",
+          "sha256": "aef4beea5bcddc113d5c59c083e2173608d851c606767b9ac02d3aa1638033f9",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-pc/swing.png",
+          "kind": "image",
+          "sha256": "8b133e2d25973adcd65a33fe5d2bf39b16081398685153e97f9e76fd1c2e302c",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-pc-left/report.json",
+          "kind": "report",
+          "sha256": "c7dc4236d88b00c97eb24fd5ad25f48fcaf9b3007ac4ec2fd3a81a02660779b9",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-pc-left/swing.png",
+          "kind": "image",
+          "sha256": "2235f005b5fbcae138832e4ecae4e57314350ee9f33ed5e2ee47be12cbf47514",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/pc-final/report.json",
+          "kind": "report",
+          "sha256": "d509d8fa765411576b46e1379518c87f9f63804bf9c3c748ccab885b2a71c245",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/talulah-basic/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "talulah-basic",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "实拍检查两侧挥剑，火弧在持剑侧，转身同步镜像。原生粒子展开阶段有渐显，收笔接剑尖。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Edge",
+        "map": "laterano216",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [
+        {
+          "path": "reports/tal228/smoke-t1-mobile/report.json",
+          "kind": "report",
+          "sha256": "3fa564b65fd4a974c52147e6e4e0c28436e8593def113a4971883e432e09c810",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-mobile/swing.png",
+          "kind": "image",
+          "sha256": "62f20b134b9ff6c6d7ddefd4d39ab07a984d7d13390849bcfdf6389d1d56fb69",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-mobile-left/report.json",
+          "kind": "report",
+          "sha256": "858b59a977c295caaa45197c35b4de45c66c98440670944abae1e4ddc058044d",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-mobile-left/swing.png",
+          "kind": "image",
+          "sha256": "0ec56bfcc28f2645c7baf80023bca4095f8d46da02c3730e12c433ab81446f3d",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/mobile-final/report.json",
+          "kind": "report",
+          "sha256": "502a5d8a8e780aac3a11af5bf1a76eefc606e79736868c254127dec1035b7aaf",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/talulah-basic/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "talulah-basic",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对命中火花在受击干员处，刀弧下缘接剑尖，未将命中点吸附到剑上。攻击和伤害事件对应。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "browser": "Edge",
+        "map": "laterano216",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [
+        {
+          "path": "reports/tal228/smoke-t1-pc/report.json",
+          "kind": "report",
+          "sha256": "aef4beea5bcddc113d5c59c083e2173608d851c606767b9ac02d3aa1638033f9",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-pc/impact.png",
+          "kind": "image",
+          "sha256": "c754bd14eb572146b22a6b5fbb46d9a3fea3887afef0a3b2f6d2d59973711b56",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-pc-left/report.json",
+          "kind": "report",
+          "sha256": "c7dc4236d88b00c97eb24fd5ad25f48fcaf9b3007ac4ec2fd3a81a02660779b9",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-pc-left/impact.png",
+          "kind": "image",
+          "sha256": "a82bfbd01f6c73264e8c5faff9e3c4c3a03d01529a2f9a1ef886dcafb334a700",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/pc-final/report.json",
+          "kind": "report",
+          "sha256": "d509d8fa765411576b46e1379518c87f9f63804bf9c3c748ccab885b2a71c245",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/talulah-basic/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "talulah-basic",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对命中火花在受击干员处，刀弧下缘接剑尖，未将命中点吸附到剑上。攻击和伤害事件对应。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Edge",
+        "map": "laterano216",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [
+        {
+          "path": "reports/tal228/smoke-t1-mobile/report.json",
+          "kind": "report",
+          "sha256": "3fa564b65fd4a974c52147e6e4e0c28436e8593def113a4971883e432e09c810",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-mobile/impact.png",
+          "kind": "image",
+          "sha256": "e67c2a0b2aa90430804ef47ad8cb8b56fdf1ff5a97e5ad46b794d1610bacaf66",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-mobile-left/report.json",
+          "kind": "report",
+          "sha256": "858b59a977c295caaa45197c35b4de45c66c98440670944abae1e4ddc058044d",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-mobile-left/impact.png",
+          "kind": "image",
+          "sha256": "72d35b789c78aaadc288a84895943e3465c9d95d555d09a3c5e7477bdaa35712",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/mobile-final/report.json",
+          "kind": "report",
+          "sha256": "502a5d8a8e780aac3a11af5bf1a76eefc606e79736868c254127dec1035b7aaf",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/talulah-basic/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "talulah-basic",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "审看左右、纵深、斜向贴身。辅助测量在接触的前 140 毫秒内对比武器末端与火弧网格参考点的屏幕坐标，误差小于 1 CSS 像素。不同于逐像素亮度测量。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "browser": "Edge",
+        "map": "laterano216",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [
+        {
+          "path": "reports/tal228/smoke-t1-pc/report.json",
+          "kind": "report",
+          "sha256": "aef4beea5bcddc113d5c59c083e2173608d851c606767b9ac02d3aa1638033f9",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-pc/impact.png",
+          "kind": "image",
+          "sha256": "c754bd14eb572146b22a6b5fbb46d9a3fea3887afef0a3b2f6d2d59973711b56",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-pc-left/report.json",
+          "kind": "report",
+          "sha256": "c7dc4236d88b00c97eb24fd5ad25f48fcaf9b3007ac4ec2fd3a81a02660779b9",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-pc-left/impact.png",
+          "kind": "image",
+          "sha256": "a82bfbd01f6c73264e8c5faff9e3c4c3a03d01529a2f9a1ef886dcafb334a700",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/pc-final/report.json",
+          "kind": "report",
+          "sha256": "d509d8fa765411576b46e1379518c87f9f63804bf9c3c748ccab885b2a71c245",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/pc-final/right.png",
+          "kind": "image",
+          "sha256": "07ec48f4fe0e5039a1a3fde8cc968fab8606b791db6a8e5c86703a6ed281e7aa",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/pc-final/left.png",
+          "kind": "image",
+          "sha256": "e41ba87b0d0978c685353b2639f8f1ac169a53619eb5b5e7a8ca72679e1e15e6",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/pc-final/depth.png",
+          "kind": "image",
+          "sha256": "809aed782f0662b388b27907b2ceefe7c8f5343cbf343c3a34c2955593068c97",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/pc-final/diagonal-close.png",
+          "kind": "image",
+          "sha256": "de535d77e586f495ccdaa076eed56614439ffa878a4babff3b02acb5fb8a78a7",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/other/report.json",
+          "kind": "report",
+          "sha256": "115ea9ef5bd0c2143140740029c25d4917892c2799b6684148bc738521c342bf",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/other/right.png",
+          "kind": "image",
+          "sha256": "49221c7925f842f457f7dbd1bcd987b36b98f7bfa31f3930fad164f23fb3c3cd",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/other/left.png",
+          "kind": "image",
+          "sha256": "f5e99085b7dcfc144bc664b1b5f2ef501c65b897033785e9abaf2188f68120b6",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/primed-final/report.json",
+          "kind": "report",
+          "sha256": "737d12ca404025d0215eb031c6eadc522139a0805c584cfc8efcd054070d2469",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/talulah-basic/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "talulah-basic",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "审看左右、纵深、斜向贴身。辅助测量在接触的前 140 毫秒内对比武器末端与火弧网格参考点的屏幕坐标，误差小于 1 CSS 像素。不同于逐像素亮度测量。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Edge",
+        "map": "laterano216",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [
+        {
+          "path": "reports/tal228/smoke-t1-mobile/report.json",
+          "kind": "report",
+          "sha256": "3fa564b65fd4a974c52147e6e4e0c28436e8593def113a4971883e432e09c810",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-mobile/impact.png",
+          "kind": "image",
+          "sha256": "e67c2a0b2aa90430804ef47ad8cb8b56fdf1ff5a97e5ad46b794d1610bacaf66",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-mobile-left/report.json",
+          "kind": "report",
+          "sha256": "858b59a977c295caaa45197c35b4de45c66c98440670944abae1e4ddc058044d",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-mobile-left/impact.png",
+          "kind": "image",
+          "sha256": "72d35b789c78aaadc288a84895943e3465c9d95d555d09a3c5e7477bdaa35712",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/mobile-final/report.json",
+          "kind": "report",
+          "sha256": "502a5d8a8e780aac3a11af5bf1a76eefc606e79736868c254127dec1035b7aaf",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/mobile-final/right.png",
+          "kind": "image",
+          "sha256": "7bca235529426a3e6449403314918e03096b73891b4ea0e570de5f040b8982a3",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/mobile-final/left.png",
+          "kind": "image",
+          "sha256": "0e735d8d80049f35ce0602d0db68c1e864fb517cac055d76e782f763bfa70a7c",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/mobile-final/depth.png",
+          "kind": "image",
+          "sha256": "e9bd9276c5875c11d8f360245bed4b68d43ed5cc0e34f17e84bb032baa7ef822",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/mobile-final/diagonal-close.png",
+          "kind": "image",
+          "sha256": "f6804ab65b8c528a03c2a859fd54cd80772e45fdf95aa6c4cc29975e662ab7bb",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/talulah-basic/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "talulah-basic",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "method": "audio",
+        "by": "Codex",
+        "note": "试听 WebAudio 增益后的挥剑及命中分轨，前者轻锐，后者重击带衰减，两者各一次。未测扬声器输出。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "browser": "Edge",
+        "map": "laterano216",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [
+        {
+          "path": "reports/tal228/smoke-t1-pc/report.json",
+          "kind": "report",
+          "sha256": "aef4beea5bcddc113d5c59c083e2173608d851c606767b9ac02d3aa1638033f9",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-pc/basicSwing.wav",
+          "kind": "audio",
+          "sha256": "f8be4260a9e25921f0f8ec24e0b304eaec177f67b48b8183784f108a057f2679",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-pc/basicHit.wav",
+          "kind": "audio",
+          "sha256": "64b1bda124f3f84eb818cceb44b8c343133bceb0447511cff8927fe41fa9d17e",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-pc-left/report.json",
+          "kind": "report",
+          "sha256": "c7dc4236d88b00c97eb24fd5ad25f48fcaf9b3007ac4ec2fd3a81a02660779b9",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-pc-left/basicSwing.wav",
+          "kind": "audio",
+          "sha256": "f8be4260a9e25921f0f8ec24e0b304eaec177f67b48b8183784f108a057f2679",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-pc-left/basicHit.wav",
+          "kind": "audio",
+          "sha256": "24698edfcfb424342a0dfaf30767dde6c226984f76a0b1f902ec78118dc824ba",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/talulah-basic/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "talulah-basic",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "method": "audio",
+        "by": "Codex",
+        "note": "试听 WebAudio 增益后的挥剑及命中分轨，前者轻锐，后者重击带衰减，两者各一次。未测扬声器输出。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Edge",
+        "map": "laterano216",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [
+        {
+          "path": "reports/tal228/smoke-t1-mobile/report.json",
+          "kind": "report",
+          "sha256": "3fa564b65fd4a974c52147e6e4e0c28436e8593def113a4971883e432e09c810",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-mobile/basicSwing.wav",
+          "kind": "audio",
+          "sha256": "f8be4260a9e25921f0f8ec24e0b304eaec177f67b48b8183784f108a057f2679",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-mobile/basicHit.wav",
+          "kind": "audio",
+          "sha256": "24698edfcfb424342a0dfaf30767dde6c226984f76a0b1f902ec78118dc824ba",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-mobile-left/report.json",
+          "kind": "report",
+          "sha256": "858b59a977c295caaa45197c35b4de45c66c98440670944abae1e4ddc058044d",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-mobile-left/basicSwing.wav",
+          "kind": "audio",
+          "sha256": "f8be4260a9e25921f0f8ec24e0b304eaec177f67b48b8183784f108a057f2679",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-mobile-left/basicHit.wav",
+          "kind": "audio",
+          "sha256": "24698edfcfb424342a0dfaf30767dde6c226984f76a0b1f902ec78118dc824ba",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/talulah-basic/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "talulah-basic",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "挥剑后检查原生发射器与结束画面，无残留刀弧。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "browser": "Edge",
+        "map": "laterano216",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [
+        {
+          "path": "reports/tal228/smoke-t1-pc/report.json",
+          "kind": "report",
+          "sha256": "aef4beea5bcddc113d5c59c083e2173608d851c606767b9ac02d3aa1638033f9",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-pc/cleanup.png",
+          "kind": "image",
+          "sha256": "b2bbdb2aaefaf5467ee82f35b89ec1a2b6602787fd32ddb057f6a6072768708b",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-pc-left/report.json",
+          "kind": "report",
+          "sha256": "c7dc4236d88b00c97eb24fd5ad25f48fcaf9b3007ac4ec2fd3a81a02660779b9",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-pc-left/cleanup.png",
+          "kind": "image",
+          "sha256": "cbce8621bd6a324bce6a1a3001988301533dcbd2ccdddfc6ac55db8e22e07f4b",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/pc-final/report.json",
+          "kind": "report",
+          "sha256": "d509d8fa765411576b46e1379518c87f9f63804bf9c3c748ccab885b2a71c245",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/talulah-basic/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "talulah-basic",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "挥剑后检查原生发射器与结束画面，无残留刀弧。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Edge",
+        "map": "laterano216",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [
+        {
+          "path": "reports/tal228/smoke-t1-mobile/report.json",
+          "kind": "report",
+          "sha256": "3fa564b65fd4a974c52147e6e4e0c28436e8593def113a4971883e432e09c810",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-mobile/cleanup.png",
+          "kind": "image",
+          "sha256": "56a1d1a4aac6b856e1eed586b5afa02735d9ab072c7aa38a6a7223603d8c4bec",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-mobile-left/report.json",
+          "kind": "report",
+          "sha256": "858b59a977c295caaa45197c35b4de45c66c98440670944abae1e4ddc058044d",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/smoke-t1-mobile-left/cleanup.png",
+          "kind": "image",
+          "sha256": "dd252bdf60e5e216faa43c63b0a7afb275f25d80bc0ce2bd3eed46734f8b16fe",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        },
+        {
+          "path": "reports/tal228/mobile-final/report.json",
+          "kind": "report",
+          "sha256": "502a5d8a8e780aac3a11af5bf1a76eefc606e79736868c254127dec1035b7aaf",
+          "runtimeSHA256": "74d9cc138340ccb0ec67776bb3ecb3b2d787dd00302dd848b2676d2a742a7c58"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "电脑 Edge 及模拟横屏触控，未测安卓真机、公网联机或帧率。",
+    "本地快速演习使用定点靶。常规输入实拍使用原始候选，分帧检查通过浏览器注入观测代码，敌方视角来自离线对局。",
+    "本次为本地候选，未重发安装包、部署或推送。"
+  ]
+}

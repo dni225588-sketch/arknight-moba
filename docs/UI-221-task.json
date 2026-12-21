@@ -1,0 +1,215 @@
+{
+  "id": "UI-221",
+  "kind": "ui-improvement",
+  "stage": "preview",
+  "authorized": true,
+  "status": "complete",
+  "authorizationSource": "用户要求进行一次 UI 的全方面优化。",
+  "summary": "以天律长廊 d3 为基础完成战术终端 UI 与圣城风格精修。u6 为独立预览，保留 u5 功能对照版。",
+  "sourceBaseline": "docs/releases/MAP-220-d3-source.json",
+  "sourceSHA256": "92c56172ecdf9f38662f5c661185993d5a0cd0ba2b5fb77eb2e88258598af1e7",
+  "requirements": [
+    {
+      "id": "UI-221-01",
+      "category": "ui-layout",
+      "targets": [
+        "selection",
+        "draft-deploy"
+      ],
+      "text": "改善选角与地图选择、禁选和部署的信息层级、操作效率与适配，保留独立头像与精二展示。"
+    },
+    {
+      "id": "UI-221-02",
+      "category": "ui-layout",
+      "targets": [
+        "battle-hud",
+        "panels",
+        "results"
+      ],
+      "text": "优化战斗、商店、设置、计分与结算，检查电脑和模拟触屏显示。保留键位、技能数据、音效、全部地图与玩法。"
+    },
+    {
+      "id": "UI-221-03",
+      "category": "ui-layout",
+      "targets": [
+        "selection",
+        "draft-deploy",
+        "battle-hud",
+        "panels",
+        "results"
+      ],
+      "text": "用户追加更美观的 UI。在功能优化版上精修圣城主题、视觉层次和双端可读性。"
+    }
+  ],
+  "nextAction": "保留本地精修预览。正式整合时从当时的最新基线重建，完成缺测项目及对应发行阶段验证。",
+  "remaining": [],
+  "affected": [
+    {
+      "category": "ui-layout",
+      "targets": [
+        "selection",
+        "draft-deploy",
+        "battle-hud",
+        "panels",
+        "results"
+      ]
+    }
+  ],
+  "candidate": {
+    "version": "2.0.13",
+    "source": "docs/releases/UI-221-u6-source.json",
+    "sourceSHA256": "7d41e59d74f83f4381a52ff1f50591bc0db7856aec96cd3e5a1b5181d0ce5bd4",
+    "inventory": "docs/releases/UI-221-u6-files.json",
+    "inventorySHA256": "d788f3ca93aa6d76b176ec6abe3a4a8255f02e74e0f1f62bfdaa0070a06c8b61",
+    "preview": true,
+    "formalRelease": false,
+    "tag": "u6",
+    "game": ".local/ui221/u6/game",
+    "mapArtId": "laterano216",
+    "fingerprint": {
+      "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d",
+      "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+      "configSHA256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd",
+      "manifestSHA256": "cc9e26887c94790c8474367edf77a2f8439810cb12c44f51d990e25f529049bd",
+      "inventorySHA256": "d788f3ca93aa6d76b176ec6abe3a4a8255f02e74e0f1f62bfdaa0070a06c8b61",
+      "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+      "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+      "capability": "wall213-v1-f36695259beab3a4-2d1eb0d3b70a1638"
+    },
+    "status": "preview",
+    "acceptance": "docs/acceptance/UI-221-u6.json"
+  },
+  "limitations": [
+    "本地独立预览，未更改正式版、云端或并行性能候选。浏览器测试通过本地资源路由，未实际运行监听服务。",
+    "触屏为 Edge 横屏模拟，未做手机真机、联网、回放内容和音频测试。",
+    "PRTS 经典普通 1V1 快速演习在电脑端自然结算，模拟触屏观察 18 分钟游戏时间时双方基地仍存活，未验证本版触屏自然结算。三主题另以训练状态检查胜负，训练画面用现有接口定位到中路。5V5 验证禁选预选，另以 PRTS 经典快速演习检查双端十人部署、开场与战报，未测整局。键盘检查使用控件聚焦后回车确认，未测试全程仅用键盘导航。",
+    "未将界面验证视为帧率或发行验收。"
+  ],
+  "results": {
+    "launcher": "tools/启动新版UI.cmd",
+    "visual": "原创玫瑰窗、金线星盘、职业定位图标和圣城实景；保留独立头像、部署立绘和三套主题。",
+    "functionality": "40 人编成、定位筛选、搜索、收藏、技能更换、快速演习、5V5 禁选、局内信息、计分、装备检索、设置、结算与关闭。",
+    "views": [
+      {
+        "group": "pc-prts",
+        "device": "pc",
+        "theme": "prts",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      {
+        "group": "pc-industrial",
+        "device": "pc",
+        "theme": "industrial",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      {
+        "group": "pc-champion",
+        "device": "pc",
+        "theme": "champion",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      {
+        "group": "mobile-prts",
+        "device": "mobile",
+        "theme": "prts",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      {
+        "group": "mobile-industrial",
+        "device": "mobile",
+        "theme": "industrial",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      {
+        "group": "mobile-champion",
+        "device": "mobile",
+        "theme": "champion",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      }
+    ],
+    "quick": [
+      {
+        "group": "pc-prts",
+        "mode": "1V1 快速演习，玩家留在出生点，由电脑推线",
+        "speed": "快速 x2",
+        "outcome": "失败",
+        "closed": true,
+        "matchSeconds": 372
+      },
+      {
+        "group": "mobile-prts",
+        "status": "not_run",
+        "outcome": null,
+        "observation": "18 分钟游戏时间内无自然结算，双方基地均存活。",
+        "last": {
+          "time": 1083.6509999995624,
+          "buildings": [
+            [
+              "A",
+              "base",
+              2499
+            ],
+            [
+              "A",
+              "tower",
+              0
+            ],
+            [
+              "E",
+              "base",
+              6800
+            ],
+            [
+              "E",
+              "tower",
+              6000
+            ]
+          ]
+        },
+        "evidence": {
+          "path": "reports/ui221/u6/quick/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "f5f7de7d486d858ec87071f8fdf454ea4b51c488d7941903d34de0d3aac93640",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      }
+    ],
+    "shots": 147,
+    "integrity": {
+      "path": "reports/ui221/u6/integrity.json",
+      "kind": "report",
+      "sha256": "0721d02e6c935e5dc5a378c9b98e96019e7335f742bc138cee4e6942642b96c6",
+      "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+    },
+    "testedReports": 19,
+    "passedReports": 18,
+    "acceptanceRows": {
+      "passed": 85,
+      "total": 90
+    }
+  }
+}

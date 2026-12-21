@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "version": "2.0.13",
+  "build": "ark-moba-release-213",
+  "previewId": "PERF-218",
+  "preview": true,
+  "formalRelease": false,
+  "mutableDevelopment": false,
+  "createdAt": "2026-12-12T05:17:08.559Z",
+  "game": ".local/crown216/c15/game",
+  "runtime": "crown216-c15-468fb9d5c22a5d81.js",
+  "runtimeSHA256": "468fb9d5c22a5d81202fef9f1744d75ddafef3c350085b6ea391b8301a680c37",
+  "bootstrap": "crown216-bootstrap-c15.js",
+  "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+  "configSHA256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd",
+  "roots": {
+    "moba_single.html": {
+      "bytes": 921994,
+      "sha256": "2ad8508d73c0a428bb5f53502204730e3aad6f1a696674c39ed3a00bee0bc0aa"
+    },
+    "lan-server.cjs": {
+      "bytes": 99649,
+      "sha256": "e4d749622edfc3223535e8eb92e19e5ea45f5308882802ee8f631206de99b909"
+    },
+    "lan-core.cjs": {
+      "bytes": 1066358,
+      "sha256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223"
+    },
+    "lan-config.json": {
+      "bytes": 34250687,
+      "sha256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd"
+    },
+    "PRTS地图编辑器.html": {
+      "bytes": 4854361,
+      "sha256": "6aa7bd87ef25612b1b6c0ff76ec0dd1ebf2206095902a35020c34c87c681f72c"
+    },
+    "editor-map.js": {
+      "bytes": 59,
+      "sha256": "d77f8ee35df047e201dacf434a5e3c5a42510340ac0ed4bd8baa0cab6cf3c934"
+    },
+    "assets-manifest.json": {
+      "bytes": 438029,
+      "sha256": "9d1615a692ba4ccb46f72f7cf75ac334aaf28dac62912d90ea2b223112c7a4f2"
+    },
+    "地图工作室说明.txt": {
+      "bytes": 1917,
+      "sha256": "b6d518289d84206360c5114980072a5bfbb0cc0ac329480304a73b663fdfd771"
+    }
+  },
+  "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+  "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+  "capability": "wall213-v1-f36695259beab3a4-2d1eb0d3b70a1638",
+  "assets": 3798,
+  "assetBytes": 574685096,
+  "fileInventorySHA256": "9b6bcab751f63e730f440ca710b98534a2064b67d91ce703f643ebc4924a3f09",
+  "inherited": {
+    "version": "2.0.13",
+    "source": "docs/releases/PERF-217-c14-source.json",
+    "inventory": "docs/releases/PERF-217-c14-files.json",
+    "sourceSHA256": "d2bb6077f1a81ab95e594e0a9291d2cfb4e734235e495710871859eafca2dd1c",
+    "inventorySHA256": "8d66fccc3336622e5d2ec1554a4c9f63eed86793e0c9befd076f747caaa215e5"
+  },
+  "sourceBuildInputs": {
+    "tools/build-fx218.cjs": "46d9ca961acb786c3482f9b6010cc7184959dfb74061d862fde12c961653d3c2",
+    "art-source/fx218/patch.cjs": "8296cb66f3c0014aa8085885c25e953cd0f644df70c08b9dd9c9a6591336593d"
+  },
+  "mapArt": {
+    "id": "crown216",
+    "name": "云冠圣庭",
+    "parent": "sanctuary-forest-185",
+    "layoutChanged": false
+  }
+}

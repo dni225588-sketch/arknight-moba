@@ -1,0 +1,419 @@
+{
+  "schema": 1,
+  "id": "PERF-222-c17",
+  "status": "draft",
+  "version": "2.0.13",
+  "fingerprint": {
+    "runtimeSHA256": "f09161a12f50fa3607cca5dcf0ef4e63a86fa39d81e5f03e690640d6abd17285",
+    "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+    "configSHA256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd",
+    "manifestSHA256": "528c0ae2e291509580a072e8cd1cbb452b6645129711d289abda2f7c16491e6a",
+    "inventorySHA256": "541040e343e93eadc0ea3866eeb1664d7361c81af3b4b642cf6310e45af1b1e5",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "wall213-v1-f36695259beab3a4-2d1eb0d3b70a1638"
+  },
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "scope": [
+    {
+      "category": "pc-performance",
+      "targets": [
+        "crown216"
+      ],
+      "requirements": [
+        "PERF-222-01",
+        "PERF-222-02",
+        "PERF-222-03"
+      ]
+    }
+  ],
+  "purpose": "云冠圣庭本地电脑预览。正式客户端保持原样。",
+  "limitations": [
+    "电脑端 Edge 硬件渲染，1920×1080，DPR 1，本地离线快速演习和固定十人交战。未测全部阵容、长局、正式宿主、安卓及网络。",
+    "不同时段的显卡缓存、机器负载和 AI 时序有波动。所有有效计时样本均纳入；诊断绘制、截图及读回不计入帧时间。",
+    "音频逐文件核对，未逐段试听。退出检查覆盖预热持有的资源。此前的全场景逐像素检查未通过，本轮只比对固定背景上的粒子及抽查正常截图。",
+    "每图每版三轮，主机负载与驱动缓存有波动。两张图均有指标回退，不能按峰值中位数估算常态帧率。原入口和已有试用版本保留。",
+    "两张图的额外粒子诊断各有一次六秒预热超时。另一次云冠性能采样与文件校验有重叠。普通计时不含诊断探针。正常快速演习与压力测试的阵容及预热负载可能不同。",
+    "正常快速演习中云冠未触及预热上限，拉特兰在预热阶段达到 6 秒上限，剩余特效改为首次使用时加载。两者都能进退场，退出后受管资源计数归零。"
+  ],
+  "cases": [
+    {
+      "id": "pc-performance/crown216/opening-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "crown216",
+      "surface": "opening-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "158.0.4370.61"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/perf217/bench/fx222-c17-a1/report.json",
+          "sha256": "92a4197cf9ede077354d71c5b04a46668acd3bd57dcd9eb1f8954c9463125a9a",
+          "runtimeSHA256": "f09161a12f50fa3607cca5dcf0ef4e63a86fa39d81e5f03e690640d6abd17285",
+          "payloadSHA256": "91f1d117402409ee37ff0435d4c1f1f1348364b8831648dd640809441a9fd284"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf217/bench/fx222-c17-a2/report.json",
+          "sha256": "4b528bfaef0c6f6893e9aa88b7af447e91f171691df9eac623e8e0038f053f70",
+          "runtimeSHA256": "f09161a12f50fa3607cca5dcf0ef4e63a86fa39d81e5f03e690640d6abd17285",
+          "payloadSHA256": "91f1d117402409ee37ff0435d4c1f1f1348364b8831648dd640809441a9fd284"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf217/bench/fx222-c17-a3/report.json",
+          "sha256": "718ab0b2169e48049c274f8b7f87e0d341ca48efa708f519aae6e612b2d95bdb",
+          "runtimeSHA256": "f09161a12f50fa3607cca5dcf0ef4e63a86fa39d81e5f03e690640d6abd17285",
+          "payloadSHA256": "91f1d117402409ee37ff0435d4c1f1f1348364b8831648dd640809441a9fd284"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf217/fx222-c17-entry/report.json",
+          "sha256": "3481cb78a4bad18c18e3cdcab4cecf53645f07371f7a5f7ed181e3987fc5efe8",
+          "runtimeSHA256": "f09161a12f50fa3607cca5dcf0ef4e63a86fa39d81e5f03e690640d6abd17285"
+        }
+      ],
+      "result": "开局和走动 P95 分别保持在 27.8 和 20.9 毫秒。走动最差帧从 97.3 升至 125 毫秒。进场中位时间缩短 0.78 秒。"
+    },
+    {
+      "id": "pc-performance/crown216/walking-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "crown216",
+      "surface": "walking-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "158.0.4370.61"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/perf217/bench/fx222-c17-a1/report.json",
+          "sha256": "92a4197cf9ede077354d71c5b04a46668acd3bd57dcd9eb1f8954c9463125a9a",
+          "runtimeSHA256": "f09161a12f50fa3607cca5dcf0ef4e63a86fa39d81e5f03e690640d6abd17285",
+          "payloadSHA256": "91f1d117402409ee37ff0435d4c1f1f1348364b8831648dd640809441a9fd284"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf217/bench/fx222-c17-a2/report.json",
+          "sha256": "4b528bfaef0c6f6893e9aa88b7af447e91f171691df9eac623e8e0038f053f70",
+          "runtimeSHA256": "f09161a12f50fa3607cca5dcf0ef4e63a86fa39d81e5f03e690640d6abd17285",
+          "payloadSHA256": "91f1d117402409ee37ff0435d4c1f1f1348364b8831648dd640809441a9fd284"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf217/bench/fx222-c17-a3/report.json",
+          "sha256": "718ab0b2169e48049c274f8b7f87e0d341ca48efa708f519aae6e612b2d95bdb",
+          "runtimeSHA256": "f09161a12f50fa3607cca5dcf0ef4e63a86fa39d81e5f03e690640d6abd17285",
+          "payloadSHA256": "91f1d117402409ee37ff0435d4c1f1f1348364b8831648dd640809441a9fd284"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf217/fx222-c17-entry/report.json",
+          "sha256": "3481cb78a4bad18c18e3cdcab4cecf53645f07371f7a5f7ed181e3987fc5efe8",
+          "runtimeSHA256": "f09161a12f50fa3607cca5dcf0ef4e63a86fa39d81e5f03e690640d6abd17285"
+        }
+      ],
+      "result": "开局和走动 P95 分别保持在 27.8 和 20.9 毫秒。走动最差帧从 97.3 升至 125 毫秒。进场中位时间缩短 0.78 秒。"
+    },
+    {
+      "id": "pc-performance/crown216/first-use-effects/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "crown216",
+      "surface": "first-use-effects",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "failed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "158.0.4370.61"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/perf217/bench/fx222-c17-a1/report.json",
+          "sha256": "92a4197cf9ede077354d71c5b04a46668acd3bd57dcd9eb1f8954c9463125a9a",
+          "runtimeSHA256": "f09161a12f50fa3607cca5dcf0ef4e63a86fa39d81e5f03e690640d6abd17285",
+          "payloadSHA256": "91f1d117402409ee37ff0435d4c1f1f1348364b8831648dd640809441a9fd284"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf217/bench/fx222-c17-a2/report.json",
+          "sha256": "4b528bfaef0c6f6893e9aa88b7af447e91f171691df9eac623e8e0038f053f70",
+          "runtimeSHA256": "f09161a12f50fa3607cca5dcf0ef4e63a86fa39d81e5f03e690640d6abd17285",
+          "payloadSHA256": "91f1d117402409ee37ff0435d4c1f1f1348364b8831648dd640809441a9fd284"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf217/bench/fx222-c17-a3/report.json",
+          "sha256": "718ab0b2169e48049c274f8b7f87e0d341ca48efa708f519aae6e612b2d95bdb",
+          "runtimeSHA256": "f09161a12f50fa3607cca5dcf0ef4e63a86fa39d81e5f03e690640d6abd17285",
+          "payloadSHA256": "91f1d117402409ee37ff0435d4c1f1f1348364b8831648dd640809441a9fd284"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf222/validation/c17.json",
+          "sha256": "41b3f2ff4aa1aed803a50781a2945d92ddd1dcd54e0aa027e1cbb93d0b454adb",
+          "runtimeSHA256": "f09161a12f50fa3607cca5dcf0ef4e63a86fa39d81e5f03e690640d6abd17285"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf222/check/fx222-c17-live/report.json",
+          "sha256": "63019baa16fb2b0472218d6882e4273bea4d18cd29fa7a2e39addfa5bb17b9dd",
+          "runtimeSHA256": "f09161a12f50fa3607cca5dcf0ef4e63a86fa39d81e5f03e690640d6abd17285",
+          "payloadSHA256": "e554ccd1ca8dafa8976189843c5a572576b070e55a6638364578ce67f0f13b43"
+        }
+      ],
+      "result": "云冠 c16 → c17 的首秒峰值中位数从 402.7 降至 152.8 毫秒，持续交战 P95 均为 76.4 毫秒。三轮超过 50 毫秒的帧从 143 增至 173，超过 100 毫秒的帧均为 11。"
+    },
+    {
+      "id": "pc-performance/crown216/resource-lifecycle/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "crown216",
+      "surface": "resource-lifecycle",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "158.0.4370.61"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/perf217/fx222-c17-entry/report.json",
+          "sha256": "3481cb78a4bad18c18e3cdcab4cecf53645f07371f7a5f7ed181e3987fc5efe8",
+          "runtimeSHA256": "f09161a12f50fa3607cca5dcf0ef4e63a86fa39d81e5f03e690640d6abd17285"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf222/validation/c17.json",
+          "sha256": "41b3f2ff4aa1aed803a50781a2945d92ddd1dcd54e0aa027e1cbb93d0b454adb",
+          "runtimeSHA256": "f09161a12f50fa3607cca5dcf0ef4e63a86fa39d81e5f03e690640d6abd17285"
+        }
+      ],
+      "result": "快速演习退出，页面隐藏与返回编组时预热持有计数归零。"
+    }
+  ],
+  "summary": {
+    "c16": {
+      "excessOver50MsByRun": [
+        284,
+        1653,
+        1398
+      ],
+      "medianEntryMs": 19698,
+      "summary": {
+        "opening": {
+          "frames": 1393,
+          "seconds": 18,
+          "medianRunPeakMs": 69.4,
+          "medianRunP95Ms": 27.8,
+          "medianRunDrawCallsP50": 68,
+          "worstMs": 69.4,
+          "over50": 3,
+          "over100": 0,
+          "medianRunOver100": 0
+        },
+        "walking": {
+          "frames": 1966,
+          "seconds": 21.4,
+          "medianRunPeakMs": 97.2,
+          "medianRunP95Ms": 20.9,
+          "medianRunDrawCallsP50": 70,
+          "worstMs": 97.3,
+          "over50": 3,
+          "over100": 0,
+          "medianRunOver100": 0
+        },
+        "skirmish": {
+          "frames": 592,
+          "seconds": 24,
+          "medianRunPeakMs": 402.7,
+          "medianRunP95Ms": 90.2,
+          "medianRunDrawCallsP50": 309,
+          "worstMs": 423.5,
+          "over50": 143,
+          "over100": 11,
+          "medianRunOver100": 4,
+          "initial": {
+            "medianRunPeakMs": 402.7,
+            "medianRunP95Ms": 402.7,
+            "medianRunDrawCallsP50": 296,
+            "over50": 22,
+            "over100": 7
+          },
+          "remaining": {
+            "medianRunPeakMs": 111.2,
+            "medianRunP95Ms": 76.4,
+            "medianRunDrawCallsP50": 314,
+            "over50": 121,
+            "over100": 4
+          }
+        }
+      },
+      "skirmishRunPeaks": [
+        118,
+        423.5,
+        402.7
+      ]
+    },
+    "c17": {
+      "excessOver50MsByRun": [
+        846,
+        1312,
+        1235
+      ],
+      "medianEntryMs": 18915,
+      "summary": {
+        "opening": {
+          "frames": 1385,
+          "seconds": 18,
+          "medianRunPeakMs": 69.5,
+          "medianRunP95Ms": 27.8,
+          "medianRunDrawCallsP50": 68,
+          "worstMs": 76.3,
+          "over50": 3,
+          "over100": 0,
+          "medianRunOver100": 0
+        },
+        "walking": {
+          "frames": 1992,
+          "seconds": 21.4,
+          "medianRunPeakMs": 97.1,
+          "medianRunP95Ms": 20.9,
+          "medianRunDrawCallsP50": 70,
+          "worstMs": 125,
+          "over50": 3,
+          "over100": 1,
+          "medianRunOver100": 0
+        },
+        "skirmish": {
+          "frames": 487,
+          "seconds": 24,
+          "medianRunPeakMs": 152.8,
+          "medianRunP95Ms": 90.2,
+          "medianRunDrawCallsP50": 313,
+          "worstMs": 236.1,
+          "over50": 173,
+          "over100": 11,
+          "medianRunOver100": 4,
+          "initial": {
+            "medianRunPeakMs": 152.8,
+            "medianRunP95Ms": 152.8,
+            "medianRunDrawCallsP50": 312,
+            "over50": 31,
+            "over100": 8
+          },
+          "remaining": {
+            "medianRunPeakMs": 97.2,
+            "medianRunP95Ms": 76.4,
+            "medianRunDrawCallsP50": 313,
+            "over50": 142,
+            "over100": 3
+          }
+        }
+      },
+      "skirmishRunPeaks": [
+        145.8,
+        236.1,
+        152.8
+      ]
+    },
+    "identicalAudio": 458,
+    "geometryViews": 19
+  },
+  "supplemental": {
+    "compare": {
+      "path": "reports/perf222/comparison.json",
+      "sha256": "42d4080c538d24fe5b425e3af1d7464c746031046c51aaa75083be99fd5db473"
+    },
+    "validation": {
+      "path": "reports/perf222/validation/c17.json",
+      "sha256": "41b3f2ff4aa1aed803a50781a2945d92ddd1dcd54e0aa027e1cbb93d0b454adb"
+    },
+    "tests": {
+      "path": "reports/perf222/tests.log",
+      "sha256": "6bb7e2b402d56c437f60c097fa0154f007185c669e60d61ae87b9754062c3536"
+    },
+    "stockScreenshot": {
+      "path": "reports/perf217/fx222-c17-entry/match.png",
+      "sha256": "ca1c14906706f81599ca2d4e06045e7096fa02317dcf5c67afd7f7fde2b65083"
+    },
+    "stockSmoke": {
+      "path": "reports/perf217/fx222-c17-entry/report.json",
+      "sha256": "3481cb78a4bad18c18e3cdcab4cecf53645f07371f7a5f7ed181e3987fc5efe8"
+    },
+    "diagnosticTraces": [
+      {
+        "path": "reports/perf222/diagnostic/fx222-c16-probe/report.json",
+        "sha256": "1d648a147284b3cdf2b1f94bb4c967368baa2b327e8d955a85510ad438dacb70",
+        "timedOut": 0,
+        "covered": 615
+      },
+      {
+        "path": "reports/perf222/diagnostic/fx222-c17-probe/report.json",
+        "sha256": "0963da8959da39cd86912a52c44c45d1b5be66c8b9465674ff56046c8a89218b",
+        "timedOut": 1,
+        "covered": 614
+      }
+    ],
+    "pixels": {
+      "particles": {
+        "passed": true,
+        "report": {
+          "path": "reports/perf222/check/fx222-c17-live/report.json",
+          "sha256": "63019baa16fb2b0472218d6882e4273bea4d18cd29fa7a2e39addfa5bb17b9dd"
+        },
+        "screenshot": {
+          "path": "reports/perf222/check/fx222-c17-live/effect.png",
+          "sha256": "980b0645e4d43c073f3b7004269a169558211e9cbd6c4f025015beebf606913a"
+        },
+        "samples": 5,
+        "counts": {
+          "draws": 552,
+          "reused": 547,
+          "attributes": 0,
+          "uniforms": 0,
+          "skeletons": 1403,
+          "hits": 9148,
+          "observe": true,
+          "spine": true
+        }
+      },
+      "normal": {
+        "warmupTimeout": 0,
+        "covered": 327
+      },
+      "diagnosticTimeout": 1
+    },
+    "review": "人工查看正常入口两张截图及固定阵容中路截图，抽查干员、地图、头顶状态和技能范围。没有覆盖全部干员或完整对局。"
+  }
+}

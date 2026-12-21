@@ -1,0 +1,1231 @@
+{
+  "schema": 1,
+  "id": "COMBAT254-b3",
+  "version": "2.5.2",
+  "status": "draft",
+  "scope": [
+    {
+      "category": "rules",
+      "targets": [
+        "wisadel",
+        "gladiia",
+        "duke"
+      ],
+      "requirements": [
+        "COMBAT254-03",
+        "COMBAT254-04",
+        "COMBAT254-05"
+      ]
+    },
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "hellagur",
+        "crownslayer",
+        "qiubai",
+        "chongyue",
+        "theresis",
+        "duke"
+      ],
+      "requirements": [
+        "COMBAT254-01",
+        "COMBAT254-02",
+        "COMBAT254-05A"
+      ]
+    }
+  ],
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "7eb5abe06a079a6a51b58fccd6bd6cd16f9138d5d4b46eadafc409a42676dd8c",
+    "coreSHA256": "e7f9cf94cb39cbd54eb2ef3b0d7af8be5a5afcfb25cbf252f6bbd12979f12679",
+    "configSHA256": "2ec283afa5d62697763407d182f91f4bfb48fbc976c753731c18215410183cf8",
+    "manifestSHA256": "7132f929e6c6845ddf1324ffad537b33f1c59641794545fccb7b18c1fefb8dbc",
+    "inventorySHA256": "427d179d201e27c7b464f7615935ad3395d4c2b36db58295e1ae5f2124be80fd",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "op250-v1-e7f9cf94cb39cbd5-2ec283afa5d62697"
+  },
+  "cases": [
+    {
+      "id": "rules/wisadel/server-core/logic/default",
+      "category": "rules",
+      "target": "wisadel",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/wisadel/embedded-core/logic/default",
+      "category": "rules",
+      "target": "wisadel",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/wisadel/rank-growth/logic/default",
+      "category": "rules",
+      "target": "wisadel",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/wisadel/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "wisadel",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/gladiia/server-core/logic/default",
+      "category": "rules",
+      "target": "gladiia",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/gladiia/embedded-core/logic/default",
+      "category": "rules",
+      "target": "gladiia",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/gladiia/rank-growth/logic/default",
+      "category": "rules",
+      "target": "gladiia",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/gladiia/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "gladiia",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/duke/server-core/logic/default",
+      "category": "rules",
+      "target": "duke",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/duke/embedded-core/logic/default",
+      "category": "rules",
+      "target": "duke",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/duke/rank-growth/logic/default",
+      "category": "rules",
+      "target": "duke",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/duke/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "duke",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/hellagur/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/hellagur/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/hellagur/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/hellagur/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/hellagur/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/hellagur/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/hellagur/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/hellagur/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/hellagur/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/hellagur/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/hellagur/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/hellagur/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/crownslayer/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/crownslayer/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/crownslayer/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/crownslayer/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/crownslayer/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/crownslayer/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/crownslayer/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/crownslayer/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/crownslayer/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/crownslayer/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/crownslayer/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/crownslayer/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/qiubai/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/qiubai/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/qiubai/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/qiubai/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/qiubai/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/qiubai/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/qiubai/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/qiubai/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/qiubai/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/qiubai/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/qiubai/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/qiubai/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/chongyue/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/chongyue/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/chongyue/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/chongyue/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/chongyue/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/chongyue/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/chongyue/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/chongyue/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/chongyue/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/chongyue/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/chongyue/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/chongyue/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/theresis/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/theresis/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/theresis/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/theresis/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/theresis/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/theresis/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/theresis/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/theresis/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/theresis/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/theresis/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/theresis/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/theresis/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/duke/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/duke/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/duke/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/duke/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/duke/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/duke/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/duke/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/duke/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/duke/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/duke/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/duke/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/duke/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    }
+  ],
+  "limitations": []
+}

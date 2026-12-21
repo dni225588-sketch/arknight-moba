@@ -30,6 +30,12 @@ async function verify() {
   const bindings={ZIP210:zip,UNZIP210:zipPath,EXE210:executable,NAME210:P.exeName,GUIDE210:'使用说明.txt'};
   const fileVersion=shell("Add-Type -AssemblyName System.IO.Compression.FileSystem;$z=[IO.Compression.ZipFile]::OpenRead($env:ZIP210);try{if($z.Entries.Count -ne 2 -or @($z.Entries|Where-Object {$_.FullName -cnotin @($env:NAME210,$env:GUIDE210)}).Count -ne 0){throw 'Unexpected release ZIP structure'}}finally{$z.Dispose()};[IO.Compression.ZipFile]::ExtractToDirectory($env:ZIP210,$env:UNZIP210);(Get-Item -LiteralPath $env:EXE210).VersionInfo.FileVersion",bindings);
   assert.equal(W.fileHash(executable),build.exe.sha256);assert.equal(fileVersion,P.nativeVersion);
+  const terminal=P.version==='2.5.3' ? require('./native2530-pc.cjs').verifyProduct(shell,bindings,build) :
+    P.version==='2.5.2' ? require('./native2520-pc.cjs').verifyProduct(shell,bindings,build) :
+    P.version==='2.5.1' ? require('./native2510-pc.cjs').verifyProduct(shell,bindings,build) :
+    P.version==='2.5.0' ? require('./native2500-pc.cjs').verifyProduct(shell,bindings,build) :
+    P.version==='2.4.9' ? require('./native2490-pc.cjs').verifyProduct(shell,bindings,build) :
+    P.version==='2.1.2' ? require('./native2120-pc.cjs').verifyProduct(shell,bindings,build) : P.version==='2.1.1' ? require('./native2110-pc.cjs').verifyProduct(shell,bindings,build) : null;
   const inventory=P.read(path.join(build.physicalBuildDirectory,'game-inventory.json'));
   assert.deepEqual(inventory,require(path.join(P.stage,'game-inventory.cjs')).inspect(path.resolve(P.root,m.game)));
   const env={...process.env,ARK_BIND_HOST:'127.0.0.1',ARK_OPEN_BROWSER:'0',ARK_PUBLIC_MODE:'0',ARK_LAN_LOG:path.join(P.reportDir,'host.log')};
@@ -66,6 +72,12 @@ async function verify() {
       checks:{actualExeExtraction:true,allExtractedAssetHashes:true,nativeFromZip:true,actualHost:true,normalOfflineEntry:true,rayRecallRankTooltip:true},
       requests,gameEntry:'normal-entry.json',rules:'extracted-rules.json',hostPort:host.port,launcherPid,hostPid:host.pid,
       extractedDirectory:hostPath,extractedDistribution:zipPath};
+    if(terminal){
+      const trial=await require(['2.1.2','2.4.9','2.5.0','2.5.1','2.5.2','2.5.3'].includes(P.version)?'./native2120-entry.cjs':'./native2110-entry.cjs').desktop(base,m,P.reportDir);
+      assert(trial.passed);
+      result.terminal=terminal;result.trialEntry='trial-entry.json';
+      result.checks.originalTerminal=true;result.checks.dukeTrial=true;
+    }
   } finally { if(owner)owner(); }
   assert.deepEqual(W.gate({root:P.root,phase:'package',platform:'pc'}).fingerprint,ctx.fp);
   // Each directory below was freshly created by this verification or its

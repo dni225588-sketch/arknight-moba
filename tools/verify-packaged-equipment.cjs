@@ -2,7 +2,7 @@
 const assert = require('node:assert/strict');
 
 // Start at the fountain in an ordinary, already-loaded battle on either native host.
-async function verifyEquipmentPurchase(page, mobile) {
+async function verifyEquipmentPurchase(page, mobile, keyboard = page.keyboard) {
   const id = 'arena_2003';
   const shop = page.locator('#shop');
   const activate = control => mobile ? control.tap() : control.click();
@@ -14,7 +14,7 @@ async function verifyEquipmentPurchase(page, mobile) {
   }, id);
   const before = await quantity();
   if (mobile) await activate(page.locator('#mobileShop149o'));
-  else {await page.evaluate(()=>document.activeElement?.blur());await page.keyboard.press('b');}
+  else {await page.evaluate(()=>document.activeElement?.blur());await keyboard.press('b');}
   await shop.locator('[data-category="消耗"]').waitFor({state:'visible'});
   await activate(shop.locator('[data-category="消耗"]'));
   await activate(shop.locator('.storeGrid [data-item="'+id+'"]').first());

@@ -1,0 +1,53 @@
+{
+  "id": "PC-226",
+  "kind": "native-release",
+  "stage": "delivered",
+  "authorized": true,
+  "status": "complete",
+  "authorizationSource": "用户要求检查最新版 PC 游戏包，改进或删除截图中的启动页并重新打包。",
+  "summary": "灰烬交汇 2.1.0 PC 启动器修订 R1。去掉旧海报，显示实际资源校验进度，保留原有游戏、存档路径和联网协议。",
+  "sourceBaseline": "docs/releases/2.1.0-source.json",
+  "sourceSHA256": "20bbf0217120b8d4eb990be358ddfbfd3f0799dd681631f20254e975c0d87e23",
+  "requirements": [
+    {
+      "id": "PC-226-01",
+      "category": "platform",
+      "targets": [
+        "pc"
+      ],
+      "text": "核对正式包，替换截图中的大幅旧海报，避免 11/11 之后无进度反馈，保留出错重试。",
+      "status": "verified"
+    },
+    {
+      "id": "PC-226-02",
+      "category": "platform",
+      "targets": [
+        "pc"
+      ],
+      "text": "完整重打 PC 包并验证实际可执行文件、真实解包及进入游戏。新包与原包分开交付。",
+      "phase": "deliver",
+      "status": "verified"
+    }
+  ],
+  "affected": [
+    {
+      "category": "platform",
+      "targets": [
+        "pc"
+      ]
+    }
+  ],
+  "remaining": [],
+  "nextAction": "PC 启动器修订版 R1 已独立交付。保留原双端 2.1.0 交付记录以及服务器版本。",
+  "delivery": {
+    "version": "2.1.0",
+    "revision": "2.1.0+pc.1",
+    "directory": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.1.0_PC_R1",
+    "receipt": "docs/releases/PC-226.json",
+    "receiptSHA256": "748e32298fa3781867b43d17f04987a8d3ae7d7101230b4a0662fcabec848eb6"
+  },
+  "limitations": [
+    "仅重打 Windows 启动器，联机协议和游戏内容与 2.1.0 保持一致。未重新打包安卓或更新服务器。",
+    "在独立临时目录测试实际 EXE 的原生窗口、资源校验和本地服务。通过受控 Edge 使用软件渲染验证离线入口，未接管个人浏览器，未测试公网联机或硬件性能。"
+  ]
+}

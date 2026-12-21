@@ -1,0 +1,491 @@
+{
+  "schema": 1,
+  "id": "PERF-217-c14",
+  "status": "draft",
+  "version": "2.0.13",
+  "fingerprint": {
+    "runtimeSHA256": "82a16de6598150ad6d4207c488e6f785ca41d83dcaca8e3d05795bececfbab98",
+    "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+    "configSHA256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd",
+    "manifestSHA256": "da108dbdbf67a695911e19f300903b148a2364193d4baf4486e3293f8f71921b",
+    "inventorySHA256": "8d66fccc3336622e5d2ec1554a4c9f63eed86793e0c9befd076f747caaa215e5",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "wall213-v1-f36695259beab3a4-2d1eb0d3b70a1638"
+  },
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "scope": [
+    {
+      "category": "pc-performance",
+      "targets": [
+        "crown216"
+      ],
+      "requirements": [
+        "PERF-217-01",
+        "PERF-217-02",
+        "PERF-217-03"
+      ]
+    }
+  ],
+  "purpose": "云冠圣庭独立电脑预览。只记录本候选对应的界面和性能样本。两套预览指纹不同，正式整合后需要重新核对。",
+  "limitations": [
+    "仅代表 1920×1080、DPR 1 的电脑 Edge 离线预览。未测原生安装包、安卓、外网联机及长局。",
+    "每组固定十人中路交战 8 秒，AI 行动、缓存及机器负载有波动。首战仍有超过 100 毫秒的长帧。",
+    "只核实预热管理器的引用数与退出回到菜单，不能据此断言全部显存回收。"
+  ],
+  "cases": [
+    {
+      "id": "pc-performance/crown216/opening-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "crown216",
+      "surface": "opening-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "158.0.4370.61"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf217/bench/c14-f1/report.json",
+          "sha256": "ba5496b7f795d7361a2474a5d463d56aa839fcb9441c469561e9030aede2f7a7",
+          "runtimeSHA256": "82a16de6598150ad6d4207c488e6f785ca41d83dcaca8e3d05795bececfbab98",
+          "kind": "report",
+          "payloadSHA256": "655afa4825855aa30c94fe52ca5319d595d1ebbdc759929f31596bf67285eff9"
+        },
+        {
+          "path": "reports/perf217/bench/c14-f2/report.json",
+          "sha256": "6754b954c85e738d2da3da5e4c464cdc052887baae556bfd66daa08e53929f91",
+          "runtimeSHA256": "82a16de6598150ad6d4207c488e6f785ca41d83dcaca8e3d05795bececfbab98",
+          "kind": "report",
+          "payloadSHA256": "655afa4825855aa30c94fe52ca5319d595d1ebbdc759929f31596bf67285eff9"
+        },
+        {
+          "path": "reports/perf217/bench/c14-f3/report.json",
+          "sha256": "47cce5dcbcffdc0e1667d18143b132dd1bed494b70a23ddab3e6969e9205b39d",
+          "runtimeSHA256": "82a16de6598150ad6d4207c488e6f785ca41d83dcaca8e3d05795bececfbab98",
+          "kind": "report",
+          "payloadSHA256": "655afa4825855aa30c94fe52ca5319d595d1ebbdc759929f31596bf67285eff9"
+        },
+        {
+          "path": "reports/perf217/c14-entry/report.json",
+          "sha256": "ba50cc7d291dea2c2e310c8ab8831c87f32342496ad6b088696a18bb883a0be2",
+          "runtimeSHA256": "82a16de6598150ad6d4207c488e6f785ca41d83dcaca8e3d05795bececfbab98",
+          "kind": "report"
+        }
+      ],
+      "result": "完成固定场景帧时间检查。"
+    },
+    {
+      "id": "pc-performance/crown216/walking-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "crown216",
+      "surface": "walking-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "158.0.4370.61"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf217/bench/c14-f1/report.json",
+          "sha256": "ba5496b7f795d7361a2474a5d463d56aa839fcb9441c469561e9030aede2f7a7",
+          "runtimeSHA256": "82a16de6598150ad6d4207c488e6f785ca41d83dcaca8e3d05795bececfbab98",
+          "kind": "report",
+          "payloadSHA256": "655afa4825855aa30c94fe52ca5319d595d1ebbdc759929f31596bf67285eff9"
+        },
+        {
+          "path": "reports/perf217/bench/c14-f2/report.json",
+          "sha256": "6754b954c85e738d2da3da5e4c464cdc052887baae556bfd66daa08e53929f91",
+          "runtimeSHA256": "82a16de6598150ad6d4207c488e6f785ca41d83dcaca8e3d05795bececfbab98",
+          "kind": "report",
+          "payloadSHA256": "655afa4825855aa30c94fe52ca5319d595d1ebbdc759929f31596bf67285eff9"
+        },
+        {
+          "path": "reports/perf217/bench/c14-f3/report.json",
+          "sha256": "47cce5dcbcffdc0e1667d18143b132dd1bed494b70a23ddab3e6969e9205b39d",
+          "runtimeSHA256": "82a16de6598150ad6d4207c488e6f785ca41d83dcaca8e3d05795bececfbab98",
+          "kind": "report",
+          "payloadSHA256": "655afa4825855aa30c94fe52ca5319d595d1ebbdc759929f31596bf67285eff9"
+        },
+        {
+          "path": "reports/perf217/c14-entry/report.json",
+          "sha256": "ba50cc7d291dea2c2e310c8ab8831c87f32342496ad6b088696a18bb883a0be2",
+          "runtimeSHA256": "82a16de6598150ad6d4207c488e6f785ca41d83dcaca8e3d05795bececfbab98",
+          "kind": "report"
+        }
+      ],
+      "result": "完成固定场景帧时间检查。"
+    },
+    {
+      "id": "pc-performance/crown216/first-use-effects/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "crown216",
+      "surface": "first-use-effects",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "158.0.4370.61"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf217/bench/c14-f1/report.json",
+          "sha256": "ba5496b7f795d7361a2474a5d463d56aa839fcb9441c469561e9030aede2f7a7",
+          "runtimeSHA256": "82a16de6598150ad6d4207c488e6f785ca41d83dcaca8e3d05795bececfbab98",
+          "kind": "report",
+          "payloadSHA256": "655afa4825855aa30c94fe52ca5319d595d1ebbdc759929f31596bf67285eff9"
+        },
+        {
+          "path": "reports/perf217/bench/c14-f2/report.json",
+          "sha256": "6754b954c85e738d2da3da5e4c464cdc052887baae556bfd66daa08e53929f91",
+          "runtimeSHA256": "82a16de6598150ad6d4207c488e6f785ca41d83dcaca8e3d05795bececfbab98",
+          "kind": "report",
+          "payloadSHA256": "655afa4825855aa30c94fe52ca5319d595d1ebbdc759929f31596bf67285eff9"
+        },
+        {
+          "path": "reports/perf217/bench/c14-f3/report.json",
+          "sha256": "47cce5dcbcffdc0e1667d18143b132dd1bed494b70a23ddab3e6969e9205b39d",
+          "runtimeSHA256": "82a16de6598150ad6d4207c488e6f785ca41d83dcaca8e3d05795bececfbab98",
+          "kind": "report",
+          "payloadSHA256": "655afa4825855aa30c94fe52ca5319d595d1ebbdc759929f31596bf67285eff9"
+        },
+        {
+          "path": "reports/perf217/bench/c14-view4/report.json",
+          "sha256": "a201212f27551bd4071efb74dbd040d7016ee9cd2c7d800a7940bb823b8325c7",
+          "runtimeSHA256": "82a16de6598150ad6d4207c488e6f785ca41d83dcaca8e3d05795bececfbab98",
+          "kind": "report",
+          "payloadSHA256": "b94b316c5911700707734a596017b909fb0c1ecf4a600c58e649859464fa971c"
+        },
+        {
+          "path": "reports/perf217/validation/c14.json",
+          "sha256": "23004b2a5c7448d0245ccb779946ff216759399fb8232c578b79cbc068f08c30",
+          "runtimeSHA256": "82a16de6598150ad6d4207c488e6f785ca41d83dcaca8e3d05795bececfbab98",
+          "kind": "report"
+        }
+      ],
+      "result": "10 人同屏命中和单独强制逻各斯 R 的功能与计时检查完成，长帧仍需跟进。"
+    },
+    {
+      "id": "pc-performance/crown216/resource-lifecycle/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "crown216",
+      "surface": "resource-lifecycle",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "158.0.4370.61"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf217/c14-entry/report.json",
+          "sha256": "ba50cc7d291dea2c2e310c8ab8831c87f32342496ad6b088696a18bb883a0be2",
+          "runtimeSHA256": "82a16de6598150ad6d4207c488e6f785ca41d83dcaca8e3d05795bececfbab98",
+          "kind": "report"
+        },
+        {
+          "path": "reports/perf217/bench/c14-view4/report.json",
+          "sha256": "a201212f27551bd4071efb74dbd040d7016ee9cd2c7d800a7940bb823b8325c7",
+          "runtimeSHA256": "82a16de6598150ad6d4207c488e6f785ca41d83dcaca8e3d05795bececfbab98",
+          "kind": "report",
+          "payloadSHA256": "b94b316c5911700707734a596017b909fb0c1ecf4a600c58e649859464fa971c"
+        },
+        {
+          "path": "reports/perf217/validation/c14.json",
+          "sha256": "23004b2a5c7448d0245ccb779946ff216759399fb8232c578b79cbc068f08c30",
+          "runtimeSHA256": "82a16de6598150ad6d4207c488e6f785ca41d83dcaca8e3d05795bececfbab98",
+          "kind": "report"
+        }
+      ],
+      "result": "正常退出时预热引用和管理的 GPU 纹理计数归零，重新进入编组页面。"
+    }
+  ],
+  "summary": {
+    "baseline": "c12",
+    "tag": "c14",
+    "device": {
+      "browser": "158.0.4370.61",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "map": "sanctuary-forest-185",
+      "scheme": "ark",
+      "roster": [
+        "wisdel",
+        "kaltsit",
+        "talulah",
+        "logos",
+        "ines",
+        "mon3tr",
+        "jian",
+        "silence2",
+        "gladiia",
+        "exusiai"
+      ]
+    },
+    "method": "The harness verifies source bytes before injecting observers, roster and seed into the in-memory response. Frame percentiles pool all intervals. medianRun metrics weight each run equally. The first skirmish uses the ten-operator fixture. AI timing, caches and host load can vary.",
+    "before": {
+      "summary": {
+        "opening": {
+          "frames": 1963,
+          "seconds": 18,
+          "medianRunPeakMs": 41.7,
+          "medianRunP95Ms": 7.1,
+          "medianRunOver100": 0,
+          "p95Ms": 20.9,
+          "p99Ms": 41.7,
+          "worstMs": 180.5,
+          "over50": 7,
+          "over100": 3,
+          "medianDrawCalls": 68,
+          "medianTriangles": 159749
+        },
+        "walking": {
+          "frames": 2504,
+          "seconds": 21.3,
+          "medianRunPeakMs": 48.6,
+          "medianRunP95Ms": 7.1,
+          "medianRunOver100": 0,
+          "p95Ms": 20.8,
+          "p99Ms": 27.8,
+          "worstMs": 118.1,
+          "over50": 3,
+          "over100": 1,
+          "medianDrawCalls": 72,
+          "medianTriangles": 162313
+        },
+        "skirmish": {
+          "frames": 822,
+          "seconds": 24.1,
+          "medianRunPeakMs": 354.1,
+          "medianRunP95Ms": 41.7,
+          "medianRunOver100": 3,
+          "p95Ms": 69.5,
+          "p99Ms": 166.7,
+          "worstMs": 687.4,
+          "over50": 84,
+          "over100": 18,
+          "medianDrawCalls": 387,
+          "medianTriangles": 228052
+        }
+      },
+      "entryMedianMs": 14152,
+      "runPeaksMs": [
+        354.1,
+        687.4,
+        347.3
+      ]
+    },
+    "after": {
+      "summary": {
+        "opening": {
+          "frames": 2510,
+          "seconds": 18,
+          "medianRunPeakMs": 27.8,
+          "medianRunP95Ms": 7.1,
+          "medianRunOver100": 0,
+          "p95Ms": 7.1,
+          "p99Ms": 13.9,
+          "worstMs": 34.6,
+          "over50": 0,
+          "over100": 0,
+          "medianDrawCalls": 68,
+          "medianTriangles": 128071
+        },
+        "walking": {
+          "frames": 3003,
+          "seconds": 21.2,
+          "medianRunPeakMs": 41.6,
+          "medianRunP95Ms": 7.1,
+          "medianRunOver100": 0,
+          "p95Ms": 7.1,
+          "p99Ms": 7.2,
+          "worstMs": 48.6,
+          "over50": 0,
+          "over100": 0,
+          "medianDrawCalls": 72,
+          "medianTriangles": 134615
+        },
+        "skirmish": {
+          "frames": 1048,
+          "seconds": 24,
+          "medianRunPeakMs": 291.6,
+          "medianRunP95Ms": 41.6,
+          "medianRunOver100": 2,
+          "p95Ms": 41.7,
+          "p99Ms": 90.3,
+          "worstMs": 388.9,
+          "over50": 32,
+          "over100": 8,
+          "medianDrawCalls": 387,
+          "medianTriangles": 172119
+        }
+      },
+      "entryMedianMs": 13174,
+      "runPeaksMs": [
+        263.9,
+        291.6,
+        388.9
+      ]
+    },
+    "probe": {
+      "separateFromBenchmark": true,
+      "forcedLogosR": {
+        "allowed": true,
+        "events": [
+          {
+            "type": "logos195rCast",
+            "hero": "logos",
+            "slot": 2,
+            "t": 13.151000000000053,
+            "rad": 18,
+            "arc": 240
+          }
+        ],
+        "level": 2
+      },
+      "baselineShaderChecks": [
+        {
+          "phase": "load",
+          "hint": "云冠圣庭 / 圣律守望 / 靛蓝重装 / Sanctum_Knight / Sentinel183 / surcoat/A / Sanctum_Knight",
+          "ms": 71.3
+        },
+        {
+          "phase": "skirmish",
+          "hint": "云冠圣庭 / 圣律守望 / 绛红前哨 / Sanctum_Knight / Sentinel183 / surcoat/E / Sanctum_Knight",
+          "ms": 55.3
+        },
+        {
+          "phase": "skirmish",
+          "hint": "andi / ShaderMaterial / static_offset/rotation_y/andi",
+          "ms": 22.9
+        },
+        {
+          "phase": "skirmish",
+          "hint": "andi / ShaderMaterial / static_offset/rotation_y/andi",
+          "ms": 23
+        }
+      ],
+      "candidateShaderChecks": [
+        {
+          "phase": "load",
+          "hint": "云冠圣庭 / 圣律守望 / 靛蓝重装 / Sanctum_Knight / Sentinel183 / surcoat/A / Sanctum_Knight",
+          "ms": 51.7
+        },
+        {
+          "phase": "load",
+          "hint": "云冠圣庭 / 圣律守望 / 绛红重装 / Sanctum_Knight / Sentinel183 / surcoat/E / Sanctum_Knight",
+          "ms": 45
+        },
+        {
+          "phase": "load",
+          "hint": "andi / ShaderMaterial / static_offset/rotation_y/andi",
+          "ms": 19.5
+        },
+        {
+          "phase": "load",
+          "hint": "andi / ShaderMaterial / static_offset/rotation_y/andi",
+          "ms": 19.2
+        }
+      ],
+      "warmLeases": 26,
+      "warmTextures": 254,
+      "leasesOnHide": 0,
+      "texturesOnHide": 0,
+      "stockPageLeasesOnHide": 0,
+      "stockPageTexturesOnHide": 0
+    },
+    "regression": {
+      "geometryViews": 19,
+      "terrain": {
+        "id": "sanctuary-forest-185",
+        "wallCount": 94,
+        "brushCount": 39,
+        "solidsCount": 7887,
+        "lanes": [
+          "top",
+          "mid",
+          "bot"
+        ],
+        "towers": 22
+      },
+      "inventory": {
+        "baselineFiles": 3806,
+        "candidateFiles": 3806,
+        "identicalFiles": 3802,
+        "fullInventoryVerified": true,
+        "lanServerSHA256": "e4d749622edfc3223535e8eb92e19e5ea45f5308882802ee8f631206de99b909",
+        "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+        "embeddedCoreSHA256": "0746a3e6c2783e5ec1d5fcb39856faa7e6017061e7e935d37ade01300cba1c7d",
+        "originalEmbeddedCoreSHA256": "0746a3e6c2783e5ec1d5fcb39856faa7e6017061e7e935d37ade01300cba1c7d",
+        "catalogIds": [
+          "prts-duel149h",
+          "summoners-rift-14-1",
+          "sanctuary-forest-185"
+        ],
+        "configSHA256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd"
+      },
+      "engines": "服务端和离线核心各 70 秒兵线回归，逻各斯 R、哨卫两方材质与退出清理专项检查。"
+    }
+  },
+  "supplemental": {
+    "compare": {
+      "path": "reports/perf217/comparison-c14-l6.json",
+      "sha256": "b4033b8057f1e04f0aa2116f0d4251e7decb4159f64ec9eaf37999846cf7ce4c"
+    },
+    "validation": {
+      "path": "reports/perf217/validation/c14.json",
+      "sha256": "23004b2a5c7448d0245ccb779946ff216759399fb8232c578b79cbc068f08c30"
+    },
+    "baselineDiagnostic": {
+      "path": "reports/perf217/bench/c12-view5/report.json",
+      "sha256": "fbe6a6088baef697927c50c67260a73a5babd4fc23a58c3a693315811494c895"
+    },
+    "diagnostic": {
+      "path": "reports/perf217/bench/c14-view4/report.json",
+      "sha256": "a201212f27551bd4071efb74dbd040d7016ee9cd2c7d800a7940bb823b8325c7"
+    },
+    "viewComparison": {
+      "path": "reports/perf217/bench/c12-view5-vs-c14-view4/comparison.json",
+      "sha256": "8c95299ed9ebc46ece88c9251ad3ea9a2b3d2808baf1110bd65c70cbf9637822"
+    },
+    "sheet": {
+      "path": "reports/perf217/bench/c12-view5-vs-c14-view4/comparison.jpg",
+      "sha256": "2362bc681cb462376c6ae82f78f8671f1756dda3dd2b9632370a5dc72fafc091"
+    },
+    "stockScreenshot": {
+      "path": "reports/perf217/c14-entry/match.png",
+      "sha256": "f4d38e94fd5bf90dda050c1c0f67a071c13bf0475d7f51ff2c381bab472fafdb"
+    },
+    "review": "人工对照基地、河道目标区、中路、外侧四处同机位截图，并复核正常入口。未见新增建筑或植被缺失。动态水面、植被随机差异不作像素完全相同承诺。"
+  }
+}

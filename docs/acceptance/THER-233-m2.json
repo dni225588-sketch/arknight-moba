@@ -1,0 +1,702 @@
+{
+  "schema": 1,
+  "id": "THER-233",
+  "version": "2.1.0",
+  "status": "draft",
+  "scope": [
+    {
+      "category": "rules",
+      "targets": [
+        "theresis"
+      ],
+      "requirements": [
+        "THER-233-01"
+      ]
+    },
+    {
+      "category": "input-regression",
+      "targets": [
+        "theresis"
+      ],
+      "requirements": [
+        "THER-233-01"
+      ]
+    },
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "theresis-aim"
+      ],
+      "requirements": [
+        "THER-233-01"
+      ]
+    }
+  ],
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48",
+    "coreSHA256": "557a673377fc1ae9da1c5305f7aa7682eb5648d8fdd78c8ca1db12248b14bede",
+    "configSHA256": "3e3aa30ac29650bcfdee18087f5d4401706375a1da5631c9535f439ba04c5bbc",
+    "manifestSHA256": "803949052a60c0990cc79cb36b9e63f582f6b18e644a32ec846b96a321cf4a90",
+    "inventorySHA256": "f2352ed800c63967363783647fd9d28f454fdd50b5b952b4a28ae91ece0aa2a8",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "ther233-v1-557a673377fc1ae9-3e3aa30ac29650bc"
+  },
+  "cases": [
+    {
+      "id": "rules/theresis/server-core/logic/default",
+      "category": "rules",
+      "target": "theresis",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "mode": "Node / actual Match and isolated input harnesses"
+      },
+      "evidence": [
+        {
+          "path": "reports/ther233/core-m2.json",
+          "kind": "report",
+          "sha256": "44b25b40710fe385e1a1d0bd8864b2f56d15ec2f5a6b2d9820aceaecab31a825",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        },
+        {
+          "path": "reports/ther233/input-m2.json",
+          "kind": "report",
+          "sha256": "98d1c086a7a15821e713fc36cceb9e41b99934f9a4d8d0d35e85605b2c3719ea",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        }
+      ]
+    },
+    {
+      "id": "rules/theresis/embedded-core/logic/default",
+      "category": "rules",
+      "target": "theresis",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "mode": "Node / actual Match and isolated input harnesses"
+      },
+      "evidence": [
+        {
+          "path": "reports/ther233/core-m2.json",
+          "kind": "report",
+          "sha256": "44b25b40710fe385e1a1d0bd8864b2f56d15ec2f5a6b2d9820aceaecab31a825",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        },
+        {
+          "path": "reports/ther233/input-m2.json",
+          "kind": "report",
+          "sha256": "98d1c086a7a15821e713fc36cceb9e41b99934f9a4d8d0d35e85605b2c3719ea",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        }
+      ]
+    },
+    {
+      "id": "rules/theresis/rank-growth/logic/default",
+      "category": "rules",
+      "target": "theresis",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "mode": "Node / actual Match and isolated input harnesses"
+      },
+      "evidence": [
+        {
+          "path": "reports/ther233/core-m2.json",
+          "kind": "report",
+          "sha256": "44b25b40710fe385e1a1d0bd8864b2f56d15ec2f5a6b2d9820aceaecab31a825",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        },
+        {
+          "path": "reports/ther233/input-m2.json",
+          "kind": "report",
+          "sha256": "98d1c086a7a15821e713fc36cceb9e41b99934f9a4d8d0d35e85605b2c3719ea",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        }
+      ]
+    },
+    {
+      "id": "rules/theresis/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "theresis",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "mode": "Node / actual Match and isolated input harnesses"
+      },
+      "evidence": [
+        {
+          "path": "reports/ther233/core-m2.json",
+          "kind": "report",
+          "sha256": "44b25b40710fe385e1a1d0bd8864b2f56d15ec2f5a6b2d9820aceaecab31a825",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        },
+        {
+          "path": "reports/ther233/input-m2.json",
+          "kind": "report",
+          "sha256": "98d1c086a7a15821e713fc36cceb9e41b99934f9a4d8d0d35e85605b2c3719ea",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        }
+      ]
+    },
+    {
+      "id": "input-regression/theresis/keyboard-directions/logic/default",
+      "category": "input-regression",
+      "target": "theresis",
+      "surface": "keyboard-directions",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "mode": "Node / actual Match and isolated input harnesses"
+      },
+      "evidence": [
+        {
+          "path": "reports/ther233/movement-m2.json",
+          "kind": "report",
+          "sha256": "6aae00b7f464aba898910caacb6f140e9f183bde8c0ec40b9904255373144982",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        }
+      ]
+    },
+    {
+      "id": "input-regression/theresis/point-and-click/logic/default",
+      "category": "input-regression",
+      "target": "theresis",
+      "surface": "point-and-click",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "mode": "Node / actual Match and isolated input harnesses"
+      },
+      "evidence": [
+        {
+          "path": "reports/ther233/movement-m2.json",
+          "kind": "report",
+          "sha256": "6aae00b7f464aba898910caacb6f140e9f183bde8c0ec40b9904255373144982",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        }
+      ]
+    },
+    {
+      "id": "input-regression/theresis/stop-cancel/logic/default",
+      "category": "input-regression",
+      "target": "theresis",
+      "surface": "stop-cancel",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "mode": "Node / actual Match and isolated input harnesses"
+      },
+      "evidence": [
+        {
+          "path": "reports/ther233/movement-m2.json",
+          "kind": "report",
+          "sha256": "6aae00b7f464aba898910caacb6f140e9f183bde8c0ec40b9904255373144982",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        },
+        {
+          "path": "reports/ther233/input-m2.json",
+          "kind": "report",
+          "sha256": "98d1c086a7a15821e713fc36cceb9e41b99934f9a4d8d0d35e85605b2c3719ea",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        },
+        {
+          "path": "reports/ther233/final-mobile/report.json",
+          "kind": "report",
+          "sha256": "067423e4f9ce1ac80e19fe2bea1f9e6fbae8729fef79ecee0c8869c2d804c9f8",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        },
+        {
+          "path": "reports/ther233/walk-m2/report.json",
+          "kind": "report",
+          "sha256": "424fbb951190d799682e76861b5d1f47b128025d47f156af686dba24cd03c8e4",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        },
+        {
+          "path": "reports/ther233/final-pc/report.json",
+          "kind": "report",
+          "sha256": "b603ca1008d3e201ebb4bb72fc618f45e3eb1322ad0d9c196718c577448ef590",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        }
+      ]
+    },
+    {
+      "id": "input-regression/theresis/obstacle-routes/logic/default",
+      "category": "input-regression",
+      "target": "theresis",
+      "surface": "obstacle-routes",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "mode": "Node / actual Match and isolated input harnesses"
+      },
+      "evidence": [
+        {
+          "path": "reports/ther233/movement-m2.json",
+          "kind": "report",
+          "sha256": "6aae00b7f464aba898910caacb6f140e9f183bde8c0ec40b9904255373144982",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        }
+      ]
+    },
+    {
+      "id": "input-regression/theresis/touch-direction/logic/default",
+      "category": "input-regression",
+      "target": "theresis",
+      "surface": "touch-direction",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "mode": "Node / actual Match and isolated input harnesses"
+      },
+      "evidence": [
+        {
+          "path": "reports/ther233/movement-m2.json",
+          "kind": "report",
+          "sha256": "6aae00b7f464aba898910caacb6f140e9f183bde8c0ec40b9904255373144982",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        },
+        {
+          "path": "reports/ther233/input-m2.json",
+          "kind": "report",
+          "sha256": "98d1c086a7a15821e713fc36cceb9e41b99934f9a4d8d0d35e85605b2c3719ea",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        },
+        {
+          "path": "reports/ther233/final-mobile/report.json",
+          "kind": "report",
+          "sha256": "067423e4f9ce1ac80e19fe2bea1f9e6fbae8729fef79ecee0c8869c2d804c9f8",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        },
+        {
+          "path": "reports/ther233/walk-m2/report.json",
+          "kind": "report",
+          "sha256": "424fbb951190d799682e76861b5d1f47b128025d47f156af686dba24cd03c8e4",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        },
+        {
+          "path": "reports/ther233/final-pc/report.json",
+          "kind": "report",
+          "sha256": "b603ca1008d3e201ebb4bb72fc618f45e3eb1322ad0d9c196718c577448ef590",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        }
+      ]
+    },
+    {
+      "id": "input-regression/theresis/online-heartbeat/logic/default",
+      "category": "input-regression",
+      "target": "theresis",
+      "surface": "online-heartbeat",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "mode": "Node / actual Match and isolated input harnesses"
+      },
+      "evidence": [
+        {
+          "path": "reports/ther233/movement-m2.json",
+          "kind": "report",
+          "sha256": "6aae00b7f464aba898910caacb6f140e9f183bde8c0ec40b9904255373144982",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/theresis-aim/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis-aim",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "browser": "Edge headless",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [],
+      "note": "未独立验收完整特效阶段或音频。本轮仅修改指示器和命中路径，施法及扣血记录不能作为完整视听验收。"
+    },
+    {
+      "id": "vfx-audio/theresis-aim/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis-aim",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Edge headless",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [],
+      "note": "未独立验收完整特效阶段或音频。本轮仅修改指示器和命中路径，施法及扣血记录不能作为完整视听验收。"
+    },
+    {
+      "id": "vfx-audio/theresis-aim/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis-aim",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "browser": "Edge headless",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [],
+      "note": "未独立验收完整特效阶段或音频。本轮仅修改指示器和命中路径，施法及扣血记录不能作为完整视听验收。"
+    },
+    {
+      "id": "vfx-audio/theresis-aim/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis-aim",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Edge headless",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [],
+      "note": "未独立验收完整特效阶段或音频。本轮仅修改指示器和命中路径，施法及扣血记录不能作为完整视听验收。"
+    },
+    {
+      "id": "vfx-audio/theresis-aim/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis-aim",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "browser": "Edge headless",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [],
+      "note": "未独立验收完整特效阶段或音频。本轮仅修改指示器和命中路径，施法及扣血记录不能作为完整视听验收。"
+    },
+    {
+      "id": "vfx-audio/theresis-aim/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis-aim",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Edge headless",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [],
+      "note": "未独立验收完整特效阶段或音频。本轮仅修改指示器和命中路径，施法及扣血记录不能作为完整视听验收。"
+    },
+    {
+      "id": "vfx-audio/theresis-aim/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis-aim",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "browser": "Edge headless",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [
+        {
+          "path": "reports/ther233/geometry-m2.json",
+          "kind": "report",
+          "sha256": "7096ecdaf6890e798e2523138de2bb739fcc19ba27dd4ced46b4a74695d7fb7b",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        },
+        {
+          "path": "reports/ther233/final-pc/report.json",
+          "kind": "report",
+          "sha256": "b603ca1008d3e201ebb4bb72fc618f45e3eb1322ad0d9c196718c577448ef590",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        },
+        {
+          "path": "reports/ther233/final-pc/q.png",
+          "kind": "image",
+          "sha256": "41a1999c2696b8c17974c53078659f30fa52be76ec602c2c19aa351682d05615",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        },
+        {
+          "path": "reports/ther233/final-pc/orb.png",
+          "kind": "image",
+          "sha256": "c03b5b8c5f64b1f588ac948e394feb19d0a2d7a423613cc02eca75f4ea5e8950",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "审看同一运行版本的本体 Q、E 二段瞄准图。指向静止目标，E 路径比 Q 窄，范围和触控取消区可辨。受击提示边缘另有几何对照。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis-aim/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis-aim",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Edge headless",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [
+        {
+          "path": "reports/ther233/geometry-m2.json",
+          "kind": "report",
+          "sha256": "7096ecdaf6890e798e2523138de2bb739fcc19ba27dd4ced46b4a74695d7fb7b",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        },
+        {
+          "path": "reports/ther233/final-mobile/report.json",
+          "kind": "report",
+          "sha256": "067423e4f9ce1ac80e19fe2bea1f9e6fbae8729fef79ecee0c8869c2d804c9f8",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        },
+        {
+          "path": "reports/ther233/final-mobile/q.png",
+          "kind": "image",
+          "sha256": "61dfa58255d24c189f29e5d06b77ba61f538f542365d34cfbda967c9e3e708ac",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        },
+        {
+          "path": "reports/ther233/final-mobile/orb.png",
+          "kind": "image",
+          "sha256": "6e718cfa382194a64061d3c8e3c452a8998a11343c5db284839a595247c4e23e",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "审看同一运行版本的本体 Q、E 二段瞄准图。指向静止目标，E 路径比 Q 窄，范围和触控取消区可辨。受击提示边缘另有几何对照。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis-aim/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis-aim",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "browser": "Edge headless",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [],
+      "note": "未独立验收完整特效阶段或音频。本轮仅修改指示器和命中路径，施法及扣血记录不能作为完整视听验收。"
+    },
+    {
+      "id": "vfx-audio/theresis-aim/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis-aim",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Edge headless",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [],
+      "note": "未独立验收完整特效阶段或音频。本轮仅修改指示器和命中路径，施法及扣血记录不能作为完整视听验收。"
+    },
+    {
+      "id": "vfx-audio/theresis-aim/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis-aim",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "browser": "Edge headless",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [
+        {
+          "path": "reports/ther233/final-pc/report.json",
+          "kind": "report",
+          "sha256": "b603ca1008d3e201ebb4bb72fc618f45e3eb1322ad0d9c196718c577448ef590",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        },
+        {
+          "path": "reports/ther233/core-m2.json",
+          "kind": "report",
+          "sha256": "44b25b40710fe385e1a1d0bd8864b2f56d15ec2f5a6b2d9820aceaecab31a825",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        }
+      ],
+      "note": "仅验证瞄准取消、释放后收起与弹体到期。"
+    },
+    {
+      "id": "vfx-audio/theresis-aim/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis-aim",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Edge headless",
+        "mode": "offline-quick-practice"
+      },
+      "evidence": [
+        {
+          "path": "reports/ther233/final-mobile/report.json",
+          "kind": "report",
+          "sha256": "067423e4f9ce1ac80e19fe2bea1f9e6fbae8729fef79ecee0c8869c2d804c9f8",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        },
+        {
+          "path": "reports/ther233/core-m2.json",
+          "kind": "report",
+          "sha256": "44b25b40710fe385e1a1d0bd8864b2f56d15ec2f5a6b2d9820aceaecab31a825",
+          "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+        }
+      ],
+      "note": "仅验证瞄准取消、释放后收起与弹体到期。"
+    }
+  ],
+  "limitations": [
+    "仅本地审核预览。Edge 横屏模拟不能代替安卓真机，未测公网延迟、安装包或线上服。",
+    "浏览器通过正常菜单进入并使用隔离试炼解锁记录、定位和等级测试条件。新旧浏览器演习对手随机，量化对照来自固定靶。",
+    "特效及音频资源未变，未逐帧复验完整技能视听表现。",
+    "m1 触控锁定变量作用域错误，浏览器未通过。仅 m2 可供预览。"
+  ],
+  "comparisonOnly": [
+    {
+      "path": "reports/ther233/input-2100.json",
+      "kind": "report",
+      "sha256": "8366f7d028bd09c6168fd74950684ad90cc94f9a82754f7302e0164aa4b1feac",
+      "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725"
+    },
+    {
+      "path": "reports/ther233/walk-2100/report.json",
+      "kind": "report",
+      "sha256": "64da0434da8f38867dfdf33cf0f497c16553f9989b059658c03b2d65d25424e8",
+      "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725"
+    },
+    {
+      "path": "reports/ther233/input-b4.json",
+      "kind": "report",
+      "sha256": "b2eed882df190f60ff2600b918f935c13d5c7d7ccfb5f27928112a52ee120625",
+      "runtimeSHA256": "ef6508fa32686f7db645f3101c15e4d5b699d90962db8996695ce5c5737d2f42"
+    },
+    {
+      "path": "reports/ther233/core-b4.json",
+      "kind": "report",
+      "sha256": "35de503258dd9f7f497965b49eddda6a9bae859471eb4fbc9afce7de70f9334f",
+      "runtimeSHA256": "ef6508fa32686f7db645f3101c15e4d5b699d90962db8996695ce5c5737d2f42"
+    }
+  ],
+  "checks": [
+    {
+      "path": "reports/ther233/launch-m2.json",
+      "kind": "report",
+      "sha256": "2f70ef07eeccc55fc0bc53b463b3851c8038988480f0d9d92cb9c586b5357256",
+      "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+    },
+    {
+      "path": "reports/ther233/walk-m2/report.json",
+      "kind": "report",
+      "sha256": "424fbb951190d799682e76861b5d1f47b128025d47f156af686dba24cd03c8e4",
+      "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+    },
+    {
+      "path": "reports/ther233/final-pc/report.json",
+      "kind": "report",
+      "sha256": "b603ca1008d3e201ebb4bb72fc618f45e3eb1322ad0d9c196718c577448ef590",
+      "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+    },
+    {
+      "path": "reports/ther233/final-mobile/report.json",
+      "kind": "report",
+      "sha256": "067423e4f9ce1ac80e19fe2bea1f9e6fbae8729fef79ecee0c8869c2d804c9f8",
+      "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+    },
+    {
+      "path": "reports/ther233/walk-m2/full-drag.png",
+      "kind": "image",
+      "sha256": "03670ba41082d078dc56dc89c8836ccb321859cdd802083a4c17e6527fe92e43",
+      "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+    },
+    {
+      "path": "reports/ther233/walk-m2/moved.png",
+      "kind": "image",
+      "sha256": "8dcace03ff97d50543a5c854fed7f814a2646b785d2719ae45b307cc0d172a59",
+      "runtimeSHA256": "4ad552fc9ad34f1e1322f2d3d873984b1ab43489d21a4c966ecb1c7ffd570d48"
+    }
+  ]
+}

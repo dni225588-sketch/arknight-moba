@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128">
+<title>疾跑</title>
+<defs>
+<linearGradient id="base" x2="0" y2="1"><stop stop-color="#1c1a1d"/><stop offset=".74" stop-color="#3c393b"/><stop offset="1" stop-color="#615e60"/></linearGradient>
+<linearGradient id="color" x2=".15" y2="1"><stop stop-color="#006594"/><stop offset=".58" stop-color="#08b9da"/><stop offset="1" stop-color="#75edee"/></linearGradient>
+<filter id="lift" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.2"/></filter>
+<g id="glyph"><path d="M4 91 58 53Q68 45 73 42L124 14 111 38 74 48 104 46 87 63 65 66 80 69 67 80 53 79 58 85 48 92 34 91 19 102 25 91Z"/>
+   <path d="M10 62 35 60 68 32 2 49 33 49ZM0 78 24 73 41 60 18 67Z"/>
+   <path d="M35 111Q77 91 104 58L104 74 117 59Q96 95 35 111ZM79 107 99 97 108 88 104 101Z"/>
+   <path d="M23 19 28 28 43 29 27 33 21 43 20 34 6 33 20 29Z"/></g>
+</defs>
+<path fill="url(#base)" d="M0 0H128V128H0Z"/>
+<path fill="url(#color)" d="M0 30 128 11 105 48 128 43 82 109 0 119Z"/>
+   <path fill="#124066" d="M0 41 112 28 25 52 0 54ZM0 91 113 61 0 109ZM128 73 31 128 88 118Z"/>
+   <path fill="#baffe9" opacity=".52" d="M0 74 103 47 0 83ZM7 115 88 82 48 112ZM72 13 128 0V6Z"/>
+<use href="#glyph" opacity=".65" transform="translate(0 3)" filter="url(#lift)"/>
+<use href="#glyph" fill="#fff"/>
+</svg>

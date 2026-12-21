@@ -1,0 +1,190 @@
+/* UI-223-03 · PRTS field terminal. Loaded before the alternate UI-221 skins.
+   All plates, index marks and chamfers are painted on the existing controls.
+   Element boxes and the game's live health, cooldown and input handling stay native. */
+@layer prtsHud223 {
+  html.ui221:not(.industrial20):not(.champion23) {
+    --pt-paper:#edf0f1;
+    --pt-blue:#20bff4;
+    --pt-alert:#ffda4b;
+    --pt-mono:Consolas,"Lucida Console",monospace;
+    --pt-type:"Segoe UI","Microsoft YaHei UI","Microsoft YaHei",sans-serif;
+    --pt-bars:repeating-linear-gradient(116deg,#f5f7fa90 0 2px,transparent 2px 5px);
+    --pt-frame:linear-gradient(90deg,#f2f6f8 0 15px,transparent 15px) 0 100%/100% 2px no-repeat,
+               linear-gradient(90deg,#20bff4 0 3px,transparent 3px) 0 0/100% 100% no-repeat,
+               #11171bf2;
+  }
+
+  /* Distinct monochrome operator strip with a blue identifying tab. */
+  html.ui221:not(.industrial20):not(.champion23):not(.mobile149o) #combatDock.playerHud194 {
+    color:#fff!important;
+    background:
+      linear-gradient(var(--pt-blue) 0 0) 0 0/4px 100% no-repeat,
+      linear-gradient(#f5f7fb 0 0) right top/15px 2px no-repeat,
+      linear-gradient(#f5f7fb 0 0) right top/2px 13px no-repeat,
+      var(--pt-bars) right 12px bottom 7px/43px 5px no-repeat,
+      linear-gradient(103deg,#293035f7 0 31.6%,#67727b 31.7% 31.8%,transparent 31.9%),
+      linear-gradient(103deg,transparent 72%,#ffffff09 72.1%),
+      linear-gradient(315deg,transparent 7px,#101417f5 7.5px) !important;
+    border-color:transparent!important;
+    border-radius:0!important;
+    box-shadow:0 5px 10px #06070a45!important;
+    font-family:var(--pt-type)!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23):not(.mobile149o) #combatDock::before {
+    background:linear-gradient(90deg,var(--pt-blue) 0 68%,transparent 68% 71%,#f3f6f8 71% 84%,transparent 84% 87%,#f3f6f8 87%)!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23) #combatDock .dockIdentity .portraitHud148 {
+    border-color:#dbe4e9!important;border-radius:0!important;
+    box-shadow:inset 0 -2px var(--pt-blue)!important;background:#343b40!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23) #combatDock #dockName {color:white!important;text-shadow:none!important;font-weight:800!important}
+  html.ui221:not(.industrial20):not(.champion23) #combatDock :is(#dockRole,#experienceText){color:#c9d1d6!important}
+  html.ui221:not(.industrial20):not(.champion23) #combatDock #dockLevel {
+    color:#10151a!important;background:var(--pt-paper)!important;
+    border-color:var(--pt-paper)!important;border-radius:0!important;
+    font-family:var(--pt-mono)!important;font-weight:800!important;box-shadow:none!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23) #combatDock .vital{
+    border-radius:0!important;background:#060b0e!important;
+    box-shadow:0 0 0 1px #10161c!important;
+  }
+  /* Fill color and width are owned by the game, including its red low-health state. */
+  html.ui221:not(.industrial20):not(.champion23) #combatDock .vital i{
+    background-image:linear-gradient(180deg,#ffffff28,transparent 1px),linear-gradient(90deg,#0b152329,#00000012)!important;
+    box-shadow:inset -2px 0 #ffffff9c!important;border-radius:0!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23) #combatDock .vital span{
+    color:white!important;font-family:var(--pt-mono)!important;font-weight:700!important;
+    text-shadow:0 1px 1px #06161d,0 0 3px #06161d!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23) #combatDock #experienceTrack {background:#515d66!important}
+  html.ui221:not(.industrial20):not(.champion23) #combatDock #experienceFill {background:var(--pt-blue)!important}
+  html.ui221:not(.industrial20):not(.champion23) #combatDock #dockGold,html.ui221:not(.industrial20):not(.champion23) #combatDock #dockPoints{color:#ffffff!important}
+  html.ui221:not(.industrial20):not(.champion23) :is(#playerMobileResources194,#combatDock) .playerResource194 output {color:#61dafe!important}
+  html.ui221:not(.industrial20):not(.champion23) :is(#playerMobileResources194,#combatDock) .playerResource194 .playerResourceLabel194 {color:#e2e8ec!important}
+  html.ui221:not(.industrial20):not(.champion23) #combatDock #passiveLearn:enabled,
+  html.ui221:not(.industrial20):not(.champion23) #combatDock .skillLearn:not(.logosEvolve195):enabled,
+  html.ui221:not(.industrial20):not(.champion23).mobile149o #mobileControls149o .mobileLearn149o:not(.logosEvolve195):enabled {
+    background:linear-gradient(135deg,transparent 0 76%,#0002 76% 84%,transparent 84% 89%,#0002 89%) var(--pt-alert)!important;
+    border-color:#1e2225!important;box-shadow:0 1px 0 #0a0d0f88!important;
+    text-shadow:none!important;color:#141a1e!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23) #combatDock #passiveLearn,html.ui221:not(.industrial20):not(.champion23) #combatDock .skillLearn {border-radius:0!important}
+  html.ui221:not(.industrial20):not(.champion23):not(.mobile149o) #combatDock .dockAux{border-left-color:#ffffff35!important}
+  html.ui221:not(.industrial20):not(.champion23):not(.mobile149o) #combatDock :is(.auxSlot button,.skillAction:not(.aim,.active,.noMana)) {
+    border-color:#bac8d0!important;border-radius:0!important;background:#0c1114!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23):not(.mobile149o) #combatDock .skillAction.unlearned:not(.aim,.active,.noMana){
+    border-color:#73828d!important;background:#191e22!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23):not(.mobile149o) #combatDock .skillAction:is(.aim,.active){
+    outline-color:var(--pt-blue)!important;border-color:var(--pt-blue)!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23):not(.mobile149o) #combatDock :is(.skillAction,.auxSlot button) kbd {
+    color:#111519!important;background:var(--pt-paper)!important;border-radius:0!important;
+    font-family:var(--pt-mono)!important;box-shadow:1px 1px 0 #090f14!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23):not(.mobile149o) #combatDock .skillAction:not(.unlearned) kbd {background:var(--pt-blue)!important}
+  html.ui221:not(.industrial20):not(.champion23):not(.mobile149o) #combatDock .skillPips i.on {background:var(--pt-blue)!important}
+  html.ui221:not(.industrial20):not(.champion23):not(.mobile149o) #combatDock .skillSlot .skillState {color:#bec9d0!important}
+  html.ui221:not(.industrial20):not(.champion23):not(.mobile149o) #combatDock :is(.skillName,.auxSlot small) {color:#fff!important;font-family:var(--pt-type)!important;text-shadow:none!important}
+  html.ui221:not(.industrial20):not(.champion23):not(.mobile149o) #combatDock .skillAction .cost {color:#b1eaff!important}
+
+  /* Header: white command rail, black keys, blue action and black data plates. */
+  html.ui221:not(.industrial20):not(.champion23):not(.mobile149o) #tacticalTop .tacticalTools{
+    background:linear-gradient(135deg,transparent 5px,#eff2f4fa 5.5px)!important;
+    border-color:transparent!important;box-shadow:0 2px 5px #060d1340!important;border-radius:0!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23):not(.mobile149o) #tacticalTop .tacticalTools > :is(button,#prtsMore),
+  html.ui221:not(.industrial20):not(.champion23):not(.mobile149o) #prtsMore summary{
+    background:transparent!important;color:#151a20!important;border-radius:0!important;
+    font-family:var(--pt-type)!important;font-weight:700!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23):not(.mobile149o) #tacticalTop .tacticalTools > button kbd {
+    border-radius:0!important;background:#30383f!important;color:white!important;font-family:var(--pt-mono)!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23):not(.mobile149o) #tacticalTop .tacticalTools button[data-tool="shop"] {
+    background:var(--pt-blue)!important;color:#09151c!important;box-shadow:none!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23):not(.mobile149o) #tacticalTop .tacticalTools #exitMatchButton149x{color:#9f282e!important}
+  html.ui221:not(.industrial20):not(.champion23):not(.mobile149o) #prtsMore[open] summary {background:#11191e!important;color:#fff!important}
+  html.ui221:not(.industrial20):not(.champion23) :is(#tacticalRoster163,#prtsMore .prtsToolDrawer,#skillTooltip,#combatToast,#aimHint,#trainingToggle176,#trainingMini176,#costDock147,#mobileShop149o,#mobileCost149o,#mobileMenu149o){
+    background:var(--pt-frame)!important;border-color:transparent!important;
+    box-shadow:0 2px 6px #080c1040!important;border-radius:0!important;
+    color:#f3f7fb!important;font-family:var(--pt-type)!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23) #tacticalRoster163 {background:#0c1318ed!important;border-color:#acb7bd8c!important}
+  html.ui221:not(.industrial20):not(.champion23) #tacticalRoster163 .rosterFace163 {border-radius:0!important}
+  html.ui221:not(.industrial20):not(.champion23) #tacticalRoster163 .rosterFace163.self {outline-color:var(--pt-blue)!important}
+  html.ui221:not(.industrial20):not(.champion23) :is(#trainingMiniTitle176,#costDock147 b,#skillTooltip strong,#skillTooltip h3,#skillTooltip h4,#skillTooltip b){
+    color:#72deff!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23) #trainingMini176 :is(#trainingMiniTypes176,#trainingMiniDamage176){color:#e5ecf1!important}
+  html.ui221:not(.industrial20):not(.champion23) #prtsMore .prtsToolDrawer::before{color:#75dcff!important}
+  html.ui221:not(.industrial20):not(.champion23) #prtsMore .prtsToolDrawer button {border-radius:0!important;background:#2b353d!important;color:#eef4f8!important}
+  html.ui221:not(.industrial20):not(.champion23) #matchSummary {
+    border-radius:0!important;border-color:transparent!important;
+    background:linear-gradient(var(--pt-blue) 0 0) top left / 4px 100% no-repeat,
+      var(--pt-bars) left 12px top 23px / 43px 5px no-repeat,
+      linear-gradient(120deg,#222a30f7 41%,#11161bf7 41.2%)!important;
+    color:#f8fbff!important;box-shadow:0 2px 6px #0209134d!important;
+    font-family:var(--pt-type)!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23) #matchSummary strong {color:#fff!important;font-family:var(--pt-mono)!important;text-shadow:none!important}
+  html.ui221:not(.industrial20):not(.champion23) #matchSummary::before {color:#83ddff!important;font-family:var(--pt-mono)!important;font-weight:700!important}
+  html.ui221:not(.industrial20):not(.champion23) #matchSummary small {color:#d0dbe1!important}
+  html.ui221:not(.industrial20):not(.champion23) #fps167,html.ui221:not(.industrial20):not(.champion23) #fogLegend {
+    background:#10161ae8!important;color:#e8f5fb!important;border-radius:0!important;border-color:var(--pt-blue)!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23) :is(#combatDock,#tacticalTop,#mobileControls149o) :is(button,summary):focus-visible{
+    outline-color:var(--pt-blue)!important;
+  }
+  @media (hover:hover) {
+    html.ui221:not(.industrial20):not(.champion23):not(.mobile149o) #tacticalTop .tacticalTools :is(button,summary):hover,
+    html.ui221:not(.industrial20):not(.champion23):not(.mobile149o) #combatDock button:not(:disabled):hover{outline-color:var(--pt-blue)!important}
+    html.ui221:not(.industrial20):not(.champion23):not(.mobile149o) #tacticalTop .tacticalTools > button:not([data-tool="shop"]):hover{
+      background:#cfdae1!important;filter:none!important;
+    }
+  }
+
+  /* Mobile controls retain circular thumb zones. Keep aim, evolution and
+     operator-specific action colors separate from the idle rings. */
+  html.ui221:not(.industrial20):not(.champion23).mobile149o #matchSummary {background:var(--pt-frame)!important}
+  html.ui221:not(.industrial20):not(.champion23).mobile149o #combatDock.playerHud194>section{
+    background:#11171bf2!important;box-shadow:0 0 0 3px #11171bf2!important;border-radius:0!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23).mobile149o #playerMobileResources194 {background:#141a1ee6!important;border-radius:0!important}
+  html.ui221:not(.industrial20):not(.champion23).mobile149o #mobileMinimap149o {
+    border-radius:0!important;border-color:#dce4e9!important;box-shadow:0 0 0 2px #090f15ad!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23).mobile149o #mobileControls149o :is(#mobileShop149o,#mobileCost149o,#mobileMenu149o) :is(span,b,small,strong,svg){
+    color:#f2f6f9!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23).mobile149o #mobileControls149o :is(#mobileGold151,#mobileCostCount151){color:#60d5fe!important}
+  html.ui221:not(.industrial20):not(.champion23).mobile149o #mobileControls149o #mobileAttack149o:not(.kaltsitDeploy201){
+    background:linear-gradient(133deg,#2a363ef0 0 23%,#101821ec 23.5% 76%,#25353eee 76.5%)!important;
+    border-color:var(--pt-blue)!important;color:#f8fafd!important;
+    box-shadow:inset 0 0 0 4px #10171c,inset 0 0 0 5px #a4b0bc80,0 3px 6px #0003!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23).mobile149o #mobileAttack149o:not(.kaltsitDeploy201) svg {color:#5bdaff!important}
+  html.ui221:not(.industrial20):not(.champion23).mobile149o #mobileControls149o :is(.mobileSummon149o,#mobileRecall149o,.mobileSkill149o:not(.unlearned149o,.aim149o,.active149o)){
+    background-color:#12181d!important;border-color:#d9e4eb!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23).mobile149o #mobileControls149o .mobileSkill149o.unlearned149o{
+    background:#222b31ec!important;border-color:#98a8b2!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23).mobile149o #mobileControls149o .mobileSkill149o .mobileLabel149o{
+    color:#132029!important;background:#eff4f6!important;border-color:#17232a!important;border-radius:1px!important;
+    text-shadow:none!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23).mobile149o #mobileControls149o #mobileStick149o {
+    background:radial-gradient(circle,#10161d26 0 61%,#fff6 61.5% 62%,#131c2260 63% 70%,transparent 71%)!important;
+    border-color:#f1f6f8a3!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23).mobile149o #mobileControls149o .mobileStickKnob149o {
+    background:linear-gradient(135deg,#435461e0 35%,#1b2932db 35.5%)!important;
+    border-color:#8cdef7!important;box-shadow:inset 0 0 0 2px #0e171ebf!important;
+  }
+  html.ui221:not(.industrial20):not(.champion23).mobile149o #mobileControls149o :is(button:not(:disabled),.mobileStickKnob149o):active {outline-color:var(--pt-blue)!important}
+}
+

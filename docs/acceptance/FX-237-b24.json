@@ -1,0 +1,884 @@
+{
+  "schema": 1,
+  "id": "FX-237-b24",
+  "version": "2.1.2",
+  "status": "draft",
+  "scope": [
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "duke234"
+      ],
+      "requirements": [
+        "FX-237-01",
+        "FX-237-02",
+        "FX-237-03",
+        "FX-237-04"
+      ]
+    }
+  ],
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9",
+    "coreSHA256": "e5c33d7cc6d18baaadd1939485a09622702f8d246946f5e347021feeb3c621a4",
+    "configSHA256": "6ce41832000a42e2874c1ea863c4f10d8bba1e1b96e1802c1ebcab00fee88d0c",
+    "manifestSHA256": "4ecc881f9830c187b84c0cfe55ade9bdad4a142beaaf0e27647ea89feed755ce",
+    "inventorySHA256": "ce1c0b76eb91ab2690ebb54009d2d0ed77b79732d55aebc82ca26b53280d6554",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "duke235-v1-e5c33d7cc6d18baa-6ce41832000a42e2"
+  },
+  "cases": [
+    {
+      "id": "vfx-audio/duke234/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 正常菜单进入后固定场景，电脑",
+        "viewport": [
+          1440,
+          900
+        ],
+        "rendererInfo": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/report.json",
+          "sha256": "bb560ab3b95964a19ea12466630bcf39a4a21a9e16088e91c85f78b7b01e5534",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/idle.png",
+          "sha256": "2f03240696b8a0c05249ba5098b4f14ba975525d292563edf8e9bb8431b83780",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/q-contact.png",
+          "sha256": "5b839b98762cf5e2e975ed3cc1b127fe0e87484b0472af402d4f07c360c3b155",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/q-residence.png",
+          "sha256": "9b141ac681d679174463b60e74a41485111d1b65acbd8fc14f311af318cfcdf7",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/e-ready.png",
+          "sha256": "52bd7944eac4eaf9752ea3b357817098a14d1b11ea8cc6f1318858f289c1a0ed",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/e-cast.png",
+          "sha256": "3a7ec45b8e8845c05530217019bb346186118f4b3c41f47410efcbffee907a9b",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/r-ready.png",
+          "sha256": "310090ef9362489cb452ad72a657d634235fc4c9576fd87e31f26543d2754d70",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/r-charge.png",
+          "sha256": "73408e96efb5bb696012a5cf72c0a22cf46de1969039138fd589381e4a51c906",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/duke235/core-b24.json",
+          "sha256": "caebd97048fce880690eb113fa64837d0cdfdafc1a36f082a9faa000c6f39073",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "大君出手，Q 初次与停留控制、血珀转化与 R 蓄力动作清楚。血雾可透视角色下半身与地砖。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 正常菜单进入后固定场景，触摸模拟",
+        "viewport": [
+          940,
+          440
+        ],
+        "rendererInfo": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/report.json",
+          "sha256": "2f1059773df67a507a5a3841687837fe1d156844959657807a9405ac83094b09",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/idle.png",
+          "sha256": "59ee2126573fe1390515a254caeb1f46f48c1e90d5828ad98f663ac9385f2978",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/q-contact.png",
+          "sha256": "c3f8b3ea8a2083606be1033bbd9bb16e4ff09eca90dc58dd4761b0d7d25c1d80",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/q-residence.png",
+          "sha256": "4391646939963aff71025f430342476ee7b29645de42802ce2f538f5cc7328d7",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/e-ready.png",
+          "sha256": "bf9787e2f75a61748f5074a093dabcd06ebf69640b2910e7023be2db0c97a0de",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/e-cast.png",
+          "sha256": "8ec7273fb67be7d766029e86a66ee7d0ef392666ac78307b59c077da541b80c0",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/r-ready.png",
+          "sha256": "00e2ad612c33656e46b9befc6d2dd5d0849b770b6d23023546056d1c96d9634f",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/r-charge.png",
+          "sha256": "64d5d2f000617b87155b12da01fc2377f705af3acbe53bec8c8d4a8056ca3242",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/duke235/core-b24.json",
+          "sha256": "caebd97048fce880690eb113fa64837d0cdfdafc1a36f082a9faa000c6f39073",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "大君出手，Q 初次与停留控制、血珀转化与 R 蓄力动作清楚。血雾可透视角色下半身与地砖。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 正常菜单进入后固定场景，电脑",
+        "viewport": [
+          1440,
+          900
+        ],
+        "rendererInfo": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/report.json",
+          "sha256": "bb560ab3b95964a19ea12466630bcf39a4a21a9e16088e91c85f78b7b01e5534",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/attack-flight.png",
+          "sha256": "7218a8e9fae3256f75a67bbccc9ad38874b2c89d214e3f7e561a748645da62c5",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/e-cast.png",
+          "sha256": "3a7ec45b8e8845c05530217019bb346186118f4b3c41f47410efcbffee907a9b",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/e-drain.png",
+          "sha256": "b729459b4505350eeb6bf6234f2a3f43a9324a2341b93764e337b810527c6a55",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/r-charge.png",
+          "sha256": "73408e96efb5bb696012a5cf72c0a22cf46de1969039138fd589381e4a51c906",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/r-hit.png",
+          "sha256": "f868d211237f14e235a15d33404a0f1f846b8231feabee7ded3377fb09637784",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/duke235/core-b24.json",
+          "sha256": "caebd97048fce880690eb113fa64837d0cdfdafc1a36f082a9faa000c6f39073",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/duke234/shot-b24.json",
+          "sha256": "7943e5b48910bc85633925365b9a2013fbafe3f82b52b13d918e0a3f0b200f5d",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "观察普攻细线、回流与血柱，黑红拖尾从手侧延伸，未重复出现普通白球。海克斯替换另用双核快照检查。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 正常菜单进入后固定场景，触摸模拟",
+        "viewport": [
+          940,
+          440
+        ],
+        "rendererInfo": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/report.json",
+          "sha256": "2f1059773df67a507a5a3841687837fe1d156844959657807a9405ac83094b09",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/attack-flight.png",
+          "sha256": "23d961a293307cdaa00cc4786b00754ddb4ce37cd91a3627d73a1a6bc874fc93",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/e-cast.png",
+          "sha256": "8ec7273fb67be7d766029e86a66ee7d0ef392666ac78307b59c077da541b80c0",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/e-drain.png",
+          "sha256": "e6244e49fb51551ae0f71880c6d1f50873af976f6d46d0ac283835c0da55399c",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/r-charge.png",
+          "sha256": "64d5d2f000617b87155b12da01fc2377f705af3acbe53bec8c8d4a8056ca3242",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/r-hit.png",
+          "sha256": "cf87ea89f308e76246c3f1c82a677a5c3e9849b737f9107a9357bba2c1ee6f41",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/duke235/core-b24.json",
+          "sha256": "caebd97048fce880690eb113fa64837d0cdfdafc1a36f082a9faa000c6f39073",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/duke234/shot-b24.json",
+          "sha256": "7943e5b48910bc85633925365b9a2013fbafe3f82b52b13d918e0a3f0b200f5d",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "观察普攻细线、回流与血柱，黑红拖尾从手侧延伸，未重复出现普通白球。海克斯替换另用双核快照检查。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 正常菜单进入后固定场景，电脑",
+        "viewport": [
+          1440,
+          900
+        ],
+        "rendererInfo": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/report.json",
+          "sha256": "bb560ab3b95964a19ea12466630bcf39a4a21a9e16088e91c85f78b7b01e5534",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/attack-hit.png",
+          "sha256": "d0c0cdcf41f56b5ae4e8eb49a628636f4c7c6d2fc3800f047f9e5d4cfa32e8d5",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/bad-blood.png",
+          "sha256": "0f251acd216191e4c6f1c9e416b6cd9b36bd848542ce2501e256c36bdc2533f5",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/e-amber.png",
+          "sha256": "c5d384410a8ecd70b64099a4d575ba050b59c2fcd7c95a7530548a7220dd93e7",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/e-spawn.png",
+          "sha256": "fb74282a83cd520b27367168a01f9b1eb221756327322855cf354a0fbe1de85a",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/r-hit.png",
+          "sha256": "f868d211237f14e235a15d33404a0f1f846b8231feabee7ded3377fb09637784",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/r-spawn.png",
+          "sha256": "295835e152ef2109370c0ad3172f9bc3d8c4c34fdab3f3139c9258ea2061b4b8",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/duke235/core-b24.json",
+          "sha256": "caebd97048fce880690eb113fa64837d0cdfdafc1a36f082a9faa000c6f39073",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/movie-1797770638052/recording.json",
+          "sha256": "0ac9e8dd404b3f6680920b211705b8c81e104bc3e57d2f60622d45b96f7fe8c2",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/movie-1797770638052/frame-515.jpg",
+          "sha256": "247c92a0ff9dc1213ce0e1543e39e5b4359ce9d93f7dbf6442ca4bb407e33a27",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "坏血层数与尖刺反馈可辨。E 在血珀处生成血裔，R 穿三兵止于首名干员，四处均有召唤。固定玛恩纳复测回归无动画缺失。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 正常菜单进入后固定场景，触摸模拟",
+        "viewport": [
+          940,
+          440
+        ],
+        "rendererInfo": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/report.json",
+          "sha256": "2f1059773df67a507a5a3841687837fe1d156844959657807a9405ac83094b09",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/attack-hit.png",
+          "sha256": "fc3035cdc2a35654a39d1cd538e44946c1f4d135be91a71e76c70af6f3c963eb",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/bad-blood.png",
+          "sha256": "220e25fc6dcfe7c08bb6c7107d540d45073f791925dc574409e5b6bfb3366d36",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/e-amber.png",
+          "sha256": "6c53510f150c527ae98f13b09c02b7b19e191cb45fff356594d225d4c51d0e30",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/e-spawn.png",
+          "sha256": "c74ac722b9741691385519db1ee9b46aa66726d95c6b578d52f175e61445be32",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/r-hit.png",
+          "sha256": "cf87ea89f308e76246c3f1c82a677a5c3e9849b737f9107a9357bba2c1ee6f41",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/r-spawn.png",
+          "sha256": "3c1947218b1a7689f32120967f7daccef54ec865c79f8306b2b5359d5a00ab7c",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/duke235/core-b24.json",
+          "sha256": "caebd97048fce880690eb113fa64837d0cdfdafc1a36f082a9faa000c6f39073",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "坏血层数与尖刺反馈可辨。E 在血珀处生成血裔，R 穿三兵止于首名干员，四处均有召唤。固定玛恩纳复测回归无动画缺失。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 正常菜单进入后固定场景，电脑",
+        "viewport": [
+          1440,
+          900
+        ],
+        "rendererInfo": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/report.json",
+          "sha256": "bb560ab3b95964a19ea12466630bcf39a4a21a9e16088e91c85f78b7b01e5534",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/q-aim.png",
+          "sha256": "8a453ce0d9a4c59754837014eab9ce2611080a25d509d53f2f96c17851edb201",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/q-contact.png",
+          "sha256": "5b839b98762cf5e2e975ed3cc1b127fe0e87484b0472af402d4f07c360c3b155",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/e-cast.png",
+          "sha256": "3a7ec45b8e8845c05530217019bb346186118f4b3c41f47410efcbffee907a9b",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/e-spawn.png",
+          "sha256": "fb74282a83cd520b27367168a01f9b1eb221756327322855cf354a0fbe1de85a",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/r-aim.png",
+          "sha256": "99bf805582a0ebbc2083972e6a5ce014c01cb5e5d8293165bddd85e47fcf2f00",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/r-charge.png",
+          "sha256": "73408e96efb5bb696012a5cf72c0a22cf46de1969039138fd589381e4a51c906",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/r-hit.png",
+          "sha256": "f868d211237f14e235a15d33404a0f1f846b8231feabee7ded3377fb09637784",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/duke235/core-b24.json",
+          "sha256": "caebd97048fce880690eb113fa64837d0cdfdafc1a36f082a9faa000c6f39073",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "Q 边界贴合地面。R 保留 32 射程，0.35 秒前摇，首名干员处截停，双核 11 目标生成 11 只血裔。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 正常菜单进入后固定场景，触摸模拟",
+        "viewport": [
+          940,
+          440
+        ],
+        "rendererInfo": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/report.json",
+          "sha256": "2f1059773df67a507a5a3841687837fe1d156844959657807a9405ac83094b09",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/q-aim.png",
+          "sha256": "85d5151fb38370a16b3b9d9243ce900087bd8fc1240eba3df6b3330f4e4a9afb",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/q-contact.png",
+          "sha256": "c3f8b3ea8a2083606be1033bbd9bb16e4ff09eca90dc58dd4761b0d7d25c1d80",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/e-cast.png",
+          "sha256": "8ec7273fb67be7d766029e86a66ee7d0ef392666ac78307b59c077da541b80c0",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/e-spawn.png",
+          "sha256": "c74ac722b9741691385519db1ee9b46aa66726d95c6b578d52f175e61445be32",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/r-aim.png",
+          "sha256": "7a3d4da22b04e3614f921ebddb459028138df65f9c7ef23412f6fc70db89c3a4",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/r-charge.png",
+          "sha256": "64d5d2f000617b87155b12da01fc2377f705af3acbe53bec8c8d4a8056ca3242",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/r-hit.png",
+          "sha256": "cf87ea89f308e76246c3f1c82a677a5c3e9849b737f9107a9357bba2c1ee6f41",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/duke235/core-b24.json",
+          "sha256": "caebd97048fce880690eb113fa64837d0cdfdafc1a36f082a9faa000c6f39073",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "Q 边界贴合地面。R 保留 32 射程，0.35 秒前摇，首名干员处截停，双核 11 目标生成 11 只血裔。 右向远端指示线与 R 按钮局部重叠，命中效果可见。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 正常菜单进入后固定场景，电脑",
+        "viewport": [
+          1440,
+          900
+        ],
+        "rendererInfo": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/report.json",
+          "sha256": "bb560ab3b95964a19ea12466630bcf39a4a21a9e16088e91c85f78b7b01e5534",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/duke235/core-b24.json",
+          "sha256": "caebd97048fce880690eb113fa64837d0cdfdafc1a36f082a9faa000c6f39073",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/review.wav",
+          "sha256": "fcf7bb0c0e623968b51c7fa502a8c9eaf3232bd6533981a944cda013471d0e16",
+          "kind": "audio",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        }
+      ],
+      "review": {
+        "method": "audio",
+        "by": "Codex",
+        "note": "复听按真实触发时刻和增益重放的浏览器短音，能辨别普攻、控制、召唤、血柱与回归。没有削波。非扬声器实录。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 正常菜单进入后固定场景，触摸模拟",
+        "viewport": [
+          940,
+          440
+        ],
+        "rendererInfo": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/report.json",
+          "sha256": "2f1059773df67a507a5a3841687837fe1d156844959657807a9405ac83094b09",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/duke235/core-b24.json",
+          "sha256": "caebd97048fce880690eb113fa64837d0cdfdafc1a36f082a9faa000c6f39073",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/review.wav",
+          "sha256": "eb34efd8422dfa40c55cee8d64a9a6db06bcaf42b32e855c1caf6e9ef3fa427a",
+          "kind": "audio",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        }
+      ],
+      "review": {
+        "method": "audio",
+        "by": "Codex",
+        "note": "复听按真实触发时刻和增益重放的浏览器短音，能辨别普攻、控制、召唤、血柱与回归。没有削波。非扬声器实录。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 正常菜单进入后固定场景，电脑",
+        "viewport": [
+          1440,
+          900
+        ],
+        "rendererInfo": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/report.json",
+          "sha256": "bb560ab3b95964a19ea12466630bcf39a4a21a9e16088e91c85f78b7b01e5534",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/returned.png",
+          "sha256": "0c49c6b69efeece073dab88234c0c8c4db5b91b04f0abce89feedd1517a0582e",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-pc/1797770627200/cleanup.png",
+          "sha256": "0a574ac8ddd385693b375e9c018b93943ad48ebc77bcf59206f2468a8faf6f33",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/duke235/core-b24.json",
+          "sha256": "caebd97048fce880690eb113fa64837d0cdfdafc1a36f082a9faa000c6f39073",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/check.json",
+          "sha256": "371a206d39782398946bfcf1bdbca0dce78334ef53dd4e2470358ad4ced93d72",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/movie-1797770638052/recording.json",
+          "sha256": "0ac9e8dd404b3f6680920b211705b8c81e104bc3e57d2f60622d45b96f7fe8c2",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/movie-1797770638052/frame-515.jpg",
+          "sha256": "247c92a0ff9dc1213ce0e1543e39e5b4359ce9d93f7dbf6442ca4bb407e33a27",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/duke234/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 正常菜单进入后固定场景，触摸模拟",
+        "viewport": [
+          940,
+          440
+        ],
+        "rendererInfo": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "evidence": [
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/report.json",
+          "sha256": "2f1059773df67a507a5a3841687837fe1d156844959657807a9405ac83094b09",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/returned.png",
+          "sha256": "5b97d49d883b02ca339e29f73d908f6001ca125b1b92a8874d3992c73cd87dc3",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797770627184/cleanup.png",
+          "sha256": "ae698a8302b81bfdef955ea5ffdee1b2e0a90f5b6ec5d94804cdbbea3cdee238",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/duke235/core-b24.json",
+          "sha256": "caebd97048fce880690eb113fa64837d0cdfdafc1a36f082a9faa000c6f39073",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/check.json",
+          "sha256": "371a206d39782398946bfcf1bdbca0dce78334ef53dd4e2470358ad4ced93d72",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797771018338/report.json",
+          "sha256": "ca694fd9f23033a30910955019c5cf852ee4d24cbf0b83947b8a6a110bd9a0d0",
+          "kind": "report",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        },
+        {
+          "path": "reports/fx237/b24/visual-mobile/1797771018338/cleanup.png",
+          "sha256": "791ee635ff4192bbf8e2cc35bfb1b1c86f3b137a7378a61dbd73b610ae531c2f",
+          "kind": "image",
+          "runtimeSHA256": "37ff8aa68d791d469f47ec839d066e6abb6ee6830165fa217650c089f4fbbbf9"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "2.1.2 基础上的本机预览，未发包、未部署。",
+    "电脑与横屏触摸模拟，非 Android 真机。没有测 GPU 性能或外放。",
+    "横屏触摸向右瞄准时 R 键会盖住一小段远端指示线，首杀多目标飘字较密。"
+  ]
+}

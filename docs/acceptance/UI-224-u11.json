@@ -1,0 +1,2125 @@
+{
+  "schema": 1,
+  "id": "UI-224-u11",
+  "version": "2.0.13",
+  "status": "draft",
+  "fingerprint": {
+    "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a",
+    "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+    "configSHA256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd",
+    "manifestSHA256": "8a77a69bc328c25789deb56730c949c806344086808d5397cdbb89a07fed7149",
+    "inventorySHA256": "1bf06fa8b62fecb034704bd04aa1f54b05d78ddbb9c1e91582d0ed242ac1944d",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "wall213-v1-f36695259beab3a4-2d1eb0d3b70a1638"
+  },
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "scope": [
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "button-feedback"
+      ],
+      "requirements": [
+        "UI-224-01"
+      ]
+    },
+    {
+      "category": "ui-layout",
+      "targets": [
+        "button-sound-control",
+        "summoner-icons"
+      ],
+      "requirements": [
+        "UI-224-02",
+        "UI-224-03"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "vfx-audio/button-feedback/cast/pc/default",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "default",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [],
+      "note": "按钮音效不改变技能施放、弹道、命中和范围，保留模板未测项。"
+    },
+    {
+      "id": "vfx-audio/button-feedback/cast/mobile-simulated/default",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "default",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [],
+      "note": "按钮音效不改变技能施放、弹道、命中和范围，保留模板未测项。"
+    },
+    {
+      "id": "vfx-audio/button-feedback/travel/pc/default",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "default",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [],
+      "note": "按钮音效不改变技能施放、弹道、命中和范围，保留模板未测项。"
+    },
+    {
+      "id": "vfx-audio/button-feedback/travel/mobile-simulated/default",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "default",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [],
+      "note": "按钮音效不改变技能施放、弹道、命中和范围，保留模板未测项。"
+    },
+    {
+      "id": "vfx-audio/button-feedback/impact/pc/default",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "default",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [],
+      "note": "按钮音效不改变技能施放、弹道、命中和范围，保留模板未测项。"
+    },
+    {
+      "id": "vfx-audio/button-feedback/impact/mobile-simulated/default",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "default",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [],
+      "note": "按钮音效不改变技能施放、弹道、命中和范围，保留模板未测项。"
+    },
+    {
+      "id": "vfx-audio/button-feedback/range-alignment/pc/default",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "default",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [],
+      "note": "按钮音效不改变技能施放、弹道、命中和范围，保留模板未测项。"
+    },
+    {
+      "id": "vfx-audio/button-feedback/range-alignment/mobile-simulated/default",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "default",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [],
+      "note": "按钮音效不改变技能施放、弹道、命中和范围，保留模板未测项。"
+    },
+    {
+      "id": "vfx-audio/button-feedback/audio/pc/default",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "default",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/buttons/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "067bc14090bd243a27990a130913b5db3353fe74b3996030e9b11c1941623353",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons/pc-prts/buttons.webm",
+          "kind": "audio",
+          "sha256": "ef8544871f9d1fbc1dfcea53543f7d41df457e44571947001c267cf97fa90c0e",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "2ecd267d529eca2ee275f51966e794a5624ae1b5457b9957163b1ef87189e527",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "audio",
+        "by": "Codex",
+        "note": "回听两端按钮音量节点的实际录音和七种短音试听，点击、切页和返回清晰，按下次数与预期相符，音量与配乐独立。"
+      }
+    },
+    {
+      "id": "vfx-audio/button-feedback/audio/mobile-simulated/default",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "default",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/buttons/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "22fbb1a010c701062da027ee7ea11d96e21f80fe6548685d75cc027870a62ad8",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons/mobile-prts/buttons.webm",
+          "kind": "audio",
+          "sha256": "27ae200abc48f8cd6bb4dbbadfd02354d57d04fa51f4ac8d3a21e1d85e65059b",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "8c04e0a3d9a7d2763b30795a54ae5db5d834a5118e1c2db721504365e6427d94",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "audio",
+        "by": "Codex",
+        "note": "回听两端按钮音量节点的实际录音和七种短音试听，点击、切页和返回清晰，按下次数与预期相符，音量与配乐独立。"
+      }
+    },
+    {
+      "id": "vfx-audio/button-feedback/cleanup/pc/default",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "default",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/buttons/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "067bc14090bd243a27990a130913b5db3353fe74b3996030e9b11c1941623353",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "2ecd267d529eca2ee275f51966e794a5624ae1b5457b9957163b1ef87189e527",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "note": "静音、偏好恢复、按住和释放计数、禁选原声避让、编辑器声音结束均通过。触控另验证摇杆无音效。"
+    },
+    {
+      "id": "vfx-audio/button-feedback/cleanup/mobile-simulated/default",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "default",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/buttons/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "22fbb1a010c701062da027ee7ea11d96e21f80fe6548685d75cc027870a62ad8",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "8c04e0a3d9a7d2763b30795a54ae5db5d834a5118e1c2db721504365e6427d94",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "note": "静音、偏好恢复、按住和释放计数、禁选原声避让、编辑器声音结束均通过。触控另验证摇杆无音效。"
+    },
+    {
+      "id": "ui-layout/button-sound-control/normal-entry/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/buttons/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "067bc14090bd243a27990a130913b5db3353fe74b3996030e9b11c1941623353",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons/pc-prts/prts.png",
+          "kind": "image",
+          "sha256": "c572e1198d220994b65c884865397a344a6c84a7d309cf344c37efb23c8e402b",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "2ecd267d529eca2ee275f51966e794a5624ae1b5457b9957163b1ef87189e527",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/pc-prts/06-settings.png",
+          "kind": "image",
+          "sha256": "05cfc82b47feb30b3c132159c5e207628aea8b6ed97cc38e4868624caf3305e7",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/pc-prts/07-muted.png",
+          "kind": "image",
+          "sha256": "de0c1c829d4c66e9264238b9d2b3647b1114dba113b01e21f684074ddfe386e2",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/pc-prts/08-volume.png",
+          "kind": "image",
+          "sha256": "364d006e181d59803f0b080e5f667f059de1aa0f6b8ba2ed56de2b4245d3f8c9",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "四套主题常规设置均可见按钮音效开关、音量和读数。检查点击命中、开关前后状态和位置，电脑用键盘确认，触屏使用模拟点击。"
+      }
+    },
+    {
+      "id": "ui-layout/button-sound-control/normal-entry/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/buttons/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "067bc14090bd243a27990a130913b5db3353fe74b3996030e9b11c1941623353",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons/pc-prts/industrial.png",
+          "kind": "image",
+          "sha256": "40641844ef0762afeb79225ef3330900e4227c36c928c5b4320059e3d8ceaff4",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "四套主题常规设置均可见按钮音效开关、音量和读数。检查点击命中、开关前后状态和位置，电脑用键盘确认，触屏使用模拟点击。"
+      }
+    },
+    {
+      "id": "ui-layout/button-sound-control/normal-entry/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/buttons/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "067bc14090bd243a27990a130913b5db3353fe74b3996030e9b11c1941623353",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons/pc-prts/champion.png",
+          "kind": "image",
+          "sha256": "3ffa88c60d810f7bfa7aa76880fe3dcc5e1ef95511f681922464c95c54b6fc0e",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "四套主题常规设置均可见按钮音效开关、音量和读数。检查点击命中、开关前后状态和位置，电脑用键盘确认，触屏使用模拟点击。"
+      }
+    },
+    {
+      "id": "ui-layout/button-sound-control/normal-entry/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/buttons/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "22fbb1a010c701062da027ee7ea11d96e21f80fe6548685d75cc027870a62ad8",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons/mobile-prts/prts.png",
+          "kind": "image",
+          "sha256": "1465698431fe3914f6fcc5aaf20d538b4c92525b0f3042ef8fc6fdd6f29bbe08",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "8c04e0a3d9a7d2763b30795a54ae5db5d834a5118e1c2db721504365e6427d94",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/mobile-prts/06-settings.png",
+          "kind": "image",
+          "sha256": "d9f919e46797f3e9caa4889b7ce7bcb49c7791f1b7673f547f907b98d4d275bc",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/mobile-prts/07-muted.png",
+          "kind": "image",
+          "sha256": "8f945ba5a3345f1053ba679e5d1b90bc28b0474aaab61cb6262958cb66a4769e",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/mobile-prts/08-volume.png",
+          "kind": "image",
+          "sha256": "d93ceae36938d68b19ab12e2430b17a26a5c3761bf86ae3fb1cb4ad4f24ea02e",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "四套主题常规设置均可见按钮音效开关、音量和读数。检查点击命中、开关前后状态和位置，电脑用键盘确认，触屏使用模拟点击。"
+      }
+    },
+    {
+      "id": "ui-layout/button-sound-control/normal-entry/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/buttons/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "22fbb1a010c701062da027ee7ea11d96e21f80fe6548685d75cc027870a62ad8",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons/mobile-prts/industrial.png",
+          "kind": "image",
+          "sha256": "2e1e059e7c12dba75f5d55ee0ee938e21b7522c6a9b8bb5b5001b48a12dd7073",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "四套主题常规设置均可见按钮音效开关、音量和读数。检查点击命中、开关前后状态和位置，电脑用键盘确认，触屏使用模拟点击。"
+      }
+    },
+    {
+      "id": "ui-layout/button-sound-control/normal-entry/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/buttons/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "22fbb1a010c701062da027ee7ea11d96e21f80fe6548685d75cc027870a62ad8",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons/mobile-prts/champion.png",
+          "kind": "image",
+          "sha256": "86bf8a1f21827bc0302dd2fdfe1295abe64834f9005e5cb18d31f17c757d19ee",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "四套主题常规设置均可见按钮音效开关、音量和读数。检查点击命中、开关前后状态和位置，电脑用键盘确认，触屏使用模拟点击。"
+      }
+    },
+    {
+      "id": "ui-layout/button-sound-control/scale-and-overlap/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/buttons/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "067bc14090bd243a27990a130913b5db3353fe74b3996030e9b11c1941623353",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons/pc-prts/prts.png",
+          "kind": "image",
+          "sha256": "c572e1198d220994b65c884865397a344a6c84a7d309cf344c37efb23c8e402b",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "2ecd267d529eca2ee275f51966e794a5624ae1b5457b9957163b1ef87189e527",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/pc-prts/06-settings.png",
+          "kind": "image",
+          "sha256": "05cfc82b47feb30b3c132159c5e207628aea8b6ed97cc38e4868624caf3305e7",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/pc-prts/07-muted.png",
+          "kind": "image",
+          "sha256": "de0c1c829d4c66e9264238b9d2b3647b1114dba113b01e21f684074ddfe386e2",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/pc-prts/08-volume.png",
+          "kind": "image",
+          "sha256": "364d006e181d59803f0b080e5f667f059de1aa0f6b8ba2ed56de2b4245d3f8c9",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "四套主题常规设置均可见按钮音效开关、音量和读数。检查点击命中、开关前后状态和位置，电脑用键盘确认，触屏使用模拟点击。"
+      }
+    },
+    {
+      "id": "ui-layout/button-sound-control/scale-and-overlap/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/buttons/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "067bc14090bd243a27990a130913b5db3353fe74b3996030e9b11c1941623353",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons/pc-prts/industrial.png",
+          "kind": "image",
+          "sha256": "40641844ef0762afeb79225ef3330900e4227c36c928c5b4320059e3d8ceaff4",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "四套主题常规设置均可见按钮音效开关、音量和读数。检查点击命中、开关前后状态和位置，电脑用键盘确认，触屏使用模拟点击。"
+      }
+    },
+    {
+      "id": "ui-layout/button-sound-control/scale-and-overlap/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/buttons/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "067bc14090bd243a27990a130913b5db3353fe74b3996030e9b11c1941623353",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons/pc-prts/champion.png",
+          "kind": "image",
+          "sha256": "3ffa88c60d810f7bfa7aa76880fe3dcc5e1ef95511f681922464c95c54b6fc0e",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "四套主题常规设置均可见按钮音效开关、音量和读数。检查点击命中、开关前后状态和位置，电脑用键盘确认，触屏使用模拟点击。"
+      }
+    },
+    {
+      "id": "ui-layout/button-sound-control/scale-and-overlap/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/buttons/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "22fbb1a010c701062da027ee7ea11d96e21f80fe6548685d75cc027870a62ad8",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons/mobile-prts/prts.png",
+          "kind": "image",
+          "sha256": "1465698431fe3914f6fcc5aaf20d538b4c92525b0f3042ef8fc6fdd6f29bbe08",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "8c04e0a3d9a7d2763b30795a54ae5db5d834a5118e1c2db721504365e6427d94",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/mobile-prts/06-settings.png",
+          "kind": "image",
+          "sha256": "d9f919e46797f3e9caa4889b7ce7bcb49c7791f1b7673f547f907b98d4d275bc",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/mobile-prts/07-muted.png",
+          "kind": "image",
+          "sha256": "8f945ba5a3345f1053ba679e5d1b90bc28b0474aaab61cb6262958cb66a4769e",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/mobile-prts/08-volume.png",
+          "kind": "image",
+          "sha256": "d93ceae36938d68b19ab12e2430b17a26a5c3761bf86ae3fb1cb4ad4f24ea02e",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "四套主题常规设置均可见按钮音效开关、音量和读数。检查点击命中、开关前后状态和位置，电脑用键盘确认，触屏使用模拟点击。"
+      }
+    },
+    {
+      "id": "ui-layout/button-sound-control/scale-and-overlap/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/buttons/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "22fbb1a010c701062da027ee7ea11d96e21f80fe6548685d75cc027870a62ad8",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons/mobile-prts/industrial.png",
+          "kind": "image",
+          "sha256": "2e1e059e7c12dba75f5d55ee0ee938e21b7522c6a9b8bb5b5001b48a12dd7073",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "四套主题常规设置均可见按钮音效开关、音量和读数。检查点击命中、开关前后状态和位置，电脑用键盘确认，触屏使用模拟点击。"
+      }
+    },
+    {
+      "id": "ui-layout/button-sound-control/scale-and-overlap/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/buttons/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "22fbb1a010c701062da027ee7ea11d96e21f80fe6548685d75cc027870a62ad8",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons/mobile-prts/champion.png",
+          "kind": "image",
+          "sha256": "86bf8a1f21827bc0302dd2fdfe1295abe64834f9005e5cb18d31f17c757d19ee",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "四套主题常规设置均可见按钮音效开关、音量和读数。检查点击命中、开关前后状态和位置，电脑用键盘确认，触屏使用模拟点击。"
+      }
+    },
+    {
+      "id": "ui-layout/button-sound-control/keyboard-and-touch/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/buttons/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "067bc14090bd243a27990a130913b5db3353fe74b3996030e9b11c1941623353",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons/pc-prts/prts.png",
+          "kind": "image",
+          "sha256": "c572e1198d220994b65c884865397a344a6c84a7d309cf344c37efb23c8e402b",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "2ecd267d529eca2ee275f51966e794a5624ae1b5457b9957163b1ef87189e527",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/pc-prts/06-settings.png",
+          "kind": "image",
+          "sha256": "05cfc82b47feb30b3c132159c5e207628aea8b6ed97cc38e4868624caf3305e7",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/pc-prts/07-muted.png",
+          "kind": "image",
+          "sha256": "de0c1c829d4c66e9264238b9d2b3647b1114dba113b01e21f684074ddfe386e2",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/pc-prts/08-volume.png",
+          "kind": "image",
+          "sha256": "364d006e181d59803f0b080e5f667f059de1aa0f6b8ba2ed56de2b4245d3f8c9",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "note": "四套主题常规设置均可见按钮音效开关、音量和读数。检查点击命中、开关前后状态和位置，电脑用键盘确认，触屏使用模拟点击。"
+    },
+    {
+      "id": "ui-layout/button-sound-control/keyboard-and-touch/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/buttons/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "067bc14090bd243a27990a130913b5db3353fe74b3996030e9b11c1941623353",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons/pc-prts/industrial.png",
+          "kind": "image",
+          "sha256": "40641844ef0762afeb79225ef3330900e4227c36c928c5b4320059e3d8ceaff4",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "note": "四套主题常规设置均可见按钮音效开关、音量和读数。检查点击命中、开关前后状态和位置，电脑用键盘确认，触屏使用模拟点击。"
+    },
+    {
+      "id": "ui-layout/button-sound-control/keyboard-and-touch/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/buttons/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "067bc14090bd243a27990a130913b5db3353fe74b3996030e9b11c1941623353",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons/pc-prts/champion.png",
+          "kind": "image",
+          "sha256": "3ffa88c60d810f7bfa7aa76880fe3dcc5e1ef95511f681922464c95c54b6fc0e",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "note": "四套主题常规设置均可见按钮音效开关、音量和读数。检查点击命中、开关前后状态和位置，电脑用键盘确认，触屏使用模拟点击。"
+    },
+    {
+      "id": "ui-layout/button-sound-control/keyboard-and-touch/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/buttons/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "22fbb1a010c701062da027ee7ea11d96e21f80fe6548685d75cc027870a62ad8",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons/mobile-prts/prts.png",
+          "kind": "image",
+          "sha256": "1465698431fe3914f6fcc5aaf20d538b4c92525b0f3042ef8fc6fdd6f29bbe08",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "8c04e0a3d9a7d2763b30795a54ae5db5d834a5118e1c2db721504365e6427d94",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/mobile-prts/06-settings.png",
+          "kind": "image",
+          "sha256": "d9f919e46797f3e9caa4889b7ce7bcb49c7791f1b7673f547f907b98d4d275bc",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/mobile-prts/07-muted.png",
+          "kind": "image",
+          "sha256": "8f945ba5a3345f1053ba679e5d1b90bc28b0474aaab61cb6262958cb66a4769e",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/mobile-prts/08-volume.png",
+          "kind": "image",
+          "sha256": "d93ceae36938d68b19ab12e2430b17a26a5c3761bf86ae3fb1cb4ad4f24ea02e",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "note": "四套主题常规设置均可见按钮音效开关、音量和读数。检查点击命中、开关前后状态和位置，电脑用键盘确认，触屏使用模拟点击。"
+    },
+    {
+      "id": "ui-layout/button-sound-control/keyboard-and-touch/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/buttons/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "22fbb1a010c701062da027ee7ea11d96e21f80fe6548685d75cc027870a62ad8",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons/mobile-prts/industrial.png",
+          "kind": "image",
+          "sha256": "2e1e059e7c12dba75f5d55ee0ee938e21b7522c6a9b8bb5b5001b48a12dd7073",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "note": "四套主题常规设置均可见按钮音效开关、音量和读数。检查点击命中、开关前后状态和位置，电脑用键盘确认，触屏使用模拟点击。"
+    },
+    {
+      "id": "ui-layout/button-sound-control/keyboard-and-touch/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "本机 Edge 离线资源，实际点击或模拟触屏，界面音量节点回录。"
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/buttons/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "22fbb1a010c701062da027ee7ea11d96e21f80fe6548685d75cc027870a62ad8",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons/mobile-prts/champion.png",
+          "kind": "image",
+          "sha256": "86bf8a1f21827bc0302dd2fdfe1295abe64834f9005e5cb18d31f17c757d19ee",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "note": "四套主题常规设置均可见按钮音效开关、音量和读数。检查点击命中、开关前后状态和位置，电脑用键盘确认，触屏使用模拟点击。"
+    },
+    {
+      "id": "ui-layout/summoner-icons/normal-entry/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "Local Edge with routed game assets. Roster skills via PC focus + Enter or simulated touch. Draft via native selects (selectOption). SVG response bytes, decoded images, rendered sizes and screenshots. Host audio muted."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/icons/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "b046f19c2dee6014dda0a94bc5f560572e71d0b176e8cbe2fc9f47b5ddb291d8",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-prts/01-pool.png",
+          "kind": "image",
+          "sha256": "e31e20465e33193309257bb24c91b809bc7462e103e66487a7ac41a9c368089a",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-prts/02-custom.png",
+          "kind": "image",
+          "sha256": "86cacfee4a8a037ad22177a03689441d4e2ef4ba2565e8f73faff18432bf052e",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-prts/03-deployment.png",
+          "kind": "image",
+          "sha256": "26a8bfaab53971dfbff8596245549cc111165a84a6a44960c8cfd683ff0242d4",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-prts/07-draft-custom.png",
+          "kind": "image",
+          "sha256": "454cc96097e9ad54ba96920461c9a2a082721b29610e6c3d29ddfde69f889c64",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "2ecd267d529eca2ee275f51966e794a5624ae1b5457b9957163b1ef87189e527",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/pc-prts/09-summoners.png",
+          "kind": "image",
+          "sha256": "279d8f1ecd6ae558fbf008d2f10d20d89f09f4c525bad9dc396424b87d7f0818",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对四主题中七枚技能池图标、F/G 两槽、1V1 部署和 5V5 禁选；检查图标资源、尺寸、前景辨识和键帽位置。用电脑聚焦后回车或触屏实际替换。"
+      }
+    },
+    {
+      "id": "ui-layout/summoner-icons/normal-entry/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "method": "Local Edge with routed game assets. Roster skills via PC focus + Enter or simulated touch. Draft via native selects (selectOption). SVG response bytes, decoded images, rendered sizes and screenshots. Host audio muted."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/icons/pc-industrial/browser.json",
+          "kind": "report",
+          "sha256": "6ea2a8d8008b1b819bd8acfb6aeca243314ad80fbf326de64db2128c9ed9ce84",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-industrial/01-pool.png",
+          "kind": "image",
+          "sha256": "e419920504e96d58bf026710ee2bad89002343eb3b6e2dc5d445ac49f8cb9ff9",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-industrial/02-custom.png",
+          "kind": "image",
+          "sha256": "1dbca606e9498b1cf4e419dd93b89dcd7bdfe8140564e7b1960e5202ca17961c",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-industrial/03-deployment.png",
+          "kind": "image",
+          "sha256": "de553431bdef35b1a66cd9761184ebd6f2ca1277387375e2e8de396838ee5fec",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-industrial/07-draft-custom.png",
+          "kind": "image",
+          "sha256": "57af945a51a2430b056f6154e472a35f60be88c40c0acd8e3c85a5d5dfbc8401",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对四主题中七枚技能池图标、F/G 两槽、1V1 部署和 5V5 禁选；检查图标资源、尺寸、前景辨识和键帽位置。用电脑聚焦后回车或触屏实际替换。"
+      }
+    },
+    {
+      "id": "ui-layout/summoner-icons/normal-entry/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "method": "Local Edge with routed game assets. Roster skills via PC focus + Enter or simulated touch. Draft via native selects (selectOption). SVG response bytes, decoded images, rendered sizes and screenshots. Host audio muted."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/icons/pc-champion/browser.json",
+          "kind": "report",
+          "sha256": "ee2349b529e860aaa9c573df34111d3fad63cc5dcd9ae12b1768a83a46b11f3d",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-champion/01-pool.png",
+          "kind": "image",
+          "sha256": "49d4f049ebcfd88a0c97409e483d8fe57e83e8768cb2d1ace090366d065ddfc1",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-champion/02-custom.png",
+          "kind": "image",
+          "sha256": "f817edb2b9b867326769017491a298bee79a3f5d750a5cfe71c7486602f32d2a",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-champion/03-deployment.png",
+          "kind": "image",
+          "sha256": "83938a00ae6f6434c038ca6d037cfb59f68355aad7c51a3b206eabdf2d2699dc",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-champion/07-draft-custom.png",
+          "kind": "image",
+          "sha256": "406c032c353c90c71147b5e7daadc43c3e55367e851feb30bcd54ebd8e615317",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对四主题中七枚技能池图标、F/G 两槽、1V1 部署和 5V5 禁选；检查图标资源、尺寸、前景辨识和键帽位置。用电脑聚焦后回车或触屏实际替换。"
+      }
+    },
+    {
+      "id": "ui-layout/summoner-icons/normal-entry/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Local Edge with routed game assets. Roster skills via PC focus + Enter or simulated touch. Draft via native selects (selectOption). SVG response bytes, decoded images, rendered sizes and screenshots. Host audio muted."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/icons/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "40e207facc43ea5dd88412b2a67b46da0b0a728a1dd88c4394535f7dfb5a0954",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-prts/01-pool.png",
+          "kind": "image",
+          "sha256": "50d3120aa63bb92a72a48b7a80a11369147cefe61c633ec8b7d95cbd335cee63",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-prts/02-custom.png",
+          "kind": "image",
+          "sha256": "648fa49bfb1f903eb5bae6c448c8e172dbbb9bb4910d20545b18e4d5f2b447fd",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-prts/03-deployment.png",
+          "kind": "image",
+          "sha256": "0919fecd2781f99fcc610b1950152ff1fc65027cab3363465702cbd16361b241",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-prts/07-draft-custom.png",
+          "kind": "image",
+          "sha256": "d9fbb69955bb9c39ffe1284a2b50c8c240a621e3270dd6f635173fd338f9ff72",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "8c04e0a3d9a7d2763b30795a54ae5db5d834a5118e1c2db721504365e6427d94",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/mobile-prts/09-summoners.png",
+          "kind": "image",
+          "sha256": "657978475c36a6d23f26ca9cb04bdd2707ce08f33a26300b66560b4034c7cc87",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对四主题中七枚技能池图标、F/G 两槽、1V1 部署和 5V5 禁选；检查图标资源、尺寸、前景辨识和键帽位置。用电脑聚焦后回车或触屏实际替换。"
+      }
+    },
+    {
+      "id": "ui-layout/summoner-icons/normal-entry/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "method": "Local Edge with routed game assets. Roster skills via PC focus + Enter or simulated touch. Draft via native selects (selectOption). SVG response bytes, decoded images, rendered sizes and screenshots. Host audio muted."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/icons/mobile-industrial/browser.json",
+          "kind": "report",
+          "sha256": "ffde90f11d21ab6d2527db82779487ca9f5580abbe27c64d7394ef0e40d53e1a",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-industrial/01-pool.png",
+          "kind": "image",
+          "sha256": "2a2be453f2f1cd300ae7d8a7050b3017cb3389be4bf5336c07ae4751f95773de",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-industrial/02-custom.png",
+          "kind": "image",
+          "sha256": "e1c54889bff0f0881e4c1e8b988d3b8774c93f4da4f91298105216410c134670",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-industrial/03-deployment.png",
+          "kind": "image",
+          "sha256": "8d5258650e7f713a6a9a36ec7e16f29a520d400efb84b52340d33b9f173b6fd0",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-industrial/07-draft-custom.png",
+          "kind": "image",
+          "sha256": "a93aa3a9ab256cb379c947ad227df4562280f315be44fa9f2cf362c0a4b1c7e5",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对四主题中七枚技能池图标、F/G 两槽、1V1 部署和 5V5 禁选；检查图标资源、尺寸、前景辨识和键帽位置。用电脑聚焦后回车或触屏实际替换。"
+      }
+    },
+    {
+      "id": "ui-layout/summoner-icons/normal-entry/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Local Edge with routed game assets. Roster skills via PC focus + Enter or simulated touch. Draft via native selects (selectOption). SVG response bytes, decoded images, rendered sizes and screenshots. Host audio muted."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/icons/mobile-champion/browser.json",
+          "kind": "report",
+          "sha256": "206a50a84e8a958f4f2d6fcf1b30415d7e10e1efc450a7dbdfaff0bbb19a2381",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-champion/01-pool.png",
+          "kind": "image",
+          "sha256": "aef09016a9c2fba6b079f1bab3b1ddc7f8a4c372e7412287d2cfcc39059457e3",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-champion/02-custom.png",
+          "kind": "image",
+          "sha256": "84a930a212872d4d2eeac0bc13303eb2c7ac35c758d284406874fd9ba64effe9",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-champion/03-deployment.png",
+          "kind": "image",
+          "sha256": "7f3d8b3ad5bcec0edb600a55256c0edc9fb289e5c9ff4b36946891273c45b880",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-champion/07-draft-custom.png",
+          "kind": "image",
+          "sha256": "2b8517dc2c83b9f0c30713b7a2d890c789c730b33b0601ac79c9cca212bf8833",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对四主题中七枚技能池图标、F/G 两槽、1V1 部署和 5V5 禁选；检查图标资源、尺寸、前景辨识和键帽位置。用电脑聚焦后回车或触屏实际替换。"
+      }
+    },
+    {
+      "id": "ui-layout/summoner-icons/scale-and-overlap/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "Local Edge with routed game assets. Roster skills via PC focus + Enter or simulated touch. Draft via native selects (selectOption). SVG response bytes, decoded images, rendered sizes and screenshots. Host audio muted."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/icons/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "b046f19c2dee6014dda0a94bc5f560572e71d0b176e8cbe2fc9f47b5ddb291d8",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-prts/01-pool.png",
+          "kind": "image",
+          "sha256": "e31e20465e33193309257bb24c91b809bc7462e103e66487a7ac41a9c368089a",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-prts/02-custom.png",
+          "kind": "image",
+          "sha256": "86cacfee4a8a037ad22177a03689441d4e2ef4ba2565e8f73faff18432bf052e",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-prts/03-deployment.png",
+          "kind": "image",
+          "sha256": "26a8bfaab53971dfbff8596245549cc111165a84a6a44960c8cfd683ff0242d4",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-prts/07-draft-custom.png",
+          "kind": "image",
+          "sha256": "454cc96097e9ad54ba96920461c9a2a082721b29610e6c3d29ddfde69f889c64",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "2ecd267d529eca2ee275f51966e794a5624ae1b5457b9957163b1ef87189e527",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/pc-prts/09-summoners.png",
+          "kind": "image",
+          "sha256": "279d8f1ecd6ae558fbf008d2f10d20d89f09f4c525bad9dc396424b87d7f0818",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对四主题中七枚技能池图标、F/G 两槽、1V1 部署和 5V5 禁选；检查图标资源、尺寸、前景辨识和键帽位置。用电脑聚焦后回车或触屏实际替换。"
+      }
+    },
+    {
+      "id": "ui-layout/summoner-icons/scale-and-overlap/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "method": "Local Edge with routed game assets. Roster skills via PC focus + Enter or simulated touch. Draft via native selects (selectOption). SVG response bytes, decoded images, rendered sizes and screenshots. Host audio muted."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/icons/pc-industrial/browser.json",
+          "kind": "report",
+          "sha256": "6ea2a8d8008b1b819bd8acfb6aeca243314ad80fbf326de64db2128c9ed9ce84",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-industrial/01-pool.png",
+          "kind": "image",
+          "sha256": "e419920504e96d58bf026710ee2bad89002343eb3b6e2dc5d445ac49f8cb9ff9",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-industrial/02-custom.png",
+          "kind": "image",
+          "sha256": "1dbca606e9498b1cf4e419dd93b89dcd7bdfe8140564e7b1960e5202ca17961c",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-industrial/03-deployment.png",
+          "kind": "image",
+          "sha256": "de553431bdef35b1a66cd9761184ebd6f2ca1277387375e2e8de396838ee5fec",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-industrial/07-draft-custom.png",
+          "kind": "image",
+          "sha256": "57af945a51a2430b056f6154e472a35f60be88c40c0acd8e3c85a5d5dfbc8401",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对四主题中七枚技能池图标、F/G 两槽、1V1 部署和 5V5 禁选；检查图标资源、尺寸、前景辨识和键帽位置。用电脑聚焦后回车或触屏实际替换。"
+      }
+    },
+    {
+      "id": "ui-layout/summoner-icons/scale-and-overlap/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "method": "Local Edge with routed game assets. Roster skills via PC focus + Enter or simulated touch. Draft via native selects (selectOption). SVG response bytes, decoded images, rendered sizes and screenshots. Host audio muted."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/icons/pc-champion/browser.json",
+          "kind": "report",
+          "sha256": "ee2349b529e860aaa9c573df34111d3fad63cc5dcd9ae12b1768a83a46b11f3d",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-champion/01-pool.png",
+          "kind": "image",
+          "sha256": "49d4f049ebcfd88a0c97409e483d8fe57e83e8768cb2d1ace090366d065ddfc1",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-champion/02-custom.png",
+          "kind": "image",
+          "sha256": "f817edb2b9b867326769017491a298bee79a3f5d750a5cfe71c7486602f32d2a",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-champion/03-deployment.png",
+          "kind": "image",
+          "sha256": "83938a00ae6f6434c038ca6d037cfb59f68355aad7c51a3b206eabdf2d2699dc",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-champion/07-draft-custom.png",
+          "kind": "image",
+          "sha256": "406c032c353c90c71147b5e7daadc43c3e55367e851feb30bcd54ebd8e615317",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对四主题中七枚技能池图标、F/G 两槽、1V1 部署和 5V5 禁选；检查图标资源、尺寸、前景辨识和键帽位置。用电脑聚焦后回车或触屏实际替换。"
+      }
+    },
+    {
+      "id": "ui-layout/summoner-icons/scale-and-overlap/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Local Edge with routed game assets. Roster skills via PC focus + Enter or simulated touch. Draft via native selects (selectOption). SVG response bytes, decoded images, rendered sizes and screenshots. Host audio muted."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/icons/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "40e207facc43ea5dd88412b2a67b46da0b0a728a1dd88c4394535f7dfb5a0954",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-prts/01-pool.png",
+          "kind": "image",
+          "sha256": "50d3120aa63bb92a72a48b7a80a11369147cefe61c633ec8b7d95cbd335cee63",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-prts/02-custom.png",
+          "kind": "image",
+          "sha256": "648fa49bfb1f903eb5bae6c448c8e172dbbb9bb4910d20545b18e4d5f2b447fd",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-prts/03-deployment.png",
+          "kind": "image",
+          "sha256": "0919fecd2781f99fcc610b1950152ff1fc65027cab3363465702cbd16361b241",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-prts/07-draft-custom.png",
+          "kind": "image",
+          "sha256": "d9fbb69955bb9c39ffe1284a2b50c8c240a621e3270dd6f635173fd338f9ff72",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "8c04e0a3d9a7d2763b30795a54ae5db5d834a5118e1c2db721504365e6427d94",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/mobile-prts/09-summoners.png",
+          "kind": "image",
+          "sha256": "657978475c36a6d23f26ca9cb04bdd2707ce08f33a26300b66560b4034c7cc87",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对四主题中七枚技能池图标、F/G 两槽、1V1 部署和 5V5 禁选；检查图标资源、尺寸、前景辨识和键帽位置。用电脑聚焦后回车或触屏实际替换。"
+      }
+    },
+    {
+      "id": "ui-layout/summoner-icons/scale-and-overlap/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "method": "Local Edge with routed game assets. Roster skills via PC focus + Enter or simulated touch. Draft via native selects (selectOption). SVG response bytes, decoded images, rendered sizes and screenshots. Host audio muted."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/icons/mobile-industrial/browser.json",
+          "kind": "report",
+          "sha256": "ffde90f11d21ab6d2527db82779487ca9f5580abbe27c64d7394ef0e40d53e1a",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-industrial/01-pool.png",
+          "kind": "image",
+          "sha256": "2a2be453f2f1cd300ae7d8a7050b3017cb3389be4bf5336c07ae4751f95773de",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-industrial/02-custom.png",
+          "kind": "image",
+          "sha256": "e1c54889bff0f0881e4c1e8b988d3b8774c93f4da4f91298105216410c134670",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-industrial/03-deployment.png",
+          "kind": "image",
+          "sha256": "8d5258650e7f713a6a9a36ec7e16f29a520d400efb84b52340d33b9f173b6fd0",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-industrial/07-draft-custom.png",
+          "kind": "image",
+          "sha256": "a93aa3a9ab256cb379c947ad227df4562280f315be44fa9f2cf362c0a4b1c7e5",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对四主题中七枚技能池图标、F/G 两槽、1V1 部署和 5V5 禁选；检查图标资源、尺寸、前景辨识和键帽位置。用电脑聚焦后回车或触屏实际替换。"
+      }
+    },
+    {
+      "id": "ui-layout/summoner-icons/scale-and-overlap/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Local Edge with routed game assets. Roster skills via PC focus + Enter or simulated touch. Draft via native selects (selectOption). SVG response bytes, decoded images, rendered sizes and screenshots. Host audio muted."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/icons/mobile-champion/browser.json",
+          "kind": "report",
+          "sha256": "206a50a84e8a958f4f2d6fcf1b30415d7e10e1efc450a7dbdfaff0bbb19a2381",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-champion/01-pool.png",
+          "kind": "image",
+          "sha256": "aef09016a9c2fba6b079f1bab3b1ddc7f8a4c372e7412287d2cfcc39059457e3",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-champion/02-custom.png",
+          "kind": "image",
+          "sha256": "84a930a212872d4d2eeac0bc13303eb2c7ac35c758d284406874fd9ba64effe9",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-champion/03-deployment.png",
+          "kind": "image",
+          "sha256": "7f3d8b3ad5bcec0edb600a55256c0edc9fb289e5c9ff4b36946891273c45b880",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-champion/07-draft-custom.png",
+          "kind": "image",
+          "sha256": "2b8517dc2c83b9f0c30713b7a2d890c789c730b33b0601ac79c9cca212bf8833",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对四主题中七枚技能池图标、F/G 两槽、1V1 部署和 5V5 禁选；检查图标资源、尺寸、前景辨识和键帽位置。用电脑聚焦后回车或触屏实际替换。"
+      }
+    },
+    {
+      "id": "ui-layout/summoner-icons/keyboard-and-touch/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "Local Edge with routed game assets. Roster skills via PC focus + Enter or simulated touch. Draft via native selects (selectOption). SVG response bytes, decoded images, rendered sizes and screenshots. Host audio muted."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/icons/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "b046f19c2dee6014dda0a94bc5f560572e71d0b176e8cbe2fc9f47b5ddb291d8",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-prts/01-pool.png",
+          "kind": "image",
+          "sha256": "e31e20465e33193309257bb24c91b809bc7462e103e66487a7ac41a9c368089a",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-prts/02-custom.png",
+          "kind": "image",
+          "sha256": "86cacfee4a8a037ad22177a03689441d4e2ef4ba2565e8f73faff18432bf052e",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-prts/03-deployment.png",
+          "kind": "image",
+          "sha256": "26a8bfaab53971dfbff8596245549cc111165a84a6a44960c8cfd683ff0242d4",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-prts/07-draft-custom.png",
+          "kind": "image",
+          "sha256": "454cc96097e9ad54ba96920461c9a2a082721b29610e6c3d29ddfde69f889c64",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "2ecd267d529eca2ee275f51966e794a5624ae1b5457b9957163b1ef87189e527",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/pc-prts/09-summoners.png",
+          "kind": "image",
+          "sha256": "279d8f1ecd6ae558fbf008d2f10d20d89f09f4c525bad9dc396424b87d7f0818",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "note": "核对四主题中七枚技能池图标、F/G 两槽、1V1 部署和 5V5 禁选；检查图标资源、尺寸、前景辨识和键帽位置。用电脑聚焦后回车或触屏实际替换。"
+    },
+    {
+      "id": "ui-layout/summoner-icons/keyboard-and-touch/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "method": "Local Edge with routed game assets. Roster skills via PC focus + Enter or simulated touch. Draft via native selects (selectOption). SVG response bytes, decoded images, rendered sizes and screenshots. Host audio muted."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/icons/pc-industrial/browser.json",
+          "kind": "report",
+          "sha256": "6ea2a8d8008b1b819bd8acfb6aeca243314ad80fbf326de64db2128c9ed9ce84",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-industrial/01-pool.png",
+          "kind": "image",
+          "sha256": "e419920504e96d58bf026710ee2bad89002343eb3b6e2dc5d445ac49f8cb9ff9",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-industrial/02-custom.png",
+          "kind": "image",
+          "sha256": "1dbca606e9498b1cf4e419dd93b89dcd7bdfe8140564e7b1960e5202ca17961c",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-industrial/03-deployment.png",
+          "kind": "image",
+          "sha256": "de553431bdef35b1a66cd9761184ebd6f2ca1277387375e2e8de396838ee5fec",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-industrial/07-draft-custom.png",
+          "kind": "image",
+          "sha256": "57af945a51a2430b056f6154e472a35f60be88c40c0acd8e3c85a5d5dfbc8401",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "note": "核对四主题中七枚技能池图标、F/G 两槽、1V1 部署和 5V5 禁选；检查图标资源、尺寸、前景辨识和键帽位置。用电脑聚焦后回车或触屏实际替换。"
+    },
+    {
+      "id": "ui-layout/summoner-icons/keyboard-and-touch/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "method": "Local Edge with routed game assets. Roster skills via PC focus + Enter or simulated touch. Draft via native selects (selectOption). SVG response bytes, decoded images, rendered sizes and screenshots. Host audio muted."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/icons/pc-champion/browser.json",
+          "kind": "report",
+          "sha256": "ee2349b529e860aaa9c573df34111d3fad63cc5dcd9ae12b1768a83a46b11f3d",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-champion/01-pool.png",
+          "kind": "image",
+          "sha256": "49d4f049ebcfd88a0c97409e483d8fe57e83e8768cb2d1ace090366d065ddfc1",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-champion/02-custom.png",
+          "kind": "image",
+          "sha256": "f817edb2b9b867326769017491a298bee79a3f5d750a5cfe71c7486602f32d2a",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-champion/03-deployment.png",
+          "kind": "image",
+          "sha256": "83938a00ae6f6434c038ca6d037cfb59f68355aad7c51a3b206eabdf2d2699dc",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/pc-champion/07-draft-custom.png",
+          "kind": "image",
+          "sha256": "406c032c353c90c71147b5e7daadc43c3e55367e851feb30bcd54ebd8e615317",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "note": "核对四主题中七枚技能池图标、F/G 两槽、1V1 部署和 5V5 禁选；检查图标资源、尺寸、前景辨识和键帽位置。用电脑聚焦后回车或触屏实际替换。"
+    },
+    {
+      "id": "ui-layout/summoner-icons/keyboard-and-touch/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Local Edge with routed game assets. Roster skills via PC focus + Enter or simulated touch. Draft via native selects (selectOption). SVG response bytes, decoded images, rendered sizes and screenshots. Host audio muted."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/icons/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "40e207facc43ea5dd88412b2a67b46da0b0a728a1dd88c4394535f7dfb5a0954",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-prts/01-pool.png",
+          "kind": "image",
+          "sha256": "50d3120aa63bb92a72a48b7a80a11369147cefe61c633ec8b7d95cbd335cee63",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-prts/02-custom.png",
+          "kind": "image",
+          "sha256": "648fa49bfb1f903eb5bae6c448c8e172dbbb9bb4910d20545b18e4d5f2b447fd",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-prts/03-deployment.png",
+          "kind": "image",
+          "sha256": "0919fecd2781f99fcc610b1950152ff1fc65027cab3363465702cbd16361b241",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-prts/07-draft-custom.png",
+          "kind": "image",
+          "sha256": "d9fbb69955bb9c39ffe1284a2b50c8c240a621e3270dd6f635173fd338f9ff72",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "8c04e0a3d9a7d2763b30795a54ae5db5d834a5118e1c2db721504365e6427d94",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/buttons-match/mobile-prts/09-summoners.png",
+          "kind": "image",
+          "sha256": "657978475c36a6d23f26ca9cb04bdd2707ce08f33a26300b66560b4034c7cc87",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "note": "核对四主题中七枚技能池图标、F/G 两槽、1V1 部署和 5V5 禁选；检查图标资源、尺寸、前景辨识和键帽位置。用电脑聚焦后回车或触屏实际替换。"
+    },
+    {
+      "id": "ui-layout/summoner-icons/keyboard-and-touch/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "method": "Local Edge with routed game assets. Roster skills via PC focus + Enter or simulated touch. Draft via native selects (selectOption). SVG response bytes, decoded images, rendered sizes and screenshots. Host audio muted."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/icons/mobile-industrial/browser.json",
+          "kind": "report",
+          "sha256": "ffde90f11d21ab6d2527db82779487ca9f5580abbe27c64d7394ef0e40d53e1a",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-industrial/01-pool.png",
+          "kind": "image",
+          "sha256": "2a2be453f2f1cd300ae7d8a7050b3017cb3389be4bf5336c07ae4751f95773de",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-industrial/02-custom.png",
+          "kind": "image",
+          "sha256": "e1c54889bff0f0881e4c1e8b988d3b8774c93f4da4f91298105216410c134670",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-industrial/03-deployment.png",
+          "kind": "image",
+          "sha256": "8d5258650e7f713a6a9a36ec7e16f29a520d400efb84b52340d33b9f173b6fd0",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-industrial/07-draft-custom.png",
+          "kind": "image",
+          "sha256": "a93aa3a9ab256cb379c947ad227df4562280f315be44fa9f2cf362c0a4b1c7e5",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "note": "核对四主题中七枚技能池图标、F/G 两槽、1V1 部署和 5V5 禁选；检查图标资源、尺寸、前景辨识和键帽位置。用电脑聚焦后回车或触屏实际替换。"
+    },
+    {
+      "id": "ui-layout/summoner-icons/keyboard-and-touch/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Local Edge with routed game assets. Roster skills via PC focus + Enter or simulated touch. Draft via native selects (selectOption). SVG response bytes, decoded images, rendered sizes and screenshots. Host audio muted."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u11/icons/mobile-champion/browser.json",
+          "kind": "report",
+          "sha256": "206a50a84e8a958f4f2d6fcf1b30415d7e10e1efc450a7dbdfaff0bbb19a2381",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-champion/01-pool.png",
+          "kind": "image",
+          "sha256": "aef09016a9c2fba6b079f1bab3b1ddc7f8a4c372e7412287d2cfcc39059457e3",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-champion/02-custom.png",
+          "kind": "image",
+          "sha256": "84a930a212872d4d2eeac0bc13303eb2c7ac35c758d284406874fd9ba64effe9",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-champion/03-deployment.png",
+          "kind": "image",
+          "sha256": "7f3d8b3ad5bcec0edb600a55256c0edc9fb289e5c9ff4b36946891273c45b880",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        },
+        {
+          "path": "reports/ui221/u11/icons/mobile-champion/07-draft-custom.png",
+          "kind": "image",
+          "sha256": "2b8517dc2c83b9f0c30713b7a2d890c789c730b33b0601ac79c9cca212bf8833",
+          "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+        }
+      ],
+      "note": "核对四主题中七枚技能池图标、F/G 两槽、1V1 部署和 5V5 禁选；检查图标资源、尺寸、前景辨识和键帽位置。用电脑聚焦后回车或触屏实际替换。"
+    }
+  ],
+  "limitations": [
+    "独立本地审核预览，不修改正式包、云端和性能候选。启动器检查为模拟本机请求和资源校验。",
+    "Edge 本地构建路由与横屏模拟触控，未验证实体手机、真实联机、整局及所有干员的专属界面。普通按钮通用接入，实测代表性流程，不声称逐个触发每个动态按钮。",
+    "音频实际节点旁路回录，未更改扬声器设置。禁选开始、预选、确认和取消保留原有专属提示音及其开关。"
+  ],
+  "inspection": {
+    "notes": "默认 PRTS 终端和三套可选主题。双端编成、部署和禁选换图，训练营实操按钮、长按、声音隔离及默认携带技能。",
+    "evidence": [
+      {
+        "path": "reports/ui221/u11/icons/pc-sanctum/browser.json",
+        "kind": "report",
+        "sha256": "48dbccbc4b68a650f78e7718ee56fe2d01c3a27544eab246ef53d6d5862f3431",
+        "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+      },
+      {
+        "path": "reports/ui221/u11/icons/pc-sanctum/02-custom.png",
+        "kind": "image",
+        "sha256": "a132e20bf09a01f5de2ac2e9a502628818907cac76f748b87522302fc55d1378",
+        "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+      },
+      {
+        "path": "reports/ui221/u11/icons/pc-sanctum/03-deployment.png",
+        "kind": "image",
+        "sha256": "c3d443b122a6bd7c0eea3a230e10e99f5e5a59a484772393bd187aa82eba4c80",
+        "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+      },
+      {
+        "path": "reports/ui221/u11/icons/pc-sanctum/07-draft-custom.png",
+        "kind": "image",
+        "sha256": "c83a473f7e079558b176dac6149bcee77ad0b2ed9889d486f7e46e9543d53018",
+        "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+      },
+      {
+        "path": "reports/ui221/u11/buttons/pc-prts/browser.json",
+        "kind": "report",
+        "sha256": "067bc14090bd243a27990a130913b5db3353fe74b3996030e9b11c1941623353",
+        "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+      },
+      {
+        "path": "reports/ui221/u11/buttons/pc-prts/sanctum.png",
+        "kind": "image",
+        "sha256": "6e15de6ed334398537246b587b4c063a9c77ba567c92593ac6e01a1ded4767ad",
+        "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+      },
+      {
+        "path": "reports/ui221/u11/buttons/pc-prts/draft.png",
+        "kind": "image",
+        "sha256": "17451f41cfabb083fc5300fa6b077dcd2fc5369a027df14968c4f0f70f924472",
+        "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+      },
+      {
+        "path": "reports/ui221/u11/buttons-match/pc-prts/browser.json",
+        "kind": "report",
+        "sha256": "2ecd267d529eca2ee275f51966e794a5624ae1b5457b9957163b1ef87189e527",
+        "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+      },
+      {
+        "path": "reports/ui221/u11/buttons-match/pc-prts/09-summoners.png",
+        "kind": "image",
+        "sha256": "279d8f1ecd6ae558fbf008d2f10d20d89f09f4c525bad9dc396424b87d7f0818",
+        "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+      },
+      {
+        "path": "reports/ui221/u11/buttons-match/pc-prts/10-held.png",
+        "kind": "image",
+        "sha256": "bef9283c834e229b90c1b95042a78f4c92679f6b415f33bcc21392e368d6b100",
+        "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+      },
+      {
+        "path": "reports/ui221/u11/icons/mobile-sanctum/browser.json",
+        "kind": "report",
+        "sha256": "515639979f91dbfdfd9063710dc91c811f53e56e7a7153aa6006758970527a1a",
+        "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+      },
+      {
+        "path": "reports/ui221/u11/icons/mobile-sanctum/02-custom.png",
+        "kind": "image",
+        "sha256": "9d7779466b9715b136a03c1d72ab56b19d94df9e0a7b34383a8bf829438105b0",
+        "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+      },
+      {
+        "path": "reports/ui221/u11/icons/mobile-sanctum/03-deployment.png",
+        "kind": "image",
+        "sha256": "fb0102c2e6a57cd0354d2413ad403fd4fda323a68dc0be7ed851cfa51b9f6d85",
+        "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+      },
+      {
+        "path": "reports/ui221/u11/icons/mobile-sanctum/07-draft-custom.png",
+        "kind": "image",
+        "sha256": "6db4d524791ab1d8594fe0fe5769c0b24295ee9e96b48badd7c9627eb869e76a",
+        "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+      },
+      {
+        "path": "reports/ui221/u11/buttons/mobile-prts/browser.json",
+        "kind": "report",
+        "sha256": "22fbb1a010c701062da027ee7ea11d96e21f80fe6548685d75cc027870a62ad8",
+        "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+      },
+      {
+        "path": "reports/ui221/u11/buttons/mobile-prts/sanctum.png",
+        "kind": "image",
+        "sha256": "ce9991d9182d903f300eed7d50e0fd233e71c92333dec2a30a840d647766b64e",
+        "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+      },
+      {
+        "path": "reports/ui221/u11/buttons/mobile-prts/draft.png",
+        "kind": "image",
+        "sha256": "19485ba6d3657adaaf94ca3e153743e9e638a2b5e9365e5cd742a7872443065a",
+        "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+      },
+      {
+        "path": "reports/ui221/u11/buttons-match/mobile-prts/browser.json",
+        "kind": "report",
+        "sha256": "8c04e0a3d9a7d2763b30795a54ae5db5d834a5118e1c2db721504365e6427d94",
+        "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+      },
+      {
+        "path": "reports/ui221/u11/buttons-match/mobile-prts/09-summoners.png",
+        "kind": "image",
+        "sha256": "657978475c36a6d23f26ca9cb04bdd2707ce08f33a26300b66560b4034c7cc87",
+        "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+      },
+      {
+        "path": "reports/ui221/u11/buttons-match/mobile-prts/10-held.png",
+        "kind": "image",
+        "sha256": "ca7ab20e315115d1af53f22774b610e5ecd19e9035369142ef8ad4cec1b4689f",
+        "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+      },
+      {
+        "path": "reports/ui221/u11/buttons-match/mobile-prts/11-stick.png",
+        "kind": "image",
+        "sha256": "ebd9fceb5b8dbb73614535f5ec9a4edcec4f25d6a89ded254728d23230d7b0b8",
+        "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a"
+      }
+    ]
+  }
+}

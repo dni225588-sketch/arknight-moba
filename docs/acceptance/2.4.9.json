@@ -1,0 +1,1111 @@
+{
+  "schema": 1,
+  "id": "RELEASE-2490",
+  "version": "2.4.9",
+  "status": "approved",
+  "scope": [
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "duke234"
+      ],
+      "requirements": [
+        "REL-238-01"
+      ]
+    },
+    {
+      "category": "platform",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "requirements": [
+        "REL-238-02",
+        "REL-238-03"
+      ]
+    }
+  ],
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9",
+    "coreSHA256": "e5c33d7cc6d18baaadd1939485a09622702f8d246946f5e347021feeb3c621a4",
+    "configSHA256": "b31e9364a077fa547bab6cf801d794d112b73df5cb53d22e1147cd62f42cc40e",
+    "manifestSHA256": "84466de7aa7a4f739194c05e064301d975e25b52f059dd2d6be49f8e25bb9c80",
+    "inventorySHA256": "08656e99deb6224029bb680c7f46875f27ecb83cf94ad2b4877fe59d6d062dd2",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "duke235-v1-e5c33d7cc6d18baa-b31e9364a077fa54"
+  },
+  "cases": [
+    {
+      "id": "vfx-audio/duke234/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 电脑，1440×900"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/report.json",
+          "kind": "report",
+          "sha256": "70e7f90855999a805cb3c52ee6b5f7c35be63f65729a22242a6cf8aa32162761",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/duke235/core-b25.json",
+          "kind": "report",
+          "sha256": "9676378ed2a564e59f476244f59d2fcbd7e2a9777bd16c67fe64dcc9edc801cf",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/roster.png",
+          "kind": "image",
+          "sha256": "c265584636b6ccdc8ee08a832cf57e39f6fc469634e715e907c592a8c2030414",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/deployment.png",
+          "kind": "image",
+          "sha256": "1b60c6aad20e8694b65f04b0b542e2cd891cd34e080196070ff744333e8c9522",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/opening.png",
+          "kind": "image",
+          "sha256": "4335ca53901aacfaeccdcab83c4c49873e5f0bea1b1c2e665f186108964eeac0",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/learned-q.png",
+          "kind": "image",
+          "sha256": "08b44e8d305cee107721750b2767f45dd3dbd7c562e62f5a5a29e6864e18f6aa",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/q-contact.png",
+          "kind": "image",
+          "sha256": "40ded22a0e838fbb0113342ea6517708f7122c8a72f66435c37f1593159decc0",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/q-residence.png",
+          "kind": "image",
+          "sha256": "678c6019092349575e7fa1d7d7f4f7b5dd74adc83d966ce5ceac0879f65f6578",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/e-ready.png",
+          "kind": "image",
+          "sha256": "dca05fe2b7ddda0b6aa1d01fb6a58c59613496dcfc8816e8c14ae5652398badf",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/e-cast.png",
+          "kind": "image",
+          "sha256": "d539c8e1401d4f26e308cbe72111f6d82e992d391c973d562fafd98cf83a18a9",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/r-ready.png",
+          "kind": "image",
+          "sha256": "6db3e58c5fdbc08b773f26baf8ce24ba11cd08a11634c5f6ad22e8809642c847",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/r-charge.png",
+          "kind": "image",
+          "sha256": "6a7d9cdc803ee6395ee2d44680504b9c032ef406971051ffaaf56ca40452ab53",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/dev236/b25/settings/1797771575731/report.json",
+          "kind": "report",
+          "sha256": "44ee0e01bb14729aadf5ef8beb3549ddbca6798e0903359c47ccefc8b00af862",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/duke234/unlock-b25/1797771534244/report.json",
+          "kind": "report",
+          "sha256": "fc86d716c0747774a3570b672f96b21708f5f929c17b83a304d7ef93665fc12e",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "编队后进入部署。初始 0/0/0，加 Q 后 1/0/0。Q 两次控制反馈与 E 转化、R 前摇清晰。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 模拟触屏，940×440"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/report.json",
+          "kind": "report",
+          "sha256": "051b3e7d51aa381fc851d4458dd763067e22e39554f308673874bb7fc4207324",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/duke235/core-b25.json",
+          "kind": "report",
+          "sha256": "9676378ed2a564e59f476244f59d2fcbd7e2a9777bd16c67fe64dcc9edc801cf",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/roster.png",
+          "kind": "image",
+          "sha256": "cfce4efa829304a1bfcea7cb81d29cdfc059bbb42d3ac423964426491cd882c8",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/deployment.png",
+          "kind": "image",
+          "sha256": "d2ed0f9b86de5bb8ddebf93fda46fed0fb056570a6b4fe0894053dc2ddefa3b3",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/opening.png",
+          "kind": "image",
+          "sha256": "8615ec5d47cb91e87e548f08f5c43754e7c325973f9fd7156ce451c7b7c25400",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/learned-q.png",
+          "kind": "image",
+          "sha256": "2961cf5f01b9ca156ff519e735e6e603867a85fa9c4cad471e3672ec2e5f4828",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/q-contact.png",
+          "kind": "image",
+          "sha256": "cc7c4da5aa679c3e61a6670624b6c2ba64f6d83cd9b1bfe677a7b31a02c8bbde",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/q-residence.png",
+          "kind": "image",
+          "sha256": "984fa9357a4ec40e0d27073bea5f7796ef8a2d24ad02fd3b04487db76b0e1be5",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/e-ready.png",
+          "kind": "image",
+          "sha256": "ba8bb45430afc546debba024bbf85d0057289b513724c04831dc1f51a2a72752",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/e-cast.png",
+          "kind": "image",
+          "sha256": "72bffc610dbd8c102c7b986bda5f0445e320b2700a7fda1c881657a1dfa54a14",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/r-ready.png",
+          "kind": "image",
+          "sha256": "47fa534ad14a16761a5de3bd6e394387de4c2cf2d17da14086b4121b4121f7b2",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/r-charge.png",
+          "kind": "image",
+          "sha256": "086ec64a4f98c0771b634dd45037c16540d670853b511cedd9a29a27a8ffbc7a",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/dev236/b25/settings/1797771575731/report.json",
+          "kind": "report",
+          "sha256": "44ee0e01bb14729aadf5ef8beb3549ddbca6798e0903359c47ccefc8b00af862",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/duke234/unlock-b25/1797771534244/report.json",
+          "kind": "report",
+          "sha256": "fc86d716c0747774a3570b672f96b21708f5f929c17b83a304d7ef93665fc12e",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "编队后进入部署。初始 0/0/0，加 Q 后 1/0/0。Q 两次控制反馈与 E 转化、R 前摇清晰。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 电脑，1440×900"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/report.json",
+          "kind": "report",
+          "sha256": "70e7f90855999a805cb3c52ee6b5f7c35be63f65729a22242a6cf8aa32162761",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/duke235/core-b25.json",
+          "kind": "report",
+          "sha256": "9676378ed2a564e59f476244f59d2fcbd7e2a9777bd16c67fe64dcc9edc801cf",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/attack-flight.png",
+          "kind": "image",
+          "sha256": "ab1f5a9d3a9b9a5827090d86302fa63ecb99404a4c39f0059c4061d7f1e7adfa",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/e-cast.png",
+          "kind": "image",
+          "sha256": "d539c8e1401d4f26e308cbe72111f6d82e992d391c973d562fafd98cf83a18a9",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/e-drain.png",
+          "kind": "image",
+          "sha256": "d0cc29f150d9a809aa5aba48d480b263d99ced8dfc311d41cc73e2d84b5416ac",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/r-charge.png",
+          "kind": "image",
+          "sha256": "6a7d9cdc803ee6395ee2d44680504b9c032ef406971051ffaaf56ca40452ab53",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/r-hit.png",
+          "kind": "image",
+          "sha256": "6f449af4adb9fdc007976c7931bf2346cf90a69a5d36a2b5a0aecd016827decc",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/duke234/shot-b25.json",
+          "kind": "report",
+          "sha256": "225ea3fb8e0b28080eac71ff585d32dcc832319cab6969bafe9c4a35a4a0c1f4",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "普攻黑红细线从手边飞向目标，无额外白球。血裔回流和血柱有移动与消退层次，海克斯替换另验。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 模拟触屏，940×440"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/report.json",
+          "kind": "report",
+          "sha256": "051b3e7d51aa381fc851d4458dd763067e22e39554f308673874bb7fc4207324",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/duke235/core-b25.json",
+          "kind": "report",
+          "sha256": "9676378ed2a564e59f476244f59d2fcbd7e2a9777bd16c67fe64dcc9edc801cf",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/attack-flight.png",
+          "kind": "image",
+          "sha256": "b18e594b414d90e63506cedde2e288f2e0003e8560f74a4fed31c3236ea61229",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/e-cast.png",
+          "kind": "image",
+          "sha256": "72bffc610dbd8c102c7b986bda5f0445e320b2700a7fda1c881657a1dfa54a14",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/e-drain.png",
+          "kind": "image",
+          "sha256": "811ff496a66a41f948de6d88937a55c8a23e2ac656fe5dd11dad0f4008c24629",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/r-charge.png",
+          "kind": "image",
+          "sha256": "086ec64a4f98c0771b634dd45037c16540d670853b511cedd9a29a27a8ffbc7a",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/r-hit.png",
+          "kind": "image",
+          "sha256": "3fcbd2e158dd6fd6007b21e0aacebd31248982320614d37a263ba3b369e0d785",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/duke234/shot-b25.json",
+          "kind": "report",
+          "sha256": "225ea3fb8e0b28080eac71ff585d32dcc832319cab6969bafe9c4a35a4a0c1f4",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "普攻黑红细线从手边飞向目标，无额外白球。血裔回流和血柱有移动与消退层次，海克斯替换另验。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 电脑，1440×900"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/report.json",
+          "kind": "report",
+          "sha256": "70e7f90855999a805cb3c52ee6b5f7c35be63f65729a22242a6cf8aa32162761",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/duke235/core-b25.json",
+          "kind": "report",
+          "sha256": "9676378ed2a564e59f476244f59d2fcbd7e2a9777bd16c67fe64dcc9edc801cf",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/attack-hit.png",
+          "kind": "image",
+          "sha256": "30f7f879f056105048f6daa414c3fbbf4e9d3e178b1a7f56344545cd586ad754",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/bad-blood.png",
+          "kind": "image",
+          "sha256": "997df15bd554b458b2f90346cd9cd0a6d3dd00647f558aef203fed87026bfc83",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/e-amber.png",
+          "kind": "image",
+          "sha256": "4311eddf06ca34ad6b07976722472659d628f4ef5518fee6e1398afe8e19f95c",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/e-spawn.png",
+          "kind": "image",
+          "sha256": "1c5a1e6359053fa532faad26456bf57d1dd15b52866427e0e149f22376b81afb",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/r-hit.png",
+          "kind": "image",
+          "sha256": "6f449af4adb9fdc007976c7931bf2346cf90a69a5d36a2b5a0aecd016827decc",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/r-spawn.png",
+          "kind": "image",
+          "sha256": "fd4b1a3981190a675e94ebac0851fab31df3a027df825576f7b818b1cf5a8eaf",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "坏血与血刺命中可见，E 从两个血珀处转化，R 穿过三兵止于玛恩纳并分别召唤。支配后恢复原模型与技能。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 模拟触屏，940×440"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/report.json",
+          "kind": "report",
+          "sha256": "051b3e7d51aa381fc851d4458dd763067e22e39554f308673874bb7fc4207324",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/duke235/core-b25.json",
+          "kind": "report",
+          "sha256": "9676378ed2a564e59f476244f59d2fcbd7e2a9777bd16c67fe64dcc9edc801cf",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/attack-hit.png",
+          "kind": "image",
+          "sha256": "d7fdf73aa9959907d2eff1d2c9ac04be54b1efd42437b2a1b2ad997f74fa3f0d",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/bad-blood.png",
+          "kind": "image",
+          "sha256": "afdc88609a7c49684745daaca7bf70540c84bcfda87b6b8281481e18707f2e2c",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/e-amber.png",
+          "kind": "image",
+          "sha256": "e17c0157012003d90e2add0e5cb7ffd5d7d9e4454fba415d3d7de380e04cdc64",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/e-spawn.png",
+          "kind": "image",
+          "sha256": "f34754f806ed6906fb675ccbac3154204361d61e73c50c26de14f58a76733a92",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/r-hit.png",
+          "kind": "image",
+          "sha256": "3fcbd2e158dd6fd6007b21e0aacebd31248982320614d37a263ba3b369e0d785",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/r-spawn.png",
+          "kind": "image",
+          "sha256": "a01cecf296fa7b15942288ce73fee0a42f67b06eaf054494f6a84bf1a2b81bae",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "坏血与血刺命中可见，E 从两个血珀处转化，R 穿过三兵止于玛恩纳并分别召唤。支配后恢复原模型与技能。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 电脑，1440×900"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/report.json",
+          "kind": "report",
+          "sha256": "70e7f90855999a805cb3c52ee6b5f7c35be63f65729a22242a6cf8aa32162761",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/duke235/core-b25.json",
+          "kind": "report",
+          "sha256": "9676378ed2a564e59f476244f59d2fcbd7e2a9777bd16c67fe64dcc9edc801cf",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/q-aim.png",
+          "kind": "image",
+          "sha256": "ad431a7d26f9e9f94066ac04d349d35085b7b0c5e17cec4178b1dd8f38bcae64",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/q-contact.png",
+          "kind": "image",
+          "sha256": "40ded22a0e838fbb0113342ea6517708f7122c8a72f66435c37f1593159decc0",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/e-cast.png",
+          "kind": "image",
+          "sha256": "d539c8e1401d4f26e308cbe72111f6d82e992d391c973d562fafd98cf83a18a9",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/e-spawn.png",
+          "kind": "image",
+          "sha256": "1c5a1e6359053fa532faad26456bf57d1dd15b52866427e0e149f22376b81afb",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/r-aim.png",
+          "kind": "image",
+          "sha256": "efd2817b7fccf691fd71860944e1577258469bc86db56923308abc46c21ad349",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/r-hit.png",
+          "kind": "image",
+          "sha256": "6f449af4adb9fdc007976c7931bf2346cf90a69a5d36a2b5a0aecd016827decc",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "Q 能透出脚下地纹，E 转化位置和血柱命中点吻合。双核另验 R 射程及 11 个目标各召唤一只。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 模拟触屏，940×440"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/report.json",
+          "kind": "report",
+          "sha256": "051b3e7d51aa381fc851d4458dd763067e22e39554f308673874bb7fc4207324",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/duke235/core-b25.json",
+          "kind": "report",
+          "sha256": "9676378ed2a564e59f476244f59d2fcbd7e2a9777bd16c67fe64dcc9edc801cf",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/q-aim.png",
+          "kind": "image",
+          "sha256": "7b58fd61e3208646305c47aa382f5b0f915ddc8b3b062b4c0942f27cf407eeb0",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/q-contact.png",
+          "kind": "image",
+          "sha256": "cc7c4da5aa679c3e61a6670624b6c2ba64f6d83cd9b1bfe677a7b31a02c8bbde",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/e-cast.png",
+          "kind": "image",
+          "sha256": "72bffc610dbd8c102c7b986bda5f0445e320b2700a7fda1c881657a1dfa54a14",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/e-spawn.png",
+          "kind": "image",
+          "sha256": "f34754f806ed6906fb675ccbac3154204361d61e73c50c26de14f58a76733a92",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/r-aim.png",
+          "kind": "image",
+          "sha256": "81bf0dc4210bbe3f0dcf1d51516eb742fcfb81bbab4c80b6ffdea2f7413eae51",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/r-hit.png",
+          "kind": "image",
+          "sha256": "3fcbd2e158dd6fd6007b21e0aacebd31248982320614d37a263ba3b369e0d785",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "Q 能透出脚下地纹，E 转化位置和血柱命中点吻合。双核另验 R 射程及 11 个目标各召唤一只。 右向拉满时 R 键遮住一小段远端指示线。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 电脑，1440×900"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/report.json",
+          "kind": "report",
+          "sha256": "70e7f90855999a805cb3c52ee6b5f7c35be63f65729a22242a6cf8aa32162761",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/duke235/core-b25.json",
+          "kind": "report",
+          "sha256": "9676378ed2a564e59f476244f59d2fcbd7e2a9777bd16c67fe64dcc9edc801cf",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/review.wav",
+          "kind": "audio",
+          "sha256": "53749da7a40737542689db0e259faddb82087507a9fb379bb796eac12b61a7af",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        }
+      ],
+      "review": {
+        "method": "audio",
+        "by": "Codex",
+        "note": "复听浏览器播放的短音缓冲按触发时间和增益重放的音轨。普攻、控制、召唤、血柱和回归可辨，无削波。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 模拟触屏，940×440"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/report.json",
+          "kind": "report",
+          "sha256": "051b3e7d51aa381fc851d4458dd763067e22e39554f308673874bb7fc4207324",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/duke235/core-b25.json",
+          "kind": "report",
+          "sha256": "9676378ed2a564e59f476244f59d2fcbd7e2a9777bd16c67fe64dcc9edc801cf",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/review.wav",
+          "kind": "audio",
+          "sha256": "c7ec85bab271320013feffd78fae36b349737bacee08234c46dfd183238b8c29",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        }
+      ],
+      "review": {
+        "method": "audio",
+        "by": "Codex",
+        "note": "复听浏览器播放的短音缓冲按触发时间和增益重放的音轨。普攻、控制、召唤、血柱和回归可辨，无削波。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 电脑，1440×900"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/report.json",
+          "kind": "report",
+          "sha256": "70e7f90855999a805cb3c52ee6b5f7c35be63f65729a22242a6cf8aa32162761",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/duke235/core-b25.json",
+          "kind": "report",
+          "sha256": "9676378ed2a564e59f476244f59d2fcbd7e2a9777bd16c67fe64dcc9edc801cf",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/returned.png",
+          "kind": "image",
+          "sha256": "1d5a0172b5ed702fcd2adbfbb5d4cb821b44736d41240edb14b3eb9f581d09ff",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-pc/1797771528083/cleanup.png",
+          "kind": "image",
+          "sha256": "341e6ae9bff7d073649a39e957248a6e788474b368ee0d4b1f88261c7e2e063e",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/duke234/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 模拟触屏，940×440"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/report.json",
+          "kind": "report",
+          "sha256": "051b3e7d51aa381fc851d4458dd763067e22e39554f308673874bb7fc4207324",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/duke235/core-b25.json",
+          "kind": "report",
+          "sha256": "9676378ed2a564e59f476244f59d2fcbd7e2a9777bd16c67fe64dcc9edc801cf",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/returned.png",
+          "kind": "image",
+          "sha256": "829bb0b64abf5b6ed90183b732288db6e5a7a1adcad3330f71cd39e1f268ee8a",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/b25/visual-mobile/1797771528109/cleanup.png",
+          "kind": "image",
+          "sha256": "484db32ad7d573c2d31db96b272e313874cdeb98d7d0a81eba0df5c23ad1f3a9",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        }
+      ]
+    },
+    {
+      "id": "platform/pc/native-source/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "platform"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel238/formal/native/b25/preflight.json",
+          "kind": "report",
+          "sha256": "291422db3dc10fffa24da1be90073c34811dc72130dfcc028464221ebbc98610",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/pc/native-source.json",
+          "kind": "report",
+          "sha256": "0ca8e781648f2769901c1a64ea4c1303e2df2ae4df3ba2bf6ea46d4247616ce9",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        }
+      ]
+    },
+    {
+      "id": "platform/pc/package-integrity/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "phase": "deliver",
+      "environment": {
+        "device": "platform",
+        "mode": "Windows 实际 EXE 解包、启动与对局入口"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel238/formal/native/b25/pc/proof.json",
+          "kind": "report",
+          "sha256": "065f38e117808843d119ba0cc598aedd46724780b650cbcf0a1eed4fc90b8b44",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/pc/normal-entry.json",
+          "kind": "report",
+          "sha256": "920fed3f8f1ef7864ae26b59ebdbbe9c11a6f4f8630943418386f17fd01ef00e",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/pc/trial-entry.json",
+          "kind": "report",
+          "sha256": "62df4da471b654f52e4f79b087940fde73312e3c5b264451cc2354fe66bc367d",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/pc/artifact.json",
+          "kind": "report",
+          "sha256": "2a86fed981040a22280adf7fb191a34204437f8ab2af8979c27caca15f1160bc",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/pc/trial-locked.png",
+          "kind": "image",
+          "sha256": "754e0e7de978cca33b796cdac65abf8ab158cb2687fcf21808e4afabbeb622d1",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/pc/trial-dev-on.png",
+          "kind": "image",
+          "sha256": "9804f495f4264bc2fe9c4ec4e1a5fc7ae5b916e83c4a6a9a1394f35192c07637",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/pc/trial-dev-roster.png",
+          "kind": "image",
+          "sha256": "5169561c0a5fdebeac5ccb4d722a23c63131cff6d0f0622b4428fbf7af8ec792",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/pc/trial-deploy.png",
+          "kind": "image",
+          "sha256": "64784343880e118f6ec70e3b073b890a290989d65e9e5e7f7df93c92822f28b2",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/pc/trial-battle.png",
+          "kind": "image",
+          "sha256": "6433a66a2845829b9a09b83d0497f46b46b9c91b64a6d6ba496b030b86cf7d50",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/pc/terminal-validated/tests.json",
+          "kind": "report",
+          "sha256": "3a084dec67dc0f33a705f940fbb9f40fe09500ede1b500e2541e42884fe939b8",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/pc/roster.png",
+          "kind": "image",
+          "sha256": "1c753876cf14e7d0975ace955e9288af8876ea27d989fad4994deb06496b5da4",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/pc/deployment.png",
+          "kind": "image",
+          "sha256": "8c9f7ae55ad2ffcbe8dace3b6897ce9c083c8eac72e4f1a9242637bb8b952bde",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/pc/learned-q.png",
+          "kind": "image",
+          "sha256": "c681f14e8c3822cfba2c31ac5f60394899751cbb2a6c6910026ece88bfd751e6",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/pc/q-rank-5.png",
+          "kind": "image",
+          "sha256": "0c02e4666c5cc57fcc00678639de3a87b410f29592bca623f5880eb7c7a05d77",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        }
+      ]
+    },
+    {
+      "id": "platform/android/native-source/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "platform"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel238/formal/native/b25/preflight.json",
+          "kind": "report",
+          "sha256": "291422db3dc10fffa24da1be90073c34811dc72130dfcc028464221ebbc98610",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/android/native-source.json",
+          "kind": "report",
+          "sha256": "b9e165abbd314a4ca7156478de4241ad6205d0b19cd260c0f206b14835f4781d",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        }
+      ]
+    },
+    {
+      "id": "platform/android/package-integrity/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "phase": "deliver",
+      "environment": {
+        "device": "platform",
+        "mode": "APK 签名及资源核对、Edge 模拟触屏"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel238/formal/native/b25/android/apk-integrity.json",
+          "kind": "report",
+          "sha256": "248e1904a4121b892c122de85a6466acc69f7944dd6d884b44ed2d9e598d85e4",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/android/apk-touch-entry.json",
+          "kind": "report",
+          "sha256": "ff78711fb79b7cc389c8c1640ca204b7cfcfea0e921d6d32198c7ac015e2f484",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/android/trial-entry.json",
+          "kind": "report",
+          "sha256": "6675334e6b85618013943275eca1014cd0910dceab0290810c6ec809e3a9f3cb",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/android/artifact.json",
+          "kind": "report",
+          "sha256": "2f9c12a74717fd3d3489be251964606759a84f791bd5a5b0ee35d948367034f4",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/android/trial-locked.png",
+          "kind": "image",
+          "sha256": "c9d582144cdf7d38a400971fc242ebbcf53374ad7f31e3d2bb17590a8a7fba4d",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/android/trial-dev-on.png",
+          "kind": "image",
+          "sha256": "f6fab034e89912f9bde3ccb922c1afaba5d8523009506db78c13ba2118bdbc99",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/android/trial-dev-roster.png",
+          "kind": "image",
+          "sha256": "b24c5ee816e57057389fca4fabb62c4b18288715c8b150bde97b18dfd02203d4",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/android/trial-deploy.png",
+          "kind": "image",
+          "sha256": "6f7acd55eea1917597c2a78e4eda17ffdc3051f0d525d834be90bbedfe263d01",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/android/trial-battle.png",
+          "kind": "image",
+          "sha256": "06ca1a880e0466ce74b11b79702364075fbc2b33289f7663def3a65ff9c8804d",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        },
+        {
+          "path": "reports/rel238/formal/native/b25/android/apk-touch-entry.png",
+          "kind": "image",
+          "sha256": "7a1c573ffbd5f3bae6adef1086d17d1aae53912bf2ec9404a5d62049abfe612a",
+          "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "使用 Edge 模拟横屏触摸，未做安卓真机、扬声器、硬件性能或公网验收。未更新云服。",
+    "血魔大君特效从正常入口进入后固定阵容和站位。音轨按实际触发时间和增益重放。",
+    "横屏向右拉满时 R 键会挡住指示线末端，首杀同时击中多目标时飘字较密。"
+  ],
+  "reviewedAt": "2026-12-20T13:03:28.697Z",
+  "checks": {
+    "pre": {
+      "path": "reports/rel238/formal/native/b25/preflight.json",
+      "kind": "report",
+      "sha256": "291422db3dc10fffa24da1be90073c34811dc72130dfcc028464221ebbc98610",
+      "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+    },
+    "core": {
+      "path": "reports/duke235/core-b25.json",
+      "kind": "report",
+      "sha256": "9676378ed2a564e59f476244f59d2fcbd7e2a9777bd16c67fe64dcc9edc801cf",
+      "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+    },
+    "shot": {
+      "path": "reports/duke234/shot-b25.json",
+      "kind": "report",
+      "sha256": "225ea3fb8e0b28080eac71ff585d32dcc832319cab6969bafe9c4a35a4a0c1f4",
+      "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+    },
+    "ui": {
+      "path": "reports/dev236/b25/settings/1797771575731/report.json",
+      "kind": "report",
+      "sha256": "44ee0e01bb14729aadf5ef8beb3549ddbca6798e0903359c47ccefc8b00af862",
+      "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+    },
+    "unlock": {
+      "path": "reports/duke234/unlock-b25/1797771534244/report.json",
+      "kind": "report",
+      "sha256": "fc86d716c0747774a3570b672f96b21708f5f929c17b83a304d7ef93665fc12e",
+      "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+    },
+    "review": {
+      "path": "reports/rel238/b25/qa-review.json",
+      "sha256": "6fdbd2c4d51999d9d7e8115f8bf9140d5cf22a86d8bb057646b3295568533fff"
+    },
+    "pc": {
+      "path": "reports/rel238/b25/visual-pc/1797771528083/report.json",
+      "kind": "report",
+      "sha256": "70e7f90855999a805cb3c52ee6b5f7c35be63f65729a22242a6cf8aa32162761",
+      "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+    },
+    "mobile-simulated": {
+      "path": "reports/rel238/b25/visual-mobile/1797771528109/report.json",
+      "kind": "report",
+      "sha256": "051b3e7d51aa381fc851d4458dd763067e22e39554f308673874bb7fc4207324",
+      "runtimeSHA256": "5cda2872b3cc3ddd1c823a9214d8fb8de1d4f3c6955e5fa1da64b8ed34cf99a9"
+    }
+  }
+}

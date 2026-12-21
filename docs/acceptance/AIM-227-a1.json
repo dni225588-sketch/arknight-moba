@@ -1,0 +1,703 @@
+{
+  "schema": 1,
+  "id": "AIM-227",
+  "version": "2.1.0",
+  "status": "draft",
+  "scope": [
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "skill-aim"
+      ],
+      "requirements": [
+        "AIM-227-01"
+      ]
+    }
+  ],
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716",
+    "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+    "configSHA256": "3e3aa30ac29650bcfdee18087f5d4401706375a1da5631c9535f439ba04c5bbc",
+    "manifestSHA256": "4d13a11da0a3a6e1a7f853e0021286ea3bdf95b9ddda1953b2465d954c2dfe67",
+    "inventorySHA256": "06ecd220552213280cc05fe768fba6bfa7239772504456661ef2c65f6ddf0735",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "wall213-v1-f36695259beab3a4-3e3aa30ac29650bc"
+  },
+  "cases": [
+    {
+      "id": "vfx-audio/skill-aim/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "skill-aim",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "正常菜单进入离线演习，查看陈、伊内丝和莱伊 Q 施放后指示器消失，画面可继续操作。"
+      },
+      "phase": "package",
+      "environment": {
+        "device": "pc",
+        "browser": "Edge",
+        "maps": [
+          "laterano216",
+          "crown216"
+        ]
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/aim227/p-line/report.json",
+          "sha256": "08a7a8ae65a7c6fff5313833c336c3d805fb90f93636950dc285cd68dd5ebaf5",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/p-line/cast.png",
+          "sha256": "abbf1b7450cee61f333c5814f0ac8c6e6e91cbf8535e915dd5eaf3f010a35129",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "report",
+          "path": "reports/aim227/p-circle/report.json",
+          "sha256": "65cb17a00c74bf0d1e750affa5439c78f31c25784ff1c9c42152744ba35d61d2",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/p-circle/cast.png",
+          "sha256": "db40525f2801739ab9e62175b84bed3931a7f24c6b7e4dea1d4388bc909c174f",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "report",
+          "path": "reports/aim227/p-cone/report.json",
+          "sha256": "8def76429d56e31fe01de582275de9dea6480fc66e33ef8041150c3c00e8bd29",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/p-cone/cast.png",
+          "sha256": "8cbe6f2ca966260ae0a39c597dbf552dc0353b3cde90bc9f8fb01587d56fbe6c",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "vfx-audio/skill-aim/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "skill-aim",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "正常菜单进入离线演习，查看陈、伊内丝和莱伊 Q 施放后指示器消失，画面可继续操作。"
+      },
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Edge",
+        "maps": [
+          "laterano216",
+          "crown216"
+        ]
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/aim227/m-line/report.json",
+          "sha256": "343de433276bbb01d626bb473e2f6a868e70e36011f1f91497d2fe50df8be3b2",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/m-line/cast.png",
+          "sha256": "5e48cd4e2fa674db64c101de922dce66078cadfd144f7290a5d491dc7dec9f9d",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "report",
+          "path": "reports/aim227/m-circle/report.json",
+          "sha256": "19768b07c2c4caeb579fae6a46b52ef713208a4b3e27eb943c2148ae8dfb4a00",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/m-circle/cast.png",
+          "sha256": "fb208ec1dbdb9a7d662724c7ad386f3f3c417705701ba91ce18ce876f389c662",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "report",
+          "path": "reports/aim227/m-cone/report.json",
+          "sha256": "86685636002d2454958f3095d0b0dbcbbc9cc6695713fb692da2c78e72ea27d8",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/m-cone/cast.png",
+          "sha256": "a5dde7ffb752b6f57cf7fdf9e136c2776b12ffc5ecdadc91fc30ef6225a3087a",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "report",
+          "path": "reports/aim227/m-kal/report.json",
+          "sha256": "cffa1cf663201ba3e72b44f1e9525240d5edbc7facffb672b0101aace60c7d6e",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/m-kal/cast.png",
+          "sha256": "0bb136b13ae70af9dceabb66995682132015ad31d3dd3da7d7af73e4ea1c960a",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "report",
+          "path": "reports/aim227/m-river2/report.json",
+          "sha256": "b2945eb6811f70955e1fd905b4c1ceec054630e43d54ee40a0d6c118ec056e59",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/m-river2/cast.png",
+          "sha256": "3b7863d42a56f8c0d86a454c0927e090d712fee307dbc2673357c222e05a9205",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "vfx-audio/skill-aim/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "skill-aim",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "pc",
+        "browser": "Edge",
+        "maps": [
+          "laterano216",
+          "crown216"
+        ]
+      },
+      "evidence": [],
+      "status": "not_run",
+      "note": "仅调整施法前瞄准显示，未对飞行、命中特效或声音单独验收。"
+    },
+    {
+      "id": "vfx-audio/skill-aim/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "skill-aim",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Edge",
+        "maps": [
+          "laterano216",
+          "crown216"
+        ]
+      },
+      "evidence": [],
+      "status": "not_run",
+      "note": "仅调整施法前瞄准显示，未对飞行、命中特效或声音单独验收。"
+    },
+    {
+      "id": "vfx-audio/skill-aim/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "skill-aim",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "pc",
+        "browser": "Edge",
+        "maps": [
+          "laterano216",
+          "crown216"
+        ]
+      },
+      "evidence": [],
+      "status": "not_run",
+      "note": "仅调整施法前瞄准显示，未对飞行、命中特效或声音单独验收。"
+    },
+    {
+      "id": "vfx-audio/skill-aim/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "skill-aim",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Edge",
+        "maps": [
+          "laterano216",
+          "crown216"
+        ]
+      },
+      "evidence": [],
+      "status": "not_run",
+      "note": "仅调整施法前瞄准显示，未对飞行、命中特效或声音单独验收。"
+    },
+    {
+      "id": "vfx-audio/skill-aim/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "skill-aim",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对伊内丝 Q 原版与候选的坐标、顶点数和射程一致，青色和超距红色可区分。检查陈、莱伊、塔露拉及测试定位下望 R 方形。"
+      },
+      "phase": "package",
+      "environment": {
+        "device": "pc",
+        "browser": "Edge",
+        "maps": [
+          "laterano216",
+          "crown216"
+        ]
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/aim227/p-line/report.json",
+          "sha256": "08a7a8ae65a7c6fff5313833c336c3d805fb90f93636950dc285cd68dd5ebaf5",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/p-line/aim.png",
+          "sha256": "abe36fb9b4f88c3802ad002d27d5edfc036df8d5784a2340ff1673015f106966",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/p-line/far.png",
+          "sha256": "8e2274ecc48f96f81e698b13bb5d9e40c9e24d2dddf9049c6f9d3e2e50ca2e07",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "report",
+          "path": "reports/aim227/p-circle/report.json",
+          "sha256": "65cb17a00c74bf0d1e750affa5439c78f31c25784ff1c9c42152744ba35d61d2",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/p-circle/aim.png",
+          "sha256": "95869782f2d2916f5b38977540acb1b056eead2288691992eab5739eebf1491b",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/p-circle/far.png",
+          "sha256": "4de5cb9a87beee218c0d505da6749ee8876a3de9ca4c341d1bba2cdc6a0b0086",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "report",
+          "path": "reports/aim227/p-cone/report.json",
+          "sha256": "8def76429d56e31fe01de582275de9dea6480fc66e33ef8041150c3c00e8bd29",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/p-cone/aim.png",
+          "sha256": "cb6c8a4d25cefd028cc084e94bd596c39abc39161410eb0d1f2868c549323190",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/p-cone/far.png",
+          "sha256": "2665bf1bda0dec5fe8174338e4b1016ade9828eaf24fc3c00eec6d57b006e775",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "report",
+          "path": "reports/aim227/p-tal/report.json",
+          "sha256": "9d3fdbf940d5e58a2298ef7ed6ffdf882dbf61af83d4bd24743199e2a9c4c347",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/p-tal/aim.png",
+          "sha256": "a448abcb19707d343c74f74947ab92cbef4c91298c0017766edc2bacea69e404",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "report",
+          "path": "reports/aim227/p-river2/report.json",
+          "sha256": "a8fc083ef460c6140c9bd22b775e075d5af9dc3a17ed1bc65f9c768597cd1fce",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/p-river2/aim.png",
+          "sha256": "aaa4df0ca88a51d1c7d17f3ae39e945c187dc8df07185d534e963b1a1cfa2398",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "vfx-audio/skill-aim/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "skill-aim",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "触控模拟核对圆、扇、直线和凯尔希拖放，另用内置测试定位至河道检查莱伊 Q。"
+      },
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Edge",
+        "maps": [
+          "laterano216",
+          "crown216"
+        ]
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/aim227/m-line/report.json",
+          "sha256": "343de433276bbb01d626bb473e2f6a868e70e36011f1f91497d2fe50df8be3b2",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/m-line/aim.png",
+          "sha256": "a309c0291c265e723194c96ff5c478243f15bbbdee2aff503678ba507cf6ea96",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "report",
+          "path": "reports/aim227/m-circle/report.json",
+          "sha256": "19768b07c2c4caeb579fae6a46b52ef713208a4b3e27eb943c2148ae8dfb4a00",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/m-circle/aim.png",
+          "sha256": "636f535ac012f6faad1ab0fc9d982634eacd64476d4da2acece10c1715954ef8",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "report",
+          "path": "reports/aim227/m-cone/report.json",
+          "sha256": "86685636002d2454958f3095d0b0dbcbbc9cc6695713fb692da2c78e72ea27d8",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/m-cone/aim.png",
+          "sha256": "ef74cd79e98feb9865b25aa3406348a404281aff24fbeb2ed9545adeafc76418",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "report",
+          "path": "reports/aim227/m-kal/report.json",
+          "sha256": "cffa1cf663201ba3e72b44f1e9525240d5edbc7facffb672b0101aace60c7d6e",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/m-kal/aim.png",
+          "sha256": "e412cfad96ea8f8a33e6e2bf1915d5b7294901ab7dbbd9039b0df39bedd4d319",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "report",
+          "path": "reports/aim227/m-river2/report.json",
+          "sha256": "b2945eb6811f70955e1fd905b4c1ceec054630e43d54ee40a0d6c118ec056e59",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/m-river2/aim.png",
+          "sha256": "92c778349d4d2ddc80eb837f5b4e6e9b939dba67d8564870359aaf29f3cbe5bd",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "vfx-audio/skill-aim/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "skill-aim",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "pc",
+        "browser": "Edge",
+        "maps": [
+          "laterano216",
+          "crown216"
+        ]
+      },
+      "evidence": [],
+      "status": "not_run",
+      "note": "仅调整施法前瞄准显示，未对飞行、命中特效或声音单独验收。"
+    },
+    {
+      "id": "vfx-audio/skill-aim/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "skill-aim",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Edge",
+        "maps": [
+          "laterano216",
+          "crown216"
+        ]
+      },
+      "evidence": [],
+      "status": "not_run",
+      "note": "仅调整施法前瞄准显示，未对飞行、命中特效或声音单独验收。"
+    },
+    {
+      "id": "vfx-audio/skill-aim/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "skill-aim",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "environment": {
+        "device": "pc",
+        "browser": "Edge",
+        "maps": [
+          "laterano216",
+          "crown216"
+        ]
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/aim227/p-line/report.json",
+          "sha256": "08a7a8ae65a7c6fff5313833c336c3d805fb90f93636950dc285cd68dd5ebaf5",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/p-line/cancel.png",
+          "sha256": "18b7ece37a6e69f33ddfda22caafa810efffd1b390222e68e8068f3feaa5f347",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/p-line/cast.png",
+          "sha256": "abbf1b7450cee61f333c5814f0ac8c6e6e91cbf8535e915dd5eaf3f010a35129",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "report",
+          "path": "reports/aim227/p-circle/report.json",
+          "sha256": "65cb17a00c74bf0d1e750affa5439c78f31c25784ff1c9c42152744ba35d61d2",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/p-circle/cancel.png",
+          "sha256": "19f15eb21e92d90783413f4364f0a42cd7212ddfbdceca33ff2cc4296de369b9",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/p-circle/cast.png",
+          "sha256": "db40525f2801739ab9e62175b84bed3931a7f24c6b7e4dea1d4388bc909c174f",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "report",
+          "path": "reports/aim227/p-cone/report.json",
+          "sha256": "8def76429d56e31fe01de582275de9dea6480fc66e33ef8041150c3c00e8bd29",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/p-cone/cancel.png",
+          "sha256": "c100cd29edbb575e6af435551517915ddbf5337343f6cafa71cf56f6c9f5907d",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/p-cone/cast.png",
+          "sha256": "8cbe6f2ca966260ae0a39c597dbf552dc0353b3cde90bc9f8fb01587d56fbe6c",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "report",
+          "path": "reports/aim227/p-tal/report.json",
+          "sha256": "9d3fdbf940d5e58a2298ef7ed6ffdf882dbf61af83d4bd24743199e2a9c4c347",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/p-tal/cancel.png",
+          "sha256": "f5662f2b62541b9a13b2b49fd6581dbbd030d1186fe6baa396329b64726ded3f",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "report",
+          "path": "reports/aim227/p-river2/report.json",
+          "sha256": "a8fc083ef460c6140c9bd22b775e075d5af9dc3a17ed1bc65f9c768597cd1fce",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/p-river2/cancel.png",
+          "sha256": "993ec4d18227f8fa70f7e88e5269efcc311e4d5588236ff3b08acc8a0e0ce34d",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "vfx-audio/skill-aim/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "skill-aim",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Edge",
+        "maps": [
+          "laterano216",
+          "crown216"
+        ]
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/aim227/m-line/report.json",
+          "sha256": "343de433276bbb01d626bb473e2f6a868e70e36011f1f91497d2fe50df8be3b2",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/m-line/cancel.png",
+          "sha256": "f10d93014030d8c638d0cf78c43393b8ec57781f305c815210623962509e2070",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/m-line/cast.png",
+          "sha256": "5e48cd4e2fa674db64c101de922dce66078cadfd144f7290a5d491dc7dec9f9d",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "report",
+          "path": "reports/aim227/m-circle/report.json",
+          "sha256": "19768b07c2c4caeb579fae6a46b52ef713208a4b3e27eb943c2148ae8dfb4a00",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/m-circle/cancel.png",
+          "sha256": "2a2bd70ed9d5deda0736a004ff1dcc2d0336ce2ec36d53fe1a1dbc138648cbdf",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/m-circle/cast.png",
+          "sha256": "fb208ec1dbdb9a7d662724c7ad386f3f3c417705701ba91ce18ce876f389c662",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "report",
+          "path": "reports/aim227/m-cone/report.json",
+          "sha256": "86685636002d2454958f3095d0b0dbcbbc9cc6695713fb692da2c78e72ea27d8",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/m-cone/cancel.png",
+          "sha256": "2453d63acadac921fe20edca275c76e1f474ec433bed808ae501983dbcfe89d2",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/m-cone/cast.png",
+          "sha256": "a5dde7ffb752b6f57cf7fdf9e136c2776b12ffc5ecdadc91fc30ef6225a3087a",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "report",
+          "path": "reports/aim227/m-kal/report.json",
+          "sha256": "cffa1cf663201ba3e72b44f1e9525240d5edbc7facffb672b0101aace60c7d6e",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/m-kal/cancel.png",
+          "sha256": "4af243da966a7d1fa14c2b54d4976571cea537f7ed4283d986db6cea36174d07",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/m-kal/cast.png",
+          "sha256": "0bb136b13ae70af9dceabb66995682132015ad31d3dd3da7d7af73e4ea1c960a",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "report",
+          "path": "reports/aim227/m-river2/report.json",
+          "sha256": "b2945eb6811f70955e1fd905b4c1ceec054630e43d54ee40a0d6c118ec056e59",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/m-river2/cancel.png",
+          "sha256": "3e7df6321a6fa13c0e27b9b62b12b33779cffb5f8774c84fe138a9b9e8e0db4a",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        },
+        {
+          "kind": "image",
+          "path": "reports/aim227/m-river2/cast.png",
+          "sha256": "3b7863d42a56f8c0d86a454c0927e090d712fee307dbc2673357c222e05a9205",
+          "runtimeSHA256": "2a67215fee34af44083ea40267d05871ed4198118bcdf50eb498ed58a04db716"
+        }
+      ],
+      "status": "passed"
+    }
+  ],
+  "limitations": [
+    "仅为 2.1.0 独立本地预览，未打包、部署或变更 PC R1。",
+    "Edge 桌面与 940×440 横屏触控模拟，未测安卓真机、联机及全部干员。",
+    "河道为内置测试定位，首轮未离开出生点，第二轮已核验坐标和截图。未复验不涉及的飞行、命中特效和声音。"
+  ]
+}

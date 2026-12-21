@@ -1,0 +1,3410 @@
+{
+  "schema": 1,
+  "id": "UI-221-u6",
+  "version": "2.0.13",
+  "status": "draft",
+  "fingerprint": {
+    "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d",
+    "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+    "configSHA256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd",
+    "manifestSHA256": "cc9e26887c94790c8474367edf77a2f8439810cb12c44f51d990e25f529049bd",
+    "inventorySHA256": "d788f3ca93aa6d76b176ec6abe3a4a8255f02e74e0f1f62bfdaa0070a06c8b61",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "wall213-v1-f36695259beab3a4-2d1eb0d3b70a1638"
+  },
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "scope": [
+    {
+      "category": "ui-layout",
+      "targets": [
+        "selection",
+        "draft-deploy",
+        "battle-hud",
+        "panels",
+        "results"
+      ],
+      "requirements": [
+        "UI-221-01",
+        "UI-221-02",
+        "UI-221-03"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "ui-layout/selection/normal-entry/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "8c690c91c90b8bc5ae76a70585e7535f40f7bd20de00ec6afe56df2534e0c0cb",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-prts/01-roster.png",
+          "kind": "image",
+          "sha256": "593ba833bc18d4e7a87f3e7b23a486470aeedf614856ae3f8d0db230cc635c59",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-prts/02-selected.png",
+          "kind": "image",
+          "sha256": "427bf764ff6c9c640d165308e12eceb5c7aab3772c6c199a460a35e44cf1018c",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "编成卡、定位筛选、独立头像与详情均可辨；检查搜索、收藏、清空与更换携带技能。"
+      }
+    },
+    {
+      "id": "ui-layout/selection/normal-entry/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/pc-industrial/browser.json",
+          "kind": "report",
+          "sha256": "61e1301b49765b2138537ae3c3e3f6ce3672ece99f95a548322047d9a807cbea",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-industrial/01-roster.png",
+          "kind": "image",
+          "sha256": "9660cb79135184501d2a3690faab9f2f37282ac1c8e64b1b5f2c82092edab0e4",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-industrial/02-selected.png",
+          "kind": "image",
+          "sha256": "616bacbbdb8a771216ba0e5b9eb1708c51c94f7d574e07ab23da70b44addb5f5",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "编成卡、定位筛选、独立头像与详情均可辨；检查搜索、收藏、清空与更换携带技能。"
+      }
+    },
+    {
+      "id": "ui-layout/selection/normal-entry/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/pc-champion/browser.json",
+          "kind": "report",
+          "sha256": "40c8af99ade5b81387c6b867940961a03f7dac5c422eee2329c80008df4a9c07",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-champion/01-roster.png",
+          "kind": "image",
+          "sha256": "f00568cd066554d21d804d43cf97115281e67b1eb6aabb34d4c0b5ee67803532",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-champion/02-selected.png",
+          "kind": "image",
+          "sha256": "c4ff0eeb286001c3418ea80cc8b24c84db91f93f7af3dba3ed980b41b1b2f3b9",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "编成卡、定位筛选、独立头像与详情均可辨；检查搜索、收藏、清空与更换携带技能。"
+      }
+    },
+    {
+      "id": "ui-layout/selection/normal-entry/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "e58017dc6ea85098075e4ab0d4f84dc59aef3d4d0134a9c6856ff583c844a2b1",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-prts/01-roster.png",
+          "kind": "image",
+          "sha256": "60a2d84192003a154cb599af2423431657ae594cda0bd6086f6cf91c36ec8cac",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-prts/02-selected.png",
+          "kind": "image",
+          "sha256": "c4c9c762ea22d89462c7bdd8b58ca47933426e361ea19b0c430931fee8907690",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "编成卡、定位筛选、独立头像与详情均可辨；检查搜索、收藏、清空与更换携带技能。"
+      }
+    },
+    {
+      "id": "ui-layout/selection/normal-entry/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/mobile-industrial/browser.json",
+          "kind": "report",
+          "sha256": "646d835f1eb0417ff3d20c26ff2427ea049e89439ece539ff00913433b045ce2",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-industrial/01-roster.png",
+          "kind": "image",
+          "sha256": "93f11f0a6a6b9411caec9bd4adbb622006ad802ada4e7abadf7dc8744cd3c0fe",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-industrial/02-selected.png",
+          "kind": "image",
+          "sha256": "7478c80385b0157781409a438a67453ba9152754057cfeba5680dca58f0a815e",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "编成卡、定位筛选、独立头像与详情均可辨；检查搜索、收藏、清空与更换携带技能。"
+      }
+    },
+    {
+      "id": "ui-layout/selection/normal-entry/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/mobile-champion/browser.json",
+          "kind": "report",
+          "sha256": "387110ad432d63f04aca7c31aae0ea7e8c2ead517f6de2685f61a7db1ae1eb6e",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-champion/01-roster.png",
+          "kind": "image",
+          "sha256": "2044c2fdfd06768c5d2a162a9acc348bacfa76eafbba2463082853e83a9aac62",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-champion/02-selected.png",
+          "kind": "image",
+          "sha256": "5128c4ca9f4961045b4e465cab13c0ef48939f8579a203e3eb589fc849428cdd",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "编成卡、定位筛选、独立头像与详情均可辨；检查搜索、收藏、清空与更换携带技能。"
+      }
+    },
+    {
+      "id": "ui-layout/selection/scale-and-overlap/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "8c690c91c90b8bc5ae76a70585e7535f40f7bd20de00ec6afe56df2534e0c0cb",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-prts/01-roster.png",
+          "kind": "image",
+          "sha256": "593ba833bc18d4e7a87f3e7b23a486470aeedf614856ae3f8d0db230cc635c59",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-prts/02-selected.png",
+          "kind": "image",
+          "sha256": "427bf764ff6c9c640d165308e12eceb5c7aab3772c6c199a460a35e44cf1018c",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "编成卡、定位筛选、独立头像与详情均可辨；检查搜索、收藏、清空与更换携带技能。"
+      }
+    },
+    {
+      "id": "ui-layout/selection/scale-and-overlap/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/pc-industrial/browser.json",
+          "kind": "report",
+          "sha256": "61e1301b49765b2138537ae3c3e3f6ce3672ece99f95a548322047d9a807cbea",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-industrial/01-roster.png",
+          "kind": "image",
+          "sha256": "9660cb79135184501d2a3690faab9f2f37282ac1c8e64b1b5f2c82092edab0e4",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-industrial/02-selected.png",
+          "kind": "image",
+          "sha256": "616bacbbdb8a771216ba0e5b9eb1708c51c94f7d574e07ab23da70b44addb5f5",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "编成卡、定位筛选、独立头像与详情均可辨；检查搜索、收藏、清空与更换携带技能。"
+      }
+    },
+    {
+      "id": "ui-layout/selection/scale-and-overlap/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/pc-champion/browser.json",
+          "kind": "report",
+          "sha256": "40c8af99ade5b81387c6b867940961a03f7dac5c422eee2329c80008df4a9c07",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-champion/01-roster.png",
+          "kind": "image",
+          "sha256": "f00568cd066554d21d804d43cf97115281e67b1eb6aabb34d4c0b5ee67803532",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-champion/02-selected.png",
+          "kind": "image",
+          "sha256": "c4ff0eeb286001c3418ea80cc8b24c84db91f93f7af3dba3ed980b41b1b2f3b9",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "编成卡、定位筛选、独立头像与详情均可辨；检查搜索、收藏、清空与更换携带技能。"
+      }
+    },
+    {
+      "id": "ui-layout/selection/scale-and-overlap/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "e58017dc6ea85098075e4ab0d4f84dc59aef3d4d0134a9c6856ff583c844a2b1",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-prts/01-roster.png",
+          "kind": "image",
+          "sha256": "60a2d84192003a154cb599af2423431657ae594cda0bd6086f6cf91c36ec8cac",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-prts/02-selected.png",
+          "kind": "image",
+          "sha256": "c4c9c762ea22d89462c7bdd8b58ca47933426e361ea19b0c430931fee8907690",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "编成卡、定位筛选、独立头像与详情均可辨；检查搜索、收藏、清空与更换携带技能。"
+      }
+    },
+    {
+      "id": "ui-layout/selection/scale-and-overlap/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/mobile-industrial/browser.json",
+          "kind": "report",
+          "sha256": "646d835f1eb0417ff3d20c26ff2427ea049e89439ece539ff00913433b045ce2",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-industrial/01-roster.png",
+          "kind": "image",
+          "sha256": "93f11f0a6a6b9411caec9bd4adbb622006ad802ada4e7abadf7dc8744cd3c0fe",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-industrial/02-selected.png",
+          "kind": "image",
+          "sha256": "7478c80385b0157781409a438a67453ba9152754057cfeba5680dca58f0a815e",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "编成卡、定位筛选、独立头像与详情均可辨；检查搜索、收藏、清空与更换携带技能。"
+      }
+    },
+    {
+      "id": "ui-layout/selection/scale-and-overlap/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/mobile-champion/browser.json",
+          "kind": "report",
+          "sha256": "387110ad432d63f04aca7c31aae0ea7e8c2ead517f6de2685f61a7db1ae1eb6e",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-champion/01-roster.png",
+          "kind": "image",
+          "sha256": "2044c2fdfd06768c5d2a162a9acc348bacfa76eafbba2463082853e83a9aac62",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-champion/02-selected.png",
+          "kind": "image",
+          "sha256": "5128c4ca9f4961045b4e465cab13c0ef48939f8579a203e3eb589fc849428cdd",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "编成卡、定位筛选、独立头像与详情均可辨；检查搜索、收藏、清空与更换携带技能。"
+      }
+    },
+    {
+      "id": "ui-layout/selection/keyboard-and-touch/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "8c690c91c90b8bc5ae76a70585e7535f40f7bd20de00ec6afe56df2534e0c0cb",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-prts/01-roster.png",
+          "kind": "image",
+          "sha256": "593ba833bc18d4e7a87f3e7b23a486470aeedf614856ae3f8d0db230cc635c59",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-prts/02-selected.png",
+          "kind": "image",
+          "sha256": "427bf764ff6c9c640d165308e12eceb5c7aab3772c6c199a460a35e44cf1018c",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "编成卡、定位筛选、独立头像与详情均可辨；检查搜索、收藏、清空与更换携带技能。"
+    },
+    {
+      "id": "ui-layout/selection/keyboard-and-touch/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/pc-industrial/browser.json",
+          "kind": "report",
+          "sha256": "61e1301b49765b2138537ae3c3e3f6ce3672ece99f95a548322047d9a807cbea",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-industrial/01-roster.png",
+          "kind": "image",
+          "sha256": "9660cb79135184501d2a3690faab9f2f37282ac1c8e64b1b5f2c82092edab0e4",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-industrial/02-selected.png",
+          "kind": "image",
+          "sha256": "616bacbbdb8a771216ba0e5b9eb1708c51c94f7d574e07ab23da70b44addb5f5",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "编成卡、定位筛选、独立头像与详情均可辨；检查搜索、收藏、清空与更换携带技能。"
+    },
+    {
+      "id": "ui-layout/selection/keyboard-and-touch/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/pc-champion/browser.json",
+          "kind": "report",
+          "sha256": "40c8af99ade5b81387c6b867940961a03f7dac5c422eee2329c80008df4a9c07",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-champion/01-roster.png",
+          "kind": "image",
+          "sha256": "f00568cd066554d21d804d43cf97115281e67b1eb6aabb34d4c0b5ee67803532",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-champion/02-selected.png",
+          "kind": "image",
+          "sha256": "c4ff0eeb286001c3418ea80cc8b24c84db91f93f7af3dba3ed980b41b1b2f3b9",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "编成卡、定位筛选、独立头像与详情均可辨；检查搜索、收藏、清空与更换携带技能。"
+    },
+    {
+      "id": "ui-layout/selection/keyboard-and-touch/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "e58017dc6ea85098075e4ab0d4f84dc59aef3d4d0134a9c6856ff583c844a2b1",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-prts/01-roster.png",
+          "kind": "image",
+          "sha256": "60a2d84192003a154cb599af2423431657ae594cda0bd6086f6cf91c36ec8cac",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-prts/02-selected.png",
+          "kind": "image",
+          "sha256": "c4c9c762ea22d89462c7bdd8b58ca47933426e361ea19b0c430931fee8907690",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "编成卡、定位筛选、独立头像与详情均可辨；检查搜索、收藏、清空与更换携带技能。"
+    },
+    {
+      "id": "ui-layout/selection/keyboard-and-touch/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/mobile-industrial/browser.json",
+          "kind": "report",
+          "sha256": "646d835f1eb0417ff3d20c26ff2427ea049e89439ece539ff00913433b045ce2",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-industrial/01-roster.png",
+          "kind": "image",
+          "sha256": "93f11f0a6a6b9411caec9bd4adbb622006ad802ada4e7abadf7dc8744cd3c0fe",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-industrial/02-selected.png",
+          "kind": "image",
+          "sha256": "7478c80385b0157781409a438a67453ba9152754057cfeba5680dca58f0a815e",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "编成卡、定位筛选、独立头像与详情均可辨；检查搜索、收藏、清空与更换携带技能。"
+    },
+    {
+      "id": "ui-layout/selection/keyboard-and-touch/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/mobile-champion/browser.json",
+          "kind": "report",
+          "sha256": "387110ad432d63f04aca7c31aae0ea7e8c2ead517f6de2685f61a7db1ae1eb6e",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-champion/01-roster.png",
+          "kind": "image",
+          "sha256": "2044c2fdfd06768c5d2a162a9acc348bacfa76eafbba2463082853e83a9aac62",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-champion/02-selected.png",
+          "kind": "image",
+          "sha256": "5128c4ca9f4961045b4e465cab13c0ef48939f8579a203e3eb589fc849428cdd",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "编成卡、定位筛选、独立头像与详情均可辨；检查搜索、收藏、清空与更换携带技能。"
+    },
+    {
+      "id": "ui-layout/draft-deploy/normal-entry/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "8c690c91c90b8bc5ae76a70585e7535f40f7bd20de00ec6afe56df2534e0c0cb",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-prts/07-deployment.png",
+          "kind": "image",
+          "sha256": "9bd6230b6a6101238e38a3f060c56f1f110134d957eabd0e17c964f18ac7ec37",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-prts/08-draft.png",
+          "kind": "image",
+          "sha256": "a555477c21570a842bc87aeaa7f6ee86ce6e4634b8fd62070039c20f1637d09f",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "快速演习两张立绘均在画面内，倒计时清晰；5V5 禁选完成预选，三个技能图标在预览框内。"
+      }
+    },
+    {
+      "id": "ui-layout/draft-deploy/normal-entry/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/pc-industrial/browser.json",
+          "kind": "report",
+          "sha256": "61e1301b49765b2138537ae3c3e3f6ce3672ece99f95a548322047d9a807cbea",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-industrial/07-deployment.png",
+          "kind": "image",
+          "sha256": "9adde627859dd1f538c09624b6dc19052e1ad54b9232b9b3fa25802f8b310518",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-industrial/08-draft.png",
+          "kind": "image",
+          "sha256": "8b79e0fa28ae869a5fa461dd9fe4264f40d837c9bb90bb27ffd1802f4c66b6da",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "快速演习两张立绘均在画面内，倒计时清晰；5V5 禁选完成预选，三个技能图标在预览框内。"
+      }
+    },
+    {
+      "id": "ui-layout/draft-deploy/normal-entry/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/pc-champion/browser.json",
+          "kind": "report",
+          "sha256": "40c8af99ade5b81387c6b867940961a03f7dac5c422eee2329c80008df4a9c07",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-champion/07-deployment.png",
+          "kind": "image",
+          "sha256": "7b434232b919bbab183091c2b4d8f073d38e0824322579d1e8facd8faea051db",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-champion/08-draft.png",
+          "kind": "image",
+          "sha256": "84a36fa74bfbed928033ae7ec78682657326feb82eda04da50c85507c03be650",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "快速演习两张立绘均在画面内，倒计时清晰；5V5 禁选完成预选，三个技能图标在预览框内。"
+      }
+    },
+    {
+      "id": "ui-layout/draft-deploy/normal-entry/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "e58017dc6ea85098075e4ab0d4f84dc59aef3d4d0134a9c6856ff583c844a2b1",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-prts/07-deployment.png",
+          "kind": "image",
+          "sha256": "af081f969c57a51dac6b30e3dc4fb5a14e2d1eec55f789837926805d3feb25f1",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-prts/08-draft.png",
+          "kind": "image",
+          "sha256": "7db56055ea52a0dfd3787e2a077dee783d96ac57c781db3d18c1221efafd2acd",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "快速演习两张立绘均在画面内，倒计时清晰；5V5 禁选完成预选，三个技能图标在预览框内。"
+      }
+    },
+    {
+      "id": "ui-layout/draft-deploy/normal-entry/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/mobile-industrial/browser.json",
+          "kind": "report",
+          "sha256": "646d835f1eb0417ff3d20c26ff2427ea049e89439ece539ff00913433b045ce2",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-industrial/07-deployment.png",
+          "kind": "image",
+          "sha256": "d130ee9caa0038a35c1526dd97a8caf8349095bde3c3d984471c80d5dc23f319",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-industrial/08-draft.png",
+          "kind": "image",
+          "sha256": "3f1b8c2b9311a294978276b5b84b1f7d83cac3aa0a926b9c93ef806c9af82609",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "快速演习两张立绘均在画面内，倒计时清晰；5V5 禁选完成预选，三个技能图标在预览框内。"
+      }
+    },
+    {
+      "id": "ui-layout/draft-deploy/normal-entry/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/mobile-champion/browser.json",
+          "kind": "report",
+          "sha256": "387110ad432d63f04aca7c31aae0ea7e8c2ead517f6de2685f61a7db1ae1eb6e",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-champion/07-deployment.png",
+          "kind": "image",
+          "sha256": "6785ddc574a3d62ee281eb977465573619091dd844d6abf5d54072fe56598d62",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-champion/08-draft.png",
+          "kind": "image",
+          "sha256": "719b0fa33e642efaa4da927a95a624ba55b38fee57634383eabf0975554c7932",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "快速演习两张立绘均在画面内，倒计时清晰；5V5 禁选完成预选，三个技能图标在预览框内。"
+      }
+    },
+    {
+      "id": "ui-layout/draft-deploy/scale-and-overlap/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "8c690c91c90b8bc5ae76a70585e7535f40f7bd20de00ec6afe56df2534e0c0cb",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-prts/07-deployment.png",
+          "kind": "image",
+          "sha256": "9bd6230b6a6101238e38a3f060c56f1f110134d957eabd0e17c964f18ac7ec37",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-prts/08-draft.png",
+          "kind": "image",
+          "sha256": "a555477c21570a842bc87aeaa7f6ee86ce6e4634b8fd62070039c20f1637d09f",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "快速演习两张立绘均在画面内，倒计时清晰；5V5 禁选完成预选，三个技能图标在预览框内。"
+      }
+    },
+    {
+      "id": "ui-layout/draft-deploy/scale-and-overlap/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/pc-industrial/browser.json",
+          "kind": "report",
+          "sha256": "61e1301b49765b2138537ae3c3e3f6ce3672ece99f95a548322047d9a807cbea",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-industrial/07-deployment.png",
+          "kind": "image",
+          "sha256": "9adde627859dd1f538c09624b6dc19052e1ad54b9232b9b3fa25802f8b310518",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-industrial/08-draft.png",
+          "kind": "image",
+          "sha256": "8b79e0fa28ae869a5fa461dd9fe4264f40d837c9bb90bb27ffd1802f4c66b6da",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "快速演习两张立绘均在画面内，倒计时清晰；5V5 禁选完成预选，三个技能图标在预览框内。"
+      }
+    },
+    {
+      "id": "ui-layout/draft-deploy/scale-and-overlap/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/pc-champion/browser.json",
+          "kind": "report",
+          "sha256": "40c8af99ade5b81387c6b867940961a03f7dac5c422eee2329c80008df4a9c07",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-champion/07-deployment.png",
+          "kind": "image",
+          "sha256": "7b434232b919bbab183091c2b4d8f073d38e0824322579d1e8facd8faea051db",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/pc-champion/08-draft.png",
+          "kind": "image",
+          "sha256": "84a36fa74bfbed928033ae7ec78682657326feb82eda04da50c85507c03be650",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "快速演习两张立绘均在画面内，倒计时清晰；5V5 禁选完成预选，三个技能图标在预览框内。"
+      }
+    },
+    {
+      "id": "ui-layout/draft-deploy/scale-and-overlap/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "e58017dc6ea85098075e4ab0d4f84dc59aef3d4d0134a9c6856ff583c844a2b1",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-prts/07-deployment.png",
+          "kind": "image",
+          "sha256": "af081f969c57a51dac6b30e3dc4fb5a14e2d1eec55f789837926805d3feb25f1",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-prts/08-draft.png",
+          "kind": "image",
+          "sha256": "7db56055ea52a0dfd3787e2a077dee783d96ac57c781db3d18c1221efafd2acd",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "快速演习两张立绘均在画面内，倒计时清晰；5V5 禁选完成预选，三个技能图标在预览框内。"
+      }
+    },
+    {
+      "id": "ui-layout/draft-deploy/scale-and-overlap/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/mobile-industrial/browser.json",
+          "kind": "report",
+          "sha256": "646d835f1eb0417ff3d20c26ff2427ea049e89439ece539ff00913433b045ce2",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-industrial/07-deployment.png",
+          "kind": "image",
+          "sha256": "d130ee9caa0038a35c1526dd97a8caf8349095bde3c3d984471c80d5dc23f319",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-industrial/08-draft.png",
+          "kind": "image",
+          "sha256": "3f1b8c2b9311a294978276b5b84b1f7d83cac3aa0a926b9c93ef806c9af82609",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "快速演习两张立绘均在画面内，倒计时清晰；5V5 禁选完成预选，三个技能图标在预览框内。"
+      }
+    },
+    {
+      "id": "ui-layout/draft-deploy/scale-and-overlap/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/mobile-champion/browser.json",
+          "kind": "report",
+          "sha256": "387110ad432d63f04aca7c31aae0ea7e8c2ead517f6de2685f61a7db1ae1eb6e",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-champion/07-deployment.png",
+          "kind": "image",
+          "sha256": "6785ddc574a3d62ee281eb977465573619091dd844d6abf5d54072fe56598d62",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-champion/08-draft.png",
+          "kind": "image",
+          "sha256": "719b0fa33e642efaa4da927a95a624ba55b38fee57634383eabf0975554c7932",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "快速演习两张立绘均在画面内，倒计时清晰；5V5 禁选完成预选，三个技能图标在预览框内。"
+      }
+    },
+    {
+      "id": "ui-layout/draft-deploy/keyboard-and-touch/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "Focus then press Enter for quick deploy, draft opening and draft selection. No test mode."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/keys/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "801ed53bccd3db0b023b38c0cdda80af39c3cec1da6906073243d7e7af24dff0",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/keys/pc-prts/07-deployment.png",
+          "kind": "image",
+          "sha256": "9a947de376f0e46e0f27c4f39864bc26172475fbe462f2b1457d53513cbcd77b",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/keys/pc-prts/08-draft.png",
+          "kind": "image",
+          "sha256": "853fd3ce55f875210a3a2e94432584d42e9f392ca9d9920ae8fe97d3cdce2eea",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "聚焦控件后使用 Enter 进入快速演习、打开禁选和预选干员。"
+    },
+    {
+      "id": "ui-layout/draft-deploy/keyboard-and-touch/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "method": "Focus then press Enter for quick deploy, draft opening and draft selection. No test mode."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/keys/pc-industrial/browser.json",
+          "kind": "report",
+          "sha256": "8e7a5726cb661aa9e2cf588d43bf38c4c827cfb6ea68bc29bf803aef6d7f1b5a",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/keys/pc-industrial/07-deployment.png",
+          "kind": "image",
+          "sha256": "5272c82c8c406f3c020be12594aae338054a8b09ecc9f420d6adb6fb5730f80b",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/keys/pc-industrial/08-draft.png",
+          "kind": "image",
+          "sha256": "ef33de7417f2a26756a8d497e20676aa5aa4540b29f7b79ad7076116c9db215e",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "聚焦控件后使用 Enter 进入快速演习、打开禁选和预选干员。"
+    },
+    {
+      "id": "ui-layout/draft-deploy/keyboard-and-touch/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "method": "Focus then press Enter for quick deploy, draft opening and draft selection. No test mode."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/keys/pc-champion/browser.json",
+          "kind": "report",
+          "sha256": "b0c87c47f7a03f40110608f822aa1bf81e00d09f9d41282d778ee58b913659fb",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/keys/pc-champion/07-deployment.png",
+          "kind": "image",
+          "sha256": "df9357e31ce9ac804752583e559fa3ee8613d5008e58d34778e66013ba6d57d5",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/keys/pc-champion/08-draft.png",
+          "kind": "image",
+          "sha256": "9034a2d6200d75c1be73e2d9f9222c62953110c390572410d602844a6bcc8f0d",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "聚焦控件后使用 Enter 进入快速演习、打开禁选和预选干员。"
+    },
+    {
+      "id": "ui-layout/draft-deploy/keyboard-and-touch/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "e58017dc6ea85098075e4ab0d4f84dc59aef3d4d0134a9c6856ff583c844a2b1",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-prts/07-deployment.png",
+          "kind": "image",
+          "sha256": "af081f969c57a51dac6b30e3dc4fb5a14e2d1eec55f789837926805d3feb25f1",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-prts/08-draft.png",
+          "kind": "image",
+          "sha256": "7db56055ea52a0dfd3787e2a077dee783d96ac57c781db3d18c1221efafd2acd",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "快速演习两张立绘均在画面内，倒计时清晰；5V5 禁选完成预选，三个技能图标在预览框内。"
+    },
+    {
+      "id": "ui-layout/draft-deploy/keyboard-and-touch/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/mobile-industrial/browser.json",
+          "kind": "report",
+          "sha256": "646d835f1eb0417ff3d20c26ff2427ea049e89439ece539ff00913433b045ce2",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-industrial/07-deployment.png",
+          "kind": "image",
+          "sha256": "d130ee9caa0038a35c1526dd97a8caf8349095bde3c3d984471c80d5dc23f319",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-industrial/08-draft.png",
+          "kind": "image",
+          "sha256": "3f1b8c2b9311a294978276b5b84b1f7d83cac3aa0a926b9c93ef806c9af82609",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "快速演习两张立绘均在画面内，倒计时清晰；5V5 禁选完成预选，三个技能图标在预览框内。"
+    },
+    {
+      "id": "ui-layout/draft-deploy/keyboard-and-touch/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Real selection and draft buttons, offline assets, isolated browser profile, no host, no gameplay injection."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/roster/mobile-champion/browser.json",
+          "kind": "report",
+          "sha256": "387110ad432d63f04aca7c31aae0ea7e8c2ead517f6de2685f61a7db1ae1eb6e",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-champion/07-deployment.png",
+          "kind": "image",
+          "sha256": "6785ddc574a3d62ee281eb977465573619091dd844d6abf5d54072fe56598d62",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/roster/mobile-champion/08-draft.png",
+          "kind": "image",
+          "sha256": "719b0fa33e642efaa4da927a95a624ba55b38fee57634383eabf0975554c7932",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "快速演习两张立绘均在画面内，倒计时清晰；5V5 禁选完成预选，三个技能图标在预览框内。"
+    },
+    {
+      "id": "ui-layout/battle-hud/normal-entry/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "d240c3cc691cfc6d0aba8939445a1d7bee57ddd7810702a8209acc70c385601d",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-prts/01-spawn.png",
+          "kind": "image",
+          "sha256": "9d377b5592e4718ca38d20e32cc4323d7c79851227fb0fa4fa6f87492e10b16a",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-prts/02-center.png",
+          "kind": "image",
+          "sha256": "286dd92133293a2e10a85e74326fd16c17ef331a7307e7738a1343525844b2a2",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "训练营打开兵线，测试接口定位本方至中场。核对血条、技能槽、小地图与双方小兵，实操开关战报和商店。"
+      }
+    },
+    {
+      "id": "ui-layout/battle-hud/normal-entry/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/browser.json",
+          "kind": "report",
+          "sha256": "7d56d9cad67993bbef2de7f658fc1424c70abe302f04732893a14ef678a6367b",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/01-spawn.png",
+          "kind": "image",
+          "sha256": "d2ced626dfa2e325deaac33c585f1f09d98aabeb8940de0c1214993082ab986e",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/02-center.png",
+          "kind": "image",
+          "sha256": "0e46593f684616be57373cee2e132a8ae4c290085612bf35a3669e5e9fddfc7c",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "训练营打开兵线，测试接口定位本方至中场。核对血条、技能槽、小地图与双方小兵，实操开关战报和商店。"
+      }
+    },
+    {
+      "id": "ui-layout/battle-hud/normal-entry/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-champion/browser.json",
+          "kind": "report",
+          "sha256": "7ef46eb8b4829ce1c24be5e12b3b2a509e93934c925ee26ca93cf267f9fd645f",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-champion/01-spawn.png",
+          "kind": "image",
+          "sha256": "106711f05952e88f112edf95dcc849d01e4a1a2b865008ae71ec1f8876dadfde",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-champion/02-center.png",
+          "kind": "image",
+          "sha256": "100e3f8a0ecc8bd6eedb58185234acfb6911a8dab9c494a1e37b00d858cd34a7",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "训练营打开兵线，测试接口定位本方至中场。核对血条、技能槽、小地图与双方小兵，实操开关战报和商店。"
+      }
+    },
+    {
+      "id": "ui-layout/battle-hud/normal-entry/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "b0749924f438c3a053dbc4783393b3bc5513bdd9c13bf221328298663a03be2c",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/01-spawn.png",
+          "kind": "image",
+          "sha256": "39aa04600bf6b6a16a0ab26e3ac5efc64abb814c3f6dfa06c0b7a0061399d15c",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/02-center.png",
+          "kind": "image",
+          "sha256": "c2e1120254e304ae2108b9b1a3fd083415019e456887bc7fd2ca32a8fb4075b6",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "训练营打开兵线，测试接口定位本方至中场。核对血条、技能槽、小地图与双方小兵，实操开关战报和商店。"
+      }
+    },
+    {
+      "id": "ui-layout/battle-hud/normal-entry/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/browser.json",
+          "kind": "report",
+          "sha256": "f50c0d73796b864b92312b652056198f391840e3f72d7f27744789eb3019c042",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/01-spawn.png",
+          "kind": "image",
+          "sha256": "120980f130f20f27c0a534149d5cd3c0d090d5271f471fa8586b0ba8784d40e1",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/02-center.png",
+          "kind": "image",
+          "sha256": "316022272585fe091d282fd1edeb932b5a2156c3a700439d37c0a1dabc7b9ee3",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "训练营打开兵线，测试接口定位本方至中场。核对血条、技能槽、小地图与双方小兵，实操开关战报和商店。"
+      }
+    },
+    {
+      "id": "ui-layout/battle-hud/normal-entry/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/browser.json",
+          "kind": "report",
+          "sha256": "f744f9a8fad094a14fa7e16cbd0b6a7ed1982e1b2e415c6fdec65bf291856032",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/01-spawn.png",
+          "kind": "image",
+          "sha256": "a6d0ae4859e86611ea63adfc9dccf53aae23da6b8ba713eb3a57226a0cc6d51c",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/02-center.png",
+          "kind": "image",
+          "sha256": "db2c2a3d7489a9a9fa2ade04eb0b85b85c8302fbaf233e06633bb5361eee53ef",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "训练营打开兵线，测试接口定位本方至中场。核对血条、技能槽、小地图与双方小兵，实操开关战报和商店。"
+      }
+    },
+    {
+      "id": "ui-layout/battle-hud/scale-and-overlap/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "d240c3cc691cfc6d0aba8939445a1d7bee57ddd7810702a8209acc70c385601d",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-prts/01-spawn.png",
+          "kind": "image",
+          "sha256": "9d377b5592e4718ca38d20e32cc4323d7c79851227fb0fa4fa6f87492e10b16a",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-prts/02-center.png",
+          "kind": "image",
+          "sha256": "286dd92133293a2e10a85e74326fd16c17ef331a7307e7738a1343525844b2a2",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "训练营打开兵线，测试接口定位本方至中场。核对血条、技能槽、小地图与双方小兵，实操开关战报和商店。"
+      }
+    },
+    {
+      "id": "ui-layout/battle-hud/scale-and-overlap/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/browser.json",
+          "kind": "report",
+          "sha256": "7d56d9cad67993bbef2de7f658fc1424c70abe302f04732893a14ef678a6367b",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/01-spawn.png",
+          "kind": "image",
+          "sha256": "d2ced626dfa2e325deaac33c585f1f09d98aabeb8940de0c1214993082ab986e",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/02-center.png",
+          "kind": "image",
+          "sha256": "0e46593f684616be57373cee2e132a8ae4c290085612bf35a3669e5e9fddfc7c",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "训练营打开兵线，测试接口定位本方至中场。核对血条、技能槽、小地图与双方小兵，实操开关战报和商店。"
+      }
+    },
+    {
+      "id": "ui-layout/battle-hud/scale-and-overlap/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-champion/browser.json",
+          "kind": "report",
+          "sha256": "7ef46eb8b4829ce1c24be5e12b3b2a509e93934c925ee26ca93cf267f9fd645f",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-champion/01-spawn.png",
+          "kind": "image",
+          "sha256": "106711f05952e88f112edf95dcc849d01e4a1a2b865008ae71ec1f8876dadfde",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-champion/02-center.png",
+          "kind": "image",
+          "sha256": "100e3f8a0ecc8bd6eedb58185234acfb6911a8dab9c494a1e37b00d858cd34a7",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "训练营打开兵线，测试接口定位本方至中场。核对血条、技能槽、小地图与双方小兵，实操开关战报和商店。"
+      }
+    },
+    {
+      "id": "ui-layout/battle-hud/scale-and-overlap/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "b0749924f438c3a053dbc4783393b3bc5513bdd9c13bf221328298663a03be2c",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/01-spawn.png",
+          "kind": "image",
+          "sha256": "39aa04600bf6b6a16a0ab26e3ac5efc64abb814c3f6dfa06c0b7a0061399d15c",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/02-center.png",
+          "kind": "image",
+          "sha256": "c2e1120254e304ae2108b9b1a3fd083415019e456887bc7fd2ca32a8fb4075b6",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "训练营打开兵线，测试接口定位本方至中场。核对血条、技能槽、小地图与双方小兵，实操开关战报和商店。"
+      }
+    },
+    {
+      "id": "ui-layout/battle-hud/scale-and-overlap/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/browser.json",
+          "kind": "report",
+          "sha256": "f50c0d73796b864b92312b652056198f391840e3f72d7f27744789eb3019c042",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/01-spawn.png",
+          "kind": "image",
+          "sha256": "120980f130f20f27c0a534149d5cd3c0d090d5271f471fa8586b0ba8784d40e1",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/02-center.png",
+          "kind": "image",
+          "sha256": "316022272585fe091d282fd1edeb932b5a2156c3a700439d37c0a1dabc7b9ee3",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "训练营打开兵线，测试接口定位本方至中场。核对血条、技能槽、小地图与双方小兵，实操开关战报和商店。"
+      }
+    },
+    {
+      "id": "ui-layout/battle-hud/scale-and-overlap/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/browser.json",
+          "kind": "report",
+          "sha256": "f744f9a8fad094a14fa7e16cbd0b6a7ed1982e1b2e415c6fdec65bf291856032",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/01-spawn.png",
+          "kind": "image",
+          "sha256": "a6d0ae4859e86611ea63adfc9dccf53aae23da6b8ba713eb3a57226a0cc6d51c",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/02-center.png",
+          "kind": "image",
+          "sha256": "db2c2a3d7489a9a9fa2ade04eb0b85b85c8302fbaf233e06633bb5361eee53ef",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "训练营打开兵线，测试接口定位本方至中场。核对血条、技能槽、小地图与双方小兵，实操开关战报和商店。"
+      }
+    },
+    {
+      "id": "ui-layout/battle-hud/keyboard-and-touch/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "d240c3cc691cfc6d0aba8939445a1d7bee57ddd7810702a8209acc70c385601d",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-prts/01-spawn.png",
+          "kind": "image",
+          "sha256": "9d377b5592e4718ca38d20e32cc4323d7c79851227fb0fa4fa6f87492e10b16a",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-prts/02-center.png",
+          "kind": "image",
+          "sha256": "286dd92133293a2e10a85e74326fd16c17ef331a7307e7738a1343525844b2a2",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "训练营打开兵线，测试接口定位本方至中场。核对血条、技能槽、小地图与双方小兵，实操开关战报和商店。"
+    },
+    {
+      "id": "ui-layout/battle-hud/keyboard-and-touch/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/browser.json",
+          "kind": "report",
+          "sha256": "7d56d9cad67993bbef2de7f658fc1424c70abe302f04732893a14ef678a6367b",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/01-spawn.png",
+          "kind": "image",
+          "sha256": "d2ced626dfa2e325deaac33c585f1f09d98aabeb8940de0c1214993082ab986e",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/02-center.png",
+          "kind": "image",
+          "sha256": "0e46593f684616be57373cee2e132a8ae4c290085612bf35a3669e5e9fddfc7c",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "训练营打开兵线，测试接口定位本方至中场。核对血条、技能槽、小地图与双方小兵，实操开关战报和商店。"
+    },
+    {
+      "id": "ui-layout/battle-hud/keyboard-and-touch/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-champion/browser.json",
+          "kind": "report",
+          "sha256": "7ef46eb8b4829ce1c24be5e12b3b2a509e93934c925ee26ca93cf267f9fd645f",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-champion/01-spawn.png",
+          "kind": "image",
+          "sha256": "106711f05952e88f112edf95dcc849d01e4a1a2b865008ae71ec1f8876dadfde",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-champion/02-center.png",
+          "kind": "image",
+          "sha256": "100e3f8a0ecc8bd6eedb58185234acfb6911a8dab9c494a1e37b00d858cd34a7",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "训练营打开兵线，测试接口定位本方至中场。核对血条、技能槽、小地图与双方小兵，实操开关战报和商店。"
+    },
+    {
+      "id": "ui-layout/battle-hud/keyboard-and-touch/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "b0749924f438c3a053dbc4783393b3bc5513bdd9c13bf221328298663a03be2c",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/01-spawn.png",
+          "kind": "image",
+          "sha256": "39aa04600bf6b6a16a0ab26e3ac5efc64abb814c3f6dfa06c0b7a0061399d15c",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/02-center.png",
+          "kind": "image",
+          "sha256": "c2e1120254e304ae2108b9b1a3fd083415019e456887bc7fd2ca32a8fb4075b6",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "训练营打开兵线，测试接口定位本方至中场。核对血条、技能槽、小地图与双方小兵，实操开关战报和商店。"
+    },
+    {
+      "id": "ui-layout/battle-hud/keyboard-and-touch/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/browser.json",
+          "kind": "report",
+          "sha256": "f50c0d73796b864b92312b652056198f391840e3f72d7f27744789eb3019c042",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/01-spawn.png",
+          "kind": "image",
+          "sha256": "120980f130f20f27c0a534149d5cd3c0d090d5271f471fa8586b0ba8784d40e1",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/02-center.png",
+          "kind": "image",
+          "sha256": "316022272585fe091d282fd1edeb932b5a2156c3a700439d37c0a1dabc7b9ee3",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "训练营打开兵线，测试接口定位本方至中场。核对血条、技能槽、小地图与双方小兵，实操开关战报和商店。"
+    },
+    {
+      "id": "ui-layout/battle-hud/keyboard-and-touch/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/browser.json",
+          "kind": "report",
+          "sha256": "f744f9a8fad094a14fa7e16cbd0b6a7ed1982e1b2e415c6fdec65bf291856032",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/01-spawn.png",
+          "kind": "image",
+          "sha256": "a6d0ae4859e86611ea63adfc9dccf53aae23da6b8ba713eb3a57226a0cc6d51c",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/02-center.png",
+          "kind": "image",
+          "sha256": "db2c2a3d7489a9a9fa2ade04eb0b85b85c8302fbaf233e06633bb5361eee53ef",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "训练营打开兵线，测试接口定位本方至中场。核对血条、技能槽、小地图与双方小兵，实操开关战报和商店。"
+    },
+    {
+      "id": "ui-layout/panels/normal-entry/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "d240c3cc691cfc6d0aba8939445a1d7bee57ddd7810702a8209acc70c385601d",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-prts/03-score.png",
+          "kind": "image",
+          "sha256": "e2c0567a922d8e88703951113b7761dfb729193e4cad4112330c8b6a5fc6c505",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-prts/04-shop.png",
+          "kind": "image",
+          "sha256": "d68c8770c94f699230c8e82307ab457a031f12f24d6027685759ee7e7a663011",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-prts/06-settings.png",
+          "kind": "image",
+          "sha256": "ad483091a450068baa2d39c89ac6003221b1a2055d654b5cb1a7a5714ce1d9d7",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "实操战报、商店、筛选、选择物品、设置和关闭，核对面板重点信息与按键位置。"
+      }
+    },
+    {
+      "id": "ui-layout/panels/normal-entry/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/browser.json",
+          "kind": "report",
+          "sha256": "7d56d9cad67993bbef2de7f658fc1424c70abe302f04732893a14ef678a6367b",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/03-score.png",
+          "kind": "image",
+          "sha256": "a06aca2cdb3fec6052eff76de6578a1099b0be347d20dd5c124986135220cf57",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/04-shop.png",
+          "kind": "image",
+          "sha256": "9c1a9e23afd0754d307d6e679d66bb6342853730cfd28235e6a74ba455005cd3",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/06-settings.png",
+          "kind": "image",
+          "sha256": "35d3b45a60c8d4e1394bee5e755c94cc249ff155d8a8a893a230e39bfcf98ba3",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "实操战报、商店、筛选、选择物品、设置和关闭，核对面板重点信息与按键位置。"
+      }
+    },
+    {
+      "id": "ui-layout/panels/normal-entry/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-champion/browser.json",
+          "kind": "report",
+          "sha256": "7ef46eb8b4829ce1c24be5e12b3b2a509e93934c925ee26ca93cf267f9fd645f",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-champion/03-score.png",
+          "kind": "image",
+          "sha256": "627e5008820e9cebc64b1a50094ad156bb8d278794dba7802ac754c330858518",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-champion/04-shop.png",
+          "kind": "image",
+          "sha256": "927780dccc958721f3a6a4b7801a51c2775ccc8a10badfb20361308800f65736",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-champion/06-settings.png",
+          "kind": "image",
+          "sha256": "0b8f7aad5504e36b0abe8ef3b41f40a9e8d96c09ce18413d690caf96c516ebc1",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "实操战报、商店、筛选、选择物品、设置和关闭，核对面板重点信息与按键位置。"
+      }
+    },
+    {
+      "id": "ui-layout/panels/normal-entry/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "b0749924f438c3a053dbc4783393b3bc5513bdd9c13bf221328298663a03be2c",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/03-score.png",
+          "kind": "image",
+          "sha256": "a12a5409af636971f6249da358c388ef916b418336eb6c431d9d89ebaa009fc3",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/04-shop.png",
+          "kind": "image",
+          "sha256": "fece8f79e2574a084de322ab205ed8f882900a137bd54e6de92007a782f100ff",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/06-settings.png",
+          "kind": "image",
+          "sha256": "d1f494d1253a6992e32c1adcac4f47db656397cd418b6d63d5293fbacd68a444",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "实操战报、商店、筛选、选择物品、设置和关闭，核对面板重点信息与按键位置。"
+      }
+    },
+    {
+      "id": "ui-layout/panels/normal-entry/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/browser.json",
+          "kind": "report",
+          "sha256": "f50c0d73796b864b92312b652056198f391840e3f72d7f27744789eb3019c042",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/03-score.png",
+          "kind": "image",
+          "sha256": "b1deec917406b29ecde65702c9bc4d9c0f0b455c58194410c1e3b29f0af2fafa",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/04-shop.png",
+          "kind": "image",
+          "sha256": "2c3d9c6dadb45b777361dd757730819ee967025fe833343dd74a1837b379ade7",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/06-settings.png",
+          "kind": "image",
+          "sha256": "6655da4726cb9f0a6f32a75a2d91544bf0ab87cc903c2d4c597be63133b9660f",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "实操战报、商店、筛选、选择物品、设置和关闭，核对面板重点信息与按键位置。"
+      }
+    },
+    {
+      "id": "ui-layout/panels/normal-entry/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/browser.json",
+          "kind": "report",
+          "sha256": "f744f9a8fad094a14fa7e16cbd0b6a7ed1982e1b2e415c6fdec65bf291856032",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/03-score.png",
+          "kind": "image",
+          "sha256": "6b1b4f9e256824d9cb527e9f78f843f082212db3c19b1d77abb6672e95f4ecc9",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/04-shop.png",
+          "kind": "image",
+          "sha256": "f610ff3f6a4bfae2766808a9c3881299f26288c99b2d2db4aa3db24a1e2a2526",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/06-settings.png",
+          "kind": "image",
+          "sha256": "f71aef80d9b555f5e1b618eff4f098387422e79e071a695a01fc165388d9a4d5",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "实操战报、商店、筛选、选择物品、设置和关闭，核对面板重点信息与按键位置。"
+      }
+    },
+    {
+      "id": "ui-layout/panels/scale-and-overlap/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "d240c3cc691cfc6d0aba8939445a1d7bee57ddd7810702a8209acc70c385601d",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-prts/03-score.png",
+          "kind": "image",
+          "sha256": "e2c0567a922d8e88703951113b7761dfb729193e4cad4112330c8b6a5fc6c505",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-prts/04-shop.png",
+          "kind": "image",
+          "sha256": "d68c8770c94f699230c8e82307ab457a031f12f24d6027685759ee7e7a663011",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-prts/06-settings.png",
+          "kind": "image",
+          "sha256": "ad483091a450068baa2d39c89ac6003221b1a2055d654b5cb1a7a5714ce1d9d7",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "实操战报、商店、筛选、选择物品、设置和关闭，核对面板重点信息与按键位置。"
+      }
+    },
+    {
+      "id": "ui-layout/panels/scale-and-overlap/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/browser.json",
+          "kind": "report",
+          "sha256": "7d56d9cad67993bbef2de7f658fc1424c70abe302f04732893a14ef678a6367b",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/03-score.png",
+          "kind": "image",
+          "sha256": "a06aca2cdb3fec6052eff76de6578a1099b0be347d20dd5c124986135220cf57",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/04-shop.png",
+          "kind": "image",
+          "sha256": "9c1a9e23afd0754d307d6e679d66bb6342853730cfd28235e6a74ba455005cd3",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/06-settings.png",
+          "kind": "image",
+          "sha256": "35d3b45a60c8d4e1394bee5e755c94cc249ff155d8a8a893a230e39bfcf98ba3",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "实操战报、商店、筛选、选择物品、设置和关闭，核对面板重点信息与按键位置。"
+      }
+    },
+    {
+      "id": "ui-layout/panels/scale-and-overlap/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-champion/browser.json",
+          "kind": "report",
+          "sha256": "7ef46eb8b4829ce1c24be5e12b3b2a509e93934c925ee26ca93cf267f9fd645f",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-champion/03-score.png",
+          "kind": "image",
+          "sha256": "627e5008820e9cebc64b1a50094ad156bb8d278794dba7802ac754c330858518",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-champion/04-shop.png",
+          "kind": "image",
+          "sha256": "927780dccc958721f3a6a4b7801a51c2775ccc8a10badfb20361308800f65736",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-champion/06-settings.png",
+          "kind": "image",
+          "sha256": "0b8f7aad5504e36b0abe8ef3b41f40a9e8d96c09ce18413d690caf96c516ebc1",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "实操战报、商店、筛选、选择物品、设置和关闭，核对面板重点信息与按键位置。"
+      }
+    },
+    {
+      "id": "ui-layout/panels/scale-and-overlap/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "b0749924f438c3a053dbc4783393b3bc5513bdd9c13bf221328298663a03be2c",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/03-score.png",
+          "kind": "image",
+          "sha256": "a12a5409af636971f6249da358c388ef916b418336eb6c431d9d89ebaa009fc3",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/04-shop.png",
+          "kind": "image",
+          "sha256": "fece8f79e2574a084de322ab205ed8f882900a137bd54e6de92007a782f100ff",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/06-settings.png",
+          "kind": "image",
+          "sha256": "d1f494d1253a6992e32c1adcac4f47db656397cd418b6d63d5293fbacd68a444",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "实操战报、商店、筛选、选择物品、设置和关闭，核对面板重点信息与按键位置。"
+      }
+    },
+    {
+      "id": "ui-layout/panels/scale-and-overlap/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/browser.json",
+          "kind": "report",
+          "sha256": "f50c0d73796b864b92312b652056198f391840e3f72d7f27744789eb3019c042",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/03-score.png",
+          "kind": "image",
+          "sha256": "b1deec917406b29ecde65702c9bc4d9c0f0b455c58194410c1e3b29f0af2fafa",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/04-shop.png",
+          "kind": "image",
+          "sha256": "2c3d9c6dadb45b777361dd757730819ee967025fe833343dd74a1837b379ade7",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/06-settings.png",
+          "kind": "image",
+          "sha256": "6655da4726cb9f0a6f32a75a2d91544bf0ab87cc903c2d4c597be63133b9660f",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "实操战报、商店、筛选、选择物品、设置和关闭，核对面板重点信息与按键位置。"
+      }
+    },
+    {
+      "id": "ui-layout/panels/scale-and-overlap/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/browser.json",
+          "kind": "report",
+          "sha256": "f744f9a8fad094a14fa7e16cbd0b6a7ed1982e1b2e415c6fdec65bf291856032",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/03-score.png",
+          "kind": "image",
+          "sha256": "6b1b4f9e256824d9cb527e9f78f843f082212db3c19b1d77abb6672e95f4ecc9",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/04-shop.png",
+          "kind": "image",
+          "sha256": "f610ff3f6a4bfae2766808a9c3881299f26288c99b2d2db4aa3db24a1e2a2526",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/06-settings.png",
+          "kind": "image",
+          "sha256": "f71aef80d9b555f5e1b618eff4f098387422e79e071a695a01fc165388d9a4d5",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "实操战报、商店、筛选、选择物品、设置和关闭，核对面板重点信息与按键位置。"
+      }
+    },
+    {
+      "id": "ui-layout/panels/keyboard-and-touch/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "d240c3cc691cfc6d0aba8939445a1d7bee57ddd7810702a8209acc70c385601d",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-prts/03-score.png",
+          "kind": "image",
+          "sha256": "e2c0567a922d8e88703951113b7761dfb729193e4cad4112330c8b6a5fc6c505",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-prts/04-shop.png",
+          "kind": "image",
+          "sha256": "d68c8770c94f699230c8e82307ab457a031f12f24d6027685759ee7e7a663011",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-prts/06-settings.png",
+          "kind": "image",
+          "sha256": "ad483091a450068baa2d39c89ac6003221b1a2055d654b5cb1a7a5714ce1d9d7",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "实操战报、商店、筛选、选择物品、设置和关闭，核对面板重点信息与按键位置。"
+    },
+    {
+      "id": "ui-layout/panels/keyboard-and-touch/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/browser.json",
+          "kind": "report",
+          "sha256": "7d56d9cad67993bbef2de7f658fc1424c70abe302f04732893a14ef678a6367b",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/03-score.png",
+          "kind": "image",
+          "sha256": "a06aca2cdb3fec6052eff76de6578a1099b0be347d20dd5c124986135220cf57",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/04-shop.png",
+          "kind": "image",
+          "sha256": "9c1a9e23afd0754d307d6e679d66bb6342853730cfd28235e6a74ba455005cd3",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/06-settings.png",
+          "kind": "image",
+          "sha256": "35d3b45a60c8d4e1394bee5e755c94cc249ff155d8a8a893a230e39bfcf98ba3",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "实操战报、商店、筛选、选择物品、设置和关闭，核对面板重点信息与按键位置。"
+    },
+    {
+      "id": "ui-layout/panels/keyboard-and-touch/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-champion/browser.json",
+          "kind": "report",
+          "sha256": "7ef46eb8b4829ce1c24be5e12b3b2a509e93934c925ee26ca93cf267f9fd645f",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-champion/03-score.png",
+          "kind": "image",
+          "sha256": "627e5008820e9cebc64b1a50094ad156bb8d278794dba7802ac754c330858518",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-champion/04-shop.png",
+          "kind": "image",
+          "sha256": "927780dccc958721f3a6a4b7801a51c2775ccc8a10badfb20361308800f65736",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-champion/06-settings.png",
+          "kind": "image",
+          "sha256": "0b8f7aad5504e36b0abe8ef3b41f40a9e8d96c09ce18413d690caf96c516ebc1",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "实操战报、商店、筛选、选择物品、设置和关闭，核对面板重点信息与按键位置。"
+    },
+    {
+      "id": "ui-layout/panels/keyboard-and-touch/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "b0749924f438c3a053dbc4783393b3bc5513bdd9c13bf221328298663a03be2c",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/03-score.png",
+          "kind": "image",
+          "sha256": "a12a5409af636971f6249da358c388ef916b418336eb6c431d9d89ebaa009fc3",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/04-shop.png",
+          "kind": "image",
+          "sha256": "fece8f79e2574a084de322ab205ed8f882900a137bd54e6de92007a782f100ff",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/06-settings.png",
+          "kind": "image",
+          "sha256": "d1f494d1253a6992e32c1adcac4f47db656397cd418b6d63d5293fbacd68a444",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "实操战报、商店、筛选、选择物品、设置和关闭，核对面板重点信息与按键位置。"
+    },
+    {
+      "id": "ui-layout/panels/keyboard-and-touch/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/browser.json",
+          "kind": "report",
+          "sha256": "f50c0d73796b864b92312b652056198f391840e3f72d7f27744789eb3019c042",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/03-score.png",
+          "kind": "image",
+          "sha256": "b1deec917406b29ecde65702c9bc4d9c0f0b455c58194410c1e3b29f0af2fafa",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/04-shop.png",
+          "kind": "image",
+          "sha256": "2c3d9c6dadb45b777361dd757730819ee967025fe833343dd74a1837b379ade7",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/06-settings.png",
+          "kind": "image",
+          "sha256": "6655da4726cb9f0a6f32a75a2d91544bf0ab87cc903c2d4c597be63133b9660f",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "实操战报、商店、筛选、选择物品、设置和关闭，核对面板重点信息与按键位置。"
+    },
+    {
+      "id": "ui-layout/panels/keyboard-and-touch/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/browser.json",
+          "kind": "report",
+          "sha256": "f744f9a8fad094a14fa7e16cbd0b6a7ed1982e1b2e415c6fdec65bf291856032",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/03-score.png",
+          "kind": "image",
+          "sha256": "6b1b4f9e256824d9cb527e9f78f843f082212db3c19b1d77abb6672e95f4ecc9",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/04-shop.png",
+          "kind": "image",
+          "sha256": "f610ff3f6a4bfae2766808a9c3881299f26288c99b2d2db4aa3db24a1e2a2526",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/06-settings.png",
+          "kind": "image",
+          "sha256": "f71aef80d9b555f5e1b618eff4f098387422e79e071a695a01fc165388d9a4d5",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "实操战报、商店、筛选、选择物品、设置和关闭，核对面板重点信息与按键位置。"
+    },
+    {
+      "id": "ui-layout/results/normal-entry/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "method": "Quick match, idle human vs AI. Offline assets. No test mode or injected winner."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/quick/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "f1a03382f62be56764ff53aea5a55fc121d90076f0b9d63be03c6b5976d2ac0b",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/quick/pc-prts/03-result.png",
+          "kind": "image",
+          "sha256": "2d91096c1e605357002b826711ab9819fa6a9eadaa60318b456f0a015f3358fe",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "正常进入快速演习，观察基地被摧毁、最终战报弹出和关闭。未注入胜负。"
+      }
+    },
+    {
+      "id": "ui-layout/results/normal-entry/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [],
+      "note": "仅检查训练胜负展示，未等待本主题自然结算。"
+    },
+    {
+      "id": "ui-layout/results/normal-entry/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [],
+      "note": "仅检查训练胜负展示，未等待本主题自然结算。"
+    },
+    {
+      "id": "ui-layout/results/normal-entry/mobile-simulated/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [],
+      "note": "快速演习在观察窗口结束时双方基地仍存活，未见自然结算。"
+    },
+    {
+      "id": "ui-layout/results/normal-entry/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [],
+      "note": "仅检查训练胜负展示，未等待本主题自然结算。"
+    },
+    {
+      "id": "ui-layout/results/normal-entry/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [],
+      "note": "仅检查训练胜负展示，未等待本主题自然结算。"
+    },
+    {
+      "id": "ui-layout/results/scale-and-overlap/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "d240c3cc691cfc6d0aba8939445a1d7bee57ddd7810702a8209acc70c385601d",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-prts/08-result.png",
+          "kind": "image",
+          "sha256": "f037f60da901ef2ac5635d5e219099473fa263c8c5bcad0e23744a16533276b2",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "训练胜负夹具触发战报并操作关闭。核对阵营、胜负徽记与表格。"
+      }
+    },
+    {
+      "id": "ui-layout/results/scale-and-overlap/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/browser.json",
+          "kind": "report",
+          "sha256": "7d56d9cad67993bbef2de7f658fc1424c70abe302f04732893a14ef678a6367b",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/08-result.png",
+          "kind": "image",
+          "sha256": "5eab2b80aa7a97bfe7b385ad04b03d220e6c3af20d089709279d1959de72036b",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "训练胜负夹具触发战报并操作关闭。核对阵营、胜负徽记与表格。"
+      }
+    },
+    {
+      "id": "ui-layout/results/scale-and-overlap/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-champion/browser.json",
+          "kind": "report",
+          "sha256": "7ef46eb8b4829ce1c24be5e12b3b2a509e93934c925ee26ca93cf267f9fd645f",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-champion/08-result.png",
+          "kind": "image",
+          "sha256": "e542cb825c8c629ad72765b21594489a10b4f5b59644fcdd38823316ecc5f6ab",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "训练胜负夹具触发战报并操作关闭。核对阵营、胜负徽记与表格。"
+      }
+    },
+    {
+      "id": "ui-layout/results/scale-and-overlap/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "b0749924f438c3a053dbc4783393b3bc5513bdd9c13bf221328298663a03be2c",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/08-result.png",
+          "kind": "image",
+          "sha256": "e029b34af7feb38ae330321e9c3fe769577e0d7b84e965c3c44d4e5e162e5bf3",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "训练胜负夹具触发战报并操作关闭。核对阵营、胜负徽记与表格。"
+      }
+    },
+    {
+      "id": "ui-layout/results/scale-and-overlap/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/browser.json",
+          "kind": "report",
+          "sha256": "f50c0d73796b864b92312b652056198f391840e3f72d7f27744789eb3019c042",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/08-result.png",
+          "kind": "image",
+          "sha256": "7bb47391a64c6a9277a514ac38a963706b064dd84bf1153cf73c2358d3522207",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "训练胜负夹具触发战报并操作关闭。核对阵营、胜负徽记与表格。"
+      }
+    },
+    {
+      "id": "ui-layout/results/scale-and-overlap/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/browser.json",
+          "kind": "report",
+          "sha256": "f744f9a8fad094a14fa7e16cbd0b6a7ed1982e1b2e415c6fdec65bf291856032",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/08-result.png",
+          "kind": "image",
+          "sha256": "74c0a9d852a042095ed434e4e0df6f2f8c4dd9b0aff0a17a22cfeadfb65b5cc1",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "训练胜负夹具触发战报并操作关闭。核对阵营、胜负徽记与表格。"
+      }
+    },
+    {
+      "id": "ui-layout/results/keyboard-and-touch/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-prts/browser.json",
+          "kind": "report",
+          "sha256": "d240c3cc691cfc6d0aba8939445a1d7bee57ddd7810702a8209acc70c385601d",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-prts/08-result.png",
+          "kind": "image",
+          "sha256": "f037f60da901ef2ac5635d5e219099473fa263c8c5bcad0e23744a16533276b2",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "训练胜负夹具触发战报并操作关闭。核对阵营、胜负徽记与表格。"
+    },
+    {
+      "id": "ui-layout/results/keyboard-and-touch/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/browser.json",
+          "kind": "report",
+          "sha256": "7d56d9cad67993bbef2de7f658fc1424c70abe302f04732893a14ef678a6367b",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-industrial/08-result.png",
+          "kind": "image",
+          "sha256": "5eab2b80aa7a97bfe7b385ad04b03d220e6c3af20d089709279d1959de72036b",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "训练胜负夹具触发战报并操作关闭。核对阵营、胜负徽记与表格。"
+    },
+    {
+      "id": "ui-layout/results/keyboard-and-touch/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 1440,
+          "height": 850
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/pc-champion/browser.json",
+          "kind": "report",
+          "sha256": "7ef46eb8b4829ce1c24be5e12b3b2a509e93934c925ee26ca93cf267f9fd645f",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/pc-champion/08-result.png",
+          "kind": "image",
+          "sha256": "e542cb825c8c629ad72765b21594489a10b4f5b59644fcdd38823316ecc5f6ab",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "训练胜负夹具触发战报并操作关闭。核对阵营、胜负徽记与表格。"
+    },
+    {
+      "id": "ui-layout/results/keyboard-and-touch/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/browser.json",
+          "kind": "report",
+          "sha256": "b0749924f438c3a053dbc4783393b3bc5513bdd9c13bf221328298663a03be2c",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-prts/08-result.png",
+          "kind": "image",
+          "sha256": "e029b34af7feb38ae330321e9c3fe769577e0d7b84e965c3c44d4e5e162e5bf3",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "训练胜负夹具触发战报并操作关闭。核对阵营、胜负徽记与表格。"
+    },
+    {
+      "id": "ui-layout/results/keyboard-and-touch/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/browser.json",
+          "kind": "report",
+          "sha256": "f50c0d73796b864b92312b652056198f391840e3f72d7f27744789eb3019c042",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-industrial/08-result.png",
+          "kind": "image",
+          "sha256": "7bb47391a64c6a9277a514ac38a963706b064dd84bf1153cf73c2358d3522207",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "训练胜负夹具触发战报并操作关闭。核对阵营、胜负徽记与表格。"
+    },
+    {
+      "id": "ui-layout/results/keyboard-and-touch/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "browser": "Edge 159.0.4402.55",
+        "viewport": {
+          "width": 920,
+          "height": 440
+        },
+        "method": "Training UI and minion switch, wait for normal gate release, then moveCaster for the central view. No timer or wave edits."
+      },
+      "evidence": [
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/browser.json",
+          "kind": "report",
+          "sha256": "f744f9a8fad094a14fa7e16cbd0b6a7ed1982e1b2e415c6fdec65bf291856032",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        },
+        {
+          "path": "reports/ui221/u6/match/mobile-champion/08-result.png",
+          "kind": "image",
+          "sha256": "74c0a9d852a042095ed434e4e0df6f2f8c4dd9b0aff0a17a22cfeadfb65b5cc1",
+          "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+        }
+      ],
+      "note": "训练胜负夹具触发战报并操作关闭。核对阵营、胜负徽记与表格。"
+    }
+  ],
+  "limitations": [
+    "本地独立预览，未更改正式版、云端或并行性能候选。浏览器测试通过本地资源路由，未实际运行监听服务。",
+    "触屏为 Edge 横屏模拟，未做手机真机、联网、回放内容和音频测试。",
+    "PRTS 经典普通 1V1 快速演习在电脑端自然结算，模拟触屏观察 18 分钟游戏时间时双方基地仍存活，未验证本版触屏自然结算。三主题另以训练状态检查胜负，训练画面用现有接口定位到中路。5V5 验证禁选预选，另以 PRTS 经典快速演习检查双端十人部署、开场与战报，未测整局。键盘检查使用控件聚焦后回车确认，未测试全程仅用键盘导航。",
+    "未将界面验证视为帧率或发行验收。"
+  ],
+  "inspection": {
+    "notes": "三主题，电脑与模拟触控。分别检查编成、战术禁选、并排部署、对战、装备和战报，正常 1V1 使用单独证据。",
+    "evidence": [
+      {
+        "path": "reports/ui221/u6/integrity.json",
+        "kind": "report",
+        "sha256": "0721d02e6c935e5dc5a378c9b98e96019e7335f742bc138cee4e6942642b96c6",
+        "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+      },
+      {
+        "path": "reports/ui221/u6/squads/pc-prts/browser.json",
+        "kind": "report",
+        "sha256": "203bf632f05bebfb7eda568583d2afc9649f9f5fcaee866beb967561527154c2",
+        "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+      },
+      {
+        "path": "reports/ui221/u6/squads/pc-prts/07-squad.png",
+        "kind": "image",
+        "sha256": "a560cb1072f90f39b2d281cb0a10002dc0e752e5c2b261e5c1440252b0feaf0b",
+        "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+      },
+      {
+        "path": "reports/ui221/u6/squads/pc-prts/09-field.png",
+        "kind": "image",
+        "sha256": "ca998d04865474339cb235fe0f46a4d208363b6cb095bb1f96d7d50c8ffc5030",
+        "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+      },
+      {
+        "path": "reports/ui221/u6/squads/pc-prts/10-score.png",
+        "kind": "image",
+        "sha256": "7ef279283c5f820ed1d0b7b0ceae653103acef5da4cc4a21cceeb54189b5fe6d",
+        "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+      },
+      {
+        "path": "reports/ui221/u6/squads/mobile-prts/browser.json",
+        "kind": "report",
+        "sha256": "553cfab05f0a86552133b10f5ed16deef0257e3ac7f901836547b306acf62c3e",
+        "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+      },
+      {
+        "path": "reports/ui221/u6/squads/mobile-prts/07-squad.png",
+        "kind": "image",
+        "sha256": "86fdbcc31027b2ad44be10e4802fc9948efd31aa8ce5d35d6e26c2cf85d5f8a6",
+        "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+      },
+      {
+        "path": "reports/ui221/u6/squads/mobile-prts/09-field.png",
+        "kind": "image",
+        "sha256": "e873e223286f5f20914ed9ce71a9d71c5d5832007c9697e4e3e854ce587a074c",
+        "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+      },
+      {
+        "path": "reports/ui221/u6/squads/mobile-prts/10-score.png",
+        "kind": "image",
+        "sha256": "c7fbe45d53d89c1fa829d11013d24b308dd07662c60154ada2c10b1ad39213bd",
+        "runtimeSHA256": "52990c821c4d70b3af9ce26b33088214d2fef8999a49ff7617e7ef82e69c350d"
+      }
+    ]
+  }
+}

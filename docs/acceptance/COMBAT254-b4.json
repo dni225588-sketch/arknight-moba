@@ -1,0 +1,2327 @@
+{
+  "schema": 1,
+  "id": "COMBAT254-b4",
+  "version": "2.5.2",
+  "status": "draft",
+  "scope": [
+    {
+      "category": "rules",
+      "targets": [
+        "wisadel",
+        "gladiia",
+        "duke"
+      ],
+      "requirements": [
+        "COMBAT254-03",
+        "COMBAT254-04",
+        "COMBAT254-05"
+      ]
+    },
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "hellagur",
+        "crownslayer",
+        "qiubai",
+        "chongyue",
+        "theresis",
+        "duke"
+      ],
+      "requirements": [
+        "COMBAT254-01",
+        "COMBAT254-02",
+        "COMBAT254-05A"
+      ]
+    }
+  ],
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+    "coreSHA256": "e7f9cf94cb39cbd54eb2ef3b0d7af8be5a5afcfb25cbf252f6bbd12979f12679",
+    "configSHA256": "2ec283afa5d62697763407d182f91f4bfb48fbc976c753731c18215410183cf8",
+    "manifestSHA256": "9c4cd0617b717e422206276d7c6d558c5967c949d7b4bf3e94213f55c3f4c3af",
+    "inventorySHA256": "ad7a7c74246b28df52afc4cf3e978fcb530bf7e62bb32452710162da2c979288",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "op250-v1-e7f9cf94cb39cbd5-2ec283afa5d62697"
+  },
+  "cases": [
+    {
+      "id": "rules/wisadel/server-core/logic/default",
+      "category": "rules",
+      "target": "wisadel",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/b4/rules/report.json",
+          "sha256": "8134a4ec47eac421b7c0224a3c01265f06e3cf828e7ae707f0cbd28279ce9f5d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/b4/wisadel/report.json",
+          "sha256": "d4449ed69c098c11026a5237000962af5ca4a9bc6e7dfa953b1a53066f0d4991",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        }
+      ],
+      "note": "实测候选对局核心，使用固定位置、敌方单位与技能等级。"
+    },
+    {
+      "id": "rules/wisadel/embedded-core/logic/default",
+      "category": "rules",
+      "target": "wisadel",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/b4/rules/report.json",
+          "sha256": "8134a4ec47eac421b7c0224a3c01265f06e3cf828e7ae707f0cbd28279ce9f5d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/b4/wisadel/report.json",
+          "sha256": "d4449ed69c098c11026a5237000962af5ca4a9bc6e7dfa953b1a53066f0d4991",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        }
+      ],
+      "note": "实测候选对局核心，使用固定位置、敌方单位与技能等级。"
+    },
+    {
+      "id": "rules/wisadel/rank-growth/logic/default",
+      "category": "rules",
+      "target": "wisadel",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/wisadel/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "wisadel",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/b4/rules/report.json",
+          "sha256": "8134a4ec47eac421b7c0224a3c01265f06e3cf828e7ae707f0cbd28279ce9f5d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/b4/wisadel/report.json",
+          "sha256": "d4449ed69c098c11026a5237000962af5ca4a9bc6e7dfa953b1a53066f0d4991",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        }
+      ],
+      "note": "保护塔、无效目标、出手和飞行时的真实障碍。"
+    },
+    {
+      "id": "rules/gladiia/server-core/logic/default",
+      "category": "rules",
+      "target": "gladiia",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/b4/rules/report.json",
+          "sha256": "8134a4ec47eac421b7c0224a3c01265f06e3cf828e7ae707f0cbd28279ce9f5d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        }
+      ],
+      "note": "实测候选对局核心，使用固定位置、敌方单位与技能等级。"
+    },
+    {
+      "id": "rules/gladiia/embedded-core/logic/default",
+      "category": "rules",
+      "target": "gladiia",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/b4/rules/report.json",
+          "sha256": "8134a4ec47eac421b7c0224a3c01265f06e3cf828e7ae707f0cbd28279ce9f5d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        }
+      ],
+      "note": "实测候选对局核心，使用固定位置、敌方单位与技能等级。"
+    },
+    {
+      "id": "rules/gladiia/rank-growth/logic/default",
+      "category": "rules",
+      "target": "gladiia",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/b4/rules/report.json",
+          "sha256": "8134a4ec47eac421b7c0224a3c01265f06e3cf828e7ae707f0cbd28279ce9f5d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        }
+      ],
+      "note": "逐级测试 Q、E 和 R 的伤害。"
+    },
+    {
+      "id": "rules/gladiia/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "gladiia",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/b4/rules/report.json",
+          "sha256": "8134a4ec47eac421b7c0224a3c01265f06e3cf828e7ae707f0cbd28279ce9f5d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        }
+      ],
+      "note": "无效目标、允许移动及硬控、沉默、阵亡打断。"
+    },
+    {
+      "id": "rules/duke/server-core/logic/default",
+      "category": "rules",
+      "target": "duke",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/b4/rules/report.json",
+          "sha256": "8134a4ec47eac421b7c0224a3c01265f06e3cf828e7ae707f0cbd28279ce9f5d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        }
+      ],
+      "note": "实测候选对局核心，使用固定位置、敌方单位与技能等级。"
+    },
+    {
+      "id": "rules/duke/embedded-core/logic/default",
+      "category": "rules",
+      "target": "duke",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/b4/rules/report.json",
+          "sha256": "8134a4ec47eac421b7c0224a3c01265f06e3cf828e7ae707f0cbd28279ce9f5d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        }
+      ],
+      "note": "实测候选对局核心，使用固定位置、敌方单位与技能等级。"
+    },
+    {
+      "id": "rules/duke/rank-growth/logic/default",
+      "category": "rules",
+      "target": "duke",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/b4/rules/report.json",
+          "sha256": "8134a4ec47eac421b7c0224a3c01265f06e3cf828e7ae707f0cbd28279ce9f5d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        }
+      ],
+      "note": "五级 E 在 100 法强下实测伤害 85、115、145、175、205。"
+    },
+    {
+      "id": "rules/duke/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "duke",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/b4/rules/report.json",
+          "sha256": "8134a4ec47eac421b7c0224a3c01265f06e3cf828e7ae707f0cbd28279ce9f5d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        }
+      ],
+      "note": "资源不足、充能耗尽、失去视野和目标后的重新选择。"
+    },
+    {
+      "id": "vfx-audio/hellagur/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-pc-hellagur/report.json",
+          "sha256": "f8373654381f18df41d8bb1b7866285b5aefcc6321bbed97c18846c0fd9c42d2",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-hellagur/attack.png",
+          "sha256": "570b8616b64d846d2af285087118c59510ca6b49301196b10b4a3e3a4b49b90e",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-hellagur/attack-detail.png",
+          "sha256": "af16979552856e70144ed1f2794ec68a184632001b8444a2d685d2a6e64ca1f8",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "赫拉格的金色刀弧朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/hellagur/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-hellagur/report.json",
+          "sha256": "c8def991da1001283669a5b0d92e6ef83e94eedefb5387e1686ee15229a37a75",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-hellagur/attack.png",
+          "sha256": "53e1040187ed5aa2cfbe982200cce4397e3be75d8104a7923b74a69e415d0db8",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-hellagur/attack-detail.png",
+          "sha256": "01c2c3e43ab144b7802350760f97a95e8d41baed6d2a5878e442e17cf2f6c75b",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "赫拉格的金色刀弧朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/hellagur/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/hellagur/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/hellagur/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-pc-hellagur/report.json",
+          "sha256": "f8373654381f18df41d8bb1b7866285b5aefcc6321bbed97c18846c0fd9c42d2",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-hellagur/attack.png",
+          "sha256": "570b8616b64d846d2af285087118c59510ca6b49301196b10b4a3e3a4b49b90e",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-hellagur/attack-detail.png",
+          "sha256": "af16979552856e70144ed1f2794ec68a184632001b8444a2d685d2a6e64ca1f8",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "赫拉格的金色刀弧朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/hellagur/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-hellagur/report.json",
+          "sha256": "c8def991da1001283669a5b0d92e6ef83e94eedefb5387e1686ee15229a37a75",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-hellagur/attack.png",
+          "sha256": "53e1040187ed5aa2cfbe982200cce4397e3be75d8104a7923b74a69e415d0db8",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-hellagur/attack-detail.png",
+          "sha256": "01c2c3e43ab144b7802350760f97a95e8d41baed6d2a5878e442e17cf2f6c75b",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "赫拉格的金色刀弧朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/hellagur/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-pc-hellagur/report.json",
+          "sha256": "f8373654381f18df41d8bb1b7866285b5aefcc6321bbed97c18846c0fd9c42d2",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-hellagur/attack.png",
+          "sha256": "570b8616b64d846d2af285087118c59510ca6b49301196b10b4a3e3a4b49b90e",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-hellagur/attack-detail.png",
+          "sha256": "af16979552856e70144ed1f2794ec68a184632001b8444a2d685d2a6e64ca1f8",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "赫拉格的金色刀弧朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/hellagur/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-hellagur/report.json",
+          "sha256": "c8def991da1001283669a5b0d92e6ef83e94eedefb5387e1686ee15229a37a75",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-hellagur/attack.png",
+          "sha256": "53e1040187ed5aa2cfbe982200cce4397e3be75d8104a7923b74a69e415d0db8",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-hellagur/attack-detail.png",
+          "sha256": "01c2c3e43ab144b7802350760f97a95e8d41baed6d2a5878e442e17cf2f6c75b",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "赫拉格的金色刀弧朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/hellagur/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/hellagur/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/hellagur/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-pc-hellagur/report.json",
+          "sha256": "f8373654381f18df41d8bb1b7866285b5aefcc6321bbed97c18846c0fd9c42d2",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-hellagur/expiry.png",
+          "sha256": "8c3fc1d095bbd827c7d164e1325cb15df0720f5aa48529b91efee4e81fab8fce",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "note": "普攻及命中效果计数归零。"
+    },
+    {
+      "id": "vfx-audio/hellagur/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "hellagur",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-hellagur/report.json",
+          "sha256": "c8def991da1001283669a5b0d92e6ef83e94eedefb5387e1686ee15229a37a75",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-hellagur/expiry.png",
+          "sha256": "418f063b7acd14c80c3a5fbe49ce643fb4b2928d45a4879803405ee1ca0ef386",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "note": "普攻及命中效果计数归零。"
+    },
+    {
+      "id": "vfx-audio/crownslayer/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-pc-crownslayer/report.json",
+          "sha256": "2b56f0e0691e35863f1323313169ea8f6d26a3a8fcd4417153610d8a4f63ed61",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-crownslayer/attack.png",
+          "sha256": "597e6b52acfaae6b2bc8f650b35d297a97d66b109c25090c8dd6528aebc455ce",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-crownslayer/attack-detail.png",
+          "sha256": "582ecf947365158496f114d6f0212393389f5e7d00c38a4a036a7fb0ac7e4829",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "弑君者的红黑直刺朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/crownslayer/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-crownslayer/report.json",
+          "sha256": "748f3c7a88afaa92e857799fff40b259ce8adf83479230137402dfee99965e46",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-crownslayer/attack.png",
+          "sha256": "65fe10086e98c1820ee95a3e4b49153f97034dc7ce435bbb2535566580836d9b",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-crownslayer/attack-detail.png",
+          "sha256": "c0e70841cd94eef85bcb9635eed148501bf4a555d337f54e1db8ada1ae25124d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "弑君者的红黑直刺朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/crownslayer/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/crownslayer/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/crownslayer/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-pc-crownslayer/report.json",
+          "sha256": "2b56f0e0691e35863f1323313169ea8f6d26a3a8fcd4417153610d8a4f63ed61",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-crownslayer/attack.png",
+          "sha256": "597e6b52acfaae6b2bc8f650b35d297a97d66b109c25090c8dd6528aebc455ce",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-crownslayer/attack-detail.png",
+          "sha256": "582ecf947365158496f114d6f0212393389f5e7d00c38a4a036a7fb0ac7e4829",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "弑君者的红黑直刺朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/crownslayer/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-crownslayer/report.json",
+          "sha256": "748f3c7a88afaa92e857799fff40b259ce8adf83479230137402dfee99965e46",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-crownslayer/attack.png",
+          "sha256": "65fe10086e98c1820ee95a3e4b49153f97034dc7ce435bbb2535566580836d9b",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-crownslayer/attack-detail.png",
+          "sha256": "c0e70841cd94eef85bcb9635eed148501bf4a555d337f54e1db8ada1ae25124d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "弑君者的红黑直刺朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/crownslayer/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-pc-crownslayer/report.json",
+          "sha256": "2b56f0e0691e35863f1323313169ea8f6d26a3a8fcd4417153610d8a4f63ed61",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-crownslayer/attack.png",
+          "sha256": "597e6b52acfaae6b2bc8f650b35d297a97d66b109c25090c8dd6528aebc455ce",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-crownslayer/attack-detail.png",
+          "sha256": "582ecf947365158496f114d6f0212393389f5e7d00c38a4a036a7fb0ac7e4829",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "弑君者的红黑直刺朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/crownslayer/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-crownslayer/report.json",
+          "sha256": "748f3c7a88afaa92e857799fff40b259ce8adf83479230137402dfee99965e46",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-crownslayer/attack.png",
+          "sha256": "65fe10086e98c1820ee95a3e4b49153f97034dc7ce435bbb2535566580836d9b",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-crownslayer/attack-detail.png",
+          "sha256": "c0e70841cd94eef85bcb9635eed148501bf4a555d337f54e1db8ada1ae25124d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "弑君者的红黑直刺朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/crownslayer/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/crownslayer/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/crownslayer/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-pc-crownslayer/report.json",
+          "sha256": "2b56f0e0691e35863f1323313169ea8f6d26a3a8fcd4417153610d8a4f63ed61",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-crownslayer/expiry.png",
+          "sha256": "47a14865565c5ce88af54fef6dd8e14c3276296a3284d80760c6f07e49628103",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "note": "普攻及命中效果计数归零。"
+    },
+    {
+      "id": "vfx-audio/crownslayer/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "crownslayer",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-crownslayer/report.json",
+          "sha256": "748f3c7a88afaa92e857799fff40b259ce8adf83479230137402dfee99965e46",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-crownslayer/expiry.png",
+          "sha256": "27fb8331203b37d048c89f025378a27e70687f89f70132cb9b108b8201726caa",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "note": "普攻及命中效果计数归零。"
+    },
+    {
+      "id": "vfx-audio/qiubai/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-pc-qiubai/report.json",
+          "sha256": "6593fbcbdb4654f48d76b2186990a34415345ff25d5b6b3161d8a2989d1fb54d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-qiubai/attack.png",
+          "sha256": "dcc7e847c797f9997d7de5e1c6b9f2b462a3125bf238e468e80d618b9a5a9b5f",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-qiubai/attack-detail.png",
+          "sha256": "f5aa1dcbb5b641db7f8e916d73104dce4560488e0c098d1b08cd75a0e532196b",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "仇白的远距剑气朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/qiubai/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-qiubai/report.json",
+          "sha256": "3713ac80be44760fd1e37358bfd1c217cc06203b274051019d9d8cf39c951ac9",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-qiubai/attack.png",
+          "sha256": "203cb7bb29e6f85e636d094a3271f730e55d30c2b18f2a2c9d07e408c6aea573",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-qiubai/attack-detail.png",
+          "sha256": "6287947b184a27676133f6213b88459dd54cb4bb10339c9ebcebfa09e58a8509",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "仇白的远距剑气朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/qiubai/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/qiubai/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/qiubai/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-pc-qiubai/report.json",
+          "sha256": "6593fbcbdb4654f48d76b2186990a34415345ff25d5b6b3161d8a2989d1fb54d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-qiubai/attack.png",
+          "sha256": "dcc7e847c797f9997d7de5e1c6b9f2b462a3125bf238e468e80d618b9a5a9b5f",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-qiubai/attack-detail.png",
+          "sha256": "f5aa1dcbb5b641db7f8e916d73104dce4560488e0c098d1b08cd75a0e532196b",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "仇白的远距剑气朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/qiubai/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-qiubai/report.json",
+          "sha256": "3713ac80be44760fd1e37358bfd1c217cc06203b274051019d9d8cf39c951ac9",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-qiubai/attack.png",
+          "sha256": "203cb7bb29e6f85e636d094a3271f730e55d30c2b18f2a2c9d07e408c6aea573",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-qiubai/attack-detail.png",
+          "sha256": "6287947b184a27676133f6213b88459dd54cb4bb10339c9ebcebfa09e58a8509",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "仇白的远距剑气朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/qiubai/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-pc-qiubai/report.json",
+          "sha256": "6593fbcbdb4654f48d76b2186990a34415345ff25d5b6b3161d8a2989d1fb54d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-qiubai/attack.png",
+          "sha256": "dcc7e847c797f9997d7de5e1c6b9f2b462a3125bf238e468e80d618b9a5a9b5f",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-qiubai/attack-detail.png",
+          "sha256": "f5aa1dcbb5b641db7f8e916d73104dce4560488e0c098d1b08cd75a0e532196b",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "仇白的远距剑气朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/qiubai/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-qiubai/report.json",
+          "sha256": "3713ac80be44760fd1e37358bfd1c217cc06203b274051019d9d8cf39c951ac9",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-qiubai/attack.png",
+          "sha256": "203cb7bb29e6f85e636d094a3271f730e55d30c2b18f2a2c9d07e408c6aea573",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-qiubai/attack-detail.png",
+          "sha256": "6287947b184a27676133f6213b88459dd54cb4bb10339c9ebcebfa09e58a8509",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "仇白的远距剑气朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/qiubai/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/qiubai/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/qiubai/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-pc-qiubai/report.json",
+          "sha256": "6593fbcbdb4654f48d76b2186990a34415345ff25d5b6b3161d8a2989d1fb54d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-qiubai/expiry.png",
+          "sha256": "fd7f6251a6860f465db47ef255594be8ce466c60ed2da6474317f0dde4ad6729",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "note": "普攻及命中效果计数归零。"
+    },
+    {
+      "id": "vfx-audio/qiubai/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "qiubai",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-qiubai/report.json",
+          "sha256": "3713ac80be44760fd1e37358bfd1c217cc06203b274051019d9d8cf39c951ac9",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-qiubai/expiry.png",
+          "sha256": "e063270f87be80de2c51c36c9e785879add575c337f75158be0e52c4cf5355b3",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "note": "普攻及命中效果计数归零。"
+    },
+    {
+      "id": "vfx-audio/chongyue/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-pc-chongyue/report.json",
+          "sha256": "50b64f677f6aec904af3bb1594d9f23530239a5d0dbf11697c51abdf2615ee6d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-chongyue/attack.png",
+          "sha256": "0e90e8c6c0f1b161917b6f37810d9dae104ddf0f5a5b74bd1f167928778bf6f6",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-chongyue/attack-detail.png",
+          "sha256": "a368be01e96e7c638f8e6b5d8fd195a3f2c1eceba7b0e45f38590000c0a35f38",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "重岳的金墨拳风朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/chongyue/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-chongyue/report.json",
+          "sha256": "410a9e3de3f076e6215407a86bfee879f6f68d052454008d5ff9cd3fae1835f5",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-chongyue/attack.png",
+          "sha256": "12ea528040d1df72d35747953390805cafeef0533503d55711d673e46a9a18aa",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-chongyue/attack-detail.png",
+          "sha256": "7d3dbbc642fffd0b315c60e6d8f71530ddcd0b6475b5fff1ef4bc70d93dab80a",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "重岳的金墨拳风朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/chongyue/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/chongyue/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/chongyue/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-pc-chongyue/report.json",
+          "sha256": "50b64f677f6aec904af3bb1594d9f23530239a5d0dbf11697c51abdf2615ee6d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-chongyue/attack.png",
+          "sha256": "0e90e8c6c0f1b161917b6f37810d9dae104ddf0f5a5b74bd1f167928778bf6f6",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-chongyue/attack-detail.png",
+          "sha256": "a368be01e96e7c638f8e6b5d8fd195a3f2c1eceba7b0e45f38590000c0a35f38",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "重岳的金墨拳风朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/chongyue/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-chongyue/report.json",
+          "sha256": "410a9e3de3f076e6215407a86bfee879f6f68d052454008d5ff9cd3fae1835f5",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-chongyue/attack.png",
+          "sha256": "12ea528040d1df72d35747953390805cafeef0533503d55711d673e46a9a18aa",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-chongyue/attack-detail.png",
+          "sha256": "7d3dbbc642fffd0b315c60e6d8f71530ddcd0b6475b5fff1ef4bc70d93dab80a",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "重岳的金墨拳风朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/chongyue/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-pc-chongyue/report.json",
+          "sha256": "50b64f677f6aec904af3bb1594d9f23530239a5d0dbf11697c51abdf2615ee6d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-chongyue/attack.png",
+          "sha256": "0e90e8c6c0f1b161917b6f37810d9dae104ddf0f5a5b74bd1f167928778bf6f6",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-chongyue/attack-detail.png",
+          "sha256": "a368be01e96e7c638f8e6b5d8fd195a3f2c1eceba7b0e45f38590000c0a35f38",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "重岳的金墨拳风朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/chongyue/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-chongyue/report.json",
+          "sha256": "410a9e3de3f076e6215407a86bfee879f6f68d052454008d5ff9cd3fae1835f5",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-chongyue/attack.png",
+          "sha256": "12ea528040d1df72d35747953390805cafeef0533503d55711d673e46a9a18aa",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-chongyue/attack-detail.png",
+          "sha256": "7d3dbbc642fffd0b315c60e6d8f71530ddcd0b6475b5fff1ef4bc70d93dab80a",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "重岳的金墨拳风朝向本次普攻目标。截帧中出手与命中层均有绘制，核对位置并确认扣血。"
+      }
+    },
+    {
+      "id": "vfx-audio/chongyue/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/chongyue/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/chongyue/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-pc-chongyue/report.json",
+          "sha256": "50b64f677f6aec904af3bb1594d9f23530239a5d0dbf11697c51abdf2615ee6d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-chongyue/expiry.png",
+          "sha256": "b5fac9467ef2b4783028776289379bd7fa3662578bc9493e935d297c59fbfcba",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "note": "普攻及命中效果计数归零。"
+    },
+    {
+      "id": "vfx-audio/chongyue/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "chongyue",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-chongyue/report.json",
+          "sha256": "410a9e3de3f076e6215407a86bfee879f6f68d052454008d5ff9cd3fae1835f5",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-chongyue/expiry.png",
+          "sha256": "59d3e1cd356e755cab59036170f7eff20a2be1f1a9c8dc1cc1650b90e2dac7ed",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "note": "普攻及命中效果计数归零。"
+    },
+    {
+      "id": "vfx-audio/theresis/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-pc-theresis/report.json",
+          "sha256": "764df2e12a77f72bd8721b4a779a417065cec966f77b2191d22034712443d2a4",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-theresis/shield.png",
+          "sha256": "ece96a10592401c074dc1bbc45ae24960e97a86dace678077b1de22c19a5e172",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-theresis/shield-detail.png",
+          "sha256": "f8b998cb476966e00f3d6a550de0f39a599e86cbfa7f2fe7ac8f48c7b671219d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "特雷西斯的绯红护盾围绕角色，亮地面可辨，剑和头顶血条可见。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-theresis/report.json",
+          "sha256": "4237611201ac1b10b4134ec9a587d715a936d7c884793fcb4be16e2d3be3a69f",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-theresis/shield.png",
+          "sha256": "754cdf8aaac9bb640639c1e20fecb600beaac147275f4b3cab682514eed57c1d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-theresis/shield-detail.png",
+          "sha256": "f868d09e0273b29d42f9a21b4fd5a27e5b458d07ed7e6d44e21af28550d7af9a",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "特雷西斯的绯红护盾围绕角色，亮地面可辨，剑和头顶血条可见。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/theresis/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/theresis/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/theresis/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/theresis/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-pc-theresis/report.json",
+          "sha256": "764df2e12a77f72bd8721b4a779a417065cec966f77b2191d22034712443d2a4",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-theresis/shield.png",
+          "sha256": "ece96a10592401c074dc1bbc45ae24960e97a86dace678077b1de22c19a5e172",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-theresis/shield-detail.png",
+          "sha256": "f8b998cb476966e00f3d6a550de0f39a599e86cbfa7f2fe7ac8f48c7b671219d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "特雷西斯的绯红护盾围绕角色，亮地面可辨，剑和头顶血条可见。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-theresis/report.json",
+          "sha256": "4237611201ac1b10b4134ec9a587d715a936d7c884793fcb4be16e2d3be3a69f",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-theresis/shield.png",
+          "sha256": "754cdf8aaac9bb640639c1e20fecb600beaac147275f4b3cab682514eed57c1d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-theresis/shield-detail.png",
+          "sha256": "f868d09e0273b29d42f9a21b4fd5a27e5b458d07ed7e6d44e21af28550d7af9a",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "特雷西斯的绯红护盾围绕角色，亮地面可辨，剑和头顶血条可见。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/theresis/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/theresis/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-pc-theresis/report.json",
+          "sha256": "764df2e12a77f72bd8721b4a779a417065cec966f77b2191d22034712443d2a4",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-pc-theresis/expiry.png",
+          "sha256": "33cafd336887a6793884bc64aa2dbf4ea092a8b6d412ed2696dccfebb510a155",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "note": "护盾消退后帧动画与网格计数归零。"
+    },
+    {
+      "id": "vfx-audio/theresis/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-theresis/report.json",
+          "sha256": "4237611201ac1b10b4134ec9a587d715a936d7c884793fcb4be16e2d3be3a69f",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/review/b4/combat-mobile-theresis/expiry.png",
+          "sha256": "498380a037b60e6e6517abc995106e38d0ffb06f42ee2e6a46121c5d96022a2d",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "note": "护盾消退后帧动画与网格计数归零。"
+    },
+    {
+      "id": "vfx-audio/duke/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/duke/4c27500df148/desktop/1797861383293/report.json",
+          "sha256": "a425f52e821312530e96f77b1c2bac050abb06d86b11b958779042179511b9ae",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/duke/4c27500df148/desktop/1797861441759/report.json",
+          "sha256": "403ee201fee67fa7871091703e8f030351328b59c87edc3e5402fff7d7319ef1",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/duke/4c27500df148/desktop/1797861383293/first-q.png",
+          "sha256": "5549df4f33dbfe92acd87746ff0666883bae2ecfe8a827b95a46c052b600c372",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/duke/4c27500df148/desktop/1797861441759/owner-e.png",
+          "sha256": "a81aca57776d5964a7a8ffc4bd8ba83844be97817627a003f2512b1f2356af9f",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/duke/4c27500df148/desktop/1797861441759/owner-follow.png",
+          "sha256": "954134a3a80a11ebc8fa422ef866c0588aaa5107ccdaac17fb6d621f52dd367a",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "试炼首 Q 与本人 E 两条路径，血雾、扩散环和血裔跟随可见。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/duke/4c27500df148/mobile-simulated/1797861474344/report.json",
+          "sha256": "ea9e268fd6018e58df0f68ba44849539c37abf485d983731093a680dbf1a4b87",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/duke/4c27500df148/mobile-simulated/1797861530074/report.json",
+          "sha256": "5377e39b7a2180e8bb9febb68f1ee71d6361b210e7b112ab2b8097087e9ea6c0",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/duke/4c27500df148/mobile-simulated/1797861474344/first-q.png",
+          "sha256": "3a06969850eab7210d6c582d1238a6691f9d7cebd0911e115b87961f43b921ef",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/duke/4c27500df148/mobile-simulated/1797861530074/owner-e.png",
+          "sha256": "537a5ac1257f718e1ec42cf75b31cdec78056de7299849843bcb840ee098c162",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat254/duke/4c27500df148/mobile-simulated/1797861530074/owner-follow.png",
+          "sha256": "b0596cbdac3f663a19224d94cb47c5f0e1e8e38a70963ebbbd70ed8a6821e84a",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "image"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "试炼首 Q 与本人 E 两条路径，血雾、扩散环和血裔跟随可见。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/duke/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/duke/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/duke/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/duke/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/duke/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/duke/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/duke/4c27500df148/desktop/1797861383293/report.json",
+          "sha256": "a425f52e821312530e96f77b1c2bac050abb06d86b11b958779042179511b9ae",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/duke/4c27500df148/desktop/1797861383293/first-q.wav",
+          "sha256": "a6cd32e5aa911dc1d3ca7b00ee38d8b4c2c2478175f5d86a159c4bdcc0b8f3e0",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "audio"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "audio",
+        "note": "复听试炼首 Q 两层原声，时序与增益来自实际 WebAudio 事件，未测试硬件扬声器。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/duke/4c27500df148/mobile-simulated/1797861474344/report.json",
+          "sha256": "ea9e268fd6018e58df0f68ba44849539c37abf485d983731093a680dbf1a4b87",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat254/duke/4c27500df148/mobile-simulated/1797861474344/first-q.wav",
+          "sha256": "3c9c38c41678c2fcfb7164c091b09af34c129a6fb67a52124a7aee623f396b25",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "audio"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "audio",
+        "note": "复听试炼首 Q 两层原声，时序与增益来自实际 WebAudio 事件，未测试硬件扬声器。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/duke/4c27500df148/desktop/1797861441759/report.json",
+          "sha256": "403ee201fee67fa7871091703e8f030351328b59c87edc3e5402fff7d7319ef1",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        }
+      ],
+      "note": "本人 E 脉冲结束后活动特效计数为零，血裔仍存活。"
+    },
+    {
+      "id": "vfx-audio/duke/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat254/duke/4c27500df148/mobile-simulated/1797861530074/report.json",
+          "sha256": "5377e39b7a2180e8bb9febb68f1ee71d6361b210e7b112ab2b8097087e9ea6c0",
+          "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+          "kind": "report"
+        }
+      ],
+      "note": "本人 E 脉冲结束后活动特效计数为零，血裔仍存活。"
+    }
+  ],
+  "limitations": [
+    "仅核对本地候选。浏览器正常进入编队与快速演习或试炼，受控站位、等级和敌方行为，模拟触屏与软件渲染。未做安卓真机、实体扬声器、公网联机或完整对局平衡验证。",
+    "四名干员使用用户提供的普攻网格轮廓、命中时序和现有贴图。包外材质与着色器用本地绘制补足，未作原引擎逐帧一致性声明。截图覆盖每人一次普攻，未穷举变体和角度。原普攻音频已检查实际触发，未逐一复听。",
+    "未逐帧验证行进过程、所有命中和技能范围，未单测维什戴尔技能逐级成长或特雷西斯护盾受击与音效。未验收项保留在矩阵。"
+  ],
+  "previewEvidence": {
+    "path": "reports/combat254/b4/review.json",
+    "sha256": "cdee303ff344179381be8f8fb463745c32dcd14b4b468cdfe7a26f520ee868e3",
+    "runtimeSHA256": "4c27500df1483416e0be439e6a78314ecca7d36e8e584c8b2057805c3317a130",
+    "kind": "report"
+  }
+}

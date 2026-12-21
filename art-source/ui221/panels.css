@@ -1,0 +1,209 @@
+/* UI-221-02 / The equipment book, quartermaster, settings, practice and
+   score table use the same terminal surfaces. Native hidden states, pointer
+   routing, shop scrolling, mobile safe areas and roster portraits are kept. */
+html.ui221 :is(#equipmentBook171,#settings21,#trainingPanel176,#matchBoard,#shop) {
+  color-scheme: dark; accent-color: var(--u-accent);
+  font-family:var(--u-font)!important; font-variant-numeric:tabular-nums;
+  --ui221-tint:color-mix(in srgb,var(--u-accent) 13%,var(--u-panel));
+  --ui221-band:linear-gradient(108deg,var(--u-raised),var(--u-panel) 63%,var(--u-bg));
+  --ui221-soft:color-mix(in srgb,var(--u-line) 60%,transparent);
+}
+html.ui221 :is(#equipmentBook171,#settings21,#trainingPanel176,#matchBoard,#shop) :is(button,input,select){
+  border-radius:3px!important; transition:background-color .13s,color .13s,border-color .13s,box-shadow .13s;
+}
+html.ui221 :is(#equipmentBook171,#settings21,#trainingPanel176,#matchBoard,#shop) :is(button,input,select):focus-visible {
+  outline:2px solid var(--u-gold)!important;outline-offset:-2px!important;
+}
+html.ui221 :is(#equipmentBook171,#settings21,#trainingPanel176,#matchBoard,#shop) :is(button:enabled,[role=button]):active {filter:brightness(.83)}
+html.ui221 :is(#equipmentBook171,#settings21,#trainingPanel176,#matchBoard,#shop) :is(input,select):not([type=checkbox],[type=radio],[type=range]) {
+  background:var(--u-bg)!important;color:var(--u-ink)!important;border-color:var(--u-line)!important;
+}
+html.ui221 :is(#settings21,#equipmentBook171,#trainingPanel176,#shop) input::placeholder {color:var(--u-sub)!important;opacity:.85}
+html.ui221 :is(#trainingPanel176,#matchBoard,#settings21 .st21box,#equipmentBook171 .eb-shell,#shop#shop) {
+  color:var(--u-ink)!important; background:var(--u-panel)!important; border:1px solid var(--u-line)!important;
+  border-top:2px solid var(--u-accent)!important; border-radius:4px!important;box-shadow:var(--u-shadow)!important;
+}
+html.ui221 :is(#settings21,#equipmentBook171) {background:rgba(4,13,22,.79)!important}
+html.ui221 :is(#matchBoard,#scoreRows,#trainingPanel176 .trainingScroll176,#settings21 .st21body,#equipmentBook171 .eb-detail,#equipmentBook171 .eb-items,#shop#shop .storeGrid,#shop#shop #storeDetail,#shop#shop .detailScroll160) {
+  scrollbar-color:var(--u-line) var(--u-bg)!important;scrollbar-width:thin; overscroll-behavior:contain;
+}
+html.ui221 :is(#trainingPanel176 #trainingClose176,#settings21 .st21x,#matchBoard #scoreClose,#equipmentBook171 .eb-close,#shop#shop .storeClose) {
+  background:var(--u-raised)!important;color:var(--u-ink)!important;border:1px solid var(--u-line)!important;
+}
+html.ui221 :is(#trainingPanel176 #trainingClose176,#settings21 .st21x,#matchBoard #scoreClose,#equipmentBook171 .eb-close,#shop#shop .storeClose):hover {
+  color:var(--u-danger)!important;border-color:var(--u-danger)!important;
+}
+
+/* Combat supply. Keep the detail panel and inventory independently usable. */
+html.ui221 #shop#shop>h3 {color:var(--u-ink)!important;letter-spacing:.1em!important}
+html.ui221 #shop#shop>h3:before,html.ui221 #shop#shop .shopToolbar160>span {color:var(--u-sub)!important}
+html.ui221 #shop#shop #shopGold,html.ui221 #shop#shop :is(.lmdAmount8,.prtsItemCopy small,.recipe160 small){color:var(--u-gold)!important}
+html.ui221 #shop#shop #autoEquipRow171 {color:var(--u-ink)!important;background:var(--u-raised)!important;border-color:var(--u-line)!important}
+html.ui221 #shop#shop #autoEquipRow171 span {color:var(--u-sub)!important}
+html.ui221 #shop#shop :is(.storeTabs,.shopToolbar160,.storeInventory){background:transparent!important;border-color:var(--u-line)!important}
+html.ui221 #shop#shop .storeTabs button:not(.storeClose){
+  background:var(--u-bg)!important; color:var(--u-sub)!important;border:1px solid transparent!important;white-space:nowrap;
+}
+html.ui221 #shop#shop .storeTabs button.selected {background:var(--ui221-tint)!important;box-shadow:inset 0 -2px var(--u-accent)!important;color:var(--u-accent)!important}
+html.ui221 #shop#shop .storeTabs button:not(.storeClose):hover {border-color:var(--u-accent)!important;color:var(--u-ink)!important}
+html.ui221 #shop#shop :is(.storeCard,.recipe160 button,.storeInventory button,.emptyGear) {
+  color:var(--u-ink)!important;background:var(--u-bg)!important;border-color:var(--u-line)!important;box-shadow:none!important;
+}
+html.ui221 #shop#shop :is(.storeCard b,.recipe160 span,.storeInventory b,.recipe160 b,#storeDetail h4) {color:var(--u-ink)!important}
+html.ui221 #shop#shop :is(.storeCard small,.storeInventory b small,.emptyGear,#storeDetail p) {color:var(--u-sub)!important}
+html.ui221 #shop#shop :is(.storeCard:hover,.recipe160 button:hover,.storeInventory button:enabled:hover) {
+  background:var(--u-raised)!important;border-color:var(--u-accent)!important;
+}
+html.ui221 #shop#shop .storeCard.selected {background:var(--ui221-tint)!important;border-color:var(--u-accent)!important;box-shadow:inset 3px 0 var(--u-accent)!important}
+html.ui221 #shop#shop .storeCard.selected b,html.ui221 #shop#shop .itemTier160 {color:var(--u-accent)!important}
+html.ui221 #shop#shop .storeGrid:empty:before {
+  content:'没有符合条件的装备，请更换搜索词或分类';grid-column:1/-1;padding:24px 12px;
+  text-align:center;color:var(--u-sub);font-size:13px;background:var(--u-bg);border:1px dashed var(--u-line);
+}
+html.ui221 #shop#shop #storeDetail {background:var(--u-bg)!important;border:1px solid var(--u-line)!important;color:var(--u-ink)!important}
+html.ui221 #shop#shop #storeDetail :is(.prtsItemCopy,.recipe160) {background:transparent!important;border-color:var(--u-line)!important}
+html.ui221 #shop#shop #storeDetail #storePurchase {background:var(--u-accent)!important;color:var(--u-bg)!important;border:none!important;font-weight:750!important}
+html.ui221 #shop#shop #storeDetail #storePurchase:enabled:hover {filter:brightness(1.1)}
+html.ui221 #shop#shop #storeDetail #storePurchase:disabled {background:var(--u-raised)!important;color:var(--u-sub)!important;opacity:1!important}
+@media(min-width:1050px) and (min-height:660px){
+  html.ui221:not(.mobile149o) #shop#shop .storeTabs {gap:4px!important;margin-bottom:8px!important;flex-wrap:wrap}
+  html.ui221:not(.mobile149o) #shop#shop .storeTabs button {font-size:12px!important;padding:7px 12px!important}
+  html.ui221:not(.mobile149o) #shop#shop :is(.storeCard b,#storeDetail p) {font-size:13px!important;line-height:1.6!important}
+  html.ui221:not(.mobile149o) #shop#shop :is(.storeCard small,.storeCard span) {font-size:11px!important;line-height:1.5!important}
+  html.ui221:not(.mobile149o) #shop#shop #storePurchase {min-height:40px!important}
+}
+
+/* Equipment drafting uses the native theme slots and mobile detail drawer. */
+html.ui221 #equipmentBook171#equipmentBook171 {
+  --eb-bg:var(--u-bg);--eb-panel:var(--u-panel);--eb-line:var(--u-line);--eb-text:var(--u-ink);
+  --eb-muted:var(--u-sub);--eb-accent:var(--u-accent);--eb-soft:var(--u-raised);--eb-hot:var(--u-gold);
+}
+html.ui221 #equipmentBook171 .eb-head {background:var(--ui221-band)!important;border-bottom:1px solid var(--u-line)!important}
+html.ui221 #equipmentBook171 :is(.eb-head small,.eb-tab.selected,.eb-cat.selected) {color:var(--u-accent)!important}
+html.ui221 #equipmentBook171 :is(.eb-price,.eb-card span,.eb-total) {color:var(--u-gold)!important}
+html.ui221 #equipmentBook171 :is(.eb-card.selected,.eb-cat.selected) {background:var(--ui221-tint)!important;border-color:var(--u-accent)!important}
+html.ui221 #equipmentBook171 :is(.eb-card,.eb-cat,.eb-tab,.eb-component,.eb-plan-actions button,.eb-slot-actions button):hover:enabled {box-shadow:inset 0 0 0 1px var(--u-accent)!important}
+html.ui221 #equipmentBook171 :is(.eb-add,.eb-plan-actions button.primary) {background:var(--u-accent)!important;color:var(--u-bg)!important}
+html.ui221 #equipmentBook171 .eb-detail-close {color:var(--u-ink)!important;background:var(--u-raised)!important;border-color:var(--u-line)!important}
+html.ui221 #equipmentBook171 .eb-effect {line-height:1.68!important}
+
+/* Training controls are separate from the floating HUD. */
+html.ui221 #trainingPanel176>header {background:var(--ui221-band);border-color:var(--u-line)}
+html.ui221 #trainingPanel176 header small {color:var(--u-accent)}
+html.ui221 #trainingPanel176 :is(.trainingNote176,section,.trainingActions176,.trainingCheck176,.trainingStats176,.trainingPlayerStats176) {
+  border-color:var(--u-line)!important;background:transparent!important;color:var(--u-sub)!important;
+}
+html.ui221 #trainingPanel176 :is(label,h2,h3,b,strong,output,.trainingRow176){color:var(--u-ink)!important}
+html.ui221 #trainingPanel176 :is(h3 small,.trainingNote176,.trainingStats176 small,.trainingRow176 small){color:var(--u-sub)!important}
+html.ui221 #trainingPanel176 h3 {border-color:var(--u-line)!important;background:var(--u-bg)!important;padding:5px 8px;box-shadow:inset 2px 0 var(--u-gold)}
+html.ui221 #trainingPanel176 button {background:var(--u-raised);border-color:var(--u-line);color:var(--u-ink)}
+html.ui221 #trainingPanel176 button:enabled:hover {border-color:var(--u-accent);color:var(--u-accent)}
+html.ui221 #trainingPanel176 button[aria-pressed=true]{background:var(--ui221-tint);border-color:var(--u-accent);color:var(--u-accent)}
+html.ui221 #trainingPanel176 .trainingScroll176 {background:var(--u-panel)}
+html.ui221 #trainingPanel176 .trainingScroll176 :is(table,td,th){color:var(--u-ink)!important;background:var(--u-bg)!important;border-color:var(--u-line)!important}
+@media(min-width:1040px) and (min-height:720px){
+ html.ui221:not(.mobile149o) #trainingPanel176{width:min(620px,90vw);font-size:13px;max-height:calc(100dvh - 265px)}
+ html.ui221:not(.mobile149o) #trainingPanel176 .trainingScroll176{padding:12px 16px}
+}
+
+/* Settings keep the game's navigation and key remapping in place. */
+html.ui221 #settings21#settings21 {
+  --st-accent:var(--u-accent)!important;--st-ink:var(--u-ink)!important;--st-dark:var(--u-bg)!important;--st-paper:var(--u-panel)!important;
+  --st-card:var(--u-raised);--st-line:var(--u-line);--st-muted:var(--u-sub);--st-soft:var(--ui221-tint);--st-on:var(--u-bg);
+}
+html.ui221 #settings21#settings21 .st22mast {background:var(--ui221-band)!important;border-bottom:1px solid var(--u-line)!important}
+html.ui221 #settings21#settings21 .st22rail {border-color:var(--u-line);background:var(--u-bg)!important}
+html.ui221 #settings21#settings21 [data-tab21][aria-current=page]{background:var(--ui221-tint)!important;color:var(--u-ink)!important;box-shadow:inset 3px 0 var(--u-accent)}
+html.ui221 #settings21#settings21 .st21body {background:var(--u-panel)!important}
+html.ui221 body:has(#settings21:not([hidden])) #replayLibraryButton165 {z-index:275!important}
+@media(min-width:940px){
+ html.ui221:not(.mobile149o) #settings21 .st21row>.st21segwrap:not(:has(select)){flex-shrink:0;max-width:55%}
+ html.ui221:not(.mobile149o) #settings21 .st21row>em {min-width:0}
+ html.ui221:not(.mobile149o) #settings21 .st21row>span:first-child {font-size:13px}
+}
+html.ui221 #settings21#settings21 :is(.st21seg,.st21row>span:first-child,footer button:not(:disabled)) {color:var(--u-ink)!important}
+html.ui221 #settings21#settings21 .st21seg.on {color:var(--u-accent)!important}
+html.ui221 #settings21 .st22pageHeading {border-bottom:1px solid var(--u-line)}
+html.ui221 #settings21 .st22pageNo {color:var(--u-gold);opacity:.8}
+html.ui221 #settings21 .st22local:before {background:var(--u-accent)}
+html.ui221 #settings21 nav button:not(.on) {color:var(--u-sub)}
+html.ui221 #settings21 nav button:not(.on):hover {background:var(--u-raised);color:var(--u-ink)}
+html.ui221 #settings21 nav button.on {border-left-color:var(--u-accent);background:var(--ui221-tint);color:var(--u-ink)}
+html.ui221 #settings21 nav button.on :is(span,small) {color:var(--u-accent)}
+html.ui221 #settings21 .st21row input[type=checkbox]:not(:checked){background:var(--u-bg);border-color:var(--u-line)}
+html.ui221 #settings21 .st21row input[type=checkbox]:not(:checked):after{background:var(--u-sub)}
+html.ui221 #settings21 .st21row input[type=checkbox]:checked {background:var(--ui221-tint);border-color:var(--u-accent)}
+html.ui221 #settings21 .st21seg.on {background:var(--ui221-tint);border-color:var(--u-accent);box-shadow:none}
+html.ui221 #settings21 :is(.st21seg,.st21key):enabled:hover {border-color:var(--u-accent)}
+html.ui221 #settings21 :is(.balanceTableHead149k,.balanceActions149k .balancePrimary149k) {color:var(--u-ink)!important}
+html.ui221 #settings21 .balanceActions149k {background:var(--u-panel)!important}
+
+/* The same report carries both live statistics and the match result. */
+html.ui221 #matchBoard#matchBoard {
+  background:linear-gradient(130deg,var(--u-raised) 0%,var(--u-panel) 22%,var(--u-bg))!important;
+  box-shadow:0 0 0 100vmax #020a125c,var(--u-shadow)!important;overflow:auto!important;
+}
+html.ui221 #matchBoard#matchBoard h2{color:var(--u-ink)!important;letter-spacing:.1em!important}
+html.ui221 #matchBoard#matchBoard h2:before {color:var(--u-accent)!important;letter-spacing:.18em!important}
+html.ui221 #matchBoard#matchBoard #scoreSubtitle {font-size:12px!important;line-height:1.6;color:var(--u-sub)!important}
+html.ui221 #matchBoard#matchBoard[data-outcome221="胜利"] {--outcome221:var(--u-gold);border-top-color:var(--u-gold)!important}
+html.ui221 #matchBoard#matchBoard[data-outcome221="失败"] {--outcome221:var(--u-danger);border-top-color:var(--u-danger)!important}
+html.ui221 #matchBoard#matchBoard:is([data-outcome221="胜利"],[data-outcome221="失败"]) h2:after {
+  color:var(--outcome221);font-size:.74em;
+  margin-inline-start:1em;vertical-align:middle;border-inline-start:1px solid var(--u-line);padding-inline-start:1em;
+}
+html.ui221 #matchBoard#matchBoard[data-outcome221="胜利"] h2:after {content:'胜利'}
+html.ui221 #matchBoard#matchBoard[data-outcome221="失败"] h2:after {content:'失败'}
+html.ui221 #matchBoard#matchBoard #scoreRows h3 {border:0!important;letter-spacing:.08em!important;font-weight:700!important}
+html.ui221 #matchBoard#matchBoard #scoreRows h3.blue {background:linear-gradient(90deg,#21465b,#203a4900)!important;color:#96e0ff!important;box-shadow:inset 3px 0 #83d7fa}
+html.ui221 #matchBoard#matchBoard #scoreRows h3.red {background:linear-gradient(90deg,#513338,#452c3200)!important;color:#ffaea5!important;box-shadow:inset 3px 0 #f48984}
+html.ui221 #matchBoard#matchBoard #scoreRows table {border-collapse:collapse!important;color:var(--u-ink)!important}
+html.ui221 #matchBoard#matchBoard #scoreRows :is(td,th) {border-color:var(--ui221-soft)!important;line-height:1.45!important}
+html.ui221 #matchBoard#matchBoard #scoreRows th {background:var(--u-bg)!important;color:var(--u-sub)!important}
+html.ui221 #matchBoard#matchBoard #scoreRows td {background:transparent!important;color:var(--u-ink)!important}
+html.ui221 #matchBoard#matchBoard #scoreRows tbody tr {background:#142932aa!important}
+html.ui221 #matchBoard#matchBoard #scoreRows tbody tr:nth-child(even) {background:#172f3aaa!important}
+html.ui221 #matchBoard#matchBoard #scoreRows tbody tr.me {background:var(--ui221-tint)!important;box-shadow:inset 2px 0 var(--u-accent)}
+html.ui221 #matchBoard#matchBoard #scoreRows tbody tr:hover {background:var(--u-raised)!important}
+html.ui221 #matchBoard#matchBoard #scoreRows small {color:var(--u-sub)!important}
+html.ui221 #matchBoard#matchBoard #scoreRows .econCell91 {color:var(--u-gold)!important;font-weight:650}
+html.ui221 #matchBoard#matchBoard #scoreRows .respawn163 {color:var(--u-danger)!important}
+@media(min-width:1150px) and (min-height:710px){
+ html.ui221:not(.mobile149o) #matchBoard#matchBoard #scoreRows :is(td,h3) {font-size:13px!important}
+ html.ui221:not(.mobile149o) #matchBoard#matchBoard #scoreRows th {font-size:12px!important}
+ html.ui221:not(.mobile149o) #matchBoard#matchBoard:has(#scoreRows tbody:only-of-type tr:only-child):not(:has(#scoreRows tbody tr + tr)) {top:18%!important;bottom:auto!important;max-height:72dvh!important}
+}
+/* Stay above the training counters and emote launcher but below settings. */
+html.ui221 #shop#shop.open {z-index:255!important}
+html.ui221 #matchBoard#matchBoard:not([hidden]) {z-index:260!important}
+html.ui221 #shop#shop #autoEquipToggle171[aria-pressed=true]{background:var(--ui221-tint)!important;color:var(--u-accent)!important;border-color:var(--u-accent)!important}
+html.ui221.mobile149o #trainingPanel176:not([hidden]) {z-index:225!important}
+@media(min-width:820px){
+  html.ui221:not(.mobile149o) #shop#shop.open {
+    display:grid!important;grid-template-columns:minmax(260px,1fr) minmax(340px,1.65fr);grid-template-rows:auto auto minmax(0,1fr);
+    top:clamp(50px,8dvh,84px)!important;bottom:clamp(16px,10dvh,112px)!important;
+    width:min(1150px,calc(100vw - 60px))!important;height:auto!important;max-height:none!important;
+    padding:16px 20px!important;box-shadow:0 0 0 100vmax #020a1260,var(--u-shadow)!important;
+  }
+  html.ui221:not(.mobile149o) #shop#shop.open>h3 {grid-area:1/1!important;font-size:21px!important;margin:0!important}
+  html.ui221:not(.mobile149o) #shop#shop.open>#shopGold {grid-area:2/1!important;margin:4px 0 10px!important;font-size:12px!important}
+  html.ui221:not(.mobile149o) #shop#shop.open>#autoEquipRow171 {
+    grid-area:1/2/3/3;align-self:center;justify-content:end;gap:8px;padding:6px 10px!important;
+    background:transparent!important;line-height:1.45;min-width:0;
+  }
+  html.ui221:not(.mobile149o) #shop#shop.open>#autoEquipRow171 span{font-size:12px!important;max-width:240px}
+  html.ui221:not(.mobile149o) #shop#shop.open>#shopItems {grid-area:3/1/4/3;min-width:0;min-height:0;margin:0!important}
+  html.ui221:not(.mobile149o) #shop#shop.open .storeInventory{
+    flex:none!important;display:grid!important;grid-template-columns:minmax(124px,1fr) auto minmax(200px,1fr);
+    gap:12px;align-items:center;min-height:60px;padding-top:9px!important;margin:10px 0 0!important;
+  }
+  html.ui221:not(.mobile149o) #shop#shop.open .storeInventory b small{display:block;margin:2px 0!important;line-height:1.4}
+  html.ui221:not(.mobile149o) #shop#shop.open .storeInventory>div{margin:0!important;gap:5px!important}
+  html.ui221:not(.mobile149o) #shop#shop.open .storeInventory :is(button,.emptyGear):not(#itemHud160 *){width:45px!important;height:45px!important;flex:0 0 45px!important}
+  html.ui221:not(.mobile149o) #shop#shop.open #itemHud160 {justify-content:center!important;background:transparent!important;border-color:var(--u-line)!important;color:var(--u-sub)!important}
+  html.ui221:not(.mobile149o) #shop#shop.open .storeBody {grid-template-columns:minmax(0,1fr) minmax(278px,31%)!important}
+  html.ui221:not(.mobile149o) #shop#shop.open .storeCard small {white-space:normal!important;text-overflow:ellipsis;overflow:hidden;display:-webkit-box!important;-webkit-line-clamp:3;-webkit-box-orient:vertical;max-height:4.5em!important}
+}
+@media(prefers-reduced-motion:reduce){
+ html.ui221 :is(#equipmentBook171,#settings21,#trainingPanel176,#matchBoard,#shop) :is(button,input,select,.st21box){transition:none!important;animation:none!important}
+}

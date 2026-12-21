@@ -1,0 +1,722 @@
+{
+  "schema": 1,
+  "id": "PERF253-b4",
+  "version": "2.5.2",
+  "status": "draft",
+  "scope": [
+    {
+      "category": "pc-performance",
+      "targets": [
+        "dukeTrial",
+        "regular"
+      ],
+      "requirements": [
+        "PERF253-01",
+        "PERF253-02"
+      ]
+    }
+  ],
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3",
+    "coreSHA256": "47f7fa8ba07f5f66d86eb91498e04c8fa5f3c52caee406ca4483beece56fb7bd",
+    "configSHA256": "25a93be404d2a764d70047bd5dd082f8be3e43a7c55392c946b2f4a96219361a",
+    "manifestSHA256": "c6130d1f44b784dbbdc9f712ca09af34bb23bbf039ea0f7c489b5279d765df01",
+    "inventorySHA256": "c55ebd98e191a01eb0fe9df2304c47974dad8f2ffd902df8f28ef6632cc0bbe8",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "op250-v1-47f7fa8ba07f5f66-25a93be404d2a764"
+  },
+  "cases": [
+    {
+      "id": "pc-performance/dukeTrial/opening-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "dukeTrial",
+      "surface": "opening-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "159.0.4402.72"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/comparison.json",
+          "sha256": "94d9ceb39099dc7249a08ecb5ca20e63fe6c4c2f5886472b36a232bdea7b644a",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/trial/normal/report.json",
+          "sha256": "c8e587c108a7a86442dc62b020dc4b7fa2f404937290daf9450f5bdf9fea72aa",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/trial/visual/report.json",
+          "sha256": "b3c9df87f71fcc6deae076e4b53b0838ed0076e9bd630f6009820e654516b33e",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/dukeTrial/walking-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "dukeTrial",
+      "surface": "walking-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "159.0.4402.72"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/comparison.json",
+          "sha256": "94d9ceb39099dc7249a08ecb5ca20e63fe6c4c2f5886472b36a232bdea7b644a",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/trial/normal/report.json",
+          "sha256": "c8e587c108a7a86442dc62b020dc4b7fa2f404937290daf9450f5bdf9fea72aa",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/trial/visual/report.json",
+          "sha256": "b3c9df87f71fcc6deae076e4b53b0838ed0076e9bd630f6009820e654516b33e",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/dukeTrial/first-use-effects/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "dukeTrial",
+      "surface": "first-use-effects",
+      "device": "pc-hardware",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "159.0.4402.72"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/comparison.json",
+          "sha256": "94d9ceb39099dc7249a08ecb5ca20e63fe6c4c2f5886472b36a232bdea7b644a",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/trial/normal/report.json",
+          "sha256": "c8e587c108a7a86442dc62b020dc4b7fa2f404937290daf9450f5bdf9fea72aa",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/trial/visual/report.json",
+          "sha256": "b3c9df87f71fcc6deae076e4b53b0838ed0076e9bd630f6009820e654516b33e",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "image",
+          "path": "reports/perf253/b4/trial/visual/q0.png",
+          "sha256": "b025cc2567b3efc7a187d4ad8fc6c83be7bd6281d44c21982ac29701ee93df5f",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/parity.json",
+          "sha256": "a8bde5c98b34d223592e0fb74092ef35ead49660a1e191503e99a0ba021f849b",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/dukeTrial/resource-lifecycle/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "dukeTrial",
+      "surface": "resource-lifecycle",
+      "device": "pc-hardware",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "159.0.4402.72"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/comparison.json",
+          "sha256": "94d9ceb39099dc7249a08ecb5ca20e63fe6c4c2f5886472b36a232bdea7b644a",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/trial/normal/report.json",
+          "sha256": "c8e587c108a7a86442dc62b020dc4b7fa2f404937290daf9450f5bdf9fea72aa",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/trial/visual/report.json",
+          "sha256": "b3c9df87f71fcc6deae076e4b53b0838ed0076e9bd630f6009820e654516b33e",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/regular/opening-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "regular",
+      "surface": "opening-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "159.0.4402.72"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/comparison.json",
+          "sha256": "94d9ceb39099dc7249a08ecb5ca20e63fe6c4c2f5886472b36a232bdea7b644a",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/regular/report.json",
+          "sha256": "a7a18ac55e36f1926b7c8a591d2e9afd816aab68f6eb08cf92a8375e44276149",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/repeat1/report.json",
+          "sha256": "0e5d93ae0e0e930bdea4e5f7328eb066152baa9c54a4bd97025bd5631c32b786",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/repeat2/report.json",
+          "sha256": "b579959bc1a54f4f3d642de6e6dd5579c9b672f611445ad7b5903423e22b6180",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/regular/walking-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "regular",
+      "surface": "walking-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "159.0.4402.72"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/comparison.json",
+          "sha256": "94d9ceb39099dc7249a08ecb5ca20e63fe6c4c2f5886472b36a232bdea7b644a",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/regular/report.json",
+          "sha256": "a7a18ac55e36f1926b7c8a591d2e9afd816aab68f6eb08cf92a8375e44276149",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/repeat1/report.json",
+          "sha256": "0e5d93ae0e0e930bdea4e5f7328eb066152baa9c54a4bd97025bd5631c32b786",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/repeat2/report.json",
+          "sha256": "b579959bc1a54f4f3d642de6e6dd5579c9b672f611445ad7b5903423e22b6180",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/regular/first-use-effects/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "regular",
+      "surface": "first-use-effects",
+      "device": "pc-hardware",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "159.0.4402.72"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/comparison.json",
+          "sha256": "94d9ceb39099dc7249a08ecb5ca20e63fe6c4c2f5886472b36a232bdea7b644a",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/regular/report.json",
+          "sha256": "a7a18ac55e36f1926b7c8a591d2e9afd816aab68f6eb08cf92a8375e44276149",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/repeat1/report.json",
+          "sha256": "0e5d93ae0e0e930bdea4e5f7328eb066152baa9c54a4bd97025bd5631c32b786",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/repeat2/report.json",
+          "sha256": "b579959bc1a54f4f3d642de6e6dd5579c9b672f611445ad7b5903423e22b6180",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "image",
+          "path": "reports/perf253/b4/regular/combat.png",
+          "sha256": "f9aa4b5be89e9f2d3b85d32c7835b70e31fc59dcbb87c2bfaae196a2cf705994",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/parity.json",
+          "sha256": "a8bde5c98b34d223592e0fb74092ef35ead49660a1e191503e99a0ba021f849b",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/regular/resource-lifecycle/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "regular",
+      "surface": "resource-lifecycle",
+      "device": "pc-hardware",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "159.0.4402.72"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/comparison.json",
+          "sha256": "94d9ceb39099dc7249a08ecb5ca20e63fe6c4c2f5886472b36a232bdea7b644a",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/regular/report.json",
+          "sha256": "a7a18ac55e36f1926b7c8a591d2e9afd816aab68f6eb08cf92a8375e44276149",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/repeat1/report.json",
+          "sha256": "0e5d93ae0e0e930bdea4e5f7328eb066152baa9c54a4bd97025bd5631c32b786",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        },
+        {
+          "kind": "report",
+          "path": "reports/perf253/b4/repeat2/report.json",
+          "sha256": "b579959bc1a54f4f3d642de6e6dd5579c9b672f611445ad7b5903423e22b6180",
+          "runtimeSHA256": "7507cac27c49f2f50a9c9ee09499bbe2bd86137d69fdae8c9737db5dc268d3f3"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Windows Edge 无头硬件渲染，关闭扬声器输出。音频只验证解码、调用和停止计数，未进行主观听测。未测安装包宿主、Android 真机或公网联机。",
+    "试炼从正常入口进入。首 Q 观察窗口为事件前 80 ms 至后 1800 ms，含首次施法和命中。基线 normal 与候选 normal 同条件，trace、first 和 visual 分别为额外 GPU、CPU 和截图复查。开局与走动按对局时间 0.2–3 和 3–10 秒记录。",
+    "5V5 为快速演习入口，固定阵容、出生区走动，随后测试夹具将十名干员集中到中路交战 8 秒。各三轮取中位数，AI 时序与命中量会波动。额外的贴图跟踪轮不参与性能中位数。团战仍有长帧，无法据此保证固定帧率。",
+    "资源检查覆盖退出后的特效、音源和预热资源计数，未做长时间多局显存压力测试。"
+  ],
+  "measurements": {
+    "trial": {
+      "base": [
+        {
+          "lab": "normal",
+          "firstQ": 143.6,
+          "secondQ": 19,
+          "longFirst": 4,
+          "opening": {
+            "n": 150,
+            "p95": 22.4,
+            "max": 77.1
+          },
+          "walk": {
+            "n": 395,
+            "p95": 18.6,
+            "max": 19.9
+          },
+          "stunEvents": 9
+        },
+        {
+          "lab": "trace",
+          "firstQ": 162.5,
+          "secondQ": 18.7,
+          "longFirst": 4,
+          "opening": {
+            "n": 148,
+            "p95": 23.1,
+            "max": 79.6
+          },
+          "walk": {
+            "n": 397,
+            "p95": 18.4,
+            "max": 18.8
+          },
+          "stunEvents": 9
+        },
+        {
+          "lab": "first",
+          "firstQ": 164.1,
+          "secondQ": 19.3,
+          "longFirst": 4,
+          "opening": {
+            "n": 148,
+            "p95": 19.4,
+            "max": 592.5
+          },
+          "walk": {
+            "n": 399,
+            "p95": 18.3,
+            "max": 21.6
+          },
+          "stunEvents": 9
+        }
+      ],
+      "candidate": [
+        {
+          "lab": "normal",
+          "firstQ": 19.4,
+          "secondQ": 19.1,
+          "longFirst": 0,
+          "opening": {
+            "n": 147,
+            "p95": 21.8,
+            "max": 77.6
+          },
+          "walk": {
+            "n": 396,
+            "p95": 18.5,
+            "max": 19.3
+          },
+          "warm": {
+            "warm": "ready",
+            "began": 1456.6000000238419,
+            "done": 1748.4000000059605,
+            "filtered": 2,
+            "stun": true
+          },
+          "stunEvents": 9
+        },
+        {
+          "lab": "visual",
+          "firstQ": 22.3,
+          "secondQ": 18.7,
+          "longFirst": 0,
+          "opening": {
+            "n": 148,
+            "p95": 21.3,
+            "max": 77.7
+          },
+          "walk": {
+            "n": 396,
+            "p95": 18.5,
+            "max": 19.6
+          },
+          "warm": {
+            "warm": "ready",
+            "began": 1347.9000000059605,
+            "done": 1599.300000011921,
+            "filtered": 2,
+            "stun": true
+          },
+          "stunEvents": 9,
+          "exit": {
+            "effects": 0,
+            "playing": 0
+          }
+        }
+      ]
+    },
+    "pc": {
+      "base": {
+        "runs": [
+          {
+            "lab": "regular",
+            "hits": 178,
+            "attacking": 8,
+            "opening": {
+              "p95": 18.8,
+              "p99": 19.4,
+              "max": 19.8,
+              "over33": 0,
+              "mean": 17.64
+            },
+            "walk": {
+              "p95": 18.7,
+              "p99": 22.9,
+              "max": 34.1,
+              "over33": 1,
+              "mean": 17.68
+            },
+            "combat": {
+              "p95": 36.2,
+              "p99": 60.7,
+              "max": 94.7,
+              "over33": 24,
+              "mean": 20.71
+            }
+          },
+          {
+            "lab": "repeat1",
+            "hits": 161,
+            "attacking": 9,
+            "opening": {
+              "p95": 18.9,
+              "p99": 19.5,
+              "max": 33.4,
+              "over33": 1,
+              "mean": 17.71
+            },
+            "walk": {
+              "p95": 19,
+              "p99": 23.6,
+              "max": 35.7,
+              "over33": 1,
+              "mean": 17.79
+            },
+            "combat": {
+              "p95": 35.2,
+              "p99": 53.5,
+              "max": 82.8,
+              "over33": 26,
+              "mean": 20.39
+            }
+          },
+          {
+            "lab": "repeat2",
+            "hits": 180,
+            "attacking": 9,
+            "opening": {
+              "p95": 18.8,
+              "p99": 19.4,
+              "max": 22,
+              "over33": 0,
+              "mean": 17.65
+            },
+            "walk": {
+              "p95": 18.7,
+              "p99": 21.2,
+              "max": 32.8,
+              "over33": 0,
+              "mean": 17.69
+            },
+            "combat": {
+              "p95": 35.8,
+              "p99": 49.4,
+              "max": 79.5,
+              "over33": 23,
+              "mean": 20.31
+            }
+          }
+        ],
+        "median": {
+          "opening": {
+            "p95": 18.8,
+            "p99": 19.4,
+            "max": 22,
+            "over33": 0,
+            "mean": 17.65
+          },
+          "walk": {
+            "p95": 18.7,
+            "p99": 22.9,
+            "max": 34.1,
+            "over33": 1,
+            "mean": 17.69
+          },
+          "combat": {
+            "p95": 35.8,
+            "p99": 53.5,
+            "max": 82.8,
+            "over33": 24,
+            "mean": 20.39
+          }
+        },
+        "newTextures": 110,
+        "projectileUploads": 9
+      },
+      "candidate": {
+        "runs": [
+          {
+            "lab": "regular",
+            "hits": 176,
+            "attacking": 9,
+            "opening": {
+              "p95": 18.9,
+              "p99": 19.7,
+              "max": 26.7,
+              "over33": 0,
+              "mean": 17.69
+            },
+            "walk": {
+              "p95": 18.9,
+              "p99": 19.6,
+              "max": 41.4,
+              "over33": 1,
+              "mean": 17.75
+            },
+            "combat": {
+              "p95": 34.8,
+              "p99": 68,
+              "max": 86.7,
+              "over33": 22,
+              "mean": 20.18
+            },
+            "batch": {
+              "count": 152,
+              "bytes": 31867388,
+              "elapsed": 96.30000001192093
+            }
+          },
+          {
+            "lab": "repeat1",
+            "hits": 176,
+            "attacking": 9,
+            "opening": {
+              "p95": 19.1,
+              "p99": 23.2,
+              "max": 25.6,
+              "over33": 0,
+              "mean": 17.66
+            },
+            "walk": {
+              "p95": 19,
+              "p99": 19.6,
+              "max": 42.1,
+              "over33": 1,
+              "mean": 17.78
+            },
+            "combat": {
+              "p95": 34.8,
+              "p99": 54.4,
+              "max": 95,
+              "over33": 23,
+              "mean": 20.23
+            },
+            "batch": {
+              "count": 152,
+              "bytes": 31867388,
+              "elapsed": 109.80000001192093
+            }
+          },
+          {
+            "lab": "repeat2",
+            "hits": 159,
+            "attacking": 9,
+            "opening": {
+              "p95": 18.8,
+              "p99": 23.2,
+              "max": 28.1,
+              "over33": 0,
+              "mean": 17.71
+            },
+            "walk": {
+              "p95": 18.7,
+              "p99": 19.5,
+              "max": 44.4,
+              "over33": 1,
+              "mean": 17.75
+            },
+            "combat": {
+              "p95": 32.2,
+              "p99": 53.4,
+              "max": 105.8,
+              "over33": 18,
+              "mean": 19.82
+            },
+            "batch": {
+              "count": 152,
+              "bytes": 31867388,
+              "elapsed": 106.40000000596046
+            },
+            "released": true
+          }
+        ],
+        "median": {
+          "opening": {
+            "p95": 18.9,
+            "p99": 23.2,
+            "max": 26.7,
+            "over33": 0,
+            "mean": 17.69
+          },
+          "walk": {
+            "p95": 18.9,
+            "p99": 19.6,
+            "max": 42.1,
+            "over33": 1,
+            "mean": 17.75
+          },
+          "combat": {
+            "p95": 34.8,
+            "p99": 54.4,
+            "max": 95,
+            "over33": 22,
+            "mean": 20.18
+          }
+        },
+        "newTextures": 76,
+        "projectileUploads": 1
+      }
+    }
+  },
+  "observation": "核对血雾画面、普攻命中、伤害与眩晕事件、5V5 状态栏和特效。仅记录性能采样及对应退场检查，不作为正式发布审批。"
+}

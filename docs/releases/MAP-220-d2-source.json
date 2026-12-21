@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "version": "2.0.13",
+  "build": "ark-moba-release-213",
+  "previewId": "MAP-220",
+  "preview": true,
+  "formalRelease": false,
+  "mutableDevelopment": false,
+  "createdAt": "2026-12-12T13:30:08.008Z",
+  "game": ".local/duel220/d2/game",
+  "runtime": "duel220-d2-5c5e339e670e147f.js",
+  "runtimeSHA256": "5c5e339e670e147fff902406b91efa4dcbba2000d92ed6b36c36889744f151bd",
+  "bootstrap": "duel220-bootstrap-d2.js",
+  "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+  "configSHA256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd",
+  "roots": {
+    "moba_single.html": {
+      "bytes": 922005,
+      "sha256": "386a987eb2d74a00419115de8a29e3947e88a377ca6ea5a0b3c539dd4357a951"
+    },
+    "lan-server.cjs": {
+      "bytes": 99649,
+      "sha256": "e4d749622edfc3223535e8eb92e19e5ea45f5308882802ee8f631206de99b909"
+    },
+    "lan-core.cjs": {
+      "bytes": 1066358,
+      "sha256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223"
+    },
+    "lan-config.json": {
+      "bytes": 34250687,
+      "sha256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd"
+    },
+    "PRTS地图编辑器.html": {
+      "bytes": 4854361,
+      "sha256": "6aa7bd87ef25612b1b6c0ff76ec0dd1ebf2206095902a35020c34c87c681f72c"
+    },
+    "editor-map.js": {
+      "bytes": 59,
+      "sha256": "d77f8ee35df047e201dacf434a5e3c5a42510340ac0ed4bd8baa0cab6cf3c934"
+    },
+    "assets-manifest.json": {
+      "bytes": 438025,
+      "sha256": "cdf558c589a437b04797472f69e3c23c2ba302e4f3791590ae3ae710100ee115"
+    },
+    "地图工作室说明.txt": {
+      "bytes": 1917,
+      "sha256": "b6d518289d84206360c5114980072a5bfbb0cc0ac329480304a73b663fdfd771"
+    }
+  },
+  "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+  "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+  "capability": "wall213-v1-f36695259beab3a4-2d1eb0d3b70a1638",
+  "assets": 3798,
+  "assetBytes": 574796490,
+  "fileInventorySHA256": "487cbaec8b39dc1cb93bba09120b0515ad4f86a463fd302101cb329d79334d68",
+  "inherited": {
+    "version": "2.0.13",
+    "source": "docs/releases/PERF-218-l7-source.json",
+    "sourceSHA256": "9968dd3e9cef913aa42d0935c04328fa5c51b43beece8819209930cae17a5417",
+    "inventory": "docs/releases/PERF-218-l7-files.json",
+    "inventorySHA256": "d996a68cb7d17dbfa450dda332f938047bdb04b36b72dbb56b93678c069d761b"
+  },
+  "sourceBuildInputs": {
+    "tools/build-duel220.cjs": "aeb8c093e70c622fc90c5e530b73b2255a894b12bf5bde3393f271269e9fb58d",
+    "tools/start-duel220.cjs": "616d0d274f08e6616e6a47fe014a4ebda41a5e6aa4b17b0e6e868fc6591f3733",
+    "tools/play-duel220.cjs": "49f9f41bf25c363b885f634bdfdc632108a17bc59c440a9af0ba57af72ea352f",
+    "art-source/map220/patch.cjs": "d2fa6bc3cd2eb8f9f18078c1ceb9d0d7799c1775567913a70d9ce677135194fd",
+    "art-source/map220/paving.js": "0e255f064a29d18d64a7d3c40c42d06d5ba071a747113257ae496a89a8ac2dc6",
+    "art-source/map220/gardens.js": "7a2b83b3f59d69682ec3d650f2d771d18cce9e56696926b25e90eee417dcecbf",
+    "art-source/map220/skycity.js": "fb2368a2eb392c62c09165ee8a937f765bb29bbdfcb8fc6a32935445321509ab",
+    "art-source/map220/chapels.js": "8e0b42d1b196bc1fc591d1cf8a8fd9a4fdd6dee47dc03e5bd04265c6a9337342",
+    "art-source/map220/scene.js": "eb7044c3ac44179c936d1ce71b8a863096223cdd8804bb95c432ddba9aaf6201"
+  },
+  "mapArt": {
+    "id": "laterano216",
+    "name": "拉特兰·天律长廊 1V1",
+    "parent": "prts-duel149h",
+    "layoutChanged": false,
+    "duelSHA256": "87c9f5d50bb560cd161730989d3f5962eb512f9476e1e4ca15fe9609948c4a8c",
+    "duelSolidsSHA256": "1963d728956a3c50274d0a11efd9cb43bed3d134414820728f4987fea4cf8230"
+  }
+}

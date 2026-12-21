@@ -1,0 +1,821 @@
+{
+  "schema": 1,
+  "id": "MAP-220-d3",
+  "version": "2.0.13",
+  "status": "draft",
+  "fingerprint": {
+    "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8",
+    "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+    "configSHA256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd",
+    "manifestSHA256": "66bcc2df213e32d8576fe5166b2a7fd1aa843e87488ad20a3e80e6944ac0a2c9",
+    "inventorySHA256": "1a4e888b93d207f1ad5e09f6c0a84666149a3787ad3f866960f29ef861573390",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "wall213-v1-f36695259beab3a4-2d1eb0d3b70a1638"
+  },
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "scope": [
+    {
+      "category": "ui-layout",
+      "targets": [
+        "duel-battlefield",
+        "overhead"
+      ],
+      "requirements": [
+        "MAP-220-01"
+      ]
+    },
+    {
+      "category": "rules",
+      "targets": [
+        "map-integrity"
+      ],
+      "requirements": [
+        "MAP-220-02"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "ui-layout/duel-battlefield/normal-entry/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "renderer": "Edge / NVIDIA D3D11",
+        "trace": "训练营按钮进入，正常打开兵线，测试接口移动本方干员至中央。"
+      },
+      "evidence": [
+        {
+          "path": "reports/duel220/d3/views/pc-prts/browser.json",
+          "sha256": "319fd5e4ab5abc32cdcf53040bf468a8cbf535d18cc2e1170da72e1e415c98ea",
+          "kind": "report",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/pc-prts/01-spawn.png",
+          "sha256": "d47e1778b4139b6a2da472385e9bd3c8e564bf249bab6c62caa3b8aff624197f",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/pc-prts/02-center.png",
+          "sha256": "5fd9bf24d0f67f0648f0817318fa10bff0249a6c37c17d82353f691d81fbbf70",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/smoke.json",
+          "sha256": "64a0f9b157e5c539bb7d2d66e99d8ba945ca3eec9393aff6951c56271d633362",
+          "kind": "report",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/duel-wave.png",
+          "sha256": "af19a36bad68d8d3ffb84eda00be98cf779161f353aaa4d1a9d68741e36f19b4",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "已核对出生点与中路交兵，英雄及血条可辨，装饰不遮挡角色，侧草与战斗区分隔。"
+      }
+    },
+    {
+      "id": "ui-layout/duel-battlefield/normal-entry/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "renderer": "Edge / NVIDIA D3D11",
+        "trace": "训练营按钮进入，正常打开兵线，测试接口移动本方干员至中央。"
+      },
+      "evidence": [
+        {
+          "path": "reports/duel220/d3/views/pc-industrial/browser.json",
+          "sha256": "431743de673f097fb12746da353bd297100871f4d2c1541dc5474672c322c9c3",
+          "kind": "report",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/pc-industrial/01-spawn.png",
+          "sha256": "59510586254881126cf5d0bb4f1eb9f289f028b835dd4b72b63df9266096586a",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/pc-industrial/02-center.png",
+          "sha256": "44f67d841fb0042292056f359e4baa50a1e89f8ffe4d0a8bca8c24ff6e205bb4",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "已核对出生点与中路交兵，英雄及血条可辨，装饰不遮挡角色，侧草与战斗区分隔。"
+      }
+    },
+    {
+      "id": "ui-layout/duel-battlefield/normal-entry/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "renderer": "Edge / NVIDIA D3D11",
+        "trace": "训练营按钮进入，正常打开兵线，测试接口移动本方干员至中央。"
+      },
+      "evidence": [
+        {
+          "path": "reports/duel220/d3/views/pc-champion/browser.json",
+          "sha256": "95d4fed553cbe3db0214708f5eeeed42d6a3138db8e5a5a04d91fcf8e8d8cc8e",
+          "kind": "report",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/pc-champion/01-spawn.png",
+          "sha256": "d2aab85fed542409d3a3b4e4fe8bed2b1f9244c3c417f92cd61b9257dbcd2ed7",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/pc-champion/02-center.png",
+          "sha256": "39cfe3acd7ee72a0bf9125ad0fa40cf60b2c5ebd235c01dd7d22d3ead3850f32",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "已核对出生点与中路交兵，英雄及血条可辨，装饰不遮挡角色，侧草与战斗区分隔。"
+      }
+    },
+    {
+      "id": "ui-layout/duel-battlefield/normal-entry/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "renderer": "Edge / NVIDIA D3D11",
+        "trace": "训练营按钮进入，正常打开兵线，测试接口移动本方干员至中央。"
+      },
+      "evidence": [
+        {
+          "path": "reports/duel220/d3/views/mobile-prts/browser.json",
+          "sha256": "62c90a52ac826a27bfffe1fe60faa9384f7a0a44523f8cb2e9d9478d4aedc26b",
+          "kind": "report",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/mobile-prts/01-spawn.png",
+          "sha256": "66f92754424fb6de63bf058bd411ac58d48b162bc7ef75f5c8c9c65e47976ec7",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/mobile-prts/02-center.png",
+          "sha256": "79172920a9ae81b897c812b578782024e05ccc1041a5ff94c2a21019ddd2014b",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "已核对出生点与中路交兵，英雄及血条可辨，装饰不遮挡角色，侧草与战斗区分隔。"
+      }
+    },
+    {
+      "id": "ui-layout/duel-battlefield/normal-entry/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "renderer": "Edge / NVIDIA D3D11",
+        "trace": "训练营按钮进入，正常打开兵线，测试接口移动本方干员至中央。"
+      },
+      "evidence": [
+        {
+          "path": "reports/duel220/d3/views/mobile-industrial/browser.json",
+          "sha256": "2db7f7c74bd00b39d414efee8f5e7a798de57985a19c0afa995d10ccff09ddd2",
+          "kind": "report",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/mobile-industrial/01-spawn.png",
+          "sha256": "280d9e952be1138d94c7a6347eec80d8fab443366590f4b5c6217bbcbf2fcf72",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/mobile-industrial/02-center.png",
+          "sha256": "377c9f73f936b1964bdd282a93aa20af5688bc797390d2de19d12d9c9dda678f",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "已核对出生点与中路交兵，英雄及血条可辨，装饰不遮挡角色，侧草与战斗区分隔。"
+      }
+    },
+    {
+      "id": "ui-layout/duel-battlefield/normal-entry/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "renderer": "Edge / NVIDIA D3D11",
+        "trace": "训练营按钮进入，正常打开兵线，测试接口移动本方干员至中央。"
+      },
+      "evidence": [
+        {
+          "path": "reports/duel220/d3/views/mobile-champion/browser.json",
+          "sha256": "eef2b26ed16c895deb227673a4af50148d94f4f61a93bca02566e908b826eb54",
+          "kind": "report",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/mobile-champion/01-spawn.png",
+          "sha256": "d526c42f1df879635ac75420f67a5731c18e374f2fa9234de46474790742cf43",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/mobile-champion/02-center.png",
+          "sha256": "2db1305a70e1458e0a2ff95c5456cd093f8786e201f260e9a81b1bdb33a8bb40",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "已核对出生点与中路交兵，英雄及血条可辨，装饰不遮挡角色，侧草与战斗区分隔。"
+      }
+    },
+    {
+      "id": "ui-layout/duel-battlefield/scale-and-overlap/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "renderer": "Edge / NVIDIA D3D11",
+        "trace": "训练营按钮进入，正常打开兵线，测试接口移动本方干员至中央。"
+      },
+      "evidence": [
+        {
+          "path": "reports/duel220/d3/views/pc-prts/browser.json",
+          "sha256": "319fd5e4ab5abc32cdcf53040bf468a8cbf535d18cc2e1170da72e1e415c98ea",
+          "kind": "report",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/pc-prts/01-spawn.png",
+          "sha256": "d47e1778b4139b6a2da472385e9bd3c8e564bf249bab6c62caa3b8aff624197f",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/pc-prts/02-center.png",
+          "sha256": "5fd9bf24d0f67f0648f0817318fa10bff0249a6c37c17d82353f691d81fbbf70",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/smoke.json",
+          "sha256": "64a0f9b157e5c539bb7d2d66e99d8ba945ca3eec9393aff6951c56271d633362",
+          "kind": "report",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/duel-wave.png",
+          "sha256": "af19a36bad68d8d3ffb84eda00be98cf779161f353aaa4d1a9d68741e36f19b4",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "已核对出生点与中路交兵，英雄及血条可辨，装饰不遮挡角色，侧草与战斗区分隔。"
+      }
+    },
+    {
+      "id": "ui-layout/duel-battlefield/scale-and-overlap/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "renderer": "Edge / NVIDIA D3D11",
+        "trace": "训练营按钮进入，正常打开兵线，测试接口移动本方干员至中央。"
+      },
+      "evidence": [
+        {
+          "path": "reports/duel220/d3/views/pc-industrial/browser.json",
+          "sha256": "431743de673f097fb12746da353bd297100871f4d2c1541dc5474672c322c9c3",
+          "kind": "report",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/pc-industrial/01-spawn.png",
+          "sha256": "59510586254881126cf5d0bb4f1eb9f289f028b835dd4b72b63df9266096586a",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/pc-industrial/02-center.png",
+          "sha256": "44f67d841fb0042292056f359e4baa50a1e89f8ffe4d0a8bca8c24ff6e205bb4",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "已核对出生点与中路交兵，英雄及血条可辨，装饰不遮挡角色，侧草与战斗区分隔。"
+      }
+    },
+    {
+      "id": "ui-layout/duel-battlefield/scale-and-overlap/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "renderer": "Edge / NVIDIA D3D11",
+        "trace": "训练营按钮进入，正常打开兵线，测试接口移动本方干员至中央。"
+      },
+      "evidence": [
+        {
+          "path": "reports/duel220/d3/views/pc-champion/browser.json",
+          "sha256": "95d4fed553cbe3db0214708f5eeeed42d6a3138db8e5a5a04d91fcf8e8d8cc8e",
+          "kind": "report",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/pc-champion/01-spawn.png",
+          "sha256": "d2aab85fed542409d3a3b4e4fe8bed2b1f9244c3c417f92cd61b9257dbcd2ed7",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/pc-champion/02-center.png",
+          "sha256": "39cfe3acd7ee72a0bf9125ad0fa40cf60b2c5ebd235c01dd7d22d3ead3850f32",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "已核对出生点与中路交兵，英雄及血条可辨，装饰不遮挡角色，侧草与战斗区分隔。"
+      }
+    },
+    {
+      "id": "ui-layout/duel-battlefield/scale-and-overlap/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "renderer": "Edge / NVIDIA D3D11",
+        "trace": "训练营按钮进入，正常打开兵线，测试接口移动本方干员至中央。"
+      },
+      "evidence": [
+        {
+          "path": "reports/duel220/d3/views/mobile-prts/browser.json",
+          "sha256": "62c90a52ac826a27bfffe1fe60faa9384f7a0a44523f8cb2e9d9478d4aedc26b",
+          "kind": "report",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/mobile-prts/01-spawn.png",
+          "sha256": "66f92754424fb6de63bf058bd411ac58d48b162bc7ef75f5c8c9c65e47976ec7",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/mobile-prts/02-center.png",
+          "sha256": "79172920a9ae81b897c812b578782024e05ccc1041a5ff94c2a21019ddd2014b",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "已核对出生点与中路交兵，英雄及血条可辨，装饰不遮挡角色，侧草与战斗区分隔。"
+      }
+    },
+    {
+      "id": "ui-layout/duel-battlefield/scale-and-overlap/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "renderer": "Edge / NVIDIA D3D11",
+        "trace": "训练营按钮进入，正常打开兵线，测试接口移动本方干员至中央。"
+      },
+      "evidence": [
+        {
+          "path": "reports/duel220/d3/views/mobile-industrial/browser.json",
+          "sha256": "2db7f7c74bd00b39d414efee8f5e7a798de57985a19c0afa995d10ccff09ddd2",
+          "kind": "report",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/mobile-industrial/01-spawn.png",
+          "sha256": "280d9e952be1138d94c7a6347eec80d8fab443366590f4b5c6217bbcbf2fcf72",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/mobile-industrial/02-center.png",
+          "sha256": "377c9f73f936b1964bdd282a93aa20af5688bc797390d2de19d12d9c9dda678f",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "已核对出生点与中路交兵，英雄及血条可辨，装饰不遮挡角色，侧草与战斗区分隔。"
+      }
+    },
+    {
+      "id": "ui-layout/duel-battlefield/scale-and-overlap/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "renderer": "Edge / NVIDIA D3D11",
+        "trace": "训练营按钮进入，正常打开兵线，测试接口移动本方干员至中央。"
+      },
+      "evidence": [
+        {
+          "path": "reports/duel220/d3/views/mobile-champion/browser.json",
+          "sha256": "eef2b26ed16c895deb227673a4af50148d94f4f61a93bca02566e908b826eb54",
+          "kind": "report",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/mobile-champion/01-spawn.png",
+          "sha256": "d526c42f1df879635ac75420f67a5731c18e374f2fa9234de46474790742cf43",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        },
+        {
+          "path": "reports/duel220/d3/views/mobile-champion/02-center.png",
+          "sha256": "2db1305a70e1458e0a2ff95c5456cd093f8786e201f260e9a81b1bdb33a8bb40",
+          "kind": "image",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "已核对出生点与中路交兵，英雄及血条可辨，装饰不遮挡角色，侧草与战斗区分隔。"
+      }
+    },
+    {
+      "id": "ui-layout/duel-battlefield/keyboard-and-touch/pc/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duel-battlefield/keyboard-and-touch/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duel-battlefield/keyboard-and-touch/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duel-battlefield/keyboard-and-touch/mobile-simulated/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duel-battlefield/keyboard-and-touch/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duel-battlefield/keyboard-and-touch/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/normal-entry/pc/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/normal-entry/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/normal-entry/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/normal-entry/mobile-simulated/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/normal-entry/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/normal-entry/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/scale-and-overlap/pc/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/scale-and-overlap/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/scale-and-overlap/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/scale-and-overlap/mobile-simulated/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/scale-and-overlap/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/scale-and-overlap/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/keyboard-and-touch/pc/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/keyboard-and-touch/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/keyboard-and-touch/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/keyboard-and-touch/mobile-simulated/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/keyboard-and-touch/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/keyboard-and-touch/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/map-integrity/server-core/logic/default",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "theme": "default",
+        "engine": "Node v24.18.0 / local deterministic fixtures without a host"
+      },
+      "evidence": [
+        {
+          "path": "reports/duel220/d3/integrity.json",
+          "sha256": "cb6683be379540e3bea85ceea7301e6913dcadc7563e2d7f9a6e38c2a223e8c1",
+          "kind": "report",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        }
+      ]
+    },
+    {
+      "id": "rules/map-integrity/embedded-core/logic/default",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "theme": "default",
+        "engine": "Node v24.18.0 / local deterministic fixtures without a host"
+      },
+      "evidence": [
+        {
+          "path": "reports/duel220/d3/integrity.json",
+          "sha256": "cb6683be379540e3bea85ceea7301e6913dcadc7563e2d7f9a6e38c2a223e8c1",
+          "kind": "report",
+          "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+        }
+      ]
+    },
+    {
+      "id": "rules/map-integrity/rank-growth/logic/default",
+      "status": "not_run",
+      "environment": {
+        "device": "logic",
+        "theme": "default"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/map-integrity/invalid-and-interrupted-input/logic/default",
+      "status": "not_run",
+      "environment": {
+        "device": "logic",
+        "theme": "default"
+      },
+      "evidence": []
+    }
+  ],
+  "limitations": [
+    "独立本机预览，没有发布、监听服务、进行真实双人联网或真机测试。",
+    "俯视与斜视图使用临时正交相机，单独复核，不冒充正常操作入口。",
+    "模拟触屏使用桌面 Edge，训练营对位使用测试接口。未全面覆盖键盘和触屏操作、等级成长与异常输入。",
+    "帧间隔只取电脑端开场出兵后 5 秒。不能代表持续交战、5V5 或联机表现。"
+  ],
+  "inspection": {
+    "notes": "实拍已查看。正俯视与斜视可见双圣堂、星盘、双草、双塔、云海和桥面，特写可见花台和两端色差。",
+    "evidence": [
+      {
+        "path": "reports/duel220/d3/details.json",
+        "sha256": "f6162a511f87971763d6e6d9bbd2f3e857ddf1144597ab640bd66c340952c4b5",
+        "kind": "report",
+        "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+      },
+      {
+        "path": "reports/duel220/d3/overhead.png",
+        "sha256": "98e3971ea34fae63d535c30929efc3bdcacdfac785e6d98af54d663f413f20ae",
+        "kind": "image",
+        "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+      },
+      {
+        "path": "reports/duel220/d3/vista.png",
+        "sha256": "37b8eb148900fb4971390dc0015702f8d20a8fa3b7c32fd6a0afc24fa804dc8d",
+        "kind": "image",
+        "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+      },
+      {
+        "path": "reports/duel220/d3/center.png",
+        "sha256": "ffc6d61a62df1d1714c02efdf3b9a351276e22db856ec0d56421dbb919d30f82",
+        "kind": "image",
+        "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+      },
+      {
+        "path": "reports/duel220/d3/chapel.png",
+        "sha256": "d5534cbc4e8f5cea89982da64b8a688cea8a111264c51fc2fca6073d524e116c",
+        "kind": "image",
+        "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+      },
+      {
+        "path": "reports/duel220/d3/smoke.json",
+        "sha256": "64a0f9b157e5c539bb7d2d66e99d8ba945ca3eec9393aff6951c56271d633362",
+        "kind": "report",
+        "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+      },
+      {
+        "path": "reports/duel220/d3/duel-menu.png",
+        "sha256": "0f51a19cc62a104d4487f999149af1e436b2596b3b58f79c86f27098276fef05",
+        "kind": "image",
+        "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+      },
+      {
+        "path": "reports/duel220/d3/legacy-menu.png",
+        "sha256": "7f86331c653e9d6808f486e1cd7246e4455a71e139e6871b86510a4ab31578d0",
+        "kind": "image",
+        "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+      },
+      {
+        "path": "reports/duel220/d3/sanctuary-menu.png",
+        "sha256": "e637602f16b1acac1e9140b6fa8d8bb621398ef6d6b11ea99d7351e332f5405e",
+        "kind": "image",
+        "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+      }
+    ]
+  }
+}

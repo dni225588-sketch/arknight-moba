@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>特雷西斯 · 普攻特效 | 五款审核预览</title>
+<style>
+:root{color-scheme:dark;--gold:#f1c492;--pale:#fff1dd;--sub:#b9acaa;--line:#493b40;--accent:#e3b47f}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 70% -30%,#4d2526 0,transparent 60%),#120f13;color:#fcf4e8;font-family:'Microsoft YaHei UI','PingFang SC',sans-serif}body:before{content:'';position:fixed;inset:0;z-index:-1;background:repeating-linear-gradient(115deg,transparent 0 53px,#d5a17507 54px 55px)}
+main{max-width:1540px;width:96%;margin:auto;padding:2vh 0}header,.meta,.bar,.switch,.foot,.ctrl,.top,.steps,.tit{display:flex;justify-content:space-between;align-items:center;gap:12px}
+header{padding:3px 0 16px;border-bottom:1px solid var(--line);flex-wrap:wrap}h1{margin:2px 0;font:700 clamp(21px,2.05vw,36px) 'Microsoft YaHei UI';letter-spacing:.06em}h1 span{font-weight:400;color:#dcc9bc;font-size:.8em;letter-spacing:.03em}
+.meta{justify-content:start}.mark{width:62px;height:62px;background:#250f18;border:1px solid #b17d61;overflow:hidden;border-radius:50%;object-fit:cover}
+.over{font-size:12px;color:var(--gold);letter-spacing:.19em}button{color:inherit;font:inherit;cursor:pointer;border:1px solid var(--line);background:#241d22;border-radius:5px;padding:9px 16px;transition:background .12s}button:hover,button:focus-visible{border-color:var(--gold);background:#342428;outline:none}button.active{background:var(--gold);border-color:var(--gold);color:#24161e;font-weight:700}
+.switch,.steps{gap:4px}.bar{font-size:14px;flex-wrap:wrap}.top{padding:14px 0;font-size:13px;color:#d8c8bd}.top span{display:inline-block}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card{display:block;position:relative;padding:0;background:#1e181e;text-align:left;border-radius:7px;overflow:hidden;border-color:#493b40}.card:hover{transform:translateY(-1px)}.card.selected{outline:2px solid var(--tone);outline-offset:-2px}.card canvas,article canvas{display:block;width:100%;height:auto;aspect-ratio:5/3}.card .capt{display:flex;gap:12px;align-items:center;padding:10px 13px;min-height:58px;line-height:1.3}.num{color:var(--tone);font:italic 700 28px Georgia;letter-spacing:.025em}.name{font-size:18px;letter-spacing:.08em;font-weight:bold}.desc,.hint,.foot,.tiny{font-size:12px;color:var(--sub)}.desc{margin-left:auto;text-align:right;line-height:1.55}.seal{position:absolute;right:8px;top:8px;background:#16101ad9;color:#fbe3c6;border:1px solid #dbb780;padding:3px 8px;border-radius:3px;font-size:12px;display:none}.selected .seal{display:block}
+.panel{background:linear-gradient(130deg,#31232a,#1e191f);padding:clamp(15px,1.35vw,24px);display:flex;flex-direction:column;justify-content:space-between;gap:13px;border:1px solid var(--line);border-radius:7px}.tit{color:var(--gold);font-weight:600;font-size:18px}.read{font:14px Consolas,monospace;color:#d2b9a4}.hint{line-height:1.7}.steps>button{flex:1;font:600 14px Arial,sans-serif;padding:9px 4px}.ctrl>button{padding:8px 12px;flex:1;font-size:14px}
+.scrub{position:relative;height:20px;margin:5px 0}.scrub:before{content:'';position:absolute;left:26.5%;top:0;height:20px;width:2px;background:#f8c996;pointer-events:none}input{position:relative;margin:0;accent-color:var(--gold);width:100%;height:20px;cursor:ew-resize}
+.actions{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px}.select{background:#532529;border-color:#af5d54;color:#ffe1bb;font-weight:700}.foot{gap:15px;flex-wrap:wrap;margin-top:16px;line-height:1.6;border-top:1px solid var(--line);padding-top:12px}
+article{display:none}.focus{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(310px,1fr)}.focus article{display:block;grid-row:1/7;border:1px solid var(--line);align-self:start;background:#1c161b}.focus .card canvas,.focus .card .seal{display:none}.focus .card .capt{min-height:45px;padding:6px 12px}.focus .panel{gap:10px}.focus .card.selected{background:#452c31}.titleRow{padding:13px 18px;display:flex;gap:16px;align-items:center}.titleRow .desc{font-size:14px}.focus article canvas{background:#171215}.focus .num{font-size:22px}
+@media(max-width:1120px){.grid:not(.focus){grid-template-columns:repeat(2,minmax(0,1fr))}.desc{font-size:11px}.capt .name{font-size:16px}.grid:not(.focus) .panel{grid-column:2;grid-row:3}.bar .hint{display:none}.focus .card .desc{display:none}}
+@media(max-width:780px){main{width:94%}.grid,.grid:not(.focus){display:flex;flex-direction:column}.grid .panel{order:-1}.focus article{order:-2;position:sticky;top:0;z-index:2}.titleRow .desc{font-size:11px}.mark{width:43px;height:43px}.over{font-size:10px}.top{font-size:12px}.top span:last-child{display:none}.bar{width:100%}.focus .card .desc{display:block}.foot{padding-bottom:40px}.hint{font-size:12px}.panel{padding:13px}.switch button,#intensity{font-size:12px;padding:8px 9px}.bar{gap:5px}}
+</style></head>
+<body><main><header><div class="meta"><img class="mark" alt="" src="__AVATAR__"><div><div class="over">灰烬交汇　/　审核预览 · 未正式发布</div><h1>特雷西斯 <span>　普通攻击特效</span></h1></div></div>
+<div class="bar"><button role="switch" aria-checked="true" id="intensity" class="active" title="切换 70% 实战强度和 100% 原始强度">实战强度　开 · 70%</button><div class="switch"><button id="all" class="active">五款同屏</button><button id="one">单款放大</button></div></div></header>
+<div class="top"><span>点击画面放大查看，按 1–5 切换款式</span><span>2.5.0 本地对局录制　 /　 特雷西斯 → 歌蕾蒂娅　 /　 普攻距离 6.3</span></div>
+<section class="grid" id="grid"><article><canvas width="960" height="576" id="large"></canvas><div class="titleRow" id="detail"></div></article>
+<aside class="panel" id="panel"><div class="tit"><span id="phase">就绪</span><span class="read" id="read">00 / 99</span></div>
+<div><div class="scrub"><input type="range" min="0" max="98" step="1" value="0" id="scrub" aria-label="逐帧查看"></div><div class="steps"><button id="prev" title="上一帧">⟨</button><button id="play">暂停</button><button id="next" title="下一帧">⟩</button><button id="hit">命中帧</button></div></div>
+<div class="steps"><button data-rate=".25">0.25×</button><button data-rate=".5" class="active">0.5×</button><button data-rate="1">原速 1×</button></div>
+<div class="actions"><span id="choice">尚未选定</span><button id="choose" class="select">选定 01 款</button></div>
+<div class="hint" id="msg">选好后把编号发回对话即可。这里仅供比较，选择不会改动游戏。</div>
+</aside></section>
+<div class="foot"><span>空格 播放或暂停　　← / → 逐帧　　H 命中帧　　Esc 五款同屏</span><span>60 帧/秒原始动作 · 静音循环 · 仅替换预览中的普攻刀光与命中特效</span></div>
+</main>
+<script>
+__EFFECTS__
+const scene=__DATA__,images=[],source=__FILES__;
+const cards=[
+ ['绯月','单道绯红弧光','薄刃向下收拢','#ff8f8e'],
+ ['崩岩','黑刃斜劈','落点碎石迸裂','#ff9a60'],
+ ['金律','金色交叉剑芒','两翼向外展开','#ffdc82'],
+ ['叠影','三道暗紫剑痕','沿挥剑方向错开','#d8acff'],
+ ['焚冠','环形火印','五枚火刺升起','#ffb25a']
+];
+const $=id=>document.getElementById(id),pad=n=>('0'+n).slice(-2);
+const buttons=[];let selected=0,chosen=-1,focus=false,playing=true,frame=0,start=0,base=0,speed=.5,ready=false;
+for(let i=0;i<cards.length;i++){
+ const [name,primary,secondary,tone]=cards[i],b=document.createElement('button');
+ b.type='button';b.className='card';b.style.setProperty('--tone',tone);b.setAttribute('aria-label',pad(i+1)+' '+name);
+ b.innerHTML='<canvas width="960" height="576"></canvas><span class="seal">查看中</span><div class="capt"><span class="num">'+pad(i+1)+'</span><span class="name">'+name+'</span><span class="desc">'+primary+'<br>'+secondary+'</span></div>';
+ $('grid').insertBefore(b,$('panel'));buttons.push(b);b.onclick=()=>view(true,i);
+}
+const layer=document.createElement('canvas');layer.width=960;layer.height=576;
+const layerCtx=layer.getContext('2d');layerCtx.setTransform(2,0,0,2,0,0);
+let combatIntensity=true;
+function paint(c,n,f){
+ const ctx=c.getContext('2d');ctx.setTransform(2,0,0,2,0,0);
+ ctx.globalAlpha=1;ctx.drawImage(images[f],0,0);
+ layerCtx.clearRect(0,0,480,288);paint251(layerCtx,n,f,scene);
+ ctx.globalAlpha=combatIntensity?.70:1;ctx.drawImage(layer,0,0,480,288);ctx.globalAlpha=1;
+}
+$('intensity').onclick=()=>{
+ combatIntensity=!combatIntensity;
+ $('intensity').setAttribute('aria-checked',String(combatIntensity));
+ $('intensity').classList.toggle('active',combatIntensity);
+ $('intensity').textContent=combatIntensity?'实战强度　开 · 70%':'实战强度　关 · 100%';
+ show(frame)
+};
+function show(f){
+ if(!ready)return;frame=Math.max(0,Math.min(98,f|0));
+ if(focus)paint($('large'),selected,frame);else buttons.forEach((b,i)=>paint(b.firstChild,i,frame));
+ $('phase').textContent=frame<15?'待机':frame<23?'起剑':frame<26?'挥斩':frame<=29?'命中':frame<58?'收剑':'复位';
+ $('scrub').value=frame;$('read').textContent=pad(frame+1)+' / 99  ·  '+((frame-26)/60).toFixed(2)+' s';
+}
+function view(single,n=selected){
+ selected=n;focus=single;
+ $('grid').classList.toggle('focus',single);$('all').classList.toggle('active',!single);$('one').classList.toggle('active',single);
+ $('detail').innerHTML=buttons[n].lastChild.innerHTML;$('detail').style.setProperty('--tone',cards[n][3]);
+ buttons.forEach((b,i)=>{b.classList.toggle('selected',i===n);b.querySelector('.seal').textContent=i===chosen?'已选定':'查看中'});
+ $('choose').textContent='选定 '+pad(n+1)+' 款';show(frame);
+ if(innerWidth<=780)window.scrollTo({top:0});
+}
+function play(v){
+ playing=v;$('play').textContent=v?'暂停':'播放';base=frame;start=performance.now();
+}
+function seek(f){play(false);show(f)}
+function tick(now){if(playing&&ready){const f=(base+Math.floor((now-start)*.06*speed))%99;if(f!==frame)show(f)}requestAnimationFrame(tick)}
+$('all').onclick=()=>view(false);$('one').onclick=()=>view(true);$('play').onclick=()=>play(!playing);
+$('hit').onclick=()=>seek(scene.impact);$('prev').onclick=()=>seek(frame-1);$('next').onclick=()=>seek(frame+1);$('scrub').oninput=e=>seek(+e.target.value);
+$('choose').onclick=()=>{chosen=selected;const n=pad(chosen+1);$('choice').textContent='已选 '+n+' · '+cards[chosen][0];$('msg').textContent='请把「选 '+n+' 款」发回对话。当前仅在本页标记，尚未改动游戏。';view(focus)};
+const rates=Array.from(document.querySelectorAll('[data-rate]'));
+rates.forEach(b=>b.onclick=()=>{speed=+b.dataset.rate;rates.forEach(x=>x.classList.toggle('active',x===b));play(true)});
+window.addEventListener('keydown',e=>{
+ if(/^[1-5]$/.test(e.key))view(true,+e.key-1);
+ else if(e.key==='Escape')view(false);
+ else if(e.code==='Space')play(!playing);
+ else if(e.key==='ArrowLeft')seek(frame-1);
+ else if(e.key==='ArrowRight')seek(frame+1);
+ else if(e.key.toLowerCase()==='h')seek(26);else return;e.preventDefault();
+});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)play(playing)});
+Promise.all(source.map(async(url,i)=>{let im=new Image();im.src=url;await im.decode();images[i]=im})).then(()=>{
+ ready=true;view(false);show(0);play(true);requestAnimationFrame(tick);document.body.dataset.ready='1';
+}).catch(e=>{$('msg').textContent='载入录制帧失败，请使用完整的本地 HTML 文件。';console.error(e)});
+</script></body></html>
