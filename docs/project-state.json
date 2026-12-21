@@ -35,368 +35,100 @@
   "candidate": {
     "version": "2.5.3",
     "baseVersion": "2.0.3",
-    "tag": "b1",
-    "game": ".local/rel253/b1/game",
-    "source": "docs/releases/2.5.3-source.json",
-    "inventory": "docs/releases/2.5.3-files.json",
-    "sourceSHA256": "e07e407a29dcd9e61e50cd13e45c14fae8780177e8747834cf8ee0b96693f4d5",
-    "inventorySHA256": "cba1065c7730f54f470cc0f0380468d07eb8b1eb16df9779aa6bf15d82851d70",
-    "previousFormal": "docs/releases/2.5.2-source.json",
-    "acceptance": "docs/acceptance/2.5.3.json",
-    "preview": false,
-    "formalRelease": true,
+    "tag": "b2",
+    "game": ".local/combat256/b2/game",
+    "source": "docs/releases/COMBAT256-b2-source.json",
+    "inventory": "docs/releases/COMBAT256-b2-files.json",
+    "sourceSHA256": "36f6a54272e3318f521eaa855acdbd83e14be9ff2459e2cbc2492319734ca8c3",
+    "inventorySHA256": "884c99d1ffa02a1ce43500e4f4799b3b33a1c695d91e2c1ba3b5f71141af7d32",
+    "previousFormal": "docs/releases/2.5.3-source.json",
+    "acceptance": "docs/acceptance/COMBAT256-b2.json",
+    "preview": true,
+    "formalRelease": false,
     "status": "frozen",
     "targets": [
-      "pc",
-      "android"
+      "pc"
     ],
     "reviewRequired": false,
     "userReviewed": false,
     "mapArtId": "laterano216",
     "fingerprint": {
-      "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6",
-      "coreSHA256": "5216da8e3c13bfbc356e94a3ccdb5c97ca06686cae1162a287bb785af08f48e0",
-      "configSHA256": "f104ec8ab6ba7c1dbd5795f5bc541fbb79ed1adcb88f28525a3b0350e3db9073",
-      "manifestSHA256": "fc0b9539012cfbe76112258682d69d94dcea54385f550c6275fdc6d803bd30b3",
-      "inventorySHA256": "cba1065c7730f54f470cc0f0380468d07eb8b1eb16df9779aa6bf15d82851d70",
+      "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234",
+      "coreSHA256": "8df4dafc4f560401eb86c93f00dc6a09f78182625954fca68fe7046508f24061",
+      "configSHA256": "895d76e5b67fef5b6abb4e2930bf86217bbadad13d2f4906a26cc1e0a81cd16d",
+      "manifestSHA256": "5392be4ca26d244cd2dc574f786013e910f9a9472ad4649a7ed0c2a96b59efde",
+      "inventorySHA256": "884c99d1ffa02a1ce43500e4f4799b3b33a1c695d91e2c1ba3b5f71141af7d32",
       "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
       "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
-      "capability": "op250-v1-5216da8e3c13bfbc-f104ec8ab6ba7c1d"
+      "capability": "op250-v1-8df4dafc4f560401-895d76e5b67fef5b"
     },
     "critical": {
-      "moba_single.html": "ba28770b97b51827a5abe3eb20b822cf9a9eb99b7c943946e5136986518b4808",
-      "lan-server.cjs": "f88cee4bda0b0d5a5a50aaf78d0d776f5c2508fea6e2ee4d96f67f7169e05eb0",
-      "lan-core.cjs": "5216da8e3c13bfbc356e94a3ccdb5c97ca06686cae1162a287bb785af08f48e0",
-      "lan-config.json": "f104ec8ab6ba7c1dbd5795f5bc541fbb79ed1adcb88f28525a3b0350e3db9073",
+      "moba_single.html": "77b35fd171e386f54af346fd41175c30aab867418f3742aac7a75be8f21daf19",
+      "lan-server.cjs": "bff34add733ffebe3494c951da2d9bfcff3e7176d82ed1fa59657e90ad20d989",
+      "lan-core.cjs": "8df4dafc4f560401eb86c93f00dc6a09f78182625954fca68fe7046508f24061",
+      "lan-config.json": "895d76e5b67fef5b6abb4e2930bf86217bbadad13d2f4906a26cc1e0a81cd16d",
       "PRTS地图编辑器.html": "504b625d18e0645d749556b9a9f30d0d8068e47d90e67a17333e85e34cc997d6",
       "editor-map.js": "d77f8ee35df047e201dacf434a5e3c5a42510340ac0ed4bd8baa0cab6cf3c934",
-      "assets-manifest.json": "fc0b9539012cfbe76112258682d69d94dcea54385f550c6275fdc6d803bd30b3",
+      "assets-manifest.json": "5392be4ca26d244cd2dc574f786013e910f9a9472ad4649a7ed0c2a96b59efde",
       "地图工作室说明.txt": "b6d518289d84206360c5114980072a5bfbb0cc0ac329480304a73b663fdfd771",
-      "assets/release2530-66d8e826266b727b.js": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6",
-      "assets/release2530-bootstrap-037d8912602e86c8.js": "037d8912602e86c8b55284b5a658574d6a145f830acd71b8fb701a8b52eb640f"
-    },
-    "artifacts": [
-      {
-        "platform": "pc",
-        "path": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.5.3\\灰烬交汇_v2.5.3_PC.zip",
-        "bytes": 469865707,
-        "sha256": "8052118ef875bb03291786ee924e2befcc4099962c9db018ce826543e9a0517d",
-        "proof": {
-          "path": "reports/rel253/b1/native/pc/proof.json",
-          "sha256": "06351341dc713c7d529fe8b915de84a0264827ea6637be4c666158465fbcd521"
-        }
-      },
-      {
-        "platform": "android",
-        "path": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.5.3\\灰烬交汇_v2.5.3_安卓.apk",
-        "bytes": 464850238,
-        "sha256": "07b89edfa12ae1476efc8ab1cc63f934bc46ab2142f7f22d43414b3065936370",
-        "proof": {
-          "path": "reports/rel253/b1/native/android/apk-integrity.json",
-          "sha256": "0c07a3f3a3096932216b5d04dec450b12b7add48b3c2ca7d7b6e4c799e37bfe5"
-        }
-      }
-    ]
+      "assets/combat256-8349e87aa77ff2ef.js": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234",
+      "assets/combat256-bootstrap-2b405a1b0874feae.js": "2b405a1b0874feae4d7e8d12b65691e4b2ee91619260fd9b5d00040ce595a7b5"
+    }
   },
   "task": {
-    "id": "REL253",
-    "kind": "release",
-    "stage": "delivered",
+    "id": "COMBAT256",
+    "kind": "combat",
+    "stage": "verification",
     "status": "complete",
     "authorized": true,
-    "authorizationSource": "用户要求打包新版本，沿用电脑和安卓双端本地正式交付。未要求部署、推送或清理。",
-    "summary": "2.5.3 战斗调整与拆塔修复，含 PERF253、COMBAT254、COMBAT255。",
-    "sourceBaseline": "docs/releases/COMBAT255-b3-source.json",
-    "sourceSHA256": "130dfa7d02e601b7471637c43e3452f4e9bde8dc371111a618042a724811464b",
+    "authorizationSource": "用户反馈特雷西斯 R 残影抠图不干净、大君上限固定且血液回复跟不上。本次从已推送的 2.5.3 正式源码制作隔离候选。",
+    "sourceBaseline": "docs/releases/2.5.3-source.json",
+    "sourceSHA256": "e07e407a29dcd9e61e50cd13e45c14fae8780177e8747834cf8ee0b96693f4d5",
+    "summary": "修正尊主的残影的透明混合，调整血液储量与回复消耗。",
     "requirements": [
       {
-        "id": "REL253-01",
-        "category": "pc-performance",
-        "targets": [
-          "dukeTrial",
-          "regular"
-        ],
-        "text": "实测大君试炼首 Q 与常规 5V5 开局、走动、战斗、退场回收。",
-        "phase": "package",
-        "status": "verified"
-      },
-      {
-        "id": "REL253-02",
+        "id": "COMBAT256-01",
         "category": "vfx-audio",
         "targets": [
-          "hellagur",
-          "crownslayer",
-          "qiubai",
-          "chongyue",
-          "theresis",
-          "duke"
+          "theresis"
         ],
-        "text": "四名干员普攻适配、特雷西斯护盾与血魔大君 Q 音效、E 范围表现。",
-        "phase": "package",
-        "status": "verified"
+        "text": "清除特雷西斯 R 尊主的残影白色杂点及剑身边缘脏色，保留原动作、透明轮廓、数量、命中和音效。",
+        "status": "verified",
+        "result": "特雷西斯 R 的三道残影使用原骨骼与动作，载入时仅修正该图集预乘通道。实战读回透明区残色从 100722 像素降至 0。"
       },
       {
-        "id": "REL253-03",
-        "category": "map",
-        "targets": [
-          "tower"
-        ],
-        "text": "双端地图、塔座、出入口、墙体、遮挡与旧图。",
-        "phase": "package",
-        "status": "verified"
-      },
-      {
-        "id": "REL253-04",
-        "category": "platform",
-        "targets": [
-          "pc",
-          "android"
-        ],
-        "text": "双端 2.5.3 原生版本及升级预检，保留 2.5.2。",
-        "phase": "package",
-        "status": "verified"
-      },
-      {
-        "id": "REL253-05",
+        "id": "COMBAT256-02",
         "category": "rules",
         "targets": [
-          "wisadel",
-          "gladiia",
-          "duke",
-          "texas2",
-          "lee"
+          "duke"
         ],
-        "text": "验证维什戴尔锁塔、歌蕾蒂娅技能和天赋、血魔大君、缄默德克萨斯和老鲤双核心规则。",
-        "phase": "package",
-        "status": "verified"
-      },
-      {
-        "id": "REL253-06",
-        "category": "input-regression",
-        "targets": [
-          "tower-ground"
-        ],
-        "text": "验证快速右键、摇杆、寻路、停止和联机心跳。",
-        "phase": "package",
-        "status": "verified"
-      },
-      {
-        "id": "REL253-07",
-        "category": "platform",
-        "targets": [
-          "pc",
-          "android"
-        ],
-        "text": "核验 ZIP、APK 和游戏源码归档后交付到桌面项目目录。",
-        "phase": "deliver",
-        "status": "verified"
+        "text": "血液上限随干员等级提高，改善持续施法的恢复与消耗，核对升级、复活、致命保护、生命代偿、离线和联机内核及双端提示。",
+        "status": "verified",
+        "result": "1 级血液 100，每级上限和当前值各加 4，18 级 168，每秒回复上限的 2.5%。Q 消耗 18～22，E 消耗 14～18、强召另加 10，R 消耗 55/60/65。满级无血珀 Q、两次 E、R 合计 143。"
       }
     ],
     "affected": [
       {
-        "category": "pc-performance",
-        "targets": [
-          "dukeTrial",
-          "regular"
-        ]
-      },
-      {
         "category": "vfx-audio",
         "targets": [
-          "hellagur",
-          "crownslayer",
-          "qiubai",
-          "chongyue",
-          "theresis",
-          "duke"
-        ]
-      },
-      {
-        "category": "map",
-        "targets": [
-          "tower"
-        ]
-      },
-      {
-        "category": "platform",
-        "targets": [
-          "pc",
-          "android"
+          "theresis"
         ]
       },
       {
         "category": "rules",
         "targets": [
-          "wisadel",
-          "gladiia",
-          "duke",
-          "texas2",
-          "lee"
-        ]
-      },
-      {
-        "category": "input-regression",
-        "targets": [
-          "tower-ground"
+          "duke"
         ]
       }
     ],
-    "remaining": [],
-    "nextAction": "2.5.3 双端正式包已本地交付。后续从 2.5.3 冻结来源续接。未部署云服、未推送。电脑端已做浏览器硬件加速抽样，重负载团战仍可能掉帧。安卓真机与公网待验证。",
-    "results": {
-      "tag": "b1",
-      "packageCases": 118,
-      "receipt": "docs/acceptance/2.5.3.json",
-      "checks": {
-        "preflight": {
-          "path": "reports/rel253/b1/native/preflight.json",
-          "kind": "report",
-          "sha256": "9016e179067ceee5bbfb8d52155e3d13cde3e710a86b77b4c8ad0014fe932517",
-          "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
-        },
-        "native-pc": {
-          "path": "reports/rel253/b1/native/pc/native-source.json",
-          "kind": "report",
-          "sha256": "042be0de85d797bf3af7d97fdaf97ac57395e126c29e76483ebaf43d082ad244",
-          "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
-        },
-        "native-android": {
-          "path": "reports/rel253/b1/native/android/native-source.json",
-          "kind": "report",
-          "sha256": "49048821cc0d09622dc71cb1d3e268d678c6e9cd57d2146f68399145163d3439",
-          "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
-        },
-        "rules": {
-          "path": "reports/rel253/b1/rules/report.json",
-          "kind": "report",
-          "sha256": "decb9e70c0e2b07f1811c197cc7e26e26e5ea07ef7a1ec3fa4fd68cc42932951",
-          "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
-        },
-        "wis": {
-          "path": "reports/rel253/b1/wisdel.json",
-          "kind": "report",
-          "sha256": "bb06e5ea27e77334af47844609362e23238b7dffde6b302e1ac3da050f7930c5",
-          "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
-        },
-        "snap": {
-          "path": "reports/rel253/b1/snapshots.json",
-          "kind": "report",
-          "sha256": "7572ff4581880f40ea148b64dd230814e215dcf6b0fb9d1f892f391c228e6803",
-          "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
-        },
-        "input": {
-          "path": "reports/rel253/b1/input-b1.json",
-          "kind": "report",
-          "sha256": "f06a82cc28e077c9c1ad320ea60cdfc5c55a13f99260269094a5fd2d4903f924",
-          "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
-        },
-        "network": {
-          "path": "reports/rel253/b1/network-b1.json",
-          "kind": "report",
-          "sha256": "75396d3c20147bc5163ef0b57be3d77d69e048f2c14e409942306b853d429c73",
-          "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
-        },
-        "normal": {
-          "path": "reports/rel253/b1/normal/report.json",
-          "kind": "report",
-          "sha256": "3ab7859ac4b82dd8e7b51c47fd26fcf2d0d20c91c3e3b9ee84da1a39e8eb7347",
-          "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
-        },
-        "tower": {
-          "path": "reports/rel253/b1/tower/report.json",
-          "kind": "report",
-          "sha256": "11d5048b88b6b6648c0690fe5f9f84a2fc237b1d63f38de94cdb5c1752ef60eb",
-          "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
-        },
-        "trial": {
-          "path": "reports/rel253/b1/trial/visual/report.json",
-          "kind": "report",
-          "sha256": "169a28299c73bb90a3cabd4fbe44f4d70038131fa3914c340c5f30200049cd6a",
-          "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
-        },
-        "solo": {
-          "path": "reports/rel253/b1/trial/solo/report.json",
-          "kind": "report",
-          "sha256": "ba4d1f0aebd2866c1d236796d2a2275a3adb1bbe7514fa830a21cfcc25e9223e",
-          "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
-        },
-        "stress": {
-          "path": "reports/rel253/b1/repeat2/report.json",
-          "kind": "report",
-          "sha256": "ce105626d47229ac650f37e579cf257acb60f43b87aab29115fc55e2072b4589",
-          "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
-        },
-        "regular": {
-          "path": "reports/rel253/b1/regular/report.json",
-          "kind": "report",
-          "sha256": "e0c1f5d9711ede1cb5f89ff02cbf1809719c6b0f82c0238cafcf5552a6f6a0d8",
-          "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
-        },
-        "map": {
-          "path": "reports/rel253/b1/map/final/report.json",
-          "kind": "report",
-          "sha256": "ca8baa2edf673574c706ac0a65de9573fa700dba246ac022ebf9a0a2d6e18e91",
-          "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
-        },
-        "fx": {
-          "path": "reports/rel253/b1/fx/cases.json",
-          "kind": "report",
-          "sha256": "b10df08fd601fc358d9111db01d6fe805f9da5ae432de3b5434db491d33a9c4c",
-          "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
-        },
-        "bp-pc": {
-          "path": "reports/rel253/b1/bp/pc-1797865467641/report.json",
-          "kind": "report",
-          "sha256": "c77c45d955bc6a835e512e651ff6246d1ff60683a5b4294d15adcc89b8d98692",
-          "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
-        },
-        "bp-mobile": {
-          "path": "reports/rel253/b1/bp/mobile-1797865546490/report.json",
-          "kind": "report",
-          "sha256": "07029919beb354b20ca8f2376b10586db4a4f1b69e7e87ae940c2812a35730f3",
-          "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
-        }
-      },
-      "deliveryCases": 2,
-      "launcherTests": {
-        "path": "reports/rel253/b1/native/pc/terminal-validated/tests.json",
-        "kind": "report",
-        "sha256": "82a0d6a658c6ed4460bb3ecebb2d51d2befff0a22dcc063458a35a6708b73591",
-        "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
-      },
-      "checksums": {
-        "path": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.5.3\\SHA256SUMS.txt",
-        "sha256": "315360d8d6ae4092b950032e2dbdefb2bdeece5822c1bd95a2b777016551b179"
-      }
-    },
-    "delivery": {
-      "version": "2.5.3",
-      "receipt": "docs/releases/2.5.3.json",
-      "receiptSHA256": "ba965e08d0d742ac7f9be3bfd94e73035a0573261f506e502261b1cf32915eb4",
-      "source": "docs/releases/2.5.3-source.json",
-      "sourceSHA256": "e07e407a29dcd9e61e50cd13e45c14fae8780177e8747834cf8ee0b96693f4d5",
-      "inventory": "docs/releases/2.5.3-files.json",
-      "inventorySHA256": "cba1065c7730f54f470cc0f0380468d07eb8b1eb16df9779aa6bf15d82851d70",
-      "fingerprint": {
-        "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6",
-        "coreSHA256": "5216da8e3c13bfbc356e94a3ccdb5c97ca06686cae1162a287bb785af08f48e0",
-        "configSHA256": "f104ec8ab6ba7c1dbd5795f5bc541fbb79ed1adcb88f28525a3b0350e3db9073",
-        "manifestSHA256": "fc0b9539012cfbe76112258682d69d94dcea54385f550c6275fdc6d803bd30b3",
-        "inventorySHA256": "cba1065c7730f54f470cc0f0380468d07eb8b1eb16df9779aa6bf15d82851d70",
-        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
-        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
-        "capability": "op250-v1-5216da8e3c13bfbc-f104ec8ab6ba7c1d"
-      },
-      "directory": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.5.3",
-      "cloudDeployed": false
-    },
-    "limitations": [
-      "各设备抽检一次普攻，未穷举朝向与变体。",
-      "模拟触屏与软件音频回放，未测真机声场或性能。",
-      "特雷西斯一段键盘或触摸施放，二段以本地技能方法定向触发。血魔大君用试炼首 Q 及快速演习本人 E 验证。",
-      "电脑性能为本机 RTX 4070 Laptop 上的浏览器抽样。另保留并发浏览器高负载测量。开局和多人混战仍会出现长帧，不保证最低帧率。",
-      "手机为浏览器模拟触屏。未做安卓真机或公网实战。仇白抽查默认主题选人、入队语音事件、部署和技能施放。",
-      "地图抽查为三路塔区、基地墙与野墙，塔名偶有重叠。旧竞技场经内置地图恢复入口测试，未重新上架。"
+    "remaining": [
+      "独立试玩，受控站位。未复听特雷西斯 R 音效，音频两项保留未验。模拟触控未覆盖安卓真机，本地回环未覆盖公网。",
+      "未更新安装包、云端或正式发布标签。"
+    ],
+    "nextAction": "试玩入口 .local/combat256/b2/启动残影与血液试玩.cmd。下次发包以此候选续接，复核音效和双端宿主，服务端、客户端使用同一版规则。",
+    "evidence": [
+      "docs/acceptance/COMBAT256-b2.json",
+      "reports/combat256/b2/review.json"
     ]
   },
   "maintenanceSources": [
@@ -1604,6 +1336,23 @@
         "docs/acceptance/2.5.3.json"
       ],
       "verification": "基于 COMBAT255-b3 的 2.5.3 双端正式候选。验收见 docs/acceptance/2.5.3.json。"
+    },
+    {
+      "area": "combat256",
+      "paths": [
+        "tools/combat256/blood.cjs",
+        "tools/combat256/build.cjs",
+        "tools/combat256/clone.cjs",
+        "tools/combat256/regression.cjs",
+        "tools/combat256/start.cjs",
+        "tools/combat256/test-blood-browser.cjs",
+        "tools/combat256/test-blood.cjs",
+        "tools/combat256/test-clone.cjs",
+        "docs/releases/COMBAT256-b2-source.json",
+        "docs/releases/COMBAT256-b2-files.json",
+        "docs/acceptance/COMBAT256-b2.json"
+      ],
+      "verification": "基于已同步的 2.5.3 正式源码，试玩见 COMBAT256-b2，回环验证 6 级血液上限 120 与重连同步。"
     }
   ],
   "approvedRequirements": [
@@ -1679,7 +1428,7 @@
     "2.0.5 PC/安卓本地正式包已交付，云端未同步；当前源见latestNativeDelivery。baseline/game203为不可变祖先，禁止当当前维护源。",
     "HEX007本地浅灰UI及UC09/UC05已接入；凯尔希带攻击装备和血肉畸变时M3原有刷新顺序交叉需后续单列，未于本轮扩改。"
   ],
-  "updatedAt": "2026-12-21T15:42:29.874Z",
+  "updatedAt": "2026-12-21T15:57:57.670Z",
   "taskHistory": [
     {
       "id": "PERF-005",
@@ -11538,6 +11287,307 @@
         "docs/acceptance/COMBAT255-b3.json",
         "reports/combat255/b3/review.json"
       ]
+    },
+    {
+      "id": "REL253",
+      "kind": "release",
+      "stage": "delivered",
+      "status": "complete",
+      "authorized": true,
+      "authorizationSource": "用户要求打包新版本，沿用电脑和安卓双端本地正式交付。未要求部署、推送或清理。",
+      "summary": "2.5.3 战斗调整与拆塔修复，含 PERF253、COMBAT254、COMBAT255。",
+      "sourceBaseline": "docs/releases/COMBAT255-b3-source.json",
+      "sourceSHA256": "130dfa7d02e601b7471637c43e3452f4e9bde8dc371111a618042a724811464b",
+      "requirements": [
+        {
+          "id": "REL253-01",
+          "category": "pc-performance",
+          "targets": [
+            "dukeTrial",
+            "regular"
+          ],
+          "text": "实测大君试炼首 Q 与常规 5V5 开局、走动、战斗、退场回收。",
+          "phase": "package",
+          "status": "verified"
+        },
+        {
+          "id": "REL253-02",
+          "category": "vfx-audio",
+          "targets": [
+            "hellagur",
+            "crownslayer",
+            "qiubai",
+            "chongyue",
+            "theresis",
+            "duke"
+          ],
+          "text": "四名干员普攻适配、特雷西斯护盾与血魔大君 Q 音效、E 范围表现。",
+          "phase": "package",
+          "status": "verified"
+        },
+        {
+          "id": "REL253-03",
+          "category": "map",
+          "targets": [
+            "tower"
+          ],
+          "text": "双端地图、塔座、出入口、墙体、遮挡与旧图。",
+          "phase": "package",
+          "status": "verified"
+        },
+        {
+          "id": "REL253-04",
+          "category": "platform",
+          "targets": [
+            "pc",
+            "android"
+          ],
+          "text": "双端 2.5.3 原生版本及升级预检，保留 2.5.2。",
+          "phase": "package",
+          "status": "verified"
+        },
+        {
+          "id": "REL253-05",
+          "category": "rules",
+          "targets": [
+            "wisadel",
+            "gladiia",
+            "duke",
+            "texas2",
+            "lee"
+          ],
+          "text": "验证维什戴尔锁塔、歌蕾蒂娅技能和天赋、血魔大君、缄默德克萨斯和老鲤双核心规则。",
+          "phase": "package",
+          "status": "verified"
+        },
+        {
+          "id": "REL253-06",
+          "category": "input-regression",
+          "targets": [
+            "tower-ground"
+          ],
+          "text": "验证快速右键、摇杆、寻路、停止和联机心跳。",
+          "phase": "package",
+          "status": "verified"
+        },
+        {
+          "id": "REL253-07",
+          "category": "platform",
+          "targets": [
+            "pc",
+            "android"
+          ],
+          "text": "核验 ZIP、APK 和游戏源码归档后交付到桌面项目目录。",
+          "phase": "deliver",
+          "status": "verified"
+        }
+      ],
+      "affected": [
+        {
+          "category": "pc-performance",
+          "targets": [
+            "dukeTrial",
+            "regular"
+          ]
+        },
+        {
+          "category": "vfx-audio",
+          "targets": [
+            "hellagur",
+            "crownslayer",
+            "qiubai",
+            "chongyue",
+            "theresis",
+            "duke"
+          ]
+        },
+        {
+          "category": "map",
+          "targets": [
+            "tower"
+          ]
+        },
+        {
+          "category": "platform",
+          "targets": [
+            "pc",
+            "android"
+          ]
+        },
+        {
+          "category": "rules",
+          "targets": [
+            "wisadel",
+            "gladiia",
+            "duke",
+            "texas2",
+            "lee"
+          ]
+        },
+        {
+          "category": "input-regression",
+          "targets": [
+            "tower-ground"
+          ]
+        }
+      ],
+      "remaining": [],
+      "nextAction": "2.5.3 双端正式包已本地交付。后续从 2.5.3 冻结来源续接。未部署云服、未推送。电脑端已做浏览器硬件加速抽样，重负载团战仍可能掉帧。安卓真机与公网待验证。",
+      "results": {
+        "tag": "b1",
+        "packageCases": 118,
+        "receipt": "docs/acceptance/2.5.3.json",
+        "checks": {
+          "preflight": {
+            "path": "reports/rel253/b1/native/preflight.json",
+            "kind": "report",
+            "sha256": "9016e179067ceee5bbfb8d52155e3d13cde3e710a86b77b4c8ad0014fe932517",
+            "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
+          },
+          "native-pc": {
+            "path": "reports/rel253/b1/native/pc/native-source.json",
+            "kind": "report",
+            "sha256": "042be0de85d797bf3af7d97fdaf97ac57395e126c29e76483ebaf43d082ad244",
+            "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
+          },
+          "native-android": {
+            "path": "reports/rel253/b1/native/android/native-source.json",
+            "kind": "report",
+            "sha256": "49048821cc0d09622dc71cb1d3e268d678c6e9cd57d2146f68399145163d3439",
+            "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
+          },
+          "rules": {
+            "path": "reports/rel253/b1/rules/report.json",
+            "kind": "report",
+            "sha256": "decb9e70c0e2b07f1811c197cc7e26e26e5ea07ef7a1ec3fa4fd68cc42932951",
+            "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
+          },
+          "wis": {
+            "path": "reports/rel253/b1/wisdel.json",
+            "kind": "report",
+            "sha256": "bb06e5ea27e77334af47844609362e23238b7dffde6b302e1ac3da050f7930c5",
+            "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
+          },
+          "snap": {
+            "path": "reports/rel253/b1/snapshots.json",
+            "kind": "report",
+            "sha256": "7572ff4581880f40ea148b64dd230814e215dcf6b0fb9d1f892f391c228e6803",
+            "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
+          },
+          "input": {
+            "path": "reports/rel253/b1/input-b1.json",
+            "kind": "report",
+            "sha256": "f06a82cc28e077c9c1ad320ea60cdfc5c55a13f99260269094a5fd2d4903f924",
+            "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
+          },
+          "network": {
+            "path": "reports/rel253/b1/network-b1.json",
+            "kind": "report",
+            "sha256": "75396d3c20147bc5163ef0b57be3d77d69e048f2c14e409942306b853d429c73",
+            "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
+          },
+          "normal": {
+            "path": "reports/rel253/b1/normal/report.json",
+            "kind": "report",
+            "sha256": "3ab7859ac4b82dd8e7b51c47fd26fcf2d0d20c91c3e3b9ee84da1a39e8eb7347",
+            "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
+          },
+          "tower": {
+            "path": "reports/rel253/b1/tower/report.json",
+            "kind": "report",
+            "sha256": "11d5048b88b6b6648c0690fe5f9f84a2fc237b1d63f38de94cdb5c1752ef60eb",
+            "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
+          },
+          "trial": {
+            "path": "reports/rel253/b1/trial/visual/report.json",
+            "kind": "report",
+            "sha256": "169a28299c73bb90a3cabd4fbe44f4d70038131fa3914c340c5f30200049cd6a",
+            "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
+          },
+          "solo": {
+            "path": "reports/rel253/b1/trial/solo/report.json",
+            "kind": "report",
+            "sha256": "ba4d1f0aebd2866c1d236796d2a2275a3adb1bbe7514fa830a21cfcc25e9223e",
+            "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
+          },
+          "stress": {
+            "path": "reports/rel253/b1/repeat2/report.json",
+            "kind": "report",
+            "sha256": "ce105626d47229ac650f37e579cf257acb60f43b87aab29115fc55e2072b4589",
+            "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
+          },
+          "regular": {
+            "path": "reports/rel253/b1/regular/report.json",
+            "kind": "report",
+            "sha256": "e0c1f5d9711ede1cb5f89ff02cbf1809719c6b0f82c0238cafcf5552a6f6a0d8",
+            "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
+          },
+          "map": {
+            "path": "reports/rel253/b1/map/final/report.json",
+            "kind": "report",
+            "sha256": "ca8baa2edf673574c706ac0a65de9573fa700dba246ac022ebf9a0a2d6e18e91",
+            "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
+          },
+          "fx": {
+            "path": "reports/rel253/b1/fx/cases.json",
+            "kind": "report",
+            "sha256": "b10df08fd601fc358d9111db01d6fe805f9da5ae432de3b5434db491d33a9c4c",
+            "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
+          },
+          "bp-pc": {
+            "path": "reports/rel253/b1/bp/pc-1797865467641/report.json",
+            "kind": "report",
+            "sha256": "c77c45d955bc6a835e512e651ff6246d1ff60683a5b4294d15adcc89b8d98692",
+            "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
+          },
+          "bp-mobile": {
+            "path": "reports/rel253/b1/bp/mobile-1797865546490/report.json",
+            "kind": "report",
+            "sha256": "07029919beb354b20ca8f2376b10586db4a4f1b69e7e87ae940c2812a35730f3",
+            "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
+          }
+        },
+        "deliveryCases": 2,
+        "launcherTests": {
+          "path": "reports/rel253/b1/native/pc/terminal-validated/tests.json",
+          "kind": "report",
+          "sha256": "82a0d6a658c6ed4460bb3ecebb2d51d2befff0a22dcc063458a35a6708b73591",
+          "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
+        },
+        "checksums": {
+          "path": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.5.3\\SHA256SUMS.txt",
+          "sha256": "315360d8d6ae4092b950032e2dbdefb2bdeece5822c1bd95a2b777016551b179"
+        }
+      },
+      "delivery": {
+        "version": "2.5.3",
+        "receipt": "docs/releases/2.5.3.json",
+        "receiptSHA256": "ba965e08d0d742ac7f9be3bfd94e73035a0573261f506e502261b1cf32915eb4",
+        "source": "docs/releases/2.5.3-source.json",
+        "sourceSHA256": "e07e407a29dcd9e61e50cd13e45c14fae8780177e8747834cf8ee0b96693f4d5",
+        "inventory": "docs/releases/2.5.3-files.json",
+        "inventorySHA256": "cba1065c7730f54f470cc0f0380468d07eb8b1eb16df9779aa6bf15d82851d70",
+        "fingerprint": {
+          "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6",
+          "coreSHA256": "5216da8e3c13bfbc356e94a3ccdb5c97ca06686cae1162a287bb785af08f48e0",
+          "configSHA256": "f104ec8ab6ba7c1dbd5795f5bc541fbb79ed1adcb88f28525a3b0350e3db9073",
+          "manifestSHA256": "fc0b9539012cfbe76112258682d69d94dcea54385f550c6275fdc6d803bd30b3",
+          "inventorySHA256": "cba1065c7730f54f470cc0f0380468d07eb8b1eb16df9779aa6bf15d82851d70",
+          "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+          "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+          "capability": "op250-v1-5216da8e3c13bfbc-f104ec8ab6ba7c1d"
+        },
+        "directory": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.5.3",
+        "cloudDeployed": false
+      },
+      "limitations": [
+        "各设备抽检一次普攻，未穷举朝向与变体。",
+        "模拟触屏与软件音频回放，未测真机声场或性能。",
+        "特雷西斯一段键盘或触摸施放，二段以本地技能方法定向触发。血魔大君用试炼首 Q 及快速演习本人 E 验证。",
+        "电脑性能为本机 RTX 4070 Laptop 上的浏览器抽样。另保留并发浏览器高负载测量。开局和多人混战仍会出现长帧，不保证最低帧率。",
+        "手机为浏览器模拟触屏。未做安卓真机或公网实战。仇白抽查默认主题选人、入队语音事件、部署和技能施放。",
+        "地图抽查为三路塔区、基地墙与野墙，塔名偶有重叠。旧竞技场经内置地图恢复入口测试，未重新上架。"
+      ]
     }
   ],
   "openIssues": [
@@ -13846,7 +13896,7 @@
       }
     }
   ],
-  "nextAction": "2.5.3 双端正式包已本地交付。后续从 2.5.3 冻结来源续接。GitHub 源码已更新至 PR #11，未部署云服。电脑端已做浏览器硬件加速抽样，重负载团战仍可能掉帧。安卓真机与公网待验证。",
+  "nextAction": "试玩入口 .local/combat256/b2/启动残影与血液试玩.cmd。下次发包以此候选续接，复核音效和双端宿主，服务端、客户端使用同一版规则。",
   "latestPreviewDelivery": {
     "version": "2.1.1",
     "preview": true,
@@ -14882,6 +14932,72 @@
           "proof": {
             "path": "reports/rel252/b1/native/android/apk-integrity.json",
             "sha256": "14f30ca2a40bdb5dbc66b45f0dd8f320ecd83d59d2c086e2cbec96188151cdf3"
+          }
+        }
+      ]
+    },
+    {
+      "version": "2.5.3",
+      "baseVersion": "2.0.3",
+      "tag": "b1",
+      "game": ".local/rel253/b1/game",
+      "source": "docs/releases/2.5.3-source.json",
+      "inventory": "docs/releases/2.5.3-files.json",
+      "sourceSHA256": "e07e407a29dcd9e61e50cd13e45c14fae8780177e8747834cf8ee0b96693f4d5",
+      "inventorySHA256": "cba1065c7730f54f470cc0f0380468d07eb8b1eb16df9779aa6bf15d82851d70",
+      "previousFormal": "docs/releases/2.5.2-source.json",
+      "acceptance": "docs/acceptance/2.5.3.json",
+      "preview": false,
+      "formalRelease": true,
+      "status": "frozen",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "reviewRequired": false,
+      "userReviewed": false,
+      "mapArtId": "laterano216",
+      "fingerprint": {
+        "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6",
+        "coreSHA256": "5216da8e3c13bfbc356e94a3ccdb5c97ca06686cae1162a287bb785af08f48e0",
+        "configSHA256": "f104ec8ab6ba7c1dbd5795f5bc541fbb79ed1adcb88f28525a3b0350e3db9073",
+        "manifestSHA256": "fc0b9539012cfbe76112258682d69d94dcea54385f550c6275fdc6d803bd30b3",
+        "inventorySHA256": "cba1065c7730f54f470cc0f0380468d07eb8b1eb16df9779aa6bf15d82851d70",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "op250-v1-5216da8e3c13bfbc-f104ec8ab6ba7c1d"
+      },
+      "critical": {
+        "moba_single.html": "ba28770b97b51827a5abe3eb20b822cf9a9eb99b7c943946e5136986518b4808",
+        "lan-server.cjs": "f88cee4bda0b0d5a5a50aaf78d0d776f5c2508fea6e2ee4d96f67f7169e05eb0",
+        "lan-core.cjs": "5216da8e3c13bfbc356e94a3ccdb5c97ca06686cae1162a287bb785af08f48e0",
+        "lan-config.json": "f104ec8ab6ba7c1dbd5795f5bc541fbb79ed1adcb88f28525a3b0350e3db9073",
+        "PRTS地图编辑器.html": "504b625d18e0645d749556b9a9f30d0d8068e47d90e67a17333e85e34cc997d6",
+        "editor-map.js": "d77f8ee35df047e201dacf434a5e3c5a42510340ac0ed4bd8baa0cab6cf3c934",
+        "assets-manifest.json": "fc0b9539012cfbe76112258682d69d94dcea54385f550c6275fdc6d803bd30b3",
+        "地图工作室说明.txt": "b6d518289d84206360c5114980072a5bfbb0cc0ac329480304a73b663fdfd771",
+        "assets/release2530-66d8e826266b727b.js": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6",
+        "assets/release2530-bootstrap-037d8912602e86c8.js": "037d8912602e86c8b55284b5a658574d6a145f830acd71b8fb701a8b52eb640f"
+      },
+      "artifacts": [
+        {
+          "platform": "pc",
+          "path": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.5.3\\灰烬交汇_v2.5.3_PC.zip",
+          "bytes": 469865707,
+          "sha256": "8052118ef875bb03291786ee924e2befcc4099962c9db018ce826543e9a0517d",
+          "proof": {
+            "path": "reports/rel253/b1/native/pc/proof.json",
+            "sha256": "06351341dc713c7d529fe8b915de84a0264827ea6637be4c666158465fbcd521"
+          }
+        },
+        {
+          "platform": "android",
+          "path": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.5.3\\灰烬交汇_v2.5.3_安卓.apk",
+          "bytes": 464850238,
+          "sha256": "07b89edfa12ae1476efc8ab1cc63f934bc46ab2142f7f22d43414b3065936370",
+          "proof": {
+            "path": "reports/rel253/b1/native/android/apk-integrity.json",
+            "sha256": "0c07a3f3a3096932216b5d04dec450b12b7add48b3c2ca7d7b6e4c799e37bfe5"
           }
         }
       ]

@@ -1,0 +1,977 @@
+{
+  "schema": 1,
+  "id": "COMBAT256-b2",
+  "version": "2.5.3",
+  "status": "draft",
+  "scope": [
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "theresis"
+      ],
+      "requirements": [
+        "COMBAT256-01"
+      ]
+    },
+    {
+      "category": "rules",
+      "targets": [
+        "duke"
+      ],
+      "requirements": [
+        "COMBAT256-02"
+      ]
+    }
+  ],
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234",
+    "coreSHA256": "8df4dafc4f560401eb86c93f00dc6a09f78182625954fca68fe7046508f24061",
+    "configSHA256": "895d76e5b67fef5b6abb4e2930bf86217bbadad13d2f4906a26cc1e0a81cd16d",
+    "manifestSHA256": "5392be4ca26d244cd2dc574f786013e910f9a9472ad4649a7ed0c2a96b59efde",
+    "inventorySHA256": "884c99d1ffa02a1ce43500e4f4799b3b33a1c695d91e2c1ba3b5f71141af7d32",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "op250-v1-8df4dafc4f560401-895d76e5b67fef5b"
+  },
+  "cases": [
+    {
+      "id": "vfx-audio/theresis/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "browser": "Headless Edge"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/report.json",
+          "sha256": "5a5baf5271a4bc1e99343cfc2d60d32e1804d4df7f0b7ed70282f0c185e791c2",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/start.png",
+          "sha256": "87522d179042f92e21e7e35c78ca012a58a6a485b9eec8b3784f539fc6d6df98",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/idle-shades.png",
+          "sha256": "aa031f622c52c548c23ef9d466de7dd29db7ba126f5415fc95c4889d7111d5e0",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/shades-q.png",
+          "sha256": "43b288be2c9ed8005682939e35d1b56c1ba1b0db3b604ebf70c04a10b716ab46",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/expiry.png",
+          "sha256": "2dffc067cb1e91108fb3b9d9a29f7b0a5b817248b5045e3d0f9ca30dea67624a",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "note": "特雷西斯 R 的三道残影使用原骨骼与动作，载入时仅修正该图集预乘通道。实战读回透明区残色从 100722 像素降至 0。",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "R 开启出现三道完整残影，头顶和剑身没有白色方块。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Headless Edge"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/report.json",
+          "sha256": "077efa208cb008d71e4360314eb0b04e44cc7bf9af3fb8dc3d56aff17555648b",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/start.png",
+          "sha256": "11916cf98ff1a1fc2501208f423134a60a2c735dad18d264a157a77fdd65492f",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/idle-shades.png",
+          "sha256": "74e3f0c5a1a9127e72f835ba7f926e7a7e63838a8801b942d4557f89215a7cda",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/shades-q.png",
+          "sha256": "200674014f46d40ec3ccf32d3f3d06f546a812d758feaea9e027ef43d9f910b4",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/expiry.png",
+          "sha256": "2db7b284615b983fcbd615913fd9f426446fbc4acccad4dd9e9a7315114516fa",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "note": "特雷西斯 R 的三道残影使用原骨骼与动作，载入时仅修正该图集预乘通道。实战读回透明区残色从 100722 像素降至 0。",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "R 开启出现三道完整残影，头顶和剑身没有白色方块。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "browser": "Headless Edge"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/report.json",
+          "sha256": "5a5baf5271a4bc1e99343cfc2d60d32e1804d4df7f0b7ed70282f0c185e791c2",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/start.png",
+          "sha256": "87522d179042f92e21e7e35c78ca012a58a6a485b9eec8b3784f539fc6d6df98",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/idle-shades.png",
+          "sha256": "aa031f622c52c548c23ef9d466de7dd29db7ba126f5415fc95c4889d7111d5e0",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/shades-q.png",
+          "sha256": "43b288be2c9ed8005682939e35d1b56c1ba1b0db3b604ebf70c04a10b716ab46",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/expiry.png",
+          "sha256": "2dffc067cb1e91108fb3b9d9a29f7b0a5b817248b5045e3d0f9ca30dea67624a",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "note": "特雷西斯 R 的三道残影使用原骨骼与动作，载入时仅修正该图集预乘通道。实战读回透明区残色从 100722 像素降至 0。",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "从入场到待机、挥剑，发丝、披风和剑的边缘连续。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Headless Edge"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/report.json",
+          "sha256": "077efa208cb008d71e4360314eb0b04e44cc7bf9af3fb8dc3d56aff17555648b",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/start.png",
+          "sha256": "11916cf98ff1a1fc2501208f423134a60a2c735dad18d264a157a77fdd65492f",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/idle-shades.png",
+          "sha256": "74e3f0c5a1a9127e72f835ba7f926e7a7e63838a8801b942d4557f89215a7cda",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/shades-q.png",
+          "sha256": "200674014f46d40ec3ccf32d3f3d06f546a812d758feaea9e027ef43d9f910b4",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/expiry.png",
+          "sha256": "2db7b284615b983fcbd615913fd9f426446fbc4acccad4dd9e9a7315114516fa",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "note": "特雷西斯 R 的三道残影使用原骨骼与动作，载入时仅修正该图集预乘通道。实战读回透明区残色从 100722 像素降至 0。",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "从入场到待机、挥剑，发丝、披风和剑的边缘连续。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "browser": "Headless Edge"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/report.json",
+          "sha256": "5a5baf5271a4bc1e99343cfc2d60d32e1804d4df7f0b7ed70282f0c185e791c2",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/start.png",
+          "sha256": "87522d179042f92e21e7e35c78ca012a58a6a485b9eec8b3784f539fc6d6df98",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/idle-shades.png",
+          "sha256": "aa031f622c52c548c23ef9d466de7dd29db7ba126f5415fc95c4889d7111d5e0",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/shades-q.png",
+          "sha256": "43b288be2c9ed8005682939e35d1b56c1ba1b0db3b604ebf70c04a10b716ab46",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/expiry.png",
+          "sha256": "2dffc067cb1e91108fb3b9d9a29f7b0a5b817248b5045e3d0f9ca30dea67624a",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "note": "特雷西斯 R 的三道残影使用原骨骼与动作，载入时仅修正该图集预乘通道。实战读回透明区残色从 100722 像素降至 0。",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "残影随 Q 挥剑时红色斩击和目标受击数字可见，剑锋周边无条纹。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Headless Edge"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/report.json",
+          "sha256": "077efa208cb008d71e4360314eb0b04e44cc7bf9af3fb8dc3d56aff17555648b",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/start.png",
+          "sha256": "11916cf98ff1a1fc2501208f423134a60a2c735dad18d264a157a77fdd65492f",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/idle-shades.png",
+          "sha256": "74e3f0c5a1a9127e72f835ba7f926e7a7e63838a8801b942d4557f89215a7cda",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/shades-q.png",
+          "sha256": "200674014f46d40ec3ccf32d3f3d06f546a812d758feaea9e027ef43d9f910b4",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/expiry.png",
+          "sha256": "2db7b284615b983fcbd615913fd9f426446fbc4acccad4dd9e9a7315114516fa",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "note": "特雷西斯 R 的三道残影使用原骨骼与动作，载入时仅修正该图集预乘通道。实战读回透明区残色从 100722 像素降至 0。",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "残影随 Q 挥剑时红色斩击和目标受击数字可见，剑锋周边无条纹。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "browser": "Headless Edge"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/report.json",
+          "sha256": "5a5baf5271a4bc1e99343cfc2d60d32e1804d4df7f0b7ed70282f0c185e791c2",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/start.png",
+          "sha256": "87522d179042f92e21e7e35c78ca012a58a6a485b9eec8b3784f539fc6d6df98",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/idle-shades.png",
+          "sha256": "aa031f622c52c548c23ef9d466de7dd29db7ba126f5415fc95c4889d7111d5e0",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/shades-q.png",
+          "sha256": "43b288be2c9ed8005682939e35d1b56c1ba1b0db3b604ebf70c04a10b716ab46",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/expiry.png",
+          "sha256": "2dffc067cb1e91108fb3b9d9a29f7b0a5b817248b5045e3d0f9ca30dea67624a",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "note": "特雷西斯 R 的三道残影使用原骨骼与动作，载入时仅修正该图集预乘通道。实战读回透明区残色从 100722 像素降至 0。",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "三道残影与本体分离，武器跟随各自动作，斩击指向对手。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Headless Edge"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/report.json",
+          "sha256": "077efa208cb008d71e4360314eb0b04e44cc7bf9af3fb8dc3d56aff17555648b",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/start.png",
+          "sha256": "11916cf98ff1a1fc2501208f423134a60a2c735dad18d264a157a77fdd65492f",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/idle-shades.png",
+          "sha256": "74e3f0c5a1a9127e72f835ba7f926e7a7e63838a8801b942d4557f89215a7cda",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/shades-q.png",
+          "sha256": "200674014f46d40ec3ccf32d3f3d06f546a812d758feaea9e027ef43d9f910b4",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/expiry.png",
+          "sha256": "2db7b284615b983fcbd615913fd9f426446fbc4acccad4dd9e9a7315114516fa",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "note": "特雷西斯 R 的三道残影使用原骨骼与动作，载入时仅修正该图集预乘通道。实战读回透明区残色从 100722 像素降至 0。",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "三道残影与本体分离，武器跟随各自动作，斩击指向对手。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/theresis/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/theresis/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "browser": "Headless Edge"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/report.json",
+          "sha256": "5a5baf5271a4bc1e99343cfc2d60d32e1804d4df7f0b7ed70282f0c185e791c2",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/start.png",
+          "sha256": "87522d179042f92e21e7e35c78ca012a58a6a485b9eec8b3784f539fc6d6df98",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/idle-shades.png",
+          "sha256": "aa031f622c52c548c23ef9d466de7dd29db7ba126f5415fc95c4889d7111d5e0",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/shades-q.png",
+          "sha256": "43b288be2c9ed8005682939e35d1b56c1ba1b0db3b604ebf70c04a10b716ab46",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-pc-1797868399169/expiry.png",
+          "sha256": "2dffc067cb1e91108fb3b9d9a29f7b0a5b817248b5045e3d0f9ca30dea67624a",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "note": "特雷西斯 R 的三道残影使用原骨骼与动作，载入时仅修正该图集预乘通道。实战读回透明区残色从 100722 像素降至 0。"
+    },
+    {
+      "id": "vfx-audio/theresis/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "browser": "Headless Edge"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/report.json",
+          "sha256": "077efa208cb008d71e4360314eb0b04e44cc7bf9af3fb8dc3d56aff17555648b",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/start.png",
+          "sha256": "11916cf98ff1a1fc2501208f423134a60a2c735dad18d264a157a77fdd65492f",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/idle-shades.png",
+          "sha256": "74e3f0c5a1a9127e72f835ba7f926e7a7e63838a8801b942d4557f89215a7cda",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/shades-q.png",
+          "sha256": "200674014f46d40ec3ccf32d3f3d06f546a812d758feaea9e027ef43d9f910b4",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/clone256/8349e87aa77f-mobile-1797868399166/expiry.png",
+          "sha256": "2db7b284615b983fcbd615913fd9f426446fbc4acccad4dd9e9a7315114516fa",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        }
+      ],
+      "claimsHardwarePerformance": false,
+      "note": "特雷西斯 R 的三道残影使用原骨骼与动作，载入时仅修正该图集预乘通道。实战读回透明区残色从 100722 像素降至 0。"
+    },
+    {
+      "id": "rules/duke/server-core/logic/default",
+      "category": "rules",
+      "target": "duke",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/blood256/b2.json",
+          "sha256": "49bd2cd87d3bcefa1d3aacd01af59e5b106dc0a38f4b199c732c1009e7428fbf",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "report",
+          "path": "reports/combat256/b2/network.json",
+          "sha256": "5931705693996ed2decfcf424e9fc86a4546a7138dc3f6c02b0b4ce001a5a093",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "report",
+          "path": "reports/combat256/b2/summons.json",
+          "sha256": "f416e7273f1cf54d095411cac709958cd692c59c12db8f917fca3919912b528d",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "report",
+          "path": "reports/bloodview256/8349e87aa77f/pc/1797868384743/report.json",
+          "sha256": "2f3c93433051524994e146bccf3d670df29378128ee8802e0e64aed741cfb173",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/pc/1797868384743/level1.png",
+          "sha256": "582d41e422ab4c1d88edc598bcd9d6dc491928120eadd9d5e2669352bd7d9293",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/pc/1797868384743/cast.png",
+          "sha256": "9928d0802a38d3a376156c2d8fed78f4f12d2ce509823688c95f5baa8c6ad9ba",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/pc/1797868384743/regen.png",
+          "sha256": "145bdd1885f5635a313f04344bcdca0eabc2ded1cce34cc948d56cd9bba45211",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/pc/1797868384743/level18.png",
+          "sha256": "3a954d998228955c786b8fd7260c575ec86567ee3e18cdfe4f083d30d0757a60",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "report",
+          "path": "reports/bloodview256/8349e87aa77f/mobile-simulated/1797868384720/report.json",
+          "sha256": "71afe14d946d2263402856d2836798ba5eebf75cf8f803c7fbb1f9bcb1f31c6a",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/mobile-simulated/1797868384720/level1.png",
+          "sha256": "04d40e3c7e31031efebfa00695baf1029c290c50e6f70501be55a3a9e099e912",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/mobile-simulated/1797868384720/cast.png",
+          "sha256": "d5c9be0eaee8647369d4a22a63f7457702a6d2237ae219d8ca14f3f96f36503f",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/mobile-simulated/1797868384720/regen.png",
+          "sha256": "5149a8b0de1979dc933cc6bc27a91f991130720e6aab11a0295f1bfa830f10ae",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/mobile-simulated/1797868384720/level18.png",
+          "sha256": "5081ce70c9fe28bc6e6676ac601369153362cb45bef49bfc96c30cda5fb159b4",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        }
+      ],
+      "note": "1 级血液 100，每级上限和当前值各加 4，18 级 168，每秒回复上限的 2.5%。Q 消耗 18～22，E 消耗 14～18、强召另加 10，R 消耗 55/60/65。满级无血珀 Q、两次 E、R 合计 143。"
+    },
+    {
+      "id": "rules/duke/embedded-core/logic/default",
+      "category": "rules",
+      "target": "duke",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/blood256/b2.json",
+          "sha256": "49bd2cd87d3bcefa1d3aacd01af59e5b106dc0a38f4b199c732c1009e7428fbf",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "report",
+          "path": "reports/combat256/b2/network.json",
+          "sha256": "5931705693996ed2decfcf424e9fc86a4546a7138dc3f6c02b0b4ce001a5a093",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "report",
+          "path": "reports/combat256/b2/summons.json",
+          "sha256": "f416e7273f1cf54d095411cac709958cd692c59c12db8f917fca3919912b528d",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "report",
+          "path": "reports/bloodview256/8349e87aa77f/pc/1797868384743/report.json",
+          "sha256": "2f3c93433051524994e146bccf3d670df29378128ee8802e0e64aed741cfb173",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/pc/1797868384743/level1.png",
+          "sha256": "582d41e422ab4c1d88edc598bcd9d6dc491928120eadd9d5e2669352bd7d9293",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/pc/1797868384743/cast.png",
+          "sha256": "9928d0802a38d3a376156c2d8fed78f4f12d2ce509823688c95f5baa8c6ad9ba",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/pc/1797868384743/regen.png",
+          "sha256": "145bdd1885f5635a313f04344bcdca0eabc2ded1cce34cc948d56cd9bba45211",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/pc/1797868384743/level18.png",
+          "sha256": "3a954d998228955c786b8fd7260c575ec86567ee3e18cdfe4f083d30d0757a60",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "report",
+          "path": "reports/bloodview256/8349e87aa77f/mobile-simulated/1797868384720/report.json",
+          "sha256": "71afe14d946d2263402856d2836798ba5eebf75cf8f803c7fbb1f9bcb1f31c6a",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/mobile-simulated/1797868384720/level1.png",
+          "sha256": "04d40e3c7e31031efebfa00695baf1029c290c50e6f70501be55a3a9e099e912",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/mobile-simulated/1797868384720/cast.png",
+          "sha256": "d5c9be0eaee8647369d4a22a63f7457702a6d2237ae219d8ca14f3f96f36503f",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/mobile-simulated/1797868384720/regen.png",
+          "sha256": "5149a8b0de1979dc933cc6bc27a91f991130720e6aab11a0295f1bfa830f10ae",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/mobile-simulated/1797868384720/level18.png",
+          "sha256": "5081ce70c9fe28bc6e6676ac601369153362cb45bef49bfc96c30cda5fb159b4",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        }
+      ],
+      "note": "1 级血液 100，每级上限和当前值各加 4，18 级 168，每秒回复上限的 2.5%。Q 消耗 18～22，E 消耗 14～18、强召另加 10，R 消耗 55/60/65。满级无血珀 Q、两次 E、R 合计 143。"
+    },
+    {
+      "id": "rules/duke/rank-growth/logic/default",
+      "category": "rules",
+      "target": "duke",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/blood256/b2.json",
+          "sha256": "49bd2cd87d3bcefa1d3aacd01af59e5b106dc0a38f4b199c732c1009e7428fbf",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "report",
+          "path": "reports/combat256/b2/network.json",
+          "sha256": "5931705693996ed2decfcf424e9fc86a4546a7138dc3f6c02b0b4ce001a5a093",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "report",
+          "path": "reports/combat256/b2/summons.json",
+          "sha256": "f416e7273f1cf54d095411cac709958cd692c59c12db8f917fca3919912b528d",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "report",
+          "path": "reports/bloodview256/8349e87aa77f/pc/1797868384743/report.json",
+          "sha256": "2f3c93433051524994e146bccf3d670df29378128ee8802e0e64aed741cfb173",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/pc/1797868384743/level1.png",
+          "sha256": "582d41e422ab4c1d88edc598bcd9d6dc491928120eadd9d5e2669352bd7d9293",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/pc/1797868384743/cast.png",
+          "sha256": "9928d0802a38d3a376156c2d8fed78f4f12d2ce509823688c95f5baa8c6ad9ba",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/pc/1797868384743/regen.png",
+          "sha256": "145bdd1885f5635a313f04344bcdca0eabc2ded1cce34cc948d56cd9bba45211",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/pc/1797868384743/level18.png",
+          "sha256": "3a954d998228955c786b8fd7260c575ec86567ee3e18cdfe4f083d30d0757a60",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "report",
+          "path": "reports/bloodview256/8349e87aa77f/mobile-simulated/1797868384720/report.json",
+          "sha256": "71afe14d946d2263402856d2836798ba5eebf75cf8f803c7fbb1f9bcb1f31c6a",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/mobile-simulated/1797868384720/level1.png",
+          "sha256": "04d40e3c7e31031efebfa00695baf1029c290c50e6f70501be55a3a9e099e912",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/mobile-simulated/1797868384720/cast.png",
+          "sha256": "d5c9be0eaee8647369d4a22a63f7457702a6d2237ae219d8ca14f3f96f36503f",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/mobile-simulated/1797868384720/regen.png",
+          "sha256": "5149a8b0de1979dc933cc6bc27a91f991130720e6aab11a0295f1bfa830f10ae",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/mobile-simulated/1797868384720/level18.png",
+          "sha256": "5081ce70c9fe28bc6e6676ac601369153362cb45bef49bfc96c30cda5fb159b4",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        }
+      ],
+      "note": "1 级血液 100，每级上限和当前值各加 4，18 级 168，每秒回复上限的 2.5%。Q 消耗 18～22，E 消耗 14～18、强召另加 10，R 消耗 55/60/65。满级无血珀 Q、两次 E、R 合计 143。"
+    },
+    {
+      "id": "rules/duke/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "duke",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/blood256/b2.json",
+          "sha256": "49bd2cd87d3bcefa1d3aacd01af59e5b106dc0a38f4b199c732c1009e7428fbf",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "report",
+          "path": "reports/combat256/b2/network.json",
+          "sha256": "5931705693996ed2decfcf424e9fc86a4546a7138dc3f6c02b0b4ce001a5a093",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "report",
+          "path": "reports/combat256/b2/summons.json",
+          "sha256": "f416e7273f1cf54d095411cac709958cd692c59c12db8f917fca3919912b528d",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "report",
+          "path": "reports/bloodview256/8349e87aa77f/pc/1797868384743/report.json",
+          "sha256": "2f3c93433051524994e146bccf3d670df29378128ee8802e0e64aed741cfb173",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/pc/1797868384743/level1.png",
+          "sha256": "582d41e422ab4c1d88edc598bcd9d6dc491928120eadd9d5e2669352bd7d9293",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/pc/1797868384743/cast.png",
+          "sha256": "9928d0802a38d3a376156c2d8fed78f4f12d2ce509823688c95f5baa8c6ad9ba",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/pc/1797868384743/regen.png",
+          "sha256": "145bdd1885f5635a313f04344bcdca0eabc2ded1cce34cc948d56cd9bba45211",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/pc/1797868384743/level18.png",
+          "sha256": "3a954d998228955c786b8fd7260c575ec86567ee3e18cdfe4f083d30d0757a60",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "report",
+          "path": "reports/bloodview256/8349e87aa77f/mobile-simulated/1797868384720/report.json",
+          "sha256": "71afe14d946d2263402856d2836798ba5eebf75cf8f803c7fbb1f9bcb1f31c6a",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/mobile-simulated/1797868384720/level1.png",
+          "sha256": "04d40e3c7e31031efebfa00695baf1029c290c50e6f70501be55a3a9e099e912",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/mobile-simulated/1797868384720/cast.png",
+          "sha256": "d5c9be0eaee8647369d4a22a63f7457702a6d2237ae219d8ca14f3f96f36503f",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/mobile-simulated/1797868384720/regen.png",
+          "sha256": "5149a8b0de1979dc933cc6bc27a91f991130720e6aab11a0295f1bfa830f10ae",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        },
+        {
+          "kind": "image",
+          "path": "reports/bloodview256/8349e87aa77f/mobile-simulated/1797868384720/level18.png",
+          "sha256": "5081ce70c9fe28bc6e6676ac601369153362cb45bef49bfc96c30cda5fb159b4",
+          "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+        }
+      ],
+      "note": "1 级血液 100，每级上限和当前值各加 4，18 级 168，每秒回复上限的 2.5%。Q 消耗 18～22，E 消耗 14～18、强召另加 10，R 消耗 55/60/65。满级无血珀 Q、两次 E、R 合计 143。"
+    }
+  ],
+  "limitations": [
+    "独立试玩，受控站位。未复听特雷西斯 R 音效，音频两项保留未验。模拟触控未覆盖安卓真机，本地回环未覆盖公网。",
+    "未更新安装包、云端或正式发布标签。"
+  ],
+  "previewEvidence": {
+    "kind": "report",
+    "path": "reports/combat256/b2/review.json",
+    "sha256": "030b717468779ec8ddb4f84402a06f49037c1bdb3a1c0b11a457fd1bffa69004",
+    "runtimeSHA256": "8349e87aa77ff2ef539a3514c855ac90ffabcf66579a9da58a94723f880c7234"
+  }
+}

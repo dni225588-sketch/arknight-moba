@@ -12,6 +12,20 @@ node tools/restore-release253.cjs --start
 
 只做校验可运行 `node tools/restore-release253.cjs --verify-only`。历史版本 2.0.13 可用 `node tools/restore-release213.cjs --start` 启动，安装包见 [v2.0.13 发布页](https://github.com/dni225588-sketch/arknight-moba/releases/tag/v2.0.13)。
 
+### 特雷西斯残影与血魔大君血液调整（试玩）
+
+这份[独立候选](docs/releases/COMBAT256-b2-source.json)修正了特雷西斯 R 残影中的白色杂块。血魔大君每升一级增加 4 点血液上限和当前值，每秒回复上限的 2.5%，并降低了 Q、E、R 的血液消耗。正式安装包仍为上方的 2.5.3。
+
+在本分支首次运行以下命令。已有 `.local/combat256/b2/game/` 时，直接执行最后一行即可。
+
+```sh
+node tools/restore-release253.cjs
+node tools/combat256/build.cjs b2
+node .local/combat256/b2/start.cjs
+```
+
+使用 `node tools/combat256/test-blood.cjs .local/combat256/b2/game` 检查离线和服务端血液机制。试验版的联机规则标识已变化，联机测试须使用同一候选的客户端和服务端。
+
 ### 历史海克斯预览
 
 准备 **Node.js 22** 后，干净检出也可直接启动2.0.6海克斯预览，无需作者电脑上的旧目录、安装包或被忽略的本机报告：
