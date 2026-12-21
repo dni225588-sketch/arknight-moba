@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "version": "2.5.3",
+  "sourceCommit": "51ad7ca0d8e11ce0dfdc863dec7d1240305ceb91",
+  "sourceTree": "c2282093c1ad892c3ca9595f463fe3f4f8b507a1",
+  "repository": "dni225588-sketch/arknight-moba",
+  "visibility": "private",
+  "branch": "codex/release199-cloud-ui",
+  "pullRequest": 11,
+  "pullRequestUrl": "https://github.com/dni225588-sketch/arknight-moba/pull/11",
+  "sourcePushVerified": true,
+  "verifiedRefs": {
+    "branch": "51ad7ca0d8e11ce0dfdc863dec7d1240305ceb91",
+    "pullRequestHead": "51ad7ca0d8e11ce0dfdc863dec7d1240305ceb91"
+  },
+  "observedAt": "2026-12-21T15:42:29.871Z",
+  "source": "docs/releases/2.5.3-source.json",
+  "sourceSHA256": "e07e407a29dcd9e61e50cd13e45c14fae8780177e8747834cf8ee0b96693f4d5",
+  "fingerprint": {
+    "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6",
+    "coreSHA256": "5216da8e3c13bfbc356e94a3ccdb5c97ca06686cae1162a287bb785af08f48e0",
+    "configSHA256": "f104ec8ab6ba7c1dbd5795f5bc541fbb79ed1adcb88f28525a3b0350e3db9073",
+    "manifestSHA256": "fc0b9539012cfbe76112258682d69d94dcea54385f550c6275fdc6d803bd30b3",
+    "inventorySHA256": "cba1065c7730f54f470cc0f0380468d07eb8b1eb16df9779aa6bf15d82851d70",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "op250-v1-5216da8e3c13bfbc-f104ec8ab6ba7c1d"
+  },
+  "deliveryReceipt": "docs/releases/2.5.3.json",
+  "deliveryReceiptSHA256": "ba965e08d0d742ac7f9be3bfd94e73035a0573261f506e502261b1cf32915eb4",
+  "cleanCheckout": {
+    "node": "22.14.0",
+    "platform": "win32",
+    "method": "git checkout-index",
+    "restore": {
+      "verified": true,
+      "files": 3974,
+      "delta": 176,
+      "inputs": 149
+    },
+    "smoke": {
+      "server": "ark-moba-release-2530",
+      "version": "2.5.3",
+      "maps": 3,
+      "files": [
+        {
+          "path": "moba_single.html",
+          "sha256": "ba28770b97b51827a5abe3eb20b822cf9a9eb99b7c943946e5136986518b4808"
+        },
+        {
+          "path": "assets/release2530-66d8e826266b727b.js",
+          "sha256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6"
+        }
+      ]
+    },
+    "workflowTests": 18,
+    "workflowCheck": true,
+    "repositoryCheck": true,
+    "talentBothCores": true
+  },
+  "local": {
+    "towerBothCores": true,
+    "towerReference": "COMBAT254-b4 本机历史配置，独立检出不含该对照文件。",
+    "deliveryGate": true,
+    "deliveryCases": 120
+  },
+  "githubCI": "unverified",
+  "releasePublished": false,
+  "merged": false,
+  "cloudDeployed": false
+}

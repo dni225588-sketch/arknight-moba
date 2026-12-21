@@ -1679,7 +1679,7 @@
     "2.0.5 PC/安卓本地正式包已交付，云端未同步；当前源见latestNativeDelivery。baseline/game203为不可变祖先，禁止当当前维护源。",
     "HEX007本地浅灰UI及UC09/UC05已接入；凯尔希带攻击装备和血肉畸变时M3原有刷新顺序交叉需后续单列，未于本轮扩改。"
   ],
-  "updatedAt": "2026-12-21T15:31:26.834Z",
+  "updatedAt": "2026-12-21T15:42:29.874Z",
   "taskHistory": [
     {
       "id": "PERF-005",
@@ -13846,7 +13846,7 @@
       }
     }
   ],
-  "nextAction": "2.5.3 双端正式包已本地交付。后续从 2.5.3 冻结来源续接。未部署云服、未推送。电脑端已做浏览器硬件加速抽样，重负载团战仍可能掉帧。安卓真机与公网待验证。",
+  "nextAction": "2.5.3 双端正式包已本地交付。后续从 2.5.3 冻结来源续接。GitHub 源码已更新至 PR #11，未部署云服。电脑端已做浏览器硬件加速抽样，重负载团战仍可能掉帧。安卓真机与公网待验证。",
   "latestPreviewDelivery": {
     "version": "2.1.1",
     "preview": true,
@@ -13881,25 +13881,23 @@
     "pullRequest": 11,
     "url": "https://github.com/dni225588-sketch/arknight-moba/pull/11",
     "sourcePushVerified": true,
-    "sourceCommit": "125f6c285688ad0a1d6bcaa4559346f1e19dc5cf",
+    "sourceCommit": "51ad7ca0d8e11ce0dfdc863dec7d1240305ceb91",
     "validation": {
-      "path": "docs/diagnostics/GITHUB-213.json",
-      "sha256": "007a4126dd35975ffa0d82f47062e0da5829526b80392bd9fdfcbe563104ebe6"
+      "path": "docs/diagnostics/GITHUB-253.json",
+      "sha256": "fc48547e998704c064803549d3ec115e8c2f4e5b0bf72414bc8b762ace5b9cee"
     },
     "sourceFingerprint": {
-      "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779",
-      "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
-      "configSHA256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd",
-      "manifestSHA256": "69cd4c6baae3c8f1baf166b490a34f6ec94fb43d90ed55b0b7c1dd937022dd37",
-      "inventorySHA256": "4b1d00e57673759fc4bb2bfd38938d03b3477997d08e4e16a7f1eb02ef94b94c",
+      "runtimeSHA256": "66d8e826266b727b666e083ff9ef62764efffe3657efbf2b55b718fe7e25b8f6",
+      "coreSHA256": "5216da8e3c13bfbc356e94a3ccdb5c97ca06686cae1162a287bb785af08f48e0",
+      "configSHA256": "f104ec8ab6ba7c1dbd5795f5bc541fbb79ed1adcb88f28525a3b0350e3db9073",
+      "manifestSHA256": "fc0b9539012cfbe76112258682d69d94dcea54385f550c6275fdc6d803bd30b3",
+      "inventorySHA256": "cba1065c7730f54f470cc0f0380468d07eb8b1eb16df9779aa6bf15d82851d70",
       "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
       "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
-      "capability": "wall213-v1-f36695259beab3a4-2d1eb0d3b70a1638"
+      "capability": "op250-v1-5216da8e3c13bfbc-f104ec8ab6ba7c1d"
     },
-    "githubCI": "success",
-    "version": "2.0.13",
-    "tag": "v2.0.13",
-    "releaseUrl": "https://github.com/dni225588-sketch/arknight-moba/releases/tag/v2.0.13"
+    "githubCI": "unverified",
+    "version": "2.5.3"
   },
   "nativeDeliveryHistory": [
     {
@@ -16000,8 +15998,8 @@
     "GITHUB-253": {
       "id": "GITHUB-253",
       "kind": "source-publication",
-      "stage": "verification",
-      "status": "in_progress",
+      "stage": "verified",
+      "status": "complete",
       "authorized": true,
       "authorizationSource": "用户要求提交 GitHub。沿用既有 PR #11 的源码分支，不合并主分支、不发二进制附件、不部署。",
       "sourceBaseline": "docs/releases/2.5.3-source.json",
@@ -16027,7 +16025,7 @@
             "frozen-source"
           ],
           "text": "保留 2.0.3 和冻结快照，按 2.5.3 正式库存恢复全部游戏文件。",
-          "status": "in_progress"
+          "status": "complete"
         },
         {
           "id": "GITHUB-253-02",
@@ -16036,7 +16034,7 @@
             "clean-checkout"
           ],
           "text": "用待提交内容干净检出，核对入口、维护源、台账与核心回归。",
-          "status": "in_progress"
+          "status": "complete"
         },
         {
           "id": "GITHUB-253-03",
@@ -16045,12 +16043,15 @@
             "github-publication"
           ],
           "text": "按现有分支正常推送，核对远端提交与 PR。",
-          "status": "in_progress"
+          "status": "complete"
         }
       ],
-      "remaining": [
-        "还原、校验并推送到既有分支。"
-      ]
+      "remaining": [],
+      "sourceCommit": "51ad7ca0d8e11ce0dfdc863dec7d1240305ceb91",
+      "results": {
+        "path": "docs/diagnostics/GITHUB-253.json",
+        "sha256": "fc48547e998704c064803549d3ec115e8c2f4e5b0bf72414bc8b762ace5b9cee"
+      }
     }
   },
   "latestPCRevision": {
@@ -16328,6 +16329,35 @@
       },
       "retiredAt": "2026-12-21T13:55:25.480Z",
       "retiredReason": "实拍复核重岳拳风与弑君者直刺有矩形截边，模拟手机展开技能说明时返回按钮越界。保留原始收据，重新构建。"
+    }
+  ],
+  "sourcePublicationHistory": [
+    {
+      "repository": "dni225588-sketch/arknight-moba",
+      "visibility": "private",
+      "branch": "codex/release199-cloud-ui",
+      "pullRequest": 11,
+      "url": "https://github.com/dni225588-sketch/arknight-moba/pull/11",
+      "sourcePushVerified": true,
+      "sourceCommit": "125f6c285688ad0a1d6bcaa4559346f1e19dc5cf",
+      "validation": {
+        "path": "docs/diagnostics/GITHUB-213.json",
+        "sha256": "007a4126dd35975ffa0d82f47062e0da5829526b80392bd9fdfcbe563104ebe6"
+      },
+      "sourceFingerprint": {
+        "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779",
+        "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+        "configSHA256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd",
+        "manifestSHA256": "69cd4c6baae3c8f1baf166b490a34f6ec94fb43d90ed55b0b7c1dd937022dd37",
+        "inventorySHA256": "4b1d00e57673759fc4bb2bfd38938d03b3477997d08e4e16a7f1eb02ef94b94c",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "wall213-v1-f36695259beab3a4-2d1eb0d3b70a1638"
+      },
+      "githubCI": "success",
+      "version": "2.0.13",
+      "tag": "v2.0.13",
+      "releaseUrl": "https://github.com/dni225588-sketch/arknight-moba/releases/tag/v2.0.13"
     }
   ]
 }
