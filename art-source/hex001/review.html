@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>海克斯审阅终端 · 灰烬交汇</title>
+  <link rel="stylesheet" href="review.css">
+  <script src="review.js" defer></script>
+</head>
+<body>
+  <main class="terminal">
+    <header class="terminal-header">
+      <div class="brand">
+        <div class="eyebrow"><span class="terminal-mark" aria-hidden="true">▰</span> CLOSURE / REVIEW TERMINAL</div>
+        <h1>海克斯审阅终端</h1>
+        <p class="intro">灰烬交汇 <span aria-hidden="true">/</span> <strong id="catalogTotal">—</strong> 项设计 <span aria-hidden="true">/</span> 审核稿</p>
+      </div>
+      <div class="header-actions">
+        <span class="draft-badge">待用户审核</span>
+        <button id="exportReviews" class="primary-button" type="button" disabled><span aria-hidden="true">↓</span> 导出审核 JSON</button>
+      </div>
+    </header>
+
+    <section class="review-intro" aria-label="审核说明">
+      <p>先看卡面，再点开细则。所有效果与数值均为设计草案，尚未实装或完成平衡验收。</p>
+      <div class="review-progress"><span>审核进度</span> <strong id="reviewedCount">0 / —</strong></div>
+    </section>
+    <p id="storageNotice" class="storage-notice" hidden></p>
+
+    <section class="catalog-controls" aria-label="筛选卡片">
+      <nav id="categoryTabs" class="category-tabs" aria-label="卡片类别"></nav>
+      <div class="filter-row">
+        <div id="rarityFilters" class="rarity-filters" role="group" aria-label="稀有度筛选">
+          <span class="filter-label">稀有度</span>
+          <button type="button" data-rarity="0" aria-pressed="true">全部</button>
+          <button type="button" data-rarity="1" aria-pressed="false">I</button>
+          <button type="button" data-rarity="2" aria-pressed="false">II</button>
+          <button type="button" data-rarity="3" aria-pressed="false">III</button>
+          <button type="button" data-rarity="4" aria-pressed="false">IV</button>
+        </div>
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="搜索名称、效果或来源" autocomplete="off" aria-label="搜索卡片"></label>
+        <label class="status-filter"><span class="sr-only">审核状态筛选</span><select id="statusFilter"><option value="all">全部审核状态</option><option value="unreviewed">未审</option><option value="keep">保留</option><option value="modify">修改</option><option value="delete">删除</option></select></label>
+      </div>
+    </section>
+
+    <div class="results-line"><span>卡片目录 <strong id="visibleCount">—</strong></span><span id="saveStatus" role="status">审核记录仅保存在此浏览器</span></div>
+    <p id="loadingState" class="empty-state">正在载入审核草案…</p>
+    <div id="loadError" class="empty-state error-state" hidden><p id="loadErrorText"></p><button id="retryLoad" class="plain-button" type="button">重新载入</button></div>
+    <p id="emptyState" class="empty-state" hidden>没有符合条件的卡片。试试减少筛选条件。</p>
+    <section id="cardGrid" class="card-grid" aria-label="海克斯卡片"></section>
+
+    <details id="commonRules" class="common-rules" hidden><summary>全局规则与适用说明</summary><div id="commonRulesBody"></div></details>
+    <footer class="terminal-footer">
+      <p>设计审核，不是游戏内选牌。保留、修改、删除均只记录意见。</p>
+      <details class="asset-credit"><summary>界面素材来源</summary><p>卡框与 I—IV 徽记使用原客户端可露希尔主题素材，未改色；本页排版、内容与审核功能独立制作，并非原版界面的完整复刻。中心图标为本页自制示意图，不是原版技能图标。<a href="native-ui/closur/provenance.json" target="_blank" rel="noopener noreferrer">查看素材来源清单 ↗</a></p></details>
+    </footer>
+  </main>
+
+  <dialog id="cardDialog" class="card-dialog" aria-labelledby="detailTitle">
+    <header class="detail-header">
+      <img id="detailRarity" class="detail-rarity" alt="">
+      <div><p class="detail-kicker"><span id="detailId"></span><span aria-hidden="true"> / </span><span id="detailCategory"></span></p><h2 id="detailTitle"></h2></div>
+      <button id="closeDetail" class="close-detail" type="button" aria-label="关闭卡片详情">×</button>
+    </header>
+    <div class="detail-scroll">
+      <p id="detailTagline" class="detail-tagline"></p>
+      <p id="detailDescription" class="detail-description"></p>
+      <section class="review-form" aria-labelledby="reviewFormTitle">
+        <h3 id="reviewFormTitle">我的审核意见</h3>
+        <div id="reviewDecision" class="decision-buttons" role="group" aria-label="卡片审核结论">
+          <button type="button" data-review-choice="unreviewed" aria-pressed="true">未审</button>
+          <button type="button" data-review-choice="keep" aria-pressed="false">保留</button>
+          <button type="button" data-review-choice="modify" aria-pressed="false">修改</button>
+          <button type="button" data-review-choice="delete" aria-pressed="false">删除</button>
+        </div>
+        <label for="reviewNote">备注</label><textarea id="reviewNote" rows="3" placeholder="记录希望调整的效果、数值或表现…" maxlength="6000"></textarea>
+        <small>自动保存在此浏览器；导出后可分享你的审核结果。</small>
+      </section>
+      <section class="detail-section"><h3>完整效果与规则</h3><ol id="detailRules"></ol></section>
+      <section class="detail-section"><h3>适用与搭配</h3><ul id="detailSynergy"></ul></section>
+      <section class="detail-section source-section"><h3>原作来源</h3><a id="detailSource" target="_blank" rel="noopener noreferrer"></a><p id="detailOriginal"></p></section>
+      <section class="detail-section"><h3>本作改编</h3><p id="detailAdaptation"></p></section>
+      <section class="detail-section"><h3>待你决定</h3><ul id="detailQuestions"></ul></section>
+    </div>
+    <footer class="detail-footer"><span id="detailSaveStatus">本地自动保存</span><div><button id="previousCard" type="button">← 上一张</button><button id="nextCard" type="button">下一张 →</button></div></footer>
+  </dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

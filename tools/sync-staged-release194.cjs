@@ -1,4 +1,5 @@
 'use strict';
+if(process.argv.includes('--apply'))throw new Error("RETIRED_HISTORICAL_APPLY: Historical canonical-source promotion is disabled. Keep this entry read-only and create an isolated candidate with the current workflow.");
 // Synchronize the exact reviewed release bytes to the development checkout.
 // The PC-only Radmin payload remains excluded from the private source repo.
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),U=require('./jian186-patch-utils.cjs');

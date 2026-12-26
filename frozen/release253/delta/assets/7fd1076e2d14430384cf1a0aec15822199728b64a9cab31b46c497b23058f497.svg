@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128">
+<title>惩戒</title>
+<defs>
+<linearGradient id="base" x2="0" y2="1"><stop stop-color="#1c1a1d"/><stop offset=".74" stop-color="#3c393b"/><stop offset="1" stop-color="#615e60"/></linearGradient>
+<linearGradient id="color" x2=".15" y2="1"><stop stop-color="#a23809"/><stop offset=".58" stop-color="#ee6819"/><stop offset="1" stop-color="#ffb434"/></linearGradient>
+<filter id="lift" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.2"/></filter>
+<g id="glyph"><path d="M54 0H74L72 32 80 29 64 84 48 29 56 32Z"/>
+   <path d="M5 6 35 22 48 62 31 43 41 68Q20 56 17 34ZM123 6 93 22 80 62 97 43 87 68Q108 56 111 34Z"/>
+   <path d="M0 94 43 83 18 59 58 80 64 88 72 79 108 61 87 84 128 93 83 96 108 112 72 101 64 125 56 101 21 112 45 95Z"/>
+   <path d="M3 54 13 65 15 76 5 70ZM125 54 115 65 113 76 123 70ZM26 120 42 110 37 121Z"/></g>
+</defs>
+<path fill="url(#base)" d="M0 0H128V128H0Z"/>
+<path fill="url(#color)" d="M11 0H118L97 52 128 37V107L64 125 0 107V37L31 52Z"/>
+   <path fill="#461606" opacity=".8" d="M0 2 64 92 128 2 93 69 128 54 71 103 57 103 0 54 35 69Z"/>
+   <path fill="#ffc842" d="M54 0H73L65 64ZM0 102 56 88 64 100 128 101V110L83 108 111 128 49 103 0 115Z"/>
+<use href="#glyph" opacity=".65" transform="translate(0 3)" filter="url(#lift)"/>
+<use href="#glyph" fill="#fff"/>
+</svg>

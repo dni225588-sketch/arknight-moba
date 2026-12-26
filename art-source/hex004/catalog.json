@@ -1,0 +1,554 @@
+{
+  "schema": 1,
+  "id": "HEX-004",
+  "date": "2026-11-16",
+  "kind": "projectile-material-review",
+  "implemented": false,
+  "userApproved": false,
+  "maintenanceBase": "docs/releases/2.0.5-b1-source.json",
+  "candidates": [
+    {
+      "id": "P01",
+      "name": "托生莲座",
+      "theme": "移动载具 / 高辨识度造型",
+      "readiness": "原生移动模型已提取",
+      "class": "model-adaptation",
+      "priority": 5,
+      "cost": "中–高",
+      "use": "特色高阶弹体；缩小莲座模型作为飞行载体。",
+      "sourceURL": "https://prts.wiki/w/托生莲座",
+      "original": "原作是不进行普通攻击的飞行接驳单位。",
+      "flight": "未找到原生攻击弹体；已导出Idle/Move/Start/Die模型动作。",
+      "impact": "没有专用射击/命中特效记录；需要另行匹配。",
+      "preview": {
+        "path": "art-source/hex004/previews/lotus-move.png",
+        "sha256": "97ccbb00a35ded71d8099b27e612070c3c395b5278e18ab9cd031c9d462b0c5a",
+        "kind": "原生骨骼Move动作渲染",
+        "background": "#162935"
+      },
+      "animation": {
+        "path": "art-source/hex004/previews/lotus-move.gif",
+        "sha256": "17a8128b174b30fb9caa68007a1816e6af21a17a63fbe0897f4f901d155ff948",
+        "kind": "原生Move循环，非弹道动画"
+      },
+      "audio": [],
+      "proofs": [
+        {
+          "path": "art-source/hex004/enemy/source-manifest.json",
+          "sha256": "964fe0255009bc89b89c9851387fcdd994872df16228872c2f7bc43f36b8e6c4"
+        },
+        {
+          "path": "art-source/hex004/enemy/animations.json",
+          "sha256": "51f517bee2f766571adda13d8197043acb1d37680fb0256dd540ee3bfc277ffa"
+        }
+      ],
+      "nativeRoots": [
+        "enemy_2090_skzjbc"
+      ],
+      "limits": [
+        "不继承原敌人AI、接驳与关卡离场逻辑。",
+        "命中附伤、返回护盾都属于MOBA规则，不是素材自带效果。",
+        "高攻速应缓存图集/复用实例，不能每发重新加载骨骼。"
+      ]
+    },
+    {
+      "id": "P02",
+      "name": "源石虫酸液",
+      "theme": "液滴 / 腐蚀",
+      "readiness": "原生独立弹体＋飞行＋命中",
+      "class": "native-projectile",
+      "priority": 3,
+      "cost": "低–中",
+      "use": "低中阶腐蚀或溅射主题。",
+      "sourceURL": "https://prts.wiki/w/酸液源石虫",
+      "original": "原作是远程攻击敌人，命中带腐蚀防御效果。",
+      "flight": "projectile_mslime → mslime_attack_01_trail；原参数speed5、raiseHeight0.6。",
+      "impact": "mslime_attack_01_hit；5张依赖纹理与完整组件快照已导出。",
+      "preview": {
+        "path": "art-source/hex004/enemy/acid/source-textures-contact.png",
+        "sha256": "a9e8b81c602c1e44a8057ac6321d8d43b79b835f9672ba87d9dff5f012e49faa",
+        "kind": "原始粒子纹理总览，不是成品酸液弹",
+        "background": "#191f2c"
+      },
+      "audio": [
+        {
+          "name": "e_atk_mslime_n",
+          "path": "art-source/hex004/enemy/acid/audio/e_atk_mslime_n.wav",
+          "sha256": "1f46e3a963c25c02123fefad42da512029e8384f8b5615c3f6f93786cdff3a44",
+          "listened": false,
+          "sourceEvents": []
+        },
+        {
+          "name": "e_imp_mslime_n",
+          "path": "art-source/hex004/enemy/acid/audio/e_imp_mslime_n.wav",
+          "sha256": "de27043eba8aa31fcc444e2f5edfdd4d0210be96f709870ee2b5f127d2db4e72",
+          "listened": false,
+          "sourceEvents": []
+        }
+      ],
+      "proofs": [
+        {
+          "path": "art-source/hex004/enemy/source-manifest.json",
+          "sha256": "964fe0255009bc89b89c9851387fcdd994872df16228872c2f7bc43f36b8e6c4"
+        },
+        {
+          "path": "art-source/hex004/enemy/acid/original-prefabs.json",
+          "sha256": "5311281ac9f46dc5ad475973dd37ddac069321003e2c709f90aaa1e176e4c485"
+        }
+      ],
+      "nativeRoots": [
+        "projectile_mslime",
+        "mslime_attack_01_trail",
+        "mslime_attack_01_hit"
+      ],
+      "limits": [
+        "尚未重建Unity粒子和材质最终表现。",
+        "减防上限、节流和持续时间需按海克斯规则定义。"
+      ]
+    },
+    {
+      "id": "P03",
+      "name": "空弦·箭矢追猎",
+      "theme": "细箭 / 弹射",
+      "readiness": "原生S2独立弹体＋双拖尾＋命中",
+      "class": "native-projectile",
+      "priority": 2,
+      "cost": "中",
+      "use": "连击、弹射、追猎主题。",
+      "sourceURL": "https://prts.wiki/w/空弦#技能",
+      "original": "原作S2箭矢会向未选过的邻近敌人弹射。",
+      "flight": "projectile_chr_archet_s2[_graphic/_logic]；archet_skill_02_trail_01/02。",
+      "impact": "archet_skill_02_hit；网格、粒子、尾迹与动画参数已提取。",
+      "preview": {
+        "path": "art-source/hex004/operators/native-v2/archet/textures/archet_01---3742956587324753874.png",
+        "sha256": "81b0511ba98ff16fc1bcaceadf5c9e8b5f04bad949dfe9d2546d717778932d35",
+        "kind": "原始archet_01纹理，需组合网格/粒子材质",
+        "background": "#172739"
+      },
+      "audio": [
+        {
+          "name": "p_skill_archet",
+          "path": "art-source/hex004/operators/native-v2/archet/audio/p_skill_archet.wav",
+          "sha256": "e5e1274c065fb78cb3131413c1f35a6719f5ab6c0f3a77af523e86dffaa3be55",
+          "listened": false,
+          "sourceEvents": [
+            "battle.ON_ABILITY_START.skchr_archet_2"
+          ]
+        },
+        {
+          "name": "p_skill_archet_imp",
+          "path": "art-source/hex004/operators/native-v2/archet/audio/p_skill_archet_imp.wav",
+          "sha256": "b2f2b9af525ed450df68b34e1a7c1c72962182e50ff99511197342815822851b",
+          "listened": false,
+          "sourceEvents": [
+            "battle.ON_PROJECTILE_HIT.projectile_chr_archet_s2",
+            "battle.ON_PROJECTILE_HIT.projectile_chr_archet_s3"
+          ]
+        },
+        {
+          "name": "p_skill_archet_shot",
+          "path": "art-source/hex004/operators/native-v2/archet/audio/p_skill_archet_shot.wav",
+          "sha256": "5aa930a1bccf13a64613e051859e97ede2303b6707bf35f29142c05633fdd32f",
+          "listened": false,
+          "sourceEvents": [
+            "battle.ON_ABILITY_HIT.skchr_archet_2"
+          ]
+        }
+      ],
+      "proofs": [
+        {
+          "path": "art-source/hex004/operators/native-v2/operator-summary.json",
+          "sha256": "b0325c67d52adf09b53c4650b77bf594923b5972c3ac1a106e547a394eb4da0b"
+        },
+        {
+          "path": "art-source/hex004/operators/native-v2/archet/effects-prefab-graph.json",
+          "bytes": 1117671,
+          "sha256": "b1be7b16f5246bd1103d0706354d6655268053d3c4b342e7ca885d94e9583463"
+        },
+        {
+          "path": "art-source/hex004/operators/native-v2/archet/projectile-prefab-graph.json",
+          "bytes": 39756,
+          "sha256": "8dba81a37f746ea3b38e6c6679dc2bb3e2d9328c847edda3f9b326a2ad5cdc43"
+        }
+      ],
+      "nativeRoots": [
+        "projectile_chr_archet_s2",
+        "archet_skill_02_trail_01",
+        "archet_skill_02_trail_02",
+        "archet_skill_02_hit"
+      ],
+      "limits": [
+        "不能把单张黄色纹理当作完整追猎箭画面。",
+        "弹射目标去重、链数和伤害仍需单独接入。"
+      ]
+    },
+    {
+      "id": "P04",
+      "name": "白雪·凝武飞镖",
+      "theme": "旋刃 / 到达后滞留",
+      "readiness": "原生S2独立弹体＋旋刃图元",
+      "class": "native-projectile",
+      "priority": 1,
+      "cost": "低–中",
+      "use": "回旋、驻留小区域、减速主题；第一批优先。",
+      "sourceURL": "https://prts.wiki/w/白雪#技能",
+      "original": "原作S2以回旋大飞镖改变攻击，附带减速和持续法伤。",
+      "flight": "projectile_yuki_s2[_graphic/_logic]；原参数速度8，到达后延迟2秒。",
+      "impact": "common_cuting_hit_01及到达/切割声音事件；具体图结构见原参数。",
+      "preview": {
+        "path": "art-source/hex004/operators/native-v2/yuki/textures/huixuanbiao_02--979183509147053550.png",
+        "sha256": "181eb6aca72889aa7b74f3c3e5195e11034b2cc29b400dd1f1f46c1da2709d82",
+        "kind": "原生huixuanbiao_02旋刃纹理，非完整粒子录像",
+        "background": "#aebcc4"
+      },
+      "audio": [
+        {
+          "name": "p_atk_throw_n",
+          "path": "art-source/hex004/operators/native-v2/yuki/audio/p_atk_throw_n.wav",
+          "sha256": "18e458c8f0b7a0e78a4b5e96d6b260ac033b05b55ad1d5ab246d16c0b2f60347",
+          "listened": false,
+          "sourceEvents": [
+            "battle.ON_ABILITY_ON.char_118_yuki.attack"
+          ]
+        },
+        {
+          "name": "p_imp_slice_n",
+          "path": "art-source/hex004/operators/native-v2/yuki/audio/p_imp_slice_n.wav",
+          "sha256": "39e398e617afeb74d34760a54fc6a32242b3898e727a5aaf4bb2392f44a20e1f",
+          "listened": false,
+          "sourceEvents": [
+            "battle.ON_PROJECTILE_REACH.projectile_yuki_dart",
+            "battle.ON_PROJECTILE_HIT.projectile_yuki_s2"
+          ]
+        },
+        {
+          "name": "p_skill_dartstay",
+          "path": "art-source/hex004/operators/native-v2/yuki/audio/p_skill_dartstay.wav",
+          "sha256": "1e111988753d34250d5ea452c255ccd6ee5ab5b90f7514315202af3831695d51",
+          "listened": false,
+          "sourceEvents": [
+            "battle.ON_PROJECTILE_REACH.projectile_yuki_s2"
+          ]
+        }
+      ],
+      "proofs": [
+        {
+          "path": "art-source/hex004/operators/native-v2/operator-summary.json",
+          "sha256": "b0325c67d52adf09b53c4650b77bf594923b5972c3ac1a106e547a394eb4da0b"
+        },
+        {
+          "path": "art-source/hex004/operators/native-v2/yuki/effects-prefab-graph.json",
+          "bytes": 1194496,
+          "sha256": "7c3e2d9fe66b9b0efdbbf8ae259cac61d050abffa868739527160a0cdf64e34e"
+        },
+        {
+          "path": "art-source/hex004/operators/native-v2/yuki/projectile-prefab-graph.json",
+          "bytes": 35470,
+          "sha256": "db94770bf0949ba419a53cb47802fa92fba0fb123bdd1be921ed91782885675f"
+        }
+      ],
+      "nativeRoots": [
+        "projectile_yuki_s2",
+        "huixuanbiao_02",
+        "Special_yuki_01",
+        "common_cuting_hit_01"
+      ],
+      "limits": [
+        "原生滞留能力不自动等于MOBA地面圈和三跳伤害。",
+        "需要保留真实普攻伤害和命中归属，避免重复触发。"
+      ]
+    },
+    {
+      "id": "P05",
+      "name": "伊桑·悠悠球",
+      "theme": "悠悠球 / 返程线",
+      "readiness": "原生武器部件＋群攻命中特效",
+      "class": "weapon-adaptation",
+      "priority": 6,
+      "cost": "中–高",
+      "use": "可以通过走位调整返程方向的技巧型弹体。",
+      "sourceURL": "https://prts.wiki/w/伊桑",
+      "original": "原作是范围攻击；悠悠球武器与缠绕意象可借用。",
+      "flight": "未找到原生自由弹体；从角色atlas导出C_Yoyo_A/B两块29×29部件。",
+      "impact": "ethan_attack_01_start/hit、ethan_skill_01_buff及4段声音。",
+      "preview": {
+        "path": "art-source/hex004/operators/native-v2/ethan/yoyo-C_Yoyo_A.png",
+        "sha256": "57a5c0cb1e778dedc277e3c789049402a6ed64af9ec877fb737e61fdb94001d3",
+        "kind": "原角色atlas悠悠球部件，原生29×29",
+        "background": "#ccd5d9"
+      },
+      "audio": [
+        {
+          "name": "p_atk_yoyo_h",
+          "path": "art-source/hex004/operators/native-v2/ethan/audio/p_atk_yoyo_h.wav",
+          "sha256": "c412eae44f5fd6757553ceb3cf441bef5083e5b0755680a9f6658bf034278fe6",
+          "listened": false,
+          "sourceEvents": [
+            "battle.ON_ABILITY_ON.char_355_ethan.attack.2"
+          ]
+        },
+        {
+          "name": "p_atk_yoyo_n",
+          "path": "art-source/hex004/operators/native-v2/ethan/audio/p_atk_yoyo_n.wav",
+          "sha256": "db3367ed0cdbafa71b450c76266f5d780b69aad575d28e0992307ef03fd25b11",
+          "listened": false,
+          "sourceEvents": [
+            "battle.ON_ABILITY_ON.char_355_ethan.attack"
+          ]
+        },
+        {
+          "name": "p_imp_yoyo_n",
+          "path": "art-source/hex004/operators/native-v2/ethan/audio/p_imp_yoyo_n.wav",
+          "sha256": "5573fef3b725542a97721b3b73cb549db672aade864cd0d5f553c418104f95c0",
+          "listened": false,
+          "sourceEvents": [
+            "battle.ON_ABILITY_HIT.char_355_ethan.attack"
+          ]
+        },
+        {
+          "name": "p_imp_yoyo_h",
+          "path": "art-source/hex004/operators/native-v2/ethan/audio/p_imp_yoyo_h.wav",
+          "sha256": "18f215f3060f220aba5c497cba3afa5af40981283a3b892c9e9ea71592f09b43",
+          "listened": false,
+          "sourceEvents": [
+            "battle.ON_ABILITY_HIT.char_355_ethan.attack.2"
+          ]
+        }
+      ],
+      "proofs": [
+        {
+          "path": "art-source/hex004/operators/native-v2/operator-summary.json",
+          "sha256": "b0325c67d52adf09b53c4650b77bf594923b5972c3ac1a106e547a394eb4da0b"
+        },
+        {
+          "path": "art-source/hex004/operators/native-v2/ethan/effects-prefab-graph.json",
+          "bytes": 1257027,
+          "sha256": "dc9cd2e965a6d9c7bb4522d1cedb8965acb616e94e0d567d2965742cd8ecc0fc"
+        },
+        {
+          "path": "art-source/hex004/operators/native-v2/ethan/yoyo-atlas-parts.json",
+          "sha256": "c2335c8848edd3230dfbe8fb0e408e4565cd458b97fd36703b3e1360655381fc"
+        }
+      ],
+      "nativeRoots": [
+        "C_Yoyo_A",
+        "C_Yoyo_B",
+        "ethan_attack_01_hit"
+      ],
+      "limits": [
+        "飞行、回收线和确定束缚属于新增MOBA规则。",
+        "原图较小，不宜放大成大范围巨型弹体。"
+      ]
+    },
+    {
+      "id": "P06",
+      "name": "刻俄柏·飞斧",
+      "theme": "实体武器 / 连续投掷",
+      "readiness": "已有运行图元及原生轨迹来源",
+      "class": "existing-runtime",
+      "priority": 4,
+      "cost": "低–中",
+      "use": "清楚易认的旋转投掷物；另有飞刀和长矛可扩展。",
+      "sourceURL": "https://prts.wiki/w/刻俄柏",
+      "original": "借用其投掷武器视觉；不随图元附赠原技能控制效果。",
+      "flight": "cerber_attack_01_trail等4组根；现有MOBA已导出飞斧Sprite。",
+      "impact": "现有发射/命中音资源和原生来源链可复用。",
+      "preview": {
+        "source": ".local/release205/game-b1/assets/29f4fdd2a4a5f34cc4a632e8502f4070a3aae2a49be22a84cb52a8aea554b91a.png",
+        "path": "art-source/hex004/existing/ceobe-axe.png",
+        "bytes": 21498,
+        "sha256": "29f4fdd2a4a5f34cc4a632e8502f4070a3aae2a49be22a84cb52a8aea554b91a",
+        "role": "existing MOBA exported sprite, not complete native particle rendering",
+        "kind": "现有MOBA导出的飞斧Sprite，不是完整粒子效果",
+        "background": "#aebcc4"
+      },
+      "audio": [
+        {
+          "name": "ceobe-shot.wav",
+          "path": "art-source/hex004/existing/ceobe-shot.wav",
+          "sha256": "841e2f12cc3feb7976225d2d03dd9431d5d4bd53b8b89bbc2174c02352d557f4",
+          "listened": false,
+          "sourceEvents": []
+        },
+        {
+          "name": "ceobe-hit.wav",
+          "path": "art-source/hex004/existing/ceobe-hit.wav",
+          "sha256": "d59f61da212d547d4ca541ebc0f7c7913ae5ea3cea4ef3ffa663c50d2be8c4e0",
+          "listened": false,
+          "sourceEvents": []
+        }
+      ],
+      "proofs": [
+        {
+          "path": "art-source/hex004/existing/source-links.json",
+          "sha256": "a4408ef01af0b51fa4123dd52ab6ac62d2d5407105287ed4fc3071e0fc16bd09"
+        },
+        {
+          "path": "art-source/vfx194/ranged/ceobe/projectile-placement-source.json",
+          "sha256": "4e0e28d4aec0a930762ee735cccb96915f4243f5e50f19041cab5c6d644eef0e"
+        }
+      ],
+      "nativeRoots": [
+        "cerber_attack_01_trail",
+        "cerber_skill_01_trail"
+      ],
+      "limits": [
+        "飞行、旋转和命中需接现有轨迹/命中入口。",
+        "本轮没有新增动态或性能验收。"
+      ]
+    },
+    {
+      "id": "P07",
+      "name": "澄闪·蓝白电光",
+      "theme": "电光核心 / 追踪",
+      "readiness": "已有运行图元及4组原生粒子来源",
+      "class": "existing-runtime",
+      "priority": 7,
+      "cost": "中",
+      "use": "追踪、蓄能、弹射主题的魔法弹体。",
+      "sourceURL": "https://prts.wiki/w/澄闪",
+      "original": "原作有浮游单元；把电光改为普攻弹体是MOBA适配。",
+      "flight": "gdglow_weapon_01（4个匹配粒子系统），现有蓝白核心Sprite。",
+      "impact": "gdglow_hit_01及现有发射/命中声音。",
+      "preview": {
+        "source": ".local/release205/game-b1/assets/8977d2755647f45c8ff3c328b3b5a0200efd6664034517f2530f86587dedb683.png",
+        "path": "art-source/hex004/existing/goldenglow-core.png",
+        "bytes": 40310,
+        "sha256": "8977d2755647f45c8ff3c328b3b5a0200efd6664034517f2530f86587dedb683",
+        "role": "existing MOBA exported sprite, not complete native particle rendering",
+        "kind": "现有MOBA电光核心Sprite，非完整原生粒子",
+        "background": "#192c42"
+      },
+      "audio": [
+        {
+          "name": "goldenglow-shot.wav",
+          "path": "art-source/hex004/existing/goldenglow-shot.wav",
+          "sha256": "6685376890f572f4e5668b555fc68e6ff2ee5fa2fce91b1b2ac35928e11ed976",
+          "listened": false,
+          "sourceEvents": []
+        },
+        {
+          "name": "goldenglow-hit.wav",
+          "path": "art-source/hex004/existing/goldenglow-hit.wav",
+          "sha256": "819bdef3ab915b718051093aeba6473bbae8830963e69507d03f558c7015dcbf",
+          "listened": false,
+          "sourceEvents": []
+        }
+      ],
+      "proofs": [
+        {
+          "path": "art-source/hex004/existing/source-links.json",
+          "sha256": "a4408ef01af0b51fa4123dd52ab6ac62d2d5407105287ed4fc3071e0fc16bd09"
+        },
+        {
+          "path": "art-source/vfx194/ranged/bound-native-source.json",
+          "sha256": "08834a0e6d667dbade03364aadd49a7e36f73b2ab7f00c72f210675792edff71"
+        }
+      ],
+      "nativeRoots": [
+        "gdglow_weapon_01",
+        "gdglow_hit_01"
+      ],
+      "limits": [
+        "不继承原生浮游单元AI或全图锁敌。",
+        "控制命中闪光大小与持续时间，避免高攻速遮挡视野。"
+      ]
+    },
+    {
+      "id": "P08",
+      "name": "艾雅法拉·夏日水球",
+      "theme": "水泡 / 水迹 / 溅射",
+      "readiness": "原生粒子＋TrailRenderer来源已在库",
+      "class": "existing-runtime",
+      "priority": 8,
+      "cost": "中",
+      "use": "水泡、减速或溅射主题，补充冷色风格。",
+      "sourceURL": "https://prts.wiki/w/艾雅法拉",
+      "original": "来源为艾雅法拉夏日皮肤，不是纯烬艾雅法拉。",
+      "flight": "amgoat_attack_01_trail_summer#5；完整表现要组合原粒子和尾迹。",
+      "impact": "amgoat_attack_01_hit_summer#5已在既有来源中定位。",
+      "preview": {
+        "source": "art-source/vfx194/ranged/eyja/textures/fdbc9ffa8fb5847c09820cbf9c867133ba874bade99ed17e2fdb26b5fa4e214a.png",
+        "path": "art-source/hex004/existing/eyja-water-component.png",
+        "bytes": 25633,
+        "sha256": "fdbc9ffa8fb5847c09820cbf9c867133ba874bade99ed17e2fdb26b5fa4e214a",
+        "role": "original particle texture component, not assembled water projectile",
+        "kind": "原始water_32水泡图集，非成品水球截图",
+        "background": "#193246"
+      },
+      "audio": [],
+      "proofs": [
+        {
+          "path": "art-source/hex004/existing/source-links.json",
+          "sha256": "a4408ef01af0b51fa4123dd52ab6ac62d2d5407105287ed4fc3071e0fc16bd09"
+        },
+        {
+          "path": "art-source/vfx194/ranged/eyja/native-assets.json",
+          "sha256": "7adc9b7562417be8590cd646af1345f8255d9a493b36180c6e8ba337fa765dad"
+        },
+        {
+          "path": "art-source/vfx194/ranged/eyja/phase-mapping.json",
+          "sha256": "d203f847d6a77962b456e95f434c638ed16502ee7c8083b070e2fed4306a839c"
+        }
+      ],
+      "nativeRoots": [
+        "amgoat_attack_01_trail_summer#5",
+        "amgoat_attack_01_hit_summer#5"
+      ],
+      "limits": [
+        "声音本轮未核对。",
+        "不能只把一张水滴纹理缩放后称为完整原版水球。"
+      ]
+    }
+  ],
+  "proofs": [
+    {
+      "path": "art-source/hex004/enemy/source-manifest.json",
+      "sha256": "964fe0255009bc89b89c9851387fcdd994872df16228872c2f7bc43f36b8e6c4"
+    },
+    {
+      "path": "art-source/hex004/operators/native-v2/operator-summary.json",
+      "sha256": "b0325c67d52adf09b53c4650b77bf594923b5972c3ac1a106e547a394eb4da0b"
+    },
+    {
+      "path": "art-source/hex004/operators/native-v2/operator-candidates.json",
+      "sha256": "5ba597840a7589f5574600edf03d74d247294ad36b81b59ff8721c939f9e4e6a"
+    },
+    {
+      "path": "art-source/hex004/existing/source-links.json",
+      "sha256": "a4408ef01af0b51fa4123dd52ab6ac62d2d5407105287ed4fc3071e0fc16bd09"
+    }
+  ],
+  "preserve": [
+    {
+      "path": "art-source/hex001/catalog.json",
+      "sha256": "c5cd4957256fff2d4c104a4db118213dbe4454fe70837446883b6b026766741a"
+    },
+    {
+      "path": "art-source/hex001/user-series-proposals-20261114.json",
+      "sha256": "628005772bb04972b55ac6e0f35979fd33b0abeded6f37c5c4e12fbbb1fef883"
+    }
+  ],
+  "packDirectories": [
+    "art-source/hex004/enemy",
+    "art-source/hex004/operators/native-v2",
+    "art-source/hex004/existing",
+    "art-source/hex004/previews"
+  ],
+  "originalDataStatus": "已定位并提取，但未完成海克斯连接/Unity粒子完整复现/音效试听/实战验收",
+  "previewNotice": "页面展示真实素材图元、骨骼动作或纹理组件，每项注明类型；不将组件预览冒充完整技能录像。",
+  "selectionRecommendation": [
+    "优先试做白雪凝武、空弦追猎、酸液、刻俄柏飞斧。",
+    "托生莲座保留为特色高阶造型，需新增弹道与命中。",
+    "悠悠球需返程规则；澄闪与夏日水球可作风格备选。"
+  ],
+  "soundClips": 16,
+  "audioListened": false,
+  "gameChanged": false,
+  "limitations": [
+    "没有把这些素材注册到海克斯或正式游戏。",
+    "现有运行Sprite与原版完整粒子效果分开标注。",
+    "不因找到素材就批准伤害、护盾、弹射或减防规则。",
+    "本轮只提取小量选件，未复制完整AB包或构建新安装包。"
+  ]
+}

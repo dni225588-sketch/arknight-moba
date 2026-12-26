@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "version": "2.0.4",
+  "build": "ark-moba-release-204",
+  "preview": true,
+  "formalRelease": false,
+  "developmentCandidate": true,
+  "previewId": "HUD-003",
+  "createdAt": "2026-11-14T06:56:44.212Z",
+  "game": ".local/hud003/game-b2",
+  "runtime": "runtime-05-cadbe3a923208d97db34.js",
+  "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743",
+  "bootstrap": "bootstrap199-a9ac6f938f33a77b9d74.js",
+  "coreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+  "configSHA256": "e0b6e4d6de86836f7adbb3c43aab53a89f44f84d4a7304cf6f243848f716d73e",
+  "roots": {
+    "moba_single.html": {
+      "bytes": 921817,
+      "sha256": "2355b2e3cb7e6d0b40144cc225fb54b4d9f2c4a59a44d95921dae925d535c590"
+    },
+    "lan-server.cjs": {
+      "bytes": 97640,
+      "sha256": "20d22dc0efd21e54cfe006dd4bb95c846c0fce19fb6df94418eede8fd420ca44"
+    },
+    "lan-core.cjs": {
+      "bytes": 943437,
+      "sha256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982"
+    },
+    "lan-config.json": {
+      "bytes": 14695326,
+      "sha256": "e0b6e4d6de86836f7adbb3c43aab53a89f44f84d4a7304cf6f243848f716d73e"
+    },
+    "PRTS地图编辑器.html": {
+      "bytes": 4854361,
+      "sha256": "6aa7bd87ef25612b1b6c0ff76ec0dd1ebf2206095902a35020c34c87c681f72c"
+    },
+    "editor-map.js": {
+      "bytes": 59,
+      "sha256": "d77f8ee35df047e201dacf434a5e3c5a42510340ac0ed4bd8baa0cab6cf3c934"
+    },
+    "assets-manifest.json": {
+      "bytes": 396962,
+      "sha256": "9ce97c5fb14c8e92aaa16ca3d03b5bdc8e1205f303b78fde61ce3e5952001d4e"
+    },
+    "地图工作室说明.txt": {
+      "bytes": 1917,
+      "sha256": "b6d518289d84206360c5114980072a5bfbb0cc0ac329480304a73b663fdfd771"
+    }
+  },
+  "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+  "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+  "capability": "talulah202-v1-fbbe15bd0471eafa-e0b6e4d6de86836f",
+  "assets": 3576,
+  "assetBytes": 553132980,
+  "fileInventorySHA256": "5623ef7290177db1b51cce1ee6af0004ccad5053f9d27d0988185c56d6143390",
+  "baseSource": "docs/releases/2.0.4-r2-source.json",
+  "baseSourceSHA256": "d1b0d3f3a4d46f1987990e1a8aca8ca8d30690e4f3f4010db2f4d896ed2d5b0f",
+  "baseInventory": "docs/releases/2.0.4-r2-files.json",
+  "baseInventorySHA256": "b0044a527fd2079d55b4c09e86ac3f045efd41d5ca07977012986c4e6c968982",
+  "sourceBuildInputs": {
+    "art-source/hud003/lifecycle.cjs": "98b96d72b885b04a6e5d9a779bc404d463a7a7d853c23c9e1e8db9d2220fd65d",
+    "art-source/hud003/shared-input.cjs": "e6fce97b622371776c0b63381f7bddc8ef36b74cdf7b353ad7a8d54b594d4fc6",
+    "tools/build-hud003.cjs": "2c7c552a74ad2a24e70be95368acb42539591fc501f13a2649400b81496478b8"
+  },
+  "layers": [
+    {
+      "name": "art-source/hud003/lifecycle.cjs",
+      "sha256": "98b96d72b885b04a6e5d9a779bc404d463a7a7d853c23c9e1e8db9d2220fd65d"
+    },
+    {
+      "name": "art-source/hud003/shared-input.cjs",
+      "sha256": "e6fce97b622371776c0b63381f7bddc8ef36b74cdf7b353ad7a8d54b594d4fc6"
+    }
+  ],
+  "unchanged": [
+    "authoritative server and embedded core",
+    "all ranks and auto E growth",
+    "all image/model/audio/FX assets",
+    "map/collisions",
+    "published packages and native sources"
+  ]
+}

@@ -1,0 +1,979 @@
+{
+  "schema": 1,
+  "task": "HEX-005",
+  "requirements": [
+    "HEX-005-R2",
+    "HEX-005-R4",
+    "HEX-005-R6"
+  ],
+  "status": "review-draft",
+  "userApproved": false,
+  "implemented": false,
+  "meta": {
+    "count": 13,
+    "nativePNGBytes": 510088,
+    "scope": "原5藏品+用户5藏品+补充3候选；仅图标/来源/审核设定，不接入正式游戏。",
+    "correction": "UC04生还者合约承接每击杀敌人永久+20%血攻；UC03左轮弹巢保留远程攻击+35%；UC05只替换币种。"
+  },
+  "items": [
+    {
+      "id": "C01",
+      "name": "“迷醉荷谟伊”",
+      "original": "傀影主题藏品：我方全体持续回复生命，每秒为各自最大生命的2%。",
+      "introduction": "回复型藏品，原稿改编为脱战续航。",
+      "category": "collectible",
+      "sourceURL": "https://prts.wiki/w/%E2%80%9C%E8%BF%B7%E9%86%89%E8%8D%B7%E8%B0%9F%E4%BC%8A%E2%80%9D",
+      "icon": {
+        "id": "C01",
+        "nativeItemId": "rogue_1_relic_n04",
+        "path": "art-source/hex005/collectibles/C01-rogue_1_relic_n04.png",
+        "sha256": "19b6421ee2bf6a8e74c34426242fcc9bca8094305606c194619c4c6dcdcdd134",
+        "bytes": 23330,
+        "width": 118,
+        "height": 175,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_1_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_1_0.ab",
+        "sourceBundleSHA256": "023c3377908835c19d2088abf7708dec47ed2a7be28314651cdecb5670182429",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_1_relic_n04.png",
+        "spriteObject": {
+          "pathId": "-4615383162774174612",
+          "name": "rogue_1_relic_n04",
+          "serializedSHA256": "af200f8e8432d335a59ce715b99fe3fe2b98e2e44cccce9dc7acff6aecf3f254"
+        },
+        "textureObject": {
+          "pathId": "2107199826194383980",
+          "name": "rogue_1_relic_n04",
+          "serializedSHA256": "ba35db0d4c163d95186cee4146e72dcdee86aea78ca0b1faf6c1f66d3268a7af",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_1_relic_n04.png"
+      },
+      "nativeItemId": "rogue_1_relic_n04",
+      "nativeItemIdBasis": "原生Sprite资源名；跨肉鸽主题可能共享图标，不声称这是各主题唯一玩法配置ID。",
+      "proof": {
+        "mechanismURL": "https://prts.wiki/w/%E2%80%9C%E8%BF%B7%E9%86%89%E8%8D%B7%E8%B0%9F%E4%BC%8A%E2%80%9D",
+        "sourceSection": "21–29",
+        "iconIdentityURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_1_relic_n04.png",
+        "retrievedDate": "2026-11-16",
+        "method": "PRTS页面效果与图片链接核对；本机客户端Sprite资源名/对象/PNG哈希独立留证。"
+      },
+      "suggestedRarity": 1,
+      "rarityBasis": "保留HEX-001原审核稿，不重新批准",
+      "proposedMOBA": "脱战5秒后，5秒内每秒回复1%最大生命，单跳最多20。CD18秒。",
+      "preservedDraft": {
+        "path": "art-source/hex001/catalog.json",
+        "fileSHA256": "c5cd4957256fff2d4c104a4db118213dbe4454fe70837446883b6b026766741a",
+        "card": {
+          "id": "C01",
+          "category": "collectible",
+          "name": "“迷醉荷谟伊”",
+          "rarity": 1,
+          "tagline": "把下一轮交锋，留给恢复后的自己。",
+          "description": "脱战5秒后，5秒内每秒回复1%最大生命，单跳最多20。CD18秒。",
+          "rules": [
+            "仅持有者本体生效；连续5秒既未对敌方干员造成任何归属自己的伤害、也未受到敌方干员及其召唤物/海克斯的伤害后，可以启动一次回复。小兵和野怪交战不打断资格。",
+            "一次启动共有5次回复，每秒1次；每次基础回复量为持有者当前最大生命值的1%，单次最终回复最多20点。回复受现有重伤和治疗增减修正，达到上限后不溢出为护盾。",
+            "18秒独立冷却从首跳回复时开始；持续脱战时，可在冷却结束后再次启动。再次与干员交战立即取消剩余回复，冷却不返还。",
+            "同名效果不叠加；无充能，不可手动刷新；死亡清除正在进行的回复，冷却保留。它不复制、生成或占用装备栏。",
+            "本卡回复标记为海克斯衍生回复，不触发装备、干员天赋或其他海克斯的治疗触发、回蓝、护盾、叠层与再触发效果；不影响原始普攻、技能本来应有的收益。",
+            "本卡不造成伤害；若未来扩展了附加伤害，其伤害收据、击杀/助攻和补刀收益必须归持有者，不归伪造单位。"
+          ],
+          "synergy": [
+            "适用：经常完成一轮换血后暂退的战士、坦克及消耗型远程。",
+            "可补充塔露拉、左乐等角色的回线续航，但不在贴身持续交战中提供额外回复。",
+            "不向M3或魂灵之影传递回复，不替代凯尔希对召唤物的治疗决策。"
+          ],
+          "source": {
+            "name": "PRTS：“迷醉荷谟伊”／傀影与猩红孤钻收藏品",
+            "url": "https://prts.wiki/w/%E2%80%9C%E8%BF%B7%E9%86%89%E8%8D%B7%E8%B0%9F%E4%BC%8A%E2%80%9D",
+            "original": "原作提供全体我方单位持续生命回复，速率为每秒2%最大生命值。"
+          },
+          "adaptation": "保留香氛带来的回复主题，改为仅本体、脱战后限时生效，并显著削减数值。I档是本MOBA草案自定稀有度，不是对原作收藏品稀有度的转录。",
+          "reviewQuestions": [
+            "是否接受把原作的战斗中持续回复改为I档脱战续航，还是希望升档保留战斗回复？"
+          ],
+          "fullDescription": "脱离干员交战5秒后，你在5秒内每秒回复1%最大生命值，每次回复最多20点，冷却18秒。",
+          "status": "draft",
+          "originalMechanicVerified": true,
+          "balanceStatus": "not-playtested"
+        }
+      },
+      "limitations": [
+        "完整原规则原样保留在preservedDraft.card；本轮仅增加原生图标与来源说明。"
+      ],
+      "userApproved": false,
+      "implemented": false,
+      "balanceStatus": "not-playtested"
+    },
+    {
+      "id": "C02",
+      "name": "国王的新枪",
+      "original": "关卡目标生命恰为1时，我方全体干员增加50点攻速。这里的生命指关卡目标，不是持有者生命比例。",
+      "introduction": "绝境强化型藏品，原稿改编为个人低血反打。",
+      "category": "collectible",
+      "sourceURL": "https://prts.wiki/w/%E5%9B%BD%E7%8E%8B%E7%9A%84%E6%96%B0%E6%9E%AA",
+      "icon": {
+        "id": "C02",
+        "nativeItemId": "rogue_5_relic_return_23",
+        "path": "art-source/hex005/collectibles/C02-rogue_5_relic_return_23.png",
+        "sha256": "e30219087467de4527dacf80939bf61a11e1ea3009ba5d13e8b3d16a5a44ccb7",
+        "bytes": 35614,
+        "width": 171,
+        "height": 179,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_5_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_5_0.ab",
+        "sourceBundleSHA256": "a1e77a57b127587d390ba21b6068503f855dc0b1a8252fb85881816f52e1007a",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_5_relic_return_23.png",
+        "spriteObject": {
+          "pathId": "-8229954557637263525",
+          "name": "rogue_5_relic_return_23",
+          "serializedSHA256": "45b4a2c15d82418b24062ed7bc6044122a7d265370d105c3664743a00b6f7fbc"
+        },
+        "textureObject": {
+          "pathId": "-836492247095148709",
+          "name": "rogue_5_relic_return_23",
+          "serializedSHA256": "1121cca4e191ac0a4bbfecce6b362d38a9a09d7fc1b80633e87d2ea9b10c2f92",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_relic_return_23.png"
+      },
+      "nativeItemId": "rogue_5_relic_return_23",
+      "nativeItemIdBasis": "原生Sprite资源名；跨肉鸽主题可能共享图标，不声称这是各主题唯一玩法配置ID。",
+      "proof": {
+        "mechanismURL": "https://prts.wiki/w/%E5%9B%BD%E7%8E%8B%E7%9A%84%E6%96%B0%E6%9E%AA",
+        "sourceSection": "移动版36–65",
+        "iconIdentityURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_relic_return_23.png",
+        "retrievedDate": "2026-11-16",
+        "method": "PRTS页面效果与图片链接核对；本机客户端Sprite资源名/对象/PNG哈希独立留证。"
+      },
+      "suggestedRarity": 2,
+      "rarityBasis": "保留HEX-001原审核稿，不重新批准",
+      "proposedMOBA": "被干员打至35%以下生命，获得5秒30%基础攻速加成。CD20秒。",
+      "preservedDraft": {
+        "path": "art-source/hex001/catalog.json",
+        "fileSHA256": "c5cd4957256fff2d4c104a4db118213dbe4454fe70837446883b6b026766741a",
+        "card": {
+          "id": "C02",
+          "category": "collectible",
+          "name": "国王的新枪",
+          "rarity": 2,
+          "tagline": "在最险的一步，抢回出手的机会。",
+          "description": "被干员打至35%以下生命，获得5秒30%基础攻速加成。CD20秒。",
+          "rules": [
+            "仅当来自敌方干员及其召唤物的一次有效生命伤害，使本体生命比例由高于35%变为35%或以下时触发；伤害先正常结算，死亡不能触发。",
+            "获得相当于基础攻速30%的额外攻速，持续5秒，计入既有攻速加算和总上限；不额外复制攻击、不追加伤害，也不改变攻击前摇保护规则。",
+            "20秒独立冷却从触发时开始；期间再次跨阈值不叠层、不延长。效果不因治疗回到阈值上方提前结束，但死亡立即清除效果，冷却保留。",
+            "自伤、耗血施法、生命上限变化、凯尔希/M3生命分配变化、小兵/野怪/建筑伤害不触发；护盾完全吸收的伤害也不触发。",
+            "不向召唤物再直接复制一份本卡攻速buff；角色原有的主人攻速继承/施放快照照常保留，不重复加成。刻俄伯E若在加成期间施放，仍按她既有的施放时攻速快照计算弹药，上限20发不变；加成到期不补弹、不重算已装弹药。",
+            "EW的E三连击仍按一次普通攻击积累被动，不因本卡多算；本卡不复制装备或突破任何技能的射击/攻击次数限制。",
+            "本卡本身不产生附加伤害；所有原始攻击与技能伤害仍按现有归属结算，召唤物击杀收益继续归其原持有者。",
+            "敌方干员拥有的海克斯伤害同样可造成合法低血触发；低血护盾/免死等防御结算不受攻击方反递归规则屏蔽。"
+          ],
+          "synergy": [
+            "适用：愿意承担低血风险换取反打窗口的普攻战士与射手。",
+            "左乐、刻俄伯和EW可利用短时出手节奏；需要先保证自己承受跨阈值那次伤害后仍存活。",
+            "不为塔露拉火雨、逻各斯持续咒言直接增加每秒发射次数，除非原技能本就明确受攻速影响。"
+          ],
+          "source": {
+            "name": "PRTS：国王的新枪／国王系列收藏品",
+            "url": "https://prts.wiki/w/%E5%9B%BD%E7%8E%8B%E7%9A%84%E6%96%B0%E6%9E%AA",
+            "original": "原作在关卡目标生命值为1时，为全体我方干员提供50点攻速属性加成。"
+          },
+          "adaptation": "保留国王藏品的绝境强化主题，把塔防的关卡目标生命条件改为持有者的个人低血反打；范围、触发、持续时间和数值均为本MOBA自定，不照搬基地残血判定。",
+          "reviewQuestions": [
+            "35%生命触发、5秒窗口的反打节奏是否合适，还是更倾向以本方基地低血触发的团队版本？"
+          ],
+          "fullDescription": "被敌方干员打至35%以下生命时，获得持续5秒的30%攻速加成，冷却20秒。",
+          "status": "draft",
+          "originalMechanicVerified": true,
+          "balanceStatus": "not-playtested"
+        }
+      },
+      "limitations": [
+        "完整原规则原样保留在preservedDraft.card；本轮仅增加原生图标与来源说明。"
+      ],
+      "userApproved": false,
+      "implemented": false,
+      "balanceStatus": "not-playtested"
+    },
+    {
+      "id": "C03",
+      "name": "缠斗之手",
+      "original": "银凇主题藏品：铁卫、驭法铁卫、决战者每2秒对附近敌人施加1秒束缚，附带自身攻击力100%的真实伤害；备注半径为0.7格。",
+      "introduction": "近身控制型藏品，原稿保留贴身缠斗主题。",
+      "category": "collectible",
+      "sourceURL": "https://prts.wiki/w/%E7%BC%A0%E6%96%97%E4%B9%8B%E6%89%8B",
+      "icon": {
+        "id": "C03",
+        "nativeItemId": "rogue_3_relic_hand_1",
+        "path": "art-source/hex005/collectibles/C03-rogue_3_relic_hand_1.png",
+        "sha256": "42c00a8e70b7d95f4abf7ed2dd56f1b5d40098308831f8acdf1b178571d44342",
+        "bytes": 41707,
+        "width": 148,
+        "height": 174,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_3_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_3_0.ab",
+        "sourceBundleSHA256": "8e7be78e090a7e05645312bfe661d61fefa3dbe6f0e75b21ae335b1a7335c866",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_3_relic_hand_1.png",
+        "spriteObject": {
+          "pathId": "5412186874500626494",
+          "name": "rogue_3_relic_hand_1",
+          "serializedSHA256": "faedc5a8ee8b6ad946bbdd931687a5da6765076b58f4a3533b4bffdcec0fefad"
+        },
+        "textureObject": {
+          "pathId": "-5577409538397882306",
+          "name": "rogue_3_relic_hand_1",
+          "serializedSHA256": "2961df1dddb1cb9d309f2fd6dbcd1ebc71abf68b54f97afd5eb83aaae47d9222",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_3_relic_hand_1.png"
+      },
+      "nativeItemId": "rogue_3_relic_hand_1",
+      "nativeItemIdBasis": "原生Sprite资源名；跨肉鸽主题可能共享图标，不声称这是各主题唯一玩法配置ID。",
+      "proof": {
+        "mechanismURL": "https://prts.wiki/w/%E7%BC%A0%E6%96%97%E4%B9%8B%E6%89%8B",
+        "sourceSection": "21–32",
+        "iconIdentityURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_3_relic_hand_1.png",
+        "retrievedDate": "2026-11-16",
+        "method": "PRTS页面效果与图片链接核对；本机客户端Sprite资源名/对象/PNG哈希独立留证。"
+      },
+      "suggestedRarity": 3,
+      "rarityBasis": "保留HEX-001原审核稿，不重新批准",
+      "proposedMOBA": "贴身缠斗1.25秒后，震荡束缚附近两名干员0.6秒并造成法伤。CD10秒。",
+      "preservedDraft": {
+        "path": "art-source/hex001/catalog.json",
+        "fileSHA256": "c5cd4957256fff2d4c104a4db118213dbe4454fe70837446883b6b026766741a",
+        "card": {
+          "id": "C03",
+          "category": "collectible",
+          "name": "缠斗之手",
+          "rarity": 3,
+          "tagline": "靠近可以，离开要付出代价。",
+          "description": "贴身缠斗1.25秒后，震荡束缚附近两名干员0.6秒并造成法伤。CD10秒。",
+          "rules": [
+            "持有者本体存活且未被压制时，若半径150码内持续存在至少一名可见、可被选中且不隔阻挡墙的敌方干员，开始蓄势；条件连续满足1.25秒后触发。离开范围或失去可见目标会清空尚未完成的蓄势。",
+            "触发瞬间仅选择半径150码内最近至多2名有效敌方干员；每名受到35＋45%持有者总攻击力＋2%持有者额外最大生命值的法术伤害，单个目标本次基础伤害上限140。以1000生命、90攻击且无额外生命的低级英雄为例，基础伤害为75.5。",
+            "同时施加0.6秒束缚，仅限制移动，遵守目标既有韧性、控制免疫和不可阻挡规则；不打断免疫控制状态，不生成持续困住敌人的地形。",
+            "10秒持有者独立冷却在成功释放震荡时开始；同一次震荡不能反复命中，多个敌人不会减少冷却。只有本体蓄势，召唤物、分身与额外弹体不能分别计时。",
+            "本卡伤害标记为海克斯附加伤害，不暴击、不触发吸血、装备命中、干员攻击/技能被动、灼烧/凋亡标记或其他海克斯再触发；照常被法抗、护盾和既有伤害减免结算。",
+            "伤害收据、对应击杀/助攻与收益一律归持有者。它不对小兵、野怪或建筑造成额外伤害，也不能靠清线触发蓄势。",
+            "本卡不复制装备、技能或实体；近身资格只需检查现有可见敌方干员名单，首版检测不超过每秒10次，不增加逐帧全场单位扫描。"
+          ],
+          "synergy": [
+            "适用：愿意留在敌人近身范围的坦克、短手战士和保护后排的前排。",
+            "塔露拉、乌尔比安和左乐可用短暂控制接续原始技能，但本卡伤害不替他们叠技能标记或普攻计数。",
+            "对远程只提供被切近后的防御窗口；魂灵之影和M3的位置不能替本体蓄势。"
+          ],
+          "source": {
+            "name": "PRTS：缠斗之手／探索者的银凇止境收藏品",
+            "url": "https://prts.wiki/w/%E7%BC%A0%E6%96%97%E4%B9%8B%E6%89%8B",
+            "original": "原作使铁卫、驭法铁卫和决战者周期性束缚附近敌人；周期2秒、束缚1秒，并附带100%攻击力的真实伤害。"
+          },
+          "adaptation": "保留近身周期控制的识别点，改成可预警的贴身蓄势、至多两目标和10秒冷却；将原作真实伤害改为有限额法术伤害，避免MOBA中无限控场与无视防御的持续压制。",
+          "reviewQuestions": [
+            "更喜欢当前可通过拉开距离反制的蓄势束缚，还是希望改为连续普攻蓄满后触发？"
+          ],
+          "fullDescription": "与敌方干员贴身缠斗1.25秒后，震荡束缚附近最近两名敌方干员0.6秒并造成法术伤害，冷却10秒。",
+          "status": "draft",
+          "originalMechanicVerified": true,
+          "balanceStatus": "not-playtested"
+        }
+      },
+      "limitations": [
+        "完整原规则原样保留在preservedDraft.card；本轮仅增加原生图标与来源说明。"
+      ],
+      "userApproved": false,
+      "implemented": false,
+      "balanceStatus": "not-playtested"
+    },
+    {
+      "id": "C04",
+      "name": "衍生者终端-超级改",
+      "original": "水月主题藏品：召唤物最大生命与攻击各增加30%，攻速增加30点。",
+      "introduction": "召唤体系藏品，原稿改编为本体与召唤物协同护盾。",
+      "category": "collectible",
+      "sourceURL": "https://prts.wiki/w/%E8%A1%8D%E7%94%9F%E8%80%85%E7%BB%88%E7%AB%AF-%E8%B6%85%E7%BA%A7%E6%94%B9",
+      "icon": {
+        "id": "C04",
+        "nativeItemId": "rogue_2_relic_fight_149",
+        "path": "art-source/hex005/collectibles/C04-rogue_2_relic_fight_149.png",
+        "sha256": "b5448b45b0322a55209006296ce4f8e7dc26d2063f2dd59369ba43641e510df8",
+        "bytes": 43465,
+        "width": 180,
+        "height": 178,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_2_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_2_0.ab",
+        "sourceBundleSHA256": "ece00765aa7e0975d63fb79212cd381759ae7490f8192ff7fa913364301c3932",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_2_relic_fight_149.png",
+        "spriteObject": {
+          "pathId": "2899355310321871425",
+          "name": "rogue_2_relic_fight_149",
+          "serializedSHA256": "7d661ce8fa43aee57b667534cb32312c023ad7d664111f92412fd11d6d3f60b5"
+        },
+        "textureObject": {
+          "pathId": "5972117828618791489",
+          "name": "rogue_2_relic_fight_149",
+          "serializedSHA256": "45388d3673bc69ae739402089ab3da958545f6088f799bb7a9ce6ac64e25a248",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_149.png"
+      },
+      "nativeItemId": "rogue_2_relic_fight_149",
+      "nativeItemIdBasis": "原生Sprite资源名；跨肉鸽主题可能共享图标，不声称这是各主题唯一玩法配置ID。",
+      "proof": {
+        "mechanismURL": "https://prts.wiki/w/%E8%A1%8D%E7%94%9F%E8%80%85%E7%BB%88%E7%AB%AF-%E8%B6%85%E7%BA%A7%E6%94%B9",
+        "sourceSection": "21–29",
+        "iconIdentityURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_149.png",
+        "retrievedDate": "2026-11-16",
+        "method": "PRTS页面效果与图片链接核对；本机客户端Sprite资源名/对象/PNG哈希独立留证。"
+      },
+      "suggestedRarity": 2,
+      "rarityBasis": "保留HEX-001原审核稿，不重新批准",
+      "proposedMOBA": "原生召唤物普攻命中干员，为你和该召唤物各提供3秒协同盾。CD12秒。",
+      "preservedDraft": {
+        "path": "art-source/hex001/catalog.json",
+        "fileSHA256": "c5cd4957256fff2d4c104a4db118213dbe4454fe70837446883b6b026766741a",
+        "card": {
+          "id": "C04",
+          "category": "collectible",
+          "name": "衍生者终端-超级改",
+          "rarity": 2,
+          "tagline": "把每次接敌，变成彼此的掩护。",
+          "description": "原生召唤物普攻命中干员，为你和该召唤物各提供3秒协同盾。CD12秒。",
+          "rules": [
+            "仅持有者拥有的原生存活召唤物（如M3、魂灵之影）的原始普通攻击，对可见敌方干员造成有效伤害后触发；持续伤害、死亡爆炸、反伤、技能弹幕、海克斯附加伤害与复制攻击不能触发。持有者必须存活。",
+            "持有者本体及造成该次攻击的那一只召唤物，各获得40＋持有者当前最大生命值4%的独立护盾；单个护盾上限160，持续3秒。最大生命值取触发时现有状态的实际值，不重新转移凯尔希/M3属性。",
+            "12秒冷却由持有者全体召唤物共享；EW同时有两只魂影也只有一个触发预算。若同一时刻有多个合法命中，按服务器既有伤害顺序只接受第一个。",
+            "同名协同护盾不相加；重新获得时仅取剩余量与新护盾量较大者，并将时长刷新至3秒。护盾不能治疗、复活召唤物，不重置召唤物持续时间，不清除召唤死亡惩罚。",
+            "不增加M3、魂影等召唤上限，不生成额外召唤物，不复制持有者装备、装备特效或海克斯。召唤物本来的属性继承及击杀收益规则保持不变。",
+            "协同护盾标记为海克斯衍生护盾，不触发复还之手或其他装备/海克斯的施盾、治疗、回蓝、附加伤害或再触发事件；仍正常吸收伤害并受既有破盾机制影响。",
+            "本卡不新增伤害；若后续版本加入附伤，伤害收据和击杀/助攻、补刀收益仍必须归持有者，不给衍生终端创建第二份收益。",
+            "抽卡资格只认角色本来具备的作战召唤能力；A05小节、S04诱饵、S02医疗探机等海克斯衍生单位不能触发本卡，获得它们也不会解锁本卡抽取资格。"
+          ],
+          "synergy": [
+            "适用：凯尔希与M3、EW与魂灵之影等需要本体与召唤物同时作战的干员。",
+            "鼓励召唤物攻击敌方干员换取双方防护，而不是通过刷小兵、野怪维持护盾。",
+            "不适用没有可控或可登记归属的真实召唤物的角色；卡池应按召唤物能力标签筛选，避免无效三选一。"
+          ],
+          "source": {
+            "name": "PRTS：衍生者终端-超级改／水月与深蓝之树收藏品",
+            "url": "https://prts.wiki/w/%E8%A1%8D%E7%94%9F%E8%80%85%E7%BB%88%E7%AB%AF-%E8%B6%85%E7%BA%A7%E6%94%B9",
+            "original": "原作强化召唤物，提供30%生命值、30%攻击力和30点攻速属性加成。"
+          },
+          "adaptation": "参考终端专门强化召唤体系的用途，改为命中干员后本体与召唤物互保的短盾，不照搬三项常驻属性，也不开放更多召唤数量。名称与来源为原作，协同护盾机制为本MOBA自定。",
+          "reviewQuestions": [
+            "是否接受用本体/召唤物双向护盾体现协同，而不是原作的三项常驻数值强化？"
+          ],
+          "fullDescription": "你的召唤物普攻命中敌方干员时，你与该召唤物各获得持续3秒的协同护盾，冷却12秒。",
+          "status": "draft",
+          "originalMechanicVerified": true,
+          "balanceStatus": "not-playtested"
+        }
+      },
+      "limitations": [
+        "完整原规则原样保留在preservedDraft.card；本轮仅增加原生图标与来源说明。"
+      ],
+      "userApproved": false,
+      "implemented": false,
+      "balanceStatus": "not-playtested"
+    },
+    {
+      "id": "C05",
+      "name": "复还之手",
+      "original": "银凇主题藏品：群愈师、链愈师、行医攻击范围内的干员承受致命伤时回满生命，每名干员同一作战仅触发一次。",
+      "introduction": "医疗救援藏品，原稿改编为主动保护队友的有限救援。",
+      "category": "collectible",
+      "sourceURL": "https://prts.wiki/w/%E5%A4%8D%E8%BF%98%E4%B9%8B%E6%89%8B",
+      "icon": {
+        "id": "C05",
+        "nativeItemId": "rogue_3_relic_hand_5",
+        "path": "art-source/hex005/collectibles/C05-rogue_3_relic_hand_5.png",
+        "sha256": "be308f55c5ecef370aaf4f7f0f4ac494e389ee771f3d2c9ae8ab8e2411a11692",
+        "bytes": 43566,
+        "width": 152,
+        "height": 180,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_3_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_3_0.ab",
+        "sourceBundleSHA256": "8e7be78e090a7e05645312bfe661d61fefa3dbe6f0e75b21ae335b1a7335c866",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_3_relic_hand_5.png",
+        "spriteObject": {
+          "pathId": "5770502682982133063",
+          "name": "rogue_3_relic_hand_5",
+          "serializedSHA256": "3cf2a222447dedd476691b2d7557f96a5d02f9f72c71247797ba74c28adb9673"
+        },
+        "textureObject": {
+          "pathId": "-8446336079082705593",
+          "name": "rogue_3_relic_hand_5",
+          "serializedSHA256": "cfc6f0c497ed887029097b54077d2cf52bb7ebbd5e0c51cfc272b2801c9b3fe4",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_3_relic_hand_5.png"
+      },
+      "nativeItemId": "rogue_3_relic_hand_5",
+      "nativeItemIdBasis": "原生Sprite资源名；跨肉鸽主题可能共享图标，不声称这是各主题唯一玩法配置ID。",
+      "proof": {
+        "mechanismURL": "https://prts.wiki/w/%E5%A4%8D%E8%BF%98%E4%B9%8B%E6%89%8B",
+        "sourceSection": "21–32",
+        "iconIdentityURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_3_relic_hand_5.png",
+        "retrievedDate": "2026-11-16",
+        "method": "PRTS页面效果与图片链接核对；本机客户端Sprite资源名/对象/PNG哈希独立留证。"
+      },
+      "suggestedRarity": 4,
+      "rarityBasis": "保留HEX-001原审核稿，不重新批准",
+      "proposedMOBA": "原始治疗/护盾守护一名队友4秒，挡下一次致命伤并回复生命。每局最多3次。",
+      "preservedDraft": {
+        "path": "art-source/hex001/catalog.json",
+        "fileSHA256": "c5cd4957256fff2d4c104a4db118213dbe4454fe70837446883b6b026766741a",
+        "card": {
+          "id": "C05",
+          "category": "collectible",
+          "name": "复还之手",
+          "rarity": 4,
+          "tagline": "先伸出的那只手，才来得及拦住死亡。",
+          "description": "原始治疗/护盾守护一名队友4秒，挡下一次致命伤并回复生命。每局最多3次。",
+          "rules": [
+            "仅本体原始普通攻击或主动技能，对另一名友方干员产生正值有效治疗或新护盾后，才能为其附加4秒复还守护；不保护自己、召唤物、小兵或建筑，不接受装备、海克斯、吸血、反伤回复等衍生事件触发。",
+            "持有者同一时刻最多守护1名队友；已有未过期目标时不能转移给另一人，对原目标的合法治疗/护盾只刷新至4秒。同一技能的持续治疗每次施放只在首次有效治疗时赋予一次守护；范围效果首次同时命中多名队友时，选择当前生命比例最低者，平手按服务器既有稳定顺序。",
+            "同一目标不能同时叠加多名持有者的复还守护；最早且未过期的一份保留，后来的守护不覆盖、不消耗次数。致命伤时持有者必须存活，且目标与持有者距离不超过500码，否则不能救援。",
+            "合法致命伤在伤害结算、目标尚未进入死亡状态时触发：令其保留1点生命，再恢复12%最大生命值，单次最终回复上限220；恢复受重伤和治疗增减修正。没有无敌、无法选中或额外减伤，后续伤害仍可将其击败。",
+            "本卡不拦截泉水伤害、地图越界/脚本死亡、明确标记的直接处决或自伤；不抵消技能自身的失败代价。游戏原有免死/复活优先结算，同一伤害包若已有其他免死成功，本卡不触发也不消耗。",
+            "成功救援后移除守护，启动100秒持有者共享冷却并消耗1次预算；每局最多成功3次，死亡、回城、断线重连不能恢复预算或清除冷却。被救援目标额外获得60秒复还排斥，同类卡在此期间不能再次救援该目标。",
+            "本卡产生的回复不再触发装备、天赋或任何海克斯的治疗、施盾、伤害、回蓝、叠层及救援事件；不会复活已经死亡的目标，不复制装备/召唤物或改变死亡掉落与原始收益规则。",
+            "本卡本身不产生伤害或击杀奖励；任何未来附伤及其伤害收据必须归持有者，不因救援构造额外伤害来源。",
+            "已布置的守护可识别敌方干员、原生召唤物或海克斯实际造成的物理/法术/真实致命伤害；前述泉水、处决及脚本死亡排除规则优先。"
+          ],
+          "synergy": [
+            "适用：能主动为队友治疗或施盾、愿意在危险前预先保护的辅助与保护型战士。",
+            "凯尔希的原始治疗普攻与塔露拉对队友的E护盾可准备救援；M3不能被保护，也不能代替本体制造守护。",
+            "衍生者终端的协同护盾与其他海克斯治疗不触发本卡，避免自动护盾与救援互相循环。"
+          ],
+          "source": {
+            "name": "PRTS：复还之手／探索者的银凇止境收藏品",
+            "url": "https://prts.wiki/w/%E5%A4%8D%E8%BF%98%E4%B9%8B%E6%89%8B",
+            "original": "原作使群愈师、链愈师和行医攻击范围内的干员在致命伤时恢复满生命；每名干员在同一作战中最多触发一次。"
+          },
+          "adaptation": "保留医疗体系的救命时机，改为需要提前治疗/施盾的一名队友守护，取消满血恢复，加入短持续、距离、持有者冷却、目标排斥与每局次数上限；不是无限复活或死亡后拉起。IV档及所有MOBA数值均为审核草案。",
+          "reviewQuestions": [
+            "IV档仅能救队友、100秒冷却且每局最多3次的强度是否可接受，还是希望首版改成一次性救援？"
+          ],
+          "fullDescription": "你的原始治疗或护盾可守护一名附近队友4秒，替其挡下一次致命伤并回复12%最大生命；冷却100秒，每局最多3次。",
+          "status": "draft",
+          "originalMechanicVerified": true,
+          "balanceStatus": "not-playtested"
+        }
+      },
+      "limitations": [
+        "完整原规则原样保留在preservedDraft.card；本轮仅增加原生图标与来源说明。"
+      ],
+      "userApproved": false,
+      "implemented": false,
+      "balanceStatus": "not-playtested"
+    },
+    {
+      "id": "UC01",
+      "name": "紧急活性剂",
+      "suggestedRarity": 4,
+      "original": "低生命提高攻速，生命比例到30%时达到上限。用户截图对应的岁/萨卡兹/水月主题版本上限为60点攻速。",
+      "sourceVariants": [
+        {
+          "theme": "沉沦者的黑流树海",
+          "difference": "同名原作当前版本上限为100点攻速；本审核稿不以该值覆盖用户截图的60。"
+        }
+      ],
+      "introduction": "低血量持续增益，适合以风险换取普攻效率。",
+      "userRequested": "加入截图中的紧急活性剂。",
+      "proposedMOBA": "生命越低，攻速越高；30%生命时达到+60攻速的截图上限。",
+      "limitations": [
+        "持有者/全队生效范围、MOBA攻速属性换算及曲线仍待审。",
+        "建议由既有攻速系统统一结算，避免额外复制普攻与弹体；此边界尚未批准。"
+      ],
+      "category": "collectible",
+      "sourceURL": "https://prts.wiki/w/%E7%B4%A7%E6%80%A5%E6%B4%BB%E6%80%A7%E5%89%82",
+      "icon": {
+        "id": "UC01",
+        "nativeItemId": "rogue_6_relic_legacy_102",
+        "path": "art-source/hex005/collectibles/UC01-rogue_6_relic_legacy_102.png",
+        "sha256": "5b132a6e7400f53e7bfb25cecf85d5b911809d06b599aedb491b9821dae2fd51",
+        "bytes": 31739,
+        "width": 180,
+        "height": 132,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "sourceBundleSHA256": "7ce8c9aedc9e0c61fd7352e2a3e16a4aceed38a484f7288825384af9e6ba2de6",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_6_relic_legacy_102.png",
+        "spriteObject": {
+          "pathId": "3071101868992375954",
+          "name": "rogue_6_relic_legacy_102",
+          "serializedSHA256": "f8747965a4b003c2eaeb16b96c3b676708b73c09b234ab4409e817a0498e96ea"
+        },
+        "textureObject": {
+          "pathId": "9045620528802770066",
+          "name": "rogue_6_relic_legacy_102",
+          "serializedSHA256": "a63114f00d0dc3677d8fca57cf69add66696d754b76b8b26b27608773774b08f",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_102.png"
+      },
+      "nativeItemId": "rogue_6_relic_legacy_102",
+      "nativeItemIdBasis": "原生Sprite资源名；跨肉鸽主题可能共享图标，不声称这是各主题唯一玩法配置ID。",
+      "proof": {
+        "mechanismURL": "https://prts.wiki/w/%E7%B4%A7%E6%80%A5%E6%B4%BB%E6%80%A7%E5%89%82",
+        "sourceSection": "21–41",
+        "iconIdentityURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_102.png",
+        "retrievedDate": "2026-11-16",
+        "method": "PRTS页面效果与图片链接核对；本机客户端Sprite资源名/对象/PNG哈希独立留证。"
+      },
+      "rarityBasis": "I–VI建议，待审；不是原作稀有度的转录",
+      "userApproved": false,
+      "implemented": false,
+      "balanceStatus": "not-playtested"
+    },
+    {
+      "id": "UC02",
+      "name": "《大静谧》",
+      "suggestedRarity": 5,
+      "original": "截图对应的多个早期主题使敌方全体最大生命降低20%，并非每次命中额外造成20%伤害。",
+      "sourceVariants": [
+        {
+          "theme": "沉沦者的黑流树海",
+          "difference": "当前同名版本为敌方最大生命降低30%；本审核稿保留用户截图的20%。"
+        }
+      ],
+      "introduction": "削弱敌方生命上限的团队型藏品。",
+      "userRequested": "加入截图中的《大静谧》。",
+      "proposedMOBA": "敌方单位最大生命-20%，沿用截图方向。",
+      "limitations": [
+        "对干员/小兵/野怪/建筑的范围及获得时如何调整当前生命仍待审。",
+        "建议同名团队唯一、当前生命按比例调整，以避免多人叠成负生命；这是未批准补充。"
+      ],
+      "category": "collectible",
+      "sourceURL": "https://prts.wiki/w/%E3%80%8A%E5%A4%A7%E9%9D%99%E8%B0%A7%E3%80%8B",
+      "icon": {
+        "id": "UC02",
+        "nativeItemId": "rogue_6_relic_legacy_88",
+        "path": "art-source/hex005/collectibles/UC02-rogue_6_relic_legacy_88.png",
+        "sha256": "9837ca228c94c1dfd2de777fde76788d33bbe3e6f216ec4226066ab417242977",
+        "bytes": 42119,
+        "width": 147,
+        "height": 165,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "sourceBundleSHA256": "7ce8c9aedc9e0c61fd7352e2a3e16a4aceed38a484f7288825384af9e6ba2de6",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_6_relic_legacy_88.png",
+        "spriteObject": {
+          "pathId": "-5540883994966643996",
+          "name": "rogue_6_relic_legacy_88",
+          "serializedSHA256": "94b7d404a7652e70ea619b88f406086260fd748ec89ae145a28c8d6420f5e9d8"
+        },
+        "textureObject": {
+          "pathId": "-5987569476646491420",
+          "name": "rogue_6_relic_legacy_88",
+          "serializedSHA256": "955814ae35e0972d295b3e88e0936dec375443c02c9e8bebad55cc4f6cbb1ad7",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_88.png"
+      },
+      "nativeItemId": "rogue_6_relic_legacy_88",
+      "nativeItemIdBasis": "原生Sprite资源名；跨肉鸽主题可能共享图标，不声称这是各主题唯一玩法配置ID。",
+      "proof": {
+        "mechanismURL": "https://prts.wiki/w/%E3%80%8A%E5%A4%A7%E9%9D%99%E8%B0%A7%E3%80%8B",
+        "sourceSection": "21–53",
+        "iconIdentityURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_88.png",
+        "retrievedDate": "2026-11-16",
+        "method": "PRTS页面效果与图片链接核对；本机客户端Sprite资源名/对象/PNG哈希独立留证。"
+      },
+      "rarityBasis": "I–VI建议，待审；不是原作稀有度的转录",
+      "userApproved": false,
+      "implemented": false,
+      "balanceStatus": "not-playtested"
+    },
+    {
+      "id": "UC03",
+      "name": "损坏的左轮弹巢",
+      "suggestedRarity": 5,
+      "original": "截图与多数肉鸽主题：我方原始远程部署类型单位攻击力+35%。原作按部署类型筛选，不能直接等同于MOBA远程普攻标签。",
+      "sourceVariants": [
+        {
+          "theme": "刻俄柏的灰蕈迷境",
+          "difference": "该早期主题为+25%；不覆盖用户截图的+35%。"
+        }
+      ],
+      "introduction": "远程体系的团队攻击强化。",
+      "userRequested": "用户更正后，本卡保留我方远程单位攻击+35%方向；击杀成长改动属于UC04。",
+      "proposedMOBA": "我方远程单位攻击力+35%。",
+      "limitations": [
+        "MOBA中远程单位的资格标签与召唤物继承口径仍待审。",
+        "建议同名团队唯一，防止五人持有产生重复团队增幅；该补充尚未批准。"
+      ],
+      "category": "collectible",
+      "sourceURL": "https://prts.wiki/w/%E6%8D%9F%E5%9D%8F%E7%9A%84%E5%B7%A6%E8%BD%AE%E5%BC%B9%E5%B7%A2",
+      "icon": {
+        "id": "UC03",
+        "nativeItemId": "rogue_6_relic_legacy_20",
+        "path": "art-source/hex005/collectibles/UC03-rogue_6_relic_legacy_20.png",
+        "sha256": "0f87e06de4cd98ad6d96faf833b514af87129906b39e27ea1a5ed70d9d22d155",
+        "bytes": 45463,
+        "width": 161,
+        "height": 175,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "sourceBundleSHA256": "7ce8c9aedc9e0c61fd7352e2a3e16a4aceed38a484f7288825384af9e6ba2de6",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_6_relic_legacy_20.png",
+        "spriteObject": {
+          "pathId": "3480798413876376693",
+          "name": "rogue_6_relic_legacy_20",
+          "serializedSHA256": "a1045e4b5f3dae29c6dc62e8d001c7a78b7bb294d52c5f3f29f84d64c8a30a3d"
+        },
+        "textureObject": {
+          "pathId": "1968763642575860853",
+          "name": "rogue_6_relic_legacy_20",
+          "serializedSHA256": "94d190c845e9202202b89df6bd77d40e8c67e98eca8d29ccaf1032cfb7f8da86",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_20.png"
+      },
+      "nativeItemId": "rogue_6_relic_legacy_20",
+      "nativeItemIdBasis": "原生Sprite资源名；跨肉鸽主题可能共享图标，不声称这是各主题唯一玩法配置ID。",
+      "proof": {
+        "mechanismURL": "https://prts.wiki/w/%E6%8D%9F%E5%9D%8F%E7%9A%84%E5%B7%A6%E8%BD%AE%E5%BC%B9%E5%B7%A2",
+        "sourceSection": "21–62",
+        "iconIdentityURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_20.png",
+        "retrievedDate": "2026-11-16",
+        "method": "PRTS页面效果与图片链接核对；本机客户端Sprite资源名/对象/PNG哈希独立留证。"
+      },
+      "rarityBasis": "I–VI建议，待审；不是原作稀有度的转录",
+      "userApproved": false,
+      "implemented": false,
+      "balanceStatus": "not-playtested"
+    },
+    {
+      "id": "UC04",
+      "name": "生还者合约",
+      "suggestedRarity": 6,
+      "original": "原作在战斗开始时随机指定一名干员，提高其攻击与防御20%；后续每场战斗再累计20%。萨卡兹/水月为战斗结束后累计，岁主题写为胜利后累计。原作不是击杀叠血攻。",
+      "introduction": "本局击杀成长核心；用户指定用血量与攻击替代原作的攻防成长。",
+      "userRequested": "每击杀一名敌人为自己永久叠加20%血攻。更正目标是第4图，非第3图。",
+      "proposedMOBA": "每击杀一名敌人，为自己永久叠加20%最大生命与20%攻击力。",
+      "limitations": [
+        "击杀口径（干员或所有敌方单位）未定，不把任一口径写成已批准。",
+        "20%取值基准、层间加算/乘算、继承与击杀归属仍待审；不擅加封顶或降低20%。",
+        "永久按用户的每局海克斯语境理解为本局保留；跨局成长若要加入需单独确认。"
+      ],
+      "category": "collectible",
+      "sourceURL": "https://prts.wiki/w/%E7%94%9F%E8%BF%98%E8%80%85%E5%90%88%E7%BA%A6",
+      "icon": {
+        "id": "UC04",
+        "nativeItemId": "rogue_5_relic_return_7",
+        "path": "art-source/hex005/collectibles/UC04-rogue_5_relic_return_7.png",
+        "sha256": "8c4657a170a093232513349bfac53f9faff273cfd188ddb776d329c8d7884c1d",
+        "bytes": 34509,
+        "width": 169,
+        "height": 154,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_5_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_5_0.ab",
+        "sourceBundleSHA256": "a1e77a57b127587d390ba21b6068503f855dc0b1a8252fb85881816f52e1007a",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_5_relic_return_7.png",
+        "spriteObject": {
+          "pathId": "-6729681597525853089",
+          "name": "rogue_5_relic_return_7",
+          "serializedSHA256": "0e19a31a968f7dee64e8169a4b396956fb11e98f4bda610a61be2d384cfaca82"
+        },
+        "textureObject": {
+          "pathId": "-2552990246787089313",
+          "name": "rogue_5_relic_return_7",
+          "serializedSHA256": "05aeaff7fa9a6a08f39d17e368cbb63363138bb3bdf1fc5aa071f8043ec2c2b7",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_relic_return_7.png"
+      },
+      "nativeItemId": "rogue_5_relic_return_7",
+      "nativeItemIdBasis": "原生Sprite资源名；跨肉鸽主题可能共享图标，不声称这是各主题唯一玩法配置ID。",
+      "proof": {
+        "mechanismURL": "https://prts.wiki/w/%E7%94%9F%E8%BF%98%E8%80%85%E5%90%88%E7%BA%A6",
+        "sourceSection": "21–43",
+        "iconIdentityURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_relic_return_7.png",
+        "retrievedDate": "2026-11-16",
+        "method": "PRTS页面效果与图片链接核对；本机客户端Sprite资源名/对象/PNG哈希独立留证。"
+      },
+      "rarityBasis": "I–VI建议，待审；不是原作稀有度的转录",
+      "userApproved": false,
+      "implemented": false,
+      "balanceStatus": "not-playtested"
+    },
+    {
+      "id": "UC05",
+      "name": "骑士戒律·新编",
+      "suggestedRarity": 5,
+      "original": "傀影/水月/萨卡兹主题：每持有5源石锭，为我方全体提供5点攻速。",
+      "introduction": "保留现金换取团队攻速，以购买装备和积累龙门币形成取舍。",
+      "userRequested": "将截图原机制中的源石锭换为龙门币。",
+      "proposedMOBA": "每持有5龙门币，所有我方单位攻击速度+5。",
+      "limitations": [
+        "此处仅替换币种，保留5币/+5的字面规则；不静默换成500币。",
+        "经济量级折算、攻速上限、同名是否团队唯一及召唤物范围均待审；任何调整必须另列建议。"
+      ],
+      "category": "collectible",
+      "sourceURL": "https://prts.wiki/w/%E9%AA%91%E5%A3%AB%E6%88%92%E5%BE%8B%C2%B7%E6%96%B0%E7%BC%96",
+      "icon": {
+        "id": "UC05",
+        "nativeItemId": "rogue_4_relic_legacy_175",
+        "path": "art-source/hex005/collectibles/UC05-rogue_4_relic_legacy_175.png",
+        "sha256": "67c9df5b86ee2479e21a179e739717cf4a046270496f39036c6381bc142c13d9",
+        "bytes": 34819,
+        "width": 180,
+        "height": 161,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_4_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_4_0.ab",
+        "sourceBundleSHA256": "4e0f97814ea1a10cad26d261deceacdc494ba9d2f73a0346f0031c5c3eb32124",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_4_relic_legacy_175.png",
+        "spriteObject": {
+          "pathId": "7745860615507975761",
+          "name": "rogue_4_relic_legacy_175",
+          "serializedSHA256": "0d95b055d3df398a51791190ba97b488fda247a0f3069683741f850d0713784e"
+        },
+        "textureObject": {
+          "pathId": "6263283361475108433",
+          "name": "rogue_4_relic_legacy_175",
+          "serializedSHA256": "d887972e75431791597d3dc1ff7827149ecd39b45f11a4f97f1981a548cbe855",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_4_relic_legacy_175.png"
+      },
+      "nativeItemId": "rogue_4_relic_legacy_175",
+      "nativeItemIdBasis": "原生Sprite资源名；跨肉鸽主题可能共享图标，不声称这是各主题唯一玩法配置ID。",
+      "proof": {
+        "mechanismURL": "https://prts.wiki/w/%E9%AA%91%E5%A3%AB%E6%88%92%E5%BE%8B%C2%B7%E6%96%B0%E7%BC%96",
+        "sourceSection": "21–40",
+        "iconIdentityURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_4_relic_legacy_175.png",
+        "retrievedDate": "2026-11-16",
+        "method": "PRTS页面效果与图片链接核对；本机客户端Sprite资源名/对象/PNG哈希独立留证。"
+      },
+      "rarityBasis": "I–VI建议，待审；不是原作稀有度的转录",
+      "userApproved": false,
+      "implemented": false,
+      "balanceStatus": "not-playtested"
+    },
+    {
+      "id": "NC01",
+      "name": "皇帝的恩宠",
+      "suggestedRarity": 2,
+      "original": "我方原始近战部署类型单位攻击力+15%，原作不是按当前站位或攻击距离临时判断。",
+      "introduction": "为近战普攻体系补充简单、易理解的基础强化。",
+      "proposedMOBA": "建议：近战持有者攻击力+15%。把全队加成改为个人，作为II阶候选。",
+      "limitations": [
+        "全部数值、II阶与个人作用域均为未批准建议。",
+        "建议角色资格按开局基础标签固定；变身、召唤物和临时远程形态不重复继承。"
+      ],
+      "category": "collectible",
+      "sourceURL": "https://prts.wiki/w/%E7%9A%87%E5%B8%9D%E7%9A%84%E6%81%A9%E5%AE%A0",
+      "icon": {
+        "id": "NC01",
+        "nativeItemId": "rogue_6_relic_legacy_15",
+        "path": "art-source/hex005/collectibles/NC01-rogue_6_relic_legacy_15.png",
+        "sha256": "4b90d3b08dd790a427f5854c9c516eb52beb72270a333a79a0903edc97b69faf",
+        "bytes": 39546,
+        "width": 180,
+        "height": 178,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "sourceBundleSHA256": "7ce8c9aedc9e0c61fd7352e2a3e16a4aceed38a484f7288825384af9e6ba2de6",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_6_relic_legacy_15.png",
+        "spriteObject": {
+          "pathId": "-4580162744660307527",
+          "name": "rogue_6_relic_legacy_15",
+          "serializedSHA256": "9e7762fbd8375009da84119500748440295183e01221866d9ae9d5cae96b7433"
+        },
+        "textureObject": {
+          "pathId": "-5107944530529726023",
+          "name": "rogue_6_relic_legacy_15",
+          "serializedSHA256": "7ed4c88c1488374f5d1c090ba0751241454660fb45d1cac7b7cc1e1633945571",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_15.png"
+      },
+      "nativeItemId": "rogue_6_relic_legacy_15",
+      "nativeItemIdBasis": "原生Sprite资源名；跨肉鸽主题可能共享图标，不声称这是各主题唯一玩法配置ID。",
+      "proof": {
+        "mechanismURL": "https://prts.wiki/w/%E7%9A%87%E5%B8%9D%E7%9A%84%E6%81%A9%E5%AE%A0",
+        "sourceSection": "21–52",
+        "iconIdentityURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_15.png",
+        "retrievedDate": "2026-11-16",
+        "method": "PRTS页面效果与图片链接核对；本机客户端Sprite资源名/对象/PNG哈希独立留证。"
+      },
+      "rarityBasis": "I–VI建议，待审；不是原作稀有度的转录",
+      "userApproved": false,
+      "implemented": false,
+      "balanceStatus": "not-playtested"
+    },
+    {
+      "id": "NC02",
+      "name": "古旧乐谱残章",
+      "suggestedRarity": 1,
+      "original": "常见主题提供希望+4；萨卡兹/银凇/黑流高难版本另提供4至6点全队攻速。岁主题为希望+3，附远程攻击增幅。希望不是技力，也不是技能急速。",
+      "introduction": "低阶、无复杂触发的攻速备选，可供普攻角色稳定过渡。",
+      "proposedMOBA": "建议：采用原作高难攻速支线，持有者获得+6攻速；MOBA不引入希望资源。",
+      "limitations": [
+        "+6攻速、I阶与个人作用域均为未批准建议。",
+        "不宣称原作提供技力回复或冷却返还；若后续改为急速，必须明确标为再改编。"
+      ],
+      "category": "collectible",
+      "sourceURL": "https://prts.wiki/w/%E5%8F%A4%E6%97%A7%E4%B9%90%E8%B0%B1%E6%AE%8B%E7%AB%A0",
+      "icon": {
+        "id": "NC02",
+        "nativeItemId": "rogue_6_relic_legacy_45",
+        "path": "art-source/hex005/collectibles/NC02-rogue_6_relic_legacy_45.png",
+        "sha256": "dbd06ecadb87edc7492ce0e5472801e0fc13838660e1176a7535cef16a21d609",
+        "bytes": 43463,
+        "width": 177,
+        "height": 174,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "sourceBundleSHA256": "7ce8c9aedc9e0c61fd7352e2a3e16a4aceed38a484f7288825384af9e6ba2de6",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_6_relic_legacy_45.png",
+        "spriteObject": {
+          "pathId": "-6319605644297735532",
+          "name": "rogue_6_relic_legacy_45",
+          "serializedSHA256": "43100e315538a1b323563c873f593bd35ef5af2ced461155786d1023d36e9357"
+        },
+        "textureObject": {
+          "pathId": "5334252301670970004",
+          "name": "rogue_6_relic_legacy_45",
+          "serializedSHA256": "6af90b090e268d6894f5c9abca43896d10bcb18cc80eb1016522bf1795f09ede",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_45.png"
+      },
+      "nativeItemId": "rogue_6_relic_legacy_45",
+      "nativeItemIdBasis": "原生Sprite资源名；跨肉鸽主题可能共享图标，不声称这是各主题唯一玩法配置ID。",
+      "proof": {
+        "mechanismURL": "https://prts.wiki/w/%E5%8F%A4%E6%97%A7%E4%B9%90%E8%B0%B1%E6%AE%8B%E7%AB%A0",
+        "sourceSection": "21–61",
+        "iconIdentityURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_45.png",
+        "retrievedDate": "2026-11-16",
+        "method": "PRTS页面效果与图片链接核对；本机客户端Sprite资源名/对象/PNG哈希独立留证。"
+      },
+      "rarityBasis": "I–VI建议，待审；不是原作稀有度的转录",
+      "userApproved": false,
+      "implemented": false,
+      "balanceStatus": "not-playtested"
+    },
+    {
+      "id": "NC03",
+      "name": "湖中神盾",
+      "suggestedRarity": 4,
+      "original": "关卡护盾值+1；战斗开始时若仍有护盾值，我方全体最大生命+60%。这里是关卡容错用的护盾计数，不是干员护盾血量。",
+      "introduction": "围绕护盾保持状态的坦克藏品，强调开战前准备。",
+      "proposedMOBA": "建议：脱战后获得一次护盾，护盾保持期间提供额外生存增益；把关卡护盾条件转换为英雄护盾条件。",
+      "limitations": [
+        "IV阶、护盾量、重置冷却与生存增益的具体属性/数值全部待审。",
+        "不直接移植全队+60%最大生命；也不把原作护盾值+1误写为1点英雄护盾。",
+        "建议只读本卡自身护盾状态，不让其他海克斯循环施盾触发；该边界未批准。"
+      ],
+      "category": "collectible",
+      "sourceURL": "https://prts.wiki/w/%E6%B9%96%E4%B8%AD%E7%A5%9E%E7%9B%BE",
+      "icon": {
+        "id": "NC03",
+        "nativeItemId": "rogue_6_relic_legacy_57",
+        "path": "art-source/hex005/collectibles/NC03-rogue_6_relic_legacy_57.png",
+        "sha256": "f4266aaffb8b10ed919aba77291e4c1d7490281adea3ab696fe7423db5556077",
+        "bytes": 50748,
+        "width": 178,
+        "height": 171,
+        "mode": "RGBA",
+        "sourceBundle": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "bundleRelativePath": "spritepack/ui_roguelike_topic_item_h1_rogue_6_0.ab",
+        "sourceBundleSHA256": "7ce8c9aedc9e0c61fd7352e2a3e16a4aceed38a484f7288825384af9e6ba2de6",
+        "sourceIndex": "D:/Hypergryph Launcher/games/Arknights Game/Arknights_Data/StreamingAssets/AB/Windows/41ae9b221e84c6ff47871ca907c538d2.idx",
+        "sourceIndexSHA256": "237d76bb32fde6c2810574fbdc581593bca268a8245d2b03970839f66c301287",
+        "sourceAsset": "dyn/arts/ui/rogueliketopic/itempic/rogue_6_relic_legacy_57.png",
+        "spriteObject": {
+          "pathId": "6016423504541665387",
+          "name": "rogue_6_relic_legacy_57",
+          "serializedSHA256": "cee60b751391f702139af82dc339da41c007e6710af820733bd4a8db8360e604"
+        },
+        "textureObject": {
+          "pathId": "-3417894312546514837",
+          "name": "rogue_6_relic_legacy_57",
+          "serializedSHA256": "98aedfb82a4d4c4d7cade6fd111b85f786076ca238ffac9eed6c9b7c8ea07aad",
+          "width": 184,
+          "height": 184
+        },
+        "extraction": "UnityPy Sprite.image: native atlas rect/rotation restored; original RGBA; no recolour, AI redrawing, screenshot crop or rescaling",
+        "prtsIconURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_57.png"
+      },
+      "nativeItemId": "rogue_6_relic_legacy_57",
+      "nativeItemIdBasis": "原生Sprite资源名；跨肉鸽主题可能共享图标，不声称这是各主题唯一玩法配置ID。",
+      "proof": {
+        "mechanismURL": "https://prts.wiki/w/%E6%B9%96%E4%B8%AD%E7%A5%9E%E7%9B%BE",
+        "sourceSection": "21–47",
+        "iconIdentityURL": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_6_relic_legacy_57.png",
+        "retrievedDate": "2026-11-16",
+        "method": "PRTS页面效果与图片链接核对；本机客户端Sprite资源名/对象/PNG哈希独立留证。"
+      },
+      "rarityBasis": "I–VI建议，待审；不是原作稀有度的转录",
+      "userApproved": false,
+      "implemented": false,
+      "balanceStatus": "not-playtested"
+    }
+  ]
+}

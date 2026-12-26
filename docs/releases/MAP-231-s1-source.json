@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "version": "2.1.0",
+  "build": "ark-moba-release-2100",
+  "summonerIcons": {
+    "flash": "assets/c6ebace831aa9c5c98fe0f9e05f53d8f53cf4565591eee2341c8f06191566de0.svg",
+    "ignite": "assets/95479cd95212e193c788085bc38c4d691b0bb30e26e155f65a80d21216596aeb.svg",
+    "heal": "assets/66e65e7dd0dc4c78eddebe02a502139b41c0a8ee112fa440834311aa95ccd5ff.svg",
+    "ghost": "assets/be40b4e000faf11d71a03ff72053cbc42742b568ac4f14761da3b9780dd9bd1d.svg",
+    "barrier": "assets/f8cd33e559ef85e9af995baeec9224b013c6013c8ce4c86077a08f51f5773697.svg",
+    "exhaust": "assets/5da367858776b94cdc72ea18472c120f2e90f9332ee38bc12864d39d3d526f7f.svg",
+    "smite": "assets/7fd1076e2d14430384cf1a0aec15822199728b64a9cab31b46c497b23058f497.svg"
+  },
+  "menuSong": "c1c0ed80730ae8fa76ed2f1ad58ff13643048f038f0ededc3212854bd862540a.ogg",
+  "preview": true,
+  "formalRelease": false,
+  "mutableDevelopment": false,
+  "createdAt": "2026-12-17T15:39:33.130Z",
+  "game": ".local/duel231/s1/game",
+  "runtime": "duel231-s1-d347b933e973d762.js",
+  "runtimeSHA256": "d347b933e973d762339ecf0da7799c8c1285372122ed7257d5704608c9944151",
+  "bootstrap": "duel231-bootstrap-s1.js",
+  "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+  "configSHA256": "3e3aa30ac29650bcfdee18087f5d4401706375a1da5631c9535f439ba04c5bbc",
+  "roots": {
+    "moba_single.html": {
+      "bytes": 2417899,
+      "sha256": "2c79fde27ca8cf0f268a55bee28a6f06f615d7c0aa46f2e81be018de7f93f844"
+    },
+    "lan-server.cjs": {
+      "bytes": 99650,
+      "sha256": "7b3a9482c7ac2193c0d093c011d7cea6a139dbe32ba2ba34f4a32bf8a9549ec2"
+    },
+    "lan-core.cjs": {
+      "bytes": 1066358,
+      "sha256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223"
+    },
+    "lan-config.json": {
+      "bytes": 34250687,
+      "sha256": "3e3aa30ac29650bcfdee18087f5d4401706375a1da5631c9535f439ba04c5bbc"
+    },
+    "PRTS地图编辑器.html": {
+      "bytes": 4863704,
+      "sha256": "504b625d18e0645d749556b9a9f30d0d8068e47d90e67a17333e85e34cc997d6"
+    },
+    "editor-map.js": {
+      "bytes": 59,
+      "sha256": "d77f8ee35df047e201dacf434a5e3c5a42510340ac0ed4bd8baa0cab6cf3c934"
+    },
+    "assets-manifest.json": {
+      "bytes": 439504,
+      "sha256": "4a8d4592a5afec81e0c8a18d0aa1583497d054324aebcab362b18097f729c7ea"
+    },
+    "地图工作室说明.txt": {
+      "bytes": 1917,
+      "sha256": "b6d518289d84206360c5114980072a5bfbb0cc0ac329480304a73b663fdfd771"
+    }
+  },
+  "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+  "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+  "capability": "wall213-v1-f36695259beab3a4-3e3aa30ac29650bc",
+  "assets": 3806,
+  "assetBytes": 578062450,
+  "fileInventorySHA256": "3231292d079320e29d2d1be236b49e7490ba1233915e2b1003766c4ec6366428",
+  "inherited": {
+    "version": "2.1.0",
+    "source": "docs/releases/AIM-229-b4-source.json",
+    "sourceSHA256": "780c306d8d69bc23b6582d56abd9b323c95eec5af8765da549a718fcd8fdec57",
+    "inventory": "docs/releases/AIM-229-b4-files.json",
+    "inventorySHA256": "d9bc63f10acb9680a4a24e953c69e4f03d87f089505cac957f963583e239c5b2"
+  },
+  "sourceBuildInputs": {
+    "tools/build-duel231.cjs": "50d32b23d58a617b6d3852458ad0d9e5c5a221d2d140dbda5d6493c59188a2e0",
+    "art-source/map231/patch.cjs": "20b894be90726021ba22c0517379685e8caa82a7be43a80a9f31c0f6854845f1",
+    "art-source/map231/paving.js": "643322f2f3a9cbf067721c0092cd4870227e1b5a70e7fdf3cdf22dbe50a9bc25",
+    "art-source/map231/court.js": "5525394431f1e9e4c4000e4d94812963813b31d3284ba3850d4529006378ce79",
+    "art-source/map231/reliquaries.js": "ac0778dee75e7b0c467e378a4134fe17faf01e390a2d05999da9f074d830c221",
+    "art-source/map231/scene.js": "58ebd0eec9934a6a47a2d5f08640b2dd918c9c9e327eafb6b4f410f9cee1c4ab",
+    "tools/start-duel231.cjs": "6f8252c8e23ba9916fd310d3fc3b7244fb20b7a21f73f8f264504abf686a3294"
+  },
+  "mapArt": {
+    "id": "sanguine231",
+    "name": "猩红长廊 · 1V1",
+    "parent": "prts-duel149h",
+    "layoutChanged": false,
+    "duelSHA256": "87c9f5d50bb560cd161730989d3f5962eb512f9476e1e4ca15fe9609948c4a8c",
+    "duelSolidsSHA256": "1963d728956a3c50274d0a11efd9cb43bed3d134414820728f4987fea4cf8230"
+  },
+  "embeddedCoreSHA256": "0746a3e6c2783e5ec1d5fcb39856faa7e6017061e7e935d37ade01300cba1c7d",
+  "releaseId": null,
+  "performanceSources": [
+    {
+      "version": "2.0.13",
+      "source": "docs/releases/PERF-222-l9-source.json",
+      "inventory": "docs/releases/PERF-222-l9-files.json",
+      "sourceSHA256": "5d1d74f7ff5c9504128521c5a929da952513a52d77ad77c4ce9787a8d0e9f993",
+      "inventorySHA256": "f20144ffc403198083241c9eacb237a653fae0e1d19ac96bb41d594c42cc768b"
+    },
+    {
+      "version": "2.0.13",
+      "source": "docs/releases/PERF-222-c17-source.json",
+      "inventory": "docs/releases/PERF-222-c17-files.json",
+      "sourceSHA256": "0597cce050df20b6ecbda235002af4d71bcd6d12b56f544565c7951b2f187081",
+      "inventorySHA256": "541040e343e93eadc0ea3866eeb1664d7361c81af3b4b642cf6310e45af1b1e5"
+    }
+  ],
+  "baseSource": "docs/releases/AIM-229-b4-source.json",
+  "baseSourceSHA256": "780c306d8d69bc23b6582d56abd9b323c95eec5af8765da549a718fcd8fdec57",
+  "baseInventory": "docs/releases/AIM-229-b4-files.json",
+  "baseInventorySHA256": "d9bc63f10acb9680a4a24e953c69e4f03d87f089505cac957f963583e239c5b2",
+  "previewId": "MAP-231"
+}

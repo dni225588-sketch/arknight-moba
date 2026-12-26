@@ -1,0 +1,266 @@
+{
+  "schema": 1,
+  "id": "WALL-213",
+  "version": "2.0.13",
+  "status": "approved",
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "62f3763099f75b1b1597bacb81ac1fa53b02949121db0d69494f40818ea32b24",
+    "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+    "configSHA256": "e9b7449362cabdd250f5fceced9aba55874e877398966e96f1a4370ae488248c",
+    "manifestSHA256": "2bedcf11eeaa284037fb376a0f410abd3cffab5429a0003cb5e124f69602f69e",
+    "inventorySHA256": "ddf988994dbdc6e5e6a5515438204a2ba9e75de78aea184915db7aca57c51999",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "wall213-v1-f36695259beab3a4-e9b7449362cabdd2"
+  },
+  "scope": [
+    {
+      "category": "rules",
+      "targets": [
+        "skill-displacement"
+      ],
+      "requirements": [
+        "WALL-213-LANDING"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "rules/skill-displacement/server-core/logic/default",
+      "category": "rules",
+      "target": "skill-displacement",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "engine": "v24.18.0"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/wall213/rules.json",
+          "sha256": "db920563270cca71b6979d546eccaa87ae5c253850b69d6ed65fc0cb915e0928",
+          "runtimeSHA256": "62f3763099f75b1b1597bacb81ac1fa53b02949121db0d69494f40818ea32b24"
+        },
+        {
+          "kind": "report",
+          "path": "reports/wall213/map-sweep.json",
+          "sha256": "ac183c5680308ae40c85eae88dc791a4ef39d43f5824907208d1cfdcd19d51af",
+          "runtimeSHA256": "62f3763099f75b1b1597bacb81ac1fa53b02949121db0d69494f40818ea32b24"
+        },
+        {
+          "kind": "report",
+          "path": "reports/wall213/ines-pickup.json",
+          "sha256": "8eb0ba1352b836070dad30803754214f383372143cba4689187fd22202456b8f",
+          "runtimeSHA256": "62f3763099f75b1b1597bacb81ac1fa53b02949121db0d69494f40818ea32b24"
+        }
+      ]
+    },
+    {
+      "id": "rules/skill-displacement/embedded-core/logic/default",
+      "category": "rules",
+      "target": "skill-displacement",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "engine": "v24.18.0"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/wall213/rules.json",
+          "sha256": "db920563270cca71b6979d546eccaa87ae5c253850b69d6ed65fc0cb915e0928",
+          "runtimeSHA256": "62f3763099f75b1b1597bacb81ac1fa53b02949121db0d69494f40818ea32b24"
+        },
+        {
+          "kind": "report",
+          "path": "reports/wall213/map-sweep.json",
+          "sha256": "ac183c5680308ae40c85eae88dc791a4ef39d43f5824907208d1cfdcd19d51af",
+          "runtimeSHA256": "62f3763099f75b1b1597bacb81ac1fa53b02949121db0d69494f40818ea32b24"
+        },
+        {
+          "kind": "report",
+          "path": "reports/wall213/ines-pickup.json",
+          "sha256": "8eb0ba1352b836070dad30803754214f383372143cba4689187fd22202456b8f",
+          "runtimeSHA256": "62f3763099f75b1b1597bacb81ac1fa53b02949121db0d69494f40818ea32b24"
+        },
+        {
+          "kind": "report",
+          "path": "reports/wall213/browser/after/result.json",
+          "sha256": "72b9bf467d0b5c5e5a83c08c5d5ab23d03bc462f5ff8ad1c09ea5f9354e5a03b",
+          "runtimeSHA256": "62f3763099f75b1b1597bacb81ac1fa53b02949121db0d69494f40818ea32b24"
+        },
+        {
+          "kind": "image",
+          "path": "reports/wall213/browser/after/01-start.png",
+          "sha256": "9d4766d7645e228f9f1d50acd308e94deb31ca806d785abb14c09335ddbc98d5",
+          "runtimeSHA256": "62f3763099f75b1b1597bacb81ac1fa53b02949121db0d69494f40818ea32b24"
+        },
+        {
+          "kind": "image",
+          "path": "reports/wall213/browser/after/02-after-dash.png",
+          "sha256": "51957f24280b889932231d3e3bdc4c3bb9958542297224ea36704dcb876594a1",
+          "runtimeSHA256": "62f3763099f75b1b1597bacb81ac1fa53b02949121db0d69494f40818ea32b24"
+        },
+        {
+          "kind": "image",
+          "path": "reports/wall213/browser/after/03-after-retreat.png",
+          "sha256": "4dd0aeeff05dcdb7c0040cf0c8cbf299e0e04648d6daee6f99a6bb365e703bc3",
+          "runtimeSHA256": "62f3763099f75b1b1597bacb81ac1fa53b02949121db0d69494f40818ea32b24"
+        },
+        {
+          "kind": "report",
+          "path": "reports/wall213/browser/reported/after/result.json",
+          "sha256": "9e378c616daf26fa0939329024daa91d1f69f0b44282c06669225790dd599570",
+          "runtimeSHA256": "62f3763099f75b1b1597bacb81ac1fa53b02949121db0d69494f40818ea32b24"
+        },
+        {
+          "kind": "image",
+          "path": "reports/wall213/browser/reported/after/01-start.png",
+          "sha256": "d037afbe846737052f7e4e70d1f46fb337c1b6a51cab36ad81869506d09cb5ae",
+          "runtimeSHA256": "62f3763099f75b1b1597bacb81ac1fa53b02949121db0d69494f40818ea32b24"
+        },
+        {
+          "kind": "image",
+          "path": "reports/wall213/browser/reported/after/02-after-dash.png",
+          "sha256": "b644f0f63ace8693410111958d8325b4e0f082470666b692a17d2da8b22e9a56",
+          "runtimeSHA256": "62f3763099f75b1b1597bacb81ac1fa53b02949121db0d69494f40818ea32b24"
+        },
+        {
+          "kind": "image",
+          "path": "reports/wall213/browser/reported/after/03-after-retreat.png",
+          "sha256": "6b1050025bb3687ca9f3431a11ce718b9d00a4790f40bc4b2d20717216967678",
+          "runtimeSHA256": "62f3763099f75b1b1597bacb81ac1fa53b02949121db0d69494f40818ea32b24"
+        }
+      ]
+    },
+    {
+      "id": "rules/skill-displacement/rank-growth/logic/default",
+      "category": "rules",
+      "target": "skill-displacement",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "engine": "v24.18.0"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/wall213/rules.json",
+          "sha256": "db920563270cca71b6979d546eccaa87ae5c253850b69d6ed65fc0cb915e0928",
+          "runtimeSHA256": "62f3763099f75b1b1597bacb81ac1fa53b02949121db0d69494f40818ea32b24"
+        }
+      ]
+    },
+    {
+      "id": "rules/skill-displacement/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "skill-displacement",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "engine": "v24.18.0"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/wall213/rules.json",
+          "sha256": "db920563270cca71b6979d546eccaa87ae5c253850b69d6ed65fc0cb915e0928",
+          "runtimeSHA256": "62f3763099f75b1b1597bacb81ac1fa53b02949121db0d69494f40818ea32b24"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "桌面训练营使用 Edge 软件渲染与键鼠输入。地图坐标由测试固定，技能与移动走正常输入。服务端测试在本机权威内核执行，公网客户端及安卓真机未在本轮测试。"
+  ],
+  "fieldVerification": [
+    {
+      "wall": "sr-wall-046",
+      "before": {
+        "report": "reports/wall213/browser/before/result.json",
+        "sha256": "b16988fcd893776f06cf2e95993527c7841862c63318456cbee23e458d0c492f",
+        "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+      },
+      "after": {
+        "kind": "report",
+        "path": "reports/wall213/browser/after/result.json",
+        "sha256": "72b9bf467d0b5c5e5a83c08c5d5ab23d03bc462f5ff8ad1c09ea5f9354e5a03b",
+        "runtimeSHA256": "62f3763099f75b1b1597bacb81ac1fa53b02949121db0d69494f40818ea32b24"
+      },
+      "oldLanding": {
+        "x": -4,
+        "z": -29.99999999999997,
+        "clear": false,
+        "t": 31.400000000000006
+      },
+      "newLanding": {
+        "x": -6.8999999999999995,
+        "z": -29.999999999999982,
+        "clear": true,
+        "t": 31.400000000000006
+      },
+      "oldRetreat": 0,
+      "newRetreat": 1.5333333333333314
+    },
+    {
+      "wall": "sr-wall-039",
+      "before": {
+        "report": "reports/wall213/browser/reported/before/result.json",
+        "sha256": "31e51f821a4ff2e534b7b601b64b877ccb3a7a45a9a5582908cded1df6c973b5",
+        "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+      },
+      "after": {
+        "kind": "report",
+        "path": "reports/wall213/browser/reported/after/result.json",
+        "sha256": "9e378c616daf26fa0939329024daa91d1f69f0b44282c06669225790dd599570",
+        "runtimeSHA256": "62f3763099f75b1b1597bacb81ac1fa53b02949121db0d69494f40818ea32b24"
+      },
+      "oldLanding": {
+        "x": -38,
+        "z": -1.99999999999997,
+        "clear": false,
+        "t": 31.450000000000006
+      },
+      "newLanding": {
+        "x": -43.4,
+        "z": -1.9999999999999931,
+        "clear": true,
+        "t": 31.450000000000006
+      },
+      "oldRetreat": 0,
+      "newRetreat": 7.474999999999996
+    }
+  ],
+  "trainingComparison": {
+    "summary": "reports/wall213/browser/result.json",
+    "summarySHA256": "7cf7a749e78c87e45cde6aff2bfb013c67fb009e49dc3d734358599787d3069e",
+    "image": "reports/wall213/browser/reported/comparison.png",
+    "imageSHA256": "8fdf327829d26c92f11009236733f37936aed29c3da5468e258b658d1546427f",
+    "review": "桌面 Edge 软件渲染。已核对同墙截图中的脚底、墙脚与落点，对照正常训练营按键及移动记录。"
+  }
+}

@@ -1,0 +1,9 @@
+'use strict';
+// Read-only comparison of local chords on the combined map. No game assets.
+const fs=require('node:fs'),C=require('../isolated-geometry-deps/node_modules/clipper-lib');
+const m=JSON.parse(fs.readFileSync('reports/sanctuary/edge-facility-plus061-candidate-map.json'));
+const scale=10000,toPath=ps=>ps.map(p=>({X:Math.round(p.x*scale),Y:Math.round(p.z*scale)}));
+function difference(a,b){let x=new C.Clipper(),out=new C.Paths();x.AddPath(toPath(a),C.PolyType.ptSubject,true);x.AddPath(toPath(b),C.PolyType.ptClip,true);if(!x.Execute(C.ClipType.ctDifference,out,C.PolyFillType.pftNonZero,C.PolyFillType.pftNonZero))throw Error('clip failed');return Math.abs(out.reduce((n,p)=>n+C.Clipper.Area(p),0))/scale**2;}
+function replaceRun(p,start,end,mode){const a=p[start],b=p[end],dx=b.x-a.x,dz=b.z-a.z,len=Math.hypot(dx,dz),nx=-dz/len,nz=dx/len,offs=p.slice(start,end+1).map(v=>(v.x-a.x)*nx+(v.z-a.z)*nz),shift=mode==='max'?Math.max(...offs)+.005:Math.min(...offs)-.005,h=.2;return [...p.slice(0,start+1),{x:a.x+nx*shift+dx/len*h,z:a.z+nz*shift+dz/len*h},{x:b.x+nx*shift-dx/len*h,z:b.z+nz*shift-dz/len*h},...p.slice(end)];}
+const options=[];for(const [id,ranges] of [['sr-wall-025',[[37,47],[38,47],[40,47],[85,93],[86,93],[87,93],[88,93]]],['sr-wall-038',[[67,71],[68,71],[88,97],[89,97],[90,97],[91,97],[88,96]]]]){const p=m.walls23.find(w=>w.id===id).points;for(const [start,end] of ranges)for(const mode of ['max','min']){const q=replaceRun(p,start,end,mode);try{options.push({id,start,end,mode,added:+difference(q,p).toFixed(5),removed:+difference(p,q).toFixed(5)});}catch(error){options.push({id,start,end,mode,error:error.message});}}}
+const result={map:'edge-facility-plus061-candidate-map.json',options};fs.writeFileSync('reports/sanctuary/pit-stair-options.json',JSON.stringify(result,null,2));console.log(JSON.stringify(result,null,2));

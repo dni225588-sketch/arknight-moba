@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "id": "HEX-005",
+  "kind": "design-and-asset-review-ready",
+  "passed": true,
+  "readyForUserReview": true,
+  "userApproved": false,
+  "implemented": false,
+  "createdAt": "2026-11-16T12:26:07.453Z",
+  "officialGameVersion": "2.0.5",
+  "scope": "HEX-005-R1/R2/R4/R5/R6/R7/R8; review artifacts only",
+  "subjects": {
+    "art-source/hex005/catalog.json": "aa14c9ac04cdfb47bdf59ed5fcc4ca6214e9c630316e0b583d014955f8409578",
+    "art-source/hex005/review.html": "206db4d05cf1d9b73a66920d20928e6022ce88005fbcd2d8e924ee63ea9cafaa",
+    "art-source/hex005/review.css": "26d69bb43030e470968ffd6add068006eece209c9a42916812e978029abff2ef",
+    "art-source/hex005/review.js": "b31cf7f28846e2f112e7da55e55e0448c91eb627c9e742157ee15c0c9c6388c2",
+    "art-source/hex005/enemy/candidates.json": "e4ce30af46b39e27c166cd9edee3b13df4bdbc29d887bc1cc9a6972ab8de1308",
+    "art-source/hex005/enemy/source-manifest.json": "7a3b3d1be3c78459aeb4103ca5f789233c96915ab0d446c888a52b0f8f55c52a",
+    "art-source/hex005/icons/icon-map.json": "ac7772bdfa869eb0c4c355b61f018d46bf4c0d1e20a1baed2645b8c4ec0a47bb",
+    "art-source/hex005/collectibles/catalog.json": "d35c481400900ed1a1eeb346ded96db2b0d6beefd26dc397cc3222582aed6971",
+    "art-source/hex005/collectibles/addition-list.json": "52ba517c73d9b121cf09ee3a6504431e9742ddaf7dcbac8e1ea9149089cd7c44",
+    "art-source/hex005/collectibles/native-provenance.json": "3b1f6b6e2c86f68da429e71d26bb6c67e65e39ce0a03d97fd1355d616129613e",
+    "art-source/hex005/collectibles/addition-native-provenance.json": "ad8a450ea39bf12802ee7ff202982fca869338938abe24bfa416e35499334966",
+    "art-source/hex005/rejection-rules.json": "b16ed38a6816ec40f0a15632527ec252d522389c14187eeaa5bb3006b1ca12f2",
+    "art-source/hex005/knight/catalog.json": "c18298240b984136f60face5ed5423c6bee37ea1b9024e6d41860fcfab82ef94",
+    "art-source/hex005/knight/source-manifest.json": "db9c6ded92e664efd5343cc313258ba3693944bd3b4ff6bebb1112d979721d29",
+    "docs/design/hex-unified-catalog.md": "926da53c52e7113f6da8e8598cce2f861e7c0033b00a5b8f3eb9d2d24f3a3c43",
+    "tools/build-hex005-review.cjs": "f6d510eafb495a4ae5dbe419af940359b5c9df3bde2eca1406aea633e1816f28",
+    "tools/export-hex005-review.cjs": "f05dbe3b010db8b0385a11fada047c8d84c8edf0d596b1d2e8262d6deb04cf77",
+    "tools/verify-hex005-review.cjs": "30f703ee8aff87582af2390daf2db0703cce02802c3a26933a131b8ac7e35268"
+  },
+  "counts": {
+    "cards": 61,
+    "covenants": 22,
+    "collectibles": 20,
+    "projectiles": 14,
+    "actives": 5,
+    "uniqueIcons": 48,
+    "newEnemyMaterials": 6
+  },
+  "corrections": [
+    "UC04 image4 gets unchanged20% permanent HP/ATK growth, not UC03 or P03/P04",
+    "UC05 literal5 Longmen coins not500",
+    "UC06 own shop-50%, enemy+20%",
+    "UC09 retains original negative direction",
+    "UC10 one random enemy, one random rejection for current match, no light/ending",
+    "UC12 correct friendly trap_079_allydonq follows summoner in proposal"
+  ],
+  "evidence": [
+    {
+      "path": "reports/hex005/export.json",
+      "sha256": "dd3e8ebce096622aa4a417f0379d88077d1e313f783e4c6a4c9c3255d172a235"
+    },
+    {
+      "path": "reports/hex005/ui/report.json",
+      "sha256": "a6c047b74e6a0cebc08b032caa3bd7f663d19dae5e6fb53504ed21ef24b6b113"
+    },
+    {
+      "path": "reports/hex005/independent-visual-v3.json",
+      "sha256": "1ade0de4444cfdb379c8cf6fe78c81e52db8f1ec6cf13036f6cf79bd314675a9"
+    },
+    {
+      "path": "reports/hex005/independent-ui-v3/report.json",
+      "sha256": "d60f667666975f82b45cff390d025fbc917dd052821458f5a7e2bb4803f01155"
+    },
+    {
+      "path": "reports/hex005/catalog-independent-review.json",
+      "sha256": "11c07a768bb4d6a18c7ac181157758b20b694a547bd2ce177425c182d6639927"
+    },
+    {
+      "path": "reports/hex005/collectible-validation.json",
+      "sha256": "7b64a879e927d269412048f8aeb2d1ee489b73875739477bd3e348fd0f386ea5"
+    },
+    {
+      "path": "reports/hex005/enemy-verification.json",
+      "sha256": "99a47ec25fd4ea4d2cfe067fab8bf7f6a3d9d9ca4be86a0ec25a7ed39bd78b03"
+    },
+    {
+      "path": "reports/hex005/knight-final-check.json",
+      "sha256": "2419b2ff7d9a5b9e3e0c8c1a9b7ec782716a9852141591fd4a944aeedf03d910"
+    },
+    {
+      "path": "reports/hex005/rejection-verification.json",
+      "sha256": "80b2e485f96b1994c312ca2f795e4161f167ec32de54254e2effb3c92a958f50"
+    },
+    {
+      "path": "reports/hex005/clean-build.json",
+      "sha256": "b59f9ebb15c2e3b0d86559118d3e7fee7d5af561703d30faf1723b80f4affd69"
+    },
+    {
+      "path": "reports/hex005/preservation.json",
+      "sha256": "f9e859dd112cc6334c1dbd15443f2d9bd0b91f5e8d85e3f8d033f65f631770ec"
+    }
+  ],
+  "artifacts": {
+    "html": {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯统一卡面_审核稿\\海克斯统一审核.html",
+      "bytes": 8340987,
+      "sha256": "ed24680727a5be8249bac124971dcebafe78c1a9c29ffaa3ee68a565785019ae"
+    },
+    "latestSeven": {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯统一卡面_审核稿\\本次追加七件卡面.png",
+      "sha256": "adb5ce002b81764a3c686dad043fecbce08681215df416d25cb52f94a22302cd"
+    }
+  },
+  "checks": {
+    "old20Preserved": true,
+    "cleanSourceCatalogEquivalent": true,
+    "nativeIconSHA256Checked": true,
+    "uiFunctionalCases": 12,
+    "pcAndMobileSimulated": true,
+    "visualReview": {
+      "reviewer": "root + independent agent",
+      "method": "Viewed final PC/mobile/card/knight screenshots; independent reviewed10 screenshot surfaces",
+      "conclusion": "Icons contained; visible text does not overlap titles; no horizontal overflow; original white covenant icons legible",
+      "htmlSHA256": "ed24680727a5be8249bac124971dcebafe78c1a9c29ffaa3ee68a565785019ae"
+    },
+    "audio": {
+      "clips": 3,
+      "loadedAndPlaybackStateChecked": true,
+      "listened": false,
+      "timingAccepted": false
+    },
+    "metadataWorkflow": "checked separately, not game/visual acceptance"
+  },
+  "failuresRetained": [
+    "reports/hex005/ui/harness-attempt1.json: test selector ambiguity fixed without product change",
+    "reports/hex005/independent-visual-v1.json: prior3-line overlap; fixed in final bytes",
+    "reports/hex005/independent-visual-v2.json: superseded final source"
+  ],
+  "limitations": [
+    "User review pending; no gameplay implementation, balancing, packages, cloud, GitHub push or cleanup.",
+    "Friendly Knight has no native Move/Walk/Run; actual follow movement needs adaptation.",
+    "Full Unity particles and two built-in meshes/new6 enemy audio remain incomplete.",
+    "Rejection MOBA timing/targeting/scaling and most proposed card values await review.",
+    "Mobile simulated, not physical Android or hardware-performance acceptance.",
+    "Sound media validity does not establish listening/timing acceptance."
+  ]
+}

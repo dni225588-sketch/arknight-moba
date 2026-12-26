@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "version": "2.0.13",
+  "build": "ark-moba-release-213",
+  "previewId": "MAP-216",
+  "preview": true,
+  "formalRelease": false,
+  "mutableDevelopment": false,
+  "createdAt": "2026-12-09T15:56:02.308Z",
+  "game": ".local/map216/b4/game",
+  "runtime": "map216-b4-71059343a7a53030.js",
+  "runtimeSHA256": "71059343a7a530300382d8bca329f7c4061f5aeb1802ec4019a63703536ec657",
+  "bootstrap": "map216-bootstrap-b4.js",
+  "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+  "configSHA256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd",
+  "roots": {
+    "moba_single.html": {
+      "bytes": 921988,
+      "sha256": "14bb02996866f1aee4405920f28a254dc63d83b166dccc3b6526a5e78d6ffe8e"
+    },
+    "lan-server.cjs": {
+      "bytes": 99649,
+      "sha256": "e4d749622edfc3223535e8eb92e19e5ea45f5308882802ee8f631206de99b909"
+    },
+    "lan-core.cjs": {
+      "bytes": 1066358,
+      "sha256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223"
+    },
+    "lan-config.json": {
+      "bytes": 34250687,
+      "sha256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd"
+    },
+    "PRTS地图编辑器.html": {
+      "bytes": 4854361,
+      "sha256": "6aa7bd87ef25612b1b6c0ff76ec0dd1ebf2206095902a35020c34c87c681f72c"
+    },
+    "editor-map.js": {
+      "bytes": 59,
+      "sha256": "d77f8ee35df047e201dacf434a5e3c5a42510340ac0ed4bd8baa0cab6cf3c934"
+    },
+    "assets-manifest.json": {
+      "bytes": 438023,
+      "sha256": "2351c889e8def5083135020f3612f7ce646aff9ba0296880b75117ed8ff985c3"
+    },
+    "地图工作室说明.txt": {
+      "bytes": 1917,
+      "sha256": "b6d518289d84206360c5114980072a5bfbb0cc0ac329480304a73b663fdfd771"
+    }
+  },
+  "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+  "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+  "capability": "wall213-v1-f36695259beab3a4-2d1eb0d3b70a1638",
+  "assets": 3798,
+  "assetBytes": 574593512,
+  "fileInventorySHA256": "57db224dbeee5af74915fe99c296ea974b779dbd03c21650999e294f2484d405",
+  "inherited": {
+    "version": "2.0.13",
+    "source": "docs/releases/2.0.13-source.json",
+    "inventory": "docs/releases/2.0.13-files.json",
+    "sourceSHA256": "a345de4f23f961e83badba29a354ef2ed0b341268dc003828a1373e11a857545",
+    "inventorySHA256": "4b1d00e57673759fc4bb2bfd38938d03b3477997d08e4e16a7f1eb02ef94b94c"
+  },
+  "sourceBuildInputs": {
+    "tools/build-map216.cjs": "2a76a216b0c8e43a9bede6bf7980af461f8f65abfc9b91b6d7e1f60ccb072d95",
+    "tools/start-map216.cjs": "539b31c2124eaa1c188b7e0df80c4cb981f85bb0d42a5e1cbc8f1fef53dd0a21",
+    "art-source/map216/layout.cjs": "9cb9bbb24f574125ecba20e2445e579172fe4b64d4f39167686de144423fd242",
+    "art-source/map216/tide-art.js": "5f676dd3f6493e0a87787cc855a9e74c5f66f2f2a61df2cabe7bb5aaa616de88"
+  },
+  "customMap": {
+    "id": "custom-sanctuary-forest-185",
+    "name": "镜潮水庭 · 5V5",
+    "mapFileSHA256": "cc2a6819493ecf7e718e97885604e6793ce83a667d0fa27bd94e23002a2b90bb",
+    "storage": "isolated native map studio",
+    "file": ".local/map216/b4/map.json"
+  }
+}

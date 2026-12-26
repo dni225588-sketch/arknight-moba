@@ -1,0 +1,1142 @@
+{
+  "schema": 1,
+  "id": "COMBAT255-b3",
+  "version": "2.5.2",
+  "status": "draft",
+  "scope": [
+    {
+      "category": "rules",
+      "targets": [
+        "texas2",
+        "lee",
+        "gladiia"
+      ],
+      "requirements": [
+        "COMBAT255-01",
+        "COMBAT255-02",
+        "COMBAT255-04"
+      ]
+    },
+    {
+      "category": "map",
+      "targets": [
+        "tower"
+      ],
+      "requirements": [
+        "COMBAT255-03"
+      ]
+    },
+    {
+      "category": "input-regression",
+      "targets": [
+        "tower-ground"
+      ],
+      "requirements": [
+        "COMBAT255-03A"
+      ]
+    }
+  ],
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+    "coreSHA256": "5216da8e3c13bfbc356e94a3ccdb5c97ca06686cae1162a287bb785af08f48e0",
+    "configSHA256": "76f158cb4a51fb95ac0fbd1ab6a61aa54ae39033156d3ed682d1deeb0a1b8390",
+    "manifestSHA256": "872a90f677897d57ca1afe25773340331cc74d094078e7772ca2aea214c2b340",
+    "inventorySHA256": "a2d471022aa528d3289eb69a0df566d08f719b110a03bf06fd6e58fea146e1b3",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "op250-v1-5216da8e3c13bfbc-76f158cb4a51fb95"
+  },
+  "cases": [
+    {
+      "id": "rules/texas2/server-core/logic/default",
+      "category": "rules",
+      "target": "texas2",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat255/b3/rules/report.json",
+          "sha256": "7a15377e78f42acbc65260ca7f6de7ac4c413b9284feee7a69383c6478a30443",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/texas/974fe51417b0/1797864320548/report.json",
+          "sha256": "431401880f96d7f17ba80f0241783ef444e58b3ef66ba11818807b4ea4622656",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/texas/974fe51417b0/1797864353703/report.json",
+          "sha256": "bdd3ad2da1fef6a2a4342ec9560889d2af8b62b90f8237be98bae4547bcda247",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        }
+      ],
+      "note": "缄默德克萨斯 Q 基础伤害 75/100/125/150/175，E 85/105/125/145/165，R 落地 175/225/275。修正 Q、E 冷却提示和重复说明。"
+    },
+    {
+      "id": "rules/texas2/embedded-core/logic/default",
+      "category": "rules",
+      "target": "texas2",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat255/b3/rules/report.json",
+          "sha256": "7a15377e78f42acbc65260ca7f6de7ac4c413b9284feee7a69383c6478a30443",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/texas/974fe51417b0/1797864320548/report.json",
+          "sha256": "431401880f96d7f17ba80f0241783ef444e58b3ef66ba11818807b4ea4622656",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/texas/974fe51417b0/1797864353703/report.json",
+          "sha256": "bdd3ad2da1fef6a2a4342ec9560889d2af8b62b90f8237be98bae4547bcda247",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        }
+      ],
+      "note": "缄默德克萨斯 Q 基础伤害 75/100/125/150/175，E 85/105/125/145/165，R 落地 175/225/275。修正 Q、E 冷却提示和重复说明。"
+    },
+    {
+      "id": "rules/texas2/rank-growth/logic/default",
+      "category": "rules",
+      "target": "texas2",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat255/b3/rules/report.json",
+          "sha256": "7a15377e78f42acbc65260ca7f6de7ac4c413b9284feee7a69383c6478a30443",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/texas/974fe51417b0/1797864320548/report.json",
+          "sha256": "431401880f96d7f17ba80f0241783ef444e58b3ef66ba11818807b4ea4622656",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/texas/974fe51417b0/1797864353703/report.json",
+          "sha256": "bdd3ad2da1fef6a2a4342ec9560889d2af8b62b90f8237be98bae4547bcda247",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        }
+      ],
+      "note": "缄默德克萨斯 Q 基础伤害 75/100/125/150/175，E 85/105/125/145/165，R 落地 175/225/275。修正 Q、E 冷却提示和重复说明。"
+    },
+    {
+      "id": "rules/texas2/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "texas2",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat255/b3/rules/report.json",
+          "sha256": "7a15377e78f42acbc65260ca7f6de7ac4c413b9284feee7a69383c6478a30443",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/texas/974fe51417b0/1797864320548/report.json",
+          "sha256": "431401880f96d7f17ba80f0241783ef444e58b3ef66ba11818807b4ea4622656",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/texas/974fe51417b0/1797864353703/report.json",
+          "sha256": "bdd3ad2da1fef6a2a4342ec9560889d2af8b62b90f8237be98bae4547bcda247",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        }
+      ],
+      "note": "缄默德克萨斯 Q 基础伤害 75/100/125/150/175，E 85/105/125/145/165，R 落地 175/225/275。修正 Q、E 冷却提示和重复说明。"
+    },
+    {
+      "id": "rules/lee/server-core/logic/default",
+      "category": "rules",
+      "target": "lee",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat255/b3/rules/report.json",
+          "sha256": "7a15377e78f42acbc65260ca7f6de7ac4c413b9284feee7a69383c6478a30443",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/lee/974fe51417b0/1797864300552/report.json",
+          "sha256": "daa45852c85a8bba73ff3459ebaeb47ead1f3db7307b0c4bc679aae94fa2e984",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/lee/974fe51417b0/1797864330434/report.json",
+          "sha256": "e832fb8dbb1914382658bac08d339a4d119953b976e73eb8254a6d27f82f0d47",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        }
+      ],
+      "note": "老鲤初始生命 640 → 1100，成长 100 → 90，18 级 2340 → 2630。初始攻击 72 → 76，Q 每符基础伤害增加 10。校正耗蓝、冷却说明和 E 指示器。"
+    },
+    {
+      "id": "rules/lee/embedded-core/logic/default",
+      "category": "rules",
+      "target": "lee",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat255/b3/rules/report.json",
+          "sha256": "7a15377e78f42acbc65260ca7f6de7ac4c413b9284feee7a69383c6478a30443",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/lee/974fe51417b0/1797864300552/report.json",
+          "sha256": "daa45852c85a8bba73ff3459ebaeb47ead1f3db7307b0c4bc679aae94fa2e984",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/lee/974fe51417b0/1797864330434/report.json",
+          "sha256": "e832fb8dbb1914382658bac08d339a4d119953b976e73eb8254a6d27f82f0d47",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        }
+      ],
+      "note": "老鲤初始生命 640 → 1100，成长 100 → 90，18 级 2340 → 2630。初始攻击 72 → 76，Q 每符基础伤害增加 10。校正耗蓝、冷却说明和 E 指示器。"
+    },
+    {
+      "id": "rules/lee/rank-growth/logic/default",
+      "category": "rules",
+      "target": "lee",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat255/b3/rules/report.json",
+          "sha256": "7a15377e78f42acbc65260ca7f6de7ac4c413b9284feee7a69383c6478a30443",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/lee/974fe51417b0/1797864300552/report.json",
+          "sha256": "daa45852c85a8bba73ff3459ebaeb47ead1f3db7307b0c4bc679aae94fa2e984",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/lee/974fe51417b0/1797864330434/report.json",
+          "sha256": "e832fb8dbb1914382658bac08d339a4d119953b976e73eb8254a6d27f82f0d47",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        }
+      ],
+      "note": "老鲤初始生命 640 → 1100，成长 100 → 90，18 级 2340 → 2630。初始攻击 72 → 76，Q 每符基础伤害增加 10。校正耗蓝、冷却说明和 E 指示器。"
+    },
+    {
+      "id": "rules/lee/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "lee",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat255/b3/rules/report.json",
+          "sha256": "7a15377e78f42acbc65260ca7f6de7ac4c413b9284feee7a69383c6478a30443",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/lee/974fe51417b0/1797864300552/report.json",
+          "sha256": "daa45852c85a8bba73ff3459ebaeb47ead1f3db7307b0c4bc679aae94fa2e984",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/lee/974fe51417b0/1797864330434/report.json",
+          "sha256": "e832fb8dbb1914382658bac08d339a4d119953b976e73eb8254a6d27f82f0d47",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        }
+      ],
+      "note": "老鲤初始生命 640 → 1100，成长 100 → 90，18 级 2340 → 2630。初始攻击 72 → 76，Q 每符基础伤害增加 10。校正耗蓝、冷却说明和 E 指示器。"
+    },
+    {
+      "id": "rules/gladiia/server-core/logic/default",
+      "category": "rules",
+      "target": "gladiia",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat255/b3/rules/report.json",
+          "sha256": "7a15377e78f42acbc65260ca7f6de7ac4c413b9284feee7a69383c6478a30443",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/gladiia/974fe51417b0/1797864335613/report.json",
+          "sha256": "715e9af30c8254b0a2db1b5dbe4fb895ba9590dfdca9803a2f06be146e7af3d1",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/gladiia/974fe51417b0/1797864373537/report.json",
+          "sha256": "f7f92418dd8dd56f30fb2878dca16df19f26ceaee1f44f6d2ffa6e140f3af65d",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        }
+      ],
+      "note": "歌蕾蒂娅「弱肉强食」每领先 1 级增伤 5% → 7%，上限 25% → 35%。同级或落后无增伤，限自身普攻与 Q/E/R 原生伤害。"
+    },
+    {
+      "id": "rules/gladiia/embedded-core/logic/default",
+      "category": "rules",
+      "target": "gladiia",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat255/b3/rules/report.json",
+          "sha256": "7a15377e78f42acbc65260ca7f6de7ac4c413b9284feee7a69383c6478a30443",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/gladiia/974fe51417b0/1797864335613/report.json",
+          "sha256": "715e9af30c8254b0a2db1b5dbe4fb895ba9590dfdca9803a2f06be146e7af3d1",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/gladiia/974fe51417b0/1797864373537/report.json",
+          "sha256": "f7f92418dd8dd56f30fb2878dca16df19f26ceaee1f44f6d2ffa6e140f3af65d",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        }
+      ],
+      "note": "歌蕾蒂娅「弱肉强食」每领先 1 级增伤 5% → 7%，上限 25% → 35%。同级或落后无增伤，限自身普攻与 Q/E/R 原生伤害。"
+    },
+    {
+      "id": "rules/gladiia/rank-growth/logic/default",
+      "category": "rules",
+      "target": "gladiia",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat255/b3/rules/report.json",
+          "sha256": "7a15377e78f42acbc65260ca7f6de7ac4c413b9284feee7a69383c6478a30443",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/gladiia/974fe51417b0/1797864335613/report.json",
+          "sha256": "715e9af30c8254b0a2db1b5dbe4fb895ba9590dfdca9803a2f06be146e7af3d1",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/gladiia/974fe51417b0/1797864373537/report.json",
+          "sha256": "f7f92418dd8dd56f30fb2878dca16df19f26ceaee1f44f6d2ffa6e140f3af65d",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        }
+      ],
+      "note": "歌蕾蒂娅「弱肉强食」每领先 1 级增伤 5% → 7%，上限 25% → 35%。同级或落后无增伤，限自身普攻与 Q/E/R 原生伤害。"
+    },
+    {
+      "id": "rules/gladiia/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "gladiia",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat255/b3/rules/report.json",
+          "sha256": "7a15377e78f42acbc65260ca7f6de7ac4c413b9284feee7a69383c6478a30443",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/gladiia/974fe51417b0/1797864335613/report.json",
+          "sha256": "715e9af30c8254b0a2db1b5dbe4fb895ba9590dfdca9803a2f06be146e7af3d1",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/gladiia/974fe51417b0/1797864373537/report.json",
+          "sha256": "f7f92418dd8dd56f30fb2878dca16df19f26ceaee1f44f6d2ffa6e140f3af65d",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        }
+      ],
+      "note": "歌蕾蒂娅「弱肉强食」每领先 1 级增伤 5% → 7%，上限 25% → 35%。同级或落后无增伤，限自身普攻与 Q/E/R 原生伤害。"
+    },
+    {
+      "id": "map/tower/collision-and-paths/pc/default",
+      "category": "map",
+      "target": "tower",
+      "surface": "collision-and-paths",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat255/b3/rules/report.json",
+          "sha256": "7a15377e78f42acbc65260ca7f6de7ac4c413b9284feee7a69383c6478a30443",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/snapshots.json",
+          "sha256": "9ff0a91760298bed7bb5a4e6bbb93576b829ac2884fff7e6a14a1c2a775e11a4",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/tower/report.json",
+          "sha256": "d42198c6f4b32c3c3f9e51b2e57b11b1358c69fd1a8daa4777e247a6004b9293",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/tower/pc-live.png",
+          "sha256": "c3df4b109b264e97fc36b467948cea9a6448f0a0fd7b119ff7e9e0df82ab646e",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower/pc-destroyed.png",
+          "sha256": "eaa54bb5ce95fb2f00d106fc88aef5b53bb071897b9f4cbe280b79d2f2da7729",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower/pc-move.png",
+          "sha256": "0bea0fee77185acd3e64308063d36b0567be607081820b29a6038ab2e8b1fb62",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/report.json",
+          "sha256": "299e419ba1edae2812bb80e3b3f08233add78c46820f16e0a6b92b3d951aed78",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/pc-live.png",
+          "sha256": "2c36c399ca2523586263af2af09920d1c9558448915b4ddf293c1fc547996d20",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/pc-destroyed.png",
+          "sha256": "abc5b73b0004f6f2063d2f84d7c42a2fe75043a6c70e93cb57d0c25ccca6fd8d",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/pc-move.png",
+          "sha256": "e7cb0c4ca6e57974a079ce9950042fdd5417b8d6f42e534957fdf07ba53c385b",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        }
+      ],
+      "note": "两张 5V5 共 44 座塔逐一摧毁，塔位放行寻路和直线判定，保留其余地形、核心及存活塔。复核 1V1、新对局和无事件快照。原有地纹保留。"
+    },
+    {
+      "id": "map/tower/collision-and-paths/mobile-simulated/default",
+      "category": "map",
+      "target": "tower",
+      "surface": "collision-and-paths",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat255/b3/rules/report.json",
+          "sha256": "7a15377e78f42acbc65260ca7f6de7ac4c413b9284feee7a69383c6478a30443",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/snapshots.json",
+          "sha256": "9ff0a91760298bed7bb5a4e6bbb93576b829ac2884fff7e6a14a1c2a775e11a4",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/tower/report.json",
+          "sha256": "d42198c6f4b32c3c3f9e51b2e57b11b1358c69fd1a8daa4777e247a6004b9293",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/tower/mobile-simulated-live.png",
+          "sha256": "0b7560dcbc6e0382033f8717dd04b90dcfc6dadbf818cb2f3389e4af6a389346",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower/mobile-simulated-destroyed.png",
+          "sha256": "e2e222c29b141a54617f3cdf966568e2c6436e92e61f1b25d58c24f894d5a195",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower/mobile-simulated-move.png",
+          "sha256": "58c8eb17baadc43d9e5c406e36f31f9cb5c980d2bd28b97e2325619b4736c14b",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/report.json",
+          "sha256": "299e419ba1edae2812bb80e3b3f08233add78c46820f16e0a6b92b3d951aed78",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/mobile-simulated-live.png",
+          "sha256": "72926ec8b036dbf748f58b1ae27e7c88182596899ccc429da18bc57c11f256e8",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/mobile-simulated-destroyed.png",
+          "sha256": "f46a61747928b8fb7bf8df8dd5a1b0c03397c81f2b7053017d36cf1c456b738c",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/mobile-simulated-move.png",
+          "sha256": "8daaa9a444e132b8987cd2ad2343613e78252bffd5246f23f84d616275b0b145",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        }
+      ],
+      "note": "两张 5V5 共 44 座塔逐一摧毁，塔位放行寻路和直线判定，保留其余地形、核心及存活塔。复核 1V1、新对局和无事件快照。原有地纹保留。"
+    },
+    {
+      "id": "map/tower/three-base-entrances/pc/default",
+      "category": "map",
+      "target": "tower",
+      "surface": "three-base-entrances",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/tower/three-base-entrances/mobile-simulated/default",
+      "category": "map",
+      "target": "tower",
+      "surface": "three-base-entrances",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/tower/occlusion/pc/default",
+      "category": "map",
+      "target": "tower",
+      "surface": "occlusion",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/tower/occlusion/mobile-simulated/default",
+      "category": "map",
+      "target": "tower",
+      "surface": "occlusion",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/tower/walls-and-seams/pc/default",
+      "category": "map",
+      "target": "tower",
+      "surface": "walls-and-seams",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/tower/walls-and-seams/mobile-simulated/default",
+      "category": "map",
+      "target": "tower",
+      "surface": "walls-and-seams",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/tower/old-maps-retained/pc/default",
+      "category": "map",
+      "target": "tower",
+      "surface": "old-maps-retained",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat255/b3/rules/report.json",
+          "sha256": "7a15377e78f42acbc65260ca7f6de7ac4c413b9284feee7a69383c6478a30443",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/snapshots.json",
+          "sha256": "9ff0a91760298bed7bb5a4e6bbb93576b829ac2884fff7e6a14a1c2a775e11a4",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/tower/report.json",
+          "sha256": "d42198c6f4b32c3c3f9e51b2e57b11b1358c69fd1a8daa4777e247a6004b9293",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/tower/pc-live.png",
+          "sha256": "c3df4b109b264e97fc36b467948cea9a6448f0a0fd7b119ff7e9e0df82ab646e",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower/pc-destroyed.png",
+          "sha256": "eaa54bb5ce95fb2f00d106fc88aef5b53bb071897b9f4cbe280b79d2f2da7729",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower/pc-move.png",
+          "sha256": "0bea0fee77185acd3e64308063d36b0567be607081820b29a6038ab2e8b1fb62",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/report.json",
+          "sha256": "299e419ba1edae2812bb80e3b3f08233add78c46820f16e0a6b92b3d951aed78",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/pc-live.png",
+          "sha256": "2c36c399ca2523586263af2af09920d1c9558448915b4ddf293c1fc547996d20",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/pc-destroyed.png",
+          "sha256": "abc5b73b0004f6f2063d2f84d7c42a2fe75043a6c70e93cb57d0c25ccca6fd8d",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/pc-move.png",
+          "sha256": "e7cb0c4ca6e57974a079ce9950042fdd5417b8d6f42e534957fdf07ba53c385b",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        }
+      ],
+      "note": "两张 5V5 共 44 座塔逐一摧毁，塔位放行寻路和直线判定，保留其余地形、核心及存活塔。复核 1V1、新对局和无事件快照。原有地纹保留。"
+    },
+    {
+      "id": "map/tower/old-maps-retained/mobile-simulated/default",
+      "category": "map",
+      "target": "tower",
+      "surface": "old-maps-retained",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat255/b3/rules/report.json",
+          "sha256": "7a15377e78f42acbc65260ca7f6de7ac4c413b9284feee7a69383c6478a30443",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/snapshots.json",
+          "sha256": "9ff0a91760298bed7bb5a4e6bbb93576b829ac2884fff7e6a14a1c2a775e11a4",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/tower/report.json",
+          "sha256": "d42198c6f4b32c3c3f9e51b2e57b11b1358c69fd1a8daa4777e247a6004b9293",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/tower/mobile-simulated-live.png",
+          "sha256": "0b7560dcbc6e0382033f8717dd04b90dcfc6dadbf818cb2f3389e4af6a389346",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower/mobile-simulated-destroyed.png",
+          "sha256": "e2e222c29b141a54617f3cdf966568e2c6436e92e61f1b25d58c24f894d5a195",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower/mobile-simulated-move.png",
+          "sha256": "58c8eb17baadc43d9e5c406e36f31f9cb5c980d2bd28b97e2325619b4736c14b",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/report.json",
+          "sha256": "299e419ba1edae2812bb80e3b3f08233add78c46820f16e0a6b92b3d951aed78",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/mobile-simulated-live.png",
+          "sha256": "72926ec8b036dbf748f58b1ae27e7c88182596899ccc429da18bc57c11f256e8",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/mobile-simulated-destroyed.png",
+          "sha256": "f46a61747928b8fb7bf8df8dd5a1b0c03397c81f2b7053017d36cf1c456b738c",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/mobile-simulated-move.png",
+          "sha256": "8daaa9a444e132b8987cd2ad2343613e78252bffd5246f23f84d616275b0b145",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        }
+      ],
+      "note": "两张 5V5 共 44 座塔逐一摧毁，塔位放行寻路和直线判定，保留其余地形、核心及存活塔。复核 1V1、新对局和无事件快照。原有地纹保留。"
+    },
+    {
+      "id": "input-regression/tower-ground/keyboard-directions/logic/default",
+      "category": "input-regression",
+      "target": "tower-ground",
+      "surface": "keyboard-directions",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat255/b3/input-b3.json",
+          "sha256": "3060abb83f2017ea8452afe02901d4fdffaab0440104439cb76a58022bdb9f80",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/network-b3.json",
+          "sha256": "6af79e1079d97f8c6bbc7d666c632505137076c7de04a183d5054672a57c6dc3",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        }
+      ],
+      "note": "修正快速右键沿用上帧位置。电脑与模拟触屏拆塔后可走入塔座，复测方向键、摇杆、停止、绕障及本机联机心跳。"
+    },
+    {
+      "id": "input-regression/tower-ground/point-and-click/logic/default",
+      "category": "input-regression",
+      "target": "tower-ground",
+      "surface": "point-and-click",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat255/b3/input-b3.json",
+          "sha256": "3060abb83f2017ea8452afe02901d4fdffaab0440104439cb76a58022bdb9f80",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/network-b3.json",
+          "sha256": "6af79e1079d97f8c6bbc7d666c632505137076c7de04a183d5054672a57c6dc3",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/tower/report.json",
+          "sha256": "d42198c6f4b32c3c3f9e51b2e57b11b1358c69fd1a8daa4777e247a6004b9293",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/tower/pc-live.png",
+          "sha256": "c3df4b109b264e97fc36b467948cea9a6448f0a0fd7b119ff7e9e0df82ab646e",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower/pc-destroyed.png",
+          "sha256": "eaa54bb5ce95fb2f00d106fc88aef5b53bb071897b9f4cbe280b79d2f2da7729",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower/pc-move.png",
+          "sha256": "0bea0fee77185acd3e64308063d36b0567be607081820b29a6038ab2e8b1fb62",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/report.json",
+          "sha256": "299e419ba1edae2812bb80e3b3f08233add78c46820f16e0a6b92b3d951aed78",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/pc-live.png",
+          "sha256": "2c36c399ca2523586263af2af09920d1c9558448915b4ddf293c1fc547996d20",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/pc-destroyed.png",
+          "sha256": "abc5b73b0004f6f2063d2f84d7c42a2fe75043a6c70e93cb57d0c25ccca6fd8d",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/pc-move.png",
+          "sha256": "e7cb0c4ca6e57974a079ce9950042fdd5417b8d6f42e534957fdf07ba53c385b",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        }
+      ],
+      "note": "修正快速右键沿用上帧位置。电脑与模拟触屏拆塔后可走入塔座，复测方向键、摇杆、停止、绕障及本机联机心跳。"
+    },
+    {
+      "id": "input-regression/tower-ground/stop-cancel/logic/default",
+      "category": "input-regression",
+      "target": "tower-ground",
+      "surface": "stop-cancel",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat255/b3/input-b3.json",
+          "sha256": "3060abb83f2017ea8452afe02901d4fdffaab0440104439cb76a58022bdb9f80",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/network-b3.json",
+          "sha256": "6af79e1079d97f8c6bbc7d666c632505137076c7de04a183d5054672a57c6dc3",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        }
+      ],
+      "note": "修正快速右键沿用上帧位置。电脑与模拟触屏拆塔后可走入塔座，复测方向键、摇杆、停止、绕障及本机联机心跳。"
+    },
+    {
+      "id": "input-regression/tower-ground/obstacle-routes/logic/default",
+      "category": "input-regression",
+      "target": "tower-ground",
+      "surface": "obstacle-routes",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat255/b3/input-b3.json",
+          "sha256": "3060abb83f2017ea8452afe02901d4fdffaab0440104439cb76a58022bdb9f80",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/network-b3.json",
+          "sha256": "6af79e1079d97f8c6bbc7d666c632505137076c7de04a183d5054672a57c6dc3",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/rules/report.json",
+          "sha256": "7a15377e78f42acbc65260ca7f6de7ac4c413b9284feee7a69383c6478a30443",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/snapshots.json",
+          "sha256": "9ff0a91760298bed7bb5a4e6bbb93576b829ac2884fff7e6a14a1c2a775e11a4",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        }
+      ],
+      "note": "修正快速右键沿用上帧位置。电脑与模拟触屏拆塔后可走入塔座，复测方向键、摇杆、停止、绕障及本机联机心跳。"
+    },
+    {
+      "id": "input-regression/tower-ground/touch-direction/logic/default",
+      "category": "input-regression",
+      "target": "tower-ground",
+      "surface": "touch-direction",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat255/b3/input-b3.json",
+          "sha256": "3060abb83f2017ea8452afe02901d4fdffaab0440104439cb76a58022bdb9f80",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/network-b3.json",
+          "sha256": "6af79e1079d97f8c6bbc7d666c632505137076c7de04a183d5054672a57c6dc3",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/tower/report.json",
+          "sha256": "d42198c6f4b32c3c3f9e51b2e57b11b1358c69fd1a8daa4777e247a6004b9293",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/tower/mobile-simulated-live.png",
+          "sha256": "0b7560dcbc6e0382033f8717dd04b90dcfc6dadbf818cb2f3389e4af6a389346",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower/mobile-simulated-destroyed.png",
+          "sha256": "e2e222c29b141a54617f3cdf966568e2c6436e92e61f1b25d58c24f894d5a195",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower/mobile-simulated-move.png",
+          "sha256": "58c8eb17baadc43d9e5c406e36f31f9cb5c980d2bd28b97e2325619b4736c14b",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/report.json",
+          "sha256": "299e419ba1edae2812bb80e3b3f08233add78c46820f16e0a6b92b3d951aed78",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/mobile-simulated-live.png",
+          "sha256": "72926ec8b036dbf748f58b1ae27e7c88182596899ccc429da18bc57c11f256e8",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/mobile-simulated-destroyed.png",
+          "sha256": "f46a61747928b8fb7bf8df8dd5a1b0c03397c81f2b7053017d36cf1c456b738c",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        },
+        {
+          "path": "reports/combat255/b3/tower-input/mobile-simulated-move.png",
+          "sha256": "8daaa9a444e132b8987cd2ad2343613e78252bffd5246f23f84d616275b0b145",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "image"
+        }
+      ],
+      "note": "修正快速右键沿用上帧位置。电脑与模拟触屏拆塔后可走入塔座，复测方向键、摇杆、停止、绕障及本机联机心跳。"
+    },
+    {
+      "id": "input-regression/tower-ground/online-heartbeat/logic/default",
+      "category": "input-regression",
+      "target": "tower-ground",
+      "surface": "online-heartbeat",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/combat255/b3/input-b3.json",
+          "sha256": "3060abb83f2017ea8452afe02901d4fdffaab0440104439cb76a58022bdb9f80",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        },
+        {
+          "path": "reports/combat255/b3/network-b3.json",
+          "sha256": "6af79e1079d97f8c6bbc7d666c632505137076c7de04a183d5054672a57c6dc3",
+          "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+          "kind": "report"
+        }
+      ],
+      "note": "修正快速右键沿用上帧位置。电脑与模拟触屏拆塔后可走入塔座，复测方向键、摇杆、停止、绕障及本机联机心跳。"
+    }
+  ],
+  "limitations": [
+    "本地测试使用受控站位和软件渲染。模拟手机未替代安卓真机。本机联机验证了命令、增量、重连与观战，未测公网和多人完整对局平衡。",
+    "地图定向检查覆盖塔座和相邻碰撞。未完整复验三路基地出入口、全图遮挡及墙面接缝，保留为未验。"
+  ],
+  "previewEvidence": {
+    "path": "reports/combat255/b3/review.json",
+    "sha256": "b455e9b7a133c92e2585f8b5d8e79c6c3f7a624c479cf3ba781f98b7004dae7f",
+    "runtimeSHA256": "974fe51417b0bb8392c201adad9645b750f7e328fe203f80bc60dd0cb60a0f9c",
+    "kind": "report"
+  }
+}

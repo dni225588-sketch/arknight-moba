@@ -1,0 +1,280 @@
+{
+  "schema": 1,
+  "passed": true,
+  "version": "2.1.0",
+  "preview": false,
+  "formalRelease": true,
+  "createdAt": "2026-12-12T16:59:28.097Z",
+  "source": {
+    "schema": 1,
+    "version": "2.1.0",
+    "build": "ark-moba-release-2100",
+    "summonerIcons": {
+      "flash": "assets/c6ebace831aa9c5c98fe0f9e05f53d8f53cf4565591eee2341c8f06191566de0.svg",
+      "ignite": "assets/95479cd95212e193c788085bc38c4d691b0bb30e26e155f65a80d21216596aeb.svg",
+      "heal": "assets/66e65e7dd0dc4c78eddebe02a502139b41c0a8ee112fa440834311aa95ccd5ff.svg",
+      "ghost": "assets/be40b4e000faf11d71a03ff72053cbc42742b568ac4f14761da3b9780dd9bd1d.svg",
+      "barrier": "assets/f8cd33e559ef85e9af995baeec9224b013c6013c8ce4c86077a08f51f5773697.svg",
+      "exhaust": "assets/5da367858776b94cdc72ea18472c120f2e90f9332ee38bc12864d39d3d526f7f.svg",
+      "smite": "assets/7fd1076e2d14430384cf1a0aec15822199728b64a9cab31b46c497b23058f497.svg"
+    },
+    "menuSong": "c1c0ed80730ae8fa76ed2f1ad58ff13643048f038f0ededc3212854bd862540a.ogg",
+    "preview": false,
+    "formalRelease": true,
+    "mutableDevelopment": false,
+    "createdAt": "2026-12-12T16:32:42.117Z",
+    "game": ".local/rel225/game",
+    "runtime": "release2100-a21654ecbfd79df3.js",
+    "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+    "bootstrap": "release2100-bootstrap-45fe7dfd22d4bec4.js",
+    "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+    "configSHA256": "3e3aa30ac29650bcfdee18087f5d4401706375a1da5631c9535f439ba04c5bbc",
+    "roots": {
+      "moba_single.html": {
+        "bytes": 2417879,
+        "sha256": "91e9381545c992840f240ed86655ff3143f675a859ac491108ea89210a30cbc7"
+      },
+      "lan-server.cjs": {
+        "bytes": 99650,
+        "sha256": "7b3a9482c7ac2193c0d093c011d7cea6a139dbe32ba2ba34f4a32bf8a9549ec2"
+      },
+      "lan-core.cjs": {
+        "bytes": 1066358,
+        "sha256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223"
+      },
+      "lan-config.json": {
+        "bytes": 34250687,
+        "sha256": "3e3aa30ac29650bcfdee18087f5d4401706375a1da5631c9535f439ba04c5bbc"
+      },
+      "PRTS地图编辑器.html": {
+        "bytes": 4863704,
+        "sha256": "504b625d18e0645d749556b9a9f30d0d8068e47d90e67a17333e85e34cc997d6"
+      },
+      "editor-map.js": {
+        "bytes": 59,
+        "sha256": "d77f8ee35df047e201dacf434a5e3c5a42510340ac0ed4bd8baa0cab6cf3c934"
+      },
+      "assets-manifest.json": {
+        "bytes": 439523,
+        "sha256": "fdcb33e11c69f4907c61589140c0a7581aab83231bd974e2b04de4a9ec035ffb"
+      },
+      "地图工作室说明.txt": {
+        "bytes": 1917,
+        "sha256": "b6d518289d84206360c5114980072a5bfbb0cc0ac329480304a73b663fdfd771"
+      }
+    },
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "wall213-v1-f36695259beab3a4-3e3aa30ac29650bc",
+    "assets": 3806,
+    "assetBytes": 578025950,
+    "fileInventorySHA256": "5c61ca10951f55ab444483951fbfb4c6af41dda4fd9ebf705f82ad3ee9f50520",
+    "inherited": {
+      "version": "2.0.13",
+      "source": "docs/releases/UI-224-u11-source.json",
+      "inventory": "docs/releases/UI-224-u11-files.json",
+      "sourceSHA256": "de8e7ef72af7411552c1580e3d6d06bdf0a94d250d21cb9db0070cc37edd7411",
+      "inventorySHA256": "1bf06fa8b62fecb034704bd04aa1f54b05d78ddbb9c1e91582d0ed242ac1944d"
+    },
+    "sourceBuildInputs": {
+      "tools/build-buttons224.cjs": "0dc485c6b6e11c5aeda9fa9631032efbb3756fe829f7d2344224245e528f108a",
+      "tools/start-ui221.cjs": "feedd436ed13a134b05752ee09d972126670088e62cc02947b09b8a364a34031",
+      "tools/play-ui221.cjs": "547c8875be8ac3a1d2333df0bf70a38e73cffbc4e278cbc71fe0872a414497e5",
+      "art-source/buttons224/install.cjs": "d0b312f9e03f60bd8175cc1a9fe8baebd77a1b05d38881c1cc120477ee43b4d3",
+      "art-source/buttons224/summoners.cjs": "808b761c0c70bf31b62a2cdf0aae8bcca2071bb483471786e5630b27fa144221",
+      "art-source/buttons224/voices.js": "a3cfb39106db5cac3882289246755e2b705ad7129ff1bf531c0ef72836757e64",
+      "art-source/buttons224/buttons.js": "8ac703aeb02c3d6b5ea4c7df40b6d8c4bc303d9c3c27f874f6d71f754943c97d",
+      "art-source/buttons224/settings.css": "124d8883a49b0883076d932295c01ba57225bcf11457b35237890fe701a2df98",
+      "tools/build-hall223.cjs": "45f78fe7c84fbb260b9c9586d624e7a0041cada4aa6468364f80b7cbaa35ca70",
+      "art-source/hall223/install.cjs": "0c331d1f55a88c5dcdc40782ec6edd2f1f27f8feae2dc2b6b7e09beb6c817e71",
+      "art-source/hall223/common.css": "0a27b69add2a311069b6b64478d996166b255c60d569989dc09316762660ce02",
+      "art-source/hall223/prts-selection.css": "3bc1eab2e8512b56203fa10ff18a5f450657e07926190b0132ef49972f5eca51",
+      "art-source/hall223/prts-draft.css": "379ba4db6c927da65d306dff9f1455179b4e1088cda6751804ae48d3bd71a3ba",
+      "art-source/hall223/prts-panels.css": "848cb1b4a02a6da4632b8508e8a48ae355592048e6838d69c2523dd6a1dbde75",
+      "art-source/hall223/prts-hud.css": "617ced51d71296272a6295c703a8597a7cca47140bc617c496dc95edc7427668",
+      "art-source/hall223/hall.js": "66941ee640f82bcfcd220cd728207a669c223bfec332d4c4d8f5e4ac9e43067f",
+      "art-source/hall223/score.py": "73faef6426ca78d55aaf7b6ca922e10ea4d72cc9f450eaa2835660046eaac1f5",
+      "art-source/hall223/return-of-light.ogg": "c1c0ed80730ae8fa76ed2f1ad58ff13643048f038f0ededc3212854bd862540a",
+      "tools/build-ui221.cjs": "b8ccbcef2495726e71c6065b00f2e46cf0038af0692c27d5d7b84c6d66e1c08b",
+      "art-source/ui221/install.cjs": "f6efc0d2cd568c57d9cd08c243dac38e565095d1e1b7240ef9018a787a5c6a95",
+      "art-source/ui221/base.css": "04009f7b85242b7d1b7da41a75e755f1a0c8bcfa102bdc9de56a682d8c906acb",
+      "art-source/ui221/selection.css": "4611807123889083e2b1bfe3473540101862c8bd221161eab87818b528cf73cc",
+      "art-source/ui221/hud.css": "81fc1c9701fd541636e2697a1d91f64da6dfc24b4105f5502467739a20eabf37",
+      "art-source/ui221/panels.css": "0d724326ff4b5410fc404b61607330982bba752b54ce496989ad123f9e4ef8da",
+      "art-source/ui221/draft.css": "c8f699676c7b0f05c57a82fb405653492acada9803f023a901519a6b317d3b8b",
+      "art-source/ui221/encounter.css": "c6d84eeac38ea2714aae20a80d7ba1e56e7c1c63a1079121fc4d09c664312859",
+      "art-source/ui221/filigree.cjs": "9f596576c1b8824c8d3a54760b3786d88137e1c7af796602fa7e68d9f67ff952",
+      "art-source/ui221/halo-selection.css": "81d078ceae20d8659960f82ac01577877d4504b34c3c819069ea6044cd1c79be",
+      "art-source/ui221/halo-draft.css": "6b6de6dd705ea614aa4fe052b83d2e6063e50c16ecd1075318b2f68824450bd2",
+      "art-source/ui221/halo-hud.css": "bc0c4a8802105237a4136b8cf7f3e713ff2186cd5a6525a2102ce208f9514280",
+      "art-source/ui221/halo-panels.css": "ac8fce36f53a43420d7e6deada54aab6d334469c9547ef9e9a758c73db495408",
+      "art-source/ui221/selection.js": "fe3cbd08b341b5311e29535c76f11665929264aff9e5c9bcc574691226e1435b",
+      "art-source/ui221/panels.js": "1027442db2e7ff3ea296af95bb2d37b16eea7a12073eac5184c86f60d6f5a410",
+      "art-source/ui221/draft.js": "37e240a82e100af412178c1a27b360e874fc7102758aba0dfd645b8f4969b7f4",
+      "art-source/ui221/duel.webp": "0166d5451f6be2cedca2657f1e379f6082afd62631ed0230d232ea813831066a",
+      "art-source/ui221/church2.webp": "7fb7c53d6b9908158e60b1c961e73f5d475c332ad20074018569c08e3760dfad",
+      "art-source/ui221/arena.webp": "b699d0ba81736f587d7a6d6a46062b2f5052ecd9357f3ab4a09aeeafbaff3981",
+      "art-source/ui221/duelend.webp": "6595a963fc48479bb3c8b23a369ff6527ac53cb6b1cd6048693c3800b2a27b30",
+      "art-source/ui221/churchfull.webp": "befe928924825fd69b0e31695958e219a17e1d322aafd577a543df4d70be86a9",
+      "tools/build-duel220.cjs": "aeb8c093e70c622fc90c5e530b73b2255a894b12bf5bde3393f271269e9fb58d",
+      "tools/start-duel220.cjs": "616d0d274f08e6616e6a47fe014a4ebda41a5e6aa4b17b0e6e868fc6591f3733",
+      "tools/play-duel220.cjs": "49f9f41bf25c363b885f634bdfdc632108a17bc59c440a9af0ba57af72ea352f",
+      "art-source/map220/patch.cjs": "d2fa6bc3cd2eb8f9f18078c1ceb9d0d7799c1775567913a70d9ce677135194fd",
+      "art-source/map220/paving.js": "5666c0767ff6bc9c95b581ee707e3d03f67d0d14c680ef4e68c0a6282c8b2960",
+      "art-source/map220/gardens.js": "7a2b83b3f59d69682ec3d650f2d771d18cce9e56696926b25e90eee417dcecbf",
+      "art-source/map220/skycity.js": "fb2368a2eb392c62c09165ee8a937f765bb29bbdfcb8fc6a32935445321509ab",
+      "art-source/map220/chapels.js": "8e0b42d1b196bc1fc591d1cf8a8fd9a4fdd6dee47dc03e5bd04265c6a9337342",
+      "art-source/map220/scene.js": "eb7044c3ac44179c936d1ce71b8a863096223cdd8804bb95c432ddba9aaf6201",
+      "tools/build-fx218.cjs": "46d9ca961acb786c3482f9b6010cc7184959dfb74061d862fde12c961653d3c2",
+      "art-source/fx218/patch.cjs": "8296cb66f3c0014aa8085885c25e953cd0f644df70c08b9dd9c9a6591336593d",
+      "tools/build-map217.cjs": "32565dcd574b34000b72378de84508b38058e582229b77f182544a625c11bf74",
+      "art-source/perf217/patch.cjs": "8756041ff70f06352d4ff8ef3e6e271c777142cd84374cbc9c78d173f605d28b",
+      "art-source/perf217/partition.js": "39609647383be250fabb66aeed6f36f427091f4daf7a50f95822e962798382b9",
+      "art-source/perf217/cull.js": "c9e8ccc9e3faefb6b7e691b11b643e2f6902a8e2f68183e2d3b2541ac925d817",
+      "art-source/perf217/combat.cjs": "59bedb87274d53e8ed6c7915d55243eee9711d63ecd89aa2ffaa8e6e8430fcb9",
+      "art-source/perf217/towers.cjs": "2cdadf862256e5d5a28602de0adcd9aeba703280d738306922074d3f9a8f027c",
+      "tools/build-laterano216.cjs": "f523738dd2f7e01f83163fd843ecc2d91828caf82be7deb2aa45152f7fe7401c",
+      "tools/start-laterano216.cjs": "917a962e4fc94cec3cc620e9715cc07ee1ee1c28869c6a7615f81bb55106dc67",
+      "tools/play-laterano216.cjs": "edd4a5b24cd6b155c478fb925420aef8f7d2bc7285857af891430fc5c150c7b2",
+      "art-source/map216/laterano/skyline.js": "32a69883828c71c058cd114c8127b1a68e3fbcd558dab223d4d8cdee330c5bf4",
+      "art-source/map216/laterano/gardens.js": "ce9947053e743fce74a096ea32ae951f22c7f41571e220a78faef9183e3ef355",
+      "art-source/map216/laterano/sanctum.js": "57817d9ad82c15e2d2229686a10ccde074d0995216f73e34d08e03098ea6a861",
+      "art-source/map216/laterano/paving.js": "cdc0911ee9e252d13e54981aaffc05120e7e087e9e6bca02b98985706723b237",
+      "art-source/map216/laterano/canal.js": "7198d8fe195ac5465e0551ec291ccab6c576bfcb5bcc832dbeedec751342ee11",
+      "art-source/map216/laterano/rose.js": "df2cc0e1d5672e4da1cb9eff3b9830080d05457403964441bc7a7d30a5ef2479",
+      "art-source/map216/laterano/pits.js": "6709176d244b1ae313f75e92a3759759b0188b2895bea97f51187160acb6fdae",
+      "art-source/map216/laterano/laterano.js": "7c426d2c3fda165bfc4ad1b884d8e74419e0dca83816b9e2d3a4afc6a7d4228c",
+      "tools/build-crown216.cjs": "0866a82150a082ab8a35712282368ffea39f6a46fe7fe4265f02b80834980176",
+      "tools/start-crown216.cjs": "f342e3b61af233e4bed0649955132cadbda19f7c7965fa8d71ffc2a84287c53f",
+      "tools/play-crown216.cjs": "82b255b286eb924602c43de3c4e4de07c1cf1f93d1edaf7d74fbb46719f59bcf",
+      "art-source/map216/terrain.js": "654a115c001b014cc335e09a72b7b9c857e07612c998c66ed12862a6177a61fa",
+      "art-source/map216/canopy.js": "595a2e269f76637a84fb1f5c1dff7f4987130bb51fa2ca45ea9dbd6c86b1a5eb",
+      "art-source/map216/shrines.js": "f1e689ed92d8761449667a86ac530ebf0c57f4a5788976ef9a7e31c802f5c9ff",
+      "art-source/map216/banks.js": "cfea3438a3b9d3f6962881f1308858bf5cd53477398f57e7ce5911e7c607a899",
+      "art-source/map216/crags.js": "22cb762a06a7ac50e04d5cc6accdac95611fee30626ee0978b5b59169b9f4cbe",
+      "art-source/map216/island.js": "d7bdbbe25207c4c42c4c102ad6a540fff92ff83ae28bf3636a1eda54b352d127",
+      "art-source/map216/clouds.js": "a22acfad64a5a77fe95ccb2aff6d53cf7de8fa594c76f70d8168f8b2982af0e1",
+      "art-source/map216/highland.js": "cff424de282207bcabaa8c87b66038a878bebd60f1c216d78a7d39df8ec49875",
+      "art-source/map216/thresholds.js": "0c3cad40864495b61a86e4ea4cd7b96c6470a0ea5bdb1e3ca19ac1fb746d31f5",
+      "art-source/map216/towers.js": "6e8d0847dc1cffd9a96116a645fc84eb6a9663eedfbdc4ec4e79b5698a4dd53d",
+      "tools/build-fx222.cjs": "597078e89c37220d6baefed50b37388c113dbc5ddc2e793ec102254e77417a4c",
+      "art-source/fx222/patch.cjs": "f8abf79d7da2516fc7e69501d8c26c475f92800c49b5752a57d5e99b9ad72f17",
+      "art-source/fx222/spine.cjs": "80c1b4f0123b07a1e7c0ea695c213dd05cb4510c646b04e27d82d25be11bc7f6",
+      "art-source/fx219/patch.cjs": "e88b4958073b20a52cd56f02ad69d76e9c46be3eac27ffd6d6ed77db91e096c5",
+      "art-source/fx219/guard.cjs": "2dd7facc12b1a63a2a8769c5deb0b3200a6927856fcf432d83a685531bca5ccf",
+      "tools/build-fx219.cjs": "4d656cb965b47691995ffcae5c594aec206e7654046fc936bda8df7edacb0b75",
+      "tools/release225.cjs": "073e160f6f181c0fed16d7a77b27d4c4d21b92e7dc239a423a874e85bf913ea3"
+    },
+    "mapArt": {
+      "id": "laterano216",
+      "name": "拉特兰·天律长廊 1V1",
+      "parent": "prts-duel149h",
+      "layoutChanged": false,
+      "duelSHA256": "87c9f5d50bb560cd161730989d3f5962eb512f9476e1e4ca15fe9609948c4a8c",
+      "duelSolidsSHA256": "1963d728956a3c50274d0a11efd9cb43bed3d134414820728f4987fea4cf8230"
+    },
+    "embeddedCoreSHA256": "0746a3e6c2783e5ec1d5fcb39856faa7e6017061e7e935d37ade01300cba1c7d",
+    "releaseId": "RELEASE-2100",
+    "performanceSources": [
+      {
+        "version": "2.0.13",
+        "source": "docs/releases/PERF-222-l9-source.json",
+        "inventory": "docs/releases/PERF-222-l9-files.json",
+        "sourceSHA256": "5d1d74f7ff5c9504128521c5a929da952513a52d77ad77c4ce9787a8d0e9f993",
+        "inventorySHA256": "f20144ffc403198083241c9eacb237a653fae0e1d19ac96bb41d594c42cc768b"
+      },
+      {
+        "version": "2.0.13",
+        "source": "docs/releases/PERF-222-c17-source.json",
+        "inventory": "docs/releases/PERF-222-c17-files.json",
+        "sourceSHA256": "0597cce050df20b6ecbda235002af4d71bcd6d12b56f544565c7951b2f187081",
+        "inventorySHA256": "541040e343e93eadc0ea3866eeb1664d7361c81af3b4b642cf6310e45af1b1e5"
+      }
+    ],
+    "baseSource": "docs/releases/2.0.13-source.json",
+    "baseSourceSHA256": "a345de4f23f961e83badba29a354ef2ed0b341268dc003828a1373e11a857545",
+    "baseInventory": "docs/releases/2.0.13-files.json",
+    "baseInventorySHA256": "4b1d00e57673759fc4bb2bfd38938d03b3477997d08e4e16a7f1eb02ef94b94c"
+  },
+  "sourceReceipt": "docs/releases/2.1.0-source.json",
+  "sourceSHA256": "20bbf0217120b8d4eb990be358ddfbfd3f0799dd681631f20254e975c0d87e23",
+  "inventory": "docs/releases/2.1.0-files.json",
+  "inventorySHA256": "5c61ca10951f55ab444483951fbfb4c6af41dda4fd9ebf705f82ad3ee9f50520",
+  "directory": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.1.0",
+  "fingerprint": {
+    "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+    "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+    "configSHA256": "3e3aa30ac29650bcfdee18087f5d4401706375a1da5631c9535f439ba04c5bbc",
+    "manifestSHA256": "fdcb33e11c69f4907c61589140c0a7581aab83231bd974e2b04de4a9ec035ffb",
+    "inventorySHA256": "5c61ca10951f55ab444483951fbfb4c6af41dda4fd9ebf705f82ad3ee9f50520",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "wall213-v1-f36695259beab3a4-3e3aa30ac29650bc"
+  },
+  "platforms": {
+    "pc": {
+      "sha256": "948f48a30aa9a77e9be5d1fe1cdf61892f32de434fc469c81771335c39e4c458",
+      "bytes": 452855071,
+      "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.1.0\\灰烬交汇_v2.1.0_PC.zip",
+      "proof": "reports/rel225/native/pc/proof.json",
+      "proofSHA256": "72943b96d90a257f8bf4547d8e18546e97e6534131de451ce81697572cf9bc03",
+      "nativeVersion": "2.1.0.0"
+    },
+    "android": {
+      "sha256": "e8d3237b2b3b17cd63d60b494c1650415f7a211060ed20bde31b9e62b3518767",
+      "bytes": 442198511,
+      "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.1.0\\灰烬交汇_v2.1.0_安卓.apk",
+      "proof": "reports/rel225/native/android/apk-integrity.json",
+      "proofSHA256": "6a685c7fc04254211e76e74d15e7af5cb1edec167c6125a7edefdd4e9f140719",
+      "applicationId": "cn.prts.arknightmoba",
+      "versionCode": 2010000,
+      "previousVersionCode": 2001300,
+      "signerSHA256": "23df8679b86458906de5dbe8548ac5f5273550a9ba2dfa456d38bf4033ed184c",
+      "upgradeContinuityVerified": true,
+      "actualAndroidDeviceTested": false
+    }
+  },
+  "gameArchive": {
+    "sha256": "4025ce68fd9e41113550cff029fbe95ec67c22e8426e87df5ce6ff69b3b1f1e3",
+    "bytes": 425601083,
+    "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.1.0\\灰烬交汇_v2.1.0_游戏源码.zip",
+    "proof": {
+      "path": "reports/rel225/game-archive.json",
+      "kind": "report",
+      "sha256": "d5cf4edf98a8709d0a94b9e7cc61453c0386120cf0285c6ac8a04e19c2766c0c",
+      "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725"
+    }
+  },
+  "acceptance": {
+    "path": "docs/acceptance/2.1.0.json",
+    "sha256": "a3469a9cd776951ddb841fe364c16ce24eaf54c28a067dbd4b56ea5fa8ec6688"
+  },
+  "validation": {
+    "workflowGate": {
+      "passed": true,
+      "phase": "deliver",
+      "version": "2.1.0",
+      "game": "D:\\CodexBuild\\ark-moba-sync197\\.local\\rel225\\game",
+      "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+      "fingerprint": {
+        "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+        "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+        "configSHA256": "3e3aa30ac29650bcfdee18087f5d4401706375a1da5631c9535f439ba04c5bbc",
+        "manifestSHA256": "fdcb33e11c69f4907c61589140c0a7581aab83231bd974e2b04de4a9ec035ffb",
+        "inventorySHA256": "5c61ca10951f55ab444483951fbfb4c6af41dda4fd9ebf705f82ad3ee9f50520",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "wall213-v1-f36695259beab3a4-3e3aa30ac29650bc"
+      },
+      "requiredCases": 52,
+      "localEvidenceVerified": true
+    },
+    "uiProof": {
+      "path": "reports/rel225/ui/summary.json",
+      "kind": "report",
+      "sha256": "333e99e6400d2aa8828981c1099405b00abf76d80bbef75f1e6faa63969cc328",
+      "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725"
+    }
+  },
+  "cloudDeployed": false
+}

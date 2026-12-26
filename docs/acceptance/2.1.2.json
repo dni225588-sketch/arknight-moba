@@ -1,0 +1,2069 @@
+{
+  "schema": 1,
+  "id": "RELEASE-2120",
+  "version": "2.1.2",
+  "status": "approved",
+  "scope": [
+    {
+      "category": "rules",
+      "targets": [
+        "duke234"
+      ],
+      "requirements": [
+        "BOSS-235-01",
+        "BOSS-235-02",
+        "BOSS-235-03"
+      ]
+    },
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "duke234"
+      ],
+      "requirements": [
+        "BOSS-235-04"
+      ]
+    },
+    {
+      "category": "ui-layout",
+      "targets": [
+        "boss-developer"
+      ],
+      "requirements": [
+        "DEV-236-01"
+      ]
+    },
+    {
+      "category": "platform",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "requirements": [
+        "DEV-236-02",
+        "DEV-236-03"
+      ]
+    }
+  ],
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8",
+    "coreSHA256": "e5c33d7cc6d18baaadd1939485a09622702f8d246946f5e347021feeb3c621a4",
+    "configSHA256": "6ce41832000a42e2874c1ea863c4f10d8bba1e1b96e1802c1ebcab00fee88d0c",
+    "manifestSHA256": "bfcdeb55157b9674c37978ebebcda7ee80376ddc53df6871a5fb666dc492f9ad",
+    "inventorySHA256": "0c43608f9bae76258e635097e1bcd7d4fc427d5940f53e1db86d6c8bfacf2efb",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "duke235-v1-e5c33d7cc6d18baa-6ce41832000a42e2"
+  },
+  "cases": [
+    {
+      "id": "rules/duke234/server-core/logic/default",
+      "category": "rules",
+      "target": "duke234",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/core-b21.json",
+          "sha256": "be71ecf9179203c6e0c89d8238cfe6166142410d2471f68ce443b12b0e065d5c",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/baseline-core-b21.json",
+          "sha256": "6a93c3af7f597eb2fa71b10602947120331441eb5a4749e66da12d15b7eb8a6a",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/network-b21.json",
+          "sha256": "6fac78bf3c60bbc9f1e5fdb5a16d93389beab5f624fad28ae978f72622295f22",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/control-expiry-b21.json",
+          "sha256": "c38fe205c19fcb04312219490ef517c1c97db9d7c6bf5f5dec72171956d44d02",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/roster-b21.json",
+          "sha256": "54fd7163906f63c5aaffb87657b7a0b69a14faa2c055285d2bb285a4d8fc8b97",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/windup-b21.json",
+          "sha256": "46d3a1dec2a5ec26ff24f939165091266e93967a32d605900f43e430e3a18dda",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/DEV-236/qr-b21.json",
+          "sha256": "f50a6a3051635bb4014fc85e289add8acfb02a27ec691c5fb9bef5ea5a0b6078",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ]
+    },
+    {
+      "id": "rules/duke234/embedded-core/logic/default",
+      "category": "rules",
+      "target": "duke234",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/core-b21.json",
+          "sha256": "be71ecf9179203c6e0c89d8238cfe6166142410d2471f68ce443b12b0e065d5c",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/baseline-core-b21.json",
+          "sha256": "6a93c3af7f597eb2fa71b10602947120331441eb5a4749e66da12d15b7eb8a6a",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/network-b21.json",
+          "sha256": "6fac78bf3c60bbc9f1e5fdb5a16d93389beab5f624fad28ae978f72622295f22",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/control-expiry-b21.json",
+          "sha256": "c38fe205c19fcb04312219490ef517c1c97db9d7c6bf5f5dec72171956d44d02",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/roster-b21.json",
+          "sha256": "54fd7163906f63c5aaffb87657b7a0b69a14faa2c055285d2bb285a4d8fc8b97",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/windup-b21.json",
+          "sha256": "46d3a1dec2a5ec26ff24f939165091266e93967a32d605900f43e430e3a18dda",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/DEV-236/qr-b21.json",
+          "sha256": "f50a6a3051635bb4014fc85e289add8acfb02a27ec691c5fb9bef5ea5a0b6078",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ]
+    },
+    {
+      "id": "rules/duke234/rank-growth/logic/default",
+      "category": "rules",
+      "target": "duke234",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/core-b21.json",
+          "sha256": "be71ecf9179203c6e0c89d8238cfe6166142410d2471f68ce443b12b0e065d5c",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/baseline-core-b21.json",
+          "sha256": "6a93c3af7f597eb2fa71b10602947120331441eb5a4749e66da12d15b7eb8a6a",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/network-b21.json",
+          "sha256": "6fac78bf3c60bbc9f1e5fdb5a16d93389beab5f624fad28ae978f72622295f22",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/control-expiry-b21.json",
+          "sha256": "c38fe205c19fcb04312219490ef517c1c97db9d7c6bf5f5dec72171956d44d02",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/roster-b21.json",
+          "sha256": "54fd7163906f63c5aaffb87657b7a0b69a14faa2c055285d2bb285a4d8fc8b97",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/windup-b21.json",
+          "sha256": "46d3a1dec2a5ec26ff24f939165091266e93967a32d605900f43e430e3a18dda",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/DEV-236/qr-b21.json",
+          "sha256": "f50a6a3051635bb4014fc85e289add8acfb02a27ec691c5fb9bef5ea5a0b6078",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ]
+    },
+    {
+      "id": "rules/duke234/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "duke234",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/core-b21.json",
+          "sha256": "be71ecf9179203c6e0c89d8238cfe6166142410d2471f68ce443b12b0e065d5c",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/baseline-core-b21.json",
+          "sha256": "6a93c3af7f597eb2fa71b10602947120331441eb5a4749e66da12d15b7eb8a6a",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/network-b21.json",
+          "sha256": "6fac78bf3c60bbc9f1e5fdb5a16d93389beab5f624fad28ae978f72622295f22",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/control-expiry-b21.json",
+          "sha256": "c38fe205c19fcb04312219490ef517c1c97db9d7c6bf5f5dec72171956d44d02",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/roster-b21.json",
+          "sha256": "54fd7163906f63c5aaffb87657b7a0b69a14faa2c055285d2bb285a4d8fc8b97",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/windup-b21.json",
+          "sha256": "46d3a1dec2a5ec26ff24f939165091266e93967a32d605900f43e430e3a18dda",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/DEV-236/qr-b21.json",
+          "sha256": "f50a6a3051635bb4014fc85e289add8acfb02a27ec691c5fb9bef5ea5a0b6078",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/duke234/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 浏览器，正常菜单进入后固定场景及等级，电脑端"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b21/visual-pc/1797684177240/report.json",
+          "sha256": "52b0c171e913a48970421c80186ac599e45763dcdba824f3cd3a4ee210182b8a",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-pc/1797684177240/q-contact.png",
+          "sha256": "5266bf7c817ad6d165a241c524fcf1278721591882d1b020ea5db9a8696c08cd",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-pc/1797684177240/q-residence.png",
+          "sha256": "becc9729b8a0fb614bb0c2c5dcc3315c08d95f5334cd744092403089f0cd2c89",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-pc/1797684177240/r-ready.png",
+          "sha256": "0566d9ebfd8b49055facb3788932fc1f0213d23dd928efef44d8b3b9504d0a2a",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/core-b21.json",
+          "sha256": "be71ecf9179203c6e0c89d8238cfe6166142410d2471f68ce443b12b0e065d5c",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/column-b21.json",
+          "sha256": "e8eea1069a0818add0e6c8e0f8c7e9342976d4725e9422932957570ba9751154",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/DEV-236/qr-b21.json",
+          "sha256": "f50a6a3051635bb4014fc85e289add8acfb02a27ec691c5fb9bef5ea5a0b6078",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "实看血雾首次接触与持续停留两轮眩晕标签，两次事件分别为 0.35 秒、满级 1.2 秒。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 浏览器，正常菜单进入后固定场景及等级，手机触屏模拟"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b21/visual-mobile/1797684177350/report.json",
+          "sha256": "e5557e028a9ddf9806f59db7b4a563f62a88765fc5db88b33a51803a72e3ebd3",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-mobile/1797684177350/q-contact.png",
+          "sha256": "82bc717cc0a08784e269805d516169820feefbe9d85f44688b43215610f7477a",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-mobile/1797684177350/q-residence.png",
+          "sha256": "0ad11f6560bc6f2de548ff696017601bb15de6e5c799fc3016ab83ad9ce41a5f",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-mobile/1797684177350/r-ready.png",
+          "sha256": "9d0e547e766cdcb339433ceddc1d03df42f420a98bcec32658a3f5518dec8c4a",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/core-b21.json",
+          "sha256": "be71ecf9179203c6e0c89d8238cfe6166142410d2471f68ce443b12b0e065d5c",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/column-b21.json",
+          "sha256": "e8eea1069a0818add0e6c8e0f8c7e9342976d4725e9422932957570ba9751154",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/DEV-236/qr-b21.json",
+          "sha256": "f50a6a3051635bb4014fc85e289add8acfb02a27ec691c5fb9bef5ea5a0b6078",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "实看血雾首次接触与持续停留两轮眩晕标签，两次事件分别为 0.35 秒、满级 1.2 秒。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 浏览器，正常菜单进入后固定场景及等级，电脑端"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b21/visual-pc/1797684177240/report.json",
+          "sha256": "52b0c171e913a48970421c80186ac599e45763dcdba824f3cd3a4ee210182b8a",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-pc/1797684177240/r-aim.png",
+          "sha256": "4079bcfe2344b826f9bcbb1e13feaaeb46279e52e157bb7348259ad9b6dd0366",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-pc/1797684177240/r-hit.png",
+          "sha256": "ed40c1412439e37440121628fabee697d2ea663147e8933fc510413f876e8194",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/core-b21.json",
+          "sha256": "be71ecf9179203c6e0c89d8238cfe6166142410d2471f68ce443b12b0e065d5c",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/column-b21.json",
+          "sha256": "e8eea1069a0818add0e6c8e0f8c7e9342976d4725e9422932957570ba9751154",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/DEV-236/qr-b21.json",
+          "sha256": "f50a6a3051635bb4014fc85e289add8acfb02a27ec691c5fb9bef5ea5a0b6078",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "红色血柱穿越三名小兵，在首名干员处结束。另核对空放、分帧及单帧集中事件。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 浏览器，正常菜单进入后固定场景及等级，手机触屏模拟"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b21/visual-mobile/1797684177350/report.json",
+          "sha256": "e5557e028a9ddf9806f59db7b4a563f62a88765fc5db88b33a51803a72e3ebd3",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-mobile/1797684177350/r-aim.png",
+          "sha256": "1e4390c93736840172f6262bdf7fd7daccfa2981cb53346731947b0864c43488",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-mobile/1797684177350/r-hit.png",
+          "sha256": "387ee53a783ec0e5a2b7dcab310388d472a5baf0490d852c90b2260a3f1a9015",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/core-b21.json",
+          "sha256": "be71ecf9179203c6e0c89d8238cfe6166142410d2471f68ce443b12b0e065d5c",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/column-b21.json",
+          "sha256": "e8eea1069a0818add0e6c8e0f8c7e9342976d4725e9422932957570ba9751154",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/DEV-236/qr-b21.json",
+          "sha256": "f50a6a3051635bb4014fc85e289add8acfb02a27ec691c5fb9bef5ea5a0b6078",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "红色血柱穿越三名小兵，在首名干员处结束。另核对空放、分帧及单帧集中事件。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 浏览器，正常菜单进入后固定场景及等级，电脑端"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b21/visual-pc/1797684177240/report.json",
+          "sha256": "52b0c171e913a48970421c80186ac599e45763dcdba824f3cd3a4ee210182b8a",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-pc/1797684177240/r-hit.png",
+          "sha256": "ed40c1412439e37440121628fabee697d2ea663147e8933fc510413f876e8194",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-pc/1797684177240/r-spawn.png",
+          "sha256": "a8b0484738c3b418790a782fa52e6e7030c9e7c0243fc80543c3be6d7c0f2e95",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/core-b21.json",
+          "sha256": "be71ecf9179203c6e0c89d8238cfe6166142410d2471f68ce443b12b0e065d5c",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/column-b21.json",
+          "sha256": "e8eea1069a0818add0e6c8e0f8c7e9342976d4725e9422932957570ba9751154",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/DEV-236/qr-b21.json",
+          "sha256": "f50a6a3051635bb4014fc85e289add8acfb02a27ec691c5fb9bef5ea5a0b6078",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "沿途有四处红色召唤落点，血裔随即追击。逐帧事件核对三名小兵各由 2500 降至 1902，后排仍为 2500。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 浏览器，正常菜单进入后固定场景及等级，手机触屏模拟"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b21/visual-mobile/1797684177350/report.json",
+          "sha256": "e5557e028a9ddf9806f59db7b4a563f62a88765fc5db88b33a51803a72e3ebd3",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-mobile/1797684177350/r-hit.png",
+          "sha256": "387ee53a783ec0e5a2b7dcab310388d472a5baf0490d852c90b2260a3f1a9015",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-mobile/1797684177350/r-spawn.png",
+          "sha256": "1bdc6ed43c2f80c98ecd866df2014926217392eee2d21596d78500624b2444af",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/core-b21.json",
+          "sha256": "be71ecf9179203c6e0c89d8238cfe6166142410d2471f68ce443b12b0e065d5c",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/column-b21.json",
+          "sha256": "e8eea1069a0818add0e6c8e0f8c7e9342976d4725e9422932957570ba9751154",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/DEV-236/qr-b21.json",
+          "sha256": "f50a6a3051635bb4014fc85e289add8acfb02a27ec691c5fb9bef5ea5a0b6078",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "沿途有四处红色召唤落点，血裔随即追击。逐帧事件核对三名小兵各由 2500 降至 1902，后排仍为 2500。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 浏览器，正常菜单进入后固定场景及等级，电脑端"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b21/visual-pc/1797684177240/report.json",
+          "sha256": "52b0c171e913a48970421c80186ac599e45763dcdba824f3cd3a4ee210182b8a",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-pc/1797684177240/r-aim.png",
+          "sha256": "4079bcfe2344b826f9bcbb1e13feaaeb46279e52e157bb7348259ad9b6dd0366",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-pc/1797684177240/r-hit.png",
+          "sha256": "ed40c1412439e37440121628fabee697d2ea663147e8933fc510413f876e8194",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/core-b21.json",
+          "sha256": "be71ecf9179203c6e0c89d8238cfe6166142410d2471f68ce443b12b0e065d5c",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/column-b21.json",
+          "sha256": "e8eea1069a0818add0e6c8e0f8c7e9342976d4725e9422932957570ba9751154",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/DEV-236/qr-b21.json",
+          "sha256": "f50a6a3051635bb4014fc85e289add8acfb02a27ec691c5fb9bef5ea5a0b6078",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "蓝色线形指示器沿兵线，目标计数 4。共享视野下距离 26 的干员被命中，双核边界 32 可选、32.01 不可选。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 浏览器，正常菜单进入后固定场景及等级，手机触屏模拟"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b21/visual-mobile/1797684177350/report.json",
+          "sha256": "e5557e028a9ddf9806f59db7b4a563f62a88765fc5db88b33a51803a72e3ebd3",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-mobile/1797684177350/r-aim.png",
+          "sha256": "1e4390c93736840172f6262bdf7fd7daccfa2981cb53346731947b0864c43488",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-mobile/1797684177350/r-hit.png",
+          "sha256": "387ee53a783ec0e5a2b7dcab310388d472a5baf0490d852c90b2260a3f1a9015",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/core-b21.json",
+          "sha256": "be71ecf9179203c6e0c89d8238cfe6166142410d2471f68ce443b12b0e065d5c",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/column-b21.json",
+          "sha256": "e8eea1069a0818add0e6c8e0f8c7e9342976d4725e9422932957570ba9751154",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/DEV-236/qr-b21.json",
+          "sha256": "f50a6a3051635bb4014fc85e289add8acfb02a27ec691c5fb9bef5ea5a0b6078",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "蓝色线形指示器沿兵线，目标计数 4。共享视野下距离 26 的干员被命中，双核边界 32 可选、32.01 不可选。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 浏览器，正常菜单进入后固定场景及等级，电脑端"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b21/visual-pc/1797684177240/report.json",
+          "sha256": "52b0c171e913a48970421c80186ac599e45763dcdba824f3cd3a4ee210182b8a",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/b21/sound-check/1797684175757/report.json",
+          "sha256": "a944babad1cef337ca9853317bb47636e5e8d6ed2af3f0530d492184633b7225",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-pc/1797684177240/review.wav",
+          "sha256": "e54036b494033067ddae109496cd32627c6d7bdfda42428ed13fa2278008d344",
+          "kind": "audio",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/DEV-236/qr-b21.json",
+          "sha256": "f50a6a3051635bb4014fc85e289add8acfb02a27ec691c5fb9bef5ea5a0b6078",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ],
+      "review": {
+        "method": "audio",
+        "by": "Codex",
+        "note": "复听独立混音及本次实战按实际 WebAudio 增益和时序重放的缓冲。两次眩晕提示可分辨，血柱蓄力与爆发各一轮，随后有血裔攻击和返回音。未听见多目标重复出柱。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 浏览器，正常菜单进入后固定场景及等级，手机触屏模拟"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b21/visual-mobile/1797684177350/report.json",
+          "sha256": "e5557e028a9ddf9806f59db7b4a563f62a88765fc5db88b33a51803a72e3ebd3",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/b21/sound-check/1797684175757/report.json",
+          "sha256": "a944babad1cef337ca9853317bb47636e5e8d6ed2af3f0530d492184633b7225",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-mobile/1797684177350/review.wav",
+          "sha256": "8820f9eb19b694db8bc9f445202d446d6c04b2a0ea226f581b24874fb326738c",
+          "kind": "audio",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/DEV-236/qr-b21.json",
+          "sha256": "f50a6a3051635bb4014fc85e289add8acfb02a27ec691c5fb9bef5ea5a0b6078",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ],
+      "review": {
+        "method": "audio",
+        "by": "Codex",
+        "note": "复听独立混音及本次实战按实际 WebAudio 增益和时序重放的缓冲。两次眩晕提示可分辨，血柱蓄力与爆发各一轮，随后有血裔攻击和返回音。未听见多目标重复出柱。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 浏览器，正常菜单进入后固定场景及等级，电脑端"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b21/visual-pc/1797684177240/report.json",
+          "sha256": "52b0c171e913a48970421c80186ac599e45763dcdba824f3cd3a4ee210182b8a",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-pc/1797684177240/returned.png",
+          "sha256": "879efb1f3fed7f024ce365ecb4cac9b0ea6f6b4062bfce78d4955a1270def768",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-pc/1797684177240/cleanup.png",
+          "sha256": "355bfd999bfce40c95afbd31ab3629775d1df78773ce1893beff4910482d6c1d",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/core-b21.json",
+          "sha256": "be71ecf9179203c6e0c89d8238cfe6166142410d2471f68ce443b12b0e065d5c",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/column-b21.json",
+          "sha256": "e8eea1069a0818add0e6c8e0f8c7e9342976d4725e9422932957570ba9751154",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/DEV-236/qr-b21.json",
+          "sha256": "f50a6a3051635bb4014fc85e289add8acfb02a27ec691c5fb9bef5ea5a0b6078",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/duke234/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 浏览器，正常菜单进入后固定场景及等级，手机触屏模拟"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b21/visual-mobile/1797684177350/report.json",
+          "sha256": "e5557e028a9ddf9806f59db7b4a563f62a88765fc5db88b33a51803a72e3ebd3",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-mobile/1797684177350/returned.png",
+          "sha256": "95c81998bbe89f11c1c10a0cb7c30d21c65f2430129a547360e9c348c6cf00aa",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/b21/visual-mobile/1797684177350/cleanup.png",
+          "sha256": "ef17e8d98041785c6f74da10671a18503829c9a81e790249c5f2c2f03c9caac6",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/core-b21.json",
+          "sha256": "be71ecf9179203c6e0c89d8238cfe6166142410d2471f68ce443b12b0e065d5c",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke235/column-b21.json",
+          "sha256": "e8eea1069a0818add0e6c8e0f8c7e9342976d4725e9422932957570ba9751154",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/DEV-236/qr-b21.json",
+          "sha256": "f50a6a3051635bb4014fc85e289add8acfb02a27ec691c5fb9bef5ea5a0b6078",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/boss-developer/normal-entry/pc/prts",
+      "category": "ui-layout",
+      "target": "boss-developer",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 电脑键盘、鼠标"
+      },
+      "evidence": [
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/report.json",
+          "sha256": "d57dc061a5b85101b3a149db99aadd1aa20876441973f2214dd459977ea31c9f",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/unlock-b21/1797684203216/report.json",
+          "sha256": "895e222e0805f827c68648819972a6b6f93d90928d0a6ec7942a245dfbe1decc",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-prts-default.png",
+          "sha256": "5a9673da7fd534cce7c4044a7d5b8ab3419e65786fb87f76328bb5760932c403",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-prts-enabled.png",
+          "sha256": "59cbe3d5627b6d882d3aaf4e9ba9d974cfc37ffbd0e1e7891af69e5b5c692c03",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-prts-roster.png",
+          "sha256": "b9a9b9927b88be250a78716ae12ae8de2a9d81c1bb945238b65a82b659309b00",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "常规设置首行显示开发模式。开关前后，两个角色的可选状态、开关文字与试炼记录一致。"
+      }
+    },
+    {
+      "id": "ui-layout/boss-developer/normal-entry/pc/industrial",
+      "category": "ui-layout",
+      "target": "boss-developer",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 电脑键盘、鼠标"
+      },
+      "evidence": [
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/report.json",
+          "sha256": "d57dc061a5b85101b3a149db99aadd1aa20876441973f2214dd459977ea31c9f",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/unlock-b21/1797684203216/report.json",
+          "sha256": "895e222e0805f827c68648819972a6b6f93d90928d0a6ec7942a245dfbe1decc",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-industrial-default.png",
+          "sha256": "3151f73646fae853f8d01f81032d28cd85fab0f51c62ca456537845828af179a",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-industrial-enabled.png",
+          "sha256": "eea9aa66d033464fbd554b2d420db7073403f8d4725f9e4eef90686489adea26",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-industrial-roster.png",
+          "sha256": "f55110fd64700b56bd91f7c1bee937c70382d940dc43cd4065da784e64523dcb",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "常规设置首行显示开发模式。开关前后，两个角色的可选状态、开关文字与试炼记录一致。"
+      }
+    },
+    {
+      "id": "ui-layout/boss-developer/normal-entry/pc/champion",
+      "category": "ui-layout",
+      "target": "boss-developer",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 电脑键盘、鼠标"
+      },
+      "evidence": [
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/report.json",
+          "sha256": "d57dc061a5b85101b3a149db99aadd1aa20876441973f2214dd459977ea31c9f",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/unlock-b21/1797684203216/report.json",
+          "sha256": "895e222e0805f827c68648819972a6b6f93d90928d0a6ec7942a245dfbe1decc",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-champion-default.png",
+          "sha256": "40b8be40fc89d9000eb3a9858cf82f876ec081274eed4f59ba707cf2eb734437",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-champion-enabled.png",
+          "sha256": "a02ffafe65d189fb4b2365e318041addc7e08171f03a48c60f19deb863bf8c93",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-champion-roster.png",
+          "sha256": "9ca92f773bd2f2f0444f2d6c94746aae9de67b025164ec8ce8d982dedeb55a39",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "常规设置首行显示开发模式。开关前后，两个角色的可选状态、开关文字与试炼记录一致。"
+      }
+    },
+    {
+      "id": "ui-layout/boss-developer/normal-entry/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "boss-developer",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 横屏模拟触控"
+      },
+      "evidence": [
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/report.json",
+          "sha256": "d57dc061a5b85101b3a149db99aadd1aa20876441973f2214dd459977ea31c9f",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/unlock-b21/1797684203216/report.json",
+          "sha256": "895e222e0805f827c68648819972a6b6f93d90928d0a6ec7942a245dfbe1decc",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-prts-default.png",
+          "sha256": "88f2db06ce90905f32f324b05342e495d5e2c67c85fcf124ad2dbc68c3244c0a",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-prts-enabled.png",
+          "sha256": "29ac93d50495a08cb3c90eebfffcbb55462fa4b509fa2ea46d29a758262f349d",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-prts-roster.png",
+          "sha256": "c9f565e596310573216045dc09b29a49896204ea37f427927f9a2d78b97bb1f3",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "常规设置首行显示开发模式。开关前后，两个角色的可选状态、开关文字与试炼记录一致。"
+      }
+    },
+    {
+      "id": "ui-layout/boss-developer/normal-entry/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "boss-developer",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 横屏模拟触控"
+      },
+      "evidence": [
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/report.json",
+          "sha256": "d57dc061a5b85101b3a149db99aadd1aa20876441973f2214dd459977ea31c9f",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/unlock-b21/1797684203216/report.json",
+          "sha256": "895e222e0805f827c68648819972a6b6f93d90928d0a6ec7942a245dfbe1decc",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-industrial-default.png",
+          "sha256": "6a8d744c5f861fc5ac77f978e8a737cb3b6e01ea9fc0e006657277081b345b2f",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-industrial-enabled.png",
+          "sha256": "ebacb70415c57ed12a43684e87d2e9d1263d0d32b763544d45dbbb315a3ad0b8",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-industrial-roster.png",
+          "sha256": "24793f6bb54cf685dd6c4bb56c3a76c63069f470c669228758270dfcd2300a2d",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "常规设置首行显示开发模式。开关前后，两个角色的可选状态、开关文字与试炼记录一致。"
+      }
+    },
+    {
+      "id": "ui-layout/boss-developer/normal-entry/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "boss-developer",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 横屏模拟触控"
+      },
+      "evidence": [
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/report.json",
+          "sha256": "d57dc061a5b85101b3a149db99aadd1aa20876441973f2214dd459977ea31c9f",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/unlock-b21/1797684203216/report.json",
+          "sha256": "895e222e0805f827c68648819972a6b6f93d90928d0a6ec7942a245dfbe1decc",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-champion-default.png",
+          "sha256": "2e246d541cae6a69aae660056a34ad9f7da241278a0b0185328fb696331a4ef7",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-champion-enabled.png",
+          "sha256": "6eff56f5f986839f596260a35a3794357d90444e8cd6182b39bf18233edd8134",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-champion-roster.png",
+          "sha256": "259ca5eb23b5b85b71c9465bcfbbd83fd13549455684599ef82e687ad33eee16",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "常规设置首行显示开发模式。开关前后，两个角色的可选状态、开关文字与试炼记录一致。"
+      }
+    },
+    {
+      "id": "ui-layout/boss-developer/scale-and-overlap/pc/prts",
+      "category": "ui-layout",
+      "target": "boss-developer",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 电脑键盘、鼠标"
+      },
+      "evidence": [
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/report.json",
+          "sha256": "d57dc061a5b85101b3a149db99aadd1aa20876441973f2214dd459977ea31c9f",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/unlock-b21/1797684203216/report.json",
+          "sha256": "895e222e0805f827c68648819972a6b6f93d90928d0a6ec7942a245dfbe1decc",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-prts-default.png",
+          "sha256": "5a9673da7fd534cce7c4044a7d5b8ab3419e65786fb87f76328bb5760932c403",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-prts-enabled.png",
+          "sha256": "59cbe3d5627b6d882d3aaf4e9ba9d974cfc37ffbd0e1e7891af69e5b5c692c03",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-prts-roster.png",
+          "sha256": "b9a9b9927b88be250a78716ae12ae8de2a9d81c1bb945238b65a82b659309b00",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "审看开关两种状态及角色选择页。按钮和提示同栏可读，点击点可达，无裁切或相邻控件重叠。"
+      }
+    },
+    {
+      "id": "ui-layout/boss-developer/scale-and-overlap/pc/industrial",
+      "category": "ui-layout",
+      "target": "boss-developer",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 电脑键盘、鼠标"
+      },
+      "evidence": [
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/report.json",
+          "sha256": "d57dc061a5b85101b3a149db99aadd1aa20876441973f2214dd459977ea31c9f",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/unlock-b21/1797684203216/report.json",
+          "sha256": "895e222e0805f827c68648819972a6b6f93d90928d0a6ec7942a245dfbe1decc",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-industrial-default.png",
+          "sha256": "3151f73646fae853f8d01f81032d28cd85fab0f51c62ca456537845828af179a",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-industrial-enabled.png",
+          "sha256": "eea9aa66d033464fbd554b2d420db7073403f8d4725f9e4eef90686489adea26",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-industrial-roster.png",
+          "sha256": "f55110fd64700b56bd91f7c1bee937c70382d940dc43cd4065da784e64523dcb",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "审看开关两种状态及角色选择页。按钮和提示同栏可读，点击点可达，无裁切或相邻控件重叠。"
+      }
+    },
+    {
+      "id": "ui-layout/boss-developer/scale-and-overlap/pc/champion",
+      "category": "ui-layout",
+      "target": "boss-developer",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 电脑键盘、鼠标"
+      },
+      "evidence": [
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/report.json",
+          "sha256": "d57dc061a5b85101b3a149db99aadd1aa20876441973f2214dd459977ea31c9f",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/unlock-b21/1797684203216/report.json",
+          "sha256": "895e222e0805f827c68648819972a6b6f93d90928d0a6ec7942a245dfbe1decc",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-champion-default.png",
+          "sha256": "40b8be40fc89d9000eb3a9858cf82f876ec081274eed4f59ba707cf2eb734437",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-champion-enabled.png",
+          "sha256": "a02ffafe65d189fb4b2365e318041addc7e08171f03a48c60f19deb863bf8c93",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-champion-roster.png",
+          "sha256": "9ca92f773bd2f2f0444f2d6c94746aae9de67b025164ec8ce8d982dedeb55a39",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "审看开关两种状态及角色选择页。按钮和提示同栏可读，点击点可达，无裁切或相邻控件重叠。"
+      }
+    },
+    {
+      "id": "ui-layout/boss-developer/scale-and-overlap/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "boss-developer",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 横屏模拟触控"
+      },
+      "evidence": [
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/report.json",
+          "sha256": "d57dc061a5b85101b3a149db99aadd1aa20876441973f2214dd459977ea31c9f",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/unlock-b21/1797684203216/report.json",
+          "sha256": "895e222e0805f827c68648819972a6b6f93d90928d0a6ec7942a245dfbe1decc",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-prts-default.png",
+          "sha256": "88f2db06ce90905f32f324b05342e495d5e2c67c85fcf124ad2dbc68c3244c0a",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-prts-enabled.png",
+          "sha256": "29ac93d50495a08cb3c90eebfffcbb55462fa4b509fa2ea46d29a758262f349d",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-prts-roster.png",
+          "sha256": "c9f565e596310573216045dc09b29a49896204ea37f427927f9a2d78b97bb1f3",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "审看开关两种状态及角色选择页。按钮和提示同栏可读，点击点可达，无裁切或相邻控件重叠。"
+      }
+    },
+    {
+      "id": "ui-layout/boss-developer/scale-and-overlap/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "boss-developer",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 横屏模拟触控"
+      },
+      "evidence": [
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/report.json",
+          "sha256": "d57dc061a5b85101b3a149db99aadd1aa20876441973f2214dd459977ea31c9f",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/unlock-b21/1797684203216/report.json",
+          "sha256": "895e222e0805f827c68648819972a6b6f93d90928d0a6ec7942a245dfbe1decc",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-industrial-default.png",
+          "sha256": "6a8d744c5f861fc5ac77f978e8a737cb3b6e01ea9fc0e006657277081b345b2f",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-industrial-enabled.png",
+          "sha256": "ebacb70415c57ed12a43684e87d2e9d1263d0d32b763544d45dbbb315a3ad0b8",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-industrial-roster.png",
+          "sha256": "24793f6bb54cf685dd6c4bb56c3a76c63069f470c669228758270dfcd2300a2d",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "审看开关两种状态及角色选择页。按钮和提示同栏可读，点击点可达，无裁切或相邻控件重叠。"
+      }
+    },
+    {
+      "id": "ui-layout/boss-developer/scale-and-overlap/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "boss-developer",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 横屏模拟触控"
+      },
+      "evidence": [
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/report.json",
+          "sha256": "d57dc061a5b85101b3a149db99aadd1aa20876441973f2214dd459977ea31c9f",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/unlock-b21/1797684203216/report.json",
+          "sha256": "895e222e0805f827c68648819972a6b6f93d90928d0a6ec7942a245dfbe1decc",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-champion-default.png",
+          "sha256": "2e246d541cae6a69aae660056a34ad9f7da241278a0b0185328fb696331a4ef7",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-champion-enabled.png",
+          "sha256": "6eff56f5f986839f596260a35a3794357d90444e8cd6182b39bf18233edd8134",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-champion-roster.png",
+          "sha256": "259ca5eb23b5b85b71c9465bcfbbd83fd13549455684599ef82e687ad33eee16",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "审看开关两种状态及角色选择页。按钮和提示同栏可读，点击点可达，无裁切或相邻控件重叠。"
+      }
+    },
+    {
+      "id": "ui-layout/boss-developer/keyboard-and-touch/pc/prts",
+      "category": "ui-layout",
+      "target": "boss-developer",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 电脑键盘、鼠标"
+      },
+      "evidence": [
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/report.json",
+          "sha256": "d57dc061a5b85101b3a149db99aadd1aa20876441973f2214dd459977ea31c9f",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/unlock-b21/1797684203216/report.json",
+          "sha256": "895e222e0805f827c68648819972a6b6f93d90928d0a6ec7942a245dfbe1decc",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-prts-default.png",
+          "sha256": "5a9673da7fd534cce7c4044a7d5b8ab3419e65786fb87f76328bb5760932c403",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-prts-enabled.png",
+          "sha256": "59cbe3d5627b6d882d3aaf4e9ba9d974cfc37ffbd0e1e7891af69e5b5c692c03",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-prts-roster.png",
+          "sha256": "b9a9b9927b88be250a78716ae12ae8de2a9d81c1bb945238b65a82b659309b00",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/boss-developer/keyboard-and-touch/pc/industrial",
+      "category": "ui-layout",
+      "target": "boss-developer",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 电脑键盘、鼠标"
+      },
+      "evidence": [
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/report.json",
+          "sha256": "d57dc061a5b85101b3a149db99aadd1aa20876441973f2214dd459977ea31c9f",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/unlock-b21/1797684203216/report.json",
+          "sha256": "895e222e0805f827c68648819972a6b6f93d90928d0a6ec7942a245dfbe1decc",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-industrial-default.png",
+          "sha256": "3151f73646fae853f8d01f81032d28cd85fab0f51c62ca456537845828af179a",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-industrial-enabled.png",
+          "sha256": "eea9aa66d033464fbd554b2d420db7073403f8d4725f9e4eef90686489adea26",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-industrial-roster.png",
+          "sha256": "f55110fd64700b56bd91f7c1bee937c70382d940dc43cd4065da784e64523dcb",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/boss-developer/keyboard-and-touch/pc/champion",
+      "category": "ui-layout",
+      "target": "boss-developer",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 电脑键盘、鼠标"
+      },
+      "evidence": [
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/report.json",
+          "sha256": "d57dc061a5b85101b3a149db99aadd1aa20876441973f2214dd459977ea31c9f",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/unlock-b21/1797684203216/report.json",
+          "sha256": "895e222e0805f827c68648819972a6b6f93d90928d0a6ec7942a245dfbe1decc",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-champion-default.png",
+          "sha256": "40b8be40fc89d9000eb3a9858cf82f876ec081274eed4f59ba707cf2eb734437",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-champion-enabled.png",
+          "sha256": "a02ffafe65d189fb4b2365e318041addc7e08171f03a48c60f19deb863bf8c93",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/pc-champion-roster.png",
+          "sha256": "9ca92f773bd2f2f0444f2d6c94746aae9de67b025164ec8ce8d982dedeb55a39",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/boss-developer/keyboard-and-touch/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "boss-developer",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 横屏模拟触控"
+      },
+      "evidence": [
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/report.json",
+          "sha256": "d57dc061a5b85101b3a149db99aadd1aa20876441973f2214dd459977ea31c9f",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/unlock-b21/1797684203216/report.json",
+          "sha256": "895e222e0805f827c68648819972a6b6f93d90928d0a6ec7942a245dfbe1decc",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-prts-default.png",
+          "sha256": "88f2db06ce90905f32f324b05342e495d5e2c67c85fcf124ad2dbc68c3244c0a",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-prts-enabled.png",
+          "sha256": "29ac93d50495a08cb3c90eebfffcbb55462fa4b509fa2ea46d29a758262f349d",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-prts-roster.png",
+          "sha256": "c9f565e596310573216045dc09b29a49896204ea37f427927f9a2d78b97bb1f3",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/boss-developer/keyboard-and-touch/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "boss-developer",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 横屏模拟触控"
+      },
+      "evidence": [
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/report.json",
+          "sha256": "d57dc061a5b85101b3a149db99aadd1aa20876441973f2214dd459977ea31c9f",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/unlock-b21/1797684203216/report.json",
+          "sha256": "895e222e0805f827c68648819972a6b6f93d90928d0a6ec7942a245dfbe1decc",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-industrial-default.png",
+          "sha256": "6a8d744c5f861fc5ac77f978e8a737cb3b6e01ea9fc0e006657277081b345b2f",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-industrial-enabled.png",
+          "sha256": "ebacb70415c57ed12a43684e87d2e9d1263d0d32b763544d45dbbb315a3ad0b8",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-industrial-roster.png",
+          "sha256": "24793f6bb54cf685dd6c4bb56c3a76c63069f470c669228758270dfcd2300a2d",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/boss-developer/keyboard-and-touch/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "boss-developer",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 横屏模拟触控"
+      },
+      "evidence": [
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/report.json",
+          "sha256": "d57dc061a5b85101b3a149db99aadd1aa20876441973f2214dd459977ea31c9f",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke234/unlock-b21/1797684203216/report.json",
+          "sha256": "895e222e0805f827c68648819972a6b6f93d90928d0a6ec7942a245dfbe1decc",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-champion-default.png",
+          "sha256": "2e246d541cae6a69aae660056a34ad9f7da241278a0b0185328fb696331a4ef7",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-champion-enabled.png",
+          "sha256": "6eff56f5f986839f596260a35a3794357d90444e8cd6182b39bf18233edd8134",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/dev236/b21/settings/1797684173900/mobile-simulated-champion-roster.png",
+          "sha256": "259ca5eb23b5b85b71c9465bcfbbd83fd13549455684599ef82e687ad33eee16",
+          "kind": "image",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ]
+    },
+    {
+      "id": "platform/pc/native-source/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "platform"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke236/formal/native/b21/preflight.json",
+          "sha256": "6f2579740b1efce0445e03e8f33bbb3f253c8b5a64b850d0a5ea81fae995eec3",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke236/formal/native/b21/pc/native-source.json",
+          "sha256": "bce859a788283393e78d269c7808f98e741173118237f59c7dd5e55c8898593b",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ]
+    },
+    {
+      "id": "platform/pc/package-integrity/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "phase": "deliver",
+      "status": "passed",
+      "environment": {
+        "device": "platform",
+        "mode": "Windows PC · 真实 EXE 解包及入口"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke236/formal/native/b21/pc/proof.json",
+          "kind": "report",
+          "sha256": "9051e6657745b16d244533e0bc533e110b1894602266e1ddd2f3079a5cbede7f",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke236/formal/native/b21/pc/normal-entry.json",
+          "kind": "report",
+          "sha256": "48d18536a50a23f763e8c0e52b62bdb91e2e1dc9d23a73a0a7127acbc6c2d750",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke236/formal/native/b21/pc/trial-entry.json",
+          "kind": "report",
+          "sha256": "a6a19ed008115506cfa37aad46c6c3291b1b28200721bc3529502ec9d47d132d",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke236/formal/native/b21/pc/artifact.json",
+          "kind": "report",
+          "sha256": "a6b722e698556a3f160302d7b39f01700a89680d0494a78f83a6b088906aaa1f",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke236/formal/native/b21/pc/trial-locked.png",
+          "kind": "image",
+          "sha256": "754e0e7de978cca33b796cdac65abf8ab158cb2687fcf21808e4afabbeb622d1",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke236/formal/native/b21/pc/trial-dev-on.png",
+          "kind": "image",
+          "sha256": "9804f495f4264bc2fe9c4ec4e1a5fc7ae5b916e83c4a6a9a1394f35192c07637",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke236/formal/native/b21/pc/trial-dev-roster.png",
+          "kind": "image",
+          "sha256": "5169561c0a5fdebeac5ccb4d722a23c63131cff6d0f0622b4428fbf7af8ec792",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke236/formal/native/b21/pc/trial-deploy.png",
+          "kind": "image",
+          "sha256": "53ea4a252ca38a618ceb26851846060dfcb8353f10b135660ee13729feb72983",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke236/formal/native/b21/pc/trial-battle.png",
+          "kind": "image",
+          "sha256": "2266c98b70d3a75fe01716aa70acc5bfc716b40f71c393e1a040dfbbe2015c67",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ]
+    },
+    {
+      "id": "platform/android/native-source/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "platform"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke236/formal/native/b21/preflight.json",
+          "sha256": "6f2579740b1efce0445e03e8f33bbb3f253c8b5a64b850d0a5ea81fae995eec3",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke236/formal/native/b21/android/native-source.json",
+          "sha256": "e4be4f2e4cf32bd9da7c7ac5fb37fa249451708dda507d70c0fa700712fb5543",
+          "kind": "report",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ]
+    },
+    {
+      "id": "platform/android/package-integrity/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "phase": "deliver",
+      "status": "passed",
+      "environment": {
+        "device": "platform",
+        "mode": "APK 签名和资源核验 · Edge 模拟触屏"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke236/formal/native/b21/android/apk-integrity.json",
+          "kind": "report",
+          "sha256": "c3440deac7018d4d4facf8342e21d0a0d44d458433bf6e89cb0165f187f23927",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke236/formal/native/b21/android/apk-touch-entry.json",
+          "kind": "report",
+          "sha256": "54bf765f69c5ac3b1a3a6482705ea3ca181dd355da2d7ee71f91ad79d8e7a533",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke236/formal/native/b21/android/trial-entry.json",
+          "kind": "report",
+          "sha256": "93dd6067cf85249f7891114a21175273564ab41812e344186d7d804da4c2f960",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke236/formal/native/b21/android/artifact.json",
+          "kind": "report",
+          "sha256": "228565a2e334a7face5bc74fbe904a009753d49213c67c08f3b19322ed2cc8b6",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke236/formal/native/b21/android/trial-locked.png",
+          "kind": "image",
+          "sha256": "d6515c82ffed2e8b8cda6f8a98253cdb42ffb4fd987ab9eedce950b399efc00d",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke236/formal/native/b21/android/trial-dev-on.png",
+          "kind": "image",
+          "sha256": "f6fab034e89912f9bde3ccb922c1afaba5d8523009506db78c13ba2118bdbc99",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke236/formal/native/b21/android/trial-dev-roster.png",
+          "kind": "image",
+          "sha256": "b24c5ee816e57057389fca4fabb62c4b18288715c8b150bde97b18dfd02203d4",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke236/formal/native/b21/android/trial-deploy.png",
+          "kind": "image",
+          "sha256": "8a349969877eef53949d5bbb6c2f04d74e3916ddf1190e29103159dd8ee02b2b",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        },
+        {
+          "path": "reports/duke236/formal/native/b21/android/trial-battle.png",
+          "kind": "image",
+          "sha256": "de5b57ba16618f55e369617530dac33c40b14b42f093a5e35ab303f188bfab67",
+          "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "手机采用 Edge 横屏触控模拟和安卓包资源校验，未做安卓真机或硬件性能验收。",
+    "联机为本机回环，未更新云服，未做公网验收。",
+    "特效从正常入口进入后固定目标布阵，声音按播放时间、增益及实测音频缓冲重放。试炼回归以正常伤害函数加速建筑摧毁。"
+  ],
+  "checks": {
+    "qr": {
+      "path": "reports/DEV-236/qr-b21.json",
+      "sha256": "f50a6a3051635bb4014fc85e289add8acfb02a27ec691c5fb9bef5ea5a0b6078",
+      "kind": "report",
+      "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+    },
+    "ui": {
+      "path": "reports/dev236/b21/settings/1797684173900/report.json",
+      "sha256": "d57dc061a5b85101b3a149db99aadd1aa20876441973f2214dd459977ea31c9f",
+      "kind": "report",
+      "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+    },
+    "old": {
+      "path": "reports/duke234/unlock-b21/1797684203216/report.json",
+      "sha256": "895e222e0805f827c68648819972a6b6f93d90928d0a6ec7942a245dfbe1decc",
+      "kind": "report",
+      "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+    },
+    "pre": {
+      "path": "reports/duke236/formal/native/b21/preflight.json",
+      "sha256": "6f2579740b1efce0445e03e8f33bbb3f253c8b5a64b850d0a5ea81fae995eec3",
+      "kind": "report",
+      "runtimeSHA256": "820c0429364d9c33a01d053cbca86fcf25d3539e52eb4111c59affdcae6b7bd8"
+    }
+  },
+  "reviewedAt": "2026-12-19T12:46:07.255Z"
+}

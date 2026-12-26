@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "note": "Textures referenced by native playable Talulah oxi prefab materials; effect composition is an adaptation, not a native Unity particle replay.",
+  "textures": [
+    {
+      "name": "enemy_bldbld_02",
+      "pathID": "-4184475274881781621",
+      "file": "enemy_bldbld_02.png",
+      "source": "refs/fx/texture/trail.ab",
+      "sourceSha256": "2d76e9dc6634699079a841f9c33fc0d94db3c147f19d983d856a01a95f312a90",
+      "sha256": "e416aca8f853860edcc0e3d0891ee514d0f38eb9aa22d20a22c4bde7cbaec2b8"
+    },
+    {
+      "name": "zuole_sale#17_03",
+      "pathID": "2023226425988780066",
+      "file": "zuole_sale_17_03.png",
+      "source": "refs/fx/texture/trail.ab",
+      "sourceSha256": "2d76e9dc6634699079a841f9c33fc0d94db3c147f19d983d856a01a95f312a90",
+      "sha256": "0711538fed75133c6bd6d2bcce3514af82f59b644e168e626f71d85a113a0a22"
+    },
+    {
+      "name": "amiya2_08",
+      "pathID": "4623692869064705839",
+      "file": "amiya2_08.png",
+      "source": "refs/fx/texture/trail.ab",
+      "sourceSha256": "2d76e9dc6634699079a841f9c33fc0d94db3c147f19d983d856a01a95f312a90",
+      "sha256": "23cfa62414c53572824883959081f46f7bc46bd66b632fd3dbf67d8e74003dad"
+    },
+    {
+      "name": "trail_420",
+      "pathID": "7112892879649127676",
+      "file": "trail_420.png",
+      "source": "refs/fx/texture/trail.ab",
+      "sourceSha256": "2d76e9dc6634699079a841f9c33fc0d94db3c147f19d983d856a01a95f312a90",
+      "sha256": "63331715af44f79326302915ef4af0ed9cab9bc7970019a9ca4b20931756ba87"
+    },
+    {
+      "name": "yato2_02",
+      "pathID": "7614928665546171385",
+      "file": "yato2_02.png",
+      "source": "refs/fx/texture/trail.ab",
+      "sourceSha256": "2d76e9dc6634699079a841f9c33fc0d94db3c147f19d983d856a01a95f312a90",
+      "sha256": "3f69bf49a139a3285e72af78d1ec1975565707b69e3fdc74cbbc27519da1fe5e"
+    },
+    {
+      "name": "star_294",
+      "pathID": "-7128433135563144471",
+      "file": "star_294.png",
+      "source": "refs/fx/texture/star.ab",
+      "sourceSha256": "e7bbecbe28a423379306fc1c2151bcef0bce2bf6e2eb976bdd45ff88d4de33f7",
+      "sha256": "c51a5a60e583cab6916c7da881b655e600864c387d2899158d2d0f40a44a98a4"
+    },
+    {
+      "name": "flow_363",
+      "pathID": "-475495944876320137",
+      "file": "flow_363.png",
+      "source": "battle/prefabs/effects/oxi.ab",
+      "sourceSha256": "7721eb90dd93b29a1bdb37eca61c422ec2146bd3c96d5b96feb48458191836b9",
+      "sha256": "1f35b0ec1e300b271e6e473e391d3a2822cfcf0e7df06a0cf7718ce949b129ab"
+    },
+    {
+      "name": "flow_365",
+      "pathID": "7141709170984707953",
+      "file": "flow_365.png",
+      "source": "battle/prefabs/effects/oxi.ab",
+      "sourceSha256": "7721eb90dd93b29a1bdb37eca61c422ec2146bd3c96d5b96feb48458191836b9",
+      "sha256": "872c2bee35226ec9c1ed3bae4c56607f2638165ec004666f54d6d88de8a4e1d6"
+    },
+    {
+      "name": "fire_78",
+      "pathID": "7343951887503232337",
+      "file": "fire_78.png",
+      "source": "battle/prefabs/effects/oxi.ab",
+      "sourceSha256": "7721eb90dd93b29a1bdb37eca61c422ec2146bd3c96d5b96feb48458191836b9",
+      "sha256": "1d3dfd91c5a39ca6047dbfa23d4f4e8b608418a49c4fb7f1d84482c838497416"
+    }
+  ],
+  "prefabMaterialLinks": {
+    "normal_attack": {
+      "prefab": "oxi_attack_start_01",
+      "materialTextures": {
+        "oxi_53": "amiya2_08",
+        "oxi_54": "zuole_sale#17_03"
+      }
+    },
+    "q_enhanced_attack": {
+      "prefab": "oxi_skill_01_start_01",
+      "materialTextures": {
+        "oxi_53": "amiya2_08",
+        "oxi_54": "zuole_sale#17_03",
+        "oxi_56": "yato2_02",
+        "oxi_59": "enemy_bldbld_02"
+      }
+    },
+    "q_impact": {
+      "prefab": "oxi_skill_01_hit_01",
+      "materialTextures": {
+        "oxi_16": "fire_78",
+        "oxi_28": "star_294"
+      }
+    },
+    "r_projectile": {
+      "prefab": "oxi_skill_03_trail_01",
+      "materialTextures": {
+        "oxi_81": "trail_420",
+        "oxi_83": "flow_363",
+        "oxi_89": "flow_365"
+      }
+    },
+    "r_impact": {
+      "prefab": "oxi_skill_03_hit_01",
+      "materialTextures": {
+        "oxi_16": "fire_78",
+        "oxi_28": "star_294"
+      }
+    }
+  }
+}

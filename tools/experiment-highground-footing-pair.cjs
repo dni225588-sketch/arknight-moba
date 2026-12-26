@@ -1,0 +1,4 @@
+'use strict';
+const fs=require('fs'),path=require('path'),Module=require('module'),assert=require('assert/strict');const file=path.resolve('art-source/sample202/edge-aligned-jungle-experiment.cjs');let text=fs.readFileSync(file,'utf8');text=text.replaceAll('edge-facility-plus061-candidate','edge-footing-pair-candidate').replaceAll('edge-facility-plus061-core-inset-plan.json','edge-footing-pair-core061-plan.json');const mod=new Module(file,module);mod.filename=file;mod.paths=Module._nodeModulePaths(path.dirname(file));mod._compile(text,file);
+function patchRuntime(source){source=mod.exports.patchRuntime(source);const anchor='function sanctuaryUpperContour183(w) {';assert.equal(source.split(anchor).length,2);return source.replace(anchor,anchor+"if(['sr-wall-013','sr-wall-015'].includes(w.id))return {points:w.points,diagnostics:{experiment:'collision-congruent-upper-footing',originalFootprintUntouched:false}};")}
+module.exports={patchRuntime};

@@ -1,0 +1,245 @@
+/* UI-223-03 • PRTS field terminal. The default skin owns these surfaces only.
+   Keep original positioning, clipping, roster crops, shortcuts and hidden states. */
+@layer prtsPanels223 {
+html.ui221:not(.industrial20):not(.champion23) {
+  --pp-ink:#161a1e; --pp-deep:#22272c; --pp-muted:#556069; --pp-paper:#f1f3f4;
+  --pp-line:#c8cfd3; --pp-blue:#20bff4; --pp-link:#006889; --pp-hazard:#ffce43;
+  --pp-font:"Segoe UI","Microsoft YaHei UI","Microsoft YaHei",sans-serif;
+  --pp-type:"Bahnschrift SemiCondensed","Arial Narrow",Consolas,"Microsoft YaHei",sans-serif;
+  --pp-bars:repeating-linear-gradient(115deg,#ffffff25 0 3px,transparent 3px 7px);
+  --pp-mast:var(--pp-bars) right 15% top / 125px 100% no-repeat,
+    linear-gradient(112deg,#181b1e 0 60%,#252a2f 60% 63%,#1e2226 63% 100%);
+  --pp-grid:linear-gradient(#27395007 1px,transparent 1px) 0 0/24px 24px,
+    linear-gradient(90deg,#27395007 1px,transparent 1px) 0 0/24px 24px;
+  --pp-deck:var(--pp-grid),linear-gradient(119deg,#eff2f4 0 45%,#e8ecee 45% 80%,#f1f3f4 80%);
+  --pp-cut:polygon(0 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%);
+  --pp-shadow:0 20px 60px #06080a61,0 4px 12px #090c1126;
+}
+html.ui221:not(.industrial20):not(.champion23) :where(#settings21,#equipmentBook171,#noticePanel21,#replayLibrary165,#trainingPanel176,#shop,#matchBoard,#net,#musicPanel) {
+  --u-bg:#fff; --u-panel:#edf0f2; --u-raised:#dce2e5; --u-ink:var(--pp-ink);
+  --u-sub:var(--pp-muted); --u-line:var(--pp-line); --u-accent:var(--pp-link); --u-gold:#795004;
+  --u-danger:#ac2a24; --ui221-tint:#d9f4ff; --ui221-soft:#c8d2d8;
+  font-family:var(--pp-font)!important;color-scheme:light!important;accent-color:#008bb8;
+}
+html.ui221:not(.industrial20):not(.champion23) :where(#settings21,#equipmentBook171,#noticePanel21,#replayLibrary165,#trainingPanel176,#shop,#matchBoard,#net,#musicPanel)
+ :is(button,input,select,textarea,header,section,article,aside,label,.storeGrid,.eb-card,.eb-tab,.eb-slot,.st21krow,.st21box,.st21row,.rpLibraryBox,.u21box) {
+  border-radius:0!important;text-shadow:none!important;
+}
+html.ui221:not(.industrial20):not(.champion23) :where(#settings21,#equipmentBook171,#noticePanel21,#replayLibrary165,#trainingPanel176,#shop,#matchBoard,#net,#musicPanel)
+ :is(input:not([type=checkbox],[type=radio],[type=range]),select,textarea) {
+  color:var(--pp-ink)!important;background:#fff!important;border-color:#b9c2c8!important;box-shadow:inset 0 -1px #9eaab3!important;
+}
+html.ui221:not(.industrial20):not(.champion23) :where(#settings21,#equipmentBook171,#noticePanel21,#replayLibrary165,#trainingPanel176,#shop,#matchBoard,#net,#musicPanel)
+ :is(button,input,select,textarea):focus-visible {outline:2px solid #0099cf!important;outline-offset:-2px!important}
+html.ui221:not(.industrial20):not(.champion23) :is(#matchBoard,#shop,#trainingPanel176,#musicPanel,#net,#settings21 .st21box,#equipmentBook171 .eb-shell,#noticePanel21 .u21box,#replayLibrary165 .rpLibraryBox) {
+  background:var(--pp-deck)!important;border:1px solid #ffffffb3!important;border-radius:0!important;color:var(--pp-ink)!important;
+  box-shadow:var(--pp-shadow)!important;
+}
+html.ui221:not(.industrial20):not(.champion23) :is(#settings21,#equipmentBook171,#noticePanel21,#replayLibrary165){background:#080d13ad!important}
+html.ui221:not(.industrial20):not(.champion23) :is(#settings21 .st22mast,#equipmentBook171 .eb-head,#trainingPanel176>header,#noticePanel21 .u21mast,#replayLibrary165 .rpLibraryBox>header) {
+  background:var(--pp-mast)!important;color:white!important;border-bottom:3px solid var(--pp-blue)!important;
+}
+html.ui221:not(.industrial20):not(.champion23) :is(#settings21 .st22identity,#trainingPanel176 header,#equipmentBook171 .eb-head,#noticePanel21 .u21identity,#replayLibrary165 .rpLibraryBox>header) :is(h1,h2) {
+  font-family:var(--pp-font)!important;font-weight:850!important;color:#fff!important;letter-spacing:.035em!important;text-shadow:none!important;
+}
+html.ui221:not(.industrial20):not(.champion23) :is(#settings21 .st22identity,#trainingPanel176 header,#equipmentBook171 .eb-head,#noticePanel21 .u21identity,#replayLibrary165 .rpLibraryBox>header)>small {
+  font-family:var(--pp-type)!important;color:var(--pp-blue)!important;font-weight:700!important;letter-spacing:.18em!important;
+}
+html.ui221:not(.industrial20):not(.champion23) :is(#scoreClose,#shop .storeClose,#settings21 .st21x,#equipmentBook171 .eb-close,#trainingClose176,#noticePanel21 .u21x,#replayLibrary165 [data-close]) {
+  background:var(--pp-ink)!important;color:#fff!important;border:1px solid #ffffff5e!important;box-shadow:none!important;clip-path:var(--pp-cut);
+}
+html.ui221:not(.industrial20):not(.champion23) :is(#scoreClose,#shop .storeClose,#settings21 .st21x,#equipmentBook171 .eb-close,#trainingClose176,#noticePanel21 .u21x,#replayLibrary165 [data-close]):hover{
+  background:#af2926!important;color:#fff!important;
+}
+html.ui221:not(.industrial20):not(.champion23) :is(#scoreRows,#matchBoard,.trainingScroll176,.st21body,.eb-items,.eb-detail,#notice21Body,.rpLibraryBox,.storeGrid,.detailScroll160) {
+  scrollbar-width:thin;scrollbar-color:#69727a #d8dee2!important;
+}
+
+/* Results. The stripe reads like a stamped operation status, while the
+   team colors stay separate from the phase and personal row. */
+html.ui221:not(.industrial20):not(.champion23) #matchBoard#matchBoard {
+  background:linear-gradient(112deg,#fff 0 42%,#e7ebec 42% 79%,#dbe0e3 79%) 0 0 / 100% 112px no-repeat,
+             var(--pp-deck)!important;
+  border:0!important;border-top:5px solid var(--pp-ink)!important;
+  box-shadow:var(--pp-shadow),0 0 0 100vmax #070d114f!important;
+}
+html.ui221:not(.industrial20):not(.champion23) #matchBoard #scoreSubtitle {color:var(--pp-muted)!important}
+html.ui221:not(.industrial20):not(.champion23) :is(#matchBoard h2,#shop>h3) {
+  padding-left:13px!important;box-shadow:inset 5px 0 var(--pp-ink)!important;
+  background:none!important;color:#14181c!important;font-family:var(--pp-font)!important;
+  font-weight:900!important;letter-spacing:.035em!important;text-shadow:none!important;
+}
+html.ui221:not(.industrial20):not(.champion23) :is(#matchBoard h2,#shop>h3):before {
+  color:var(--pp-link)!important;font-family:var(--pp-type)!important;font-size:10px!important;
+  letter-spacing:.18em!important;margin-bottom:4px!important;
+}
+html.ui221:not(.industrial20):not(.champion23) #matchBoard[data-outcome221="胜利"]{--stamp223:#20bff4;--stamp-text223:#10191d}
+html.ui221:not(.industrial20):not(.champion23) #matchBoard[data-outcome221="失败"]{--stamp223:#c23632;--stamp-text223:#fff}
+html.ui221:not(.industrial20):not(.champion23) #matchBoard:is([data-outcome221="胜利"],[data-outcome221="失败"]) h2:after {
+  color:var(--stamp-text223)!important;border:none!important;text-shadow:none!important;
+  font-family:var(--pp-type)!important;font-weight:900!important;letter-spacing:.16em!important;
+  background:repeating-linear-gradient(113deg,#0004 0 3px,transparent 3px 6px) right 9% center/19% 100% no-repeat,
+             linear-gradient(113deg,#181c20 0 15%,var(--stamp223) 15% 80%,#181c20 80%)!important;
+  clip-path:polygon(10% 0,100% 0,90% 100%,0 100%);pointer-events:none!important;
+  line-height:1.4!important;padding:3px 17px!important;
+}
+@media(min-width:720px){
+ html.ui221:not(.industrial20):not(.champion23) #matchBoard:is([data-outcome221="胜利"],[data-outcome221="失败"]) h2:after{
+   top:19px!important;width:clamp(178px,22vw,288px)!important;height:58px!important;
+   line-height:58px!important;padding:0 0 0 .08em!important;font-size:30px!important;
+ }
+ html.ui221:not(.industrial20):not(.champion23).mobile149o #matchBoard:is([data-outcome221="胜利"],[data-outcome221="失败"]) h2:after{
+   top:14px!important;width:180px!important;height:43px!important;line-height:43px!important;font-size:23px!important;
+ }
+}
+html.ui221:not(.industrial20):not(.champion23) #matchBoard #scoreRows h3 {background:#24292d!important;color:#fff!important;border:0!important;box-shadow:inset 5px 0 var(--team223)!important}
+html.ui221:not(.industrial20):not(.champion23) #matchBoard #scoreRows h3.blue {--team223:#20bff4}
+html.ui221:not(.industrial20):not(.champion23) #matchBoard #scoreRows h3.red {--team223:#ff726a}
+html.ui221:not(.industrial20):not(.champion23) #matchBoard #scoreRows h3:before{transform:skewX(-18deg)!important;background:var(--team223)!important;border:0!important;box-shadow:none!important;width:1.3em!important;height:.75em!important}
+html.ui221:not(.industrial20):not(.champion23) #matchBoard #scoreRows th{background:#cdd4d9!important;color:#323a40!important;font-family:var(--pp-type)!important;font-weight:700!important}
+html.ui221:not(.industrial20):not(.champion23) #matchBoard #scoreRows :is(th,td){border-color:#d4dade!important}
+html.ui221:not(.industrial20):not(.champion23) #matchBoard #scoreRows td{color:#172027!important}
+html.ui221:not(.industrial20):not(.champion23) #matchBoard #scoreRows tbody tr{background:#fff!important}
+html.ui221:not(.industrial20):not(.champion23) #matchBoard #scoreRows tbody tr:nth-child(even){background:#f5f6f7!important}
+html.ui221:not(.industrial20):not(.champion23) #matchBoard #scoreRows tbody tr.me{background:#d9f3fd!important;box-shadow:inset 4px 0 #009ece!important}
+html.ui221:not(.industrial20):not(.champion23) #matchBoard #scoreRows tbody tr:hover{background:#def7ff!important}
+html.ui221:not(.industrial20):not(.champion23) #matchBoard #scoreRows small {color:#505b62!important}
+html.ui221:not(.industrial20):not(.champion23) #matchBoard #scoreRows .econCell91{color:#775000!important;font-family:var(--pp-type)!important;font-weight:800!important}
+html.ui221:not(.industrial20):not(.champion23) #matchBoard #scoreRows .respawn163{color:#ae2b28!important}
+html.ui221:not(.industrial20):not(.champion23) #matchBoard #scoreRows .gearCell41 :is(span,i):empty {border-color:#b4bfc5!important;background:#dae1e5!important;border-radius:0!important}
+
+/* Supply. Light card tray, charcoal specification sheet and purchase strip. */
+html.ui221:not(.industrial20):not(.champion23) #shop#shop {border-top:5px solid var(--pp-ink)!important;box-shadow:var(--pp-shadow),0 0 0 100vmax #090d1345!important}
+html.ui221:not(.industrial20):not(.champion23) #shop #shopGold {color:#574729!important;font-weight:700!important}
+html.ui221:not(.industrial20):not(.champion23) #shop #autoEquipRow171 {background:transparent!important;border:0!important}
+html.ui221:not(.industrial20):not(.champion23) #shop #autoEquipRow171 span{color:var(--pp-muted)!important}
+html.ui221:not(.industrial20):not(.champion23) #shop #autoEquipRow171 button{background:var(--pp-ink)!important;color:#fff!important;border-color:var(--pp-ink)!important}
+html.ui221:not(.industrial20):not(.champion23) #shop #autoEquipRow171 button[aria-pressed=true]{background:#20bff4!important;color:var(--pp-ink)!important}
+html.ui221:not(.industrial20):not(.champion23) #shop .storeTabs {background:#d8dde0!important;border-bottom:2px solid #282d31!important}
+html.ui221:not(.industrial20):not(.champion23) #shop .storeTabs button:not(.storeClose) {background:transparent!important;color:#333c43!important;font-weight:700!important;box-shadow:none!important}
+html.ui221:not(.industrial20):not(.champion23) #shop .storeTabs button:not(.storeClose):hover {background:#fff!important;border-color:transparent!important}
+html.ui221:not(.industrial20):not(.champion23) #shop .storeTabs button.selected {background:#191e22!important;color:#fff!important;box-shadow:inset 0 -3px var(--pp-blue)!important}
+html.ui221:not(.industrial20):not(.champion23) #shop .shopToolbar160>span {color:var(--pp-muted)!important;font-family:var(--pp-type)!important;letter-spacing:.1em}
+html.ui221:not(.industrial20):not(.champion23) #shop #shopSearch160 {background:#fff!important;color:var(--pp-ink)!important;border-color:#a6b1b8!important}
+html.ui221:not(.industrial20):not(.champion23) #shop .storeGrid:empty:before {background:#fff!important;color:#47525a!important;border-color:#bcc6cc!important}
+html.ui221:not(.industrial20):not(.champion23) #shop .storeCard {
+  background:linear-gradient(138deg,transparent calc(100% - 10px),#d3d9dc 10px),#fff!important;
+  color:var(--pp-ink)!important;border:1px solid #c5cdd2!important;
+  box-shadow:0 2px 0 #111b2510!important;text-align:inherit;
+}
+html.ui221:not(.industrial20):not(.champion23) #shop .storeCard b {color:#161c20!important;font-weight:800!important}
+html.ui221:not(.industrial20):not(.champion23) #shop .storeCard small {color:#505c64!important}
+html.ui221:not(.industrial20):not(.champion23) #shop .storeCard .lmdAmount8 {color:#005e7a!important;font-family:var(--pp-type)!important;font-weight:750!important}
+html.ui221:not(.industrial20):not(.champion23) #shop .storeCard img,html.ui221:not(.industrial20):not(.champion23) #shop .detailIcon {background:#293138!important;box-shadow:none!important;border-color:#424c53!important;border-radius:0!important}
+html.ui221:not(.industrial20):not(.champion23) #shop .storeCard:hover {border-color:#039bcf!important;background:#f1fcff!important}
+html.ui221:not(.industrial20):not(.champion23) #shop .storeCard.selected{background:linear-gradient(135deg,#fff 0 76%,#d7f6ff 76%)!important;border-color:#00a0d3!important;box-shadow:inset 4px 0 var(--pp-blue)!important}
+html.ui221:not(.industrial20):not(.champion23) #shop #storeDetail{background:linear-gradient(116deg,#22282d 0 77%,#1c2125 77%)!important;border:0!important;
+  box-shadow:inset 0 3px var(--pp-blue)!important;color:#fff!important;scrollbar-color:#707a80 #21282d!important}
+html.ui221:not(.industrial20):not(.champion23) #shop #storeDetail :is(h4,b,.recipe160 span) {color:#fff!important}
+html.ui221:not(.industrial20):not(.champion23) #shop #storeDetail p {color:#d7dfe3!important}
+html.ui221:not(.industrial20):not(.champion23) #shop #storeDetail .itemTier160 {color:#68d9ff!important}
+html.ui221:not(.industrial20):not(.champion23) #shop #storeDetail :is(.prtsItemCopy small,.recipe160 small) {color:var(--pp-hazard)!important}
+html.ui221:not(.industrial20):not(.champion23) #shop #storeDetail :is(.prtsItemCopy,.recipe160) {border-color:#465058!important}
+html.ui221:not(.industrial20):not(.champion23) #shop #storeDetail .recipe160 button{color:#fff!important;background:#30383e!important;border-color:#59656c!important}
+html.ui221:not(.industrial20):not(.champion23) #shop #storeDetail .recipe160 button:hover {border-color:var(--pp-blue)!important}
+html.ui221:not(.industrial20):not(.champion23) #shop #storeDetail #storePurchase:enabled {color:#14191d!important;background:linear-gradient(115deg,#20bff4 0 83%,#67d7fb 83%)!important;box-shadow:none!important;clip-path:var(--pp-cut)}
+html.ui221:not(.industrial20):not(.champion23) #shop #storeDetail #storePurchase:disabled {color:#d3dbe0!important;background:#3f484f!important;box-shadow:none!important}
+html.ui221:not(.industrial20):not(.champion23) #shop .storeInventory{border-top:1px solid #9aa7b0!important}
+html.ui221:not(.industrial20):not(.champion23) #shop .storeInventory :is(b,small,b small){color:#414b53!important}
+html.ui221:not(.industrial20):not(.champion23) #shop .storeInventory .emptyGear{color:#5c6871!important;background:#dbe0e3!important;border-color:#a2afb7!important;border-radius:0!important}
+html.ui221:not(.industrial20):not(.champion23) #shop .storeInventory #itemHud160{color:#eef2f4!important;background:#272f34!important;border-color:#333b42!important}
+
+/* Terminal controls */
+html.ui221:not(.industrial20):not(.champion23) #settings21#settings21 {
+  --st-accent:#20bff4!important;--st-ink:#171b20!important;--st-paper:#edf0f1!important;
+  --st-muted:#52616c!important;--st-card:#fff!important;--st-line:var(--pp-line)!important;
+  --st-soft:#daeff7!important;--st-on:#13181c!important;--st-dark:#1e2226!important
+}
+html.ui221:not(.industrial20):not(.champion23) #settings21 .st22identity {background:none!important;padding-left:0!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 .st22mast:after{background:var(--pp-bars)!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 .st21body{background:var(--pp-deck)!important;color:#191e22!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 .st22rail {
+  background:linear-gradient(120deg,#22272c 0 75%,#1d2125 75%)!important;color:#fff!important;border:0!important;
+}
+html.ui221:not(.industrial20):not(.champion23) #settings21 .st22rail nav button{color:#e8ecee!important;background:transparent!important;box-shadow:none!important;border-color:#39434a!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 .st22rail nav button:hover{background:#38434b!important;color:white!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 .st22rail nav button[aria-current=page]{
+  background:linear-gradient(113deg,#20bff4 0 85%,#5bd3fc 85%)!important;color:var(--pp-ink)!important;
+  box-shadow:inset 4px 0 white!important;border-color:transparent!important
+}
+html.ui221:not(.industrial20):not(.champion23) #settings21 .st22rail nav button :is(b,span,small){color:inherit!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 .st22pageHeading {background:transparent!important;border-bottom:2px solid #24292e!important;color:#171d21!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 .st22pageNo{font-family:var(--pp-type)!important;color:var(--pp-link)!important;background:#ddf4fb!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 :is(.st21row,.st21krow){background:white!important;color:#192126!important;border-color:var(--pp-line)!important;box-shadow:0 2px 0 #141b2212!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 .st21row>span:first-child {color:var(--pp-ink)!important;font-weight:700!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 :is(.st21row>em,.st21note){color:var(--pp-muted)!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 :is(.st21seg,.st21key,footer button){background:#e6ebee!important;color:#242e34!important;border-color:#bec8cf!important;box-shadow:none!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 :is(.st21seg.on,.st21key:hover,footer button:hover){background:#1f2529!important;color:white!important;box-shadow:inset 0 -3px var(--pp-blue)!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 .st21key {font-family:var(--pp-type)!important;font-weight:750!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 footer{background:#fff!important;color:#45525b!important;border-color:#aebac2!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 .st22local:before{background:#0085ac!important;box-shadow:none!important;border-radius:0!important}
+
+/* Loadout builder. */
+html.ui221:not(.industrial20):not(.champion23) #equipmentBook171#equipmentBook171 {
+ --eb-bg:#edf0f1!important;--eb-panel:white!important;--eb-line:#c1cbd1!important;
+ --eb-text:#1a2025!important;--eb-muted:#52616c!important;--eb-accent:#006c8d!important;
+ --eb-hot:#79530c!important;--eb-soft:#def6ff!important
+}
+html.ui221:not(.industrial20):not(.champion23) #equipmentBook171 :is(.eb-nav,.eb-foot){background:#dfe4e7!important;color:#182027!important;border-color:#adb9c0!important}
+html.ui221:not(.industrial20):not(.champion23) #equipmentBook171 :is(.eb-card,.eb-tab,.eb-cat,.eb-slot,.eb-detail-close,.eb-plan-actions button){background:#fff!important;color:#20272c!important;border-color:#c0cbd1!important;box-shadow:0 2px 0 #1119210f!important}
+html.ui221:not(.industrial20):not(.champion23) #equipmentBook171 :is(.eb-tab,.eb-cat):is(.active,.on,.selected,[aria-selected=true],:hover){background:#23282d!important;color:white!important;box-shadow:inset 0 -3px var(--pp-blue)!important}
+html.ui221:not(.industrial20):not(.champion23) #equipmentBook171 .eb-card:is(.selected,.active,:hover){background:#e7f8ff!important;box-shadow:inset 4px 0 var(--pp-blue)!important;border-color:#0398c9!important}
+html.ui221:not(.industrial20):not(.champion23) #equipmentBook171 :is(.eb-price,.eb-total){font-family:var(--pp-type)!important;font-weight:800!important;color:#006180!important}
+html.ui221:not(.industrial20):not(.champion23) #equipmentBook171 :is(.eb-plan-actions button.primary,.eb-add){background:var(--pp-blue)!important;color:#11191e!important;border:0!important;clip-path:var(--pp-cut)}
+html.ui221:not(.industrial20):not(.champion23) #equipmentBook171 :is(.eb-card,.eb-detail,.eb-slot) img{border-radius:0!important;background-color:#262d31!important}
+
+/* Training / dispatch / archive */
+html.ui221:not(.industrial20):not(.champion23) #trainingPanel176 .trainingScroll176{color:#151c20!important;background:transparent!important}
+html.ui221:not(.industrial20):not(.champion23) #trainingPanel176 section{color:var(--pp-ink)!important;background:#fff!important;border-color:#cbd5db!important;box-shadow:0 2px 0 #10192212!important}
+html.ui221:not(.industrial20):not(.champion23) #trainingPanel176 h3{color:#20272c!important;border-left:4px solid #0085ac!important;padding-left:7px!important}
+html.ui221:not(.industrial20):not(.champion23) #trainingPanel176 :is(label,.trainingRow176){color:#303a41!important}
+html.ui221:not(.industrial20):not(.champion23) #trainingPanel176 .trainingNote176 {color:var(--pp-muted)!important}
+html.ui221:not(.industrial20):not(.champion23) #trainingPanel176 .trainingStats176{background:#24292e!important;color:white!important;font-family:var(--pp-type)!important}
+html.ui221:not(.industrial20):not(.champion23) #trainingPanel176 header em{color:var(--pp-hazard)!important}
+html.ui221:not(.industrial20):not(.champion23) :is(#trainingPanel176 section button,#noticePanel21 .u21foot button,#rpArchiveRows165 button,#replayLibrary165 .rpImport){background:#282f34!important;color:white!important;border:1px solid #424a51!important;box-shadow:none!important}
+html.ui221:not(.industrial20):not(.champion23) :is(#trainingPanel176 button[aria-pressed=true],#noticePanel21 #notice21Close2,#rpArchiveRows165 button[data-open],#replayLibrary165 .rpImport:hover){
+ background:var(--pp-blue)!important;color:#161d21!important;border-color:transparent!important;clip-path:var(--pp-cut)
+}
+html.ui221:not(.industrial20):not(.champion23) #noticePanel21 :is(.u21body,.u21identity){background:none!important}
+html.ui221:not(.industrial20):not(.champion23) #noticePanel21 .u21ver{background:white!important;color:#273138!important;border-radius:0!important;border:1px solid #c6cfd4!important;box-shadow:0 2px 0 #131a2110!important}
+html.ui221:not(.industrial20):not(.champion23) #noticePanel21 .u21verHead{background:#252b30!important;color:#fff!important;border-left:5px solid var(--pp-blue)!important}
+html.ui221:not(.industrial20):not(.champion23) #noticePanel21 .u21verHead b{color:white!important;font-family:var(--pp-type)!important}
+html.ui221:not(.industrial20):not(.champion23) #noticePanel21 .u21verHead span{color:#96e3ff!important}
+html.ui221:not(.industrial20):not(.champion23) #noticePanel21 .u21grpTitle{color:var(--pp-link)!important;font-weight:800!important}
+html.ui221:not(.industrial20):not(.champion23) #noticePanel21 .u21items li{color:#303b42!important}
+html.ui221:not(.industrial20):not(.champion23) #noticePanel21 .u21items li:before{background:#0c93bf!important;border-radius:0!important}
+html.ui221:not(.industrial20):not(.champion23) #noticePanel21 .u21foot{background:#dae0e3!important;color:#1c2328!important;border-color:#bcc7cf!important}
+html.ui221:not(.industrial20):not(.champion23) #replayLibrary165 .rpLibraryBox p{color:#495961!important}
+html.ui221:not(.industrial20):not(.champion23) #rpArchiveRows165 article{color:#20272c!important;background:white!important;box-shadow:inset 4px 0 #292f34!important;border-color:#bec9d0!important}
+html.ui221:not(.industrial20):not(.champion23) #rpArchiveRows165 article:hover{box-shadow:inset 4px 0 var(--pp-blue)!important}
+html.ui221:not(.industrial20):not(.champion23) #rpArchiveRows165 article strong{color:#181d20!important}
+html.ui221:not(.industrial20):not(.champion23) #rpArchiveRows165 article small{color:#53616b!important;font-family:var(--pp-type)!important}
+html.ui221:not(.industrial20):not(.champion23) :is(#net,#musicPanel) button {background:#262d32!important;color:#fff!important;border-color:#56616b!important;box-shadow:none!important}
+html.ui221:not(.industrial20):not(.champion23) :is(#net,#musicPanel) button:hover {background:#20bff4!important;color:#161c20!important}
+html.ui221:not(.industrial20):not(.champion23) :where(#equipmentBook171,#settings21,#shop,#trainingPanel176,#noticePanel21,#replayLibrary165) button:disabled{opacity:.57!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 .st22railFoot{color:#b2bcc3!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 .st22railFoot b{color:white!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 .st22pageTitle{color:var(--pp-ink)!important;font-weight:800!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 :is(.st22pageEn,.st22local){color:var(--pp-muted)!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 .st21row input[type=checkbox]:checked{background:#0086b0!important;border-color:#0086b0!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 .st21row input[type=checkbox]:checked:after{background:#fff!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 .st21row input[type=checkbox]:not(:checked){background:#e1e7eb!important;border-color:#b6c2cb!important}
+html.ui221:not(.industrial20):not(.champion23) #settings21 .st21row input[type=checkbox]:not(:checked):after{background:#596570!important}
+html.ui221:not(.industrial20):not(.champion23) #equipmentBook171 .eb-head small,html.ui221:not(.industrial20):not(.champion23) #noticePanel21 #notice21Ver{color:#76dbff!important;border-color:#76dbff!important}
+html.ui221:not(.industrial20):not(.champion23) #equipmentBook171 .eb-card span{color:#00698c!important;font-family:var(--pp-type)!important}
+html.ui221:not(.industrial20):not(.champion23) #noticePanel21 .u21verHead{padding:8px 10px!important}
+html.ui221:not(.industrial20):not(.champion23) #noticePanel21 .u21save,html.ui221:not(.industrial20):not(.champion23) #musicPanel small,html.ui221:not(.industrial20):not(.champion23) #net #netStatus{color:#43505a!important}
+html.ui221:not(.industrial20):not(.champion23) #net h3{color:#161c20!important}
+html.ui221:not(.industrial20):not(.champion23) #trainingPanel176 .trainingActions176 button{color:#fff!important;background:#252b31!important;border-color:#303c45!important}
+html.ui221:not(.industrial20):not(.champion23) #trainingPanel176 .trainingActions176 button:enabled:hover{color:#11191d!important;background:#20bff4!important}
+html.ui221:not(.industrial20):not(.champion23) #trainingPanel176 h3 small{color:#006889!important}
+@media(hover:hover){
+ html.ui221:not(.industrial20):not(.champion23) :is(#trainingPanel176 section,#noticePanel21 .u21foot,#rpArchiveRows165) button:enabled:hover {box-shadow:inset 0 -3px #00a2d5!important;filter:brightness(1.15)!important}
+}
+}
+

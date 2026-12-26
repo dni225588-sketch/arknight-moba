@@ -1,0 +1,18 @@
+'use strict';
+// Conservative search around the four pre-existing baron facade panels that
+// do not satisfy the requested wall-containment margin. Research only.
+const fs=require('fs'),C=require('../isolated-geometry-deps/node_modules/clipper-lib');
+const map=require('../reports/sanctuary/pit-smooth4-candidate-map.json'),r=require('../reports/sanctuary/pit-smooth4-closure-safe.json'),models=require('../art-source/church186/native/church-candidates.json').models;
+const wall=map.walls23.find(x=>x.id==='sr-wall-025').points,all=r.church186Before.metadata.instances.filter(x=>x.wallId==='sr-wall-025'),closure=all.find(x=>x.role==='pit-test-closure'),items=[closure,...all.filter(x=>x!==closure)],S=1e5;
+const cross=(a,b,c)=>(b.x-a.x)*(c.z-a.z)-(b.z-a.z)*(c.x-a.x);
+function hull(p){p=p.slice().sort((a,b)=>a.x-b.x||a.z-b.z);const lo=[],hi=[];for(const q of p){while(lo.length>1&&cross(lo.at(-2),lo.at(-1),q)<=1e-9)lo.pop();lo.push(q)}for(const q of p.slice().reverse()){while(hi.length>1&&cross(hi.at(-2),hi.at(-1),q)<=1e-9)hi.pop();hi.push(q)}lo.pop();hi.pop();return lo.concat(hi)}
+function poly(item){const m=models.find(x=>x.id===item.modelId),t=item.transform,co=Math.cos(t.yaw),si=Math.sin(t.yaw),p=[];for(let i=0;i<m.positions.length;i+=3){const x=m.positions[i]*t.sx,z=m.positions[i+2]*t.sz;p.push({x:t.x+co*x-si*z,z:t.z+si*x+co*z})}return hull(p)}
+function seg(p,a,b){let dx=b.x-a.x,dz=b.z-a.z,t=Math.max(0,Math.min(1,((p.x-a.x)*dx+(p.z-a.z)*dz)/(dx*dx+dz*dz||1)));return Math.hypot(p.x-a.x-t*dx,p.z-a.z-t*dz)}
+function inside(p){let v=false;for(let i=0,j=wall.length-1;i<wall.length;j=i++){let a=wall[i],b=wall[j];if(seg(p,a,b)<1e-8)return true;if((a.z>p.z)!==(b.z>p.z)&&p.x<(b.x-a.x)*(p.z-a.z)/(b.z-a.z)+a.x)v=!v}return v}
+function margin(p){let d=Infinity;for(let i=0;i<p.length;i++)for(let j=0;j<=20;j++){const a=p[i],b=p[(i+1)%p.length],q={x:a.x+(b.x-a.x)*j/20,z:a.z+(b.z-a.z)*j/20};if(!inside(q))return -1;for(let k=0;k<wall.length;k++)d=Math.min(d,seg(q,wall[k],wall[(k+1)%wall.length]));}return d;}
+const cv=p=>p.map(q=>({X:Math.round(q.x*S),Y:Math.round(q.z*S)}));
+function intersection(a,b){const c=new C.Clipper(),out=new C.Paths();c.AddPath(cv(a),C.PolyType.ptSubject,true);c.AddPath(cv(b),C.PolyType.ptClip,true);c.Execute(C.ClipType.ctIntersection,out,C.PolyFillType.pftNonZero,C.PolyFillType.pftNonZero);return Math.abs(out.reduce((n,p)=>n+C.Clipper.Area(p),0))/S**2;}
+const results=[];for(const idx of [10,17,27,28]){const target=items[idx],old=target.transform,original=poly(target),others=items.filter((_,i)=>i!==idx).map(item=>({item,p:poly(item)})).filter(q=>Math.hypot(q.item.transform.x-old.x,q.item.transform.z-old.z)<9).map(q=>({...q,prior:intersection(original,q.p)})),choices=[];
+ for(const depthFactor of [1,.95,.9,.85,.8])for(let dx=-.4;dx<=.4001;dx+=.025)for(let dz=-.4;dz<=.4001;dz+=.025){const t={...old,x:old.x+dx,z:old.z+dz,sz:old.sz*depthFactor},p=poly({...target,transform:t}),d=margin(p);if(d<.21)continue;if(others.some(q=>intersection(p,q.p)>q.prior+1e-6))continue;choices.push({dx:+dx.toFixed(4),dz:+dz.toFixed(4),depthFactor,margin:d,transform:t});}
+ choices.sort((a,b)=>(1-a.depthFactor)*2+Math.hypot(a.dx,a.dz)-((1-b.depthFactor)*2+Math.hypot(b.dx,b.dz)));results.push({index:idx,old,choices:choices.slice(0,5),count:choices.length});}
+const out={results,limits:'conservative convex XZ projection, pre-existing overlaps tolerated but not increased; render and full triangle audit required'};fs.writeFileSync('reports/sanctuary/pit-smooth4-panel-fit-options.json',JSON.stringify(out,null,2));console.log(JSON.stringify(results.map(x=>({index:x.index,count:x.count,choice:x.choices[0]}))));

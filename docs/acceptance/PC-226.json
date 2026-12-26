@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "id": "PC-226",
+  "version": "2.1.0",
+  "status": "approved",
+  "fingerprint": {
+    "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+    "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+    "configSHA256": "3e3aa30ac29650bcfdee18087f5d4401706375a1da5631c9535f439ba04c5bbc",
+    "manifestSHA256": "fdcb33e11c69f4907c61589140c0a7581aab83231bd974e2b04de4a9ec035ffb",
+    "inventorySHA256": "5c61ca10951f55ab444483951fbfb4c6af41dda4fd9ebf705f82ad3ee9f50520",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "wall213-v1-f36695259beab3a4-3e3aa30ac29650bc"
+  },
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "scope": [
+    {
+      "category": "platform",
+      "targets": [
+        "pc"
+      ],
+      "requirements": [
+        "PC-226-01",
+        "PC-226-02"
+      ]
+    }
+  ],
+  "limitations": [
+    "仅重打 Windows 启动器，联机协议和游戏内容与 2.1.0 保持一致。未重新打包安卓或更新服务器。",
+    "在独立临时目录测试实际 EXE 的原生窗口、资源校验和本地服务。通过受控 Edge 使用软件渲染验证离线入口，未接管个人浏览器，未测试公网联机或硬件性能。"
+  ],
+  "cases": [
+    {
+      "id": "platform/pc/native-source/platform/default",
+      "status": "passed",
+      "environment": {
+        "device": "platform",
+        "os": "win32",
+        "arch": "x64"
+      },
+      "evidence": [
+        {
+          "path": "reports/pc226/pc/native-source.json",
+          "sha256": "a1bfef6791337ec3fabb7adef35a4c7bddc20c18d31643cb6bb78c017201dec1",
+          "kind": "report",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725"
+        },
+        {
+          "path": "reports/pc226/pc/preview-error-100.png",
+          "sha256": "c94c606ad6c2b0ca0e7e173ae83f08bec94cf81f681ff77be2916f65a797bea5",
+          "kind": "image",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725"
+        },
+        {
+          "path": "reports/pc226/pc/preview-error-150.png",
+          "sha256": "6d1d2ef7d0310c525822a44e288f641c027de7fef0b75165f33b3e408b655d39",
+          "kind": "image",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725"
+        },
+        {
+          "path": "reports/pc226/pc/preview-error-200.png",
+          "sha256": "7418a143c30a36e0762a0294b9e72044d62ce642bab342034dc330a67be583f3",
+          "kind": "image",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725"
+        },
+        {
+          "path": "reports/pc226/pc/preview-files-100.png",
+          "sha256": "bd801f0d714d75f0bf815bf18118c282c45f1090b4369bc429135f22550baaf2",
+          "kind": "image",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725"
+        },
+        {
+          "path": "reports/pc226/pc/preview-files-150.png",
+          "sha256": "b91de91dcf5b4e9838d75686329f7212924a247f84e2f9f2023b82ebb57e1880",
+          "kind": "image",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725"
+        },
+        {
+          "path": "reports/pc226/pc/preview-files-200.png",
+          "sha256": "f6936dd92284f983dade8fc83d6419f58117d6b8fa92d0cad20b07f213378447",
+          "kind": "image",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725"
+        },
+        {
+          "path": "reports/pc226/pc/preview-ready-100.png",
+          "sha256": "2fdcbe7941b9f4924ff2c75168c83330cbb65e9fa519cd6996ed8f175fe56b92",
+          "kind": "image",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725"
+        },
+        {
+          "path": "reports/pc226/pc/preview-ready-150.png",
+          "sha256": "b290d80a44e57bb5b9cccfed9bda1c1c8e44335d83d8b58c5990dc92a333bc7a",
+          "kind": "image",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725"
+        },
+        {
+          "path": "reports/pc226/pc/preview-ready-200.png",
+          "sha256": "a79cc976b6cc4c9b5aa5bba5a867d891deb442dcbca5626e644edf17d1a72bc3",
+          "kind": "image",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "检查无海报的启动窗、状态、数字、进度条、失败与重试控件，三个缩放比例完成布局边界检查。"
+      }
+    },
+    {
+      "id": "platform/pc/package-integrity/platform/default",
+      "status": "passed",
+      "environment": {
+        "device": "platform",
+        "os": "win32",
+        "arch": "x64"
+      },
+      "evidence": [
+        {
+          "path": "reports/pc226/pc/proof.json",
+          "kind": "report",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "sha256": "a340ae243eabc8608194b9dc0474b9bcaea731574dfc37fceb741898b00eea67"
+        },
+        {
+          "path": "reports/pc226/pc/build.json",
+          "kind": "report",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "sha256": "66419bf05a9a2e615a369ccf7dc4a2359a1b13fac2c7bd6712eb6ddf494749af"
+        },
+        {
+          "path": "reports/pc226/pc/shell.json",
+          "kind": "report",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "sha256": "e0f6cc748281d58f6dfe6bc30dca84509e86b0b32d3e3def53b08316b8802aad"
+        },
+        {
+          "path": "reports/pc226/pc/normal-entry.json",
+          "kind": "report",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "sha256": "178a9292ccdde91b2c8c098db3c2eeae0922c82d334072db2672cf06689591e1"
+        },
+        {
+          "path": "reports/pc226/pc/error-100.png",
+          "kind": "image",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "sha256": "c94c606ad6c2b0ca0e7e173ae83f08bec94cf81f681ff77be2916f65a797bea5"
+        },
+        {
+          "path": "reports/pc226/pc/error-150.png",
+          "kind": "image",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "sha256": "6d1d2ef7d0310c525822a44e288f641c027de7fef0b75165f33b3e408b655d39"
+        },
+        {
+          "path": "reports/pc226/pc/error-200.png",
+          "kind": "image",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "sha256": "7418a143c30a36e0762a0294b9e72044d62ce642bab342034dc330a67be583f3"
+        },
+        {
+          "path": "reports/pc226/pc/files-100.png",
+          "kind": "image",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "sha256": "bd801f0d714d75f0bf815bf18118c282c45f1090b4369bc429135f22550baaf2"
+        },
+        {
+          "path": "reports/pc226/pc/files-150.png",
+          "kind": "image",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "sha256": "b91de91dcf5b4e9838d75686329f7212924a247f84e2f9f2023b82ebb57e1880"
+        },
+        {
+          "path": "reports/pc226/pc/files-200.png",
+          "kind": "image",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "sha256": "f6936dd92284f983dade8fc83d6419f58117d6b8fa92d0cad20b07f213378447"
+        },
+        {
+          "path": "reports/pc226/pc/ready-100.png",
+          "kind": "image",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "sha256": "2fdcbe7941b9f4924ff2c75168c83330cbb65e9fa519cd6996ed8f175fe56b92"
+        },
+        {
+          "path": "reports/pc226/pc/ready-150.png",
+          "kind": "image",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "sha256": "b290d80a44e57bb5b9cccfed9bda1c1c8e44335d83d8b58c5990dc92a333bc7a"
+        },
+        {
+          "path": "reports/pc226/pc/ready-200.png",
+          "kind": "image",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "sha256": "a79cc976b6cc4c9b5aa5bba5a867d891deb442dcbca5626e644edf17d1a72bc3"
+        },
+        {
+          "path": "reports/pc226/pc/roster.png",
+          "kind": "image",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "sha256": "a202916e0de481c862448986c68203a58490e3e6d10dd28041871b29dd987e82"
+        },
+        {
+          "path": "reports/pc226/pc/deployment.png",
+          "kind": "image",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "sha256": "28362dd5c290a94a6d216b2e9b2741ddfd56e4077c4948855ceb114dce33689c"
+        },
+        {
+          "path": "reports/pc226/pc/learned-q.png",
+          "kind": "image",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "sha256": "02ffc0ec86988670edcc4f1be56de7dc08c807d3a7e15b77a368058acffe7285"
+        },
+        {
+          "path": "reports/pc226/pc/q-rank-5.png",
+          "kind": "image",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "sha256": "83cc32bb6460d3778195e6689b92cedbddbcb80144d01f9b1311a126488b7253"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "检查成品启动窗口、进度和重试界面，并核对从 ZIP 启动的游戏编成、部署与实战展示。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const H=require('../art-source/release204/hud-layout-r2.cjs');
+const root=path.resolve(__dirname,'..'),file=path.resolve(root,process.argv[2]||'.local/performance205/game-b3/assets/runtime-05-44dd3adad9f34a27953f.js'),source=fs.readFileSync(file,'utf8'),r1=H.layout.patchRuntime(source),r2=H.patchRuntime(source);
+assert.equal(H.safearea.stripRuntime(H.pips.stripRuntime(r2)),r1);
+assert.equal(H.stripRuntime(r2),source);
+assert.equal(H.patchRuntime(r2),r2);
+assert.equal(H.patchRuntime(r1),r2);
+assert.equal(r2.length-r1.length,H.safearea.BLOCK.length+H.pips.BLOCK.length);
+assert.throws(()=>H.safearea.patchRuntime(source),/R1/);
+assert.throws(()=>H.safearea.stripRuntime(r2+H.safearea.BLOCK),/duplicate/);
+assert.throws(()=>H.safearea.stripRuntime(r2.replace(H.safearea.BLOCK,H.safearea.BLOCK.replace('202','203'))),/modified/);
+assert.equal(H.safearea.CSS.match(/bottom:/g).length,1);
+assert.equal(H.safearea.CSS.match(/nth-child\(4\)/g).length,1);
+assert(!/width:|height:|padding:|right:|font:|color:/.test(H.safearea.CSS.slice(H.safearea.CSS.lastIndexOf('{')+1)));
+console.log(JSON.stringify({passed:true,task:'HUD-002',checks:['frozen-r1-exact','strict-safearea-reversal','combined-reversal','idempotent-clean-and-r1-input','only-r-bottom-override'],runtimeFixture:path.relative(root,file).replaceAll('\\','/')}));

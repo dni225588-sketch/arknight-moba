@@ -1,0 +1,14 @@
+'use strict';
+const fs=require('node:fs');
+const assert=require('node:assert/strict');
+const vm=require('node:vm');
+const patch=require('../art-source/minions194/patch.js');
+const file=process.argv[2];
+assert(file,'Pass the exact staged runtime to verify');
+const before=fs.readFileSync(file,'utf8'),after=patch.patchRuntime(before);
+const mask=s=>{const a=s.indexOf(patch.BEGIN),b=s.indexOf(patch.END,a);assert(a>=0&&b>a);return s.slice(0,a)+'<MINIONS194>'+s.slice(b+patch.END.length);};
+assert.equal(mask(after),mask(before),'Must not change unrelated runtime code');
+assert(after.includes('m._minion194BarRow=r.row'));
+assert.equal(patch.patchRuntime(after),after,'patch must be idempotent');
+new vm.Script(after);
+console.log('PASS network runtime: stable minion bar patch is scoped and idempotent');

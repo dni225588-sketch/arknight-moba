@@ -1,0 +1,244 @@
+{
+  "schema": 1,
+  "id": "HEX-007-R7",
+  "status": "UC05-R9-and-UC09-logic-validated-in-actual-candidate",
+  "authorization": "User: all enemy operators HP/ATK/DEF-25% and current level-30%, level target is all enemy operators together with stat debuff.",
+  "parent": {
+    "source": "docs/releases/HEX-006-b1-source.json",
+    "sourceSHA256": "a306c736847216c630ab23aad0d353eb8b88fdf3a444c14b87e87e6ec720a059",
+    "authoringCore": "art-source/hex006/core.cjs",
+    "authoringCoreSHA256": "a0f631c371e88bdb4ee0d68c52ce080feabc75b9b7dfa919affae698fb21ce20",
+    "newCore": "art-source/hex007/core.cjs",
+    "newCoreSHA256": "a5b4dc8a8224b67bcd29cc91376242791c7a53d36bf0d7070a6658cff3b961cb"
+  },
+  "installer": {
+    "export": "installHex206",
+    "nameUnchanged": true,
+    "reason": "Exact function replacement in frozen parent, same server and embedded implementation; no other006 installer changes."
+  },
+  "rules": {
+    "target": "Match.players enemy heroes, including dead heroes; not minions, camps, buildings or direct summon targets",
+    "stats": {
+      "maxHp": 0.75,
+      "ad": 0.75,
+      "armor": 0.75,
+      "mr": "no extra modifier; normal level scaling still applies"
+    },
+    "teamUniqueness": "First UC09 obtained by each source team applies level loss once. Later allied copies share aura and never cause another level loss.",
+    "level": {
+      "formula": "max(1,floor(currentLevel*0.7))",
+      "minimum": 1,
+      "normalGrowthAfterward": true,
+      "repeatedStatsOrTickOrReconnect": "never reapplies level loss",
+      "record": "match.hex206.halfDiamondTeams207 plus victim.hex206.halfDiamondTeams207 per-source-team markers"
+    },
+    "experience": {
+      "oldPenaltyRemoved": true,
+      "curve": "xpNeed(L)=280+100*(L-1), except18 has no next-level progress",
+      "preserved": "floor(clamp(oldXP/oldXPNeed,0,0.999999999)*newXPNeed); level18 starts with0 progress",
+      "uc07": "unchanged+20%, lastXP checkpoint reset to new progress so it is not applied twice"
+    },
+    "skillBudget": {
+      "normalMax": "min(5,ceil(newLevel/2)) for Q/E/passive learned ranks",
+      "ultimateMax": "0 below6,1 from6,2 from11,3 from16",
+      "totalBudget": "newLevel includes level1 initial point; points=newLevel-sum(retained learned ranks)",
+      "overBudget": "Preserve legal R rank; reduce highest-ranked ordinary learned slot first, tie order passive/E/Q. If no ordinary rank remains, reduce R.",
+      "automaticExtraSkill": "Talulah automatic E rank follows new real level naturally; no fictitious extra point is added."
+    },
+    "statePreservation": {
+      "hp": "current percentage, alive minimum1; dead stays0",
+      "mp": "current percentage",
+      "unchanged": [
+        "skill/summoner cooldowns",
+        "death state and respawn wait",
+        "gold/items and kill/death bookkeeping",
+        "existing native cast snapshots",
+        "already-earned native resources/historical unlocks; no duplicate reissue on relearning"
+      ]
+    },
+    "summons": {
+      "uc09DirectMultiplierRemoved": true,
+      "m3": "Use original lower-level owner inheritance; new UC09 has no extra M3 HP/AD/armor multiplier. UC02 native pet20% modifier and UC05 existing owner-AS inheritance stay unchanged.",
+      "others": "No direct UC09 change to nonheroes; their existing native owner inheritance remains."
+    },
+    "uc05": {
+      "requirement": "HEX-007-R9",
+      "description": "每持有50龙门币，仅持有者自己获得5攻速点",
+      "formula": "floor(max(0,p.gold)/50)*5 AS points; points/100 added as fraction of original baseAS",
+      "scope": "holder hero only",
+      "balance": "current unspent balance; spending reduces bonus; no permanent accumulation",
+      "noSharedTargets": [
+        "other allied heroes",
+        "enemyheroes",
+        "minions",
+        "neutralunits",
+        "structures",
+        "ownerlessunits"
+      ],
+      "multipleHolders": "each holder independently uses their own balance",
+      "nativeSummons": "original owner finalAS inheritance only; no second card bonus",
+      "existingAttackCap": 2.5
+    }
+  },
+  "supersedes": [
+    {
+      "source": "HEX-006 UC09 enemyHP/AD/armor+25%",
+      "replacement": "Enemy heroes only x0.75"
+    },
+    {
+      "source": "HEX-006 UC09 holderXP-50%",
+      "replacement": "Removed entirely"
+    },
+    {
+      "source": "art-source/hex006/core-tests.cjs#UC07 XP multiplication exactly once andUC09 remains negative",
+      "status": "superseded-not-passed",
+      "replacement": "New UC07/no old penalty and hero-only75% cases"
+    },
+    {
+      "source": "art-source/hex006/core-tests.cjs#native M3 refreshes owner AS and receives global HP/AD/armor aura exactly once",
+      "status": "superseded-not-passed",
+      "replacement": "New native-M3 lower-owner inheritance and unchangedUC05/UC02 case"
+    },
+    {
+      "source": "HEX006/previousHEX007 UC05 every5 coins gives team5AS points",
+      "replacement": "HEX-007-R9 every50 current coins gives holder5AS points only"
+    },
+    {
+      "source": "HEX006 UC05 literal five coins gives five AS points; native total cap retained",
+      "status": "superseded-not-passed",
+      "replacement": "art-source/hex007/knight-discipline-tests.cjs boundaries/purchase/owner-only/nativeM3 cases"
+    }
+  ],
+  "preservation": {
+    "old006FilesUntouched": true,
+    "oldTestAssertionsUnchanged": true,
+    "liveCards": "Relative frozen006, 59 unrelated entries remain exactly identical. UC05/UC09 implement the authorized R9/R7 rules; the final mechanics-onlytextrevision changes only UC05.rules and UC09.rules to player language, preserving descriptions and all mechanics."
+  },
+  "evidence": {
+    "path": "reports/hex007/knight-discipline-tests-final-319400bf.json",
+    "sha256": "8d765f0b70c75ce48d25ee1b8f4adcf92d15f9421cefb5a934979d2e35629728",
+    "mode": "actual-candidate",
+    "applicableCasesPassed": 13,
+    "actualEmbeddedUC05Executed": true,
+    "serverEmbeddedUC05Equal": true
+  },
+  "limitations": [
+    "UC05-R9 and UC09 tests now bind the actual final candidate and actual embeddedModule results; no visual/audio/GPU/WAN acceptance is implied.",
+    "Existing HEX006 interaction retained: when Kaltsit has bonus AD equipment and flesh_mutation rejection, owner-stats then pet-stats refresh can transiently yield differing pet AD. This was independently observed before this UC09 scope, is not fixed or represented as a new R7 regression/pass, and no old006 source was modified."
+  ],
+  "evidenceHistory": [
+    {
+      "path": "reports/hex007/half-diamond-tests.json",
+      "sha256": "534ad2e1ef04e77a83e5c35fbc510af2747135817df757bf5448c1ed20e17257",
+      "mode": "frozen-parent-core-with-exact-installer-replacement",
+      "newCasesPassed": 10,
+      "legacyCasesPassed": 32,
+      "legacyCasesSuperseded": 2,
+      "note": "Authoring-stage compiled frozen-core replacement result; superseded by the actual candidate run below. The original path now holds the later actual report; do not reuse the old hash as current evidence."
+    },
+    {
+      "path": "reports/hex007/half-diamond-tests-final-b5f80e01.json",
+      "sha256": "2f2bd4de3e4c8f5a1cf29ff1fe5558d330e40988611af1e8bf6472967d39ceff",
+      "mode": "actual-candidate",
+      "newCasesPassed": 10,
+      "registeredHeroes": 36,
+      "legacyCasesPassed": 32,
+      "legacyCasesSuperseded": 2,
+      "embeddedExactHexLayer": true,
+      "embeddedActualModuleExecuted": true,
+      "embeddedOutcomeParity": true,
+      "scope": "UC09 actual final candidate beforeUC05-R9"
+    },
+    {
+      "path": "reports/hex007/knight-discipline-tests.json",
+      "sha256": "362bb1ddbb4d0d4f0ddb28c202a4d915da2f30c05fcc7022c02812ac352981df",
+      "mode": "frozen-parent-core-with-exact-installer-replacement",
+      "applicableCasesPassed": 12,
+      "scope": "UC05-R9 source-stage proof before actual final build",
+      "note": "Old source-stage hash is historical, not current acceptance; actual final reports below replace it."
+    },
+    {
+      "path": "reports/hex007/knight-discipline-tests-final-c9e45282.json",
+      "sha256": "9acae217da6aa34bd792870ee5cf18674c43907436bbda3fcb882246aa1cfa68",
+      "mode": "actual-candidate",
+      "applicableCasesPassed": 13,
+      "actualEmbeddedUC05Executed": true,
+      "serverEmbeddedUC05Equal": true,
+      "scope": "UC05-R9 actual c9e45282 before final player-only rules wording"
+    },
+    {
+      "path": "reports/hex007/half-diamond-tests-final-c9e45282.json",
+      "sha256": "525ef97dd33a724ca714840872289b10221020abbf38277b1851cc57084684fa",
+      "mode": "actual-candidate",
+      "newCasesPassed": 10,
+      "newCasesSuperseded": 2,
+      "legacyCasesPassed": 31,
+      "legacyCasesSuperseded": 3,
+      "old006AssertionsUnchanged": true,
+      "embeddedUC09OutcomeParity": true,
+      "embeddedExactHexLayer": true,
+      "scope": "UC09 actual c9e45282 before final player-only rules wording"
+    }
+  ],
+  "previousActualCandidate": {
+    "game": ".local/hex207/game-dev",
+    "coreSHA256": "412efc9d06890aca0d0465dabc6f5578d575e8b799cf2a3f31951e5314726059",
+    "runtimeSHA256": "b5f80e01b56e656ee5bba5076d36a79b983beea96badb8b20ab05a19266e9f48",
+    "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+    "embeddedCoreSHA256": "39aa7c509efa016c670403dfca89aa476d8dda1e0c035a64232f1747eb3894d3",
+    "verifiedAt": "2026-11-16T16:01:40.001Z"
+  },
+  "uc09RegressionEvidence": {
+    "path": "reports/hex007/half-diamond-tests-final-319400bf.json",
+    "sha256": "75e68ddee2de4ec29d46834464c52e6c85a43af383f62fe88be593a0d7bdfdfc",
+    "mode": "actual-candidate",
+    "newCasesPassed": 10,
+    "newCasesSuperseded": 2,
+    "legacyCasesPassed": 31,
+    "legacyCasesSuperseded": 3,
+    "old006AssertionsUnchanged": true,
+    "embeddedUC09OutcomeParity": true,
+    "embeddedExactHexLayer": true
+  },
+  "r9Changes": {
+    "previousCoreSHA256": "3ebd818fc36909662fd230ebbb78777bb9a9d7de3c2216c315e915b2d7467bb0",
+    "newCoreSHA256": "a5b4dc8a8224b67bcd29cc91376242791c7a53d36bf0d7070a6658cff3b961cb",
+    "liveCardsSHA256": "20f9fd565f63c449d45dd649fa888d1a5c277d2c2fadf4a1d0ee344d3f786680",
+    "exactScopeProof": "Reversing only the holdercurrency and unownedmobcurrency source edits reproduces validatedR7 core3ebd818f exactly. Final rules wording is separately classified mechanics-onlytextrevision: restoring only UC05.rules/UC09.rules reproduces pre-cleanup R9 live206ae1a4, then restoring UC05 card reproduces R7 live0c8bfb0f. The unmodified final table is not claimed equal to either previous table; all59 unrelated entries are also individually asserted identical.",
+    "liveCardsBeforeTextRevisionSHA256": "206ae1a48dc27a9162034117fffc7fd4f56faa4f0e0fd682b13dbb67085d9866"
+  },
+  "actualCandidate": {
+    "game": ".local/hex207/game-dev",
+    "coreSHA256": "52230a66280db2316991e265c643f2f63307eeb9852efdc3312dd628eda08e4e",
+    "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5",
+    "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+    "embeddedCoreSHA256": "2dd7a2c78d3c42d81ede6a8c31ff0af86a7d3d3156a95e4d51d1a2b88283741b",
+    "verifiedAt": "2026-11-16T16:43:51.888Z"
+  },
+  "candidateHistory": [
+    {
+      "game": ".local/hex207/game-dev",
+      "coreSHA256": "52230a66280db2316991e265c643f2f63307eeb9852efdc3312dd628eda08e4e",
+      "runtimeSHA256": "c9e45282f215d99d7401a4424af713d3d91d815ad88e74e0f9b85f00a71e617e",
+      "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+      "embeddedCoreSHA256": "2dd7a2c78d3c42d81ede6a8c31ff0af86a7d3d3156a95e4d51d1a2b88283741b",
+      "verifiedAt": "2026-11-16T16:35:24.609Z"
+    }
+  ],
+  "textRevision": {
+    "kind": "mechanics-onlytextrevision",
+    "fields": [
+      "UC05.rules",
+      "UC09.rules"
+    ],
+    "coreChanged": false,
+    "descriptionsChanged": false,
+    "previousLiveSHA256": "206ae1a48dc27a9162034117fffc7fd4f56faa4f0e0fd682b13dbb67085d9866",
+    "liveSHA256": "20f9fd565f63c449d45dd649fa888d1a5c277d2c2fadf4a1d0ee344d3f786680",
+    "actualRuntimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5",
+    "proof": {
+      "path": "reports/hex007/knight-discipline-tests-final-319400bf.json",
+      "sha256": "8d765f0b70c75ce48d25ee1b8f4adcf92d15f9421cefb5a934979d2e35629728"
+    }
+  }
+}

@@ -1,0 +1,443 @@
+{
+  "schema": 1,
+  "id": "RELEASE-213",
+  "version": "2.0.13",
+  "status": "approved",
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779",
+    "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+    "configSHA256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd",
+    "manifestSHA256": "69cd4c6baae3c8f1baf166b490a34f6ec94fb43d90ed55b0b7c1dd937022dd37",
+    "inventorySHA256": "4b1d00e57673759fc4bb2bfd38938d03b3477997d08e4e16a7f1eb02ef94b94c",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "wall213-v1-f36695259beab3a4-2d1eb0d3b70a1638"
+  },
+  "scope": [
+    {
+      "category": "rules",
+      "targets": [
+        "skill-displacement"
+      ],
+      "requirements": [
+        "WALL-213-LANDING"
+      ]
+    },
+    {
+      "category": "pc-performance",
+      "targets": [
+        "first-use-effects"
+      ],
+      "requirements": [
+        "WARM-214-FIRST-USE",
+        "WARM-214-PRESERVE"
+      ]
+    },
+    {
+      "category": "platform",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "requirements": [
+        "RELEASE-213-PACK"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "rules/skill-displacement/server-core/logic/default",
+      "category": "rules",
+      "target": "skill-displacement",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release213/wall-rules.json",
+          "sha256": "018bc7349d8308bee084a947227bedd542d1e831510fc42d3ec31ba0a81782c0",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        }
+      ]
+    },
+    {
+      "id": "rules/skill-displacement/embedded-core/logic/default",
+      "category": "rules",
+      "target": "skill-displacement",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release213/wall-rules.json",
+          "sha256": "018bc7349d8308bee084a947227bedd542d1e831510fc42d3ec31ba0a81782c0",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release213/training-central/result.json",
+          "sha256": "2055380b7c17f92837f86c3aca12cfe363484c70a083ef818910cd9424ebbe10",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release213/training-central/02-after-dash.png",
+          "sha256": "09fc154392450d5a8f93e5bb78ea7d02dab7b93721dbcc81baa4a50468c5282b",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release213/training-central/03-after-retreat.png",
+          "sha256": "1136624ddab240b25fb203b50afce46e298fe78b761f02d7641b2faaebb0bf2a",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release213/training-reported/result.json",
+          "sha256": "62d3bdd1433f333c7e58f882aca7774c62de7ec61aad1372988adb479388f940",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release213/training-reported/02-after-dash.png",
+          "sha256": "ab704d33d601a3e65e00bc405592690e46c0302856cb548a67049c1a33de16d0",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release213/training-reported/03-after-retreat.png",
+          "sha256": "6af95ce87688aaad138caca9569bafad9bec5a3a4f9e98ef1161ccc0a96113ba",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        }
+      ]
+    },
+    {
+      "id": "rules/skill-displacement/rank-growth/logic/default",
+      "category": "rules",
+      "target": "skill-displacement",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release213/wall-rules.json",
+          "sha256": "018bc7349d8308bee084a947227bedd542d1e831510fc42d3ec31ba0a81782c0",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        }
+      ]
+    },
+    {
+      "id": "rules/skill-displacement/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "skill-displacement",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release213/wall-rules.json",
+          "sha256": "018bc7349d8308bee084a947227bedd542d1e831510fc42d3ec31ba0a81782c0",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/first-use-effects/opening-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "first-use-effects",
+      "surface": "opening-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "158.0.4370.45",
+        "backend": "D3D11"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release213/performance.json",
+          "sha256": "7aa2fc9068c5e54d6ebf880e5f3315a41e021265fdb9a40727197b1ba38d3431",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release213/hardware-a/report.json",
+          "sha256": "23b043ef4cb2464fd8daef74527c41f6abb4b036eb2f3f9a731e9eafc112e51f",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release213/hardware-b/report.json",
+          "sha256": "a541c087ec4ab38a90dd771eee467804aca0154a56e8f67208b808f02c6685a7",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release213/hardware-b/normal-game.png",
+          "sha256": "69e0add0660439f47b1462a33197c27986eb9466e1af66ac90a647ff7d930eca",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/first-use-effects/walking-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "first-use-effects",
+      "surface": "walking-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "158.0.4370.45",
+        "backend": "D3D11"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release213/performance.json",
+          "sha256": "7aa2fc9068c5e54d6ebf880e5f3315a41e021265fdb9a40727197b1ba38d3431",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release213/hardware-a/report.json",
+          "sha256": "23b043ef4cb2464fd8daef74527c41f6abb4b036eb2f3f9a731e9eafc112e51f",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release213/hardware-b/report.json",
+          "sha256": "a541c087ec4ab38a90dd771eee467804aca0154a56e8f67208b808f02c6685a7",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/first-use-effects/first-use-effects/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "first-use-effects",
+      "surface": "first-use-effects",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "158.0.4370.45",
+        "backend": "D3D11"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release213/performance.json",
+          "sha256": "7aa2fc9068c5e54d6ebf880e5f3315a41e021265fdb9a40727197b1ba38d3431",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release213/hardware-a/report.json",
+          "sha256": "23b043ef4cb2464fd8daef74527c41f6abb4b036eb2f3f9a731e9eafc112e51f",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release213/hardware-b/report.json",
+          "sha256": "a541c087ec4ab38a90dd771eee467804aca0154a56e8f67208b808f02c6685a7",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/first-use-effects/resource-lifecycle/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "first-use-effects",
+      "surface": "resource-lifecycle",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "158.0.4370.45",
+        "backend": "D3D11"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release213/hardware-lifecycle/report.json",
+          "sha256": "edc4d4b08369ef31c3859e4f63ad799d54b5f8a7b9cc0ecbca1c7ce8dbb3be92",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        }
+      ]
+    },
+    {
+      "id": "platform/pc/native-source/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "platform"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release213/assembly.json",
+          "sha256": "94489e90218c0aa120893c597837f39711d53d677f885e7bdf8a1355a5bfbca1",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release213/pc/native-source.json",
+          "sha256": "66e9703866a2682c919106c0223e7e47c9e922ec0b2234836e7903003e3b84d2",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        }
+      ]
+    },
+    {
+      "id": "platform/pc/package-integrity/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "deliver",
+      "status": "passed",
+      "environment": {
+        "device": "platform",
+        "platform": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/release213/pc/proof.json",
+          "kind": "report",
+          "sha256": "065890e410d72d0fa3b96eafe2e6416949f1e998b6fb19ea680970fe616b0be8",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        },
+        {
+          "path": "reports/release213/pc/normal-entry.json",
+          "kind": "report",
+          "sha256": "48eb28f8235a532116dc5437bb03211f5745491fb8549a1f2c2badf9587e4721",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        }
+      ]
+    },
+    {
+      "id": "platform/android/native-source/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "platform"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release213/assembly.json",
+          "sha256": "94489e90218c0aa120893c597837f39711d53d677f885e7bdf8a1355a5bfbca1",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release213/android/native-source.json",
+          "sha256": "e72245eb88aec5a5869187c36edbfd98f7151f342299d3b3e22c8c25f4b4f74b",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        }
+      ]
+    },
+    {
+      "id": "platform/android/package-integrity/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "deliver",
+      "status": "passed",
+      "environment": {
+        "device": "platform",
+        "platform": "android"
+      },
+      "evidence": [
+        {
+          "path": "reports/release213/android/apk-integrity.json",
+          "kind": "report",
+          "sha256": "e5317af907396cafd596b41939032f125117d293f47e7bbafbaf5ef4c69d2095",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        },
+        {
+          "path": "reports/release213/android/apk-touch-entry.json",
+          "kind": "report",
+          "sha256": "5b1e9f6e8c6f3b539f68394ee29d0cb6aaf52763fe16baaad10b57b45e49490a",
+          "runtimeSHA256": "85ca1c9cd032b9bfadaa3a4fb4bc2a561dd124357a828adcabd206669a0ba779"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "电脑性能以当前电脑、Edge D3D11 离线十人固定场景为限；多人集中首次施法仍有长帧，运行数据见 performance.json。",
+    "手机签名、升级与交付后的宿主测试单独记录；无安卓真机帧率或公网对局性能验收。"
+  ],
+  "approvedAt": "2026-12-02T12:50:45.037Z"
+}

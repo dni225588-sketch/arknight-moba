@@ -1,0 +1,2926 @@
+{
+  "schema": 1,
+  "id": "REL-225",
+  "version": "2.1.0",
+  "status": "approved",
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "scope": [
+    {
+      "category": "ui-layout",
+      "targets": [
+        "prts-integration"
+      ],
+      "requirements": [
+        "REL-225-01"
+      ]
+    },
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "interaction-and-battle"
+      ],
+      "requirements": [
+        "REL-225-01a"
+      ]
+    },
+    {
+      "category": "pc-performance",
+      "targets": [
+        "crown216",
+        "laterano216"
+      ],
+      "requirements": [
+        "REL-225-02"
+      ]
+    },
+    {
+      "category": "map",
+      "targets": [
+        "map-selection"
+      ],
+      "requirements": [
+        "REL-225-02a"
+      ]
+    },
+    {
+      "category": "platform",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "requirements": [
+        "REL-225-03",
+        "REL-225-04"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "ui-layout/prts-integration/normal-entry/pc/prts",
+      "category": "ui-layout",
+      "target": "prts-integration",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对首屏、技能池与部署卡，按钮音量可见，禁选可切换技能，PRTS 项含圣城主题补充检查。未发现阻断选择的遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/ui/run3/hall/pc-prts/browser.json",
+          "sha256": "78ffb8e239f3d8341151465b57f74a7ff2cfe0fd03bb22d3d7ff9b4b9fb72a10",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-prts/browser.json",
+          "sha256": "12c659acf933027dc00db6623999aab3bf9495cc97c6002253dfc499bb0fbb00",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/pc-prts/browser.json",
+          "sha256": "c4bf9372ed445707b76c03046baa3eae46005595c8b867dfe97809e17a38939e",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run3/hall/pc-prts/01-hall.png",
+          "sha256": "e31e20465e33193309257bb24c91b809bc7462e103e66487a7ac41a9c368089a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-prts/01-pool.png",
+          "sha256": "e31e20465e33193309257bb24c91b809bc7462e103e66487a7ac41a9c368089a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-prts/03-deployment.png",
+          "sha256": "c03a68f533f97db0e08b4252b9b588c9b12a86063ef9393de0f10f0a8134983c",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/hall/pc-sanctum/browser.json",
+          "sha256": "87aec9b92e84add54fcec23de320f8f7d5bd711fc09c408b312c5d7a6f0b5346",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-sanctum/browser.json",
+          "sha256": "251b26bdb9467751e3a3accc2f33f1336703279723345437e42a1c1c1b302d03",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/hall/pc-sanctum/01-hall.png",
+          "sha256": "77b6a5ed39807b3abfb9620da1c6126281dc64f053285bf73afbd40f894dccfe",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-sanctum/01-pool.png",
+          "sha256": "d45698d84a014dfed52ceb9100fbf5b48247e0e7efd7f3d0a8505e69f3c48990",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-sanctum/03-deployment.png",
+          "sha256": "7a5aa335b1c3946390a9d827b44a3af6f9cd6b0d7c8d0eab7c1b776cf24bc7bf",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/sound/pc-prts/browser.json",
+          "sha256": "41a98e604ddbd30522b4066eb641617721b46b1c67b85d7ff3689e370f40582d",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/browser.json",
+          "sha256": "0eb5311ba7affe4400164d2f9fa1eb685aed9d36b3c7a402ea71cad7aa75c839",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/09-summoners.png",
+          "sha256": "1739a68d16ed53ca1c45787ae1349a4f6a067f07a370c93cfb83f1107cdf8220",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/04-shop.png",
+          "sha256": "d5243f690a47e00e05f7cc2a292cfbde396eed2ac3c033802f1b91b4aacf9fbc",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/12-return.png",
+          "sha256": "b17ad59d44d855bf3bb24abf7b68e1bbfe12ab54e947db2c8def59e8b0466f40",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/prts-integration/normal-entry/pc/industrial",
+      "category": "ui-layout",
+      "target": "prts-integration",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对首屏、技能池与部署卡，按钮音量可见，禁选可切换技能，PRTS 项含圣城主题补充检查。未发现阻断选择的遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/ui/run3/hall/pc-industrial/browser.json",
+          "sha256": "c3de09ce12569c8b056759cb65783df3d18b478aab6640e55cb3beb5cf3b1703",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-industrial/browser.json",
+          "sha256": "853040e3875589d3536423412dfea6a95b162a31854eb2da4d323a27ecedca2a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/pc-prts/browser.json",
+          "sha256": "c4bf9372ed445707b76c03046baa3eae46005595c8b867dfe97809e17a38939e",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run3/hall/pc-industrial/01-hall.png",
+          "sha256": "413f6d0bc547a768046537020595d7ee215b699c87f798a565f88be726be43f5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-industrial/01-pool.png",
+          "sha256": "78f63fe83ddd4a5f8d7f30a4aa919946d478a06aa3ba235c58c562bd4ae89b69",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-industrial/03-deployment.png",
+          "sha256": "ae31a893433edbc148b1041627280cbd8560398b3a8bccacf4a079bd2d944a7e",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/prts-integration/normal-entry/pc/champion",
+      "category": "ui-layout",
+      "target": "prts-integration",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对首屏、技能池与部署卡，按钮音量可见，禁选可切换技能，PRTS 项含圣城主题补充检查。未发现阻断选择的遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/ui/run3/hall/pc-champion/browser.json",
+          "sha256": "99d8fe7f69f0827f60c5e28362ea82a5407e7355310bda1ca7db2cc3bdfab780",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-champion/browser.json",
+          "sha256": "b4112209f40572f9afdc162b429c921bae696aa75cba8ce4b981acf88ef6edb6",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/pc-prts/browser.json",
+          "sha256": "c4bf9372ed445707b76c03046baa3eae46005595c8b867dfe97809e17a38939e",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run3/hall/pc-champion/01-hall.png",
+          "sha256": "31fc811ea6e6a358bb80e34ea670999b02bc6abc0d546f1ccccb36e96f9f581a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-champion/01-pool.png",
+          "sha256": "31fc811ea6e6a358bb80e34ea670999b02bc6abc0d546f1ccccb36e96f9f581a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-champion/03-deployment.png",
+          "sha256": "725c022e058a82521bceb481a2790739e70501126d7f0079a0ac9fadbc5b11cb",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/prts-integration/normal-entry/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "prts-integration",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对首屏、技能池与部署卡，按钮音量可见，禁选可切换技能，PRTS 项含圣城主题补充检查。横屏名称条覆盖部分底色，七图可辨认，触控命中。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/ui/run1/hall/mobile-prts/browser.json",
+          "sha256": "074ab9da228fb0393ed002247174cac32d91efd1118c5346526ab28607ff2cbd",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-prts/browser.json",
+          "sha256": "f3346d5185a0ebe34818dbf8c81be2fdd7d4efd2cd22bc6987ed1a97200ccef3",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/mobile-prts/browser.json",
+          "sha256": "ea860db742f18ca9c1a6656a2f3cc29e9ee59761fda9b2003b01017650f6fe7a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/hall/mobile-prts/01-hall.png",
+          "sha256": "ecb4da71db47ffda649b6e55272908ea1dcc46f62849344ce6d90c98817f8629",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-prts/01-pool.png",
+          "sha256": "50d3120aa63bb92a72a48b7a80a11369147cefe61c633ec8b7d95cbd335cee63",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-prts/03-deployment.png",
+          "sha256": "e7ea4039b34d9422eef02dff220e47ea1457fd1f4b0d0b93eaf30842eb81bcac",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/hall/mobile-sanctum/browser.json",
+          "sha256": "c2840fe52561afca6fa246f7f95d33b891290d84893dafdf15d02c49f0a7bcd7",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-sanctum/browser.json",
+          "sha256": "02e360965d0436fe56641cda343e1bba173c8911d687d521d3c13bab23836051",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/hall/mobile-sanctum/01-hall.png",
+          "sha256": "3f8f6e2df8c9a31fe9d3786bb04c537bed6846e3d6a0a46016d0233a554a5cef",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-sanctum/01-pool.png",
+          "sha256": "489c08215f0135405640effa3d5a55c020bdd976cfc7b6957c517282c427ce02",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-sanctum/03-deployment.png",
+          "sha256": "a04c2bc0655fff446e8f8c889a6775ae879d85c041df69297343552c7eaf0e92",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/sound/mobile-prts/browser.json",
+          "sha256": "4db7c76c1faa8f4156f49d35c0bdbdb45b8a4b95a63630e48cca334e5eed93b1",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/browser.json",
+          "sha256": "847c500d3f22441f2312966579e126da46429f24f7df6d5ac56cf38217aabd8f",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/09-summoners.png",
+          "sha256": "3dfd47ce4decc42f6b4df6f85462a11c011b3b946bc9ad0e18631bf37da1f7fa",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/04-shop.png",
+          "sha256": "9916de234482cc2b33307cd1c10745cacec813c17e4c9036180c3cdc7214922e",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/12-return.png",
+          "sha256": "b353fbd91baf10f14de9d8bd0c3e76af51660c3b41d730688dc08f92134cd9c0",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/prts-integration/normal-entry/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "prts-integration",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对首屏、技能池与部署卡，按钮音量可见，禁选可切换技能，PRTS 项含圣城主题补充检查。横屏名称条覆盖部分底色，七图可辨认，触控命中。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/ui/run1/hall/mobile-industrial/browser.json",
+          "sha256": "6d278b06003f8a3484eb37cd72c214a97224a3cf09fedecc6a6c0317cb26cc10",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-industrial/browser.json",
+          "sha256": "e9d22a4696856fa3552401ec5818a3acb46f8b6dbcd08d3478e21a7e985beeba",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/mobile-prts/browser.json",
+          "sha256": "ea860db742f18ca9c1a6656a2f3cc29e9ee59761fda9b2003b01017650f6fe7a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/hall/mobile-industrial/01-hall.png",
+          "sha256": "32d63e172a3c6e274e0dedae84b26355897b46c07c81cd1b55df1d736924202b",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-industrial/01-pool.png",
+          "sha256": "00ca154df0bc133ff3062680a5aff81a3bd36a74a42b34f13744f4e89bb002b5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-industrial/03-deployment.png",
+          "sha256": "f7bb30291d4920a3cfe872709966d63c392d901562b3b4c43ba33bbbd1d0725a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/prts-integration/normal-entry/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "prts-integration",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对首屏、技能池与部署卡，按钮音量可见，禁选可切换技能，PRTS 项含圣城主题补充检查。横屏名称条覆盖部分底色，七图可辨认，触控命中。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/ui/run1/hall/mobile-champion/browser.json",
+          "sha256": "158b790ae63d627c878e7844089071f63072eb4c188e8ec02097a0f6505e3638",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-champion/browser.json",
+          "sha256": "72ac907a4432aaeab68c163f3eeba6236792711b0749cf0da5a1e60d3241515b",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/mobile-prts/browser.json",
+          "sha256": "ea860db742f18ca9c1a6656a2f3cc29e9ee59761fda9b2003b01017650f6fe7a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/hall/mobile-champion/01-hall.png",
+          "sha256": "da6ee963d42640bb844b2cef11f39a48570cc6604352483506ae37b7b1a8d72d",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-champion/01-pool.png",
+          "sha256": "aef09016a9c2fba6b079f1bab3b1ddc7f8a4c372e7412287d2cfcc39059457e3",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-champion/03-deployment.png",
+          "sha256": "560b1697a1c3e2d6da12091268e5064f55a305455ddbc2a70b971ebf74cd7cfd",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/prts-integration/scale-and-overlap/pc/prts",
+      "category": "ui-layout",
+      "target": "prts-integration",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对首屏、技能池与部署卡，按钮音量可见，禁选可切换技能，PRTS 项含圣城主题补充检查。未发现阻断选择的遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/ui/run3/hall/pc-prts/browser.json",
+          "sha256": "78ffb8e239f3d8341151465b57f74a7ff2cfe0fd03bb22d3d7ff9b4b9fb72a10",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-prts/browser.json",
+          "sha256": "12c659acf933027dc00db6623999aab3bf9495cc97c6002253dfc499bb0fbb00",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/pc-prts/browser.json",
+          "sha256": "c4bf9372ed445707b76c03046baa3eae46005595c8b867dfe97809e17a38939e",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/pc-prts/prts.png",
+          "sha256": "c572e1198d220994b65c884865397a344a6c84a7d309cf344c37efb23c8e402b",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-prts/07-draft-custom.png",
+          "sha256": "a8706d46aa83fe0b53261881dc8847913c4cfc56b88c8064e9ab8d9185ad19ff",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-prts/01-pool.png",
+          "sha256": "e31e20465e33193309257bb24c91b809bc7462e103e66487a7ac41a9c368089a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/hall/pc-sanctum/browser.json",
+          "sha256": "87aec9b92e84add54fcec23de320f8f7d5bd711fc09c408b312c5d7a6f0b5346",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-sanctum/browser.json",
+          "sha256": "251b26bdb9467751e3a3accc2f33f1336703279723345437e42a1c1c1b302d03",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/pc-prts/sanctum.png",
+          "sha256": "6e15de6ed334398537246b587b4c063a9c77ba567c92593ac6e01a1ded4767ad",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-sanctum/07-draft-custom.png",
+          "sha256": "7093e69fcc3088d0ced018418ecad101bd057677b8aa464617d6ed28b67fca82",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-sanctum/01-pool.png",
+          "sha256": "d45698d84a014dfed52ceb9100fbf5b48247e0e7efd7f3d0a8505e69f3c48990",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/sound/pc-prts/browser.json",
+          "sha256": "41a98e604ddbd30522b4066eb641617721b46b1c67b85d7ff3689e370f40582d",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/browser.json",
+          "sha256": "0eb5311ba7affe4400164d2f9fa1eb685aed9d36b3c7a402ea71cad7aa75c839",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/09-summoners.png",
+          "sha256": "1739a68d16ed53ca1c45787ae1349a4f6a067f07a370c93cfb83f1107cdf8220",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/04-shop.png",
+          "sha256": "d5243f690a47e00e05f7cc2a292cfbde396eed2ac3c033802f1b91b4aacf9fbc",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/12-return.png",
+          "sha256": "b17ad59d44d855bf3bb24abf7b68e1bbfe12ab54e947db2c8def59e8b0466f40",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/prts-integration/scale-and-overlap/pc/industrial",
+      "category": "ui-layout",
+      "target": "prts-integration",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对首屏、技能池与部署卡，按钮音量可见，禁选可切换技能，PRTS 项含圣城主题补充检查。未发现阻断选择的遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/ui/run3/hall/pc-industrial/browser.json",
+          "sha256": "c3de09ce12569c8b056759cb65783df3d18b478aab6640e55cb3beb5cf3b1703",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-industrial/browser.json",
+          "sha256": "853040e3875589d3536423412dfea6a95b162a31854eb2da4d323a27ecedca2a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/pc-prts/browser.json",
+          "sha256": "c4bf9372ed445707b76c03046baa3eae46005595c8b867dfe97809e17a38939e",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/pc-prts/industrial.png",
+          "sha256": "40641844ef0762afeb79225ef3330900e4227c36c928c5b4320059e3d8ceaff4",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-industrial/07-draft-custom.png",
+          "sha256": "af1a7e8d1f1350e953d5ef62c196e51e0c7aca8aaf841596dd6c908d9bad83f8",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-industrial/01-pool.png",
+          "sha256": "78f63fe83ddd4a5f8d7f30a4aa919946d478a06aa3ba235c58c562bd4ae89b69",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/prts-integration/scale-and-overlap/pc/champion",
+      "category": "ui-layout",
+      "target": "prts-integration",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对首屏、技能池与部署卡，按钮音量可见，禁选可切换技能，PRTS 项含圣城主题补充检查。未发现阻断选择的遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/ui/run3/hall/pc-champion/browser.json",
+          "sha256": "99d8fe7f69f0827f60c5e28362ea82a5407e7355310bda1ca7db2cc3bdfab780",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-champion/browser.json",
+          "sha256": "b4112209f40572f9afdc162b429c921bae696aa75cba8ce4b981acf88ef6edb6",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/pc-prts/browser.json",
+          "sha256": "c4bf9372ed445707b76c03046baa3eae46005595c8b867dfe97809e17a38939e",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/pc-prts/champion.png",
+          "sha256": "3ffa88c60d810f7bfa7aa76880fe3dcc5e1ef95511f681922464c95c54b6fc0e",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-champion/07-draft-custom.png",
+          "sha256": "28c55d453c680c299e0fd1c2637bd8e57ca953b4b0fe8eb88228a08c668fa01f",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-champion/01-pool.png",
+          "sha256": "31fc811ea6e6a358bb80e34ea670999b02bc6abc0d546f1ccccb36e96f9f581a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/prts-integration/scale-and-overlap/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "prts-integration",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对首屏、技能池与部署卡，按钮音量可见，禁选可切换技能，PRTS 项含圣城主题补充检查。横屏名称条覆盖部分底色，七图可辨认，触控命中。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/ui/run1/hall/mobile-prts/browser.json",
+          "sha256": "074ab9da228fb0393ed002247174cac32d91efd1118c5346526ab28607ff2cbd",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-prts/browser.json",
+          "sha256": "f3346d5185a0ebe34818dbf8c81be2fdd7d4efd2cd22bc6987ed1a97200ccef3",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/mobile-prts/browser.json",
+          "sha256": "ea860db742f18ca9c1a6656a2f3cc29e9ee59761fda9b2003b01017650f6fe7a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/mobile-prts/prts.png",
+          "sha256": "1465698431fe3914f6fcc5aaf20d538b4c92525b0f3042ef8fc6fdd6f29bbe08",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-prts/07-draft-custom.png",
+          "sha256": "69fe954c5d51dbe268aa3ffa0fe261dc15f1553656dd74ac7973182e65b84a7a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-prts/01-pool.png",
+          "sha256": "50d3120aa63bb92a72a48b7a80a11369147cefe61c633ec8b7d95cbd335cee63",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/hall/mobile-sanctum/browser.json",
+          "sha256": "c2840fe52561afca6fa246f7f95d33b891290d84893dafdf15d02c49f0a7bcd7",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-sanctum/browser.json",
+          "sha256": "02e360965d0436fe56641cda343e1bba173c8911d687d521d3c13bab23836051",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/mobile-prts/sanctum.png",
+          "sha256": "ce9991d9182d903f300eed7d50e0fd233e71c92333dec2a30a840d647766b64e",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-sanctum/07-draft-custom.png",
+          "sha256": "b7e491bc2e385794337f0c51b24164a5707499015831481718c68b1e40c954d5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-sanctum/01-pool.png",
+          "sha256": "489c08215f0135405640effa3d5a55c020bdd976cfc7b6957c517282c427ce02",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/sound/mobile-prts/browser.json",
+          "sha256": "4db7c76c1faa8f4156f49d35c0bdbdb45b8a4b95a63630e48cca334e5eed93b1",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/browser.json",
+          "sha256": "847c500d3f22441f2312966579e126da46429f24f7df6d5ac56cf38217aabd8f",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/09-summoners.png",
+          "sha256": "3dfd47ce4decc42f6b4df6f85462a11c011b3b946bc9ad0e18631bf37da1f7fa",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/04-shop.png",
+          "sha256": "9916de234482cc2b33307cd1c10745cacec813c17e4c9036180c3cdc7214922e",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/12-return.png",
+          "sha256": "b353fbd91baf10f14de9d8bd0c3e76af51660c3b41d730688dc08f92134cd9c0",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/prts-integration/scale-and-overlap/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "prts-integration",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对首屏、技能池与部署卡，按钮音量可见，禁选可切换技能，PRTS 项含圣城主题补充检查。横屏名称条覆盖部分底色，七图可辨认，触控命中。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/ui/run1/hall/mobile-industrial/browser.json",
+          "sha256": "6d278b06003f8a3484eb37cd72c214a97224a3cf09fedecc6a6c0317cb26cc10",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-industrial/browser.json",
+          "sha256": "e9d22a4696856fa3552401ec5818a3acb46f8b6dbcd08d3478e21a7e985beeba",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/mobile-prts/browser.json",
+          "sha256": "ea860db742f18ca9c1a6656a2f3cc29e9ee59761fda9b2003b01017650f6fe7a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/mobile-prts/industrial.png",
+          "sha256": "6bb0e402957ac0d894165a7c8d148d01d71d40c8bb83cb6542dc765678468ae8",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-industrial/07-draft-custom.png",
+          "sha256": "83ae0890113989653b4d8b6985225651cf2b26921d868b73c52cb9d2df6567f6",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-industrial/01-pool.png",
+          "sha256": "00ca154df0bc133ff3062680a5aff81a3bd36a74a42b34f13744f4e89bb002b5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/prts-integration/scale-and-overlap/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "prts-integration",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "核对首屏、技能池与部署卡，按钮音量可见，禁选可切换技能，PRTS 项含圣城主题补充检查。横屏名称条覆盖部分底色，七图可辨认，触控命中。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/ui/run1/hall/mobile-champion/browser.json",
+          "sha256": "158b790ae63d627c878e7844089071f63072eb4c188e8ec02097a0f6505e3638",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-champion/browser.json",
+          "sha256": "72ac907a4432aaeab68c163f3eeba6236792711b0749cf0da5a1e60d3241515b",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/mobile-prts/browser.json",
+          "sha256": "ea860db742f18ca9c1a6656a2f3cc29e9ee59761fda9b2003b01017650f6fe7a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/mobile-prts/champion.png",
+          "sha256": "86bf8a1f21827bc0302dd2fdfe1295abe64834f9005e5cb18d31f17c757d19ee",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-champion/07-draft-custom.png",
+          "sha256": "fdecfb77c7f4b92fe7578fdb6760d968f6db2f2bb2c541849244d5c0d04c9362",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-champion/01-pool.png",
+          "sha256": "aef09016a9c2fba6b079f1bab3b1ddc7f8a4c372e7412287d2cfcc39059457e3",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/prts-integration/keyboard-and-touch/pc/prts",
+      "category": "ui-layout",
+      "target": "prts-integration",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/ui/run3/hall/pc-prts/browser.json",
+          "sha256": "78ffb8e239f3d8341151465b57f74a7ff2cfe0fd03bb22d3d7ff9b4b9fb72a10",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-prts/browser.json",
+          "sha256": "12c659acf933027dc00db6623999aab3bf9495cc97c6002253dfc499bb0fbb00",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/pc-prts/browser.json",
+          "sha256": "c4bf9372ed445707b76c03046baa3eae46005595c8b867dfe97809e17a38939e",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/hall/pc-sanctum/browser.json",
+          "sha256": "87aec9b92e84add54fcec23de320f8f7d5bd711fc09c408b312c5d7a6f0b5346",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-sanctum/browser.json",
+          "sha256": "251b26bdb9467751e3a3accc2f33f1336703279723345437e42a1c1c1b302d03",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/sound/pc-prts/browser.json",
+          "sha256": "41a98e604ddbd30522b4066eb641617721b46b1c67b85d7ff3689e370f40582d",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/browser.json",
+          "sha256": "0eb5311ba7affe4400164d2f9fa1eb685aed9d36b3c7a402ea71cad7aa75c839",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/09-summoners.png",
+          "sha256": "1739a68d16ed53ca1c45787ae1349a4f6a067f07a370c93cfb83f1107cdf8220",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/04-shop.png",
+          "sha256": "d5243f690a47e00e05f7cc2a292cfbde396eed2ac3c033802f1b91b4aacf9fbc",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/12-return.png",
+          "sha256": "b17ad59d44d855bf3bb24abf7b68e1bbfe12ab54e947db2c8def59e8b0466f40",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/prts-integration/keyboard-and-touch/pc/industrial",
+      "category": "ui-layout",
+      "target": "prts-integration",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/ui/run3/hall/pc-industrial/browser.json",
+          "sha256": "c3de09ce12569c8b056759cb65783df3d18b478aab6640e55cb3beb5cf3b1703",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-industrial/browser.json",
+          "sha256": "853040e3875589d3536423412dfea6a95b162a31854eb2da4d323a27ecedca2a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/pc-prts/browser.json",
+          "sha256": "c4bf9372ed445707b76c03046baa3eae46005595c8b867dfe97809e17a38939e",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/prts-integration/keyboard-and-touch/pc/champion",
+      "category": "ui-layout",
+      "target": "prts-integration",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/ui/run3/hall/pc-champion/browser.json",
+          "sha256": "99d8fe7f69f0827f60c5e28362ea82a5407e7355310bda1ca7db2cc3bdfab780",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-champion/browser.json",
+          "sha256": "b4112209f40572f9afdc162b429c921bae696aa75cba8ce4b981acf88ef6edb6",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/pc-prts/browser.json",
+          "sha256": "c4bf9372ed445707b76c03046baa3eae46005595c8b867dfe97809e17a38939e",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/prts-integration/keyboard-and-touch/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "prts-integration",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/ui/run1/hall/mobile-prts/browser.json",
+          "sha256": "074ab9da228fb0393ed002247174cac32d91efd1118c5346526ab28607ff2cbd",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-prts/browser.json",
+          "sha256": "f3346d5185a0ebe34818dbf8c81be2fdd7d4efd2cd22bc6987ed1a97200ccef3",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/mobile-prts/browser.json",
+          "sha256": "ea860db742f18ca9c1a6656a2f3cc29e9ee59761fda9b2003b01017650f6fe7a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/hall/mobile-sanctum/browser.json",
+          "sha256": "c2840fe52561afca6fa246f7f95d33b891290d84893dafdf15d02c49f0a7bcd7",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-sanctum/browser.json",
+          "sha256": "02e360965d0436fe56641cda343e1bba173c8911d687d521d3c13bab23836051",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/sound/mobile-prts/browser.json",
+          "sha256": "4db7c76c1faa8f4156f49d35c0bdbdb45b8a4b95a63630e48cca334e5eed93b1",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/browser.json",
+          "sha256": "847c500d3f22441f2312966579e126da46429f24f7df6d5ac56cf38217aabd8f",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/09-summoners.png",
+          "sha256": "3dfd47ce4decc42f6b4df6f85462a11c011b3b946bc9ad0e18631bf37da1f7fa",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/04-shop.png",
+          "sha256": "9916de234482cc2b33307cd1c10745cacec813c17e4c9036180c3cdc7214922e",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/12-return.png",
+          "sha256": "b353fbd91baf10f14de9d8bd0c3e76af51660c3b41d730688dc08f92134cd9c0",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/prts-integration/keyboard-and-touch/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "prts-integration",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/ui/run1/hall/mobile-industrial/browser.json",
+          "sha256": "6d278b06003f8a3484eb37cd72c214a97224a3cf09fedecc6a6c0317cb26cc10",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-industrial/browser.json",
+          "sha256": "e9d22a4696856fa3552401ec5818a3acb46f8b6dbcd08d3478e21a7e985beeba",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/mobile-prts/browser.json",
+          "sha256": "ea860db742f18ca9c1a6656a2f3cc29e9ee59761fda9b2003b01017650f6fe7a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/prts-integration/keyboard-and-touch/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "prts-integration",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/ui/run1/hall/mobile-champion/browser.json",
+          "sha256": "158b790ae63d627c878e7844089071f63072eb4c188e8ec02097a0f6505e3638",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-champion/browser.json",
+          "sha256": "72ac907a4432aaeab68c163f3eeba6236792711b0749cf0da5a1e60d3241515b",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/mobile-prts/browser.json",
+          "sha256": "ea860db742f18ca9c1a6656a2f3cc29e9ee59761fda9b2003b01017650f6fe7a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/interaction-and-battle/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "interaction-and-battle",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "新约能天使普通攻击的定点分帧抽查，攻击起手生成发射粒子。训练操作另外检查，未声称全干员逐技能验收。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/shot-pc-c/report.json",
+          "sha256": "3cfbd45824a0c9d8c860d28337b76654a3ab0a6d360cafdbec14de15f95dcb05",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/shot-pc-c/frame-2.png",
+          "sha256": "221d78c1af4778db4a788a61b148f00238cac03f6608f1f679be752231357753",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image",
+          "payloadSHA256": "4d7ee392b9a4e049c462cfac43f480fe6623d7ab0a9f19591091f0143ec72225"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/browser.json",
+          "sha256": "0eb5311ba7affe4400164d2f9fa1eb685aed9d36b3c7a402ea71cad7aa75c839",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/10-held.png",
+          "sha256": "b8ee40dc583a15d2b4f43c51b2eaa7b960e4387270d36c62103367eb775eafca",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/interaction-and-battle/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "interaction-and-battle",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "新约能天使普通攻击的定点分帧抽查，攻击起手生成发射粒子。训练操作另外检查，未声称全干员逐技能验收。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/shot-mobile-c/report.json",
+          "sha256": "b35866e135e3c46988440b01b51cf8d151090ab7e70026ffaffecc1848c29052",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/shot-mobile-c/frame-2.png",
+          "sha256": "02fe2860878d25aec1c5fc4740a61fead8b55d252b4e2514f72ad906baa9b8cb",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image",
+          "payloadSHA256": "4d7ee392b9a4e049c462cfac43f480fe6623d7ab0a9f19591091f0143ec72225"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/browser.json",
+          "sha256": "847c500d3f22441f2312966579e126da46429f24f7df6d5ac56cf38217aabd8f",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/10-held.png",
+          "sha256": "0f6c6f916a864760cc853c328cc54e2112938792682fd292010a5b7997acbe25",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/interaction-and-battle/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "interaction-and-battle",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "新约能天使普通攻击的定点分帧抽查，投射物在两者之间沿目标方向推进。训练操作另外检查，未声称全干员逐技能验收。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/shot-pc-c/report.json",
+          "sha256": "3cfbd45824a0c9d8c860d28337b76654a3ab0a6d360cafdbec14de15f95dcb05",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/shot-pc-c/frame-3.png",
+          "sha256": "07220118de576b75ffc7dd069544d2a53af4b723441f4f7afbdccd3896e017f4",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image",
+          "payloadSHA256": "4d7ee392b9a4e049c462cfac43f480fe6623d7ab0a9f19591091f0143ec72225"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/browser.json",
+          "sha256": "0eb5311ba7affe4400164d2f9fa1eb685aed9d36b3c7a402ea71cad7aa75c839",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/10-held.png",
+          "sha256": "b8ee40dc583a15d2b4f43c51b2eaa7b960e4387270d36c62103367eb775eafca",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/interaction-and-battle/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "interaction-and-battle",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "新约能天使普通攻击的定点分帧抽查，投射物在两者之间沿目标方向推进。训练操作另外检查，未声称全干员逐技能验收。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/shot-mobile-c/report.json",
+          "sha256": "b35866e135e3c46988440b01b51cf8d151090ab7e70026ffaffecc1848c29052",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/shot-mobile-c/frame-3.png",
+          "sha256": "1ba75c9c706b49cada21bc1a29bb44a1b539e8b3c27cce63541e23f0852c8811",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image",
+          "payloadSHA256": "4d7ee392b9a4e049c462cfac43f480fe6623d7ab0a9f19591091f0143ec72225"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/browser.json",
+          "sha256": "847c500d3f22441f2312966579e126da46429f24f7df6d5ac56cf38217aabd8f",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/10-held.png",
+          "sha256": "0f6c6f916a864760cc853c328cc54e2112938792682fd292010a5b7997acbe25",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/interaction-and-battle/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "interaction-and-battle",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "新约能天使普通攻击的定点分帧抽查，命中阶段扣血且投射物消失。训练操作另外检查，未声称全干员逐技能验收。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/shot-pc-c/report.json",
+          "sha256": "3cfbd45824a0c9d8c860d28337b76654a3ab0a6d360cafdbec14de15f95dcb05",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/shot-pc-c/frame-5.png",
+          "sha256": "a677e2146cb2c135fea2684bf6adf118aae7ed59a65119d18a4cb4ba931924e9",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image",
+          "payloadSHA256": "4d7ee392b9a4e049c462cfac43f480fe6623d7ab0a9f19591091f0143ec72225"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/browser.json",
+          "sha256": "0eb5311ba7affe4400164d2f9fa1eb685aed9d36b3c7a402ea71cad7aa75c839",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/10-held.png",
+          "sha256": "b8ee40dc583a15d2b4f43c51b2eaa7b960e4387270d36c62103367eb775eafca",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/interaction-and-battle/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "interaction-and-battle",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "新约能天使普通攻击的定点分帧抽查，命中阶段扣血且投射物消失。训练操作另外检查，未声称全干员逐技能验收。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/shot-mobile-c/report.json",
+          "sha256": "b35866e135e3c46988440b01b51cf8d151090ab7e70026ffaffecc1848c29052",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/shot-mobile-c/frame-5.png",
+          "sha256": "419c698ae9b0bbb3d5feac1bd4f2b26de3864ef2971f33e90ea1c314983bf9c7",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image",
+          "payloadSHA256": "4d7ee392b9a4e049c462cfac43f480fe6623d7ab0a9f19591091f0143ec72225"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/browser.json",
+          "sha256": "847c500d3f22441f2312966579e126da46429f24f7df6d5ac56cf38217aabd8f",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/10-held.png",
+          "sha256": "0f6c6f916a864760cc853c328cc54e2112938792682fd292010a5b7997acbe25",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/interaction-and-battle/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "interaction-and-battle",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "新约能天使普通攻击的定点分帧抽查，目标处于攻击方向，命中点与目标坐标一致。训练操作另外检查，未声称全干员逐技能验收。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/shot-pc-c/report.json",
+          "sha256": "3cfbd45824a0c9d8c860d28337b76654a3ab0a6d360cafdbec14de15f95dcb05",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/shot-pc-c/frame-4.png",
+          "sha256": "313edcd43ff427d92ef20c5c4197b0ca1b7af7cbc4c14b5a73eb981f69a85403",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image",
+          "payloadSHA256": "4d7ee392b9a4e049c462cfac43f480fe6623d7ab0a9f19591091f0143ec72225"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/browser.json",
+          "sha256": "0eb5311ba7affe4400164d2f9fa1eb685aed9d36b3c7a402ea71cad7aa75c839",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/10-held.png",
+          "sha256": "b8ee40dc583a15d2b4f43c51b2eaa7b960e4387270d36c62103367eb775eafca",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/interaction-and-battle/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "interaction-and-battle",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "新约能天使普通攻击的定点分帧抽查，目标处于攻击方向，命中点与目标坐标一致。训练操作另外检查，未声称全干员逐技能验收。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/shot-mobile-c/report.json",
+          "sha256": "b35866e135e3c46988440b01b51cf8d151090ab7e70026ffaffecc1848c29052",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/shot-mobile-c/frame-4.png",
+          "sha256": "8cc68714580f8d8702d6093b58e68025e4f7beb2ef074530dcc807fbb51e72fd",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image",
+          "payloadSHA256": "4d7ee392b9a4e049c462cfac43f480fe6623d7ab0a9f19591091f0143ec72225"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/browser.json",
+          "sha256": "847c500d3f22441f2312966579e126da46429f24f7df6d5ac56cf38217aabd8f",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/10-held.png",
+          "sha256": "0f6c6f916a864760cc853c328cc54e2112938792682fd292010a5b7997acbe25",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/interaction-and-battle/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "interaction-and-battle",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "method": "audio",
+        "by": "Codex",
+        "note": "试听两端主界面配乐、菜单及确认短音和战斗按键的实际旁路回录。主旋律和短音可辨，战斗按住与释放未重复触发。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/ui/run1/buttons/pc-prts/browser.json",
+          "sha256": "c4bf9372ed445707b76c03046baa3eae46005595c8b867dfe97809e17a38939e",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/pc-prts/buttons.wav",
+          "sha256": "9ee67f2b33ba0f32b6566105d6a687b46045aaed48f607f7c5c25955d603d8f3",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "audio"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-prts/browser.json",
+          "sha256": "12c659acf933027dc00db6623999aab3bf9495cc97c6002253dfc499bb0fbb00",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/pc-prts/confirm.wav",
+          "sha256": "5eebdb3b48834c439d1a4179a0575f6cadd49053fbff1ecdb8ad60f94e94c451",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "audio"
+        },
+        {
+          "path": "reports/rel225/ui/run1/sound/pc-prts/browser.json",
+          "sha256": "41a98e604ddbd30522b4066eb641617721b46b1c67b85d7ff3689e370f40582d",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/sound/pc-prts/main.wav",
+          "sha256": "053ba9fea9673ff4960794a47eaf0ccef35e76e040c88ec0c86aa1f039a95c9d",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "audio"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/browser.json",
+          "sha256": "0eb5311ba7affe4400164d2f9fa1eb685aed9d36b3c7a402ea71cad7aa75c839",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/combat.wav",
+          "sha256": "fe1fbc23821c08f6c3127d5b6dd47bfef3f90152c82cdec4f752dbb36952db93",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "audio"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/interaction-and-battle/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "interaction-and-battle",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "method": "audio",
+        "by": "Codex",
+        "note": "试听两端主界面配乐、菜单及确认短音和战斗按键的实际旁路回录。主旋律和短音可辨，战斗按住与释放未重复触发。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/ui/run1/buttons/mobile-prts/browser.json",
+          "sha256": "ea860db742f18ca9c1a6656a2f3cc29e9ee59761fda9b2003b01017650f6fe7a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/buttons/mobile-prts/buttons.wav",
+          "sha256": "424147114b4473a3cb1182da9224914ba891e5fce1c2cc74512153b4930cb789",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "audio"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-prts/browser.json",
+          "sha256": "f3346d5185a0ebe34818dbf8c81be2fdd7d4efd2cd22bc6987ed1a97200ccef3",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/icons/mobile-prts/confirm.wav",
+          "sha256": "14e68eb297ab51d3d6a801150f28b2b709b4080e2e9a1a69f5b1041533ecfd95",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "audio"
+        },
+        {
+          "path": "reports/rel225/ui/run1/sound/mobile-prts/browser.json",
+          "sha256": "4db7c76c1faa8f4156f49d35c0bdbdb45b8a4b95a63630e48cca334e5eed93b1",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/sound/mobile-prts/main.wav",
+          "sha256": "2627724af6d667f077a6dbfbf0e01892fb53b05c5c3279b8f2530b766c286e62",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "audio"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/browser.json",
+          "sha256": "847c500d3f22441f2312966579e126da46429f24f7df6d5ac56cf38217aabd8f",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/combat.wav",
+          "sha256": "b4b9004fdac484b4f56c6eef78ff1b6a540ee4a7ba6f5e26a46660052908b0cf",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "audio"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/interaction-and-battle/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "interaction-and-battle",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/ui/run1/buttons/pc-prts/browser.json",
+          "sha256": "c4bf9372ed445707b76c03046baa3eae46005595c8b867dfe97809e17a38939e",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/browser.json",
+          "sha256": "0eb5311ba7affe4400164d2f9fa1eb685aed9d36b3c7a402ea71cad7aa75c839",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/shot-pc-c/report.json",
+          "sha256": "3cfbd45824a0c9d8c860d28337b76654a3ab0a6d360cafdbec14de15f95dcb05",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/shot-pc-c/frame-11.png",
+          "sha256": "c68f743b2d8c14b557a3b35d171daf435a803c36b1d36329ec616f9777fbcd11",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image",
+          "payloadSHA256": "4d7ee392b9a4e049c462cfac43f480fe6623d7ab0a9f19591091f0143ec72225"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/interaction-and-battle/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "interaction-and-battle",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/ui/run1/buttons/mobile-prts/browser.json",
+          "sha256": "ea860db742f18ca9c1a6656a2f3cc29e9ee59761fda9b2003b01017650f6fe7a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/browser.json",
+          "sha256": "847c500d3f22441f2312966579e126da46429f24f7df6d5ac56cf38217aabd8f",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/shot-mobile-c/report.json",
+          "sha256": "b35866e135e3c46988440b01b51cf8d151090ab7e70026ffaffecc1848c29052",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/shot-mobile-c/frame-11.png",
+          "sha256": "0161459b2bb3dccc1895e447a57d1144010c3d7e8f5d3a1f06bb3b743454518a",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image",
+          "payloadSHA256": "4d7ee392b9a4e049c462cfac43f480fe6623d7ab0a9f19591091f0143ec72225"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/crown216/opening-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "crown216",
+      "surface": "opening-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "159.0.4402.55",
+        "backend": "D3D11"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf217/bench/rel225-c1/report.json",
+          "sha256": "ff4d208c8158a24187ace7baa011fe9732163a7911906336a9ee5c3f200d739b",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-cc-b/report.json",
+          "sha256": "c767fb6412c5be4f6069e222246e27b2d839648c554175de3b89ae2945c8a7e7",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-cc-b/match.png",
+          "sha256": "3d883dcc609b3a5a975e98463825149a42f9bd130be7ac72862bd2eb53e10c36",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/perf217/bench/rel225-c1/match.png",
+          "sha256": "f3ad9c6a9d6704abc25d2ad28639e16f1e0126807bd10aad51dc6d6e03191c45",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/crown216/walking-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "crown216",
+      "surface": "walking-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "159.0.4402.55",
+        "backend": "D3D11"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf217/bench/rel225-c1/report.json",
+          "sha256": "ff4d208c8158a24187ace7baa011fe9732163a7911906336a9ee5c3f200d739b",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-cc-b/report.json",
+          "sha256": "c767fb6412c5be4f6069e222246e27b2d839648c554175de3b89ae2945c8a7e7",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-cc-b/match.png",
+          "sha256": "3d883dcc609b3a5a975e98463825149a42f9bd130be7ac72862bd2eb53e10c36",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/perf217/bench/rel225-c1/match.png",
+          "sha256": "f3ad9c6a9d6704abc25d2ad28639e16f1e0126807bd10aad51dc6d6e03191c45",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/crown216/first-use-effects/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "crown216",
+      "surface": "first-use-effects",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "159.0.4402.55",
+        "backend": "D3D11"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf217/bench/rel225-c1/report.json",
+          "sha256": "ff4d208c8158a24187ace7baa011fe9732163a7911906336a9ee5c3f200d739b",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-cc-b/report.json",
+          "sha256": "c767fb6412c5be4f6069e222246e27b2d839648c554175de3b89ae2945c8a7e7",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-cc-b/match.png",
+          "sha256": "3d883dcc609b3a5a975e98463825149a42f9bd130be7ac72862bd2eb53e10c36",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/perf217/bench/rel225-c1/match.png",
+          "sha256": "f3ad9c6a9d6704abc25d2ad28639e16f1e0126807bd10aad51dc6d6e03191c45",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/crown216/resource-lifecycle/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "crown216",
+      "surface": "resource-lifecycle",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "159.0.4402.55",
+        "backend": "D3D11"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf217/bench/rel225-c1/report.json",
+          "sha256": "ff4d208c8158a24187ace7baa011fe9732163a7911906336a9ee5c3f200d739b",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-cc-b/report.json",
+          "sha256": "c767fb6412c5be4f6069e222246e27b2d839648c554175de3b89ae2945c8a7e7",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-cc-b/match.png",
+          "sha256": "3d883dcc609b3a5a975e98463825149a42f9bd130be7ac72862bd2eb53e10c36",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/perf217/bench/rel225-c1/match.png",
+          "sha256": "f3ad9c6a9d6704abc25d2ad28639e16f1e0126807bd10aad51dc6d6e03191c45",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/laterano216/opening-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "laterano216",
+      "surface": "opening-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "159.0.4402.55",
+        "backend": "D3D11"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf217/bench/rel225-l1/report.json",
+          "sha256": "0fbc048eaca5eee5a9865620a187da40867681d6d4523125bcac51c387fb4397",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-pc-b/report.json",
+          "sha256": "0fd7dd3c62def9880e82083c842d9014aac64a3e756600be4fd51b72155e4ed5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-pc-b/match.png",
+          "sha256": "d9bc88000cb01d1e722d246d05346a4ef551258bd343aec62139d3dbb59ab70d",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/perf217/bench/rel225-l1/match.png",
+          "sha256": "22e775be36b8cb2bdd83361bafa6c083e7c0f45ca125303d446e0cf43b4c336b",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/laterano216/walking-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "laterano216",
+      "surface": "walking-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "159.0.4402.55",
+        "backend": "D3D11"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf217/bench/rel225-l1/report.json",
+          "sha256": "0fbc048eaca5eee5a9865620a187da40867681d6d4523125bcac51c387fb4397",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-pc-b/report.json",
+          "sha256": "0fd7dd3c62def9880e82083c842d9014aac64a3e756600be4fd51b72155e4ed5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-pc-b/match.png",
+          "sha256": "d9bc88000cb01d1e722d246d05346a4ef551258bd343aec62139d3dbb59ab70d",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/perf217/bench/rel225-l1/match.png",
+          "sha256": "22e775be36b8cb2bdd83361bafa6c083e7c0f45ca125303d446e0cf43b4c336b",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/laterano216/first-use-effects/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "laterano216",
+      "surface": "first-use-effects",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "159.0.4402.55",
+        "backend": "D3D11"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf217/bench/rel225-l1/report.json",
+          "sha256": "0fbc048eaca5eee5a9865620a187da40867681d6d4523125bcac51c387fb4397",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-pc-b/report.json",
+          "sha256": "0fd7dd3c62def9880e82083c842d9014aac64a3e756600be4fd51b72155e4ed5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-pc-b/match.png",
+          "sha256": "d9bc88000cb01d1e722d246d05346a4ef551258bd343aec62139d3dbb59ab70d",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/perf217/bench/rel225-l1/match.png",
+          "sha256": "22e775be36b8cb2bdd83361bafa6c083e7c0f45ca125303d446e0cf43b4c336b",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "pc-performance/laterano216/resource-lifecycle/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "laterano216",
+      "surface": "resource-lifecycle",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "159.0.4402.55",
+        "backend": "D3D11"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf217/bench/rel225-l1/report.json",
+          "sha256": "0fbc048eaca5eee5a9865620a187da40867681d6d4523125bcac51c387fb4397",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-pc-b/report.json",
+          "sha256": "0fd7dd3c62def9880e82083c842d9014aac64a3e756600be4fd51b72155e4ed5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-pc-b/match.png",
+          "sha256": "d9bc88000cb01d1e722d246d05346a4ef551258bd343aec62139d3dbb59ab70d",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/perf217/bench/rel225-l1/match.png",
+          "sha256": "22e775be36b8cb2bdd83361bafa6c083e7c0f45ca125303d446e0cf43b4c336b",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "map/map-selection/collision-and-paths/pc/default",
+      "category": "map",
+      "target": "map-selection",
+      "surface": "collision-and-paths",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/logic.json",
+          "sha256": "2e9457d296798d1450805082811c9eddb4597889734b5d41642f403fea78aed5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/browser.json",
+          "sha256": "0eb5311ba7affe4400164d2f9fa1eb685aed9d36b3c7a402ea71cad7aa75c839",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/sound/pc-prts/browser.json",
+          "sha256": "41a98e604ddbd30522b4066eb641617721b46b1c67b85d7ff3689e370f40582d",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-pc-b/report.json",
+          "sha256": "0fd7dd3c62def9880e82083c842d9014aac64a3e756600be4fd51b72155e4ed5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-cc-b/report.json",
+          "sha256": "c767fb6412c5be4f6069e222246e27b2d839648c554175de3b89ae2945c8a7e7",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        }
+      ]
+    },
+    {
+      "id": "map/map-selection/collision-and-paths/mobile-simulated/default",
+      "category": "map",
+      "target": "map-selection",
+      "surface": "collision-and-paths",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/logic.json",
+          "sha256": "2e9457d296798d1450805082811c9eddb4597889734b5d41642f403fea78aed5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/browser.json",
+          "sha256": "847c500d3f22441f2312966579e126da46429f24f7df6d5ac56cf38217aabd8f",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/sound/mobile-prts/browser.json",
+          "sha256": "4db7c76c1faa8f4156f49d35c0bdbdb45b8a4b95a63630e48cca334e5eed93b1",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-mobile-b/report.json",
+          "sha256": "fe8e0e0ebf34369490fe36d9d976005016c05813e11893a918c463f6b8183f9b",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-mc-b/report.json",
+          "sha256": "22bb95c7ea1be7fe442fdf4d1ed2f45aa0f6ca7ed1e11f637b16d36c5ad92d22",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        }
+      ]
+    },
+    {
+      "id": "map/map-selection/three-base-entrances/pc/default",
+      "category": "map",
+      "target": "map-selection",
+      "surface": "three-base-entrances",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/logic.json",
+          "sha256": "2e9457d296798d1450805082811c9eddb4597889734b5d41642f403fea78aed5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/browser.json",
+          "sha256": "0eb5311ba7affe4400164d2f9fa1eb685aed9d36b3c7a402ea71cad7aa75c839",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/sound/pc-prts/browser.json",
+          "sha256": "41a98e604ddbd30522b4066eb641617721b46b1c67b85d7ff3689e370f40582d",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-pc-b/report.json",
+          "sha256": "0fd7dd3c62def9880e82083c842d9014aac64a3e756600be4fd51b72155e4ed5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-cc-b/report.json",
+          "sha256": "c767fb6412c5be4f6069e222246e27b2d839648c554175de3b89ae2945c8a7e7",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        }
+      ]
+    },
+    {
+      "id": "map/map-selection/three-base-entrances/mobile-simulated/default",
+      "category": "map",
+      "target": "map-selection",
+      "surface": "three-base-entrances",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/logic.json",
+          "sha256": "2e9457d296798d1450805082811c9eddb4597889734b5d41642f403fea78aed5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/browser.json",
+          "sha256": "847c500d3f22441f2312966579e126da46429f24f7df6d5ac56cf38217aabd8f",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/sound/mobile-prts/browser.json",
+          "sha256": "4db7c76c1faa8f4156f49d35c0bdbdb45b8a4b95a63630e48cca334e5eed93b1",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-mobile-b/report.json",
+          "sha256": "fe8e0e0ebf34369490fe36d9d976005016c05813e11893a918c463f6b8183f9b",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-mc-b/report.json",
+          "sha256": "22bb95c7ea1be7fe442fdf4d1ed2f45aa0f6ca7ed1e11f637b16d36c5ad92d22",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        }
+      ]
+    },
+    {
+      "id": "map/map-selection/occlusion/pc/default",
+      "category": "map",
+      "target": "map-selection",
+      "surface": "occlusion",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "抽查天律长廊及两套 5V5 主基地和中路。干员可辨识，塔、墙、拱顶与地面交接未见明显断裂。草丛视野与通路另由双核心验证。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/logic.json",
+          "sha256": "2e9457d296798d1450805082811c9eddb4597889734b5d41642f403fea78aed5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/browser.json",
+          "sha256": "0eb5311ba7affe4400164d2f9fa1eb685aed9d36b3c7a402ea71cad7aa75c839",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/sound/pc-prts/browser.json",
+          "sha256": "41a98e604ddbd30522b4066eb641617721b46b1c67b85d7ff3689e370f40582d",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-pc-b/report.json",
+          "sha256": "0fd7dd3c62def9880e82083c842d9014aac64a3e756600be4fd51b72155e4ed5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-cc-b/report.json",
+          "sha256": "c767fb6412c5be4f6069e222246e27b2d839648c554175de3b89ae2945c8a7e7",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/01-spawn.png",
+          "sha256": "bbbfcb0d1bafc7574449d81dd09c06e8cc871e3f90a54c8fc96eaa62a2f73c5b",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/duel-picker.png",
+          "sha256": "ee0f97c7a3fed1e17e21cd1eb5988428989be3b8e6e833fd5a1a52be7ad2693e",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/entry-pc-b/match.png",
+          "sha256": "d9bc88000cb01d1e722d246d05346a4ef551258bd343aec62139d3dbb59ab70d",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/entry-cc-b/match.png",
+          "sha256": "3d883dcc609b3a5a975e98463825149a42f9bd130be7ac72862bd2eb53e10c36",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/shot-pc-c/frame-4.png",
+          "sha256": "313edcd43ff427d92ef20c5c4197b0ca1b7af7cbc4c14b5a73eb981f69a85403",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image",
+          "payloadSHA256": "4d7ee392b9a4e049c462cfac43f480fe6623d7ab0a9f19591091f0143ec72225"
+        }
+      ]
+    },
+    {
+      "id": "map/map-selection/occlusion/mobile-simulated/default",
+      "category": "map",
+      "target": "map-selection",
+      "surface": "occlusion",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "抽查天律长廊及两套 5V5 主基地和中路。干员可辨识，塔、墙、拱顶与地面交接未见明显断裂。草丛视野与通路另由双核心验证。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/logic.json",
+          "sha256": "2e9457d296798d1450805082811c9eddb4597889734b5d41642f403fea78aed5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/browser.json",
+          "sha256": "847c500d3f22441f2312966579e126da46429f24f7df6d5ac56cf38217aabd8f",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/sound/mobile-prts/browser.json",
+          "sha256": "4db7c76c1faa8f4156f49d35c0bdbdb45b8a4b95a63630e48cca334e5eed93b1",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-mobile-b/report.json",
+          "sha256": "fe8e0e0ebf34369490fe36d9d976005016c05813e11893a918c463f6b8183f9b",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-mc-b/report.json",
+          "sha256": "22bb95c7ea1be7fe442fdf4d1ed2f45aa0f6ca7ed1e11f637b16d36c5ad92d22",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/01-spawn.png",
+          "sha256": "f3c61a83cc592ff9a9a1120000fe1ce5b4aa5881da77203e2df499e18199da22",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/duel-picker.png",
+          "sha256": "d59369e95805c723981bf208d72ad12dcff7b8e25228b40bfecf5fce62cabd25",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/entry-mobile-b/match.png",
+          "sha256": "e059d24d7147b2fbd38d6637940b3d42fe8d9ec50b84786b68f6f8ccf7c3da92",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/entry-mc-b/match.png",
+          "sha256": "0a47c54f827502b634d58ef0ad15236a5b195d81b437b884563229659879ee24",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/shot-mobile-c/frame-4.png",
+          "sha256": "8cc68714580f8d8702d6093b58e68025e4f7beb2ef074530dcc807fbb51e72fd",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image",
+          "payloadSHA256": "4d7ee392b9a4e049c462cfac43f480fe6623d7ab0a9f19591091f0143ec72225"
+        }
+      ]
+    },
+    {
+      "id": "map/map-selection/walls-and-seams/pc/default",
+      "category": "map",
+      "target": "map-selection",
+      "surface": "walls-and-seams",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "抽查天律长廊及两套 5V5 主基地和中路。干员可辨识，塔、墙、拱顶与地面交接未见明显断裂。草丛视野与通路另由双核心验证。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/logic.json",
+          "sha256": "2e9457d296798d1450805082811c9eddb4597889734b5d41642f403fea78aed5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/browser.json",
+          "sha256": "0eb5311ba7affe4400164d2f9fa1eb685aed9d36b3c7a402ea71cad7aa75c839",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/sound/pc-prts/browser.json",
+          "sha256": "41a98e604ddbd30522b4066eb641617721b46b1c67b85d7ff3689e370f40582d",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-pc-b/report.json",
+          "sha256": "0fd7dd3c62def9880e82083c842d9014aac64a3e756600be4fd51b72155e4ed5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-cc-b/report.json",
+          "sha256": "c767fb6412c5be4f6069e222246e27b2d839648c554175de3b89ae2945c8a7e7",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/01-spawn.png",
+          "sha256": "bbbfcb0d1bafc7574449d81dd09c06e8cc871e3f90a54c8fc96eaa62a2f73c5b",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/duel-picker.png",
+          "sha256": "ee0f97c7a3fed1e17e21cd1eb5988428989be3b8e6e833fd5a1a52be7ad2693e",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/entry-pc-b/match.png",
+          "sha256": "d9bc88000cb01d1e722d246d05346a4ef551258bd343aec62139d3dbb59ab70d",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/entry-cc-b/match.png",
+          "sha256": "3d883dcc609b3a5a975e98463825149a42f9bd130be7ac72862bd2eb53e10c36",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/shot-pc-c/frame-4.png",
+          "sha256": "313edcd43ff427d92ef20c5c4197b0ca1b7af7cbc4c14b5a73eb981f69a85403",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image",
+          "payloadSHA256": "4d7ee392b9a4e049c462cfac43f480fe6623d7ab0a9f19591091f0143ec72225"
+        }
+      ]
+    },
+    {
+      "id": "map/map-selection/walls-and-seams/mobile-simulated/default",
+      "category": "map",
+      "target": "map-selection",
+      "surface": "walls-and-seams",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "抽查天律长廊及两套 5V5 主基地和中路。干员可辨识，塔、墙、拱顶与地面交接未见明显断裂。草丛视野与通路另由双核心验证。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/logic.json",
+          "sha256": "2e9457d296798d1450805082811c9eddb4597889734b5d41642f403fea78aed5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/browser.json",
+          "sha256": "847c500d3f22441f2312966579e126da46429f24f7df6d5ac56cf38217aabd8f",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/sound/mobile-prts/browser.json",
+          "sha256": "4db7c76c1faa8f4156f49d35c0bdbdb45b8a4b95a63630e48cca334e5eed93b1",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-mobile-b/report.json",
+          "sha256": "fe8e0e0ebf34369490fe36d9d976005016c05813e11893a918c463f6b8183f9b",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-mc-b/report.json",
+          "sha256": "22bb95c7ea1be7fe442fdf4d1ed2f45aa0f6ca7ed1e11f637b16d36c5ad92d22",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/01-spawn.png",
+          "sha256": "f3c61a83cc592ff9a9a1120000fe1ce5b4aa5881da77203e2df499e18199da22",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/duel-picker.png",
+          "sha256": "d59369e95805c723981bf208d72ad12dcff7b8e25228b40bfecf5fce62cabd25",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/entry-mobile-b/match.png",
+          "sha256": "e059d24d7147b2fbd38d6637940b3d42fe8d9ec50b84786b68f6f8ccf7c3da92",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/entry-mc-b/match.png",
+          "sha256": "0a47c54f827502b634d58ef0ad15236a5b195d81b437b884563229659879ee24",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image"
+        },
+        {
+          "path": "reports/rel225/shot-mobile-c/frame-4.png",
+          "sha256": "8cc68714580f8d8702d6093b58e68025e4f7beb2ef074530dcc807fbb51e72fd",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "image",
+          "payloadSHA256": "4d7ee392b9a4e049c462cfac43f480fe6623d7ab0a9f19591091f0143ec72225"
+        }
+      ]
+    },
+    {
+      "id": "map/map-selection/old-maps-retained/pc/default",
+      "category": "map",
+      "target": "map-selection",
+      "surface": "old-maps-retained",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/logic.json",
+          "sha256": "2e9457d296798d1450805082811c9eddb4597889734b5d41642f403fea78aed5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/pc-prts/browser.json",
+          "sha256": "0eb5311ba7affe4400164d2f9fa1eb685aed9d36b3c7a402ea71cad7aa75c839",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/sound/pc-prts/browser.json",
+          "sha256": "41a98e604ddbd30522b4066eb641617721b46b1c67b85d7ff3689e370f40582d",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-pc-b/report.json",
+          "sha256": "0fd7dd3c62def9880e82083c842d9014aac64a3e756600be4fd51b72155e4ed5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-cc-b/report.json",
+          "sha256": "c767fb6412c5be4f6069e222246e27b2d839648c554175de3b89ae2945c8a7e7",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        }
+      ]
+    },
+    {
+      "id": "map/map-selection/old-maps-retained/mobile-simulated/default",
+      "category": "map",
+      "target": "map-selection",
+      "surface": "old-maps-retained",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/logic.json",
+          "sha256": "2e9457d296798d1450805082811c9eddb4597889734b5d41642f403fea78aed5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run5/buttons-match/mobile-prts/browser.json",
+          "sha256": "847c500d3f22441f2312966579e126da46429f24f7df6d5ac56cf38217aabd8f",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/ui/run1/sound/mobile-prts/browser.json",
+          "sha256": "4db7c76c1faa8f4156f49d35c0bdbdb45b8a4b95a63630e48cca334e5eed93b1",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-mobile-b/report.json",
+          "sha256": "fe8e0e0ebf34369490fe36d9d976005016c05813e11893a918c463f6b8183f9b",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/entry-mc-b/report.json",
+          "sha256": "22bb95c7ea1be7fe442fdf4d1ed2f45aa0f6ca7ed1e11f637b16d36c5ad92d22",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        }
+      ]
+    },
+    {
+      "id": "platform/pc/native-source/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "platform"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/assembly.json",
+          "sha256": "411c297cedad58a00495568d94ba83ee029def8ed5173135c88f4ae272128ec0",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/native/pc/native-source.json",
+          "sha256": "b2a448efa3c23cf15e767c606322ffe523e053895b665648aed25a7ebb7c20c5",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        }
+      ]
+    },
+    {
+      "id": "platform/pc/package-integrity/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "deliver",
+      "status": "passed",
+      "environment": {
+        "device": "platform",
+        "platform": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/native/pc/proof.json",
+          "kind": "report",
+          "sha256": "72943b96d90a257f8bf4547d8e18546e97e6534131de451ce81697572cf9bc03",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725"
+        },
+        {
+          "path": "reports/rel225/native/pc/normal-entry.json",
+          "kind": "report",
+          "sha256": "2290708572170a638f720f57b4175c2bffdbc3f8aaf94bf6fe16f72dd600ffcd",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725"
+        }
+      ]
+    },
+    {
+      "id": "platform/android/native-source/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "platform"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/assembly.json",
+          "sha256": "411c297cedad58a00495568d94ba83ee029def8ed5173135c88f4ae272128ec0",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        },
+        {
+          "path": "reports/rel225/native/android/native-source.json",
+          "sha256": "0c6a5203c1b0929cea08e8111d82e651af7ba8104618810df211bc9d62469c8e",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+          "kind": "report"
+        }
+      ]
+    },
+    {
+      "id": "platform/android/package-integrity/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "deliver",
+      "status": "passed",
+      "environment": {
+        "device": "platform",
+        "platform": "android"
+      },
+      "evidence": [
+        {
+          "path": "reports/rel225/native/android/apk-integrity.json",
+          "kind": "report",
+          "sha256": "6a685c7fc04254211e76e74d15e7af5cb1edec167c6125a7edefdd4e9f140719",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725"
+        },
+        {
+          "path": "reports/rel225/native/android/apk-touch-entry.json",
+          "kind": "report",
+          "sha256": "f460447adf226c63b80ab9f8db6be7581183a4ff3e27ed3428cb1258dcc774c6",
+          "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725"
+        }
+      ]
+    }
+  ],
+  "fingerprint": {
+    "runtimeSHA256": "a21654ecbfd79df3823c8cfff911326a5c1e586c448662fa9269f9053fd28725",
+    "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+    "configSHA256": "3e3aa30ac29650bcfdee18087f5d4401706375a1da5631c9535f439ba04c5bbc",
+    "manifestSHA256": "fdcb33e11c69f4907c61589140c0a7581aab83231bd974e2b04de4a9ec035ffb",
+    "inventorySHA256": "5c61ca10951f55ab444483951fbfb4c6af41dda4fd9ebf705f82ad3ee9f50520",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "wall213-v1-f36695259beab3a4-3e3aa30ac29650bc"
+  },
+  "limitations": [
+    "本轮电脑压力测试为 1080p 固定十人阵容各一轮。云冠、拉特兰最慢帧为 83.3、201.4 毫秒。正常快速演习另测，不能据此推算全局帧率。",
+    "移动为横屏模拟，未验证安卓真机性能、实际安装、公网开房或整局。",
+    "四套主题核对编成、音量、部署、技能图标与禁选。训练操作集中于新版 PRTS，分帧只抽查新约能天使，未验全部干员及所有视角。",
+    "首轮并发出现界面等待超时，分主题重测。1V1 按跨页后的真实点击解锁声音，移动端短音另做完整波形回录。",
+    "电脑训练面板底部与技能栏局部重叠，可滚动面板操作。横屏触控模拟中部分图标下沿被名称条遮住，仍可点选。",
+    "APK 初次验收时本机读包测试服务拒绝连接，调整测试并发和队列后，使用同一签名 APK 重测通过。"
+  ],
+  "approvedAt": "2026-12-12T16:51:31.776Z"
+}

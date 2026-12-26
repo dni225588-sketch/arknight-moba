@@ -1,0 +1,23 @@
+'use strict';
+// Explicit preview delivery. Does not approve a release or alter frozen sources.
+const fs=require('node:fs'),path=require('node:path'),os=require('node:os'),assert=require('node:assert/strict'),W=require('./workflow.cjs'),P=require('./hex209-b2-gate.cjs');
+const root=path.resolve(__dirname,'..'),read=p=>JSON.parse(fs.readFileSync(path.resolve(root,p),'utf8').replace(/^\uFEFF/,'')),hash=p=>W.fileHash(path.resolve(root,p));
+function deliver(){
+ const checked=P.check(),state=read('docs/project-state.json'),fp=checked.testedSourceFingerprint;
+ const proofPaths={pc:'reports/hex009/b2/pc-proof.json',android:'reports/hex009/b2/android-proof.json'},proofs={};
+ for(const[platform,p]of Object.entries(proofPaths)){const r=read(p);assert(r.passed&&r.preview&&r.formalRelease===false,p);assert.equal(r.version,'2.0.7');assert.equal(r.platform,platform);assert.deepEqual(r.testedSourceFingerprint,fp,p);assert.equal(fs.statSync(path.resolve(root,r.artifact.path)).size,r.artifact.bytes);assert.equal(hash(r.artifact.path),r.artifact.sha256);for(const e of r.evidence||[])assert.equal(hash(e.path),e.sha256,e.path);proofs[platform]=r;}
+ assert.equal(proofs.pc.nativeVersion,'2.0.7.0');assert(proofs.pc.verification.fullExtraction&&proofs.pc.verification.hostStarted);assert.equal(proofs.pc.verification.httpRuntimeSHA256,fp.runtimeSHA256);
+ assert.equal(proofs.android.applicationId,'cn.prts.arknightmoba.hexpreview');assert.equal(proofs.android.upgradeOfFormal,false);assert(proofs.android.verification.signatureVerified&&proofs.android.verification.zipAligned&&proofs.android.verification.packagedAssetsVerified);assert.equal(proofs.android.actualAndroidDeviceTested,false);
+ const destination=path.join(os.homedir(),'Desktop/项目/Arknight MOBA/灰烬交汇_v2.0.7_预览版'),receipt='docs/releases/2.0.7-preview.json';assert(fs.existsSync(path.dirname(destination)),'Existing delivery parent required');assert(!fs.existsSync(destination),'Preserve previous delivery directory');assert(!fs.existsSync(path.join(root,receipt)),'Preserve previous delivery receipt');
+ const plan=[{input:proofs.pc.artifact.path,name:'灰烬交汇_v2.0.7_PC预览版.zip'},{input:proofs.android.artifact.path,name:'灰烬交汇_v2.0.7_安卓预览版.apk'},{input:'docs/releases/2.0.7-preview.md',name:'更新与使用说明.md'},{input:checked.source,name:'2.0.7-preview-source.json'},{input:checked.inventory,name:'2.0.7-preview-files.json'}].map(p=>({...p,sha256:hash(p.input),bytes:fs.statSync(path.resolve(root,p.input)).size}));
+ // All checks precede writing. Existing or partial deliveries are never removed.
+ fs.mkdirSync(destination);const files=[];
+ for(const p of plan){const file=path.join(destination,p.name);fs.copyFileSync(path.resolve(root,p.input),file,fs.constants.COPYFILE_EXCL);assert.equal(hash(file),p.sha256);assert.equal(fs.statSync(file).size,p.bytes);files.push({file,bytes:p.bytes,sha256:p.sha256});}
+ const sums=path.join(destination,'SHA256SUMS.txt');fs.writeFileSync(sums,files.map(p=>p.sha256+'  '+path.basename(p.file)).join('\r\n')+'\r\n',{flag:'wx'});files.push({file:sums,bytes:fs.statSync(sums).size,sha256:hash(sums)});
+ const again=P.check();assert.deepEqual(again.testedSourceFingerprint,fp);assert.deepEqual(read('docs/project-state.json').candidate,state.candidate);
+ const report={schema:1,id:'HEX-009-delivery',passed:true,version:'2.0.7',preview:true,formalRelease:false,releaseApproval:false,createdAt:new Date().toISOString(),directory:destination,testedSourceFingerprint:fp,source:{path:checked.source,sha256:checked.sourceSHA256},inventory:{path:checked.inventory,sha256:checked.inventorySHA256},proofs:Object.fromEntries(Object.entries(proofPaths).map(([k,p])=>[k,{path:p,sha256:hash(p)}])),platforms:proofs,files,cloudDeployed:false,githubPushed:false,filesCleaned:false,officialDistributionUnchanged:'2.0.5',limitations:['Installable preview, not a formally approved release.','Android preview has a separate application ID and preview certificate; it coexists with the official app.','Actual Android device/performance and WAN/cloud deployment are not established by signature or package checks.']};
+ fs.writeFileSync(path.join(root,receipt),JSON.stringify(report,null,2)+'\n',{flag:'wx'});fs.writeFileSync(path.join(destination,'交付回执.json'),JSON.stringify(report,null,2)+'\n',{flag:'wx'});
+ return{passed:true,preview:true,directory:destination,receipt,receiptSHA256:hash(receipt),files:files.length,platforms:Object.keys(proofs)};
+}
+if(require.main===module){try{assert.equal(process.argv.length,2);console.log(JSON.stringify(deliver()));}catch(e){console.error(e.stack);process.exitCode=1;}}
+module.exports={deliver};

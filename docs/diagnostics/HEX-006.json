@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "id": "HEX-006",
+  "kind": "implemented-local-preview",
+  "passed": true,
+  "implementationComplete": true,
+  "formalAcceptance": false,
+  "packagesBuilt": false,
+  "cloudDeployed": false,
+  "githubPushed": false,
+  "filesCleaned": false,
+  "version": "2.0.6",
+  "fingerprint": {
+    "runtimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d",
+    "coreSHA256": "2d0876417d1523f05d5a8ce1611079deef6722e59f28b1a27965e40fb4088e4a",
+    "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+    "manifestSHA256": "95d0c1a60af44f550bcded43f15335ba4599a17b9779841193bc22cb92d4869f",
+    "inventorySHA256": "872e0e8777ca234a79704a5a1e872730edfb9f99a1f545d65d2f274e2a257891",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "hex206-v1-2d0876417d1523f0-c4b2bb935908db8e"
+  },
+  "source": {
+    "path": "docs/releases/HEX-006-b1-source.json",
+    "sha256": "a306c736847216c630ab23aad0d353eb8b88fdf3a444c14b87e87e6ec720a059",
+    "kind": "report"
+  },
+  "inventory": {
+    "path": "docs/releases/HEX-006-b1-files.json",
+    "sha256": "872e0e8777ca234a79704a5a1e872730edfb9f99a1f545d65d2f274e2a257891",
+    "kind": "report"
+  },
+  "acceptance": {
+    "path": "docs/acceptance/HEX-006.json",
+    "sha256": "16f9b032b42971d93f9107603c93c1acbe92649cac9712fb0d27b075bd260812",
+    "kind": "report"
+  },
+  "subjects": {
+    "art-source/hex006/core.cjs": "a0f631c371e88bdb4ee0d68c52ce080feabc75b9b7dfa919affae698fb21ce20",
+    "art-source/hex006/combat.cjs": "1529d4ecbbd1f005a6b9e3e0e175f69a863b68c8600a6c5e5c6bb6f9179c037d",
+    "art-source/hex006/client.cjs": "cefd60201e06f2b792ddc2cffddf4f8bebe338890de92544561a9dfd50cd60de",
+    "art-source/hex006/client-style.css": "6b318e33579d9f724b6c19417081965e6901005349c151d272b21a20c61b6e1b",
+    "art-source/hex006/render.cjs": "1a8eb84655e7759b3cc79e8c9d1a5b92d39d4a18cea9ec2e3b8e4e153858e111",
+    "art-source/hex006/server-patch.cjs": "aa75d5cae641fef96ea306b6504518573eb1a3cd19bf593fcc748157c4b10deb",
+    "art-source/hex006/protocol.cjs": "691ed68c8287b8e2bfbae647dde9aaa8c47fd73fc6cc1453172270c06c7c40bb",
+    "art-source/hex006/patch-core.cjs": "729d0f6adf21f1afaec1e299b0eb11ebbae0a898131c99581618659514fa3619",
+    "art-source/hex006/live-cards.json": "546490a1a5d3e770e8dc71a68a6c3aba570a9f88622a01ac918320e35b3c2561",
+    "art-source/hex006/implementation-rules.json": "9f3397c573138d67845edc19588ad4f35858547d684043f68b2c4119d7c8b6ee",
+    "art-source/hex006/vfx-spec.json": "138db80ad4365f93bc7ed264b5142f1c12e552710e45d078580d9ab10acd6653",
+    "tools/build-hex006.cjs": "86ea8ced232b722b1ce3a31be58b7b318e5a1b2df1cfedc4d1e2cafc93305f15",
+    "tools/freeze-hex006.cjs": "e32412d186cde69128fdce375a55a7488c16038551f44d8cbf56fb1a69a59017",
+    "tools/verify-hex006-integration.cjs": "605f2e562c6b9f07ae179f33d7a0a02b3fe5db12ea0dda8ccef3356162ad60b8",
+    "tools/test-hex006-network.cjs": "134963387825152291db6438bc03c235fe1afbde63b7e65233667c724e7c82dc",
+    "tools/start-hex006.cjs": "2251a2a6a74efd7ef9a703643303028053b99f65ec62eae58232c71d4baf4663",
+    "tools/finalize-hex006-preview.cjs": "9cadb932ae01fc89fbcabca493597490e73dfd0e8ffe5b0d03474bd8ff02b4bb",
+    "docs/design/hex-mode-implementation.md": "db82d7ccc145e530565ba1bc8809126b78a82fdc40282a4ac1428a5fbf8c43c0"
+  },
+  "evidence": [
+    {
+      "path": "reports/hex006/core-tests.json",
+      "sha256": "5a2d58820b0886618bcecf781eec02a4608a860d72641067e7c73f139c1b4f04",
+      "kind": "report"
+    },
+    {
+      "path": "reports/hex006/combat-tests.json",
+      "sha256": "968b1835f43cfad38c9a80345acee20d327ac95153463a32139ab2e35c059c92",
+      "kind": "report"
+    },
+    {
+      "path": "reports/hex006/integration.json",
+      "sha256": "2f6098244341146a720e50ec284e0dfe4c6ea9f5e658c60b646032f1fe85fe6c",
+      "kind": "report"
+    },
+    {
+      "path": "reports/hex006/network-final-v2/report.json",
+      "sha256": "9a7e47a340b30cfbf88542410bd589a09deb6fc0c596c96ca5ab4d1ab9c1df05",
+      "kind": "report"
+    },
+    {
+      "path": "reports/hex006/client-normal-final-v2/report.json",
+      "sha256": "e3f37e8614c2558b412e892f8741e3dd75067b0617e6dfc2490a69a32c445773",
+      "kind": "report"
+    },
+    {
+      "path": "reports/hex006/client-mobile-final-v2/report.json",
+      "sha256": "af2725c8d7514d3c946c2aa189f0e2e0d92310f9ec4dd4ef7892aead953d3a5a",
+      "kind": "report"
+    },
+    {
+      "path": "reports/hex006/client-render-final-v2/report.json",
+      "sha256": "856305f91d3d661b373729a4e8d6e700cb300c42ec1504355725fd8bf09276be",
+      "kind": "report"
+    },
+    {
+      "path": "reports/hex006/client-final-visual-v2.json",
+      "sha256": "ae3b10ec8ca70f8742b5b6b4116eb31c589b3ea5616040791529ac6b955569a0",
+      "kind": "report"
+    },
+    {
+      "path": "reports/hex006/logic-stability.json",
+      "sha256": "8b4cb41dc811e41775143b5fd535219f3158bc1ccc9fcc3c53916de5c9af6269",
+      "kind": "report"
+    },
+    {
+      "path": "reports/hex006/freeze-equivalence.json",
+      "sha256": "0956d682056cfa27fc624dad4483f40c82b3ac3af8a60b120aa1c2e757faa93c",
+      "kind": "report"
+    }
+  ],
+  "counts": {
+    "cards": 61,
+    "covenants": 22,
+    "collectibles": 20,
+    "projectiles": 14,
+    "active": 5,
+    "coreTests": 34,
+    "combatTests": 28,
+    "embeddedAndNavigation": 6,
+    "network": 21,
+    "normalEntry": 6,
+    "touchAndThemes": 7,
+    "nativeRendering": 7
+  },
+  "matrix": {
+    "passed": 31,
+    "unverified": 9,
+    "total": 40
+  },
+  "artifacts": {
+    "directory": "C:/Users/20769/Documents/Codex/output/海克斯模式_2.0.6_本地预览",
+    "launcher": {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯模式_2.0.6_本地预览\\启动海克斯模式.cmd",
+      "sha256": "4bc38120f09835d9aea6d0314f291bb775c7c643538cd7e2960efb18518f9121",
+      "kind": "launcher"
+    },
+    "guide": {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯模式_2.0.6_本地预览\\使用说明.txt",
+      "sha256": "2b0fe9dd9af737289f682ce43b25d07fe379a59e1450bee8246bdd196e09b900",
+      "kind": "guide"
+    },
+    "preview": {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯模式_2.0.6_本地预览\\局内海克斯卡面.png",
+      "sha256": "8b7a9e92e074cdedd84bd655dc8635ce758cb58c87da4f6ad8245399d391f479",
+      "kind": "image"
+    },
+    "url": "http://127.0.0.1:19026/"
+  },
+  "visualReview": {
+    "reviewer": "root + client agent",
+    "sourceRuntimeSHA256": "18c0865059522757a8bf977d3c883460abeb2e783b350a2778795062d0e31c4d",
+    "evidence": {
+      "path": "reports/hex006/client-final-visual-v2.json",
+      "sha256": "ae3b10ec8ca70f8742b5b6b4116eb31c589b3ea5616040791529ac6b955569a0",
+      "kind": "report"
+    },
+    "rootInspected": [
+      "client-mobile-final-v2/game-offer-prts.png",
+      "client-render-final-v2/native-projectiles-14.png",
+      "client-render-final-v2/knight-attack.png"
+    ]
+  },
+  "resolvedFailures": [
+    "Missing-source gold/spawn events no longer dereference absent AA context.",
+    "Kaltsit/M3 final Hex inheritance refreshed without double-applying team multipliers.",
+    "Mobile Talulah skill HUD no longer covers choice art/buttons.",
+    "A05 lifetime extension never shortens refreshed projection.",
+    "Swift waits for actual continuous-skill finish; later AA animation does not extend that timer.",
+    "Replacement projectile textures registered by native resource key; original companion visuals/sounds suppressed by AA causality."
+  ],
+  "limitations": [
+    "Implementation preview only; not formal package approval.",
+    "Physical Android, hardware GPU performance, WAN and cloud deployment not tested.",
+    "Sound listening/timing and full mobile effects/range matrix remain unverified.",
+    "Preview controlled VFX scenes are not claimed as normal combat command playback."
+  ]
+}

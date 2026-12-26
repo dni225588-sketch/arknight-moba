@@ -1,0 +1,21 @@
+'use strict';
+// Standalone design review only. Embeds exact native PNG bytes and the draft;
+// does not build/promote/deploy any game or mark a user's review approved.
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),crypto=require('node:crypto');
+const root=path.resolve(__dirname,'..'),dir=path.join(root,'art-source/hex001'),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+const out=path.join(root,'.local/hex001/海克斯首批20项_审核稿.html');fs.mkdirSync(path.dirname(out),{recursive:true});
+const read=n=>fs.readFileSync(path.join(dir,n),'utf8'),replace=(s,a,b)=>{assert.equal(s.split(a).length,2,'Unique export anchor '+a.slice(0,50));return s.replace(a,b);};
+let html=read('review.html'),js=read('review.js');const css=read('review.css'),raw=read('catalog.json'),c=JSON.parse(raw);assert.equal(c.cards.length,20);assert.equal(c.meta.implemented,false);
+const uri=n=>'data:image/png;base64,'+fs.readFileSync(path.join(dir,n)).toString('base64');
+js=replace(js,"FRAME='native-ui/closur/chess_frame_normal--sprite.png'",'FRAME='+JSON.stringify(uri('native-ui/closur/chess_frame_normal--sprite.png')));
+js=replace(js,"badge=n=>'native-ui/closur/chess_level_icon_'+n+'--sprite.png'",'badge=n=>('+JSON.stringify(Object.fromEntries([1,2,3,4].map(n=>[n,uri('native-ui/closur/chess_level_icon_'+n+'--sprite.png')])) )+')[n]');
+js=replace(js,"const response=await fetch('catalog.json',{cache:'no-store'});if(!response.ok)throw Error('草案目录未就绪');const raw=await response.text(),catalog=JSON.parse(raw);",'const raw='+JSON.stringify(raw)+',catalog=JSON.parse(raw);');
+new (require('node:vm').Script)(js,{filename:'hex001-standalone.js'});
+html=replace(html,'<link rel="stylesheet" href="review.css">','<style>'+css+'</style>');html=replace(html,'<script src="review.js" defer></script>','');
+const provenance='data:application/json;base64,'+Buffer.from(read('native-ui/closur/provenance.json')).toString('base64');
+html=replace(html,'href="native-ui/closur/provenance.json" target="_blank" rel="noopener noreferrer"','href="'+provenance+'" download="HEX-001-native-art-provenance.json"');
+html=replace(html,'</body>','<script>'+js.replace(/<\/script/gi,'<\\/script')+'</script>\n</body>');
+assert(!html.includes('fetch(\'catalog.json\''));assert(!html.includes('src="review.js"'));assert(!html.includes('href="review.css"'));
+if(fs.existsSync(out))assert.equal(fs.readFileSync(out,'utf8'),html,'Preserve existing different review exports; use a new revision');else fs.writeFileSync(out,html,{flag:'wx'});
+const report={schema:1,passed:true,kind:'standalone-design-review-export',file:out,bytes:Buffer.byteLength(html),sha256:sha(html),catalogSHA256:sha(raw),userApproved:false,implemented:false,originalPNGBytesEmbedded:true,sourceFiles:Object.fromEntries(['review.html','review.css','review.js','catalog.json','native-ui/closur/provenance.json'].map(n=>[n,sha(read(n))]))};
+fs.mkdirSync(path.join(root,'reports/hex001'),{recursive:true});fs.writeFileSync(path.join(root,'reports/hex001/standalone-export.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));

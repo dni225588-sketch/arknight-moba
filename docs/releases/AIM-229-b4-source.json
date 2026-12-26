@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "version": "2.1.0",
+  "build": "ark-moba-release-2100",
+  "summonerIcons": {
+    "flash": "assets/c6ebace831aa9c5c98fe0f9e05f53d8f53cf4565591eee2341c8f06191566de0.svg",
+    "ignite": "assets/95479cd95212e193c788085bc38c4d691b0bb30e26e155f65a80d21216596aeb.svg",
+    "heal": "assets/66e65e7dd0dc4c78eddebe02a502139b41c0a8ee112fa440834311aa95ccd5ff.svg",
+    "ghost": "assets/be40b4e000faf11d71a03ff72053cbc42742b568ac4f14761da3b9780dd9bd1d.svg",
+    "barrier": "assets/f8cd33e559ef85e9af995baeec9224b013c6013c8ce4c86077a08f51f5773697.svg",
+    "exhaust": "assets/5da367858776b94cdc72ea18472c120f2e90f9332ee38bc12864d39d3d526f7f.svg",
+    "smite": "assets/7fd1076e2d14430384cf1a0aec15822199728b64a9cab31b46c497b23058f497.svg"
+  },
+  "menuSong": "c1c0ed80730ae8fa76ed2f1ad58ff13643048f038f0ededc3212854bd862540a.ogg",
+  "preview": true,
+  "formalRelease": false,
+  "mutableDevelopment": false,
+  "createdAt": "2026-12-17T15:10:28.538Z",
+  "game": ".local/aim229/b4/game",
+  "runtime": "aim229-b4-ef6508fa32686f7d.js",
+  "runtimeSHA256": "ef6508fa32686f7db645f3101c15e4d5b699d90962db8996695ce5c5737d2f42",
+  "bootstrap": "aim229-bootstrap-b4.js",
+  "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+  "configSHA256": "3e3aa30ac29650bcfdee18087f5d4401706375a1da5631c9535f439ba04c5bbc",
+  "roots": {
+    "moba_single.html": {
+      "bytes": 2417917,
+      "sha256": "7bd6af3e579952687fff8060f4565342c5a4d4279f6289227d85a58e580f9c66"
+    },
+    "lan-server.cjs": {
+      "bytes": 99650,
+      "sha256": "7b3a9482c7ac2193c0d093c011d7cea6a139dbe32ba2ba34f4a32bf8a9549ec2"
+    },
+    "lan-core.cjs": {
+      "bytes": 1066358,
+      "sha256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223"
+    },
+    "lan-config.json": {
+      "bytes": 34250687,
+      "sha256": "3e3aa30ac29650bcfdee18087f5d4401706375a1da5631c9535f439ba04c5bbc"
+    },
+    "PRTS地图编辑器.html": {
+      "bytes": 4863704,
+      "sha256": "504b625d18e0645d749556b9a9f30d0d8068e47d90e67a17333e85e34cc997d6"
+    },
+    "editor-map.js": {
+      "bytes": 59,
+      "sha256": "d77f8ee35df047e201dacf434a5e3c5a42510340ac0ed4bd8baa0cab6cf3c934"
+    },
+    "assets-manifest.json": {
+      "bytes": 439502,
+      "sha256": "cb21101bd092e94b57afe56d3160175fe126c1ce9729d0062e9a49bb0bd31d3c"
+    },
+    "地图工作室说明.txt": {
+      "bytes": 1917,
+      "sha256": "b6d518289d84206360c5114980072a5bfbb0cc0ac329480304a73b663fdfd771"
+    }
+  },
+  "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+  "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+  "capability": "wall213-v1-f36695259beab3a4-3e3aa30ac29650bc",
+  "assets": 3806,
+  "assetBytes": 578035981,
+  "fileInventorySHA256": "d9bc63f10acb9680a4a24e953c69e4f03d87f089505cac957f963583e239c5b2",
+  "inherited": {
+    "version": "2.1.0",
+    "source": "docs/releases/FX-228-t1-source.json",
+    "sourceSHA256": "65dc7c6cd9716718781fb5f49d480d013d02d0fe1712095fbfd8fa7f437a764a",
+    "inventory": "docs/releases/FX-228-t1-files.json",
+    "inventorySHA256": "ae698e50edb0427b6ff5299bce2fb60ecc2f979d21e338a61e5719654fc377e0"
+  },
+  "sourceBuildInputs": {
+    "tools/build-aim229.cjs": "7073a17922c7311b1ee0cbab65cdf84fee1e82d9198326f3076cf6083e623448",
+    "art-source/aim229/patch.cjs": "a19ba46e39df4738b0c261cd64a61a4963c91da013c3da049975cb366536e14f",
+    "art-source/aim229/overlay.js": "813a4fd90a295d7687226df0f7355afaef740f7420baa6a84fd6c1d45b6e65b0"
+  },
+  "mapArt": {
+    "id": "laterano216",
+    "name": "拉特兰·天律长廊 1V1",
+    "parent": "prts-duel149h",
+    "layoutChanged": false,
+    "duelSHA256": "87c9f5d50bb560cd161730989d3f5962eb512f9476e1e4ca15fe9609948c4a8c",
+    "duelSolidsSHA256": "1963d728956a3c50274d0a11efd9cb43bed3d134414820728f4987fea4cf8230"
+  },
+  "embeddedCoreSHA256": "0746a3e6c2783e5ec1d5fcb39856faa7e6017061e7e935d37ade01300cba1c7d",
+  "releaseId": null,
+  "performanceSources": [
+    {
+      "version": "2.0.13",
+      "source": "docs/releases/PERF-222-l9-source.json",
+      "inventory": "docs/releases/PERF-222-l9-files.json",
+      "sourceSHA256": "5d1d74f7ff5c9504128521c5a929da952513a52d77ad77c4ce9787a8d0e9f993",
+      "inventorySHA256": "f20144ffc403198083241c9eacb237a653fae0e1d19ac96bb41d594c42cc768b"
+    },
+    {
+      "version": "2.0.13",
+      "source": "docs/releases/PERF-222-c17-source.json",
+      "inventory": "docs/releases/PERF-222-c17-files.json",
+      "sourceSHA256": "0597cce050df20b6ecbda235002af4d71bcd6d12b56f544565c7951b2f187081",
+      "inventorySHA256": "541040e343e93eadc0ea3866eeb1664d7361c81af3b4b642cf6310e45af1b1e5"
+    }
+  ],
+  "baseSource": "docs/releases/FX-228-t1-source.json",
+  "baseSourceSHA256": "65dc7c6cd9716718781fb5f49d480d013d02d0fe1712095fbfd8fa7f437a764a",
+  "baseInventory": "docs/releases/FX-228-t1-files.json",
+  "baseInventorySHA256": "ae698e50edb0427b6ff5299bce2fb60ecc2f979d21e338a61e5719654fc377e0",
+  "previewId": "AIM-229"
+}

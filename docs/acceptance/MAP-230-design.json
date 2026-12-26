@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "task": "MAP-230",
+  "requirement": "MAP-230-01",
+  "stage": "design_preview",
+  "formalRelease": false,
+  "baseline": {
+    "path": "docs/releases/AIM-229-b4-source.json",
+    "sha256": "780c306d8d69bc23b6582d56abd9b323c95eec5af8765da549a718fcd8fdec57",
+    "runtimeSHA256": "ef6508fa32686f7db645f3101c15e4d5b699d90962db8996695ce5c5737d2f42",
+    "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223"
+  },
+  "design": {
+    "path": "docs/map230-sanguine-hall.md",
+    "sha256": "64f5037c8f08934c797811e6309d9d17fa7d5f325e116df7612812a24e5417b6"
+  },
+  "sources": [
+    {
+      "path": "art-source/map230/index.html",
+      "sha256": "3f62c4b341e99d86cae8bfcbb1e3276b8d196482a99e5789a35f8e509f1730b0"
+    },
+    {
+      "path": "art-source/map230/arena.png",
+      "sha256": "8726cd0e2802523fec8fa7ae2a45217cb960fd4b107c4735ca840c9b9c37d499"
+    },
+    {
+      "path": "art-source/map230/geometry.js",
+      "sha256": "4f9edfac4b823c08f9eda77024a1143a4fe52578a81252f8769b0b9b104860f7"
+    },
+    {
+      "path": "art-source/map230/scene.js",
+      "sha256": "9ccce619bb8e95b01841ae48b20dc4b13b61729645157e8df207b7f9e244ff41"
+    },
+    {
+      "path": "tools/geometry-map230.cjs",
+      "sha256": "c78601bc6b90c8d4cb5649b1d0507adabfd91ddd4a4ab7d2c31e77b1f84d4b95"
+    },
+    {
+      "path": "tools/verify-map230.cjs",
+      "sha256": "256f2ce3803445e47249c8874b95f6ef32f10e75d957ac57b6f215cdb016ac86"
+    }
+  ],
+  "artifact": {
+    "path": "reports/map230/猩红谒厅.html",
+    "sha256": "d37ece7989f613bc716e8e6c465ce896a5c196e722a194ce7295345b9442c0cd"
+  },
+  "report": {
+    "path": "reports/map230/report.json",
+    "sha256": "3b38884d800e40c5515e8b408fb9160a4f090df7664dd75139ac07278c177f55"
+  },
+  "checkedAt": "2026-12-17T15:30:40.719Z",
+  "geometry": {
+    "samples": 76683,
+    "speed": 11.13,
+    "reaction": 0.25
+  },
+  "exercises": [
+    "PC / 俯视 / 起手后键盘侧移，扇形方向保持锁定",
+    "PC / 战斗 / 扇形原地命中",
+    "PC / 战斗 / 交叉血线场心向右脱离",
+    "PC / 战斗 / 双环先入后出",
+    "PC / 战斗 / 双环不动仅中外环",
+    "PC / 界面 / 纯净地图、取消、复位、模式和镜头切换",
+    "844x390 / 模拟触屏 / 拖动离开交叉点",
+    "844x390 / 模拟触屏 / 复位、另选双环、返回俯视",
+    "390x844 / 模拟触屏 / 点按移动至场心并命中",
+    "390x844 / 模拟触屏 / 复位、另选双环、返回俯视",
+    "667x375 / 模拟触屏 / 拖动离开交叉点",
+    "667x375 / 模拟触屏 / 复位、另选双环、返回俯视"
+  ],
+  "visualEvidence": [
+    {
+      "viewport": "1366x768",
+      "simulatedTouch": false,
+      "path": "reports/map230/overview.png",
+      "sha256": "8a4d122baf9fa4da1800e1d37bed356838be2a26e2ed1c27728a68d3ce040579"
+    },
+    {
+      "viewport": "1366x768",
+      "simulatedTouch": false,
+      "path": "reports/map230/fan.png",
+      "sha256": "65a7b1dff0f398251d67bdc02ab998572f2bf50d8451fa2360613d0fe8e4b532"
+    },
+    {
+      "viewport": "1366x768",
+      "simulatedTouch": false,
+      "path": "reports/map230/battle.png",
+      "sha256": "dea9d4975ffce6c5580c303ae8ac2972ab71039c25591efade94cfd20333c3b2"
+    },
+    {
+      "viewport": "1366x768",
+      "simulatedTouch": false,
+      "path": "reports/map230/return.png",
+      "sha256": "facd60b27d48e26821c87a8c5e0c338f288cc97629d8c2978f9c2fdd32af0140"
+    },
+    {
+      "viewport": "844x390",
+      "simulatedTouch": true,
+      "path": "reports/map230/plan-844x390.png",
+      "sha256": "de1dc2e18862e08d10251a16a19d070a1b213b99cad8d00ae22b58c660bc3bfe"
+    },
+    {
+      "viewport": "390x844",
+      "simulatedTouch": true,
+      "path": "reports/map230/plan-390x844.png",
+      "sha256": "623c5c47daeb382d15b1018804c04f7acb5e96eac1ba80166e7449c9519349e6"
+    },
+    {
+      "viewport": "667x375",
+      "simulatedTouch": true,
+      "path": "reports/map230/touch-667x375.png",
+      "sha256": "1f7791ac2ca8a2ae65a768d5fdf93fa00a138139e2a22be32556fbc174cf136b"
+    }
+  ],
+  "review": "核对王座、四棺和双起点构图、扇形与金环边界、血线与外圈衔接、窄屏交互控件。独立入口与内嵌单文件首帧哈希一致。",
+  "limitations": [
+    "独立场地设计与走位原型，首领与干员用标记代替。未接入正式挑战、AI、伤害、对局核心、联机或奖励。",
+    "Headless Edge 电脑与模拟触屏检查，未测安卓真机或硬件性能。"
+  ]
+}

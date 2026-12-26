@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "version": "2.1.2",
+  "build": "ark-moba-release-2120",
+  "summonerIcons": {
+    "flash": "assets/c6ebace831aa9c5c98fe0f9e05f53d8f53cf4565591eee2341c8f06191566de0.svg",
+    "ignite": "assets/95479cd95212e193c788085bc38c4d691b0bb30e26e155f65a80d21216596aeb.svg",
+    "heal": "assets/66e65e7dd0dc4c78eddebe02a502139b41c0a8ee112fa440834311aa95ccd5ff.svg",
+    "ghost": "assets/be40b4e000faf11d71a03ff72053cbc42742b568ac4f14761da3b9780dd9bd1d.svg",
+    "barrier": "assets/f8cd33e559ef85e9af995baeec9224b013c6013c8ce4c86077a08f51f5773697.svg",
+    "exhaust": "assets/5da367858776b94cdc72ea18472c120f2e90f9332ee38bc12864d39d3d526f7f.svg",
+    "smite": "assets/7fd1076e2d14430384cf1a0aec15822199728b64a9cab31b46c497b23058f497.svg"
+  },
+  "menuSong": "c1c0ed80730ae8fa76ed2f1ad58ff13643048f038f0ededc3212854bd862540a.ogg",
+  "preview": true,
+  "formalRelease": false,
+  "mutableDevelopment": false,
+  "createdAt": "2026-12-20T12:32:34.877Z",
+  "game": ".local/duke234/b22/game",
+  "runtime": "fx237-4c792c64019caa78.js",
+  "runtimeSHA256": "4c792c64019caa7851ec25dbd9c036f9cbf61d1048ea2a94c43c34eb2390ca8e",
+  "bootstrap": "fx237-bootstrap-bbf6bf08310c7dda.js",
+  "coreSHA256": "e5c33d7cc6d18baaadd1939485a09622702f8d246946f5e347021feeb3c621a4",
+  "configSHA256": "6ce41832000a42e2874c1ea863c4f10d8bba1e1b96e1802c1ebcab00fee88d0c",
+  "roots": {
+    "moba_single.html": {
+      "bytes": 2419793,
+      "sha256": "e9ddbb53f8cfd7b09d36073237484ad4322790cd62c16621de99443907f4488f"
+    },
+    "lan-server.cjs": {
+      "bytes": 100786,
+      "sha256": "f588d6722b2acd55071023e191a154fa3baeccaedef0ad47c415653f141fe6a2"
+    },
+    "lan-core.cjs": {
+      "bytes": 1091980,
+      "sha256": "e5c33d7cc6d18baaadd1939485a09622702f8d246946f5e347021feeb3c621a4"
+    },
+    "lan-config.json": {
+      "bytes": 14709775,
+      "sha256": "6ce41832000a42e2874c1ea863c4f10d8bba1e1b96e1802c1ebcab00fee88d0c"
+    },
+    "PRTS地图编辑器.html": {
+      "bytes": 4863704,
+      "sha256": "504b625d18e0645d749556b9a9f30d0d8068e47d90e67a17333e85e34cc997d6"
+    },
+    "editor-map.js": {
+      "bytes": 59,
+      "sha256": "d77f8ee35df047e201dacf434a5e3c5a42510340ac0ed4bd8baa0cab6cf3c934"
+    },
+    "assets-manifest.json": {
+      "bytes": 445516,
+      "sha256": "b4cb0b511753d5cc361c056bcb02ae40530ea0e468ab1e68fa9b04b612736d07"
+    },
+    "地图工作室说明.txt": {
+      "bytes": 1917,
+      "sha256": "b6d518289d84206360c5114980072a5bfbb0cc0ac329480304a73b663fdfd771"
+    }
+  },
+  "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+  "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+  "capability": "duke235-v1-e5c33d7cc6d18baa-6ce41832000a42e2",
+  "assets": 3838,
+  "assetBytes": 582044101,
+  "fileInventorySHA256": "c8aa93e50679959fdd4ce1e857eb6dd9ba7a5686b359fe46d6c09eb6b89dc80f",
+  "inherited": {
+    "version": "2.1.0",
+    "source": "docs/releases/THER-233-m2-source.json",
+    "sourceSHA256": "28a1c6edc0c9ba72fd68cfdd74e19562b4a63d184e5789ee851b0718eb742481",
+    "inventory": "docs/releases/THER-233-m2-files.json",
+    "inventorySHA256": "f2352ed800c63967363783647fd9d28f454fdd50b5b952b4a28ae91ece0aa2a8"
+  },
+  "sourceBuildInputs": {
+    "tools/build-duke234.cjs": "8eb3f52a0f4fab1daaafd8bbfde1fa571079afaa0302a28c0149a8b4ebf25b71",
+    "tools/import-duke234.py": "a8ef3bf5793724a1ebf86ae44ff966f3c139936fd33b62f0b67aca646dd4b49f",
+    "tools/ark_spine_export.py": "08303c981deb21c224d9b8745b85ebf6e3d0ad55667ef791ce95be74f7b636ca",
+    "art-source/duke234/court-sound.js": "d34b6cfb9a72a9a66fa20f93b60b0438653e3334255224cca1201ef60907fbc1",
+    "art-source/duke234/source/avatar.png": "e8cdc8f00073e21118f872bf682f42c44799dd71114afe69b3afe82a9b7212b3",
+    "art-source/duke234/source/e_atk_bldcyst.wav": "1d1edbbc9ad4cf18b4456361217c1ffe49a2dbc89998924149b757a1dca4712c",
+    "art-source/duke234/source/e_atk_bldmnrch.wav": "fe8fc62c0378fbb0e33bc46a1ee9be9093462bf874fcd2a4a04e545220441064",
+    "art-source/duke234/source/e_atk_bldmnrchbr.wav": "51e685327c26d97d1dfe21cbb2de63759db2cdb045b0f19c2b888c57f4ffbf19",
+    "art-source/duke234/source/e_atk_bldmnrchfgrls.wav": "1b63f6a4455276f166bd3713b63f8649c979b0f0b38170bf9ba51cc6457da25b",
+    "art-source/duke234/source/e_atk_bldmnrchmgc.wav": "695633d440d88103a1b16c26ceaf1398bc510b2d2a61b26c60909e971ecd8f37",
+    "art-source/duke234/source/e_atk_bldmnrchsarls.wav": "1a0222cf0b83ba2018d5864d464bfc8d9de40952cf3388b0d41258a4e1be8410",
+    "art-source/duke234/source/e_atk_bldwrmbr.wav": "e3e387d55812f872626974f0a74aa2b714a23d5b975ec24b87e2fe67d38bdb87",
+    "art-source/duke234/source/e_imp_bldmnrchd.wav": "3977decca11d5ef0090103084023972409d5f89992d974cf2f7ff94bb59163c4",
+    "art-source/duke234/source/e_imp_bldmnrchsa.wav": "263b3cb03484a3cd49cb06a65d8914eec9ab4d1267c6a52e56e240dbf0953e6c",
+    "art-source/duke234/source/enemy_1220_dzoms.atlas": "e5e0ba1d79068983e5b31b745d6d73d8752e61a6460f31b53f20a087453eafcb",
+    "art-source/duke234/source/enemy_1220_dzoms.skel": "c2399845ceef524cb419157c80464c8ef485830a7fe827ac2f6d0d843b23c442",
+    "art-source/duke234/source/enemy_1220_dzoms_merged.png": "776285fc41be90042d2b806feb2d093ebc2a321f3b7aab2ea89dea7c8f1da52e",
+    "art-source/duke234/source/enemy_1221_dzomg.atlas": "fd3080a4e02f2808e4208c634fdb2e654378ddc78187e96ef0f2552fe5c392ec",
+    "art-source/duke234/source/enemy_1221_dzomg.skel": "52ad01ae2cac4429a86794400b5e1880b94c77c4db9a5ff8d56ef6b7b7917636",
+    "art-source/duke234/source/enemy_1221_dzomg_merged.png": "b6568bce442da9e41282348b7e665f78889b9e3aca46c27e35f28d920d56132e",
+    "art-source/duke234/source/enemy_1360_dfello.atlas": "eca595522c7db3b872579dec69d57d2059116ad22a93ff53fbea256b48847ede",
+    "art-source/duke234/source/enemy_1360_dfello.skel": "9dd28f598a5481f6583904bd8de89d5aae876098c6a5f23a8340c31bface07c2",
+    "art-source/duke234/source/enemy_1360_dfello_merged.png": "2c7c18eda99dbb15c2bb0ac919151b6fa81e41e4383147f3eec89c6671b04a86",
+    "art-source/duke234/source/enemy_1367_dseed.atlas": "70b6e8f6bd5104e9e9e980288a37226d5347b9bfd0a91d97ddf38e54041f9c35",
+    "art-source/duke234/source/enemy_1367_dseed.skel": "e938f4317d7f7b3c28c9a3412ce4176f7293c1e54bf064deef8119adf7263cce",
+    "art-source/duke234/source/enemy_1367_dseed_merged.png": "3f630321383a04197e46458cc6be831d00d2b1e61e9b352d4d1f237e5c1e61c8",
+    "art-source/duke234/source/enemy_1547_blord.atlas": "005e3b040614f27a42b08f731d15b75de56c6886c5dca1ed8a5af602df6e580f",
+    "art-source/duke234/source/enemy_1547_blord.skel": "01934174d08028eccc5664dcccadc0db8e1115d82101f295aba4953dead08244",
+    "art-source/duke234/source/enemy_1547_blord_merged.png": "a9fdd601c9ced0fb1bc317f59f672b37ce8a427d58cb284f3fff1ea3d5491e9a",
+    "art-source/duke234/source/fx_AVG_blood_07.png": "613f745f6a16b0cc51951455479056de5e179ba499ea7cc800546e1772167d84",
+    "art-source/duke234/source/fx_AVG_flow_01.png": "07fa56b8e896e30df831011f98ba5a192709c8baee4cd237365f76e860f48dff",
+    "art-source/duke234/source/fx_ray_78_2.png": "c6b40c3ecc34e53c4dc704ac5e5f8083441fd4d72663d57ccaa81868ec047ecc",
+    "art-source/duke234/source/fx_star_05.png": "a5df99d4ba549c605f14e8d423a40009366e056bb86f7664e6ba19cd165a2343",
+    "art-source/duke234/source/fx_trail_05.png": "3a58789d2409692e36a168202c5fc4ef54bd883a50db204704c2d598ea09a6fe",
+    "art-source/duke234/source/fx_trail_47_AVG.png": "309f92c8d21393a5652991471931505f47680e11ce476c7d1fbd76f07764ec6d",
+    "art-source/duke234/source/portrait.png": "8648d7a8a993f8e7e92b2698d1f45dbc3b761dcd5ed7fc3ca838942045f56787",
+    "art-source/duke234/source/source.json": "2cf7ae37893b23fb45a4d30e4033306a627aa94af7dec306708186bdad4a8603",
+    "tools/duke234-core.cjs": "3cd3d35d7fd7c824db69f36a660fc95b3abafb8656b7c24b3973f5135f79f616",
+    "tools/duke234-trial.cjs": "deacec8d4ae5e29f7a63472cee9d524e49abd7bf16efdf225c941405ff49bc59",
+    "tools/duke234-pool.cjs": "eb072711f491a7c9a83cd752cf406469e98fdb7c613408e053670fcf71804323",
+    "tools/duke234-chests.cjs": "74837cc74b721066063332f73fb9bfdc190e8c73d3c672e0ab0e7eea6e852208",
+    "tools/duke234-hud.cjs": "75ed84f5e4d6600a2cccb19e33e0055e8c5e1dec2a805b5c11723fb467ef37a9",
+    "tools/duke234-visual.cjs": "6198a22a9126339bdc0330fe7df0b6fc5d3be3e30be547ccd5b64265ac8303eb",
+    "tools/duke234-unlock.cjs": "7c364335d6446f074df704a75855e14505f45a96060360484584714d09be9fbb",
+    "tools/duke234-professions.cjs": "2bc3630a035fce10bb4bceea3121377c9e912b14d4b4ad4a76e306e615de3d45",
+    "tools/duke234-transition.cjs": "f2dc791e566b5e4a23ca65ed399acaf991027bbc0ff1056e939eef8845798181",
+    "art-source/duke234/battle.js": "5a1111fdfe3576a854b7a13dffa737bcd9f37018404eb7d64d9ecb2ae6f6484e",
+    "art-source/duke234/hero.json": "7bbb9f392b674fec2534477c16e2c4bb607999919ff11cfc4f66a1904b2f6711",
+    "art-source/duke234/hud-client.js": "cb8acb22922d3120db4ede89573cadf30e26fdc2087cb31e5542a69858d91fd2",
+    "art-source/duke234/hud-e.svg": "9724313ec09a69db5887f110be498bfae1660fe004874a090d592bded406ca18",
+    "art-source/duke234/hud-frame.js": "1e7f32118370caa932b616085b7d5ef3ebf8da3cf7a5c0b859295d8df19038a7",
+    "art-source/duke234/hud-links.js": "cc1d69d0aef65101a1ff7a65d618c831706318561297e8c123a91d21e172c6c0",
+    "art-source/duke234/hud-q.svg": "6ef1ec51547d3f92d41559bf33e1d69ad6c5ec31f031ea379e9de9d0543ba78e",
+    "art-source/duke234/hud-r.svg": "c16bb13ed768bc1b392b67e1500a69247fafcdc0ebdeda49fba98ef412f90e44",
+    "art-source/duke234/hud-register.js": "bfafd66825a183dee96ef97341d3fea66e0e244d122379e0f98347650bf7d6d3",
+    "art-source/duke234/hud-test.cjs": "714cdc5ddb990dbefe670d8fd88923ef05ac0412d328d0ede73e57771e5bc645",
+    "art-source/duke234/task.json": "61daba41c8c76735d66eaaccdfffbf27fed5f67c7a58462207ee66ebd057d311",
+    "art-source/duke234/trial-client.js": "0cdef766af5819b28c1c958916d588650bb41224e9e3add35a9573c0107360f4",
+    "art-source/duke234/trial-core.js": "ebc67a4b9a3f4922e515ec1c4619ee22bbf476dc88d206d8324598762fefb5b2",
+    "art-source/duke234/visual-client.js": "17cd318b49f493390ee4cc47562fd2f797b24eaa18233ff9ea60bde3b9170ead",
+    "art-source/duke234/visual-pool.js": "f37ee1e4c49d9afa628527227d52ad5ce27816bbdf93ce2278f1ac0e546a0927",
+    "art-source/map231/patch.cjs": "20b894be90726021ba22c0517379685e8caa82a7be43a80a9f31c0f6854845f1",
+    "art-source/map231/court.js": "7707ce9430b2281342603a1a67efa20777c733e5a7b77d8dcf3750e1a4b8d7cf",
+    "art-source/map231/paving.js": "8ec99645699517a13688900dec4f357df7aaa8d83b8d92fee2558e67d28e4a1d",
+    "art-source/map231/reliquaries.js": "ac0778dee75e7b0c467e378a4134fe17faf01e390a2d05999da9f074d830c221",
+    "art-source/map231/scene.js": "58ebd0eec9934a6a47a2d5f08640b2dd918c9c9e327eafb6b4f410f9cee1c4ab",
+    "tools/release-duke211-r3.cjs": "92f1de591c4b2f6c89271976748bae43ca549c0bc491b72c9f2dfe30b4706b47",
+    "tools/duke211-possession-delta.cjs": "17929714e96e4ccbe46b0eb38eb7289ac04e0e1b3b0b5950e8321cf2038797e9",
+    "tools/theresis211-seat.cjs": "36c21675f8d52e5033f108a88220198e3325e707195b635399f67d66798ecce8",
+    "tools/duke234-legibility.cjs": "1df88e0734d412b3d50a701b681efdd8df3b1dc377af5cce15a1119ed602b64b",
+    "tools/accept211-display-fix.cjs": "3cd9c26ed8f561f53257dd2a826cd3c5fcae552055d894aa0d40d36618db492d",
+    "tools/duke235.cjs": "9cf45853eed64089ebf9aa2eb2a9af56a51b161dd9627030cf085e9da879166c",
+    "tools/build-duke235.cjs": "926fdaed3ec73873202a3c6dca8da6a37795b02bd18b47f81f1bd3ab17793c7e",
+    "tools/release-dev236.cjs": "7818f6cfe1cda142303d476657cbb6703eaae20ca0eff5a4ba980418f52dd55d",
+    "tools/boss-dev236.cjs": "eba98ed9e650ea3d2db94d89d9f3146c845c7266c560eb4dd9abd7e7e0f86e1f",
+    "tools/build-fx237.cjs": "018fbcd8f7cd8a08e6ef5aee556c2d75a8dab6f15fc6a2fd38b4531c43342722",
+    "tools/fx237.cjs": "44aa04e396edda4decd810aebf9b2caff53c6a44dd7fa3a7db07c57bc69fc390",
+    "art-source/duke237/court.js": "2fee5501ceb4c005327bc6e67cf3de140b0671be221e711257f802af545c462f"
+  },
+  "mapArt": {
+    "id": "laterano216",
+    "name": "拉特兰·天律长廊 1V1",
+    "parent": "prts-duel149h",
+    "layoutChanged": false,
+    "duelSHA256": "87c9f5d50bb560cd161730989d3f5962eb512f9476e1e4ca15fe9609948c4a8c",
+    "duelSolidsSHA256": "1963d728956a3c50274d0a11efd9cb43bed3d134414820728f4987fea4cf8230"
+  },
+  "embeddedCoreSHA256": "bb18236cac0f3c30e89d4941b798aa4c0f1ab551ddcf44752bd9d74986a457e4",
+  "releaseId": null,
+  "performanceSources": [
+    {
+      "version": "2.0.13",
+      "source": "docs/releases/PERF-222-l9-source.json",
+      "inventory": "docs/releases/PERF-222-l9-files.json",
+      "sourceSHA256": "5d1d74f7ff5c9504128521c5a929da952513a52d77ad77c4ce9787a8d0e9f993",
+      "inventorySHA256": "f20144ffc403198083241c9eacb237a653fae0e1d19ac96bb41d594c42cc768b"
+    },
+    {
+      "version": "2.0.13",
+      "source": "docs/releases/PERF-222-c17-source.json",
+      "inventory": "docs/releases/PERF-222-c17-files.json",
+      "sourceSHA256": "0597cce050df20b6ecbda235002af4d71bcd6d12b56f544565c7951b2f187081",
+      "inventorySHA256": "541040e343e93eadc0ea3866eeb1664d7361c81af3b4b642cf6310e45af1b1e5"
+    }
+  ],
+  "baseSource": "docs/releases/THER-233-m2-source.json",
+  "baseSourceSHA256": "28a1c6edc0c9ba72fd68cfdd74e19562b4a63d184e5789ee851b0718eb742481",
+  "baseInventory": "docs/releases/THER-233-m2-files.json",
+  "baseInventorySHA256": "f2352ed800c63967363783647fd9d28f454fdd50b5b952b4a28ae91ece0aa2a8",
+  "previewId": "FX-237-b22",
+  "trialArt": "sanguine231",
+  "previousFormal": "docs/releases/2.1.2-source.json",
+  "releaseInput": {
+    "source": "docs/releases/2.1.2-source.json",
+    "sourceSHA256": "c497288d689fe7b41920411ef753b35c253d5550017c3e5b770aea8f792f1050",
+    "inventory": "docs/releases/2.1.2-files.json",
+    "inventorySHA256": "0c43608f9bae76258e635097e1bcd7d4fc427d5940f53e1db86d6c8bfacf2efb"
+  }
+}

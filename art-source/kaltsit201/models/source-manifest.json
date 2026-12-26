@@ -1,0 +1,386 @@
+{
+  "hero": "kaltsit",
+  "operatorKey": "char_003_kalts",
+  "petKey": "token_10002_kalts_mon3tr",
+  "sources": [
+    {
+      "bundle": "chararts/char_003_kalts.ab",
+      "bytes": 4040904,
+      "sha256": "6d40429bd6f91088c60367557d1db4ac7e24e2cca81859d7f581a0a5aab974ff"
+    },
+    {
+      "bundle": "pkgrps/btl_pfb_tokens_0.ab",
+      "bytes": 5089969,
+      "sha256": "adcf77f260748418d57e08d2539993232de53053bf4a5ec2292ff9a4c7865f1d"
+    },
+    {
+      "bundle": "spritepack/skill_icons_0.ab",
+      "bytes": 5456657,
+      "sha256": "35db8bb94a5e15acfd61036d4b8f154cb57c60af7bc07d342e67abfb485494ac"
+    },
+    {
+      "bundle": "spritepack/ui_char_avatar_8.ab",
+      "bytes": 3259412,
+      "sha256": "38062c2daa7e9b774957950cb5265fdcb95cc3f87892453dca91a9544b49b503"
+    }
+  ],
+  "models": {
+    "battle": {
+      "nativeScale": 0.009999999776482582,
+      "skeletonData": {
+        "cab": "CAB-2ffe65d6a718b732eb715911fcf3ed65",
+        "pathID": "-2852295572820630362",
+        "rawObjectSHA256": "fc77e66b503a50e0ce8a9a4ddc7946896d2e1d9b9bd3e5e28921835706f39f31"
+      },
+      "material": {
+        "cab": "CAB-2ffe65d6a718b732eb715911fcf3ed65",
+        "pathID": "5443757692107309502",
+        "rawObjectSHA256": "4aafbd9e5526790e84d5b4d03ad2eccaf37f8ce365a02e5d7d37862bb8d775b0"
+      },
+      "sourceBundle": "chararts/char_003_kalts.ab",
+      "skel": {
+        "source": "models/battle/char_003_kalts.skel",
+        "file": "cf7d424394eb283ecfc78c199f6576e6f983374e8d45a40bebee31d3503a6d2a.skel",
+        "bytes": 139125,
+        "sha256": "cf7d424394eb283ecfc78c199f6576e6f983374e8d45a40bebee31d3503a6d2a",
+        "native": {
+          "cab": "CAB-2ffe65d6a718b732eb715911fcf3ed65",
+          "pathID": "9145569010322702278",
+          "rawObjectSHA256": "4fab3a618dec942e79d40d730e2e57c56643540eead7a183e48eb655f9f01277"
+        }
+      },
+      "atlas": {
+        "source": "models/battle/char_003_kalts.atlas",
+        "file": "01d4076edb9f1c4b9e9f80b68decd446e75c8053367042c5a59cf28cef6b9e91.atlas",
+        "bytes": 8391,
+        "sha256": "01d4076edb9f1c4b9e9f80b68decd446e75c8053367042c5a59cf28cef6b9e91",
+        "native": {
+          "cab": "CAB-2ffe65d6a718b732eb715911fcf3ed65",
+          "pathID": "6844282545800201951",
+          "rawObjectSHA256": "0f799c58386a532015a042ee19a18afeac28c8bc9d25bb5bc27dd374e82c1591"
+        }
+      },
+      "splitAlpha": {
+        "rgb": {
+          "cab": "CAB-2ffe65d6a718b732eb715911fcf3ed65",
+          "pathID": "-7046814531579494904",
+          "rawObjectSHA256": "c6070add41f4f2459b123041dd0367b51b6288794987563d56e2ecd352a8c065"
+        },
+        "alpha": {
+          "cab": "CAB-2ffe65d6a718b732eb715911fcf3ed65",
+          "pathID": "-9006411365790992316",
+          "rawObjectSHA256": "8cc4c8055496e5eca5cdd03289db3716f760593a2307f5bf4dcb5946b69a42f5"
+        },
+        "channel": "R",
+        "decoder": "Original RGB plus material-bound original _AlphaTex R channel; native UV unchanged"
+      },
+      "png": {
+        "source": "models/battle/char_003_kalts.png",
+        "file": "50de0256ddde00edd3805a40ed91b1f0b1b20997a4d2ef2423f922385e7ff445.png",
+        "bytes": 66249,
+        "sha256": "50de0256ddde00edd3805a40ed91b1f0b1b20997a4d2ef2423f922385e7ff445",
+        "width": 512,
+        "height": 512,
+        "native": {
+          "cab": "CAB-2ffe65d6a718b732eb715911fcf3ed65",
+          "pathID": "-7046814531579494904",
+          "rawObjectSHA256": "c6070add41f4f2459b123041dd0367b51b6288794987563d56e2ecd352a8c065"
+        },
+        "alphaBounds": [
+          0,
+          0,
+          510,
+          512
+        ]
+      }
+    },
+    "battleBack": {
+      "nativeScale": 0.009999999776482582,
+      "skeletonData": {
+        "cab": "CAB-2ffe65d6a718b732eb715911fcf3ed65",
+        "pathID": "404639998535887225",
+        "rawObjectSHA256": "13c99659fdd4ea5a7aeb32da03aaed888f2ee53372c91958a2de64169d78281c"
+      },
+      "material": {
+        "cab": "CAB-2ffe65d6a718b732eb715911fcf3ed65",
+        "pathID": "7710434961020455814",
+        "rawObjectSHA256": "0288ba2fd6b9473b0f9158c4c18a1bf464f70fba37e1da4a80a19fc04a41faaa"
+      },
+      "sourceBundle": "chararts/char_003_kalts.ab",
+      "skel": {
+        "source": "models/battleBack/char_003_kalts.skel",
+        "file": "28092520d391408d32e394dcd323c3c0bf5f93351db4fb3817c4f3aa5dcb94d7.skel",
+        "bytes": 65792,
+        "sha256": "28092520d391408d32e394dcd323c3c0bf5f93351db4fb3817c4f3aa5dcb94d7",
+        "native": {
+          "cab": "CAB-2ffe65d6a718b732eb715911fcf3ed65",
+          "pathID": "7198693261977241492",
+          "rawObjectSHA256": "df863a81f1968a19a20222efbbc983068030118e83fa80bb58c49b306a881b2e"
+        }
+      },
+      "atlas": {
+        "source": "models/battleBack/char_003_kalts.atlas",
+        "file": "10a71d064be2f5ee069271803ba6c26b7af188a1a734a464eb29e3f9fb7f73ed.atlas",
+        "bytes": 5364,
+        "sha256": "10a71d064be2f5ee069271803ba6c26b7af188a1a734a464eb29e3f9fb7f73ed",
+        "native": {
+          "cab": "CAB-2ffe65d6a718b732eb715911fcf3ed65",
+          "pathID": "822447441666725219",
+          "rawObjectSHA256": "15e961f323f414f72697ba46608984b83de44f413217b2398209ebe6db86dfda"
+        }
+      },
+      "splitAlpha": {
+        "rgb": {
+          "cab": "CAB-2ffe65d6a718b732eb715911fcf3ed65",
+          "pathID": "-4764967503866615600",
+          "rawObjectSHA256": "c6201ee533b61029a6d5a0770a6433720846f6224f74e600b7065b17636053d5"
+        },
+        "alpha": {
+          "cab": "CAB-2ffe65d6a718b732eb715911fcf3ed65",
+          "pathID": "4955966973538488756",
+          "rawObjectSHA256": "8fafba0bec5d4353d4e0dd7db42782511e0a3fe123ebc5292207f6ca406bd50b"
+        },
+        "channel": "R",
+        "decoder": "Original RGB plus material-bound original _AlphaTex R channel; native UV unchanged"
+      },
+      "png": {
+        "source": "models/battleBack/char_003_kalts.png",
+        "file": "8ba06290b23569db472bb1bde2aca2a2687164c3dccda8b56539e8ac9742f3c3.png",
+        "bytes": 42870,
+        "sha256": "8ba06290b23569db472bb1bde2aca2a2687164c3dccda8b56539e8ac9742f3c3",
+        "width": 256,
+        "height": 256,
+        "native": {
+          "cab": "CAB-2ffe65d6a718b732eb715911fcf3ed65",
+          "pathID": "-4764967503866615600",
+          "rawObjectSHA256": "c6201ee533b61029a6d5a0770a6433720846f6224f74e600b7065b17636053d5"
+        },
+        "alphaBounds": [
+          0,
+          2,
+          256,
+          256
+        ]
+      }
+    },
+    "walk": {
+      "nativeScale": 0.009999999776482582,
+      "skeletonData": {
+        "cab": "CAB-2ffe65d6a718b732eb715911fcf3ed65",
+        "pathID": "4425262923992489081",
+        "rawObjectSHA256": "d8ed6eeb282ba955e6695eab552f0db5ef3c5dbcdc04858bc610fc76bdd5c993"
+      },
+      "material": {
+        "cab": "CAB-2ffe65d6a718b732eb715911fcf3ed65",
+        "pathID": "7278698209386708812",
+        "rawObjectSHA256": "0ee7e8e6e0bc1c5631045358a359478e2ba1670df94858496c164c2c242f1695"
+      },
+      "sourceBundle": "chararts/char_003_kalts.ab",
+      "skel": {
+        "source": "models/walk/build_char_003_kalts.skel",
+        "file": "3f946202a188aadadd1adc1436f89891c545b50a210c12f3ac3e7a40f5bc4070.skel",
+        "bytes": 159443,
+        "sha256": "3f946202a188aadadd1adc1436f89891c545b50a210c12f3ac3e7a40f5bc4070",
+        "native": {
+          "cab": "CAB-2ffe65d6a718b732eb715911fcf3ed65",
+          "pathID": "-2739298163730637038",
+          "rawObjectSHA256": "b2dd3668e73ef2286278d75d87f775412a2f09acd899ecc0ab116acc22b33401"
+        }
+      },
+      "atlas": {
+        "source": "models/walk/build_char_003_kalts.atlas",
+        "file": "cc245ca899d25df397a1aab19cf359c9851849dad8db3f8264f5aef725dc0a0d.atlas",
+        "bytes": 8872,
+        "sha256": "cc245ca899d25df397a1aab19cf359c9851849dad8db3f8264f5aef725dc0a0d",
+        "native": {
+          "cab": "CAB-2ffe65d6a718b732eb715911fcf3ed65",
+          "pathID": "-8400634725565925242",
+          "rawObjectSHA256": "4201b69b3f8194101122948f1ef6611b94a3890799239aa033d13ef0b7ea85f4"
+        }
+      },
+      "png": {
+        "source": "models/walk/build_char_003_kalts.png",
+        "file": "4040c6a8d92015a3572f94fe129dba5bb9231aaa4f79b457ce46959311c7cf87.png",
+        "bytes": 313429,
+        "sha256": "4040c6a8d92015a3572f94fe129dba5bb9231aaa4f79b457ce46959311c7cf87",
+        "width": 624,
+        "height": 624,
+        "native": {
+          "cab": "CAB-2ffe65d6a718b732eb715911fcf3ed65",
+          "pathID": "-3214068392997030460",
+          "rawObjectSHA256": "2b28e39e3334a14d05fa510977cae9c70a8107abfb0de69b3ea19ce66c0f7543"
+        },
+        "alphaBounds": [
+          2,
+          0,
+          622,
+          624
+        ]
+      }
+    },
+    "petBattle": {
+      "nativeScale": 0.009999999776482582,
+      "skeletonData": {
+        "cab": "CAB-f68700761ef4b9b267b0af89309727d6",
+        "pathID": "-8518927576819512798",
+        "rawObjectSHA256": "fca183eaa006a0806ce6f0a43a64cc05a9949e722027f0f10804698eb3d37bd3"
+      },
+      "material": {
+        "cab": "CAB-f68700761ef4b9b267b0af89309727d6",
+        "pathID": "-1099523167364839432",
+        "rawObjectSHA256": "0971578d7b760c6c539e18c922e3cdba17ab51d4cc4ea643822c3defe00997dc"
+      },
+      "sourceBundle": "pkgrps/btl_pfb_tokens_0.ab",
+      "skel": {
+        "source": "models/petBattle/token_10002_kalts_mon3tr.skel",
+        "file": "05741d06435144ac2537788b0ced779c654d22ef2a984fc7a7af911d5c359bbb.skel",
+        "bytes": 46958,
+        "sha256": "05741d06435144ac2537788b0ced779c654d22ef2a984fc7a7af911d5c359bbb",
+        "native": {
+          "cab": "CAB-f68700761ef4b9b267b0af89309727d6",
+          "pathID": "3114623078643213115",
+          "rawObjectSHA256": "14f6cf18b724e991acb574e6aeddfa54ef5d5c723bf536ca0f81955a9e1cd50d"
+        }
+      },
+      "atlas": {
+        "source": "models/petBattle/token_10002_kalts_mon3tr.atlas",
+        "file": "bb278fb7d60aa8088cc6b1114dd2b69a1973a4d647a668e4571a239643f2d042.atlas",
+        "bytes": 2550,
+        "sha256": "bb278fb7d60aa8088cc6b1114dd2b69a1973a4d647a668e4571a239643f2d042",
+        "native": {
+          "cab": "CAB-f68700761ef4b9b267b0af89309727d6",
+          "pathID": "5771506165078550384",
+          "rawObjectSHA256": "c4b11b958bc2e2bedfd2925f16f9ef0ec58fc0012cc286f822c0129be12365b8"
+        }
+      },
+      "splitAlpha": {
+        "rgb": {
+          "cab": "CAB-f68700761ef4b9b267b0af89309727d6",
+          "pathID": "-1892748329470203030",
+          "rawObjectSHA256": "fddf5064444772d626dad81c08be920d68acab1f2f14c332b8ba5eb28dd13a0a"
+        },
+        "alpha": {
+          "cab": "CAB-f68700761ef4b9b267b0af89309727d6",
+          "pathID": "7066731900658606796",
+          "rawObjectSHA256": "d39617d7d28eec5069c98560159f686b3e5bde24282ee2bab6ad4379a4bf1b5f"
+        },
+        "channel": "R",
+        "decoder": "Original RGB plus material-bound original _AlphaTex R channel; native UV unchanged"
+      },
+      "png": {
+        "source": "models/petBattle/token_10002_kalts_mon3tr.png",
+        "file": "48f02113dff8086907002b0915a738dd8842dd38c956b571886c61e7b290ebf4.png",
+        "bytes": 69457,
+        "sha256": "48f02113dff8086907002b0915a738dd8842dd38c956b571886c61e7b290ebf4",
+        "width": 512,
+        "height": 512,
+        "native": {
+          "cab": "CAB-f68700761ef4b9b267b0af89309727d6",
+          "pathID": "-1892748329470203030",
+          "rawObjectSHA256": "fddf5064444772d626dad81c08be920d68acab1f2f14c332b8ba5eb28dd13a0a"
+        },
+        "alphaBounds": [
+          2,
+          2,
+          512,
+          512
+        ]
+      }
+    },
+    "petWalk": {
+      "reuse": "petBattle",
+      "independentInstance": true,
+      "warning": "The native summon has no authored movement until animation audit; must not substitute humanoid Mon3tr."
+    }
+  },
+  "images": {
+    "portrait": {
+      "source": "assets/portrait-card.png",
+      "file": "c529b11f1b118be9a5115994499e8f2db43251fd3052c7b3e50461dc8513ad8a.png",
+      "bytes": 311630,
+      "sha256": "c529b11f1b118be9a5115994499e8f2db43251fd3052c7b3e50461dc8513ad8a",
+      "width": 1024,
+      "height": 1024,
+      "native": {
+        "cab": "CAB-2ffe65d6a718b732eb715911fcf3ed65",
+        "pathID": "-4557090009107211918",
+        "rawObjectSHA256": "11f526472d4ab9a969e17dd163e87b5906f0f6993cd924b51d0cf19e815e82ef"
+      },
+      "alphaNative": {
+        "cab": "CAB-2ffe65d6a718b732eb715911fcf3ed65",
+        "pathID": "930449487701194298",
+        "rawObjectSHA256": "946a8fccca91da4f589cddddaa25d7b35d214bdff6a25f6b9e5a754a3228344a"
+      },
+      "sourceBundle": "chararts/char_003_kalts.ab",
+      "alphaBounds": [
+        384,
+        44,
+        655,
+        953
+      ]
+    },
+    "avatar": {
+      "source": "assets/avatar.png",
+      "file": "6a64cf1f991db756140ce4914419670a97be0745bd9d207f5cdfcf9e14d5b64b.png",
+      "bytes": 56619,
+      "sha256": "6a64cf1f991db756140ce4914419670a97be0745bd9d207f5cdfcf9e14d5b64b",
+      "width": 180,
+      "height": 180,
+      "native": {
+        "cab": "CAB-be808c8d62e5fd471cbec913d5e7602e",
+        "pathID": "-7406343099395239234",
+        "rawObjectSHA256": "3dd930f835bda8be98af607a823148ad62c410b887b69ad6a136c246e5523b4c"
+      },
+      "sourceBundle": "spritepack/ui_char_avatar_8.ab",
+      "nativeName": "char_003_kalts"
+    }
+  },
+  "icons": {
+    "R": {
+      "source": "assets/icon-R.png",
+      "file": "9bb3cc0d22644b5529945615e940cc5ccc930f8c1c189e4faafbb2b8f325b825.png",
+      "bytes": 15322,
+      "sha256": "9bb3cc0d22644b5529945615e940cc5ccc930f8c1c189e4faafbb2b8f325b825",
+      "width": 128,
+      "height": 128,
+      "native": {
+        "cab": "CAB-8238f9e7512983140dbd97bc8bf810d9",
+        "pathID": "-5719465749019520312",
+        "rawObjectSHA256": "dc4fbc20d42359e8c38f894bb201c2fabf0a2e721b992d17be7bae4744136ac1"
+      },
+      "sourceBundle": "spritepack/skill_icons_0.ab",
+      "nativeName": "skill_icon_skchr_kalts_3"
+    },
+    "E": {
+      "source": "assets/icon-E.png",
+      "file": "a491497b4326856fbfefc34cd95d33fb3fec398b427ddda698463fef991e091b.png",
+      "bytes": 11443,
+      "sha256": "a491497b4326856fbfefc34cd95d33fb3fec398b427ddda698463fef991e091b",
+      "width": 128,
+      "height": 128,
+      "native": {
+        "cab": "CAB-8238f9e7512983140dbd97bc8bf810d9",
+        "pathID": "-5459378534610201572",
+        "rawObjectSHA256": "37062c74d62fc13447d07e3e29c2ceeb608669f6df0c8cd652da5d5e48812b0b"
+      },
+      "sourceBundle": "spritepack/skill_icons_0.ab",
+      "nativeName": "skill_icon_skchr_kalts_2"
+    },
+    "Q": {
+      "source": "assets/icon-Q.png",
+      "file": "f71ad3b3c12aa7fb6316df3757cac711afa21c02fdb1b5810784e794c44b52a7.png",
+      "bytes": 13568,
+      "sha256": "f71ad3b3c12aa7fb6316df3757cac711afa21c02fdb1b5810784e794c44b52a7",
+      "width": 128,
+      "height": 128,
+      "native": {
+        "cab": "CAB-8238f9e7512983140dbd97bc8bf810d9",
+        "pathID": "-4274211311348592826",
+        "rawObjectSHA256": "8f0cb277e6816bb8ac91c0989c9b2001446f85aafd1dba2e5bc221a5cbf5d9de"
+      },
+      "sourceBundle": "spritepack/skill_icons_0.ab",
+      "nativeName": "skill_icon_skchr_kalts_1"
+    }
+  },
+  "warnings": []
+}

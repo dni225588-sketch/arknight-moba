@@ -1,0 +1,548 @@
+{
+  "schema": 1,
+  "id": "PERF-004",
+  "version": "2.0.6",
+  "status": "draft",
+  "fingerprint": {
+    "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3",
+    "coreSHA256": "3e9865920667d0167d479ca7d6abc5e2d62efc9846af506fea3a53abd4cf35d5",
+    "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+    "manifestSHA256": "50326832d56fbb04cff1d40a129ec9f3a29beedb61d3efd31c46f1e417cccdb9",
+    "inventorySHA256": "31dbf26e2b2d7184b55f5770f77913b33be364dbb0980d6ede329e47c229e1ff",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "hex206-v1-3e9865920667d016-c4b2bb935908db8e"
+  },
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "scope": [
+    {
+      "category": "pc-performance",
+      "targets": [
+        "map-and-walk"
+      ],
+      "requirements": [
+        "PERF-004-R1"
+      ]
+    },
+    {
+      "category": "map",
+      "targets": [
+        "map-optimization"
+      ],
+      "requirements": [
+        "PERF-004-R2"
+      ]
+    },
+    {
+      "category": "rules",
+      "targets": [
+        "frame-preservation"
+      ],
+      "requirements": [
+        "PERF-004-R3"
+      ]
+    },
+    {
+      "category": "docs",
+      "targets": [
+        "performance-evidence"
+      ],
+      "requirements": [
+        "PERF-004-R4"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "pc-performance/map-and-walk/opening-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "map-and-walk",
+      "surface": "opening-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "browser": "Headless Edge",
+        "canvas": "2560x1440"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapperf206/gpu-comparison-v1.json",
+          "sha256": "88a8f6af1992d73159110bafb92cd984da97942b4943c98770a8937d3d75a49a",
+          "kind": "report",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        }
+      ],
+      "note": "Measurements collected, but stable overall gain/full first-use and resource-lifetime acceptance not established."
+    },
+    {
+      "id": "pc-performance/map-and-walk/walking-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "map-and-walk",
+      "surface": "walking-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "browser": "Headless Edge",
+        "canvas": "2560x1440"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapperf206/gpu-comparison-v1.json",
+          "sha256": "88a8f6af1992d73159110bafb92cd984da97942b4943c98770a8937d3d75a49a",
+          "kind": "report",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        }
+      ],
+      "note": "Measurements collected, but stable overall gain/full first-use and resource-lifetime acceptance not established."
+    },
+    {
+      "id": "pc-performance/map-and-walk/first-use-effects/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "map-and-walk",
+      "surface": "first-use-effects",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "browser": "Headless Edge",
+        "canvas": "2560x1440"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapperf206/gpu-comparison-v1.json",
+          "sha256": "88a8f6af1992d73159110bafb92cd984da97942b4943c98770a8937d3d75a49a",
+          "kind": "report",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        }
+      ],
+      "note": "Measurements collected, but stable overall gain/full first-use and resource-lifetime acceptance not established."
+    },
+    {
+      "id": "pc-performance/map-and-walk/resource-lifecycle/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "map-and-walk",
+      "surface": "resource-lifecycle",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "browser": "Headless Edge",
+        "canvas": "2560x1440"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapperf206/gpu-comparison-v1.json",
+          "sha256": "88a8f6af1992d73159110bafb92cd984da97942b4943c98770a8937d3d75a49a",
+          "kind": "report",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        }
+      ],
+      "note": "Measurements collected, but stable overall gain/full first-use and resource-lifetime acceptance not established."
+    },
+    {
+      "id": "map/map-optimization/collision-and-paths/pc/default",
+      "category": "map",
+      "target": "map-optimization",
+      "surface": "collision-and-paths",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/map-optimization/collision-and-paths/mobile-simulated/default",
+      "category": "map",
+      "target": "map-optimization",
+      "surface": "collision-and-paths",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/map-optimization/three-base-entrances/pc/default",
+      "category": "map",
+      "target": "map-optimization",
+      "surface": "three-base-entrances",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/map-optimization/three-base-entrances/mobile-simulated/default",
+      "category": "map",
+      "target": "map-optimization",
+      "surface": "three-base-entrances",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/map-optimization/occlusion/pc/default",
+      "category": "map",
+      "target": "map-optimization",
+      "surface": "occlusion",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "Viewed all six culled PNG files with view_image; ground, river transitions, walls, grass and outer edges remain present with no newly missing faces. Each full/cull pair has exact RGBA equality. Non-map objects/mesh callbacks and cached shadows were controlled; this does not approve the complete live battle composite."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "hardware",
+        "browser": "Headless Edge",
+        "scope": "controlled static-map render, six perspectives"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapperf206/map-visual-b2-v1/report.json",
+          "sha256": "7311bf1fb10d7b1137f817611baa8c37c8b1c2d2a1c636f4948e41e82cbd0857",
+          "kind": "report",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        },
+        {
+          "path": "reports/mapperf206/map-visual-b2-v1/metadata-supplement-v1.json",
+          "sha256": "2f99c4637b4e88855212a7c2aaf3ef0b114b4af03d25cd03207147c14534e134",
+          "kind": "report",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        },
+        {
+          "path": "reports/mapperf206/visual-review-v1.json",
+          "sha256": "9d3a5a3bfa965d242fab7cd56be426d90109d9ac959b256980eb609b5a58f06a",
+          "kind": "report",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        },
+        {
+          "path": "reports/mapperf206/map-visual-b2-v1/blue-fountain-culled.png",
+          "sha256": "c4cad09c9306acab4eab83317b7a54af39580f9715afe878359f054f15ea81a8",
+          "kind": "image",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        },
+        {
+          "path": "reports/mapperf206/map-visual-b2-v1/red-fountain-culled.png",
+          "sha256": "3d5b16e98711194fe32235d7eac2607f2989e3fe9b5e28eb0eaa7a98cf945bda",
+          "kind": "image",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        },
+        {
+          "path": "reports/mapperf206/map-visual-b2-v1/river-center-culled.png",
+          "sha256": "0baa47b692c8b92ba26eb06e06260d38c86c4d6e18d7aea9e204e262203c75c0",
+          "kind": "image",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        },
+        {
+          "path": "reports/mapperf206/map-visual-b2-v1/river-wall-upper-culled.png",
+          "sha256": "ecad8f59ae8f1b3a8633c98e0c5eb8281a5b425f35f5a7ae1b9771e5b58087b0",
+          "kind": "image",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        },
+        {
+          "path": "reports/mapperf206/map-visual-b2-v1/blue-jungle-culled.png",
+          "sha256": "c94ce07b6cf7f51c49cc90db1df5a065a9ba7daac90641964b51be759902096e",
+          "kind": "image",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        },
+        {
+          "path": "reports/mapperf206/map-visual-b2-v1/outer-wall-culled.png",
+          "sha256": "2086e9d5ec43b80993e06d7a0cdaa0eb27668f8384ea094834cb0a5585d9c579",
+          "kind": "image",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        }
+      ]
+    },
+    {
+      "id": "map/map-optimization/occlusion/mobile-simulated/default",
+      "category": "map",
+      "target": "map-optimization",
+      "surface": "occlusion",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/map-optimization/walls-and-seams/pc/default",
+      "category": "map",
+      "target": "map-optimization",
+      "surface": "walls-and-seams",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "Viewed all six culled PNG files with view_image; ground, river transitions, walls, grass and outer edges remain present with no newly missing faces. Each full/cull pair has exact RGBA equality. Non-map objects/mesh callbacks and cached shadows were controlled; this does not approve the complete live battle composite."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "hardware",
+        "browser": "Headless Edge",
+        "scope": "controlled static-map render, six perspectives"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapperf206/map-visual-b2-v1/report.json",
+          "sha256": "7311bf1fb10d7b1137f817611baa8c37c8b1c2d2a1c636f4948e41e82cbd0857",
+          "kind": "report",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        },
+        {
+          "path": "reports/mapperf206/map-visual-b2-v1/metadata-supplement-v1.json",
+          "sha256": "2f99c4637b4e88855212a7c2aaf3ef0b114b4af03d25cd03207147c14534e134",
+          "kind": "report",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        },
+        {
+          "path": "reports/mapperf206/visual-review-v1.json",
+          "sha256": "9d3a5a3bfa965d242fab7cd56be426d90109d9ac959b256980eb609b5a58f06a",
+          "kind": "report",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        },
+        {
+          "path": "reports/mapperf206/map-visual-b2-v1/blue-fountain-culled.png",
+          "sha256": "c4cad09c9306acab4eab83317b7a54af39580f9715afe878359f054f15ea81a8",
+          "kind": "image",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        },
+        {
+          "path": "reports/mapperf206/map-visual-b2-v1/red-fountain-culled.png",
+          "sha256": "3d5b16e98711194fe32235d7eac2607f2989e3fe9b5e28eb0eaa7a98cf945bda",
+          "kind": "image",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        },
+        {
+          "path": "reports/mapperf206/map-visual-b2-v1/river-center-culled.png",
+          "sha256": "0baa47b692c8b92ba26eb06e06260d38c86c4d6e18d7aea9e204e262203c75c0",
+          "kind": "image",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        },
+        {
+          "path": "reports/mapperf206/map-visual-b2-v1/river-wall-upper-culled.png",
+          "sha256": "ecad8f59ae8f1b3a8633c98e0c5eb8281a5b425f35f5a7ae1b9771e5b58087b0",
+          "kind": "image",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        },
+        {
+          "path": "reports/mapperf206/map-visual-b2-v1/blue-jungle-culled.png",
+          "sha256": "c94ce07b6cf7f51c49cc90db1df5a065a9ba7daac90641964b51be759902096e",
+          "kind": "image",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        },
+        {
+          "path": "reports/mapperf206/map-visual-b2-v1/outer-wall-culled.png",
+          "sha256": "2086e9d5ec43b80993e06d7a0cdaa0eb27668f8384ea094834cb0a5585d9c579",
+          "kind": "image",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        }
+      ]
+    },
+    {
+      "id": "map/map-optimization/walls-and-seams/mobile-simulated/default",
+      "category": "map",
+      "target": "map-optimization",
+      "surface": "walls-and-seams",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/map-optimization/old-maps-retained/pc/default",
+      "category": "map",
+      "target": "map-optimization",
+      "surface": "old-maps-retained",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/map-optimization/old-maps-retained/mobile-simulated/default",
+      "category": "map",
+      "target": "map-optimization",
+      "surface": "old-maps-retained",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/frame-preservation/server-core/logic/default",
+      "category": "rules",
+      "target": "frame-preservation",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapperf206/actual-core-b2.json",
+          "sha256": "4b1d6774a7a1011530cc8fc00cec911ab10a4a2c92412716ef1cd974f4aabd09",
+          "kind": "report",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        }
+      ],
+      "note": "Exact actual candidate engine bytes bind four scoped old/new normal/hex comparisons; no full server/embedded parity assertion."
+    },
+    {
+      "id": "rules/frame-preservation/embedded-core/logic/default",
+      "category": "rules",
+      "target": "frame-preservation",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapperf206/actual-core-b2.json",
+          "sha256": "4b1d6774a7a1011530cc8fc00cec911ab10a4a2c92412716ef1cd974f4aabd09",
+          "kind": "report",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        }
+      ],
+      "note": "Exact actual candidate engine bytes bind four scoped old/new normal/hex comparisons; no full server/embedded parity assertion."
+    },
+    {
+      "id": "rules/frame-preservation/rank-growth/logic/default",
+      "category": "rules",
+      "target": "frame-preservation",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/frame-preservation/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "frame-preservation",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "docs/performance-evidence/links-and-state/node/default",
+      "category": "docs",
+      "target": "performance-evidence",
+      "surface": "links-and-state",
+      "device": "node",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "node",
+        "runtime": "v22.14.0"
+      },
+      "evidence": [
+        {
+          "path": "reports/mapperf206/final-integrity-v1.json",
+          "sha256": "2b840ec9c95e8e64339e8a38fbe64aa411d936add1c3a53ba2dd7308595541a8",
+          "kind": "report",
+          "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3"
+        }
+      ],
+      "note": "Full candidate/parent inventories and all26 maintained inputs verified; formal package gate rejects the development candidate."
+    }
+  ],
+  "limitations": [
+    "Frame times vary widely and one combined run regresses. No stable whole-game FPS or long-frame improvement was established; do not cite only the best run.",
+    "Background game/wallpaper activity was observed outside samples; continuous host load and thermals were not isolated.",
+    "20 seconds of WASD input includes blocked/stationary time near the fountain; not whole-map sustained walking.",
+    "Static-map QA temporarily suppresses mesh callbacks and non-map meshes, freezes cached shadows, and uses a private render target. It does not cover full battle, UI, Spine, audio or Bloom composite.",
+    "Camera pose field in original visual report is from the subsequent half-unit movement probe; paired full/cull x is corrected by the separate metadata supplement.",
+    "Two map rebuilds prove no registry/backup count growth only, not full native VRAM lifetime.",
+    "Low-spec, full match, all operators, actual Hex GPU play, simulated mobile, physical Android, native packages and WAN remain unverified."
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "CLEAN-001",
+  "kind": "maintenance-cleanup",
+  "passed": true,
+  "completedAt": "2026-11-14T06:48:37.5824869Z",
+  "summary": "已删除18项本项目可再生成的重复包/构建与解包缓存；host目录2份原始小记录原位保留。",
+  "deletedLogicalBytes": 5069631965,
+  "measuredFreeDeltaBytes": {
+    "C": 3763146752,
+    "D": 1328214016
+  },
+  "freeBytesAfter": {
+    "D": 157753933824,
+    "C": 25058578432
+  },
+  "rawEvidence": [
+    {
+      "path": "reports/cleanup001/audit-package.json",
+      "sha256": "d7f7218a5b54cb0ad321ae480e1d32c69e6a71f141357014489e34ef17873c6f"
+    },
+    {
+      "path": "reports/cleanup001/execution.json",
+      "sha256": "21820d2a8f4e9bd0b514b3045a63f09dd422444e779cfb356515788fdb865bfd"
+    }
+  ],
+  "retained": [
+    {
+      "source": "docs/releases/2.0.4-r2-source.json",
+      "sha256": "d1b0d3f3a4d46f1987990e1a8aca8ca8d30690e4f3f4010db2f4d896ed2d5b0f"
+    },
+    {
+      "source": "docs/releases/2.0.4-r2-files.json",
+      "sha256": "b0044a527fd2079d55b4c09e86ac3f045efd41d5ca07977012986c4e6c968982"
+    },
+    {
+      "sha256": "c5cd4957256fff2d4c104a4db118213dbe4454fe70837446883b6b026766741a",
+      "path": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\hex001\\catalog.json"
+    },
+    {
+      "sha256": "628005772bb04972b55ac6e0f35979fd33b0abeded6f37c5c4e12fbbb1fef883",
+      "path": "D:\\CodexBuild\\ark-moba-sync197\\art-source\\hex001\\user-series-proposals-20261114.json"
+    },
+    {
+      "sha256": "e6c4e906d7798bd877d1b8a6c7cde7405a242f292fb5b8db491f9cf408052014",
+      "path": "D:\\CodexBuild\\ark-moba-sync197\\.local\\hex001\\海克斯首批20项_审核稿.html"
+    },
+    {
+      "sha256": "6935c818b8c205140c4eac6e0bd3ee0da583199504bd3d95551f601d2e62466d",
+      "path": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.4\\灰烬交汇_v2.0.4_PC.zip"
+    },
+    {
+      "sha256": "cc6442bc3fbd807251839848836baca3c9a91d254e207c58565e9b68b24a2886",
+      "path": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.4\\灰烬交汇_v2.0.4_安卓.apk"
+    }
+  ],
+  "sourceVerification": {
+    "path": "reports/cleanup001/hud003-assembly.json",
+    "sha256": "59edba2995b9d5d4e2ea4cb40f08ccfcb84abe90f257a117d08714e91d1d3f30"
+  },
+  "historicalStagePathsRemoved": true,
+  "canonicalDistributions": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.4",
+  "notRemoved": [
+    "曾被自动审批拒绝的三个历史目标及其祖先/后代",
+    "任何维护源/冻结祖先、旧素材唯一副本、被引用原始证据",
+    "当前已安装运行时和用户浏览器/存档/海克斯审核记录"
+  ],
+  "limitations": [
+    "Free-space deltas include concurrent OS/browser writes; exact deleted logical bytes are recorded separately.",
+    "Prior rejected paths were excluded; no user runtime/profile, source or referenced report was removed."
+  ]
+}

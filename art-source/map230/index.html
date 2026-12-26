@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>猩红谒厅 · 血魔大君 / 独立地图预览</title>
+<style>
+.mast h1,.titleline{white-space:nowrap}
+:root{color-scheme:dark;--gold:#e5c38b;--gold2:#ba9862;--white:#f7eee2;--sub:#bbb5b0;--red:#ff766b;--line:#dec49333;--mono:Consolas,monospace;--song:"STZhongsong","Noto Serif SC",SimSun,serif}
+*{box-sizing:border-box}
+body{margin:0;background:#0c0c11;color:var(--white);font-family:"Microsoft YaHei UI","PingFang SC",sans-serif}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:2px solid #ffe59c;outline-offset:-3px}
+button:active{filter:brightness(1.3)}
+main{display:grid;height:100vh;height:100dvh;grid-template-columns:minmax(0,1fr) clamp(334px,26.5vw,426px)}
+#field{position:relative;isolation:isolate;overflow:hidden;min-height:0;background:#08080b;user-select:none}
+#art{position:absolute;inset:-10%;width:120%;height:120%;object-fit:cover;filter:blur(15px) brightness(.28);z-index:-1;pointer-events:none}
+canvas{width:100%;height:100%;display:block;touch-action:none;cursor:crosshair}
+#field::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#05060aa8,transparent 13%,transparent 85%,#05060ac4),radial-gradient(ellipse at center,transparent 53%,#02030a80 105%)}
+#field header,.foot{position:absolute;left:clamp(14px,2.2vw,38px);right:clamp(14px,2.2vw,38px);display:flex;align-items:center;gap:14px;z-index:2;pointer-events:none}
+#field header{top:24px;justify-content:space-between}
+.foot{bottom:23px;justify-content:space-between;color:#ebe4d8;text-shadow:0 1px 4px black,0 1px 4px black;font-size:12px;letter-spacing:1px}
+.brand{display:flex;align-items:center;gap:11px;text-shadow:1px 2px 5px #000;font-family:var(--mono);font-size:12px;letter-spacing:2px}
+.brand b{font-weight:900;font-size:16px;letter-spacing:.6px;transform:skew(-11deg);border-bottom:2px solid var(--gold)}
+.brand i{color:var(--gold)}
+.switch{display:flex;align-items:center;pointer-events:auto;background:#0a0a0ed9;border:1px solid #e7c98c60;padding:3px;box-shadow:0 4px 20px #0005}
+.switch button,#clean{pointer-events:auto;font-size:13px;letter-spacing:1px;padding:7px 13px;color:#d2ccc3}
+.switch button[aria-pressed=true],#clean[aria-pressed=true]{color:#251d16;background:var(--gold);font-weight:700}
+.switch button[aria-pressed=false]:hover,#clean[aria-pressed=false]:hover{color:white;box-shadow:inset 0 0 0 1px var(--gold)}
+#clean{display:flex;gap:8px;align-items:center;outline:1px solid #f4d6a166;background:#0a0a0ec9}
+#clean svg{width:16px}
+aside{position:relative;isolation:isolate;background:linear-gradient(165deg,#291317,#131319 35%,#0f1015 78%,#1e1015);border-left:1px solid #d9ae715e;box-shadow:-10px 0 40px #0007;overflow:auto;scrollbar-width:thin;scrollbar-color:#72553d transparent}
+aside::before{position:absolute;content:"";inset:0;background:repeating-linear-gradient(135deg,#ffffff03 0 1px,transparent 1px 5px);pointer-events:none;z-index:-1}
+.inner{padding:clamp(25px,5vh,60px) clamp(23px,2.4vw,42px) clamp(18px,3.6vh,44px);display:flex;flex-direction:column;min-height:100%;max-width:500px;margin:auto}
+.mast{position:relative}
+.crest{position:absolute;right:-12px;top:3px;width:27%;height:auto;filter:drop-shadow(0 4px 16px #ce253754)}
+.overline{font:11px var(--mono);color:var(--gold);letter-spacing:2.2px}
+.overline::before{content:"";display:inline-block;background:#e65052;transform:rotate(45deg);width:6px;height:6px;vertical-align:2px;margin-right:10px}
+h1{font:600 clamp(32px,2.95vw,50px)/1.2 var(--song);letter-spacing:.09em;margin:15px 0 7px;color:#fff1d6}
+.en{font:11px var(--mono);letter-spacing:3.2px;color:var(--gold2)}
+.titleline{margin-top:19px;font-size:14px;display:flex;align-items:center;gap:13px;letter-spacing:2px;color:#f0e5d5}
+.titleline em{font:bold 12px var(--mono);color:#ffc69b;border:1px solid #cd966c91;padding:2px 7px;letter-spacing:1px}
+.section{margin:clamp(21px,4vh,52px) 0 13px;display:flex;align-items:center;font-size:12px;letter-spacing:3.5px;color:var(--gold);gap:12px}
+.section::after{content:"";background:linear-gradient(90deg,#c5a76f8c,transparent);height:1px;flex:1}
+nav{display:grid}
+nav button{border-bottom:1px solid #f6e6d41b;position:relative;display:flex;align-items:center;gap:15px;height:clamp(47px,6.9vh,70px);text-align:left;font-weight:500;letter-spacing:2px;font-size:16px;color:#d6d1cb;padding:0 13px}
+nav button:first-child{border-top:1px solid #f6e6d41b}
+nav button svg{width:28px;height:28px;color:#bfaa8c;flex:none}
+nav small{margin-left:auto;color:#a49e96;font:12px var(--mono);letter-spacing:1px}
+nav button:hover{background:#fff1d50b}
+nav button[aria-pressed=true]{color:#fff5e6;background:linear-gradient(90deg,#8723329c,#581c2447);box-shadow:inset 3px 0 #ff7767}
+nav button[aria-pressed=true] svg,nav button[aria-pressed=true] small{color:#ffceb1}
+.brief{padding:clamp(20px,3.1vh,36px) 0 18px;min-height:158px}
+h2{font:600 20px/1.35 var(--song);letter-spacing:2px;color:#fff1d6;margin:0 0 12px}
+#desc{font-size:14px;color:#d1cbc6;line-height:1.8;margin:0}
+.actions{margin-top:auto}
+.line{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;color:#cec5bb;height:30px}
+#phase{font-family:var(--mono);color:var(--gold)}
+#state[data-kind=bad]{color:#ff8e87}
+#state[data-kind=good]{color:#7ee4de}
+.track{height:3px;background:#dbc79b20;margin:3px 0 18px}
+#bar{width:100%;transform-origin:left;height:100%;background:linear-gradient(90deg,#ad4041,#edc58e)}
+.row{display:flex;gap:10px}
+#play{position:relative;background:linear-gradient(110deg,#8e1b2e,#b82d3d 52%,#8d1424);height:48px;color:#fff9e9;flex:1;font-weight:bold;letter-spacing:3px;border:1px solid #de766b;box-shadow:inset 0 0 0 3px #5d0c1d89}
+#play:hover{filter:brightness(1.22)}
+#reset{border:1px solid #c8ae7e66;min-width:66px;color:#edd6b2;font-size:14px}
+#reset:hover{background:#edca9330}
+.note{margin:17px 0 0;font-size:12px;line-height:1.6;color:#a9a5a2;display:flex;align-items:center;gap:8px}
+.note::before{content:"";height:5px;width:5px;background:#d2ac73;border-radius:100%}
+.touch{display:none}
+@media(pointer:coarse){.touch{display:inline}.keys{display:none}}
+@media(max-height:720px) and (min-width:761px){
+.inner{padding-top:20px;padding-bottom:14px}.section{margin:20px 0 8px}nav button{height:44px}.brief{min-height:130px;padding:15px 0}#desc{font-size:13px}.titleline{margin-top:10px}h1{font-size:31px;margin:10px 0 3px}.track{margin-bottom:12px}.note{margin-top:10px}
+}
+@media(max-width:1000px) and (orientation:landscape), (max-height:575px) and (orientation:landscape){
+main{grid-template-columns:minmax(0,1fr) 295px}
+.inner{padding:14px 16px 10px}.section,.en,.overline,.titleline em,.note,.brand span,.brand i,.crest{display:none}
+.mast{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:12px}
+h1{font-size:23px;margin:0}.titleline{font-size:11px;letter-spacing:1px;margin:0}
+nav{grid-template-columns:1fr 1fr;gap:3px}nav button{font-size:13px;height:39px;gap:7px;padding:0 7px;letter-spacing:1px}nav small{display:none}nav button svg{width:20px}
+.brief{padding:13px 0 6px;min-height:100px}h2{font-size:16px;margin-bottom:5px}#desc{font-size:12px;line-height:1.55}
+.line{font-size:12px;height:22px}.track{margin:3px 0 9px}#play{height:37px;font-size:14px}
+#field header{top:10px}.foot{bottom:10px;font-size:11px}#clean,.switch button{font-size:11px;padding:5px 7px}
+}
+@media(orientation:portrait) and (max-width:1024px){
+main{display:flex;flex-direction:column;height:auto;min-height:100dvh}
+#field{height:min(100vw,55dvh);flex:none;border-bottom:1px solid var(--line)}
+#field header{top:10px}.foot{bottom:10px;font-size:11px}#clean,.switch button{font-size:11px;padding:5px 7px}
+.brand span,.brand i,.overline,.titleline em,.section,.crest,.en{display:none}
+aside{flex:1;border:none;box-shadow:none;overflow:visible}.inner{padding:20px;max-width:660px}
+.mast{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:14px}
+h1{font-size:26px;margin:0}.titleline{font-size:12px;margin:0}
+nav{grid-template-columns:1fr 1fr;gap:4px}nav button{height:43px;font-size:14px;gap:9px;letter-spacing:1px;padding:0 9px}nav button svg{width:22px}nav small{display:none}
+.brief{padding:15px 0 8px;min-height:0}h2{font-size:18px;margin-bottom:6px}#desc{font-size:13px;line-height:1.6}.track{margin-bottom:12px}#play{height:42px}
+}
+
+@media (max-width:1000px) and (orientation:landscape), (max-height:575px) and (orientation:landscape), (orientation:portrait) and (max-width:1024px){
+  .brand b{font-size:12px}.brand{letter-spacing:0}
+  .titleline em{display:inline-block;font-size:10px;padding:1px 3px}
+  .titleline{gap:5px;letter-spacing:0}.titleline .long{display:none}.titleline em{letter-spacing:0}
+}
+@media (orientation:landscape) and (max-width:740px) {
+  main{grid-template-columns:minmax(0,1fr) 259px}
+  .inner{padding:10px}.titleline em{display:none}.mast{margin-bottom:6px}
+  .brand{display:none}#field header{justify-content:center;top:5px}
+  .brief{min-height:0;padding:8px 0 4px}nav button{height:35px}
+  h1{font-size:21px}.track{margin:3px 0 6px}.foot{bottom:6px}
+}
+@media (max-width:359px) and (orientation:portrait){.titleline em{display:none}.inner{padding:14px}h1{font-size:22px}}
+</style>
+</head>
+<body>
+<main>
+<section id="field" aria-label="谒厅地图">
+  <img id="art" src="arena.png" alt="">
+  <canvas aria-label="点击或拖动移动干员，电脑也可使用方向键"></canvas>
+  <header>
+    <div class="brand"><b>PRTS</b><i>/</i><span>TRIAL　01</span></div>
+    <div class="switch" aria-label="视角">
+      <button id="plan" aria-pressed="true">俯视全图</button>
+      <button id="battle" aria-pressed="false">战斗视角</button>
+    </div>
+  </header>
+  <div class="foot">
+    <span class="keys">点击地面或 WASD 移动</span><span class="touch">点按或拖动走位</span>
+    <button id="clean" aria-pressed="false"><svg viewBox="0 0 24 18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 9Q12-6 23 9Q12 24 1 9Z"/><circle cx="12" cy="9" r="3.5"/></svg><span>纯净地图</span></button>
+  </div>
+</section>
+<aside><div class="inner">
+  <div class="mast">
+    <svg aria-hidden="true" class="crest" viewBox="0 0 90 124" fill="none" stroke="#c79b6c">
+      <defs><linearGradient id="g" x2=".7" y2="1"><stop stop-color="#ffa783"/><stop offset=".48" stop-color="#cc1636"/><stop offset="1" stop-color="#450418"/></linearGradient></defs>
+      <path opacity=".6" d="M45 1v122M9 53h72M22 36l23-25 23 25M10 32L45 79 80 32M18 66L45 102 72 66"/>
+      <path d="M21 44L8 21l8 44 29 43 29-43 8-44-13 23-4-20L45 53 25 24z" fill="#250d12"/>
+      <path d="M9 24l22 46 14 37 14-37 22-46M16 65l15 5M74 65l-15 5M25 25l.5 24 19.5 41 19.5-41 .5-24"/>
+      <path d="M45 14L30 52l15 30 15-30Z" fill="url(#g)" stroke="#fcce9c"/>
+      <path d="M45 14L39 54l6 28M39 54l21-2-15-38" stroke="#ffe6c3" opacity=".53"/>
+      <path d="M45 1l3 6-3 6-3-6Z M45 112l3 5-3 6-3-6Z" fill="#ffe5a9"/>
+    </svg>
+    <div class="overline">BOSS　/　首领挑战</div>
+    <h1>猩红谒厅</h1><div class="en">SANGUINE HALL</div>
+    <div class="titleline"><em>1V1</em><span>血魔大君 · <span class="long">地图</span>设计预览</span></div>
+  </div>
+  <div class="section">场地与招式</div>
+  <nav aria-label="机关预演">
+    <button data-id="0" aria-pressed="true"><svg viewBox="0 0 32 32" stroke="currentColor" fill="none" stroke-width="1.3"><circle cx="16" cy="16" r="12"/><path d="M16 1l3 12 12 3-12 3-3 12-3-12-12-3 12-3Z"/><circle cx="16" cy="16" r="2"/></svg>场地总览<small>44 × 44</small></button>
+    <button data-id="1" aria-pressed="false"><svg viewBox="0 0 32 32" stroke="currentColor" fill="none" stroke-width="1.4"><path d="M16 3L4 23q12 9 24 0Z M16 10v11 M7 18q9 7 18 0"/><path fill="currentColor" d="M16 1l2 3-2 3-2-3Z"/></svg>王血裁决<small>Ⅰ / 扇形</small></button>
+    <button data-id="2" aria-pressed="false"><svg viewBox="0 0 32 32" stroke="currentColor" fill="none" stroke-width="1.4"><path d="M3 6l10 10L3 26 M6 3l10 10L26 3 M29 6L19 16l10 10 M6 29l10-10 10 10"/><circle cx="16" cy="16" r="2"/></svg>四棺共鸣<small>Ⅱ / 交叉</small></button>
+    <button data-id="3" aria-pressed="false"><svg viewBox="0 0 32 32" stroke="currentColor" fill="none" stroke-width="1.4"><circle cx="16" cy="16" r="7"/><circle cx="16" cy="16" r="12"/><path d="M16 0v7 M16 25v7 M0 16h7 M25 16h7"/><circle cx="16" cy="16" r="2" fill="currentColor"/></svg>血潮回涌<small>Ⅲ / 双环</small></button>
+  </nav>
+  <div class="brief"><h2 id="tip"></h2><p id="desc"></p></div>
+  <div class="actions">
+    <div class="line"><span id="state" role="status"></span><span id="phase"></span></div>
+    <div class="track"><div id="bar"></div></div>
+    <div class="row"><button id="play">试走第一招</button><button id="reset" title="回到开局位置 (R)">复位</button></div>
+    <div class="note">未正式发布 · 仅判定走位，不结算伤害</div>
+  </div>
+</div></aside>
+</main>
+<script src="geometry.js"></script>
+<script src="scene.js"></script>
+</body></html>

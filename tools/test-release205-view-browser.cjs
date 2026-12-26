@@ -1,0 +1,75 @@
+'use strict';
+// Actual final-candidate normal menu -> training. Camera/Match state is read
+// only; no expTest/hero/QA URL, synthetic Match, or diagnostic zoom assignment.
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),crypto=require('node:crypto'),http=require('node:http'),net=require('node:net'),cp=require('node:child_process');
+const {chromium}=require('./browser-dependencies.cjs'),ROOT=path.resolve(__dirname,'..'),args={};
+for(const v of process.argv.slice(2)){const m=/^--(game|source|out|port)=(.+)$/.exec(v);assert(m&&!args[m[1]],'Unique --game --source --out --port required');args[m[1]]=m[2];}
+for(const k of ['game','source','out','port'])assert(args[k],'Missing '+k);
+const game=path.resolve(ROOT,args.game),sourceFile=path.resolve(ROOT,args.source),out=path.resolve(ROOT,args.out),port=Number(args.port),meta=JSON.parse(fs.readFileSync(sourceFile,'utf8')),runtime=path.join(game,'assets',meta.runtime),sha=b=>crypto.createHash('sha256').update(b).digest('hex'),hash=p=>sha(fs.readFileSync(p)),wait=ms=>new Promise(r=>setTimeout(r,ms));
+assert(Number.isInteger(port)&&port>1024&&port<65535);assert(!fs.existsSync(out),'Preserve existing evidence');assert(path.relative(ROOT,out).startsWith('reports'+path.sep));assert.equal(hash(runtime),meta.runtimeSHA256);for(const[n,m]of Object.entries(meta.roots))assert.equal(hash(path.join(game,n)),m.sha256);fs.mkdirSync(out,{recursive:true});
+const report={schema:1,id:'RELEASE-205',kind:'actual normal-entry fixed battlefield view and gesture regression',passed:false,createdAt:new Date().toISOString(),runtimeSHA256:meta.runtimeSHA256,source:{path:path.relative(ROOT,sourceFile).replaceAll('\\','/'),sha256:hash(sourceFile)},harnessSHA256:hash(__filename),sessions:[],blockedExternal:[],limitations:['Headless desktop Edge and simulated mobile/touch/CDP gestures, not physical Android or native Edge-app host.','Normal menu and training without diagnostic URL. Camera scale/translation and input ownership only; no new combat, performance or audio acceptance.','Old storage scope uses the existing ark-camera-mode181 free setting and retired keys.view entry in ark-settings21; camera zoom has no inherited persisted setting.','Standalone replay/QA preservation is covered by the source branch test, not replay browser playback here.']};
+let child,browser;
+const ref=(file,kind='image')=>({path:path.relative(ROOT,path.join(out,file)).replaceAll('\\','/'),sha256:hash(path.join(out,file)),kind,runtimeSHA256:meta.runtimeSHA256});
+function init(){
+ localStorage.setItem('ark-scheme-chosen','1');localStorage.setItem('ark_music_v2',JSON.stringify({enabled:false}));localStorage.setItem('ark-camera-mode181','free');localStorage.setItem('ark-settings21',JSON.stringify({keys:{view:'KeyV'},scheme:'ark'}));
+ const events=[];for(const type of ['keydown','wheel','touchstart','touchmove','touchend'])window.addEventListener(type,e=>{const r={type,code:e.code||null,trusted:e.isTrusted,ctrl:!!e.ctrlKey,meta:!!e.metaKey,touches:e.touches?.length??null,target:e.target?.id||e.target?.tagName};setTimeout(()=>{r.defaultPrevented=e.defaultPrevented;},0);if(events.length<300)events.push(r);},true);
+ window.__VIEW205_PROBE=Object.freeze({events:()=>events.slice()});
+}
+async function snapshot(page){return page.evaluate(()=>({view:window.__VIEW_LOCK205?.inspect(),camera:window.__ARKDBG?.cam?.(),targeting:window.__TARGETING181?.state?.(),touch:window.__MOBILE_CONTROLS188?.state?.(),emote:window.__EMOTE001?.inspect?.(),browser:{scale:visualViewport?.scale||1,dpr:devicePixelRatio,w:innerWidth,h:innerHeight},storage:{camera:localStorage.getItem('ark-camera-mode181'),settings:localStorage.getItem('ark-settings21')},url:location.href}));}
+function fixed(s){assert(s.view?.locked,'Live battlefield did not activate fixed view');assert(!s.view.replay&&!s.view.inspectionPreview);assert.equal(s.view.zoom,2.2);assert.equal(s.view.targetZoom,2.2);assert.equal(s.view.mapView,false);assert.equal(s.camera.zoom,2.2);}
+function sameScale(a,b){fixed(b);assert.deepEqual(b.view.projection,a.view.projection);assert.deepEqual(b.browser,a.browser);}
+async function shot(page,s,file,stage){await page.screenshot({path:path.join(out,file)});s.images.push({stage,...ref(file)});}
+async function tap(page,phone,selector){const loc=page.locator(selector);await loc.scrollIntoViewIfNeeded();if(phone){const b=await loc.boundingBox();assert(b);await page.touchscreen.tap(b.x+b.width/2,b.y+b.height/2);}else await loc.click();}
+async function enter(page,phone,hero,theme){
+ await page.goto('http://127.0.0.1:'+port+'/',{waitUntil:'domcontentloaded',timeout:120000});
+ await page.waitForFunction(()=>window.__V23?.ready&&!window.__LOAD_UI?.blocking&&window.__UI20&&window.__SCHEME21&&document.getElementById('trainingEntry176'),null,{timeout:150000});
+ await page.evaluate(t=>{__UI20.set(t);__SCHEME21.set('ark');},theme);
+ const card=page.locator('.heroCard').filter({has:page.locator('.hcName',{hasText:hero==='talulah'?'塔露拉':'维什戴尔',exact:true})});await card.scrollIntoViewIfNeeded();if(phone){const b=await card.boundingBox();await page.touchscreen.tap(b.x+b.width/2,b.y+b.height/2);}else await card.click();
+ await tap(page,phone,'#trainingEntry176');await page.waitForFunction(()=>window.__EMOTE001?.inspect().ready&&!window.__LOAD_UI?.blocking&&(!document.getElementById('matchDeployment')||document.getElementById('matchDeployment').hidden),null,{timeout:180000});
+ if(await page.locator('#trainingClose176').isVisible())await tap(page,phone,'#trainingClose176');await page.waitForTimeout(200);
+ const s=await snapshot(page);fixed(s);return s;
+}
+async function multitouch(page,ctx){
+ const stick=await page.locator('#mobileStick149o').boundingBox(),attack=await page.locator('#mobileAttack149o').boundingBox();assert(stick&&attack);const a={id:61,x:stick.x+stick.width/2,y:stick.y+stick.height/2},b={id:62,x:attack.x+attack.width/2,y:attack.y+attack.height/2},cdp=await ctx.newCDPSession(page);let active=false;
+ try{
+  const before=await snapshot(page);await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[a]});active=true;await page.waitForTimeout(70);const one=await snapshot(page);assert.notEqual(one.touch.stick,null,'First finger did not acquire joystick');
+  await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[a,b]});await page.waitForTimeout(90);const held=await snapshot(page);assert.notEqual(held.touch.stick,null,'Second finger canceled joystick');assert.notEqual(held.touch.attack,null,'Second finger did not acquire attack');assert(held.touch.owners.filter(x=>x.pointer!==null&&x.pointer!==undefined).length>=2,'Two real touch owners were not retained');
+  const moved={...a,x:a.x+27};await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[moved,b]});await page.waitForTimeout(300);const moving=await snapshot(page);assert(Math.hypot(moving.touch.vector.x,moving.touch.vector.y)>0,'Multi-touch joystick failed to move');assert.notEqual(moving.touch.attack,null);sameScale(before,moving);
+  await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});active=false;await page.waitForTimeout(150);const released=await snapshot(page);assert.equal(released.touch.stick,null);assert.equal(released.touch.attack,null);assert(released.touch.owners.every(x=>x.pointer===null||x.pointer===undefined));fixed(released);return{before,one,held,moving,released};
+ }finally{if(active)await cdp.send('Input.dispatchTouchEvent',{type:'touchCancel',touchPoints:[]}).catch(()=>{});await cdp.detach();}
+}
+async function session(phone,theme){
+ const device=phone?'mobile-simulated':'pc',hero=phone?'wisdel':'talulah',label=device+'-'+theme,ctx=await browser.newContext({viewport:phone?{width:844,height:390}:{width:1440,height:900},deviceScaleFactor:phone?2:1,isMobile:phone,hasTouch:phone,userAgent:phone?'Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36':undefined}),page=await ctx.newPage(),s={device,theme,hero,passed:false,checks:[],images:[],runtime:[],errors:[]};report.sessions.push(s);
+ page.on('pageerror',e=>s.errors.push(e.message));page.on('response',async r=>{if(new URL(r.url()).pathname==='/assets/'+meta.runtime)try{s.runtime.push({sha256:sha(await r.body())});}catch(e){s.errors.push(String(e));}});
+ await ctx.route('**/*',route=>{const u=new URL(route.request().url());if(u.protocol==='http:'&&u.hostname==='127.0.0.1'&&u.port===String(port)||['data:','blob:','about:'].includes(u.protocol))return route.continue();report.blockedExternal.push(u.origin);return route.abort();});await page.addInitScript(init);
+ function check(name,run){run();s.checks.push({name,passed:true});}
+ try{
+  s.initial=await enter(page,phone,hero,theme);check('normal-entry fixed scale with existing free-camera storage',()=>{fixed(s.initial);assert.equal(s.initial.targeting.cameraMode,'free');assert.equal(new URL(s.initial.url).search,'');});await shot(page,s,label+'-initial.png','normal-entry');
+  await page.keyboard.press('v');await page.waitForTimeout(100);s.afterV=await snapshot(page);check('retired V key cannot enable overview',()=>sameScale(s.initial,s.afterV));
+  await page.mouse.move(phone?430:600,phone?130:420);for(const delta of [800,-800,1200,-1200])await page.mouse.wheel(0,delta);await page.waitForTimeout(150);s.afterWheel=await snapshot(page);check('both wheel directions keep projection and browser scale',()=>sameScale(s.initial,s.afterWheel));
+  for(const key of ['Control+-','Control+=','Control+0','-','='])await page.keyboard.press(key);await page.keyboard.down('Control');try{await page.mouse.wheel(0,600);await page.mouse.wheel(0,-600);}finally{await page.keyboard.up('Control');}await page.waitForTimeout(150);s.afterBrowserZoom=await snapshot(page);check('Ctrl wheel and Ctrl plus/minus/default-scale keys cannot change browser or battle scale',()=>sameScale(s.initial,s.afterBrowserZoom));
+  if(phone){
+   s.multiTouch=await multitouch(page,ctx);check('two real touches keep joystick plus attack ownership and release',()=>fixed(s.multiTouch.released));
+   const cdp=await ctx.newCDPSession(page);try{await cdp.send('Input.synthesizePinchGesture',{x:420,y:140,scaleFactor:1.8,relativeSpeed:800,gestureSourceType:'touch'});await page.waitForTimeout(200);s.afterPinch=await snapshot(page);check('trusted simulated pinch does not enlarge battle or UI',()=>sameScale(s.initial,s.afterPinch));}finally{await cdp.detach();}
+  }else{
+   await page.evaluate(()=>__SCHEME21.set('lol'));await page.keyboard.press('y');await page.waitForTimeout(80);s.locked=await snapshot(page);check('ordinary Y camera locking retained',()=>{fixed(s.locked);assert.equal(s.locked.targeting.cameraMode,'locked');});
+   await page.keyboard.press('y');await page.mouse.move(1438,450);await page.waitForTimeout(650);s.freePan=await snapshot(page);await page.mouse.move(700,400);check('free camera still pans at map edge without scale change',()=>{sameScale(s.initial,s.freePan);assert.equal(s.freePan.targeting.cameraMode,'free');assert(s.freePan.camera.pos.some((v,i)=>Math.abs(v-s.locked.camera.pos[i])>.1),'Free camera did not pan');});await page.evaluate(()=>__SCHEME21.set('ark'));
+  }
+  const resized=phone?{width:844,height:360}:{width:1280,height:800};await page.setViewportSize(resized);await page.waitForTimeout(200);s.resized=await snapshot(page);check('resize maintains fixed zoom with normal responsive aspect',()=>{fixed(s.resized);assert.equal(s.resized.view.viewport.height,resized.height);assert.equal(s.resized.browser.scale,1);});await shot(page,s,label+'-resized.png','resize');
+  // A second full normal-menu entrance in the same saved browser context,
+  // rather than an in-process Match replacement or a test-only start helper.
+  s.inputEvents=await page.evaluate(()=>__VIEW205_PROBE.events());
+  if(theme==='prts'){s.reentered=await enter(page,phone,hero,theme);check('reopen and second normal training entry retain default view',()=>fixed(s.reentered));await shot(page,s,label+'-reentered.png','reentered');}
+  check('actual inputs were default-canceled without runtime errors',()=>{assert.deepEqual(s.errors,[]);assert(s.runtime.length&&s.runtime.every(x=>x.sha256===meta.runtimeSHA256));assert(s.inputEvents.some(x=>x.type==='wheel'&&x.trusted&&x.defaultPrevented));assert(s.inputEvents.some(x=>x.type==='keydown'&&x.ctrl&&['Minus','Equal','Digit0'].includes(x.code)&&x.defaultPrevented));});
+  s.passed=true;
+ }catch(e){s.error=e.stack;try{s.failure=await snapshot(page);s.inputEvents=await page.evaluate(()=>__VIEW205_PROBE?.events());await shot(page,s,label+'-failure.png','failure');}catch{}}
+ finally{await ctx.close();fs.writeFileSync(path.join(out,'report.partial.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({device,theme,passed:s.passed,checks:s.checks.length,error:s.error}));}
+}
+async function main(){
+ await new Promise((resolve,reject)=>{const sock=net.createServer();sock.once('error',reject);sock.listen(port,'127.0.0.1',()=>sock.close(resolve));});
+ child=cp.spawn(process.execPath,[path.join(game,'lan-server.cjs'),'--port',String(port)],{cwd:game,windowsHide:true,stdio:'ignore',env:{...process.env,ARK_BIND_HOST:'127.0.0.1',ARK_OPEN_BROWSER:'0',ARK_MANAGED_HOST:'0',ARK_LAN_LOG:path.join(out,'server.log'),ARK_BALANCE_SETTINGS_DIR:path.join(out,'balance'),ARK_UI_SETTINGS_DIR:path.join(out,'ui'),ARK_MAP_STUDIO_DIR:path.join(out,'maps'),ARK_REPLAY_DIR:path.join(out,'replays')}});
+ let ready=false;for(let n=0;n<100;n++){if(child.exitCode!==null)throw Error('Owned server exited');ready=await new Promise(resolve=>http.get('http://127.0.0.1:'+port+'/api/status',r=>{r.resume();resolve(r.statusCode===200);}).on('error',()=>resolve(false)));if(ready)break;await wait(100);}assert(ready);
+ browser=await chromium.launch({channel:'msedge',headless:true,args:['--mute-audio','--no-first-run','--disable-sync','--disable-component-update']});report.browserVersion=browser.version();
+ for(const phone of [false,true])for(const theme of ['prts','industrial','champion'])await session(phone,theme);report.passed=report.sessions.length===6&&report.sessions.every(x=>x.passed);
+}
+main().catch(e=>{report.error=e.stack;process.exitCode=1;}).finally(async()=>{await browser?.close().catch(()=>{});if(child&&child.exitCode===null){child.kill();await Promise.race([new Promise(r=>child.once('exit',r)),wait(3000)]);}report.ownedServerStopped=!child||child.exitCode!==null||!!child.signalCode;report.productSourceUnchanged=hash(runtime)===meta.runtimeSHA256&&Object.entries(meta.roots).every(([n,m])=>hash(path.join(game,n))===m.sha256);if(!report.passed||!report.ownedServerStopped||!report.productSourceUnchanged)process.exitCode=1;report.finishedAt=new Date().toISOString();fs.writeFileSync(path.join(out,'report.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({passed:report.passed,sessions:report.sessions.length,ownedServerStopped:report.ownedServerStopped,productSourceUnchanged:report.productSourceUnchanged,out,error:report.error}));});

@@ -1,0 +1,291 @@
+{
+  "schema": 1,
+  "kind": "diagnostic-only",
+  "taskId": "PERF-001",
+  "version": "2.0.3",
+  "createdAt": "2026-11-12T17:32:14.268Z",
+  "completed": true,
+  "performanceAcceptance": false,
+  "productChanged": false,
+  "baselineFingerprint": {
+    "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7",
+    "coreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+    "configSHA256": "c2309c38c87baf606f2c85b4c929d19f8c8ec32278af81949959111e0e33dae5",
+    "manifestSHA256": "d77eb0614a9c4b770ddb8938d5e8ccecba43c2b50c66366eb4838dc415e9f7e8",
+    "inventorySHA256": "703f317d7cf3ab05acb752bcb20bad764c208da2eb3c003ea25afa9f54025ed1",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "talulah202-v1-fbbe15bd0471eafa-c2309c38c87baf60"
+  },
+  "environment": {
+    "device": "pc-hardware",
+    "cpu": "Intel Core i9-14900HX",
+    "ramGiB": 32,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "browser": "157.0.4341.42",
+    "headless": true,
+    "renderer": {
+      "vendor": "Google Inc. (NVIDIA)",
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "viewport": {
+      "width": 1920,
+      "height": 1080,
+      "dpr": 1
+    },
+    "entry": "Normal hero card and quick offline match; no teleport, no forced roster, no accelerated game clock.",
+    "normalMap": "sanctuary-forest-185",
+    "userDeviceConfirmed": false
+  },
+  "conclusion": "当前PC单机卡顿已有主线程证据：离线模拟、三视角录像快照／差分和呈现处理同线程竞争；随兵线增多，全量索敌、视野与碰撞进一步增加计算。骨骼、粒子和前景UI布局读取叠加在同帧。限定场景未显示关闭泛光能解决主要卡顿。",
+  "findings": [
+    {
+      "priority": 1,
+      "title": "默认录像的重复快照／差分仍占主线程",
+      "evidence": "同seed、同地图、同10-bot阵容、同120秒模拟，最终战局digest完全一致；正常浏览器离线实测12秒产生600次core.snapshot，约50Hz。内核对照单独保留录像capture/diff，排除了已在Worker里的JSON/gzip/IndexedDB。",
+      "controlledCore": {
+        "withView": {
+          "combinedMeanMs": 11.35766637891864,
+          "combinedP95Ms": 18.974199999996927
+        },
+        "withViewAndNativeReplay": {
+          "combinedMeanMs": 15.548343798273482,
+          "combinedP95Ms": 25.865499999999884,
+          "combinedP99Ms": 29.91620000000148,
+          "over50ms": 2
+        },
+        "replayCaptureExclusiveSamplePercent": 24.31,
+        "allSnapshotsOverlappingSamplePercent": 31.12,
+        "gameplayDigest": "97d5cbde1b14e8fcdd1ac7331464631ef15fcd43e2d003e47fcff627ce6e7aba"
+      },
+      "browserSnapshotCount": 600,
+      "browserTickCount": 240,
+      "interpretation": "控制对照只说明该CPU工作量显著；不是整机FPS或未来优化幅度保证。"
+    },
+    {
+      "priority": 2,
+      "title": "兵线索敌、视野源和身体分离随单位数量增长",
+      "evidence": "内核CPU采样命中小兵过滤／排序和8轮全pair分离；最终92单位、41小兵。完整插件视野源链在缓存外还有重复扫描。",
+      "exclusiveSamples": {
+        "minionPercent": 16.64,
+        "bodySeparationPercent": 7.38,
+        "navigationAndCollisionPercent": 7.21
+      },
+      "notPrimary": {
+        "aStarPathPercent": 0.94,
+        "retreatAssessmentPercent": 1.73
+      },
+      "interpretation": "不应先按旧版数组A*实现重写寻路；当前实际路径已是堆／typed-array版本。"
+    },
+    {
+      "priority": 3,
+      "title": "骨骼、动态粒子和前景层布局读取叠加",
+      "evidence": "硬件浏览器采样重复出现AnimationState.apply、skeletonLanTick1513、nTick10、getBoundingClientRect；前景独立renderer即使trackedGeometry为0仍保留并执行清理／布局读取。",
+      "caution": "Spine和独立前景不计入主Three.js renderer的draw-call数。首次新材质编译也出现在采样中，但尚未完成每个角色的独立归因。"
+    }
+  ],
+  "browserMeasurements": {
+    "steadyWindow": [
+      {
+        "name": "base-default",
+        "frameInterval": {
+          "n": 557,
+          "mean": 16.20412926391383,
+          "p50": 13.39999999999418,
+          "p95": 32.19999999999709,
+          "p99": 40.19999999999709,
+          "max": 51.400000000001455
+        },
+        "mainFrameCPU": {
+          "n": 557,
+          "mean": 14.398204667851516,
+          "p50": 10.5,
+          "p95": 29.59999999962747,
+          "p99": 35.69999999925494,
+          "max": 50.40000000037253
+        },
+        "over16_67": 196,
+        "over33_33": 20
+      },
+      {
+        "name": "paused-bloom-on",
+        "frameInterval": {
+          "n": 1244,
+          "mean": 7.096623794212216,
+          "p50": 6.69999999999709,
+          "p95": 9.799999999988358,
+          "p99": 15.30000000000291,
+          "max": 17.69999999999709
+        },
+        "mainFrameCPU": {
+          "n": 1244,
+          "mean": 5.180144694525976,
+          "p50": 4.900000000372529,
+          "p95": 7.199999999254942,
+          "p99": 8.800000000745058,
+          "max": 10.599999999627471
+        },
+        "over16_67": 2,
+        "over33_33": 0
+      },
+      {
+        "name": "base-no-bloom",
+        "frameInterval": {
+          "n": 1133,
+          "mean": 7.7235657546337055,
+          "p50": 7.399999999994179,
+          "p95": 13.5,
+          "p99": 16.70000000001164,
+          "max": 19.5
+        },
+        "mainFrameCPU": {
+          "n": 1133,
+          "mean": 5.538305383892393,
+          "p50": 5.199999999254942,
+          "p95": 7.900000000372529,
+          "p99": 9.100000001490116,
+          "max": 12.099999999627471
+        },
+        "over16_67": 12,
+        "over33_33": 0
+      },
+      {
+        "name": "base-restore-bloom",
+        "frameInterval": {
+          "n": 1088,
+          "mean": 7.986305147058816,
+          "p50": 7.30000000000291,
+          "p95": 14.80000000000291,
+          "p99": 16.79999999998836,
+          "max": 18.90000000000873
+        },
+        "mainFrameCPU": {
+          "n": 1088,
+          "mean": 5.947518382313908,
+          "p50": 5.700000001117587,
+          "p95": 8.299999998882413,
+          "p99": 9.599999999627471,
+          "max": 13.800000000745058
+        },
+        "over16_67": 12,
+        "over33_33": 0
+      }
+    ],
+    "bloomControl": "暂停后的同一63单位、同机位，geometry110/texture105保持；bloom-on/off/on没有稳定改善。此暂停对照同时让临时战斗特效结束，不能把live与pause差全部称作core成本。",
+    "rawRafBoundaryWarning": "CDP启动／停止和profile传输扰动了采样边界；排除首尾各1秒作中间窗口统计，原始最大rAF间隔不当作游戏停顿。"
+  },
+  "disprovenOrUnproven": [
+    "离线每80ms心跳额外重复snapshot的初始猜测未获支持：浏览器immediateSnapshots始终为4，而tickSnapshots正常20Hz。",
+    "首轮诊断sync-json sink是上界夹具，23个>50ms步不能归因产品；主用noop sink仅2个>50ms步。",
+    "正式版本已有Replay Worker174；不应声称没有Worker或未做任何回收。",
+    "已有clear/dispose及缓存上限，暂停后活动几何有下降；本次不足以证明长期内存泄漏。",
+    "泛光关闭未在限定同场景获得稳定提升；不据此建议删特效或降低地图美术。"
+  ],
+  "recommendations": [
+    {
+      "order": 1,
+      "action": "优先复用同一逻辑时刻的单位数据和完整视野源，减少玩家视图与录像三视图重复构造；保留录像和各阵营迷雾隔离。",
+      "validation": "相同战局摘要、录像回放一致、草丛显形及观战视野不泄漏。"
+    },
+    {
+      "order": 2,
+      "action": "优化小兵附近目标查询与分离候选，避免每只单位重复全量过滤／排序和无效pair遍历。",
+      "validation": "双向兵线、高地三个入口、碰撞与仇恨切换回归，不能靠改碰撞规则提速。"
+    },
+    {
+      "order": 3,
+      "action": "减少前景层空转和重复DOM尺寸读取，再按可见性／活跃状态控制骨骼及粒子更新；首次特效材质可预热。",
+      "validation": "保留原版与补充特效、音效、结束清理，分别测CPU与实际GPU。"
+    }
+  ],
+  "limitations": [
+    "用户未进一步指明设备／阶段，本次按PC离线5V5诊断；不是安卓真机或PC原生EXE/WebView完整验收。",
+    "硬件Edge为隔离headless上下文，1080p、DPR1，正常菜单入局；后台应用未被关闭，数字不是独占整机性能认证。",
+    "CPU对照是10-bot控制阵容，真实离线为1玩家+9AI；顺序运行有JIT、调度与采样开销，不宣称统计意义提速。",
+    "未覆盖长时间多局、30分钟以上后期密集团战或所有角色；当前未证明泄漏或穷尽全部卡顿原因。",
+    "第一个浏览器探针因代理Origin转发问题未入局，已保留失败记录；不是产品崩溃／卡顿证据。"
+  ],
+  "evidence": [
+    {
+      "path": "reports/perf001/core-receipt.json",
+      "sha256": "0b9a0db3e282ae00f76aebb4b1fcacfd4fbee702adfc3fdafa73c3eb682cc95a"
+    },
+    {
+      "path": "reports/perf001/core-comparison.json",
+      "sha256": "6cb70d18edfe24632f315d7c127a6317777be668cfe9e47e99162d8848c8ea74"
+    },
+    {
+      "path": "reports/perf001/core-attribution.json",
+      "sha256": "8c8de2979280321139a63df7bf029a58ed05f798cbec69ad5e769f39b3a0aee3"
+    },
+    {
+      "path": "reports/perf001/core-findings.md",
+      "sha256": "1c8a42fc3cc061ae7238aae52f59813a2624128c37385ca1a28c3701e0a37d13"
+    },
+    {
+      "path": "reports/perf001/core-replay-native-replay-core.json",
+      "sha256": "e6ee70081b54e8b4e5f3b0be01cd0d303655d5ad8964b93ee122bf0c8147af9c"
+    },
+    {
+      "path": "reports/perf001/browser-profile.cjs",
+      "sha256": "5b29915faf3b98b05fa5b6cc13111f23d65e38ccf03675a3ffa35f18ceca2af9"
+    },
+    {
+      "path": "reports/perf001/harness-audit.json",
+      "sha256": "b10562993422fcf1b3e326655970d5b5e6c8c4518e59e64c87d886955249f015"
+    },
+    {
+      "path": "reports/perf001/pc-hardware-01/report.json",
+      "sha256": "f3f645b15d6c4f533ac256b1a2e012501ca4271040d54fd29b4b895b789801f8"
+    },
+    {
+      "path": "reports/perf001/pc-hardware-02/report.json",
+      "sha256": "1ef43431754bd13e7a46ba871465826ff835947409b5cd9c63b7f8adb8081b73"
+    },
+    {
+      "path": "reports/perf001/pc-hardware-03/report.json",
+      "sha256": "68640106ada4584b525b99dbd5e2a78295e52021e8ac53abe0bb6b67d7ab0482"
+    },
+    {
+      "path": "reports/perf001/pc-hardware-03/steady-window.json",
+      "sha256": "54344b15215f471ebb954a814b5c2489abe7a0c3b6e5468375f9c830dee29ee5"
+    },
+    {
+      "path": "reports/perf001/pc-hardware-03/base-default.png",
+      "sha256": "7c606f9f147a743d9f3aec7c59cc48dde07866ae067e495efca9bf37062654f9"
+    },
+    {
+      "path": "reports/perf001/pc-hardware-03/base-default-frames.json",
+      "sha256": "e7163fa84ffba2dd81525ef68e5a013a94e5671e8db48ab3fdec3dffe6fc058e"
+    },
+    {
+      "path": "reports/perf001/pc-hardware-03/base-default.cpuprofile",
+      "sha256": "06d6f61b8074ee4df4d0049cb883e1424de4a648eb1fccf906e346a3f7ce3f0f"
+    },
+    {
+      "path": "reports/perf001/pc-hardware-03/base-no-bloom-frames.json",
+      "sha256": "7ddd8707187d5a89587aa172204f6411ee54b1406a0291d95f510f667d5d0ac3"
+    },
+    {
+      "path": "reports/perf001/pc-hardware-03/base-no-bloom.cpuprofile",
+      "sha256": "b7d1ae9b986e48871afca7bb125717036d6c0d863c6264c66b69236e4d0e4bfd"
+    },
+    {
+      "path": "reports/perf001/pc-hardware-03/base-restore-bloom-frames.json",
+      "sha256": "132a87d9d92d089a3208df7157d2f9d8b43dd78b92b4fa91baa9f2e31341e513"
+    },
+    {
+      "path": "reports/perf001/pc-hardware-03/base-restore-bloom.cpuprofile",
+      "sha256": "ff9e751a9e9fb8d39ce129115158a66df7f64218ae6e3e281040883b1c2d89a9"
+    },
+    {
+      "path": "reports/perf001/pc-hardware-03/paused-bloom-on-frames.json",
+      "sha256": "712f521adcc7d60044e800d0212e38ba851e8c31b5764a78ad6360870f6e92c9"
+    },
+    {
+      "path": "reports/perf001/pc-hardware-03/paused-bloom-on.cpuprofile",
+      "sha256": "ea348cde4db1b86e2b13e0073d7f7aa503deb751d9efa85068e97ead15eea2d9"
+    }
+  ],
+  "nextStep": "先针对快照／录像主线程工作及小兵查询制作隔离优化候选，再以同机位／同阵容回归；本轮仅诊断，未修改正式game或发包。"
+}

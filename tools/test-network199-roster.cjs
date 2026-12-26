@@ -1,0 +1,26 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const econ=require('../art-source/network199/economy-roster.cjs');
+const serverFile=process.argv[2]||'D:/CodexBuild/ark-moba-network199-publish/game/lan-server.cjs';
+const raw=fs.readFileSync(serverFile,'utf8'),fixed=econ.patch(raw);
+assert.equal(econ.strip(fixed),raw);
+const start=fixed.indexOf('const FIXED41='),method=fixed.indexOf('function buildDelta41(',start),end=fixed.indexOf('\n}\n',method)+2;
+assert(start>=0&&method>start&&end>method,'delta source boundaries');
+const build=vm.runInNewContext(fixed.slice(start,end)+'\nbuildDelta41');
+const unit=(id,team,gold,items,cs)=>({id,team,hero:'wisdel',name:id,level:4,kills:0,deaths:0,assists:0,alive:true,connected:true,bot:false,gold,items,cs,summons:['flash','heal']});
+let players=[unit('a','A',200,['one'],1),unit('b','E',300,['two'],2)];
+const snap=()=>({time:1,winner:null,units:[],events:[],vision:[],roster:structuredClone(players)});
+const room={phase:'playing',tick41:0};
+const initial=build(room,'A',snap());assert.equal(initial.roster[1].gold,300);
+players[0].gold=425;players[0].items=['one','three'];players[0].cs=3;players[1].gold=175;players[1].items=[];players[1].cs=4;
+room.tick41=4;const changed=build(room,'A',snap());
+assert.equal(changed.roster[0].gold,425);assert.deepEqual([...changed.roster[0].items],['one','three']);assert.equal(changed.roster[0].cs,3);
+assert.equal(changed.roster[1].gold,175);assert.deepEqual([...changed.roster[1].items],[]);assert.equal(changed.roster[1].cs,4);
+room.tick41=8;assert.equal(build(room,'A',snap()).roster,undefined,'unchanged roster not resent');
+const reconnect=build({phase:'playing',tick41:0},'A',snap());assert.equal(reconnect.roster[1].gold,175);assert.deepEqual([...reconnect.roster[1].items],[]);
+const enemy=build({phase:'playing',tick41:0},'E',snap());assert.equal(enemy.roster[0].gold,425);
+// A cooldown transition to exactly zero must not disappear from delta packets.
+const cdRoom={phase:'playing',tick41:0}, cdSnap=cd=>({...snap(),units:[{id:'a',kind:'hero',team:'A',sumCd:[cd,0]}]});
+build(cdRoom,'A',cdSnap(.1));cdRoom.tick41=2;const cdDelta=build(cdRoom,'A',cdSnap(0));
+assert.equal(cdDelta.units.length,1);assert.equal(cdDelta.units[0].sumCd[0],0,'summoner cooldown final zero must be transmitted');
+console.log('PASS full and compact roster preserve both teams economy, inventory, CS, unchanged suppression and reconnect');

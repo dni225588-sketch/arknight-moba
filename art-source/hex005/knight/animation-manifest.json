@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "id": "HEX-005-KNIGHT-ANIMATIONS",
+  "kind": "native-friend-skeleton-timeline-data",
+  "sourceModelFiles": {
+    "art-source/hex005/knight/model-preview.html": "f86128ea3a27bdb0b0c98fb175eb87d000d664c4fbf49aa949c7806263717eec",
+    "art-source/talulah202/preview/spine-webgl-3.8.js": "91ec70eca4973bb944622a24e9a64b37af7f48467fac960218c78909051bce0f",
+    "art-source/hex005/knight/model/trap_079_allydonq.skel": "17dc9fba5bf98e6a30a03d909a95b741a3f582f8044c87aa6c0368fe724e64fc",
+    "art-source/hex005/knight/model/trap_079_allydonq.atlas": "add1bc473b885cb565ee3ee4e9ded3a8008875a19ac84be226ca3880b9ad2fe1",
+    "art-source/hex005/knight/model/trap_079_allydonq.png": "9632db4aae9348f454b4737aa5343ffa506cc83773f13c197759da21f20bbe54"
+  },
+  "spineVersion": "3.8.99",
+  "animations": [
+    {
+      "name": "Attack",
+      "duration": 1.4666666984558105,
+      "events": [
+        {
+          "time": 0.5333333611488342,
+          "name": "OnAttack",
+          "intValue": 0,
+          "floatValue": 0,
+          "stringValue": ""
+        }
+      ]
+    },
+    {
+      "name": "Default",
+      "duration": 0,
+      "events": []
+    },
+    {
+      "name": "Die",
+      "duration": 1,
+      "events": []
+    },
+    {
+      "name": "Idle",
+      "duration": 1.6666666269302368,
+      "events": []
+    },
+    {
+      "name": "Skill",
+      "duration": 1.7333333492279053,
+      "events": [
+        {
+          "time": 0.7333333492279053,
+          "name": "OnAttack",
+          "intValue": 0,
+          "floatValue": 0,
+          "stringValue": ""
+        }
+      ]
+    }
+  ],
+  "hasNativeMove": false,
+  "nativeAnimationMapping": [
+    {
+      "animKey": "Attack",
+      "animName": "Attack",
+      "loop": 0,
+      "speed": 1.0,
+      "ignoreMissing": 0
+    },
+    {
+      "animKey": "Default",
+      "animName": "Default",
+      "loop": 0,
+      "speed": 1.0,
+      "ignoreMissing": 0
+    },
+    {
+      "animKey": "Die",
+      "animName": "Die",
+      "loop": 0,
+      "speed": 1.0,
+      "ignoreMissing": 0
+    },
+    {
+      "animKey": "Idle",
+      "animName": "Idle",
+      "loop": 1,
+      "speed": 1.0,
+      "ignoreMissing": 0
+    },
+    {
+      "animKey": "Skill",
+      "animName": "Skill",
+      "loop": 0,
+      "speed": 1.0,
+      "ignoreMissing": 0
+    }
+  ],
+  "notes": [
+    "OnAttack is an original Spine event, not a verified MOBA damage/voice scheduling time.",
+    "The original friend is fixed-location; follow behavior and locomotion animation are MOBA adaptation gaps.",
+    "No Boss skeleton/animation/ability was substituted."
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "task": "MAP-231-01",
+  "scope": "独立游戏内美术预览",
+  "formalRelease": false,
+  "createdAt": "2026-12-17T15:45:15.885Z",
+  "tag": "s2",
+  "launcher": {
+    "path": "tools/猩红长廊1V1预览.cmd",
+    "sha256": "26fadf99686bc01b26ff0848007214d2628b7c644da2b5bc3b73af2fa795a365"
+  },
+  "source": {
+    "path": "docs/releases/MAP-231-s2-source.json",
+    "sha256": "22dc8d66e0358757cb0825996d6fc08b65cb92c671e5ff2ee672c44e923968c1"
+  },
+  "inventory": {
+    "path": "docs/releases/MAP-231-s2-files.json",
+    "sha256": "b65c2a823ace66ce35ab643e7bc5ba2fda75d0b7996572b8b8a0967080b6c5c0"
+  },
+  "runtimeSHA256": "bcbe78134e5565e6e1322a591c1c2b7c620bf9852ec9ef92572e858b4cc059fc",
+  "baselines": {
+    "version": "2.1.0",
+    "source": "docs/releases/AIM-229-b4-source.json",
+    "sourceSHA256": "780c306d8d69bc23b6582d56abd9b323c95eec5af8765da549a718fcd8fdec57",
+    "inventory": "docs/releases/AIM-229-b4-files.json",
+    "inventorySHA256": "d9bc63f10acb9680a4a24e953c69e4f03d87f089505cac957f963583e239c5b2"
+  },
+  "mapArt": {
+    "id": "sanguine231",
+    "name": "猩红长廊 · 1V1",
+    "parent": "prts-duel149h",
+    "layoutChanged": false,
+    "duelSHA256": "87c9f5d50bb560cd161730989d3f5962eb512f9476e1e4ca15fe9609948c4a8c",
+    "duelSolidsSHA256": "1963d728956a3c50274d0a11efd9cb43bed3d134414820728f4987fea4cf8230"
+  },
+  "tests": [
+    {
+      "path": "tools/test-duel231.cjs",
+      "sha256": "d1d65f654e31d2b711ab23225241f6ead789a0a8d5ba8a643f28b0005a9c2fff"
+    },
+    {
+      "path": "tools/check-duel231.cjs",
+      "sha256": "e4afa9c0e2c10e0773f56a0ec3c7306f382764fab63425b3711626e7548be4b6"
+    }
+  ],
+  "results": [
+    {
+      "path": "reports/duel231/s2/all.json",
+      "sha256": "1a2084bcf5aa649650ca63a88b89de02d1bdf9f824e31a5d24d706af49377c9b"
+    },
+    {
+      "path": "reports/duel231/s2/integrity.json",
+      "sha256": "49c8554bb032644f1aea741c680eb56c87928c1591b19a5aa3178464063e6e59"
+    },
+    {
+      "path": "reports/duel231/s2/localhost.json",
+      "sha256": "cd6a86f68690083cc736afb4caaaa246dd7cefef7f874f69faf364be0301fac8"
+    }
+  ],
+  "games": [
+    {
+      "key": "still",
+      "style": "sanguine231",
+      "title": "猩红长廊 · 1V1",
+      "passed": true
+    },
+    {
+      "key": "pc",
+      "style": "sanguine231",
+      "title": "猩红长廊 · 1V1",
+      "passed": true
+    },
+    {
+      "key": "mobile",
+      "style": "sanguine231",
+      "title": "猩红长廊 · 1V1",
+      "passed": true
+    },
+    {
+      "key": "laterano",
+      "style": "laterano216",
+      "title": "天律长廊 · 1V1",
+      "passed": true
+    },
+    {
+      "key": "legacy",
+      "style": "legacy183",
+      "title": "机关直道 · PRTS 1V1",
+      "passed": true
+    },
+    {
+      "key": "sanctuary",
+      "style": "laterano216",
+      "title": "圣堂遗迹 · 5V5（扩展版）",
+      "passed": true
+    }
+  ],
+  "geometry": {
+    "style": "prts-duel149h",
+    "lanes": 1,
+    "towers": 2,
+    "camps": 0,
+    "objectives": 0,
+    "solids": 1170,
+    "walls": 8,
+    "grass": 2,
+    "instancedParts": 0
+  },
+  "evidence": [
+    {
+      "path": "reports/duel231/s2/overhead.png",
+      "sha256": "ce89b3c36cefff6c912172ed8300318055e795ea817c73232ecdb7e6928d69e6",
+      "scope": "still"
+    },
+    {
+      "path": "reports/duel231/s2/vista.png",
+      "sha256": "524f6eaa04beca9d3d8c9ff42ce0acede73e8c0b2b1cb9cb1d6d2fbad8bebbfd",
+      "scope": "still"
+    },
+    {
+      "path": "reports/duel231/s2/center.png",
+      "sha256": "b9532b8d640eb9561508a04777973d03ecff8e2eb3ddc6369731bf6280accd48",
+      "scope": "still"
+    },
+    {
+      "path": "reports/duel231/s2/ally.png",
+      "sha256": "e86b1a39825be19b925e6668afd392f580e9e28f610c6962f71587387238e8f3",
+      "scope": "still"
+    },
+    {
+      "path": "reports/duel231/s2/enemy.png",
+      "sha256": "25b27ca2455bf9392a19ddf353f2c53dd2b2d0f1c0f868e9fd27eaec2b1108dc",
+      "scope": "still"
+    },
+    {
+      "path": "reports/duel231/s2/gate.png",
+      "sha256": "bc30d9995882d4e4ceecc5b50337ef46e080264995d35272256bfc507324c642",
+      "scope": "still"
+    },
+    {
+      "path": "reports/duel231/s2/player.png",
+      "sha256": "75a52c5209e2c7ffae67d29fa51030fee6b6e8558ea888fa2ea8bab3c27b48e0",
+      "scope": "still"
+    },
+    {
+      "path": "reports/duel231/s2/pc-menu.png",
+      "sha256": "2ecd0dce4cc6db1848cd47335cbde67cfa1eec0dad1d53a921acaf329b76cd6e",
+      "scope": "pc"
+    },
+    {
+      "path": "reports/duel231/s2/pc-match.png",
+      "sha256": "746d855a2c2e9ad560420c8f541d45ffc20b3a0849efb020ea308fe6785f622f",
+      "scope": "pc"
+    },
+    {
+      "path": "reports/duel231/s2/mobile-menu.png",
+      "sha256": "a5add873adfb3180016b3de6c6b8e7dd19a592a8db537dbb290a86546ec5d90b",
+      "scope": "mobile"
+    },
+    {
+      "path": "reports/duel231/s2/mobile-match.png",
+      "sha256": "704b33c0f3110b409d8137970305ba02860cd3884e09e838cca851243d932d2a",
+      "scope": "mobile"
+    },
+    {
+      "path": "reports/duel231/s2/laterano-menu.png",
+      "sha256": "3590e995566ba55e3d58a77b391e66b237b473751e1b04442c8798510d23d7a5",
+      "scope": "laterano"
+    },
+    {
+      "path": "reports/duel231/s2/legacy-menu.png",
+      "sha256": "f256eae98feee866f13dc07a2bc80eb60859dd850ec9735ef4c653cfbf29224b",
+      "scope": "legacy"
+    },
+    {
+      "path": "reports/duel231/s2/sanctuary-menu.png",
+      "sha256": "933357948df444e6a9e2849f71156440fd86dadb09faa15b46df0c1074482c40",
+      "scope": "sanctuary"
+    }
+  ],
+  "visualReview": "核对俯视、全景、战斗角度、红方与门楼，以及电脑与模拟手机出生点。原双草仍为绿色，赤冕纹章避开过强亮度，门楼移除遮挡尖顶，主路与站位可读。",
+  "limitations": [
+    "隔离美术预览，未实装血魔大君首领或新增挑战，未发布或部署。",
+    "全景与特写使用临时相机。电脑及模拟手机通过实际快速演习进入，无安卓真机、长时性能或真实联机验收。"
+  ]
+}

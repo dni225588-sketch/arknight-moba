@@ -1,0 +1,3 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),Module=require('node:module');const file=path.join(__dirname,'filter-edge-global-brush-chunks.cjs');let s=fs.readFileSync(file,'utf8');function rep(a,b){assert.equal(s.split(a).length,2,'missing '+a);s=s.replace(a,b);}
+rep('edge-visible-independent-snapshot.json','edge-055-candidate-map.json');rep('edge-global-candidate-map.json','edge-026-samples-candidate-map.json');rep("['sr-wall-022','sr-wall-031','sr-wall-040','sr-wall-049','sr-wall-063']","['sr-wall-026']");rep('edge-global-brush-chunk-filter.json','edge-026-brush-chunk-filter.json');const m=new Module(file,module);m.filename=file;m.paths=Module._nodeModulePaths(__dirname);m._compile(s,file);

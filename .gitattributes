@@ -13,3 +13,13 @@ game/** -text
 art-source/** -text
 # Native runtime sources preserve the reviewed release bytes across platforms.
 native/** -text
+# Deployment payload hashes bind the original script/config bytes.
+deploy/** -text
+# Frozen build receipts also bind raw tools and documentation bytes.
+tools/** -text
+docs/** -text
+AGENTS.md -text
+package.json -text
+.github/** -text
+# Playable preview snapshots are verified against their complete inventories.
+frozen/** -text

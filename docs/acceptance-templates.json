@@ -1,0 +1,417 @@
+{
+  "schema": 1,
+  "categories": {
+    "operator": {
+      "surfaces": [
+        {
+          "id": "select-avatar",
+          "review": "visual"
+        },
+        {
+          "id": "detail-avatar",
+          "review": "visual"
+        },
+        {
+          "id": "bp-seat",
+          "review": "visual"
+        },
+        {
+          "id": "lobby-avatar",
+          "review": "visual"
+        },
+        {
+          "id": "minimap",
+          "review": "visual"
+        },
+        {
+          "id": "bp-background",
+          "review": "visual"
+        },
+        {
+          "id": "deployment",
+          "review": "visual"
+        },
+        {
+          "id": "original-chibi",
+          "review": "visual"
+        },
+        {
+          "id": "selection-voice",
+          "review": "audio"
+        },
+        {
+          "id": "skill-icons",
+          "review": "visual"
+        },
+        {
+          "id": "bindings",
+          "review": null
+        }
+      ],
+      "devices": [
+        "pc",
+        "mobile-simulated"
+      ],
+      "themes": [
+        "prts",
+        "industrial",
+        "champion"
+      ]
+    },
+    "avatar": {
+      "surfaces": [
+        {
+          "id": "select-avatar",
+          "review": "visual"
+        },
+        {
+          "id": "detail-avatar",
+          "review": "visual"
+        },
+        {
+          "id": "bp-seat",
+          "review": "visual"
+        },
+        {
+          "id": "lobby-avatar",
+          "review": "visual"
+        },
+        {
+          "id": "minimap",
+          "review": "visual"
+        }
+      ],
+      "devices": [
+        "pc",
+        "mobile-simulated"
+      ],
+      "themes": [
+        "prts",
+        "industrial",
+        "champion"
+      ]
+    },
+    "deployment": {
+      "surfaces": [
+        {
+          "id": "deployment",
+          "review": "visual"
+        }
+      ],
+      "devices": [
+        "pc",
+        "mobile-simulated"
+      ],
+      "themes": [
+        "prts",
+        "industrial",
+        "champion"
+      ]
+    },
+    "bp-background": {
+      "surfaces": [
+        {
+          "id": "bp-background",
+          "review": "visual"
+        }
+      ],
+      "devices": [
+        "pc",
+        "mobile-simulated"
+      ],
+      "themes": [
+        "prts",
+        "industrial",
+        "champion"
+      ]
+    },
+    "ui-layout": {
+      "surfaces": [
+        {
+          "id": "normal-entry",
+          "review": "visual"
+        },
+        {
+          "id": "scale-and-overlap",
+          "review": "visual"
+        },
+        {
+          "id": "keyboard-and-touch",
+          "review": null
+        }
+      ],
+      "devices": [
+        "pc",
+        "mobile-simulated"
+      ],
+      "themes": [
+        "prts",
+        "industrial",
+        "champion"
+      ]
+    },
+    "rules": {
+      "surfaces": [
+        {
+          "id": "server-core",
+          "review": null
+        },
+        {
+          "id": "embedded-core",
+          "review": null
+        },
+        {
+          "id": "rank-growth",
+          "review": null
+        },
+        {
+          "id": "invalid-and-interrupted-input",
+          "review": null
+        }
+      ],
+      "devices": [
+        "logic"
+      ],
+      "themes": [
+        "default"
+      ]
+    },
+    "vfx-audio": {
+      "surfaces": [
+        {
+          "id": "cast",
+          "review": "visual"
+        },
+        {
+          "id": "travel",
+          "review": "visual"
+        },
+        {
+          "id": "impact",
+          "review": "visual"
+        },
+        {
+          "id": "range-alignment",
+          "review": "visual"
+        },
+        {
+          "id": "audio",
+          "review": "audio"
+        },
+        {
+          "id": "cleanup",
+          "review": null
+        }
+      ],
+      "devices": [
+        "pc",
+        "mobile-simulated"
+      ],
+      "themes": [
+        "default"
+      ]
+    },
+    "map": {
+      "surfaces": [
+        {
+          "id": "collision-and-paths",
+          "review": null
+        },
+        {
+          "id": "three-base-entrances",
+          "review": null
+        },
+        {
+          "id": "occlusion",
+          "review": "visual"
+        },
+        {
+          "id": "walls-and-seams",
+          "review": "visual"
+        },
+        {
+          "id": "old-maps-retained",
+          "review": null
+        }
+      ],
+      "devices": [
+        "pc",
+        "mobile-simulated"
+      ],
+      "themes": [
+        "default"
+      ]
+    },
+    "network": {
+      "surfaces": [
+        {
+          "id": "command-and-delta",
+          "review": null
+        },
+        {
+          "id": "visibility",
+          "review": null
+        },
+        {
+          "id": "control-expiry",
+          "review": null
+        },
+        {
+          "id": "reconnect",
+          "review": null
+        },
+        {
+          "id": "spectator",
+          "review": null
+        }
+      ],
+      "devices": [
+        "loopback"
+      ],
+      "themes": [
+        "default"
+      ]
+    },
+    "performance": {
+      "surfaces": [
+        {
+          "id": "frame-time",
+          "review": null
+        },
+        {
+          "id": "resource-lifecycle",
+          "review": null
+        }
+      ],
+      "devices": [
+        "pc-hardware",
+        "android-physical"
+      ],
+      "themes": [
+        "default"
+      ]
+    },
+    "platform": {
+      "surfaces": [
+        {
+          "id": "native-source",
+          "review": null
+        },
+        {
+          "id": "package-integrity",
+          "review": null,
+          "phase": "deliver"
+        }
+      ],
+      "devices": [
+        "platform"
+      ],
+      "themes": [
+        "default"
+      ]
+    },
+    "workflow": {
+      "surfaces": [
+        {
+          "id": "resume",
+          "review": null
+        },
+        {
+          "id": "negative-gates",
+          "review": null
+        },
+        {
+          "id": "clean-ci",
+          "review": null
+        },
+        {
+          "id": "portable-context",
+          "review": null
+        }
+      ],
+      "devices": [
+        "node"
+      ],
+      "themes": [
+        "default"
+      ]
+    },
+    "docs": {
+      "surfaces": [
+        {
+          "id": "links-and-state",
+          "review": null
+        }
+      ],
+      "devices": [
+        "node"
+      ],
+      "themes": [
+        "default"
+      ]
+    },
+    "pc-performance": {
+      "scopeNote": "PERF-002用户明确PC开局/走动场景；此类别不替代移动真机或完整performance类别验收。",
+      "surfaces": [
+        {
+          "id": "opening-frame-time",
+          "review": null
+        },
+        {
+          "id": "walking-frame-time",
+          "review": null
+        },
+        {
+          "id": "first-use-effects",
+          "review": null
+        },
+        {
+          "id": "resource-lifecycle",
+          "review": null
+        }
+      ],
+      "devices": [
+        "pc-hardware"
+      ],
+      "themes": [
+        "default"
+      ]
+    },
+    "input-regression": {
+      "scopeNote": "输入路由更改，使用真实核心与实际调度/指令语义验证；PC正常入口另由pc-performance覆盖。",
+      "surfaces": [
+        {
+          "id": "keyboard-directions",
+          "review": null
+        },
+        {
+          "id": "point-and-click",
+          "review": null
+        },
+        {
+          "id": "stop-cancel",
+          "review": null
+        },
+        {
+          "id": "obstacle-routes",
+          "review": null
+        },
+        {
+          "id": "touch-direction",
+          "review": null
+        },
+        {
+          "id": "online-heartbeat",
+          "review": null
+        }
+      ],
+      "devices": [
+        "logic"
+      ],
+      "themes": [
+        "default"
+      ]
+    }
+  },
+  "note": "Required cells are expanded from approved task scope. Do not remove cells to excuse an untested shared interface. Simulated mobile and software rendering never establish physical-device or hardware performance acceptance."
+}

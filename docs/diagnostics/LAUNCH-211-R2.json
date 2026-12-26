@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "task": "LAUNCH-211-R2",
+  "scope": "isolated-pc-launcher-review",
+  "status": "awaiting-user-review",
+  "supersedes": [
+    "CLOUD-211-UI"
+  ],
+  "source": {
+    "version": "2.0.11",
+    "path": "docs/releases/2.0.11-source.json",
+    "sha256": "d445660632b1622a83c901e776a7ff9ccc454c12d9b9900de0edcb9971259917",
+    "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c"
+  },
+  "artifacts": [
+    {
+      "path": "C:/Users/20769/Desktop/项目/Arknight MOBA/启动界面审核稿_2.0.11/灰烬交汇_塔露拉主视觉/启动界面审核.html",
+      "bytes": 1214054,
+      "sha256": "7b5088fdc3b0f46a38782a89245431dcbe57d8c7ec51da507c55537800d2cce6"
+    },
+    {
+      "path": "C:/Users/20769/Desktop/项目/Arknight MOBA/启动界面审核稿_2.0.11/灰烬交汇_塔露拉主视觉/启动界面.png",
+      "bytes": 2001194,
+      "sha256": "b735bf543c5e8e3fb8690786a4e939aa13840a32cc3526833a85f0f65d8e852b"
+    }
+  ],
+  "verification": {
+    "path": "reports/launcher-ak-review/review-result.json",
+    "bytes": 1794,
+    "sha256": "4b3eb8d6a2f823dd257472c22754befe04d8bae263b915d2f1daeeccdfa1ae58"
+  },
+  "review": {
+    "by": "Codex",
+    "method": "visual",
+    "nativeLayout": [
+      760,
+      614
+    ],
+    "coverPNG": [
+      1520,
+      1228
+    ],
+    "narrowWidth": 390,
+    "states": [
+      "assets",
+      "terminal",
+      "enter",
+      "error",
+      "retry",
+      "play",
+      "pause",
+      "preview minimize & close"
+    ],
+    "environment": "Microsoft Edge Chromium software-rendered desktop browser; HTML review only",
+    "note": "目视核对正式窗口比例下的主视觉以及小窗、阶段和异常状态；角色脸部、龙眼与标题清晰。"
+  },
+  "productionUiChanged": false,
+  "userApproved": false
+}

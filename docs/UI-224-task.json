@@ -1,0 +1,116 @@
+{
+  "id": "UI-224",
+  "kind": "ui-audio",
+  "stage": "preview",
+  "status": "complete",
+  "authorized": true,
+  "authorizationSource": "用户要求为每个按钮加入音效。 用户追加重做召唤师技能图标，要求明日方舟技能图标风格。",
+  "summary": "PRTS 终端 u11 预览，七种原创短音与独立音量，七枚原创召唤师技能 SVG 同步全界面。保持 u9 和正式客户端不变。",
+  "sourceBaseline": "docs/releases/UI-223-u9-source.json",
+  "sourceSHA256": "8cbd0a3dd7c4bd9ab3973f089e6ba511077c9e6ea362b2c6a6b36c0fed6c6dd6",
+  "requirements": [
+    {
+      "id": "UI-224-01",
+      "category": "vfx-audio",
+      "targets": [
+        "button-feedback"
+      ],
+      "text": "为游戏主页面、禁选、对局操作、菜单面板和地图工作室加入有区分的按钮音效，处理键盘、触屏和动态按钮，避免同一操作重复发声。"
+    },
+    {
+      "id": "UI-224-02",
+      "category": "ui-layout",
+      "targets": [
+        "button-sound-control"
+      ],
+      "text": "常规设置中提供独立的按钮音效开关与音量，记住偏好，不改变原音乐、语音和战斗音效。"
+    },
+    {
+      "id": "UI-224-03",
+      "category": "ui-layout",
+      "targets": [
+        "summoner-icons"
+      ],
+      "text": "以原创高对比技能图形重做闪现、引燃、治疗、疾跑、屏障、虚弱、惩戒七个召唤师技能图标，各界面保持一致，保留操作与冷却。"
+    }
+  ],
+  "remaining": [],
+  "nextAction": "保留独立本地预览。正式整合时从当时的最新基线重建，并完成相应的发行验证。",
+  "affected": [
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "button-feedback"
+      ]
+    },
+    {
+      "category": "ui-layout",
+      "targets": [
+        "button-sound-control",
+        "summoner-icons"
+      ]
+    }
+  ],
+  "candidate": {
+    "version": "2.0.13",
+    "source": "docs/releases/UI-224-u11-source.json",
+    "sourceSHA256": "de8e7ef72af7411552c1580e3d6d06bdf0a94d250d21cb9db0070cc37edd7411",
+    "inventory": "docs/releases/UI-224-u11-files.json",
+    "inventorySHA256": "1bf06fa8b62fecb034704bd04aa1f54b05d78ddbb9c1e91582d0ed242ac1944d",
+    "preview": true,
+    "formalRelease": false,
+    "tag": "u11",
+    "game": ".local/ui221/u11/game",
+    "mapArtId": "laterano216",
+    "fingerprint": {
+      "runtimeSHA256": "215766610d3201b79361450b7b08699bae5db7cd10d8bb599a91a8213408492a",
+      "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+      "configSHA256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd",
+      "manifestSHA256": "8a77a69bc328c25789deb56730c949c806344086808d5397cdbb89a07fed7149",
+      "inventorySHA256": "1bf06fa8b62fecb034704bd04aa1f54b05d78ddbb9c1e91582d0ed242ac1944d",
+      "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+      "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+      "capability": "wall213-v1-f36695259beab3a4-2d1eb0d3b70a1638"
+    },
+    "status": "preview",
+    "acceptance": "docs/acceptance/UI-224-u11.json"
+  },
+  "limitations": [
+    "独立本地审核预览，不修改正式包、云端和性能候选。启动器检查为模拟本机请求和资源校验。",
+    "Edge 本地构建路由与横屏模拟触控，未验证实体手机、真实联机、整局及所有干员的专属界面。普通按钮通用接入，实测代表性流程，不声称逐个触发每个动态按钮。",
+    "音频实际节点旁路回录，未更改扬声器设置。禁选开始、预选、确认和取消保留原有专属提示音及其开关。"
+  ],
+  "results": {
+    "launcher": "tools/启动新版UI.cmd",
+    "legacy": "node tools/play-ui221.cjs u9",
+    "audio": {
+      "defaultVolume": 55,
+      "cues": [
+        "tap",
+        "tab",
+        "select",
+        "confirm",
+        "back",
+        "alert",
+        "combat"
+      ]
+    },
+    "summonerIcons": {
+      "flash": "assets/c6ebace831aa9c5c98fe0f9e05f53d8f53cf4565591eee2341c8f06191566de0.svg",
+      "ignite": "assets/95479cd95212e193c788085bc38c4d691b0bb30e26e155f65a80d21216596aeb.svg",
+      "heal": "assets/66e65e7dd0dc4c78eddebe02a502139b41c0a8ee112fa440834311aa95ccd5ff.svg",
+      "ghost": "assets/be40b4e000faf11d71a03ff72053cbc42742b568ac4f14761da3b9780dd9bd1d.svg",
+      "barrier": "assets/f8cd33e559ef85e9af995baeec9224b013c6013c8ce4c86077a08f51f5773697.svg",
+      "exhaust": "assets/5da367858776b94cdc72ea18472c120f2e90f9332ee38bc12864d39d3d526f7f.svg",
+      "smite": "assets/7fd1076e2d14430384cf1a0aec15822199728b64a9cab31b46c497b23058f497.svg"
+    },
+    "shots": 87,
+    "buttonChecks": 153,
+    "testedReports": 12,
+    "passedReports": 12,
+    "acceptanceRows": {
+      "passed": 40,
+      "total": 48
+    }
+  }
+}

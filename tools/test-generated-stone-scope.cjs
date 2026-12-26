@@ -1,0 +1,11 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict'),vm=require('node:vm');
+const root='D:/CodexBuild/ark-moba-jungle-sample-v10/game',native='D:/CodexBuild/ark-moba-grass199-native-20261109/game';
+const read=(base,file)=>fs.readFileSync(path.join(base,file)),sha=x=>crypto.createHash('sha256').update(x).digest('hex');
+const html=read(root,'moba_single.html').toString(),name=html.match(/data-runtime-05="assets\/([^"]+)"/)[1],before=read(root,'assets/'+name).toString();
+const probe=require('../art-source/sample202/stone-texture-probe.cjs'),png=fs.readFileSync('D:/CodexBuild/ark-moba-sync197/art-source/sample202/limestone-ivory-ai-v1.png');
+const after=probe.patchRuntime(before,'data:image/png;base64,'+png.toString('base64'));
+const mask=s=>{const a=s.indexOf(probe.BEGIN),b=s.indexOf(probe.END,a);assert(a>=0&&b>a);return s.slice(0,a)+'<MASK>'+s.slice(b);};
+assert.equal(mask(before),mask(after));assert(after.includes("get('jungleSample')==='1'"));
+for(const name of ['lan-core.cjs','lan-config.json','lan-server.cjs'])assert.equal(sha(read(native,name)),sha(read(root,name)),name+' changed');
+new vm.Script(after);console.log(JSON.stringify({passed:true,sourceSha256:sha(before),patchedSha256:sha(after),pngSha256:sha(png),scope:'JUNGLE188 only (runtime response in memory)',serverSha256:sha(read(root,'lan-server.cjs')),configSha256:sha(read(root,'lan-config.json')),productionChanged:false}));

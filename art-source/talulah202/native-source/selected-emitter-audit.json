@@ -1,0 +1,4461 @@
+{
+  "scope": "Exactly current 92 selected particle rows and three selected ordinary prefabs; only retained exports read",
+  "inputSHA256": {
+    "runtime-particles.json": "ef633553abe4e1ddd44a7efd0b70eba52f9ac5a3174c83a5f21890c7944a9c8d",
+    "runtime-ordinary.json": "49fab13f88b1e39e4fb2d03dba0efe8bde213b90a8db907a157e0c97b8bd6ae2",
+    "particles/native-data.json": "787bf9160934521e7ac82ed6243916c5d407e641b4abd0362885bc35ddcb3b31",
+    "boss-particles/native-data.json": "2e05269ba8dc295eb4ed4030b841f2a95e0ba8496baa013350e566a4622759e7"
+  },
+  "effects": {
+    "oxi_attack_start_01": {
+      "rows": 7,
+      "time": 0,
+      "burst": 7,
+      "distance": 0,
+      "world": 0
+    },
+    "oxi_attack_hit_01": {
+      "rows": 15,
+      "time": 1,
+      "burst": 15,
+      "distance": 0,
+      "world": 0
+    },
+    "oxi_skill_01_start_01": {
+      "rows": 13,
+      "time": 0,
+      "burst": 13,
+      "distance": 0,
+      "world": 1
+    },
+    "oxi_skill_01_hit_01": {
+      "rows": 16,
+      "time": 4,
+      "burst": 16,
+      "distance": 0,
+      "world": 0
+    },
+    "oxi_skill_02_buff_01": {
+      "rows": 2,
+      "time": 2,
+      "burst": 0,
+      "distance": 0,
+      "world": 0
+    },
+    "oxi_skill_03_start_01": {
+      "rows": 6,
+      "time": 1,
+      "burst": 6,
+      "distance": 0,
+      "world": 0
+    },
+    "oxi_skill_03_hit_01": {
+      "rows": 21,
+      "time": 0,
+      "burst": 21,
+      "distance": 0,
+      "world": 0
+    },
+    "enemy_bsnake_attack_01_start_02": {
+      "rows": 3,
+      "time": 0,
+      "burst": 0,
+      "distance": 3,
+      "world": 3
+    },
+    "enemy_bsnake_attack_01_hit": {
+      "rows": 9,
+      "time": 0,
+      "burst": 9,
+      "distance": 0,
+      "world": 1
+    }
+  },
+  "distance": [
+    {
+      "path": "enemy_bsnake_attack_01_start_02/static_offset/rotation_y/control/xuanzhuan/smoke",
+      "rate": {
+        "state": 0,
+        "min": 0,
+        "max": 2
+      },
+      "space": 1,
+      "delay": 0.1
+    },
+    {
+      "path": "enemy_bsnake_attack_01_start_02/static_offset/rotation_y/control/xuanzhuan/xingdian",
+      "rate": {
+        "state": 0,
+        "min": 0,
+        "max": 5
+      },
+      "space": 1,
+      "delay": 0.1
+    },
+    {
+      "path": "enemy_bsnake_attack_01_start_02/static_offset/rotation_y/control/xuanzhuan/fire",
+      "rate": {
+        "state": 0,
+        "min": 0,
+        "max": 4
+      },
+      "space": 1,
+      "delay": 0.1
+    }
+  ],
+  "world": [
+    {
+      "path": "oxi_skill_01_start_01/static_offset/rotation_y/ab/line_01",
+      "space": 1,
+      "burst": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 30
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    {
+      "path": "enemy_bsnake_attack_01_start_02/static_offset/rotation_y/control/xuanzhuan/smoke",
+      "space": 1,
+      "burst": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 0
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 2
+      }
+    },
+    {
+      "path": "enemy_bsnake_attack_01_start_02/static_offset/rotation_y/control/xuanzhuan/xingdian",
+      "space": 1,
+      "burst": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 0
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 5
+      }
+    },
+    {
+      "path": "enemy_bsnake_attack_01_start_02/static_offset/rotation_y/control/xuanzhuan/fire",
+      "space": 1,
+      "burst": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 0
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 4
+      }
+    },
+    {
+      "path": "enemy_bsnake_attack_01_hit/static_offset/rotation_y/xingdian",
+      "space": 1,
+      "burst": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 20
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      }
+    }
+  ],
+  "lod": [
+    {
+      "effect": "oxi_skill_03_hit_01",
+      "disabledPaths": [
+        "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/grow",
+        "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/center02",
+        "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/thunder_01",
+        "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/center_star_01",
+        "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/center_star_02"
+      ],
+      "matchingDisabledSelectedRows": [
+        "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/center_star_01/center_0101",
+        "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/center_star_01",
+        "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/grow",
+        "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/center02",
+        "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/thunder_01",
+        "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/center_star_02",
+        "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/center_star_02/center_0101"
+      ],
+      "detailPercentage": [
+        {
+          "sourceParticlePathID": "6723979075839504887",
+          "detailPercentage": 0.6000000238418579,
+          "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/fire_01"
+        },
+        {
+          "sourceParticlePathID": "6187265561018610167",
+          "detailPercentage": 0.5,
+          "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/spark02"
+        }
+      ]
+    }
+  ],
+  "ordinary": [
+    {
+      "key": "talulah|oxi_skill_02_buff_01",
+      "renderers": 4,
+      "animations": [],
+      "uvDrivers": 0,
+      "rotations": 0
+    },
+    {
+      "key": "talulah|oxi_skill_03_trail_01",
+      "renderers": 3,
+      "animations": [],
+      "uvDrivers": 0,
+      "rotations": 1
+    },
+    {
+      "key": "talulah|enemy_bsnake_attack_01_start_02",
+      "renderers": 4,
+      "animations": [
+        {
+          "stopTime": 1,
+          "loop": false,
+          "bindings": 40,
+          "activationPaths": [
+            "static_offset/rotation_y/control/liang",
+            "static_offset/rotation_y/control/andi_02",
+            "static_offset/rotation_y/control/andi",
+            "static_offset/rotation_y/control/yanse"
+          ],
+          "transformPaths": [
+            "static_offset/rotation_y/control/xuanzhuan",
+            "static_offset/rotation_y/control/andi_02"
+          ]
+        }
+      ],
+      "uvDrivers": 0,
+      "rotations": 0
+    }
+  ],
+  "findings": [
+    {
+      "status": "ACTION_REQUIRED",
+      "kind": "distance",
+      "detail": "Only W start02 smoke/xingdian/fire have nonzero distance emission (2/5/4). Time and burst count are zero. Emit from animated source transform motion; do not fabricate bursts.",
+      "paths": [
+        "enemy_bsnake_attack_01_start_02/static_offset/rotation_y/control/xuanzhuan/smoke",
+        "enemy_bsnake_attack_01_start_02/static_offset/rotation_y/control/xuanzhuan/xingdian",
+        "enemy_bsnake_attack_01_start_02/static_offset/rotation_y/control/xuanzhuan/fire"
+      ]
+    },
+    {
+      "status": "ACTION_REQUIRED",
+      "kind": "world-birth",
+      "detail": "Five selected rows use world simulation. Freeze each particle birth world basis; source geometry may continue to follow or animate without dragging particles.",
+      "paths": [
+        "oxi_skill_01_start_01/static_offset/rotation_y/ab/line_01",
+        "enemy_bsnake_attack_01_start_02/static_offset/rotation_y/control/xuanzhuan/smoke",
+        "enemy_bsnake_attack_01_start_02/static_offset/rotation_y/control/xuanzhuan/xingdian",
+        "enemy_bsnake_attack_01_start_02/static_offset/rotation_y/control/xuanzhuan/fire",
+        "enemy_bsnake_attack_01_hit/static_offset/rotation_y/xingdian"
+      ]
+    },
+    {
+      "status": "SOURCE_CONFIRMED",
+      "kind": "time-burst",
+      "detail": "91 constant time modes plus one native time curve; all 90 burst records are constant count. One R-start burst has its original .18s offset. Native194 emission:true already owns time/burst.",
+      "timeCurvePaths": [
+        "oxi_skill_03_start_01/static_offset/fixed/snow_flow_03/spark_01"
+      ],
+      "delayedBurstPaths": [
+        "oxi_skill_03_start_01/static_offset/fixed/star_01/star_01 (1)"
+      ]
+    },
+    {
+      "status": "SOURCE_CONFIRMED",
+      "kind": "trail-sub-light-noise",
+      "detail": "No selected trail/sub/light modules. All enabled noise has zero rotationAmount and sizeAmount; position noise is the existing native194 supported path.",
+      "trailRows": 0,
+      "subRows": 0,
+      "noiseRows": 10,
+      "noiseRotationOrSize": []
+    },
+    {
+      "status": "BUDGET_REVIEW",
+      "kind": "mobile-LOD",
+      "detail": "Source R-hit LOD disables five paths and reduces two emitters to .6/.5 detail. Bridge filters disabledPaths; source particleDetails reductions are metadata unless explicitly applied. This is a density/performance difference, not an untriggered layer."
+    },
+    {
+      "status": "SOURCE_CONFIRMED",
+      "kind": "ordinary-animation",
+      "detail": "Only W has an Animator: one native 1s clip, 40 bindings including four active toggles and two transform rotations. Q/AA/S2/S3 selected particle prefabs have no Animator in the prior source inventory; ordinary S2/R have no clips. R has one source UV rotation driver."
+    }
+  ],
+  "rows": [
+    {
+      "effect": "oxi_attack_start_01",
+      "path": "oxi_attack_start_01/static_offset/rotation_y/ab",
+      "space": 0,
+      "sourceRawSHA256": "a005e21252373250b4d3ea1e453d9d33efb745d83efb78ad515fc8ad84c09f61",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_attack_start_01",
+      "path": "oxi_attack_start_01/static_offset/rotation_y/ab/add02",
+      "space": 0,
+      "sourceRawSHA256": "566940e4d41e664c533aa896ce13d33d17759e42f43737ad5c5d5d4c44e901bd",
+      "playOnAwake": true,
+      "delay": 0.06,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_attack_start_01",
+      "path": "oxi_attack_start_01/static_offset/rotation_y/ab/spark_01",
+      "space": 0,
+      "sourceRawSHA256": "230707a60a1bc7ea6bc96ee0cba5bf40915c04ac3976bea69d91c4d75138e0c8",
+      "playOnAwake": true,
+      "delay": 0.05,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 30
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": {
+        "position": {
+          "state": 0,
+          "min": 1,
+          "max": 1
+        },
+        "rotation": {
+          "state": 0,
+          "min": 0,
+          "max": 0
+        },
+        "size": {
+          "state": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "otherEnabledModules": [],
+      "shapeType": 10
+    },
+    {
+      "effect": "oxi_attack_start_01",
+      "path": "oxi_attack_start_01/static_offset/rotation_y/ab/star_02",
+      "space": 0,
+      "sourceRawSHA256": "4dfc216690dec17cd185101caa0462ea188bf578fd8056e2f96e997b57ad999c",
+      "playOnAwake": true,
+      "delay": 0.05,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 30
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 10
+    },
+    {
+      "effect": "oxi_attack_start_01",
+      "path": "oxi_attack_start_01/static_offset/rotation_y/ab/add",
+      "space": 0,
+      "sourceRawSHA256": "8a48d0ad51697e1b9df15bc46ce44e278fbf4f8436383aef11325d7ce2ea0dc3",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_attack_start_01",
+      "path": "oxi_attack_start_01/static_offset/rotation_y/ab/star_01",
+      "space": 0,
+      "sourceRawSHA256": "4d63193cde2c3dc8452d9c5a31cbc377af922f56490d613388a4a27833e046d8",
+      "playOnAwake": true,
+      "delay": 0.05,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 30
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 10
+    },
+    {
+      "effect": "oxi_attack_start_01",
+      "path": "oxi_attack_start_01/static_offset/rotation_y/ab/thunder",
+      "space": 0,
+      "sourceRawSHA256": "530f72de1df456bf2f01c8ee4eae1583f3a32e9d26338f7edc13b1c3998dc0ba",
+      "playOnAwake": true,
+      "delay": 0.05,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_attack_hit_01",
+      "path": "oxi_attack_hit_01/static_offset/fixed/darkglow (2)/thunder_03",
+      "space": 0,
+      "sourceRawSHA256": "c546c47a39e30b9b409aa9985f65828c4a4127ac2a7ff396e3913448791192bd",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 10
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 4
+    },
+    {
+      "effect": "oxi_attack_hit_01",
+      "path": "oxi_attack_hit_01/static_offset/fixed/darkglow (2)/spark02",
+      "space": 0,
+      "sourceRawSHA256": "f7ef6cfed1b85230854dbf791a974d562081b7cd2d27f404981988582726f0a6",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 20
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": {
+        "position": {
+          "state": 0,
+          "min": 1,
+          "max": 1
+        },
+        "rotation": {
+          "state": 0,
+          "min": 0,
+          "max": 0
+        },
+        "size": {
+          "state": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "otherEnabledModules": [],
+      "shapeType": 4
+    },
+    {
+      "effect": "oxi_attack_hit_01",
+      "path": "oxi_attack_hit_01/static_offset/fixed/darkglow (2)/darkglow (3)/grow",
+      "space": 0,
+      "sourceRawSHA256": "da9f2a55566048bf602c1e90696b2e0b8a9bc67a8ab20f5077535b3cc71a45a4",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 1,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_attack_hit_01",
+      "path": "oxi_attack_hit_01/static_offset/fixed/darkglow (2)/center02",
+      "space": 0,
+      "sourceRawSHA256": "d4e88ba2555053133264aa5bf398456c8dee00611ea2a72a3bb94bf45586edf7",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_attack_hit_01",
+      "path": "oxi_attack_hit_01/static_offset/fixed/darkglow (2)/center_star_01",
+      "space": 0,
+      "sourceRawSHA256": "58ae0d962f184a7a623052f221e7bc53cfeeb23bcf5e80cc36ad0dde6ce69805",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_attack_hit_01",
+      "path": "oxi_attack_hit_01/static_offset/fixed/darkglow (2)/thunder_0202",
+      "space": 0,
+      "sourceRawSHA256": "34db38a1e0d7946bdda1c5471b93e2897872c5b0d5b018ee1232485d5c321c5f",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 10
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 0
+    },
+    {
+      "effect": "oxi_attack_hit_01",
+      "path": "oxi_attack_hit_01/static_offset/fixed/darkglow (2)/center03",
+      "space": 0,
+      "sourceRawSHA256": "4a5e18e2c2e5310e04830078f1ad100c7ee997465e9e61957f97829bd1017cae",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_attack_hit_01",
+      "path": "oxi_attack_hit_01/static_offset/fixed/darkglow (2)/center_star_01/center_star_02",
+      "space": 0,
+      "sourceRawSHA256": "ec4dcfed1b5cf3a3f90b65205b2aa38d8579c3fd859314f3c2fa3bfdc261c680",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_attack_hit_01",
+      "path": "oxi_attack_hit_01/static_offset/fixed/darkglow (2)/thunder",
+      "space": 0,
+      "sourceRawSHA256": "a05af63f459c0f531b326e858edd743ff95fbb2a953baa63827db65badb5c4a0",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_attack_hit_01",
+      "path": "oxi_attack_hit_01/static_offset/fixed/darkglow (2)",
+      "space": 0,
+      "sourceRawSHA256": "9b1ae981dd1cba49f82fa0078c794e357cb4eb5533d9845a915ce016c28939cc",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_attack_hit_01",
+      "path": "oxi_attack_hit_01/static_offset/fixed/darkglow (2)/fire_01",
+      "space": 0,
+      "sourceRawSHA256": "6e7c4e36f419afc4f841fac637f1b12c467e6d3f26744b91402edb773e78defd",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 20
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 4
+    },
+    {
+      "effect": "oxi_attack_hit_01",
+      "path": "oxi_attack_hit_01/static_offset/fixed/darkglow (2)/thunder_0202/thunder_0202 (1)",
+      "space": 0,
+      "sourceRawSHA256": "d87d0edfb3710a20b50a1369ea1cf0d0ee50cad309f0540acbf4c34f80c78dba",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 10
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 0
+    },
+    {
+      "effect": "oxi_attack_hit_01",
+      "path": "oxi_attack_hit_01/static_offset/fixed/darkglow (2)/darkglow (3)",
+      "space": 0,
+      "sourceRawSHA256": "d0276a2f2da4ae1612a64693ca777af61e116270d6cfbaa80e227c2a3ffd9187",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_attack_hit_01",
+      "path": "oxi_attack_hit_01/static_offset/fixed/line_02",
+      "space": 0,
+      "sourceRawSHA256": "e34ec22a5c35738603b979c0318f1123b22bfd9cbd9d523d4eec44ec27c4e843",
+      "playOnAwake": true,
+      "delay": 0.04,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 10
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 8
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": true,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 4
+    },
+    {
+      "effect": "oxi_attack_hit_01",
+      "path": "oxi_attack_hit_01/static_offset/fixed/darkglow (2)/thunder_01",
+      "space": 0,
+      "sourceRawSHA256": "57d3cbc33759efa97ed373c372d12ba4253912cb02a350b549e08798fa78db03",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 10
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 4
+    },
+    {
+      "effect": "oxi_skill_01_start_01",
+      "path": "oxi_skill_01_start_01/static_offset/rotation_y/ab/thunder",
+      "space": 0,
+      "sourceRawSHA256": "7a974ad8c8c04731871584005db971b8e19b35b9cd0e650cd48d5636f25ba625",
+      "playOnAwake": true,
+      "delay": 0.05,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_01_start_01",
+      "path": "oxi_skill_01_start_01/static_offset/rotation_y/ab/add",
+      "space": 0,
+      "sourceRawSHA256": "37ec3a8a6c40caac7657094724abcb7357c45327509860ad5dfd05e3826e3a91",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_01_start_01",
+      "path": "oxi_skill_01_start_01/static_offset/rotation_y/ab/spark_01",
+      "space": 0,
+      "sourceRawSHA256": "07ae885143057c061bd9fd8ea94c1ddef05f29cf867740c4b831ba70d3a01662",
+      "playOnAwake": true,
+      "delay": 0.05,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 30
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": {
+        "position": {
+          "state": 0,
+          "min": 1,
+          "max": 1
+        },
+        "rotation": {
+          "state": 0,
+          "min": 0,
+          "max": 0
+        },
+        "size": {
+          "state": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "otherEnabledModules": [],
+      "shapeType": 10
+    },
+    {
+      "effect": "oxi_skill_01_start_01",
+      "path": "oxi_skill_01_start_01/static_offset/rotation_y/ab/add02",
+      "space": 0,
+      "sourceRawSHA256": "3aac247a0c789fe3a0f8d32e21629553cf9207f154097e915165addefa1e73dd",
+      "playOnAwake": true,
+      "delay": 0.06,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_01_start_01",
+      "path": "oxi_skill_01_start_01/static_offset/rotation_y/ab/star_02",
+      "space": 0,
+      "sourceRawSHA256": "32674388f64de882b48eaca1fad9e761c30ee0c0367827f922f989149c5ed7a5",
+      "playOnAwake": true,
+      "delay": 0.05,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 30
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 10
+    },
+    {
+      "effect": "oxi_skill_01_start_01",
+      "path": "oxi_skill_01_start_01/static_offset/rotation_y/ab",
+      "space": 0,
+      "sourceRawSHA256": "3978e0d36394e27f88d25809909d2f3edb962dfe529aa603f78f31c0e0565d91",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_01_start_01",
+      "path": "oxi_skill_01_start_01/static_offset/rotation_y/ab/thunder_02",
+      "space": 0,
+      "sourceRawSHA256": "db7755fcc61d2b431af8da7c4293f4ace9998cff74caf92138c43e944273e0ad",
+      "playOnAwake": true,
+      "delay": 0.05,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 30
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 10
+    },
+    {
+      "effect": "oxi_skill_01_start_01",
+      "path": "oxi_skill_01_start_01/static_offset/rotation_y/ab/star_01",
+      "space": 0,
+      "sourceRawSHA256": "5eaf3331b7fc6d41fc59f099516d0fa69e4a5692218c3fc6b6cb5c843e7f32a1",
+      "playOnAwake": true,
+      "delay": 0.05,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 30
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 10
+    },
+    {
+      "effect": "oxi_skill_01_start_01",
+      "path": "oxi_skill_01_start_01/static_offset/rotation_y/ab/line_01",
+      "space": 1,
+      "sourceRawSHA256": "27a6fae442fed66f3b9c58187917bdf832ccdc0a335da822ee97e0eb0e5ea613",
+      "playOnAwake": true,
+      "delay": 0.05,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 30
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 10
+    },
+    {
+      "effect": "oxi_skill_01_start_01",
+      "path": "oxi_skill_01_start_01/static_offset/rotation_y/ab/ab02",
+      "space": 0,
+      "sourceRawSHA256": "27ae5b4ffcd4960712b5db777730bb87241a68ef4d01f99d13812b8f1e8bfa0e",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_01_start_01",
+      "path": "oxi_skill_01_start_01/static_offset/rotation_y/ab/fire_01",
+      "space": 0,
+      "sourceRawSHA256": "a49bd0141bf5b5dc89444ab54a3827c3f43b0c69f58c1192a08b36bd86ddc888",
+      "playOnAwake": true,
+      "delay": 0.05,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 20
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 10
+    },
+    {
+      "effect": "oxi_skill_01_start_01",
+      "path": "oxi_skill_01_start_01/static_offset/rotation_y/ab/ab03",
+      "space": 0,
+      "sourceRawSHA256": "19cfd949f7df4ee9196eeccc038708fe4c40e93f871caa3a51f1d1021fa46ecb",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_01_start_01",
+      "path": "oxi_skill_01_start_01/static_offset/rotation_y/ab/line_02",
+      "space": 0,
+      "sourceRawSHA256": "a0b7bc732272f85f02f2d6177e18d85843de37a43379fd69834def993d96e569",
+      "playOnAwake": true,
+      "delay": 0.08,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 30
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 4
+    },
+    {
+      "effect": "oxi_skill_01_hit_01",
+      "path": "oxi_skill_01_hit_01/static_offset/fixed/center_star_01",
+      "space": 0,
+      "sourceRawSHA256": "88b656fff5fabfa05623223582774a4f372547baa0de0a616fb95c44a050731f",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_01_hit_01",
+      "path": "oxi_skill_01_hit_01/static_offset/fixed/center_star_02",
+      "space": 0,
+      "sourceRawSHA256": "fd20f6e3a324b72ee5d11f920c37dc458ba137e416efa83494a499dac6da20fd",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_01_hit_01",
+      "path": "oxi_skill_01_hit_01/static_offset/fixed/wall_02/wall_02_add",
+      "space": 0,
+      "sourceRawSHA256": "ada4477562bb2c61b7c2fbe1a877d4b345fc7e1eec26b8d25404ed1dc5da2e4c",
+      "playOnAwake": true,
+      "delay": 0.04,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_01_hit_01",
+      "path": "oxi_skill_01_hit_01/static_offset/fixed/fire_01/thunder_01",
+      "space": 0,
+      "sourceRawSHA256": "31e88f5319ec663666d119d9703130d7e5d31ca87bf613a06b53c20ed40aeff5",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 3
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 6
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": true,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 4
+    },
+    {
+      "effect": "oxi_skill_01_hit_01",
+      "path": "oxi_skill_01_hit_01/static_offset/fixed/fire_01/line_02",
+      "space": 0,
+      "sourceRawSHA256": "2a5768d242e796e0eb8106e97750038271e1758f17b0e82f9e974431259fecd0",
+      "playOnAwake": true,
+      "delay": 0.04,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 10
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 8
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": true,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 4
+    },
+    {
+      "effect": "oxi_skill_01_hit_01",
+      "path": "oxi_skill_01_hit_01/static_offset/fixed/center_star_02/center_0101",
+      "space": 0,
+      "sourceRawSHA256": "b3e4dc96755e67f97e9d9c01c716115e5965624eab028c247f862a9346184dc8",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_01_hit_01",
+      "path": "oxi_skill_01_hit_01/static_offset/fixed/center_star_01/grow",
+      "space": 0,
+      "sourceRawSHA256": "6a648d0d7a461b794680eef38b5e8be9d67b069908746f81ef91368230723933",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 1,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_01_hit_01",
+      "path": "oxi_skill_01_hit_01/static_offset/fixed/fire_01/thunder_03",
+      "space": 0,
+      "sourceRawSHA256": "ac716a3dd418cbb2c73457a03113ab13582edd5bb1f1f9dd386e67095bafd9fe",
+      "playOnAwake": true,
+      "delay": 0.04,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 5
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 3
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": true,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 4
+    },
+    {
+      "effect": "oxi_skill_01_hit_01",
+      "path": "oxi_skill_01_hit_01/static_offset/fixed/fire_01/spark02",
+      "space": 0,
+      "sourceRawSHA256": "8a4bf649eab8d7efd41782ce82cab693ff932d4aa30de1cfa9d52c7e03beb74b",
+      "playOnAwake": true,
+      "delay": 0.04,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 20
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": {
+        "position": {
+          "state": 0,
+          "min": 1,
+          "max": 1
+        },
+        "rotation": {
+          "state": 0,
+          "min": 0,
+          "max": 0
+        },
+        "size": {
+          "state": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "otherEnabledModules": [],
+      "shapeType": 4
+    },
+    {
+      "effect": "oxi_skill_01_hit_01",
+      "path": "oxi_skill_01_hit_01/static_offset/fixed/wall_01/wall_01_add",
+      "space": 0,
+      "sourceRawSHA256": "7ba8aafa24dce2dbb732eae1c15ea27fb4fbabb7bb52471e47d64ef798b8c187",
+      "playOnAwake": true,
+      "delay": 0.04,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_01_hit_01",
+      "path": "oxi_skill_01_hit_01/static_offset/fixed/wall_01",
+      "space": 0,
+      "sourceRawSHA256": "30a72b3928315799c0ea3e9da8e0c086ab70a3360021ef892b1d7c4944d32104",
+      "playOnAwake": true,
+      "delay": 0.04,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_01_hit_01",
+      "path": "oxi_skill_01_hit_01/static_offset/fixed/center_star_01/darkglow (1)",
+      "space": 0,
+      "sourceRawSHA256": "fc509be951065899fbe907e10676386d75e0a017c53b77699d593e122b8199d0",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_01_hit_01",
+      "path": "oxi_skill_01_hit_01/static_offset/fixed/fire_01",
+      "space": 0,
+      "sourceRawSHA256": "a6b023e2b4aba7e8426ca5860aa0518b14f69e047ae13fa71df8b4fbcc40bbaf",
+      "playOnAwake": true,
+      "delay": 0.04,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 20
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 4
+    },
+    {
+      "effect": "oxi_skill_01_hit_01",
+      "path": "oxi_skill_01_hit_01/static_offset/fixed/center_star_01/center_0101",
+      "space": 0,
+      "sourceRawSHA256": "5317c19c682a463ec621c3a74b9b149328fa615af9d86ab96a402418f6b51b8d",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_01_hit_01",
+      "path": "oxi_skill_01_hit_01/static_offset/fixed/wall_02",
+      "space": 0,
+      "sourceRawSHA256": "3754df019e932eb4a34de1e568187ec643f238545bdcd56a0d547b80795b1f0f",
+      "playOnAwake": true,
+      "delay": 0.04,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_01_hit_01",
+      "path": "oxi_skill_01_hit_01/static_offset/fixed/center_star_01/thunder_0202",
+      "space": 0,
+      "sourceRawSHA256": "bad0be2184c0ab02a1703c5b207925e54a7e91a09dbada7d53d4c629b5583577",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 5
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 10
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": true,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 0
+    },
+    {
+      "effect": "oxi_skill_02_buff_01",
+      "path": "oxi_skill_02_buff_01/static_offset/fixed/ring_02/star_01",
+      "space": 0,
+      "sourceRawSHA256": "b4d4ab06365a2a002896592e0dc5ed4457586c59a1e36ea96c49f7260bc9b5e5",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": true,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 6
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [],
+      "emits": {
+        "time": true,
+        "distance": false,
+        "burst": false
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 10
+    },
+    {
+      "effect": "oxi_skill_02_buff_01",
+      "path": "oxi_skill_02_buff_01/static_offset/fixed/ring_01/star_01",
+      "space": 0,
+      "sourceRawSHA256": "ffc02f244d53f0453e1507a03a0685097e2c3badbb14bfa220d667ba1b89310d",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": true,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 6
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [],
+      "emits": {
+        "time": true,
+        "distance": false,
+        "burst": false
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 10
+    },
+    {
+      "effect": "oxi_skill_03_start_01",
+      "path": "oxi_skill_03_start_01/static_offset/fixed/snow_flow_03",
+      "space": 0,
+      "sourceRawSHA256": "63498b993349c99e5454a264d8c0cefdebc55884926f7914d10d4329a15790b5",
+      "playOnAwake": true,
+      "delay": 0.45,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_03_start_01",
+      "path": "oxi_skill_03_start_01/static_offset/fixed/snow_flow_03/spark_01",
+      "space": 0,
+      "sourceRawSHA256": "cdb7371a44e30242fdd1ebb0bfad4f75ba6898635fb750bfa6823dfd146147ae",
+      "playOnAwake": true,
+      "delay": 0.45,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 1,
+        "min": 10,
+        "max": 10,
+        "curve": {
+          "t": [
+            0.3579292297363281,
+            1
+          ],
+          "v": [
+            1,
+            0.275848388671875
+          ],
+          "in": [
+            -2,
+            0
+          ],
+          "out": [
+            -2,
+            0
+          ]
+        }
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 10
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": true,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": {
+        "position": {
+          "state": 0,
+          "min": 1,
+          "max": 1
+        },
+        "rotation": {
+          "state": 0,
+          "min": 0,
+          "max": 0
+        },
+        "size": {
+          "state": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "otherEnabledModules": [],
+      "shapeType": 8
+    },
+    {
+      "effect": "oxi_skill_03_start_01",
+      "path": "oxi_skill_03_start_01/static_offset/fixed/star_01",
+      "space": 0,
+      "sourceRawSHA256": "def73d221c5c99e5efd3172542ea21a7e672d4cb6cf1161798d86d751129523b",
+      "playOnAwake": true,
+      "delay": 0.53,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_03_start_01",
+      "path": "oxi_skill_03_start_01/static_offset/fixed/star_01 (1)",
+      "space": 0,
+      "sourceRawSHA256": "4064107fc49a17db7ab13969d05f4a37b691fd77d0db1cf5b18bde805b2446ec",
+      "playOnAwake": true,
+      "delay": 0.22,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_03_start_01",
+      "path": "oxi_skill_03_start_01/static_offset/fixed/star_01/star_01 (1)",
+      "space": 0,
+      "sourceRawSHA256": "2f2775b3788d52f29602ba1c4eabb583f597d03a94975e52893e6d938765c34e",
+      "playOnAwake": true,
+      "delay": 0.53,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0.18000000715255737,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_03_start_01",
+      "path": "oxi_skill_03_start_01/static_offset/fixed/snow_flow_03/snow_flow_03 (1)",
+      "space": 0,
+      "sourceRawSHA256": "3e6380d352bad5cca462d5826955fabb4c77b86acbf202cc2afdd1dd054ee9bf",
+      "playOnAwake": true,
+      "delay": 0.45,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_03_hit_01",
+      "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/thunder_02",
+      "space": 0,
+      "sourceRawSHA256": "9904d6129fa4cb79951404d9055d1f7ef725e19c10d085a059379ed6cb0aa84c",
+      "playOnAwake": false,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 10
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 4
+    },
+    {
+      "effect": "oxi_skill_03_hit_01",
+      "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/center_star_01/center_0101",
+      "space": 0,
+      "sourceRawSHA256": "bca36441c5f4f7e6f8f753d78ab194adc70bafd3152b96a9075b1e696216538e",
+      "playOnAwake": false,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_03_hit_01",
+      "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/circle01/circle (3)",
+      "space": 0,
+      "sourceRawSHA256": "c6491adc625a26aad910e1976ff66c7bdfae2fc5b1fd4ad3a5eea9b94b394818",
+      "playOnAwake": false,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 6
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_03_hit_01",
+      "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)",
+      "space": 0,
+      "sourceRawSHA256": "f9e436167dc5cc648d2b79116384259ea7695c1a8c4c16b13e89c4c4cf66e4dc",
+      "playOnAwake": false,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_03_hit_01",
+      "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/center_star_01",
+      "space": 0,
+      "sourceRawSHA256": "9104474cbe68bd1e1ffaf6b71c2ecfbefa99b0c837442ae6f4db083d4fd03c3a",
+      "playOnAwake": false,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_03_hit_01",
+      "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/grow",
+      "space": 0,
+      "sourceRawSHA256": "3457de223fa33d2e81e534887b0f0c60e97a8e4d5aab8f54da35480bad89c4fc",
+      "playOnAwake": false,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 1,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_03_hit_01",
+      "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/thunder_02/thunder_0202",
+      "space": 0,
+      "sourceRawSHA256": "22e33e4961035946ee83861e543a4be9ecda82ee33157c12380b97a6ce6a56cb",
+      "playOnAwake": false,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 10
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 4
+    },
+    {
+      "effect": "oxi_skill_03_hit_01",
+      "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/ball",
+      "space": 0,
+      "sourceRawSHA256": "2438f2c6f1bf46d88830314c49477cac85581b4f3f5efab30cb57402a8b3998d",
+      "playOnAwake": false,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_03_hit_01",
+      "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/center02",
+      "space": 0,
+      "sourceRawSHA256": "355376b6fdc2327891c5ec38c4415b7379611b326d30195908bd86e73296eb65",
+      "playOnAwake": false,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_03_hit_01",
+      "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/circle_ground/circle (1)",
+      "space": 0,
+      "sourceRawSHA256": "377ccba99f5dc5a2318d3b080a05625af2ec73ad1dd6a9f2c8301e1358eaf0c0",
+      "playOnAwake": false,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_03_hit_01",
+      "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/thunder_01",
+      "space": 0,
+      "sourceRawSHA256": "ca2dc42b76342da737941cf2d02a9180b755054fd2a628dd53d54d8eda1d0967",
+      "playOnAwake": false,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 10
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 4
+    },
+    {
+      "effect": "oxi_skill_03_hit_01",
+      "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/center_star_02",
+      "space": 0,
+      "sourceRawSHA256": "220dddb4fa11c843911ffa38b16370e23e43ca40bd0af6564217f86929ca16d7",
+      "playOnAwake": false,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_03_hit_01",
+      "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/circle02/circle (3)",
+      "space": 0,
+      "sourceRawSHA256": "637e81b499ad093ed15aaf75a8555c8055976ebf8523a74be17ecf5df2e24083",
+      "playOnAwake": false,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 6
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_03_hit_01",
+      "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/center_star_02/center_0101",
+      "space": 0,
+      "sourceRawSHA256": "ac88364f2566e4dd1a7654557aec224ae958860f1b618412c07f26f2427b3857",
+      "playOnAwake": false,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_03_hit_01",
+      "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/circle02",
+      "space": 0,
+      "sourceRawSHA256": "4d19f37caf62d5b75320dc0004097db4c9ea2cab898574af8ed12733e1f16387",
+      "playOnAwake": false,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 6
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_03_hit_01",
+      "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/circle01",
+      "space": 0,
+      "sourceRawSHA256": "e971ae1c4faabbea8ffc6ef5515c3b8ac5c7b87033648d3453455f447361b201",
+      "playOnAwake": false,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 6
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_03_hit_01",
+      "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/spark02",
+      "space": 0,
+      "sourceRawSHA256": "5380f7faa7b9035063257c8b5749d88fc3287f83b0919379f9e5fc14802085fa",
+      "playOnAwake": false,
+      "delay": 0.01,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 25
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": {
+        "position": {
+          "state": 0,
+          "min": 1,
+          "max": 1
+        },
+        "rotation": {
+          "state": 0,
+          "min": 0,
+          "max": 0
+        },
+        "size": {
+          "state": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "otherEnabledModules": [],
+      "shapeType": 0
+    },
+    {
+      "effect": "oxi_skill_03_hit_01",
+      "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/fire_01",
+      "space": 0,
+      "sourceRawSHA256": "31583054f19e2418cd267fd22a9727fa7e805782fc0f4911b50e8f50be9441db",
+      "playOnAwake": false,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 20
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 2
+    },
+    {
+      "effect": "oxi_skill_03_hit_01",
+      "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/thunder_03",
+      "space": 0,
+      "sourceRawSHA256": "90d0f157ce5a66f0fd555f8762ccca0a1be77f98ed29d5b097c00d0bf33fbc8a",
+      "playOnAwake": false,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 10
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 4
+    },
+    {
+      "effect": "oxi_skill_03_hit_01",
+      "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/circle_ground",
+      "space": 0,
+      "sourceRawSHA256": "ce8a490a49d1dc92cb2137fec42f7c07f294ae734cf0e80fbb22d26a2c6ec69f",
+      "playOnAwake": false,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "oxi_skill_03_hit_01",
+      "path": "oxi_skill_03_hit_01/static_offset/fixed/darkglow (1)/center03",
+      "space": 0,
+      "sourceRawSHA256": "40888e1142e42cdcdcb034b5d50c78198fccb9f232c0c6ef74528b9506568be9",
+      "playOnAwake": false,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "enemy_bsnake_attack_01_start_02",
+      "path": "enemy_bsnake_attack_01_start_02/static_offset/rotation_y/control/xuanzhuan/smoke",
+      "space": 1,
+      "sourceRawSHA256": "334c591a0e099d5f4d4bf457cf2683651144adfa48b6bd846e13e6ac8e0f030b",
+      "playOnAwake": true,
+      "delay": 0.1,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 2
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 0
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": true,
+        "burst": false
+      },
+      "trail": false,
+      "sub": false,
+      "noise": {
+        "position": {
+          "state": 0,
+          "min": 1,
+          "max": 1
+        },
+        "rotation": {
+          "state": 0,
+          "min": 0,
+          "max": 0
+        },
+        "size": {
+          "state": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "otherEnabledModules": [],
+      "shapeType": 4
+    },
+    {
+      "effect": "enemy_bsnake_attack_01_start_02",
+      "path": "enemy_bsnake_attack_01_start_02/static_offset/rotation_y/control/xuanzhuan/xingdian",
+      "space": 1,
+      "sourceRawSHA256": "b1c85b7b9f75ce346784d66d98c0fe30b98879f9f5cb2647a5a04cbe406d1719",
+      "playOnAwake": true,
+      "delay": 0.1,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 5
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 0
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": true,
+        "burst": false
+      },
+      "trail": false,
+      "sub": false,
+      "noise": {
+        "position": {
+          "state": 0,
+          "min": 1,
+          "max": 1
+        },
+        "rotation": {
+          "state": 0,
+          "min": 0,
+          "max": 0
+        },
+        "size": {
+          "state": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "otherEnabledModules": [],
+      "shapeType": 4
+    },
+    {
+      "effect": "enemy_bsnake_attack_01_start_02",
+      "path": "enemy_bsnake_attack_01_start_02/static_offset/rotation_y/control/xuanzhuan/fire",
+      "space": 1,
+      "sourceRawSHA256": "f70696d4cda2e54a7c04261285dec23ca63d594d1627d4884902df54d0005cae",
+      "playOnAwake": true,
+      "delay": 0.1,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 4
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 30,
+            "max": 0
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": true,
+        "burst": false
+      },
+      "trail": false,
+      "sub": false,
+      "noise": {
+        "position": {
+          "state": 0,
+          "min": 1,
+          "max": 1
+        },
+        "rotation": {
+          "state": 0,
+          "min": 0,
+          "max": 0
+        },
+        "size": {
+          "state": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "otherEnabledModules": [],
+      "shapeType": 4
+    },
+    {
+      "effect": "enemy_bsnake_attack_01_hit",
+      "path": "enemy_bsnake_attack_01_hit/static_offset/rotation_y/andi",
+      "space": 0,
+      "sourceRawSHA256": "1017d047f80c1c7e2cf21c44c0e5ac1f509577bab2feb6a8fb46187ad9371edd",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 1,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 0
+    },
+    {
+      "effect": "enemy_bsnake_attack_01_hit",
+      "path": "enemy_bsnake_attack_01_hit/static_offset/rotation_y/xixian",
+      "space": 0,
+      "sourceRawSHA256": "fa32a754766eedfb47490ce87a2f661789e6156f9f465172678f4ff5619636c6",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 1,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": null
+    },
+    {
+      "effect": "enemy_bsnake_attack_01_hit",
+      "path": "enemy_bsnake_attack_01_hit/static_offset/rotation_y/baodian_02",
+      "space": 0,
+      "sourceRawSHA256": "97663ed534e8edf59abb5edbe08b381b5831899f8d6960fed89b69dad652ebeb",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 1,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 0
+    },
+    {
+      "effect": "enemy_bsnake_attack_01_hit",
+      "path": "enemy_bsnake_attack_01_hit/static_offset/rotation_y/baoshan",
+      "space": 0,
+      "sourceRawSHA256": "1d1ea6fcdf9988aa7fb303a29a545f78f9e3900511d724dbc8f5d44468c10b46",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 1,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 0
+    },
+    {
+      "effect": "enemy_bsnake_attack_01_hit",
+      "path": "enemy_bsnake_attack_01_hit/static_offset/rotation_y/huoyan_02",
+      "space": 0,
+      "sourceRawSHA256": "309a1de718654b71729179b7d7e76a6f52befe0cf1f4a898220ac150a66f0b18",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 10,
+            "max": 15
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 4
+    },
+    {
+      "effect": "enemy_bsnake_attack_01_hit",
+      "path": "enemy_bsnake_attack_01_hit/static_offset/rotation_y/suduxian",
+      "space": 0,
+      "sourceRawSHA256": "36d774c2fc818eb9b9bc4c3836dcee4281481ed520803584e39aff76f332a652",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 1,
+            "max": 20
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 4
+    },
+    {
+      "effect": "enemy_bsnake_attack_01_hit",
+      "path": "enemy_bsnake_attack_01_hit/static_offset/rotation_y/baodian",
+      "space": 0,
+      "sourceRawSHA256": "aebf8bd721a3e65b06a8696bb20cb35a02f058d4135feba570f856b5b69982b7",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 1,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 0
+    },
+    {
+      "effect": "enemy_bsnake_attack_01_hit",
+      "path": "enemy_bsnake_attack_01_hit/static_offset/rotation_y/andi_02",
+      "space": 0,
+      "sourceRawSHA256": "3084bee867de180b32beb02cc517626de1d2d6376a201ffd2b860e4a7e970eaf",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 1,
+            "max": 1
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": null,
+      "otherEnabledModules": [],
+      "shapeType": 0
+    },
+    {
+      "effect": "enemy_bsnake_attack_01_hit",
+      "path": "enemy_bsnake_attack_01_hit/static_offset/rotation_y/xingdian",
+      "space": 1,
+      "sourceRawSHA256": "82c9a2c7ce4ab6d6c10e42b97679c6f2270f43bfc67228c87f3d691c65460a95",
+      "playOnAwake": true,
+      "delay": 0,
+      "loop": false,
+      "simulationSpeed": 1,
+      "time": {
+        "state": 0,
+        "min": 10,
+        "max": 0
+      },
+      "distance": {
+        "state": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bursts": [
+        {
+          "time": 0,
+          "count": {
+            "state": 0,
+            "min": 0,
+            "max": 20
+          },
+          "cycles": 1,
+          "repeat": 0.009999999776482582,
+          "probability": 1
+        }
+      ],
+      "emits": {
+        "time": false,
+        "distance": false,
+        "burst": true
+      },
+      "trail": false,
+      "sub": false,
+      "noise": {
+        "position": {
+          "state": 0,
+          "min": 1,
+          "max": 1
+        },
+        "rotation": {
+          "state": 0,
+          "min": 0,
+          "max": 0
+        },
+        "size": {
+          "state": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "otherEnabledModules": [],
+      "shapeType": 4
+    }
+  ],
+  "limitations": [
+    "This is source/mode coverage, not GPU visual acceptance or a complete Unity simulator audit.",
+    "Current selected world/distance fixes and mobile LOD behavior require bridge tests; this report does not mark them implemented.",
+    "No rejected bundle or other Unity source was read."
+  ]
+}

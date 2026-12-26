@@ -1,0 +1,1627 @@
+{
+  "schema": 1,
+  "id": "EQUIP-212",
+  "version": "2.0.12",
+  "status": "draft",
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5",
+    "coreSHA256": "79cf38f87b0d404a5c0b9a7c3c15619ac483650000aa559afc7cd0f091f85881",
+    "configSHA256": "7b9b3a0af9822a28a9ac16fdd2e1680b11a3070ea32e99340d64010350eb2e79",
+    "manifestSHA256": "ef3fccc07d0eb2e57f3a0e5e80ac45e3d8f4c78af031b158d329e94dc83b9c53",
+    "inventorySHA256": "cc1ee4cdaf42c1d1538ddedcd4b972e8753329c4d8b0bf81bc646304bfff3829",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "equip212-v1-79cf38f87b0d404a-7b9b3a0af9822a28"
+  },
+  "scope": [
+    {
+      "category": "ui-layout",
+      "targets": [
+        "equipment-panel"
+      ],
+      "requirements": [
+        "EQUIP-212-HUD",
+        "EQUIP-212-ATTACK"
+      ]
+    },
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "equipment-feedback"
+      ],
+      "requirements": [
+        "EQUIP-212-AV"
+      ]
+    },
+    {
+      "category": "rules",
+      "targets": [
+        "equipment-events"
+      ],
+      "requirements": [
+        "EQUIP-212-CORE"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "ui-layout/equipment-panel/normal-entry/pc/prts",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "从快速演习购买装备后检查相应主题截图。桌面装备靠技能和物品栏排列，手机装备与右手技能区留有间距，剑和按钮文字共用中线。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/pc/result.json",
+          "sha256": "cd559e46572f642e8fba33b7b0f9a9cb4a77386e429280c39b61e614ad099ed3",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/pc/layout-prts.png",
+          "sha256": "cba6e364ed2d55d9412b13a1026eeb72eb9e06452b667e86cea00b319ded50f0",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/normal-entry/pc/industrial",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "从快速演习购买装备后检查相应主题截图。桌面装备靠技能和物品栏排列，手机装备与右手技能区留有间距，剑和按钮文字共用中线。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/pc/result.json",
+          "sha256": "cd559e46572f642e8fba33b7b0f9a9cb4a77386e429280c39b61e614ad099ed3",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/pc/layout-industrial.png",
+          "sha256": "20f97aa8f4414c1ab8f5e3195f2ba345db5b676c44a1c64b9586795240cdc430",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/normal-entry/pc/champion",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "从快速演习购买装备后检查相应主题截图。桌面装备靠技能和物品栏排列，手机装备与右手技能区留有间距，剑和按钮文字共用中线。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/pc/result.json",
+          "sha256": "cd559e46572f642e8fba33b7b0f9a9cb4a77386e429280c39b61e614ad099ed3",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/pc/layout-champion.png",
+          "sha256": "4e892e5c3a2d91aabf5ea280872301d9f3b696127036c5c03b92f2aebb4df522",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/normal-entry/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "从快速演习购买装备后检查相应主题截图。桌面装备靠技能和物品栏排列，手机装备与右手技能区留有间距，剑和按钮文字共用中线。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/phone/result.json",
+          "sha256": "0bff8274e4ccd70df342f13685c4a710662f0e036d8f5af0d0f53906bfb04dbc",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/phone/layout-prts.png",
+          "sha256": "810eb20ffb4d7df3fa95716c7b249a5fb203ac06955a799c482d28d2794a40a1",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/short/result.json",
+          "sha256": "ab02a2dcc00644c532d07961efadd7517c1be8f82061c10796bf86eb3582e7ae",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/short/layout-prts.png",
+          "sha256": "b57795213e034394fb923e6fdfd5caeb0513ef25bfce602b15d736cb6a371058",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/attack/after/result.json",
+          "sha256": "690cfb4fc63724683ba8ad1215e4efb53fc427652f1729f6a680c807569956fe",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/attack/after/740x360-prts.png",
+          "sha256": "ea4770711dd6a5eed2f7fe0fc3d2edcc7ee5abafa66d5f2a083ea81ee2520553",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/normal-entry/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "从快速演习购买装备后检查相应主题截图。桌面装备靠技能和物品栏排列，手机装备与右手技能区留有间距，剑和按钮文字共用中线。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/phone/result.json",
+          "sha256": "0bff8274e4ccd70df342f13685c4a710662f0e036d8f5af0d0f53906bfb04dbc",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/phone/layout-industrial.png",
+          "sha256": "709c09a3ac1758057c06f304d6daf9636f90bb6771d7885d9fb41541a4774fe5",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/short/result.json",
+          "sha256": "ab02a2dcc00644c532d07961efadd7517c1be8f82061c10796bf86eb3582e7ae",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/short/layout-industrial.png",
+          "sha256": "02442e01f2222686457e1229818d5a088ee474d3de7fd7cc60385e368e3ec4fc",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/attack/after/result.json",
+          "sha256": "690cfb4fc63724683ba8ad1215e4efb53fc427652f1729f6a680c807569956fe",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/attack/after/740x360-industrial.png",
+          "sha256": "baf2dfd254a0a543b0e3032ed0b77a676732e0bf2002adf49eab3371d7463d36",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/normal-entry/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "从快速演习购买装备后检查相应主题截图。桌面装备靠技能和物品栏排列，手机装备与右手技能区留有间距，剑和按钮文字共用中线。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/phone/result.json",
+          "sha256": "0bff8274e4ccd70df342f13685c4a710662f0e036d8f5af0d0f53906bfb04dbc",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/phone/layout-champion.png",
+          "sha256": "ab8cf6458ff66d7dc26caf9e8f84f77c17c9c6d8dcbca90c4ed313cd2f62de3b",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/short/result.json",
+          "sha256": "ab02a2dcc00644c532d07961efadd7517c1be8f82061c10796bf86eb3582e7ae",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/short/layout-champion.png",
+          "sha256": "d970afcc4f8eb9a281e7c59b35ab7eabca9b8b7c28aa542af143b47c62d3ca3a",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/attack/after/result.json",
+          "sha256": "690cfb4fc63724683ba8ad1215e4efb53fc427652f1729f6a680c807569956fe",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/attack/after/740x360-champion.png",
+          "sha256": "b234814fd1aa3ad2365424a4497f797efe10872604385b9a698534ebf6a11f3b",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/scale-and-overlap/pc/prts",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "从快速演习购买装备后检查相应主题截图。桌面装备靠技能和物品栏排列，手机装备与右手技能区留有间距，剑和按钮文字共用中线。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/pc/result.json",
+          "sha256": "cd559e46572f642e8fba33b7b0f9a9cb4a77386e429280c39b61e614ad099ed3",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/pc/layout-prts.png",
+          "sha256": "cba6e364ed2d55d9412b13a1026eeb72eb9e06452b667e86cea00b319ded50f0",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/scale-and-overlap/pc/industrial",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "从快速演习购买装备后检查相应主题截图。桌面装备靠技能和物品栏排列，手机装备与右手技能区留有间距，剑和按钮文字共用中线。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/pc/result.json",
+          "sha256": "cd559e46572f642e8fba33b7b0f9a9cb4a77386e429280c39b61e614ad099ed3",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/pc/layout-industrial.png",
+          "sha256": "20f97aa8f4414c1ab8f5e3195f2ba345db5b676c44a1c64b9586795240cdc430",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/scale-and-overlap/pc/champion",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "从快速演习购买装备后检查相应主题截图。桌面装备靠技能和物品栏排列，手机装备与右手技能区留有间距，剑和按钮文字共用中线。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/pc/result.json",
+          "sha256": "cd559e46572f642e8fba33b7b0f9a9cb4a77386e429280c39b61e614ad099ed3",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/pc/layout-champion.png",
+          "sha256": "4e892e5c3a2d91aabf5ea280872301d9f3b696127036c5c03b92f2aebb4df522",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/scale-and-overlap/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "从快速演习购买装备后检查相应主题截图。桌面装备靠技能和物品栏排列，手机装备与右手技能区留有间距，剑和按钮文字共用中线。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/phone/result.json",
+          "sha256": "0bff8274e4ccd70df342f13685c4a710662f0e036d8f5af0d0f53906bfb04dbc",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/phone/layout-prts.png",
+          "sha256": "810eb20ffb4d7df3fa95716c7b249a5fb203ac06955a799c482d28d2794a40a1",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/short/result.json",
+          "sha256": "ab02a2dcc00644c532d07961efadd7517c1be8f82061c10796bf86eb3582e7ae",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/short/layout-prts.png",
+          "sha256": "b57795213e034394fb923e6fdfd5caeb0513ef25bfce602b15d736cb6a371058",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/attack/after/result.json",
+          "sha256": "690cfb4fc63724683ba8ad1215e4efb53fc427652f1729f6a680c807569956fe",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/attack/after/740x360-prts.png",
+          "sha256": "ea4770711dd6a5eed2f7fe0fc3d2edcc7ee5abafa66d5f2a083ea81ee2520553",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/scale-and-overlap/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "从快速演习购买装备后检查相应主题截图。桌面装备靠技能和物品栏排列，手机装备与右手技能区留有间距，剑和按钮文字共用中线。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/phone/result.json",
+          "sha256": "0bff8274e4ccd70df342f13685c4a710662f0e036d8f5af0d0f53906bfb04dbc",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/phone/layout-industrial.png",
+          "sha256": "709c09a3ac1758057c06f304d6daf9636f90bb6771d7885d9fb41541a4774fe5",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/short/result.json",
+          "sha256": "ab02a2dcc00644c532d07961efadd7517c1be8f82061c10796bf86eb3582e7ae",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/short/layout-industrial.png",
+          "sha256": "02442e01f2222686457e1229818d5a088ee474d3de7fd7cc60385e368e3ec4fc",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/attack/after/result.json",
+          "sha256": "690cfb4fc63724683ba8ad1215e4efb53fc427652f1729f6a680c807569956fe",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/attack/after/740x360-industrial.png",
+          "sha256": "baf2dfd254a0a543b0e3032ed0b77a676732e0bf2002adf49eab3371d7463d36",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/scale-and-overlap/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "从快速演习购买装备后检查相应主题截图。桌面装备靠技能和物品栏排列，手机装备与右手技能区留有间距，剑和按钮文字共用中线。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/phone/result.json",
+          "sha256": "0bff8274e4ccd70df342f13685c4a710662f0e036d8f5af0d0f53906bfb04dbc",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/phone/layout-champion.png",
+          "sha256": "ab8cf6458ff66d7dc26caf9e8f84f77c17c9c6d8dcbca90c4ed313cd2f62de3b",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/short/result.json",
+          "sha256": "ab02a2dcc00644c532d07961efadd7517c1be8f82061c10796bf86eb3582e7ae",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/short/layout-champion.png",
+          "sha256": "d970afcc4f8eb9a281e7c59b35ab7eabca9b8b7c28aa542af143b47c62d3ca3a",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/attack/after/result.json",
+          "sha256": "690cfb4fc63724683ba8ad1215e4efb53fc427652f1729f6a680c807569956fe",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/attack/after/740x360-champion.png",
+          "sha256": "b234814fd1aa3ad2365424a4497f797efe10872604385b9a698534ebf6a11f3b",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/keyboard-and-touch/pc/prts",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/pc/result.json",
+          "sha256": "cd559e46572f642e8fba33b7b0f9a9cb4a77386e429280c39b61e614ad099ed3",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/pc/layout-prts.png",
+          "sha256": "cba6e364ed2d55d9412b13a1026eeb72eb9e06452b667e86cea00b319ded50f0",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/keyboard-and-touch/pc/industrial",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/pc/result.json",
+          "sha256": "cd559e46572f642e8fba33b7b0f9a9cb4a77386e429280c39b61e614ad099ed3",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/pc/layout-industrial.png",
+          "sha256": "20f97aa8f4414c1ab8f5e3195f2ba345db5b676c44a1c64b9586795240cdc430",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/keyboard-and-touch/pc/champion",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/pc/result.json",
+          "sha256": "cd559e46572f642e8fba33b7b0f9a9cb4a77386e429280c39b61e614ad099ed3",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/pc/layout-champion.png",
+          "sha256": "4e892e5c3a2d91aabf5ea280872301d9f3b696127036c5c03b92f2aebb4df522",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/keyboard-and-touch/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/phone/result.json",
+          "sha256": "0bff8274e4ccd70df342f13685c4a710662f0e036d8f5af0d0f53906bfb04dbc",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/phone/layout-prts.png",
+          "sha256": "810eb20ffb4d7df3fa95716c7b249a5fb203ac06955a799c482d28d2794a40a1",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/short/result.json",
+          "sha256": "ab02a2dcc00644c532d07961efadd7517c1be8f82061c10796bf86eb3582e7ae",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/short/layout-prts.png",
+          "sha256": "b57795213e034394fb923e6fdfd5caeb0513ef25bfce602b15d736cb6a371058",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/attack/after/result.json",
+          "sha256": "690cfb4fc63724683ba8ad1215e4efb53fc427652f1729f6a680c807569956fe",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/attack/after/740x360-prts.png",
+          "sha256": "ea4770711dd6a5eed2f7fe0fc3d2edcc7ee5abafa66d5f2a083ea81ee2520553",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/multitouch/phone/result.json",
+          "sha256": "93771ca1e7fd165de7ce89ababa9c4ab459b898e9bd8ac07ed3c007c58cc0cd0",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/multitouch/short/result.json",
+          "sha256": "38d8b2318b41c6ff6d9e3d3bc1778fe6b75669a9527a9a05152e7ce69ee310c6",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/keyboard-and-touch/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/phone/result.json",
+          "sha256": "0bff8274e4ccd70df342f13685c4a710662f0e036d8f5af0d0f53906bfb04dbc",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/phone/layout-industrial.png",
+          "sha256": "709c09a3ac1758057c06f304d6daf9636f90bb6771d7885d9fb41541a4774fe5",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/short/result.json",
+          "sha256": "ab02a2dcc00644c532d07961efadd7517c1be8f82061c10796bf86eb3582e7ae",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/short/layout-industrial.png",
+          "sha256": "02442e01f2222686457e1229818d5a088ee474d3de7fd7cc60385e368e3ec4fc",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/attack/after/result.json",
+          "sha256": "690cfb4fc63724683ba8ad1215e4efb53fc427652f1729f6a680c807569956fe",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/attack/after/740x360-industrial.png",
+          "sha256": "baf2dfd254a0a543b0e3032ed0b77a676732e0bf2002adf49eab3371d7463d36",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/multitouch/phone/result.json",
+          "sha256": "93771ca1e7fd165de7ce89ababa9c4ab459b898e9bd8ac07ed3c007c58cc0cd0",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/multitouch/short/result.json",
+          "sha256": "38d8b2318b41c6ff6d9e3d3bc1778fe6b75669a9527a9a05152e7ce69ee310c6",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/keyboard-and-touch/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/phone/result.json",
+          "sha256": "0bff8274e4ccd70df342f13685c4a710662f0e036d8f5af0d0f53906bfb04dbc",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/phone/layout-champion.png",
+          "sha256": "ab8cf6458ff66d7dc26caf9e8f84f77c17c9c6d8dcbca90c4ed313cd2f62de3b",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/short/result.json",
+          "sha256": "ab02a2dcc00644c532d07961efadd7517c1be8f82061c10796bf86eb3582e7ae",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/short/layout-champion.png",
+          "sha256": "d970afcc4f8eb9a281e7c59b35ab7eabca9b8b7c28aa542af143b47c62d3ca3a",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/attack/after/result.json",
+          "sha256": "690cfb4fc63724683ba8ad1215e4efb53fc427652f1729f6a680c807569956fe",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/attack/after/740x360-champion.png",
+          "sha256": "b234814fd1aa3ad2365424a4497f797efe10872604385b9a698534ebf6a11f3b",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/multitouch/phone/result.json",
+          "sha256": "93771ca1e7fd165de7ce89ababa9c4ab459b898e9bd8ac07ed3c007c58cc0cd0",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/multitouch/short/result.json",
+          "sha256": "38d8b2318b41c6ff6d9e3d3bc1778fe6b75669a9527a9a05152e7ce69ee310c6",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "检查实际金身画面，金色特效在使用者身上，装备栏同时显示冷却。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/pc/result.json",
+          "sha256": "cd559e46572f642e8fba33b7b0f9a9cb4a77386e429280c39b61e614ad099ed3",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/feedback-rules.json",
+          "sha256": "4fbaea03f31e78440b8c55d15d6b0f36d34bd809d8144d85426ff0088249c0eb",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/pc/stasis.png",
+          "sha256": "3aff62f10c377721ce01462acac573c04e83627004d8975805c4aa5e2056c7ba",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "检查实际金身画面，金色特效在使用者身上，装备栏同时显示冷却。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/phone/result.json",
+          "sha256": "0bff8274e4ccd70df342f13685c4a710662f0e036d8f5af0d0f53906bfb04dbc",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/feedback-rules.json",
+          "sha256": "4fbaea03f31e78440b8c55d15d6b0f36d34bd809d8144d85426ff0088249c0eb",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/phone/stasis.png",
+          "sha256": "a86ddee3160facfb961461008910ff0b8d05cfccb2daed3ff1f2656401ba70b5",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "实战定格中，橙色光线连接使用者和选中的敌人，落点标记在目标脚下。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/pc/result.json",
+          "sha256": "cd559e46572f642e8fba33b7b0f9a9cb4a77386e429280c39b61e614ad099ed3",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/feedback-rules.json",
+          "sha256": "4fbaea03f31e78440b8c55d15d6b0f36d34bd809d8144d85426ff0088249c0eb",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/effect-phases/pc/result.json",
+          "sha256": "1519f2d8c4e09ec3e5c16336a721086276a1b659df1156a0ba021b43889be4b3",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/effect-phases/pc/gunblade-beam.png",
+          "sha256": "ec7f011af78a532d3714d21e5e4a2129ff7f7d8d787d8f848c71857c1743f931",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "实战定格中，橙色光线连接使用者和选中的敌人，落点标记在目标脚下。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/phone/result.json",
+          "sha256": "0bff8274e4ccd70df342f13685c4a710662f0e036d8f5af0d0f53906bfb04dbc",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/feedback-rules.json",
+          "sha256": "4fbaea03f31e78440b8c55d15d6b0f36d34bd809d8144d85426ff0088249c0eb",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/effect-phases/phone/result.json",
+          "sha256": "0e8c131dd38ee274d0f6f85b009fa9ee44c4c1a2b7c2c5476e87c8d507643311",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/effect-phases/phone/gunblade-beam.png",
+          "sha256": "5ad10a1ad947c23570c9ea49d44e3097d75c7b3aae5bb32540d222ce26087658",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "治疗落点的青色提示衔接扩散圆环，和实际治疗数字出现在同一目标位置。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/pc/result.json",
+          "sha256": "cd559e46572f642e8fba33b7b0f9a9cb4a77386e429280c39b61e614ad099ed3",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/feedback-rules.json",
+          "sha256": "4fbaea03f31e78440b8c55d15d6b0f36d34bd809d8144d85426ff0088249c0eb",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/effect-phases/pc/result.json",
+          "sha256": "1519f2d8c4e09ec3e5c16336a721086276a1b659df1156a0ba021b43889be4b3",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/effect-phases/pc/redemption-warning.png",
+          "sha256": "c5faea374a98db47c36b483a96b6bef6c0fdad9eab081402a8357f3b5c830089",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/effect-phases/pc/redemption-impact.png",
+          "sha256": "6f5a32ee3cacaa4f501168909518654b3d4868b62fdd7992fbe1cdd0d1fb47f0",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "治疗落点的青色提示衔接扩散圆环，和实际治疗数字出现在同一目标位置。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/phone/result.json",
+          "sha256": "0bff8274e4ccd70df342f13685c4a710662f0e036d8f5af0d0f53906bfb04dbc",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/feedback-rules.json",
+          "sha256": "4fbaea03f31e78440b8c55d15d6b0f36d34bd809d8144d85426ff0088249c0eb",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/effect-phases/phone/result.json",
+          "sha256": "0e8c131dd38ee274d0f6f85b009fa9ee44c4c1a2b7c2c5476e87c8d507643311",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/effect-phases/phone/redemption-warning.png",
+          "sha256": "75ee77003f896fa53d362145a509e0c102200b6e08973ca2fa37a56bb92f0119",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/effect-phases/phone/redemption-impact.png",
+          "sha256": "18db3a1e7d036f75df57b29713501477163d2322de04e0a9fbda6edba94ebf79",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "死亡状态的定点救赎在选择的坐标出现治疗圈，比较施放与落地事件位置及所选友军。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/pc/result.json",
+          "sha256": "cd559e46572f642e8fba33b7b0f9a9cb4a77386e429280c39b61e614ad099ed3",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/feedback-rules.json",
+          "sha256": "4fbaea03f31e78440b8c55d15d6b0f36d34bd809d8144d85426ff0088249c0eb",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/pc/dead-redemption.png",
+          "sha256": "da7dcb032d035bbfecf883a2b0d91350081306d469af0d1250eeafbac707d38a",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "死亡状态的定点救赎在选择的坐标出现治疗圈，比较施放与落地事件位置及所选友军。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/phone/result.json",
+          "sha256": "0bff8274e4ccd70df342f13685c4a710662f0e036d8f5af0d0f53906bfb04dbc",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/feedback-rules.json",
+          "sha256": "4fbaea03f31e78440b8c55d15d6b0f36d34bd809d8144d85426ff0088249c0eb",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "image",
+          "path": "reports/equip212/browser/phone/dead-redemption.png",
+          "sha256": "55a9276e30ea13400410fc70dc6804d1935d120fc45c75e2058da68290a9cb0a",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/pc/result.json",
+          "sha256": "cd559e46572f642e8fba33b7b0f9a9cb4a77386e429280c39b61e614ad099ed3",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/feedback-rules.json",
+          "sha256": "4fbaea03f31e78440b8c55d15d6b0f36d34bd809d8144d85426ff0088249c0eb",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/equip212/browser/pc/stasis-output.wav",
+          "sha256": "5f3145092f978487051d9ecda05f9e7f041e6fcba6479a9ea65ccc5073a2cedf",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ],
+      "reason": "实际施放后已在输出总线录得非静音金身声，包含事件、增益包络和 PCM 证据。其余音效未逐件人工听审。"
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/phone/result.json",
+          "sha256": "0bff8274e4ccd70df342f13685c4a710662f0e036d8f5af0d0f53906bfb04dbc",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/feedback-rules.json",
+          "sha256": "4fbaea03f31e78440b8c55d15d6b0f36d34bd809d8144d85426ff0088249c0eb",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/equip212/browser/phone/stasis-output.wav",
+          "sha256": "bb957a03bc14ff40b41d28092c72e0ff48eb94207deb63318d13f8b737d5e133",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ],
+      "reason": "实际施放后已在输出总线录得非静音金身声，包含事件、增益包络和 PCM 证据。其余音效未逐件人工听审。"
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/pc/result.json",
+          "sha256": "cd559e46572f642e8fba33b7b0f9a9cb4a77386e429280c39b61e614ad099ed3",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/feedback-rules.json",
+          "sha256": "4fbaea03f31e78440b8c55d15d6b0f36d34bd809d8144d85426ff0088249c0eb",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/effect-phases/pc/result.json",
+          "sha256": "1519f2d8c4e09ec3e5c16336a721086276a1b659df1156a0ba021b43889be4b3",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "engine": "Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/browser/phone/result.json",
+          "sha256": "0bff8274e4ccd70df342f13685c4a710662f0e036d8f5af0d0f53906bfb04dbc",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/feedback-rules.json",
+          "sha256": "4fbaea03f31e78440b8c55d15d6b0f36d34bd809d8144d85426ff0088249c0eb",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/effect-phases/phone/result.json",
+          "sha256": "0e8c131dd38ee274d0f6f85b009fa9ee44c4c1a2b7c2c5476e87c8d507643311",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "rules/equipment-events/server-core/logic/default",
+      "category": "rules",
+      "target": "equipment-events",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/equipment-rules.json",
+          "sha256": "5ce349b39d794e6b7ac60b087940f296f66bcfb58a79105b281fe95a5d544446",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/feedback-rules.json",
+          "sha256": "4fbaea03f31e78440b8c55d15d6b0f36d34bd809d8144d85426ff0088249c0eb",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/network/result.json",
+          "sha256": "03832efbfe2b52a1718595898dc0cb9d6795a5d132ce1d0f0b0f26870fa8b629",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "rules/equipment-events/embedded-core/logic/default",
+      "category": "rules",
+      "target": "equipment-events",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/equipment-rules.json",
+          "sha256": "5ce349b39d794e6b7ac60b087940f296f66bcfb58a79105b281fe95a5d544446",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/feedback-rules.json",
+          "sha256": "4fbaea03f31e78440b8c55d15d6b0f36d34bd809d8144d85426ff0088249c0eb",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    },
+    {
+      "id": "rules/equipment-events/rank-growth/logic/default",
+      "category": "rules",
+      "target": "equipment-events",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_applicable",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/equipment-rules.json",
+          "sha256": "5ce349b39d794e6b7ac60b087940f296f66bcfb58a79105b281fe95a5d544446",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/feedback-rules.json",
+          "sha256": "4fbaea03f31e78440b8c55d15d6b0f36d34bd809d8144d85426ff0088249c0eb",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ],
+      "reason": "装备主动效果无独立技能等级。已对照使用者等级门槛与原版数值。"
+    },
+    {
+      "id": "rules/equipment-events/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "equipment-events",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/equip212/equipment-rules.json",
+          "sha256": "5ce349b39d794e6b7ac60b087940f296f66bcfb58a79105b281fe95a5d544446",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        },
+        {
+          "kind": "report",
+          "path": "reports/equip212/feedback-rules.json",
+          "sha256": "4fbaea03f31e78440b8c55d15d6b0f36d34bd809d8144d85426ff0088249c0eb",
+          "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "手机使用 Edge 触屏模拟、软件渲染；真机手感、扬声器与公网联机体验仍待实测。",
+    "音效以真实播放输出及施放事件验证，未逐项人工听审。"
+  ],
+  "previewTests": [
+    {
+      "kind": "report",
+      "path": "reports/equip212/equipment-rules.json",
+      "sha256": "5ce349b39d794e6b7ac60b087940f296f66bcfb58a79105b281fe95a5d544446",
+      "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+    },
+    {
+      "kind": "report",
+      "path": "reports/equip212/feedback-rules.json",
+      "sha256": "4fbaea03f31e78440b8c55d15d6b0f36d34bd809d8144d85426ff0088249c0eb",
+      "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+    },
+    {
+      "kind": "report",
+      "path": "reports/equip212/browser/pc/result.json",
+      "sha256": "cd559e46572f642e8fba33b7b0f9a9cb4a77386e429280c39b61e614ad099ed3",
+      "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+    },
+    {
+      "kind": "report",
+      "path": "reports/equip212/browser/phone/result.json",
+      "sha256": "0bff8274e4ccd70df342f13685c4a710662f0e036d8f5af0d0f53906bfb04dbc",
+      "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+    },
+    {
+      "kind": "report",
+      "path": "reports/equip212/browser/short/result.json",
+      "sha256": "ab02a2dcc00644c532d07961efadd7517c1be8f82061c10796bf86eb3582e7ae",
+      "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+    },
+    {
+      "kind": "report",
+      "path": "reports/equip212/multitouch/phone/result.json",
+      "sha256": "93771ca1e7fd165de7ce89ababa9c4ab459b898e9bd8ac07ed3c007c58cc0cd0",
+      "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+    },
+    {
+      "kind": "report",
+      "path": "reports/equip212/multitouch/short/result.json",
+      "sha256": "38d8b2318b41c6ff6d9e3d3bc1778fe6b75669a9527a9a05152e7ce69ee310c6",
+      "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+    },
+    {
+      "kind": "report",
+      "path": "reports/equip212/network/result.json",
+      "sha256": "03832efbfe2b52a1718595898dc0cb9d6795a5d132ce1d0f0b0f26870fa8b629",
+      "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+    },
+    {
+      "kind": "report",
+      "path": "reports/equip212/effect-phases/phone/result.json",
+      "sha256": "0e8c131dd38ee274d0f6f85b009fa9ee44c4c1a2b7c2c5476e87c8d507643311",
+      "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+    },
+    {
+      "kind": "report",
+      "path": "reports/equip212/effect-phases/pc/result.json",
+      "sha256": "1519f2d8c4e09ec3e5c16336a721086276a1b659df1156a0ba021b43889be4b3",
+      "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+    },
+    {
+      "kind": "report",
+      "path": "reports/equip212/attack/after/result.json",
+      "sha256": "690cfb4fc63724683ba8ad1215e4efb53fc427652f1729f6a680c807569956fe",
+      "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+    }
+  ],
+  "playEntryEvidence": {
+    "path": "reports/equip212/multitouch/preview-entry.json",
+    "sha256": "634c91992e24e3b11df0cd72e6a7c922b14931cef6264982e4f529f7fc6bd5b9",
+    "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+  },
+  "attackComparison": {
+    "kind": "image",
+    "path": "reports/equip212/attack/comparison.png",
+    "sha256": "1988257e4fe79209555728e4085b36468f884a031025d09cba16e99a5654c852",
+    "runtimeSHA256": "0c3d56165b2e5d0a8240aa312ffbbf0bc67a91ed96c5ba41e1127300764c4fe5"
+  }
+}

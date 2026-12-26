@@ -1,0 +1,17 @@
+'use strict';
+// Independently audits the reported transformed full model footprint against
+// authoritative polygons and actual facility boxes in the browser capture.
+const fs=require('node:fs'),assert=require('node:assert/strict');
+const combined=process.env.EDGE_ALIGNED_VARIANT==='combined',prefix=combined?'edge-combined-candidate':'edge-aligned-jungle-candidate';
+const r=JSON.parse(fs.readFileSync('reports/sanctuary/'+(combined?'edge-combined-57-pc':'aligned-edge-40-validated')+'.json'));
+const map=JSON.parse(fs.readFileSync('reports/sanctuary/'+prefix+'-map.json'));
+const ornaments=r.city187Before.jungle.ornaments,s=r.city187Before.surfaces;
+assert.equal(ornaments.length,44);assert.equal(s.actualStructureBoxes.length,2);
+const dist=(p,a,b)=>{const dx=b.x-a.x,dz=b.z-a.z,t=Math.max(0,Math.min(1,((p.x-a.x)*dx+(p.z-a.z)*dz)/(dx*dx+dz*dz||1)));return Math.hypot(p.x-a.x-t*dx,p.z-a.z-t*dz)};
+const inside=(p,ps)=>{let yes=false;for(let i=0,j=ps.length-1;i<ps.length;j=i++){const a=ps[i],b=ps[j];if((a.z>p.z)!==(b.z>p.z)&&p.x<(b.x-a.x)*(p.z-a.z)/(b.z-a.z)+a.x)yes=!yes;}return yes;};
+const cross=(a,b,c)=>(b.x-a.x)*(c.z-a.z)-(b.z-a.z)*(c.x-a.x);
+function polyDistance(a,b){let d=Infinity;if(a.some(p=>inside(p,b))||b.some(p=>inside(p,a)))return 0;for(let i=0;i<a.length;i++)for(let j=0;j<b.length;j++){const p=a[i],q=a[(i+1)%a.length],u=b[j],v=b[(j+1)%b.length];if(cross(p,q,u)*cross(p,q,v)<=0&&cross(u,v,p)*cross(u,v,q)<=0&&Math.max(Math.min(p.x,q.x),Math.min(u.x,v.x))<=Math.min(Math.max(p.x,q.x),Math.max(u.x,v.x))&&Math.max(Math.min(p.z,q.z),Math.min(u.z,v.z))<=Math.min(Math.max(p.z,q.z),Math.max(u.z,v.z)))return 0;d=Math.min(d,dist(p,u,v),dist(q,u,v),dist(u,p,q),dist(v,p,q));}return d;}
+const facilities=[...s.actualStructureBoxes.map(x=>({name:x.name,points:x.points})),...s.placements.map(x=>({name:x.modelId,points:x.projection}))].filter(x=>x.points?.length>=3);
+const rows=[];for(const o of ornaments){const wall=map.walls23.find(x=>x.id===o.wallId);assert(wall);let minWall=Infinity;const samples=[];for(let i=0;i<o.projection.length;i++){const a=o.projection[i],b=o.projection[(i+1)%o.projection.length],n=Math.max(1,Math.ceil(Math.hypot(b.x-a.x,b.z-a.z)/.02));for(let j=0;j<=n;j++){const p={x:a.x+(b.x-a.x)*j/n,z:a.z+(b.z-a.z)*j/n};samples.push(p);assert(inside(p,wall.points),o.wallId+': ornament projection outside');for(let k=0;k<wall.points.length;k++)minWall=Math.min(minWall,dist(p,wall.points[k],wall.points[(k+1)%wall.points.length]));}}
+ const facilityDistance=Math.min(...facilities.map(f=>polyDistance(o.projection,f.points)));assert(minWall>=.16-1e-6,o.wallId+': insufficient wall margin');assert(facilityDistance>=.15-1e-6,o.wallId+': intersects facility');rows.push({id:o.wallId,model:o.modelId,minWallSample:minWall,samplingAllowance:.01,minFacility:facilityDistance,samples:samples.length});}
+const result={passed:true,ornaments:rows.length,facilities:facilities.length,minimumWallSample:Math.min(...rows.map(x=>x.minWallSample)),minimumFacility:Math.min(...rows.map(x=>x.minFacility)),rows,qualification:'Full reported model rectangle sampled every 0.02 world units; this audit does not itself verify mesh vertex transforms or texture source.'};fs.writeFileSync('reports/sanctuary/'+(combined?'edge-combined-ornament-projections.json':'edge-aligned-ornament-projections.json'),JSON.stringify(result,null,2));console.log(JSON.stringify({passed:true,ornaments:rows.length,minWall:result.minimumWallSample,minFacility:result.minimumFacility}));

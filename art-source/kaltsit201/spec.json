@@ -1,0 +1,176 @@
+{
+  "version": 201,
+  "hero": "kaltsit",
+  "name": "凯尔希",
+  "design": "Latest submitted doctor + following/deployed Mon3tr design; Q/E adapted to five ranks by user approval",
+  "units": {
+    "yardsPerWorldUnit": 50
+  },
+  "base": {
+    "hp": 1260,
+    "hpPer": 100,
+    "ad": 60,
+    "adPer": 3.3,
+    "armor": 36,
+    "armorPer": 3.6,
+    "mr": 32,
+    "mrPer": 1.25,
+    "as": 0.72,
+    "asPer": 0.018,
+    "mp": 420,
+    "mpPer": 45,
+    "mpRegen": 9,
+    "range": 10.5
+  },
+  "doctor": {
+    "range": 10.5,
+    "healBase": 18,
+    "healPerLevel": 2,
+    "healAP": 0.35,
+    "followingPetHealMultiplier": 0.5,
+    "windup": 0.24,
+    "aliveStatFraction": 0.4,
+    "absentStatFraction": 0.6,
+    "followDamageShare": 0.7,
+    "followShareRange": 7
+  },
+  "pet": {
+    "range": 4.5,
+    "healthFraction": 0.8,
+    "bonusADFraction": 0.8,
+    "attackBase": 40,
+    "attackAt18": 80,
+    "attackAP": 0.3,
+    "attackSpeedFraction": 0.8,
+    "minimumAS": 0.35,
+    "armorBase": 8,
+    "armorPerLevel": 0.8,
+    "mrBase": 8,
+    "mrPerLevel": 0.6,
+    "nearResistFraction": 0.8,
+    "followDistance": 6.5,
+    "respawn": 30,
+    "hurtRadius": 1.35,
+    "windup": 0.24,
+    "visionRadius": 8,
+    "deployRange": 10.5,
+    "dashMaxDistance": 21,
+    "dashSpeed": 26,
+    "minionBlocking": false,
+    "meltdownWindup": 0.42,
+    "followDirection": {
+      "x": 0.7071067811865476,
+      "z": -0.7071067811865476
+    }
+  },
+  "reconstruct": {
+    "radius": 5.5,
+    "damageBase": 40,
+    "damageAt18": 100,
+    "damageAP": 0.4,
+    "stunBase": 0.4,
+    "stunAt18": 1,
+    "bonusHealthStep": 300,
+    "stunPerStep": 0.1,
+    "maximumBonusStun": 1
+  },
+  "q": {
+    "name": "指令：结构加固",
+    "cd": [
+      15,
+      13.75,
+      12.5,
+      11.25,
+      10
+    ],
+    "mana": 50,
+    "duration": 4,
+    "armor": [
+      12,
+      17,
+      22,
+      27,
+      32
+    ],
+    "ownerPhysicalReduction": [
+      0.05,
+      0.1125,
+      0.175,
+      0.2375,
+      0.3
+    ],
+    "damageArmor": 0.5,
+    "damageAP": 0.4,
+    "pathRadius": 1.25,
+    "knockDuration": 0.5,
+    "bonusHealthStep": 300,
+    "knockPerStep": 0.1,
+    "maximumBonusKnock": 0.5,
+    "knockDistance": 2.5
+  },
+  "e": {
+    "name": "指令：战术协同",
+    "cd": [
+      7,
+      6.25,
+      5.5,
+      4.75,
+      4
+    ],
+    "mana": 45,
+    "coneRange": 4.5,
+    "coneAngle": 120,
+    "damage": [
+      30,
+      52,
+      75,
+      98,
+      120
+    ],
+    "damageAP": 0.5,
+    "dashDamage": [
+      25,
+      44,
+      63,
+      82,
+      100
+    ],
+    "dashAP": 0.4,
+    "pathRadius": 1.25
+  },
+  "r": {
+    "name": "指令：熔毁",
+    "cd": [
+      80,
+      60,
+      40
+    ],
+    "mana": 100,
+    "duration": 20,
+    "power": [
+      0.2,
+      0.25,
+      0.3
+    ],
+    "decayPerSecond": 0.01,
+    "penaltyHealthFraction": 0.5,
+    "takedownWindow": 10
+  },
+  "contract": {
+    "latestVersionOnly": "No W heal charges, summon self-detonation E, R1.5xHP or owner40% backlash from the earlier alternative designs",
+    "skills": "Q/E five ranks, R three; skill i0/i1 with p.kaltsitMode tap/deploy/recall; R i2 self cast",
+    "command": "type kaltsitCommand201, action deploy or recall, point for deploy; public server validates owned hero and endpoints",
+    "doctorAttack": "attack with target199 and kaltsitHeal201 for friendly hero or own pet. Ordinary attacks never damage enemies. Explicit ally healing overrides automatic pet preference until target becomes invalid/full. Empty automatic choice prefers injured own pet, then injured nearby ally, then self.",
+    "deployment": "Ordinary deploy/recall walks along navigable terrain and preserves HP. Q/E paid commands dash along a wall-checked straight segment, at most21 units, to a point within10.5 of the owner. No free teleport, wall crossing or HP reset.",
+    "petTargeting": "Deployed pet holds its anchor, attacks visible in-range hero > minion > neutral > structure. Follow mode follows the owner and attacks nearby targets. Explicit enemy attack order controls the pet but does not make the doctor damage enemies.",
+    "stats": "Owner unsplit HP/armor/MR are multiplied by0.4 while pet alive and0.6 while absent. Only actual state transitions preserve current HP ratio. Pet has0.8 unsplit maxHP, attack40..80+0.3 ownerAP+0.8 bonusAD,0.8 ownerAS; near bonus resist is0.8 unsplit owner resist plus its small base, removed beyond heal range. Extra HP for stun scaling excludes the owner's natural base HP.",
+    "followProtection": "Within3.5 in follow mode,70% incoming enemy damage is redirected through the pet's actual mitigation. Fountain damage/self-cost bypass this. A deployed pet does not redirect. Avoid damage/reflection recursion or duplicate rewards.",
+    "equipment": "Inherit equipment effects at full coefficient with one logical owner and shared proc cooldowns; isolate actual recipient HP/shield state. Never insert a fake hero/player or duplicate active equipment. Preserve damage actor as actual pet and reward/assist owner as doctor.",
+    "death": "Pet defeat triggers one true-damage reconstruct burst and30s reconstruction; owner death silently removes pet and cancels pending generation commands. No free gold/XP or champion KDA for killing the pet. Q cooldown runs when pet absent; E/R pause and reject while absent.",
+    "ultimate": "Only pet AD/AP and pet attacks/Q/E damage are empowered/converted to true damage. Doctor continues healing. Power loses one percentage point per elapsed second. A hero takedown counts only if this pet actually damaged that hero during current R and within the normal10s assist window. Otherwise pet loses50% maxHP at expiry, bypassing shields; this can defeat pet. No owner stun/health penalty.",
+    "snapshot": "unit.kaltsit201 for doctor status, unit.kaltsitPet201 for visible pet state; hide owner IDs/targets/coordinates when corresponding units are not visible. Snapshot/renderer must not spawn or mutate simulation.",
+    "events": "type kaltsit201 with action, owner, actor, actor generation, x/z; actor pet for pet effects. Planned actions healStart/healHit/petSpawn/petAttack/petHit/petDeath/petEnd/order/dashStart/dashHit/dashEnd/qStart/qEnd/eCast/rStart/rEnd. Heal impacts and pet damage are authoritative.",
+    "inputs": "Retain standard Q/E/R and equipment active slot. Mobile long-hold attack chooses deploy; double joystick or explicit compact recall control recalls. PC double right-click self or compact recall control recalls; ordinary right-click movement remains unaffected. No header/large head-up status panel.",
+    "formation": "Original doctor/pet proportions are preserved. Following/recall uses actual nav-resolved side formation at 6.5 world units along normalized (1,-1), within 10.5 heal range; shared damage applies within7. Do not hide model overlap with a visual-only offset."
+  }
+}

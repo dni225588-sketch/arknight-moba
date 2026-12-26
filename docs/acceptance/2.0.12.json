@@ -1,0 +1,2417 @@
+{
+  "schema": 1,
+  "id": "RELEASE-212",
+  "version": "2.0.12",
+  "status": "approved",
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d",
+    "coreSHA256": "79cf38f87b0d404a5c0b9a7c3c15619ac483650000aa559afc7cd0f091f85881",
+    "configSHA256": "24596ee361f71d91ed6b27e76096daed3f6f5d825e4303b8d912432343165315",
+    "manifestSHA256": "9d48b08f2ef91bb1a73b0fa8e2a2c311fee6d0ac0b72baa7edd0d957969bb38c",
+    "inventorySHA256": "910d6ae3985015e4d956734f637cfa1e7a4f99ccb35c29c585b1583612504196",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "equip212-v1-79cf38f87b0d404a-24596ee361f71d91"
+  },
+  "scope": [
+    {
+      "category": "ui-layout",
+      "targets": [
+        "equipment-panel"
+      ],
+      "requirements": [
+        "EQUIP-212-HUD",
+        "EQUIP-212-ATTACK"
+      ]
+    },
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "equipment-feedback"
+      ],
+      "requirements": [
+        "EQUIP-212-AV"
+      ]
+    },
+    {
+      "category": "rules",
+      "targets": [
+        "equipment-events"
+      ],
+      "requirements": [
+        "EQUIP-212-CORE"
+      ]
+    },
+    {
+      "category": "platform",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "requirements": [
+        "RELEASE-212-PACK"
+      ]
+    },
+    {
+      "category": "docs",
+      "targets": [
+        "old-build-cleanup"
+      ],
+      "requirements": [
+        "RELEASE-212-CLEAN"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "ui-layout/equipment-panel/normal-entry/pc/prts",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "已逐主题审查快速演习购买之后的底部装备栏。六件主动装备在技能与物品区域可见，键位与冷却状态清楚。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/pc/result.json",
+          "sha256": "c05b436939580361d10988b204122e36a8a9191f86eadaad302ee3787fd3607c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/pc/layout-prts.png",
+          "sha256": "442c262d8b1f551ef0ebe4d87813a718f2bd8a7c0d81aefa6baa747c4cefb75a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/normal-entry/pc/industrial",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "已逐主题审查快速演习购买之后的底部装备栏。六件主动装备在技能与物品区域可见，键位与冷却状态清楚。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/pc/result.json",
+          "sha256": "c05b436939580361d10988b204122e36a8a9191f86eadaad302ee3787fd3607c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/pc/layout-industrial.png",
+          "sha256": "82c1750e9329b40e5212722a90697a9939fd1e831648a6b591cdc5ee278f14d5",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/normal-entry/pc/champion",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "已逐主题审查快速演习购买之后的底部装备栏。六件主动装备在技能与物品区域可见，键位与冷却状态清楚。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/pc/result.json",
+          "sha256": "c05b436939580361d10988b204122e36a8a9191f86eadaad302ee3787fd3607c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/pc/layout-champion.png",
+          "sha256": "fa55b5bd3b4e2126de4faea8b6e02c2e90fa84c1c6ebbd0d43ea6feea707ed8d",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/normal-entry/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "已逐主题审查正常购买后的战斗界面和普攻键。装备栏位于右侧技能区，和普攻、技能、回城及召唤师按钮之间留有间隔。三尺寸剑图与文字分别对准圆心。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/phone/result.json",
+          "sha256": "f85fad1e05af85f43ee5e246879e8ae8bedd57cecc260b334e809d99800f096a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/phone/layout-prts.png",
+          "sha256": "e8315a9e3630625fe84b68a0084dd3dc220f367565306e370faedd34aeedf793",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/short/result.json",
+          "sha256": "a69c99e7ece64ced37a5116f8bbc665194512fab8695f61659a01e8eb858145a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/short/layout-prts.png",
+          "sha256": "b375d2595fbf64f384f3ed663d2dc5f0d84360f285a754f17c21bb637d735b31",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/attack/after/result.json",
+          "sha256": "036dc98ce8f84f564b38775c7c2fb5c71f53f346c332c0ceafd3ca58260f050d",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/multitouch/short/result.json",
+          "sha256": "439e20f57bf7ed76ac4da21ce727d0cb5fb9df8ce640bffc2435785fff8d7662",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/attack/after/740x360-prts.png",
+          "sha256": "ea4770711dd6a5eed2f7fe0fc3d2edcc7ee5abafa66d5f2a083ea81ee2520553",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/normal-entry/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "已逐主题审查正常购买后的战斗界面和普攻键。装备栏位于右侧技能区，和普攻、技能、回城及召唤师按钮之间留有间隔。三尺寸剑图与文字分别对准圆心。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/phone/result.json",
+          "sha256": "f85fad1e05af85f43ee5e246879e8ae8bedd57cecc260b334e809d99800f096a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/phone/layout-industrial.png",
+          "sha256": "bfc120fd8c895031df44f905c0e6567e6b3bbd2b002240be6ef6a8764ece9af9",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/short/result.json",
+          "sha256": "a69c99e7ece64ced37a5116f8bbc665194512fab8695f61659a01e8eb858145a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/short/layout-industrial.png",
+          "sha256": "9151d7d91a63f72db46434eee8435944af3aa6c45c3d846ca37a35476e99dc29",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/attack/after/result.json",
+          "sha256": "036dc98ce8f84f564b38775c7c2fb5c71f53f346c332c0ceafd3ca58260f050d",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/multitouch/short/result.json",
+          "sha256": "439e20f57bf7ed76ac4da21ce727d0cb5fb9df8ce640bffc2435785fff8d7662",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/attack/after/740x360-industrial.png",
+          "sha256": "baf2dfd254a0a543b0e3032ed0b77a676732e0bf2002adf49eab3371d7463d36",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/normal-entry/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "已逐主题审查正常购买后的战斗界面和普攻键。装备栏位于右侧技能区，和普攻、技能、回城及召唤师按钮之间留有间隔。三尺寸剑图与文字分别对准圆心。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/phone/result.json",
+          "sha256": "f85fad1e05af85f43ee5e246879e8ae8bedd57cecc260b334e809d99800f096a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/phone/layout-champion.png",
+          "sha256": "b1dffa53f63c94e6ba2f27fd076b3e521e3a0697c186c966598fa1e9ccb76382",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/short/result.json",
+          "sha256": "a69c99e7ece64ced37a5116f8bbc665194512fab8695f61659a01e8eb858145a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/short/layout-champion.png",
+          "sha256": "dd50d0cc30ac4332577241f0ece277729f3af3094e0cb4a1906337ef79cb96e1",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/attack/after/result.json",
+          "sha256": "036dc98ce8f84f564b38775c7c2fb5c71f53f346c332c0ceafd3ca58260f050d",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/multitouch/short/result.json",
+          "sha256": "439e20f57bf7ed76ac4da21ce727d0cb5fb9df8ce640bffc2435785fff8d7662",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/attack/after/740x360-champion.png",
+          "sha256": "b234814fd1aa3ad2365424a4497f797efe10872604385b9a698534ebf6a11f3b",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/scale-and-overlap/pc/prts",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "已逐主题审查快速演习购买之后的底部装备栏。六件主动装备在技能与物品区域可见，键位与冷却状态清楚。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/pc/result.json",
+          "sha256": "c05b436939580361d10988b204122e36a8a9191f86eadaad302ee3787fd3607c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/pc/layout-prts.png",
+          "sha256": "442c262d8b1f551ef0ebe4d87813a718f2bd8a7c0d81aefa6baa747c4cefb75a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/scale-and-overlap/pc/industrial",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "已逐主题审查快速演习购买之后的底部装备栏。六件主动装备在技能与物品区域可见，键位与冷却状态清楚。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/pc/result.json",
+          "sha256": "c05b436939580361d10988b204122e36a8a9191f86eadaad302ee3787fd3607c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/pc/layout-industrial.png",
+          "sha256": "82c1750e9329b40e5212722a90697a9939fd1e831648a6b591cdc5ee278f14d5",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/scale-and-overlap/pc/champion",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "已逐主题审查快速演习购买之后的底部装备栏。六件主动装备在技能与物品区域可见，键位与冷却状态清楚。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/pc/result.json",
+          "sha256": "c05b436939580361d10988b204122e36a8a9191f86eadaad302ee3787fd3607c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/pc/layout-champion.png",
+          "sha256": "fa55b5bd3b4e2126de4faea8b6e02c2e90fa84c1c6ebbd0d43ea6feea707ed8d",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/scale-and-overlap/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "已逐主题审查正常购买后的战斗界面和普攻键。装备栏位于右侧技能区，和普攻、技能、回城及召唤师按钮之间留有间隔。三尺寸剑图与文字分别对准圆心。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/phone/result.json",
+          "sha256": "f85fad1e05af85f43ee5e246879e8ae8bedd57cecc260b334e809d99800f096a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/phone/layout-prts.png",
+          "sha256": "e8315a9e3630625fe84b68a0084dd3dc220f367565306e370faedd34aeedf793",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/short/result.json",
+          "sha256": "a69c99e7ece64ced37a5116f8bbc665194512fab8695f61659a01e8eb858145a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/short/layout-prts.png",
+          "sha256": "b375d2595fbf64f384f3ed663d2dc5f0d84360f285a754f17c21bb637d735b31",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/attack/after/result.json",
+          "sha256": "036dc98ce8f84f564b38775c7c2fb5c71f53f346c332c0ceafd3ca58260f050d",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/multitouch/short/result.json",
+          "sha256": "439e20f57bf7ed76ac4da21ce727d0cb5fb9df8ce640bffc2435785fff8d7662",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/attack/after/740x360-prts.png",
+          "sha256": "ea4770711dd6a5eed2f7fe0fc3d2edcc7ee5abafa66d5f2a083ea81ee2520553",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/scale-and-overlap/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "已逐主题审查正常购买后的战斗界面和普攻键。装备栏位于右侧技能区，和普攻、技能、回城及召唤师按钮之间留有间隔。三尺寸剑图与文字分别对准圆心。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/phone/result.json",
+          "sha256": "f85fad1e05af85f43ee5e246879e8ae8bedd57cecc260b334e809d99800f096a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/phone/layout-industrial.png",
+          "sha256": "bfc120fd8c895031df44f905c0e6567e6b3bbd2b002240be6ef6a8764ece9af9",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/short/result.json",
+          "sha256": "a69c99e7ece64ced37a5116f8bbc665194512fab8695f61659a01e8eb858145a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/short/layout-industrial.png",
+          "sha256": "9151d7d91a63f72db46434eee8435944af3aa6c45c3d846ca37a35476e99dc29",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/attack/after/result.json",
+          "sha256": "036dc98ce8f84f564b38775c7c2fb5c71f53f346c332c0ceafd3ca58260f050d",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/multitouch/short/result.json",
+          "sha256": "439e20f57bf7ed76ac4da21ce727d0cb5fb9df8ce640bffc2435785fff8d7662",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/attack/after/740x360-industrial.png",
+          "sha256": "baf2dfd254a0a543b0e3032ed0b77a676732e0bf2002adf49eab3371d7463d36",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/scale-and-overlap/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "已逐主题审查正常购买后的战斗界面和普攻键。装备栏位于右侧技能区，和普攻、技能、回城及召唤师按钮之间留有间隔。三尺寸剑图与文字分别对准圆心。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/phone/result.json",
+          "sha256": "f85fad1e05af85f43ee5e246879e8ae8bedd57cecc260b334e809d99800f096a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/phone/layout-champion.png",
+          "sha256": "b1dffa53f63c94e6ba2f27fd076b3e521e3a0697c186c966598fa1e9ccb76382",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/short/result.json",
+          "sha256": "a69c99e7ece64ced37a5116f8bbc665194512fab8695f61659a01e8eb858145a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/short/layout-champion.png",
+          "sha256": "dd50d0cc30ac4332577241f0ece277729f3af3094e0cb4a1906337ef79cb96e1",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/attack/after/result.json",
+          "sha256": "036dc98ce8f84f564b38775c7c2fb5c71f53f346c332c0ceafd3ca58260f050d",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/multitouch/short/result.json",
+          "sha256": "439e20f57bf7ed76ac4da21ce727d0cb5fb9df8ce640bffc2435785fff8d7662",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/attack/after/740x360-champion.png",
+          "sha256": "b234814fd1aa3ad2365424a4497f797efe10872604385b9a698534ebf6a11f3b",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/keyboard-and-touch/pc/prts",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/pc/result.json",
+          "sha256": "c05b436939580361d10988b204122e36a8a9191f86eadaad302ee3787fd3607c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/pc/layout-prts.png",
+          "sha256": "442c262d8b1f551ef0ebe4d87813a718f2bd8a7c0d81aefa6baa747c4cefb75a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/keyboard-and-touch/pc/industrial",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/pc/result.json",
+          "sha256": "c05b436939580361d10988b204122e36a8a9191f86eadaad302ee3787fd3607c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/pc/layout-industrial.png",
+          "sha256": "82c1750e9329b40e5212722a90697a9939fd1e831648a6b591cdc5ee278f14d5",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/keyboard-and-touch/pc/champion",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/pc/result.json",
+          "sha256": "c05b436939580361d10988b204122e36a8a9191f86eadaad302ee3787fd3607c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/pc/layout-champion.png",
+          "sha256": "fa55b5bd3b4e2126de4faea8b6e02c2e90fa84c1c6ebbd0d43ea6feea707ed8d",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/keyboard-and-touch/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/phone/result.json",
+          "sha256": "f85fad1e05af85f43ee5e246879e8ae8bedd57cecc260b334e809d99800f096a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/phone/layout-prts.png",
+          "sha256": "e8315a9e3630625fe84b68a0084dd3dc220f367565306e370faedd34aeedf793",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/short/result.json",
+          "sha256": "a69c99e7ece64ced37a5116f8bbc665194512fab8695f61659a01e8eb858145a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/short/layout-prts.png",
+          "sha256": "b375d2595fbf64f384f3ed663d2dc5f0d84360f285a754f17c21bb637d735b31",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/attack/after/result.json",
+          "sha256": "036dc98ce8f84f564b38775c7c2fb5c71f53f346c332c0ceafd3ca58260f050d",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/multitouch/short/result.json",
+          "sha256": "439e20f57bf7ed76ac4da21ce727d0cb5fb9df8ce640bffc2435785fff8d7662",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/attack/after/740x360-prts.png",
+          "sha256": "ea4770711dd6a5eed2f7fe0fc3d2edcc7ee5abafa66d5f2a083ea81ee2520553",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/keyboard-and-touch/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/phone/result.json",
+          "sha256": "f85fad1e05af85f43ee5e246879e8ae8bedd57cecc260b334e809d99800f096a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/phone/layout-industrial.png",
+          "sha256": "bfc120fd8c895031df44f905c0e6567e6b3bbd2b002240be6ef6a8764ece9af9",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/short/result.json",
+          "sha256": "a69c99e7ece64ced37a5116f8bbc665194512fab8695f61659a01e8eb858145a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/short/layout-industrial.png",
+          "sha256": "9151d7d91a63f72db46434eee8435944af3aa6c45c3d846ca37a35476e99dc29",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/attack/after/result.json",
+          "sha256": "036dc98ce8f84f564b38775c7c2fb5c71f53f346c332c0ceafd3ca58260f050d",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/multitouch/short/result.json",
+          "sha256": "439e20f57bf7ed76ac4da21ce727d0cb5fb9df8ce640bffc2435785fff8d7662",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/attack/after/740x360-industrial.png",
+          "sha256": "baf2dfd254a0a543b0e3032ed0b77a676732e0bf2002adf49eab3371d7463d36",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/equipment-panel/keyboard-and-touch/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "equipment-panel",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/phone/result.json",
+          "sha256": "f85fad1e05af85f43ee5e246879e8ae8bedd57cecc260b334e809d99800f096a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/phone/layout-champion.png",
+          "sha256": "b1dffa53f63c94e6ba2f27fd076b3e521e3a0697c186c966598fa1e9ccb76382",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/short/result.json",
+          "sha256": "a69c99e7ece64ced37a5116f8bbc665194512fab8695f61659a01e8eb858145a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/short/layout-champion.png",
+          "sha256": "dd50d0cc30ac4332577241f0ece277729f3af3094e0cb4a1906337ef79cb96e1",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/attack/after/result.json",
+          "sha256": "036dc98ce8f84f564b38775c7c2fb5c71f53f346c332c0ceafd3ca58260f050d",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/multitouch/short/result.json",
+          "sha256": "439e20f57bf7ed76ac4da21ce727d0cb5fb9df8ce640bffc2435785fff8d7662",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/attack/after/740x360-champion.png",
+          "sha256": "b234814fd1aa3ad2365424a4497f797efe10872604385b9a698534ebf6a11f3b",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "施放金身时使用者位置出现金色闪光，装备槽显示冷却。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/effect-phases/pc/result.json",
+          "sha256": "50c635f9a4045616070ce6b75023b0f24dbe58e482ac649e920121626ec16519",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/pc/result.json",
+          "sha256": "c05b436939580361d10988b204122e36a8a9191f86eadaad302ee3787fd3607c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/feedback-rules.json",
+          "sha256": "875ebd47b750ac49bec2fecf6855ebfd5319474bb8972309516dc95685f22e82",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/pc/stasis.png",
+          "sha256": "d7d2d695cc711bff65ab79c29f5330f9325596443a53102f9633b1d699a0ba14",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "施放金身时使用者位置出现金色闪光，装备槽显示冷却。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/effect-phases/phone/result.json",
+          "sha256": "1e933764fa5b61ca1eb7af9d0d515f63ef02fb8c3d84637580a8f2997fd33d19",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/phone/result.json",
+          "sha256": "f85fad1e05af85f43ee5e246879e8ae8bedd57cecc260b334e809d99800f096a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/feedback-rules.json",
+          "sha256": "875ebd47b750ac49bec2fecf6855ebfd5319474bb8972309516dc95685f22e82",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/browser/phone/stasis.png",
+          "sha256": "e896634b2532810f007c2756638e1775129911cd46dc8a2da197be2be3d75af1",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "橙色连线从使用者延伸到指定敌人，目标脚下出现落点。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/effect-phases/pc/result.json",
+          "sha256": "50c635f9a4045616070ce6b75023b0f24dbe58e482ac649e920121626ec16519",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/pc/result.json",
+          "sha256": "c05b436939580361d10988b204122e36a8a9191f86eadaad302ee3787fd3607c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/feedback-rules.json",
+          "sha256": "875ebd47b750ac49bec2fecf6855ebfd5319474bb8972309516dc95685f22e82",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/effect-phases/pc/gunblade-beam.png",
+          "sha256": "53baed5f3a5a8c1b2f15a439b7cf87567f015057ad43cac6fafd66e52ce94b4d",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "橙色连线从使用者延伸到指定敌人，目标脚下出现落点。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/effect-phases/phone/result.json",
+          "sha256": "1e933764fa5b61ca1eb7af9d0d515f63ef02fb8c3d84637580a8f2997fd33d19",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/phone/result.json",
+          "sha256": "f85fad1e05af85f43ee5e246879e8ae8bedd57cecc260b334e809d99800f096a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/feedback-rules.json",
+          "sha256": "875ebd47b750ac49bec2fecf6855ebfd5319474bb8972309516dc95685f22e82",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/effect-phases/phone/gunblade-beam.png",
+          "sha256": "86061d9fac53c09fcf3574c9700b731342313f30d4d45f382cb1763c40c7d861",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "救赎在友军脚下生成治疗环，治疗数字与落点同时出现。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/effect-phases/pc/result.json",
+          "sha256": "50c635f9a4045616070ce6b75023b0f24dbe58e482ac649e920121626ec16519",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/pc/result.json",
+          "sha256": "c05b436939580361d10988b204122e36a8a9191f86eadaad302ee3787fd3607c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/feedback-rules.json",
+          "sha256": "875ebd47b750ac49bec2fecf6855ebfd5319474bb8972309516dc95685f22e82",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/effect-phases/pc/redemption-impact.png",
+          "sha256": "9fc53a3bbb3e7a4a99e5f54f3e88e1575dee0aa2f4a92fff9f2e53c1e0e69ca8",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "救赎在友军脚下生成治疗环，治疗数字与落点同时出现。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/effect-phases/phone/result.json",
+          "sha256": "1e933764fa5b61ca1eb7af9d0d515f63ef02fb8c3d84637580a8f2997fd33d19",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/phone/result.json",
+          "sha256": "f85fad1e05af85f43ee5e246879e8ae8bedd57cecc260b334e809d99800f096a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/feedback-rules.json",
+          "sha256": "875ebd47b750ac49bec2fecf6855ebfd5319474bb8972309516dc95685f22e82",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/effect-phases/phone/redemption-impact.png",
+          "sha256": "d40cee0cce81b945324a542aa494bd88192674d9666fb583e2f02b25a844be8e",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "地面范围沿目标投影展开，预警对应稍后落地与治疗的坐标。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/effect-phases/pc/result.json",
+          "sha256": "50c635f9a4045616070ce6b75023b0f24dbe58e482ac649e920121626ec16519",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/pc/result.json",
+          "sha256": "c05b436939580361d10988b204122e36a8a9191f86eadaad302ee3787fd3607c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/feedback-rules.json",
+          "sha256": "875ebd47b750ac49bec2fecf6855ebfd5319474bb8972309516dc95685f22e82",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/effect-phases/pc/redemption-warning.png",
+          "sha256": "1f9a8ee3ac051808628f08fb48f666036b2e4ecb75460f94bbead2f7a610932c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "地面范围沿目标投影展开，预警对应稍后落地与治疗的坐标。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/effect-phases/phone/result.json",
+          "sha256": "1e933764fa5b61ca1eb7af9d0d515f63ef02fb8c3d84637580a8f2997fd33d19",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/phone/result.json",
+          "sha256": "f85fad1e05af85f43ee5e246879e8ae8bedd57cecc260b334e809d99800f096a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/feedback-rules.json",
+          "sha256": "875ebd47b750ac49bec2fecf6855ebfd5319474bb8972309516dc95685f22e82",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/effect-phases/phone/redemption-warning.png",
+          "sha256": "36ae87af9a8604d34bd0fb14df6edd3eae23503dec72ad4fcadc2fa93be0d3db",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "audio",
+        "note": "逐项对照实际接入播放总线后的 32 个装备施放声和救赎落地声与 16 份原始音源的波形、增益、起音和重复事件。实际输出非静音、未削波，音源匹配。此项为数字声音的核对，不包含设备扬声器听感。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/effect-phases/pc/result.json",
+          "sha256": "50c635f9a4045616070ce6b75023b0f24dbe58e482ac649e920121626ec16519",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/pc/result.json",
+          "sha256": "c05b436939580361d10988b204122e36a8a9191f86eadaad302ee3787fd3607c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/feedback-rules.json",
+          "sha256": "875ebd47b750ac49bec2fecf6855ebfd5319474bb8972309516dc95685f22e82",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/audio/pc/audio-review.json",
+          "sha256": "ddef4aa4cf52f29b67ceba4d0f9433a0bd32ac355c58425b111e97498d637e53",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/audio/pc/result.json",
+          "sha256": "4e18471e09603b59a20ea8901f9793f4ded81324fcfba1612bbf4104f4746e91",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/audio/pc/audio-review.png",
+          "sha256": "1a494d4aa0f09b2f46db696f1285a19af740335d46bcbcf8f9660ed1045ab512",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_2003-potion.wav",
+          "sha256": "36be93b2765091216ade4eaef6c75c643362d90498375900fce496d273d3c050",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_2031-refill.wav",
+          "sha256": "36be93b2765091216ade4eaef6c75c643362d90498375900fce496d273d3c050",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_2065-rally.wav",
+          "sha256": "6049be05d0925dca03586d16430d77cb566fe5350d8ad8a323b8ab25c22cbe6e",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_2138-ironElixir.wav",
+          "sha256": "d7c7b9e2e102987026fffcbc0742e80ba31f6fd9f7cfc0aa1550e977af1d7940",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_2139-artsElixir.wav",
+          "sha256": "10310082af3cd7795fc3bb833f45acd04c103b2125ea99d9b43969a3d7ec67a3",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_2140-wrathElixir.wav",
+          "sha256": "09adf550042995b47e67bb91e23eb9755fd9f4b7f88fd1d33c2bcec88a24664c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_2420-stasis.wav",
+          "sha256": "d7c7b9e2e102987026fffcbc0742e80ba31f6fd9f7cfc0aa1550e977af1d7940",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_2522-actualize.wav",
+          "sha256": "c7c8b544e0a4ff9bedd4cdcfc12f0babe2e92a23fe6ee686e9f6b8ca3130b759",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3074-ravenous.wav",
+          "sha256": "abe6001dbb28c4cd9a9f9dc026b5d7f90cd3dbd7df3addb7b004a62a1a63c13c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3077-tiamat.wav",
+          "sha256": "690d052a5b27d2fb3a0bcdc916429af41e5f5eac8edc8b1c9db3a99e7b1267e3",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3107-redemption.wav",
+          "sha256": "3bf8cb4bba780180a01e68bcc2cbabe63b22ff155ad436aaf86202dd21b5fec2",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3109-vow.wav",
+          "sha256": "3418e6575b5558cc882038b990ee677b04598ae5a49b81a9e16e34aeefaa05ea",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3139-cleanse.wav",
+          "sha256": "5f5568a3255a3ed981e0811705d9cb4ac6da90dab64b4c37033d077cdd91b69b",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3140-cleanse.wav",
+          "sha256": "5f5568a3255a3ed981e0811705d9cb4ac6da90dab64b4c37033d077cdd91b69b",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3142-ghostblade.wav",
+          "sha256": "6049be05d0925dca03586d16430d77cb566fe5350d8ad8a323b8ab25c22cbe6e",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3143-randuin.wav",
+          "sha256": "d0fd96e10d6a4cfcc8597f93f0582f99ad08636ac40ebbf9de967424d751df2b",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3146-gunblade.wav",
+          "sha256": "014a265f248579618e254e66c3dd6144d313af0c4d428e79a7b9a2395145a4a2",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3152-rocket.wav",
+          "sha256": "c5e44fd202b7ed808955f56245d8ce4bea7627a41b4c9210bb82519de1c39ee5",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3157-stasis.wav",
+          "sha256": "d7c7b9e2e102987026fffcbc0742e80ba31f6fd9f7cfc0aa1550e977af1d7940",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3190-locket.wav",
+          "sha256": "d7c7b9e2e102987026fffcbc0742e80ba31f6fd9f7cfc0aa1550e977af1d7940",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3222-mikael.wav",
+          "sha256": "f6c1ff7c271a742b6d6f874f46903560fe262051420a742240057a5e7137f6dc",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3748-titanic.wav",
+          "sha256": "09adf550042995b47e67bb91e23eb9755fd9f4b7f88fd1d33c2bcec88a24664c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3865-supportWard.wav",
+          "sha256": "a578d829b36f94581a19c38173d95e9fcdaec49245ef2e4a6cf1ff27ae53faff",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3866-supportWard.wav",
+          "sha256": "a578d829b36f94581a19c38173d95e9fcdaec49245ef2e4a6cf1ff27ae53faff",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3867-supportWard.wav",
+          "sha256": "3bc6986badbbae8d2006a8b28c73128d182e34af9f89040acc519cc9c0dde8b5",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3869-supportWard.wav",
+          "sha256": "a578d829b36f94581a19c38173d95e9fcdaec49245ef2e4a6cf1ff27ae53faff",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3870-supportWard.wav",
+          "sha256": "a578d829b36f94581a19c38173d95e9fcdaec49245ef2e4a6cf1ff27ae53faff",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3871-supportWard.wav",
+          "sha256": "a578d829b36f94581a19c38173d95e9fcdaec49245ef2e4a6cf1ff27ae53faff",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3876-supportWard.wav",
+          "sha256": "abe6159e4d6128a00770f7890f71605b33dd7e2cbc335618aa43f59995b21c10",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3877-supportWard.wav",
+          "sha256": "a578d829b36f94581a19c38173d95e9fcdaec49245ef2e4a6cf1ff27ae53faff",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_6631-stride.wav",
+          "sha256": "447573f15355a6c0eef2ba113fe3b386ce4d19bd52661716f6a09eafcab49c5d",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_6698-profane.wav",
+          "sha256": "12d575ebb3b85db52f03f09f06496857a69bc2b1e6373783f21d15bc722065e7",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/pc/arena_3107-healArea.wav",
+          "sha256": "f6c1ff7c271a742b6d6f874f46903560fe262051420a742240057a5e7137f6dc",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "audio",
+        "note": "逐项对照实际接入播放总线后的 32 个装备施放声和救赎落地声与 16 份原始音源的波形、增益、起音和重复事件。实际输出非静音、未削波，音源匹配。此项为数字声音的核对，不包含设备扬声器听感。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/effect-phases/phone/result.json",
+          "sha256": "1e933764fa5b61ca1eb7af9d0d515f63ef02fb8c3d84637580a8f2997fd33d19",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/phone/result.json",
+          "sha256": "f85fad1e05af85f43ee5e246879e8ae8bedd57cecc260b334e809d99800f096a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/feedback-rules.json",
+          "sha256": "875ebd47b750ac49bec2fecf6855ebfd5319474bb8972309516dc95685f22e82",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/audio/phone/audio-review.json",
+          "sha256": "a4be09352e8b08688cbebbf5d25bba9548937cce614d7e0e99e42bb9f0dc62a3",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/audio/phone/result.json",
+          "sha256": "656868f4ea7c208bb2e3aacf01dce5d2130306857234bc7ab2920a8f721eed6a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "image",
+          "path": "reports/release212/audio/phone/audio-review.png",
+          "sha256": "08587d83c4abe93b0fd5bd62251de09df9d5947699f55089dcc1742e5e51fab0",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_2003-potion.wav",
+          "sha256": "36be93b2765091216ade4eaef6c75c643362d90498375900fce496d273d3c050",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_2031-refill.wav",
+          "sha256": "36be93b2765091216ade4eaef6c75c643362d90498375900fce496d273d3c050",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_2065-rally.wav",
+          "sha256": "6049be05d0925dca03586d16430d77cb566fe5350d8ad8a323b8ab25c22cbe6e",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_2138-ironElixir.wav",
+          "sha256": "d7c7b9e2e102987026fffcbc0742e80ba31f6fd9f7cfc0aa1550e977af1d7940",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_2139-artsElixir.wav",
+          "sha256": "10310082af3cd7795fc3bb833f45acd04c103b2125ea99d9b43969a3d7ec67a3",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_2140-wrathElixir.wav",
+          "sha256": "09adf550042995b47e67bb91e23eb9755fd9f4b7f88fd1d33c2bcec88a24664c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_2420-stasis.wav",
+          "sha256": "d7c7b9e2e102987026fffcbc0742e80ba31f6fd9f7cfc0aa1550e977af1d7940",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_2522-actualize.wav",
+          "sha256": "c7c8b544e0a4ff9bedd4cdcfc12f0babe2e92a23fe6ee686e9f6b8ca3130b759",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3074-ravenous.wav",
+          "sha256": "690d052a5b27d2fb3a0bcdc916429af41e5f5eac8edc8b1c9db3a99e7b1267e3",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3077-tiamat.wav",
+          "sha256": "690d052a5b27d2fb3a0bcdc916429af41e5f5eac8edc8b1c9db3a99e7b1267e3",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3107-redemption.wav",
+          "sha256": "3bf8cb4bba780180a01e68bcc2cbabe63b22ff155ad436aaf86202dd21b5fec2",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3109-vow.wav",
+          "sha256": "3418e6575b5558cc882038b990ee677b04598ae5a49b81a9e16e34aeefaa05ea",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3139-cleanse.wav",
+          "sha256": "5f5568a3255a3ed981e0811705d9cb4ac6da90dab64b4c37033d077cdd91b69b",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3140-cleanse.wav",
+          "sha256": "5f5568a3255a3ed981e0811705d9cb4ac6da90dab64b4c37033d077cdd91b69b",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3142-ghostblade.wav",
+          "sha256": "6049be05d0925dca03586d16430d77cb566fe5350d8ad8a323b8ab25c22cbe6e",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3143-randuin.wav",
+          "sha256": "d0fd96e10d6a4cfcc8597f93f0582f99ad08636ac40ebbf9de967424d751df2b",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3146-gunblade.wav",
+          "sha256": "014a265f248579618e254e66c3dd6144d313af0c4d428e79a7b9a2395145a4a2",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3152-rocket.wav",
+          "sha256": "c5e44fd202b7ed808955f56245d8ce4bea7627a41b4c9210bb82519de1c39ee5",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3157-stasis.wav",
+          "sha256": "d7c7b9e2e102987026fffcbc0742e80ba31f6fd9f7cfc0aa1550e977af1d7940",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3190-locket.wav",
+          "sha256": "d7c7b9e2e102987026fffcbc0742e80ba31f6fd9f7cfc0aa1550e977af1d7940",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3222-mikael.wav",
+          "sha256": "f6c1ff7c271a742b6d6f874f46903560fe262051420a742240057a5e7137f6dc",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3748-titanic.wav",
+          "sha256": "09adf550042995b47e67bb91e23eb9755fd9f4b7f88fd1d33c2bcec88a24664c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3865-supportWard.wav",
+          "sha256": "a578d829b36f94581a19c38173d95e9fcdaec49245ef2e4a6cf1ff27ae53faff",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3866-supportWard.wav",
+          "sha256": "a578d829b36f94581a19c38173d95e9fcdaec49245ef2e4a6cf1ff27ae53faff",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3867-supportWard.wav",
+          "sha256": "a578d829b36f94581a19c38173d95e9fcdaec49245ef2e4a6cf1ff27ae53faff",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3869-supportWard.wav",
+          "sha256": "a578d829b36f94581a19c38173d95e9fcdaec49245ef2e4a6cf1ff27ae53faff",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3870-supportWard.wav",
+          "sha256": "a578d829b36f94581a19c38173d95e9fcdaec49245ef2e4a6cf1ff27ae53faff",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3871-supportWard.wav",
+          "sha256": "a578d829b36f94581a19c38173d95e9fcdaec49245ef2e4a6cf1ff27ae53faff",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3876-supportWard.wav",
+          "sha256": "a578d829b36f94581a19c38173d95e9fcdaec49245ef2e4a6cf1ff27ae53faff",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3877-supportWard.wav",
+          "sha256": "a578d829b36f94581a19c38173d95e9fcdaec49245ef2e4a6cf1ff27ae53faff",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_6631-stride.wav",
+          "sha256": "447573f15355a6c0eef2ba113fe3b386ce4d19bd52661716f6a09eafcab49c5d",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_6698-profane.wav",
+          "sha256": "12d575ebb3b85db52f03f09f06496857a69bc2b1e6373783f21d15bc722065e7",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "audio",
+          "path": "reports/release212/audio/phone/arena_3107-healArea.wav",
+          "sha256": "f6c1ff7c271a742b6d6f874f46903560fe262051420a742240057a5e7137f6dc",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "keyboard and mouse"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/effect-phases/pc/result.json",
+          "sha256": "50c635f9a4045616070ce6b75023b0f24dbe58e482ac649e920121626ec16519",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/pc/result.json",
+          "sha256": "c05b436939580361d10988b204122e36a8a9191f86eadaad302ee3787fd3607c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/feedback-rules.json",
+          "sha256": "875ebd47b750ac49bec2fecf6855ebfd5319474bb8972309516dc95685f22e82",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/equipment-feedback/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "equipment-feedback",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software",
+        "browser": "Microsoft Edge / SwiftShader",
+        "input": "emulated touch"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/effect-phases/phone/result.json",
+          "sha256": "1e933764fa5b61ca1eb7af9d0d515f63ef02fb8c3d84637580a8f2997fd33d19",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/browser/phone/result.json",
+          "sha256": "f85fad1e05af85f43ee5e246879e8ae8bedd57cecc260b334e809d99800f096a",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/feedback-rules.json",
+          "sha256": "875ebd47b750ac49bec2fecf6855ebfd5319474bb8972309516dc95685f22e82",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "rules/equipment-events/server-core/logic/default",
+      "category": "rules",
+      "target": "equipment-events",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/equipment-rules.json",
+          "sha256": "09e9b41b5641ca03e67a5ee14792fa0e5b224bb6b02a5d38e30e3377b0ab3b2d",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/equipment-level.json",
+          "sha256": "0568922a68a5dde1bf771fa06d794c1728cd611e415f351db50c1cb6027858c4",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/feedback-rules.json",
+          "sha256": "875ebd47b750ac49bec2fecf6855ebfd5319474bb8972309516dc95685f22e82",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/network/result.json",
+          "sha256": "8f1059d9d22f536565ac055f919b1d556879d1970ffa9f62e67ea6e071faab4c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "rules/equipment-events/embedded-core/logic/default",
+      "category": "rules",
+      "target": "equipment-events",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/equipment-rules.json",
+          "sha256": "09e9b41b5641ca03e67a5ee14792fa0e5b224bb6b02a5d38e30e3377b0ab3b2d",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/equipment-level.json",
+          "sha256": "0568922a68a5dde1bf771fa06d794c1728cd611e415f351db50c1cb6027858c4",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/feedback-rules.json",
+          "sha256": "875ebd47b750ac49bec2fecf6855ebfd5319474bb8972309516dc95685f22e82",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "rules/equipment-events/rank-growth/logic/default",
+      "category": "rules",
+      "target": "equipment-events",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/equipment-rules.json",
+          "sha256": "09e9b41b5641ca03e67a5ee14792fa0e5b224bb6b02a5d38e30e3377b0ab3b2d",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/equipment-level.json",
+          "sha256": "0568922a68a5dde1bf771fa06d794c1728cd611e415f351db50c1cb6027858c4",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/feedback-rules.json",
+          "sha256": "875ebd47b750ac49bec2fecf6855ebfd5319474bb8972309516dc95685f22e82",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "rules/equipment-events/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "equipment-events",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/equipment-rules.json",
+          "sha256": "09e9b41b5641ca03e67a5ee14792fa0e5b224bb6b02a5d38e30e3377b0ab3b2d",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/equipment-level.json",
+          "sha256": "0568922a68a5dde1bf771fa06d794c1728cd611e415f351db50c1cb6027858c4",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/feedback-rules.json",
+          "sha256": "875ebd47b750ac49bec2fecf6855ebfd5319474bb8972309516dc95685f22e82",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/network/result.json",
+          "sha256": "8f1059d9d22f536565ac055f919b1d556879d1970ffa9f62e67ea6e071faab4c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "platform/pc/native-source/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "platform"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/pc/native-source.json",
+          "sha256": "75ccfcfed8485d8e116e591bc214dea491c501dfda09aeb29281dfd3475ab794",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "platform/pc/package-integrity/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "deliver",
+      "status": "passed",
+      "environment": {
+        "device": "platform",
+        "platform": "pc"
+      },
+      "evidence": [
+        {
+          "path": "reports/release212/pc/proof.json",
+          "sha256": "bb3ab75657d71d845e03f87d076bc834bc4be5c8ef05f7ed18f1bcfd1612c5bd",
+          "kind": "report",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "path": "reports/release212/pc/normal-entry.json",
+          "sha256": "82e056fa9ae518dd1abe43699ea13ff0c15256c0e1af9917db77c74935e0fd54",
+          "kind": "report",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "platform/android/native-source/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "platform"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/android/native-source.json",
+          "sha256": "731a682ffac15b549e74c75707c6b263f611dc5efc1820dda324aa220efbcca9",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "platform/android/package-integrity/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "deliver",
+      "status": "passed",
+      "environment": {
+        "device": "platform",
+        "platform": "android"
+      },
+      "evidence": [
+        {
+          "path": "reports/release212/android/apk-integrity.json",
+          "sha256": "c6340ad93db977add69db6689ee6f3c3873f65abb619ae9c9f44c95d24cf34a6",
+          "kind": "report",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "path": "reports/release212/android/apk-touch-entry.json",
+          "sha256": "cf5f0172082b3ee20f65d218d3c6d99ae189f92b038a7ad450ca437c070c6fd3",
+          "kind": "report",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    },
+    {
+      "id": "docs/old-build-cleanup/links-and-state/node/default",
+      "category": "docs",
+      "target": "old-build-cleanup",
+      "surface": "links-and-state",
+      "device": "node",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "node"
+      },
+      "evidence": [
+        {
+          "kind": "report",
+          "path": "reports/release212/assembly.json",
+          "sha256": "dc1ce84216472b6a86db29ba7ecc72d02afefdefa0fff9732fc22da8bc60dc8c",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "kind": "report",
+          "path": "reports/release212/cleanup-scope.json",
+          "sha256": "11570527eb9e5277a9b8a13eb4fb1bcfeba0fdb2c9c3f8b6eb663ee2832dfb42",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        },
+        {
+          "path": "reports/release212/cleanup.json",
+          "sha256": "a215f20c1740cea4d1a38c26a4a06a3ba24a069ea9d1b843ae11b68add8b0887",
+          "kind": "report",
+          "runtimeSHA256": "bec5d6f69d3f3f1b3a4b41aba4e53fb9aa41b4f77f6da5273d19a55849c1467d"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "电脑与手机测试使用 Edge 与软件渲染，手机为触控模拟；硬件帧率、实体扬声器听感和公网体验未在本项实测。",
+    "音频审查使用对局实际输出的全量录音与原版音源进行时域比较，未进行主观音色评分。"
+  ],
+  "approvedAt": "2026-11-26T16:16:42.360Z"
+}

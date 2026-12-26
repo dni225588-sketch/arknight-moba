@@ -117,7 +117,20 @@ function probeCity187(options){
       must(terraces.length===2&&terraces.every(o=>!o.visible),'old exterior maintenance terraces are still floating outside the wall');
       must(CITY_BOARD188.enabled.value===1&&CITY_BOARD188.texture===CITY187.textures.get('boardKeep188'),'board shader mask is disabled or duplicated');
       must(FOG.mesh?.material?.userData.board188Clip?.compiled,'real scene fog shader does not respect the wall edge');
-      for(const name of board.clippedMeshes){const mesh=root.getObjectByName(name);for(const m of Array.isArray(mesh.material)?mesh.material:[mesh.material])must(m.userData.board188Clip?.compiled,'actual floor shader did not compile with edging: '+name);}
+      // Multiple disconnected river meshes share a name but have distinct
+      // material instances. Off-camera meshes have not necessarily compiled;
+      // render every actual clipped mesh once rather than checking only the
+      // first same-named object returned by getObjectByName(). Restore all
+      // flags afterwards so the diagnostic does not alter the gameplay view.
+      const names=new Set(board.clippedMeshes),clipped=[];
+      root.traverse(o=>{if(o.isMesh&&o.userData.board188Clip&&names.has(o.name))clipped.push(o);});
+      must(clipped.length===board.clippedMeshes.length,'board clipped mesh inventory differs');
+      const previous=clipped.map(o=>({o,visible:o.visible,frustumCulled:o.frustumCulled}));
+      try{
+        for(const {o} of previous){o.visible=true;o.frustumCulled=false;}
+        renderer.render(scene,camera);
+        for(const mesh of clipped)for(const m of Array.isArray(mesh.material)?mesh.material:[mesh.material])must(m.userData.board188Clip?.compiled,'actual floor shader did not compile with edging: '+mesh.name);
+      }finally{for(const row of previous){row.o.visible=row.visible;row.o.frustumCulled=row.frustumCulled;}}
       owned.add(floor.geometry);
     }
   }else{
@@ -127,7 +140,14 @@ function probeCity187(options){
     const grass=result.grass,active=GRASS188.active;
     must(grass.emptyBrushes===0&&grass.perBrush.length===39,'a functional brush has no visible leaves');
     must(grass.drawCalls===2&&grass.visibilityChanged===false&&grass.collisionChanged===false,'grass changed draw budget or functional region');
-    must(grass.clumps===(options.expectedMobile?702:808)&&active.mesh.count===grass.clumps*2,'actual grass density differs from reviewed PC/mobile branches');
+    // Compare the active GPU instances against the plan for the actual map;
+    // 188 and denser 199 profiles both remain valid. Bounds against the
+    // separately counted 178 baseline catch excessive density or regressions
+    // without assuming this particular map always contains 702/808 clumps.
+    const dense=grass.heightFactor===1.25,legacy=grass.heightFactor===1.15;
+    const plan=grassPlan188(!!options.expectedMobile),ratio=grass.clumps/Math.max(1,plan.baseline);
+    const minRatio=dense?(options.expectedMobile?1.5:1.8):(options.expectedMobile?1.2:1.35);
+    must((dense||legacy)&&grass.clumps===plan.spots.length&&grass.baselineClumps===plan.baseline&&ratio>=minRatio&&ratio<=2.3&&active.mesh.count===grass.clumps*2&&grass.triangles===grass.clumps*4&&grass.perBrush.reduce((sum,b)=>sum+b.clumps,0)===grass.clumps,'actual grass plan, geometry or reviewed density budget differs');
     must(grass.alphaTest===.16&&!active.mesh.frustumCulled,'grass leaf silhouette or safe instanced culling differs');
     for(const k of ['texture','geometry','material','floorMaterial'])shared.add(GRASS188.shared[k]);
     if(GRASS188.floor)shared.add(GRASS188.floor.geometry);

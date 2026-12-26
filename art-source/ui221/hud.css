@@ -1,0 +1,181 @@
+/* UI-221-02. Décor only. The live colors of the vital bars, level pips,
+   cooldowns and evolution prompts remain owned by the combat controller. */
+html.ui221{
+  --hud-glass:linear-gradient(112deg,rgba(21,42,52,.96),rgba(7,19,26,.93));
+  --hud-stroke:1px solid #89b3bc66;
+  --hud-shadow:0 4px 14px #04121d47;
+}
+html.ui221 :is(#combatDock,#tacticalTop,#tacticalRoster163,#matchSummary,#skillTooltip,#costDock147,#mobileControls149o){
+  font-family:var(--u-font);
+  font-variant-numeric:tabular-nums;
+}
+/* The dock uses only its original safe rectangle. No additional HUD layers. */
+html.ui221:not(.mobile149o) #combatDock.playerHud194{
+  color:var(--u-ink)!important;
+  border:var(--hud-stroke)!important;
+  border-top:2px solid var(--u-accent)!important;
+  border-radius:4px!important;
+  background:linear-gradient(115deg,#49737d27,transparent 29%),var(--hud-glass)!important;
+  box-shadow:inset 0 1px 0 #0a151d, var(--hud-shadow)!important;
+  backdrop-filter:none!important;
+}
+html.ui221 #combatDock.playerHud194 .dockIdentity .portraitHud148{
+  border:1px solid var(--u-gold)!important;
+  background:#183240!important;
+  border-radius:2px!important;
+}
+html.ui221 #combatDock.playerHud194 #dockName{color:var(--u-ink)!important;font-weight:750!important;letter-spacing:.02em}
+html.ui221 #combatDock.playerHud194 #dockRole{color:var(--u-sub)!important}
+html.ui221 #combatDock.playerHud194 #dockLevel{
+  background:#122630!important;border:1px solid #d9bb8266!important;color:var(--u-gold)!important;
+  font-weight:700!important;border-radius:2px!important;
+}
+html.ui221 #combatDock.playerHud194 .vital{border-radius:2px!important;background:#050f17!important;box-shadow:inset 0 0 0 1px #c9e0f227!important}
+html.ui221 #combatDock.playerHud194 .vital i{background-image:linear-gradient(180deg,#ffffff26 0,#00000005 40%,#051f2929 100%)!important}
+html.ui221 #combatDock.playerHud194 .vital span{color:white!important;font-weight:750!important;text-shadow:0 1px 2px #091624,0 0 3px #091624!important}
+html.ui221 #combatDock.playerHud194 :is(#dockGold,#dockPoints){color:var(--u-gold)!important}
+html.ui221 #combatDock.playerHud194 #experienceText{color:var(--u-sub)!important}
+html.ui221 #combatDock.playerHud194 #experienceTrack{background:#2a4551!important}
+html.ui221 #combatDock.playerHud194 #experienceFill{background:var(--u-gold)!important}
+html.ui221 #combatDock.playerHud194 #passiveLearn:not(:disabled){
+  color:#12212b!important;background:var(--u-gold)!important;border-color:#ffedbe!important;border-radius:2px!important;font-weight:700!important
+}
+html.ui221 :is(#combatDock,#playerMobileResources194) .playerResource194 .playerResourceLabel194{color:#d5eee8!important}
+html.ui221 :is(#combatDock,#playerMobileResources194) .playerResource194 output{color:var(--u-gold)!important}
+@media(min-height:680px) and (min-width:1060px){
+  html.ui221:not(.mobile149o) #combatDock.playerHud194 #dockName{font-size:14px!important}
+  html.ui221:not(.mobile149o) #combatDock.playerHud194 #dockRole{font-size:10px!important}
+  html.ui221:not(.mobile149o) #combatDock.playerHud194 .vital{height:13px!important}
+  html.ui221:not(.mobile149o) #combatDock.playerHud194 .vital span{font-size:10px!important;line-height:13px!important}
+  html.ui221:not(.mobile149o) #combatDock.playerHud194 .vital.mana{height:10px!important}
+  html.ui221:not(.mobile149o) #combatDock.playerHud194 .vital.mana span{font-size:9px!important;line-height:10px!important}
+  html.ui221:not(.mobile149o) #combatDock.playerHud194 #experienceText{font-size:9px!important}
+  html.ui221:not(.mobile149o) #combatDock.playerHud194 .auxSlot small{font-size:10px!important}
+}
+/* Lift the learning control away from the status copy. Preserve evolution
+   variants and the native pointer region owned by each ability. */
+html.ui221:not(.mobile149o) #combatDock.playerHud194 .dockSkills{padding-top:10px!important}
+html.ui221:not(.mobile149o) #combatDock.playerHud194 .skillLearn:not(.logosEvolve195){
+  top:-28px!important;width:30px!important;height:21px!important;left:50%!important;margin-left:-15px!important;transform:none!important;line-height:19px!important;
+  border:1px solid #ffe8ac!important;background:linear-gradient(#ffe2a8,#d9af65)!important;color:#172635!important;
+  font-weight:800!important;border-radius:3px!important;box-shadow:0 2px 5px #0005!important;
+}
+html.ui221:not(.mobile149o) #combatDock.playerHud194 .skillLearn.logosEvolve195{top:-28px!important}
+html.ui221:not(.mobile149o) #combatDock.playerHud194 .skillSlot .skillState{
+  color:var(--u-sub)!important;font-weight:500;letter-spacing:.02em;top:-3px!important
+}
+html.ui221:not(.mobile149o) #combatDock.playerHud194 .skillSlot .skillName,
+html.ui221:not(.mobile149o) #combatDock.playerHud194 .auxSlot small{color:var(--u-ink)!important;font-weight:600}
+html.ui221:not(.mobile149o) #combatDock.playerHud194 .dockAux{border-left-color:#809da258!important}
+html.ui221:not(.mobile149o) #combatDock.playerHud194 :is(.skillAction,.auxSlot button){
+  background-color:#081621!important;border-radius:3px!important;border-color:#7296a3!important;
+}
+html.ui221:not(.mobile149o) #combatDock.playerHud194 .skillAction{margin-inline:auto!important}
+html.ui221:not(.mobile149o) #combatDock.playerHud194 .skillAction.unlearned{border-color:#5d737c!important}
+html.ui221:not(.mobile149o) #combatDock.playerHud194 .skillAction:is(.aim,.active){border-color:var(--u-accent)!important;outline:2px solid var(--u-accent);outline-offset:1px}
+html.ui221:not(.mobile149o) #combatDock.playerHud194 .skillAction.noMana:not(.unlearned){border-color:#72b8ed!important}
+html.ui221:not(.mobile149o) #combatDock.playerHud194 :is(.skillAction,.auxSlot button) kbd{
+  color:#07151c!important;background:var(--u-accent)!important;border-radius:1px!important;
+  font-weight:800!important;text-shadow:none!important;line-height:1.15!important;
+}
+html.ui221:not(.mobile149o) #combatDock.playerHud194 .skillAction.unlearned kbd{background:#c1cdd0!important}
+html.ui221:not(.mobile149o) #combatDock.playerHud194 .skillAction .cost{color:#c2e6ff!important;text-shadow:0 1px 2px #000!important}
+html.ui221:not(.mobile149o) #combatDock.playerHud194 .skillAction .skillCooldown{color:white!important;text-shadow:0 1px 3px #000!important}
+html.ui221:not(.mobile149o) #combatDock.playerHud194 .skillPips i{background-color:#42555e}
+html.ui221:not(.mobile149o) #combatDock.playerHud194 .skillPips i.on{background:var(--u-gold)!important}
+/* Command rail and roster. Avoid covering the minimap's canvas context. */
+html.ui221:not(.mobile149o) #tacticalTop .tacticalTools,
+html.ui221 #matchSummary,
+html.ui221 #tacticalRoster163,
+html.ui221 #costDock147.ops147,
+html.ui221 #prtsMore .prtsToolDrawer,
+html.ui221 :is(#skillTooltip,#combatToast,#aimHint){
+  background:var(--hud-glass)!important;border:var(--hud-stroke)!important;
+  border-radius:3px!important;box-shadow:var(--hud-shadow)!important;color:var(--u-ink)!important;
+}
+html.ui221:not(.mobile149o) #tacticalTop .tacticalTools{top:18px!important;gap:2px!important}
+html.ui221:not(.mobile149o) #tacticalTop .tacticalTools :is(button,summary){
+  color:var(--u-ink)!important;background:#ffffff04!important;
+  border-color:transparent!important;border-radius:2px!important;font-weight:600!important;
+}
+html.ui221:not(.mobile149o) #tacticalTop .tacticalTools :is(button,summary) kbd{
+  color:#ccdedf!important;background:#26414e!important;font-size:10px!important;font-weight:600!important;
+  padding:2px 4px!important;border-radius:2px!important;
+}
+html.ui221:not(.mobile149o) #tacticalTop .tacticalTools button[data-tool=shop]{
+  background:var(--u-accent)!important;color:#071923!important;
+}
+html.ui221:not(.mobile149o) #tacticalTop .tacticalTools button[data-tool=shop] kbd{background:#0e26343b!important;color:#071923!important}
+html.ui221:not(.mobile149o) #tacticalTop .tacticalTools #exitMatchButton149x{color:#ffc3bd!important}
+html.ui221:not(.mobile149o) #tacticalTop .tacticalTools #prtsMore[open] summary{color:var(--u-accent)!important;background:#24505c!important}
+html.ui221:not(.mobile149o) #tacticalTop .prtsToolDrawer::before{color:var(--u-gold)!important}
+html.ui221 #tacticalRoster163 .rosterFace163{border-radius:2px!important}
+html.ui221 #tacticalRoster163 .rosterFace163.self{outline:1px solid var(--u-gold)!important}
+html.ui221 #tacticalRoster163 .rosterTeam163.blue small{color:#9addff!important}
+html.ui221 #tacticalRoster163 .rosterTeam163.red small{color:#ffa18e!important}
+html.ui221 #matchSummary{border-left:2px solid var(--u-accent)!important}
+html.ui221 #matchSummary strong{color:#fff!important;letter-spacing:.035em!important;font-weight:750!important}
+html.ui221 #matchSummary small,html.ui221 #matchSummary::before{color:var(--u-sub)!important}
+html.ui221 #matchSummary .mobileTeamScore151 b:first-child{color:#8fe7ff!important}
+html.ui221 #matchSummary .mobileTeamScore151 b:last-child{color:#ffa18e!important}
+html.ui221 #matchSummary .mobileKda151{color:var(--u-ink)!important}
+html.ui221 #costDock147.ops147{border-left:3px solid var(--u-gold)!important}
+html.ui221 #costDock147.ops147 b{color:var(--u-gold)!important}
+html.ui221 #costDock147.ops147 small{color:#daebee!important}
+html.ui221:not(.mobile149o) #fps167{background:#0c1d28ed!important;color:#bbeedb!important;border-left:2px solid var(--u-accent)!important;border-radius:2px!important}
+html.ui221:not(.mobile149o) #fogLegend{background:#0c1d28f0!important;color:#cadcdf!important;border-radius:2px!important;padding:2px 5px!important}
+html.ui221 #skillTooltip{border-left:3px solid var(--u-accent)!important}
+html.ui221 #skillTooltip :is(h3,h4,strong,b){color:var(--u-gold)!important}
+html.ui221 #skillTooltip :is(small,p){color:#d3e2e4!important}
+html.ui221 #aimHint{border-left:3px solid var(--u-gold)!important}
+html.ui221 :is(#combatDock,#tacticalTop,#mobileControls149o) :is(button,summary):focus-visible{outline:2px solid var(--u-gold)!important;outline-offset:2px}
+@media(hover:hover){
+  html.ui221:not(.mobile149o) #tacticalTop .tacticalTools :is(button,summary):hover,
+  html.ui221:not(.mobile149o) #combatDock.playerHud194 button:not(:disabled):hover{
+    outline:1px solid var(--u-accent)!important;outline-offset:1px;filter:brightness(1.18);
+  }
+}
+/* Touch: keep the author's device-specific coordinates, drag handling, skill
+   slot count and visibility. No extra touch targets or pseudo-element rings. */
+html.ui221.mobile149o #combatDock.playerHud194>section{
+  background:linear-gradient(90deg,#0a1922f2,#142d39d9)!important;
+  border-radius:3px!important;box-shadow:0 0 0 3px #101e28c4!important;
+}
+html.ui221.mobile149o #combatDock.playerHud194 .vital:not(.mana) span{font-size:7px!important}
+html.ui221.mobile149o #playerMobileResources194{background:#0d202ada!important;border-radius:2px!important}
+html.ui221.mobile149o #mobileMinimap149o{border-color:#83bcc4!important;border-radius:3px!important;box-shadow:0 0 0 2px #0f2330ba,var(--hud-shadow)!important}
+html.ui221.mobile149o #mobileControls149o :is(#mobileShop149o,#mobileCost149o,#mobileMenu149o){
+  background:var(--hud-glass)!important;color:var(--u-ink)!important;
+  border:var(--hud-stroke)!important;border-radius:4px!important;box-shadow:var(--hud-shadow)!important;
+}
+html.ui221.mobile149o #mobileControls149o :is(#mobileShop149o,#mobileCost149o) :is(b,small,span){color:var(--u-gold)!important}
+html.ui221.mobile149o #mobileControls149o #mobileStick149o{background:#0c212b50!important;border-color:#b6e6ee8c!important}
+html.ui221.mobile149o #mobileControls149o .mobileStickKnob149o{background:radial-gradient(circle at 40% 40%,#42717cdb,#152c3bef)!important;border:2px solid #a4efdfcc!important}
+html.ui221.mobile149o #mobileControls149o :is(.mobileSkill149o,.mobileSummon149o,#mobileRecall149o){
+  background-color:#0b202cec!important;border-color:#9cbdc9!important;
+}
+html.ui221.mobile149o #mobileControls149o .mobileSkill149o.unlearned149o{border-color:#82949d!important}
+html.ui221.mobile149o #mobileControls149o .mobileSkill149o .mobileLabel149o{background:#0c202f!important;color:white!important;border:1px solid #a3b9bd99!important}
+html.ui221.mobile149o #mobileControls149o .mobileSkill149o.unlearned149o .mobileState149o{color:#deeaef!important;background:#0b1e2bf5!important}
+html.ui221.mobile149o #mobileControls149o .mobileLearn149o:not(.logosEvolve195){
+  color:#132531!important;background:linear-gradient(#ffebae,#dfb567)!important;border:2px solid #fff2be!important;
+  box-shadow:0 2px 5px #0818246b,inset 0 0 0 1px #a57638!important;
+}
+html.ui221.mobile149o #mobileControls149o #mobileAttack149o{
+  color:var(--u-gold)!important;background:radial-gradient(ellipse at 45% 20%,#285665e8,#0c1d2af5)!important;
+  border:2px solid var(--u-gold)!important;
+}
+html.ui221.mobile149o #mobileControls149o :is(button:not(:disabled),.mobileStickKnob149o):active{
+  outline:2px solid var(--u-accent)!important;outline-offset:2px;
+}
+
+html.ui221.mobile149o #matchSummary::before{content:none!important}
+html.ui221.mobile149o #matchSummary .mobileTeamScore151 i{color:var(--u-sub)!important}
+html.ui221.mobile149o #mobileControls149o :is(.mobileSummon149o .mobileLabel149o,#mobileRecall149o .mobileToolCopy151){
+  color:#fff!important;text-shadow:0 1px 2px #051620,0 0 3px #051620!important
+}
+html.ui221.mobile149o #fps167{
+  left:auto!important;top:auto!important;right:max(6px,env(safe-area-inset-right))!important;bottom:max(2px,env(safe-area-inset-bottom))!important;
+  color:#bcdecf!important;background:#0e2028de!important;font-size:9px!important;pointer-events:none!important
+}
+

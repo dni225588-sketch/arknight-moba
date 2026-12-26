@@ -1,0 +1,218 @@
+{
+  "schema": 1,
+  "id": "PERF-004-B2",
+  "taskId": "PERF-004",
+  "kind": "scoped-PC-diagnostic-and-experimental-optimization",
+  "status": "diagnosis-complete-preview-not-performance-approved",
+  "passed": true,
+  "createdAt": "2026-11-17T15:54:57.058Z",
+  "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3",
+  "fingerprint": {
+    "runtimeSHA256": "b730b63f98556ebaae4352391cfe7ec0affe961f706417a0d5fad82a1fab01c3",
+    "coreSHA256": "3e9865920667d0167d479ca7d6abc5e2d62efc9846af506fea3a53abd4cf35d5",
+    "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+    "manifestSHA256": "50326832d56fbb04cff1d40a129ec9f3a29beedb61d3efd31c46f1e417cccdb9",
+    "inventorySHA256": "31dbf26e2b2d7184b55f5770f77913b33be364dbb0980d6ede329e47c229e1ff",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "hex206-v1-3e9865920667d016-c4b2bb935908db8e"
+  },
+  "passedMeaning": "Source composition, declared controlled logic/geometry/visual tests and measurement collection succeeded. This is not proof of an overall performance gain or formal release approval.",
+  "source": {
+    "path": "docs/releases/PERF-004-b2-source.json",
+    "sha256": "1c91d52aa2ec68f559d804baf678d8a3fbc919cd9866f6ffbbe58db84f2fcede"
+  },
+  "inventory": {
+    "path": "docs/releases/PERF-004-b2-files.json",
+    "sha256": "31dbf26e2b2d7184b55f5770f77913b33be364dbb0980d6ede329e47c229e1ff"
+  },
+  "parent": {
+    "source": "docs/releases/HEX-007-b1-source.json",
+    "sourceSHA256": "94f6d7a4e0348ba510af4ae5c30e52ec3e74725ae3b9e4acc6bf45fb2b30b26f",
+    "inventory": "docs/releases/HEX-007-b1-files.json",
+    "inventorySHA256": "79c598938f54e3bde2c62940d4e5c5883ff59f6fc02316ac66dc04322b66f62e",
+    "fingerprint": {
+      "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5",
+      "coreSHA256": "52230a66280db2316991e265c643f2f63307eeb9852efdc3312dd628eda08e4e",
+      "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+      "manifestSHA256": "a18995a46e0e732f3303e3efc1f01817b046ab50907b0552a5192f422c321013",
+      "inventorySHA256": "79c598938f54e3bde2c62940d4e5c5883ff59f6fc02316ac66dc04322b66f62e",
+      "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+      "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+      "capability": "hex206-v1-52230a66280db231-c4b2bb935908db8e"
+    }
+  },
+  "changes": {
+    "twoVisionTransformations": true,
+    "wholeTickVisionCache": false,
+    "clientAndServerBothPatched": true,
+    "cityIndexSubsetOnly": true,
+    "grassDensityChanged": false,
+    "gameplayRulesChanged": false,
+    "configMapAndSolidsChanged": false,
+    "artAudioOrUIAssetsChanged": false
+  },
+  "results": {
+    "controlledEngineComparisons": 4,
+    "geometryContracts": 9,
+    "staticMapViews": 6,
+    "changedPixels": 0,
+    "registryMeshes": 8,
+    "registryCells": 317,
+    "indexBackupBytes": 1910226,
+    "queryCPUTimeReductionApproximately": 0.3,
+    "queryReductionIsNotFPS": true,
+    "mainThreeTriangleReduction": {
+      "opening": 0.40047871559996917,
+      "direction-input": 0.4072883100609007
+    },
+    "directionInputFrameMeanRanges": {
+      "baseline": {
+        "min": 11.841691133294193,
+        "max": 14.810858400586945,
+        "meanOfRuns": 13.411470103440076
+      },
+      "candidate": {
+        "min": 10.521331945889699,
+        "max": 17.230749574105623,
+        "meanOfRuns": 13.876040759997661
+      }
+    },
+    "stableFullFrameGainEstablished": false,
+    "performanceRegressionExcluded": false,
+    "releaseApproved": false,
+    "defaultPromotionRecommended": false
+  },
+  "environment": {
+    "hardware": "i9-14900HX / RTX4070 Laptop /32GB",
+    "renderer": "hardware D3D11",
+    "browser": "Headless Edge",
+    "canvas": "2560x1440",
+    "physicalAndroid": false,
+    "nativePackage": false
+  },
+  "evidence": [
+    {
+      "path": "reports/mapperf206/map-audit.json",
+      "sha256": "ba36635a96095dde86ffdca8c03b1794510a92c7e4404ead415d0575af62162d"
+    },
+    {
+      "path": "reports/mapperf206/history-audit.json",
+      "sha256": "84c989709bb2910522d0bfe11e430970ec0f5397ae520beae41cd94677d41842"
+    },
+    {
+      "path": "reports/mapperf206/logic-audit.json",
+      "sha256": "17c57839eea56f4ebe4a8970f90e1600c32b5bef314867b26ca36d4b37e517fc"
+    },
+    {
+      "path": "reports/mapperf206/vision-equality-perf.json",
+      "sha256": "749a3e980be6b17f420bdd64f624c897c741dfdd288ac10a34c779186f2114b5"
+    },
+    {
+      "path": "reports/mapperf206/map-contracts-v1.json",
+      "sha256": "985b2c8a96fc7a05fe6672c77a14e89e0d9a7ef121d842f352ed80aefdbfb32e"
+    },
+    {
+      "path": "reports/mapperf206/review-v1.json",
+      "sha256": "ebbe34d4feab6579e69906ee180800e5fab3d3124e405e17129d94e05d106e67"
+    },
+    {
+      "path": "reports/mapperf206/assembly-b2.json",
+      "sha256": "21e5221b6f36bbcce72da70a23ca22a511ad30af071e7e928cd3e449d48c3f44"
+    },
+    {
+      "path": "reports/mapperf206/actual-core-b2.json",
+      "sha256": "4b1d6774a7a1011530cc8fc00cec911ab10a4a2c92412716ef1cd974f4aabd09"
+    },
+    {
+      "path": "reports/mapperf206/gpu-comparison-v1.json",
+      "sha256": "88a8f6af1992d73159110bafb92cd984da97942b4943c98770a8937d3d75a49a"
+    },
+    {
+      "path": "reports/mapperf206/background-observation.json",
+      "sha256": "ac1cc9fe9d155d267ebf21b3995467ee04e15156c8e6f6f63066f8c39140c333"
+    },
+    {
+      "path": "reports/mapperf206/map-visual-b2-v1/report.json",
+      "sha256": "7311bf1fb10d7b1137f817611baa8c37c8b1c2d2a1c636f4948e41e82cbd0857"
+    },
+    {
+      "path": "reports/mapperf206/map-visual-b2-v1/metadata-supplement-v1.json",
+      "sha256": "2f99c4637b4e88855212a7c2aaf3ef0b114b4af03d25cd03207147c14534e134"
+    },
+    {
+      "path": "reports/mapperf206/visual-review-v1.json",
+      "sha256": "9d3a5a3bfa965d242fab7cd56be426d90109d9ac959b256980eb609b5a58f06a"
+    },
+    {
+      "path": "reports/mapperf206/profile-ark-v1/analysis-boundaries-v1.json",
+      "sha256": "ba731df4fb423a692d0a1539e39cd7916cd9b59090629b3ce34994d9c0b5dd9b"
+    },
+    {
+      "path": "reports/mapperf206/final-integrity-v1.json",
+      "sha256": "2b840ec9c95e8e64339e8a38fbe64aa411d936add1c3a53ba2dd7308595541a8"
+    }
+  ],
+  "images": [
+    {
+      "path": "reports/mapperf206/map-visual-b2-v1/blue-fountain-culled.png",
+      "sha256": "c4cad09c9306acab4eab83317b7a54af39580f9715afe878359f054f15ea81a8"
+    },
+    {
+      "path": "reports/mapperf206/map-visual-b2-v1/red-fountain-culled.png",
+      "sha256": "3d5b16e98711194fe32235d7eac2607f2989e3fe9b5e28eb0eaa7a98cf945bda"
+    },
+    {
+      "path": "reports/mapperf206/map-visual-b2-v1/river-center-culled.png",
+      "sha256": "0baa47b692c8b92ba26eb06e06260d38c86c4d6e18d7aea9e204e262203c75c0"
+    },
+    {
+      "path": "reports/mapperf206/map-visual-b2-v1/river-wall-upper-culled.png",
+      "sha256": "ecad8f59ae8f1b3a8633c98e0c5eb8281a5b425f35f5a7ae1b9771e5b58087b0"
+    },
+    {
+      "path": "reports/mapperf206/map-visual-b2-v1/blue-jungle-culled.png",
+      "sha256": "c94ce07b6cf7f51c49cc90db1df5a065a9ba7daac90641964b51be759902096e"
+    },
+    {
+      "path": "reports/mapperf206/map-visual-b2-v1/outer-wall-culled.png",
+      "sha256": "2086e9d5ec43b80993e06d7a0cdaa0eb27668f8384ea094834cb0a5585d9c579"
+    }
+  ],
+  "subjects": {
+    "art-source/performance206/vision.cjs": "07fe0f5ee40572169d5ec09e238fbf8020db6f0fec6496c2b0820e8654f3bc7e",
+    "art-source/performance206/map.cjs": "c6946250268366cba21ce80be477d23e6450dfdf36fe6859ecd445a1b2c4ba0a",
+    "art-source/performance206/README.md": "9634f5cf56dc542e6f16cda672ddc22c16fe5071c2e828f293b47406e45a3898",
+    "tools/build-performance206.cjs": "0adb5ad85699ca36a8ec4145ac2721d36e62870954f43ad4450b9a1aeff95ac5",
+    "tools/start-performance206.cjs": "4b4d8da7c8468efa1a6bb30647216f41a93f1c90487ecd660518f07273b60278",
+    "tools/test-performance206-vision.cjs": "870e0e0fcd85a34d67cd8f300771bb1babcd0e11a76b5a2d450eca397f90dd8b",
+    "tools/test-performance206-map.cjs": "4dc49433bee8dd65046805b42e10f5980a2a89c85b5ae84edb8242baf3b819e9",
+    "tools/verify-performance206-core.cjs": "03009a381dbf23570aa72998d993eb872a3ad7085274fa9be735b11a5a47fbf7",
+    "tools/profile-mapperf206-browser.cjs": "d860340bfee4722f497d1e6211cb8d5c36c8d61eb254ea58b081726ec117c51b",
+    "tools/test-performance206-map-browser.cjs": "1b6d26eeb798a7b37adf43942192d0b9cc7ee5983f099ea3e4fc1875504a4b54",
+    "tools/summarize-performance206.cjs": "24825247a851935fb82d8c152f65a8c7af25890e5df6738467e975daf6901c25",
+    "docs/releases/PERF-004-b2-source.json": "1c91d52aa2ec68f559d804baf678d8a3fbc919cd9866f6ffbbe58db84f2fcede",
+    "docs/releases/PERF-004-b2-files.json": "31dbf26e2b2d7184b55f5770f77913b33be364dbb0980d6ede329e47c229e1ff",
+    "docs/diagnostics/PERF-004.md": "f4ba69927ab645baf23363153fdd1dc511c3a5ff4316c915219d11f34c630a85"
+  },
+  "limitations": [
+    "Frame times vary widely and one combined run regresses. No stable whole-game FPS or long-frame improvement was established; do not cite only the best run.",
+    "Background game/wallpaper activity was observed outside samples; continuous host load and thermals were not isolated.",
+    "20 seconds of WASD input includes blocked/stationary time near the fountain; not whole-map sustained walking.",
+    "Static-map QA temporarily suppresses mesh callbacks and non-map meshes, freezes cached shadows, and uses a private render target. It does not cover full battle, UI, Spine, audio or Bloom composite.",
+    "Camera pose field in original visual report is from the subsequent half-unit movement probe; paired full/cull x is corrected by the separate metadata supplement.",
+    "Two map rebuilds prove no registry/backup count growth only, not full native VRAM lifetime.",
+    "Low-spec, full match, all operators, actual Hex GPU play, simulated mobile, physical Android, native packages and WAN remain unverified."
+  ],
+  "nextPriorities": [
+    "Read-only minion target-selection query reuse with strict mutation boundaries",
+    "Repeated snapshot lookups and visible Spine updates",
+    "Stable-background hardware repeat before promoting city culling"
+  ],
+  "packagesBuilt": false,
+  "cloudDeployed": false,
+  "githubPushed": false,
+  "filesDeleted": false,
+  "metadataCheckPassed": true,
+  "formalPackageGateRejected": true
+}

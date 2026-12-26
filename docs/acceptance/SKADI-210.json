@@ -1,0 +1,1369 @@
+{
+  "schema": 1,
+  "id": "SKADI-210",
+  "version": "2.0.10",
+  "status": "draft",
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "57715a813850683cb098d60e5c270949d3998cbe8f0cd4f3fe51c5e953c18904",
+    "coreSHA256": "c663d1535c2bfe2721352fa279ef1719d5705da9f22bfcf861591d0ac6f4031b",
+    "configSHA256": "7de1caa5dd14d9dec05500d5ed4cbd4012ea4236811d3927a9c93449c9b2a6af",
+    "manifestSHA256": "291b61f3119c3739f5a70b8f060d2c6e838be3e0f16c62dfb56659af7b3ddbba",
+    "inventorySHA256": "b249be5be662ac73a572cd705c9212ae1fd954c35a536e3c896e68016090381f",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "skadi210-v1-c663d1535c2bfe27-7de1caa5dd14d9de"
+  },
+  "scope": [
+    {
+      "category": "operator",
+      "targets": [
+        "skadi"
+      ],
+      "requirements": [
+        "SKADI-210-R1"
+      ]
+    },
+    {
+      "category": "rules",
+      "targets": [
+        "skadi"
+      ],
+      "requirements": [
+        "SKADI-210-R2"
+      ]
+    },
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "skadi"
+      ],
+      "requirements": [
+        "SKADI-210-R3"
+      ]
+    },
+    {
+      "category": "network",
+      "targets": [
+        "skadi"
+      ],
+      "requirements": [
+        "SKADI-210-R4"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "operator/skadi/select-avatar/pc/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/select-avatar/pc/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/select-avatar/pc/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/select-avatar/mobile-simulated/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/select-avatar/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/select-avatar/mobile-simulated/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/detail-avatar/pc/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/detail-avatar/pc/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/detail-avatar/pc/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/detail-avatar/mobile-simulated/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/detail-avatar/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/detail-avatar/mobile-simulated/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/bp-seat/pc/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/bp-seat/pc/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/bp-seat/pc/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/bp-seat/mobile-simulated/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/bp-seat/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/bp-seat/mobile-simulated/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/lobby-avatar/pc/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/lobby-avatar/pc/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/lobby-avatar/pc/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/lobby-avatar/mobile-simulated/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/lobby-avatar/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/lobby-avatar/mobile-simulated/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/minimap/pc/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/minimap/pc/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/minimap/pc/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/minimap/mobile-simulated/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/minimap/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/minimap/mobile-simulated/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/bp-background/pc/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-background",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/bp-background/pc/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-background",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/bp-background/pc/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-background",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/bp-background/mobile-simulated/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-background",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/bp-background/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-background",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/bp-background/mobile-simulated/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bp-background",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/deployment/pc/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "deployment",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/deployment/pc/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "deployment",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/deployment/pc/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "deployment",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/deployment/mobile-simulated/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "deployment",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/deployment/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "deployment",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/deployment/mobile-simulated/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "deployment",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/original-chibi/pc/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "original-chibi",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/original-chibi/pc/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "original-chibi",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/original-chibi/pc/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "original-chibi",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/original-chibi/mobile-simulated/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "original-chibi",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/original-chibi/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "original-chibi",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/original-chibi/mobile-simulated/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "original-chibi",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/selection-voice/pc/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "selection-voice",
+      "device": "pc",
+      "theme": "prts",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/selection-voice/pc/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "selection-voice",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/selection-voice/pc/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "selection-voice",
+      "device": "pc",
+      "theme": "champion",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/selection-voice/mobile-simulated/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "selection-voice",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/selection-voice/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "selection-voice",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/selection-voice/mobile-simulated/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "selection-voice",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/skill-icons/pc/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "skill-icons",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/skill-icons/pc/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "skill-icons",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/skill-icons/pc/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "skill-icons",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/skill-icons/mobile-simulated/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "skill-icons",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/skill-icons/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "skill-icons",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/skill-icons/mobile-simulated/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "skill-icons",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/bindings/pc/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bindings",
+      "device": "pc",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/bindings/pc/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bindings",
+      "device": "pc",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/bindings/pc/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bindings",
+      "device": "pc",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/bindings/mobile-simulated/prts",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bindings",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/bindings/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bindings",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/skadi/bindings/mobile-simulated/champion",
+      "category": "operator",
+      "target": "skadi",
+      "surface": "bindings",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/skadi/server-core/logic/default",
+      "category": "rules",
+      "target": "skadi",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/skadi/embedded-core/logic/default",
+      "category": "rules",
+      "target": "skadi",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/skadi/rank-growth/logic/default",
+      "category": "rules",
+      "target": "skadi",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/skadi/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "skadi",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/skadi/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/skadi/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/skadi/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/skadi/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/skadi/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/skadi/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/skadi/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/skadi/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/skadi/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/skadi/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/skadi/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/skadi/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "skadi",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "network/skadi/command-and-delta/loopback/default",
+      "category": "network",
+      "target": "skadi",
+      "surface": "command-and-delta",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": []
+    },
+    {
+      "id": "network/skadi/visibility/loopback/default",
+      "category": "network",
+      "target": "skadi",
+      "surface": "visibility",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": []
+    },
+    {
+      "id": "network/skadi/control-expiry/loopback/default",
+      "category": "network",
+      "target": "skadi",
+      "surface": "control-expiry",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": []
+    },
+    {
+      "id": "network/skadi/reconnect/loopback/default",
+      "category": "network",
+      "target": "skadi",
+      "surface": "reconnect",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": []
+    },
+    {
+      "id": "network/skadi/spectator/loopback/default",
+      "category": "network",
+      "target": "skadi",
+      "surface": "spectator",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": []
+    }
+  ],
+  "limitations": [
+    "开发候选；验收环境按单元记录。"
+  ]
+}

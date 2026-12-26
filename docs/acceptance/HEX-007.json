@@ -1,0 +1,1431 @@
+{
+  "schema": 1,
+  "id": "HEX-007-local-preview",
+  "version": "2.0.6",
+  "status": "draft",
+  "fingerprint": {
+    "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5",
+    "coreSHA256": "52230a66280db2316991e265c643f2f63307eeb9852efdc3312dd628eda08e4e",
+    "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+    "manifestSHA256": "a18995a46e0e732f3303e3efc1f01817b046ab50907b0552a5192f422c321013",
+    "inventorySHA256": "79c598938f54e3bde2c62940d4e5c5883ff59f6fc02316ac66dc04322b66f62e",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "hex206-v1-52230a66280db231-c4b2bb935908db8e"
+  },
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "scope": [
+    {
+      "category": "ui-layout",
+      "targets": [
+        "hex-ui-suite"
+      ]
+    },
+    {
+      "category": "rules",
+      "targets": [
+        "hex-ui-preservation"
+      ]
+    },
+    {
+      "category": "docs",
+      "targets": [
+        "hex-ui-suite"
+      ]
+    },
+    {
+      "category": "rules",
+      "targets": [
+        "half-diamond-207"
+      ]
+    },
+    {
+      "category": "rules",
+      "targets": [
+        "knight-discipline-207"
+      ]
+    }
+  ],
+  "requirements": [
+    "HEX-007-R1",
+    "HEX-007-R2",
+    "HEX-007-R3",
+    "HEX-007-R4",
+    "HEX-007-R5",
+    "HEX-007-R6",
+    "HEX-007-R7",
+    "HEX-007-R8",
+    "HEX-007-R9"
+  ],
+  "cases": [
+    {
+      "id": "ui-layout/hex-ui-suite/normal-entry/pc/prts",
+      "category": "ui-layout",
+      "target": "hex-ui-suite",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "reviewer": "root and hex007_ui_audit",
+        "method": "Viewed final normal-entry screenshots; native card framing, controls, dock/detail, and lobby checked",
+        "result": "pass",
+        "conclusion": "Neutral ticket kit with native I–VI cards; no clipped or covered choice controls in attached PC and simulated-touch scenes."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-normal-entry-browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/current-polished-verified.json",
+          "sha256": "4a6231a86a69e2da91ae146fb1abf5f0a2ca3bf84970bcf076283da998486c5c",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/current-polished-visual.json",
+          "sha256": "1cc5f15dc370b00d84048312a1a8cf7d634841ababe4f2424c260e6526df2522",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/room-polished-final/report.json",
+          "sha256": "7992d37254bbe7674dbaae1d70484519b5310122bb3c258acd272ebeeaff52ab",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/client-dom-polished-final/report.json",
+          "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/normal-polished-final/pc-menu.png",
+          "sha256": "e0e37ef5d738b9acdf59ed4e778459501ef74fa78e6d2e2ebdc9eaf1508e65d6",
+          "kind": "image",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-ui-suite/normal-entry/pc/industrial",
+      "category": "ui-layout",
+      "target": "hex-ui-suite",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "reviewer": "root and hex007_ui_audit",
+        "method": "Viewed final normal-entry screenshots; native card framing, controls, dock/detail, and lobby checked",
+        "result": "pass",
+        "conclusion": "Neutral ticket kit with native I–VI cards; no clipped or covered choice controls in attached PC and simulated-touch scenes."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-normal-entry-browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/current-polished-verified.json",
+          "sha256": "4a6231a86a69e2da91ae146fb1abf5f0a2ca3bf84970bcf076283da998486c5c",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/current-polished-visual.json",
+          "sha256": "1cc5f15dc370b00d84048312a1a8cf7d634841ababe4f2424c260e6526df2522",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/room-polished-final/report.json",
+          "sha256": "7992d37254bbe7674dbaae1d70484519b5310122bb3c258acd272ebeeaff52ab",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/client-dom-polished-final/report.json",
+          "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/normal-polished-final/pc-menu.png",
+          "sha256": "e0e37ef5d738b9acdf59ed4e778459501ef74fa78e6d2e2ebdc9eaf1508e65d6",
+          "kind": "image",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-ui-suite/normal-entry/pc/champion",
+      "category": "ui-layout",
+      "target": "hex-ui-suite",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "reviewer": "root and hex007_ui_audit",
+        "method": "Viewed final normal-entry screenshots; native card framing, controls, dock/detail, and lobby checked",
+        "result": "pass",
+        "conclusion": "Neutral ticket kit with native I–VI cards; no clipped or covered choice controls in attached PC and simulated-touch scenes."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-normal-entry-browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/current-polished-verified.json",
+          "sha256": "4a6231a86a69e2da91ae146fb1abf5f0a2ca3bf84970bcf076283da998486c5c",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/current-polished-visual.json",
+          "sha256": "1cc5f15dc370b00d84048312a1a8cf7d634841ababe4f2424c260e6526df2522",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/room-polished-final/report.json",
+          "sha256": "7992d37254bbe7674dbaae1d70484519b5310122bb3c258acd272ebeeaff52ab",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/client-dom-polished-final/report.json",
+          "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/normal-polished-final/pc-menu.png",
+          "sha256": "e0e37ef5d738b9acdf59ed4e778459501ef74fa78e6d2e2ebdc9eaf1508e65d6",
+          "kind": "image",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-ui-suite/normal-entry/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "hex-ui-suite",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "reviewer": "root and hex007_ui_audit",
+        "method": "Viewed final normal-entry screenshots; native card framing, controls, dock/detail, and lobby checked",
+        "result": "pass",
+        "conclusion": "Neutral ticket kit with native I–VI cards; no clipped or covered choice controls in attached PC and simulated-touch scenes."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-normal-entry-browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/current-polished-verified.json",
+          "sha256": "4a6231a86a69e2da91ae146fb1abf5f0a2ca3bf84970bcf076283da998486c5c",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/current-polished-visual.json",
+          "sha256": "1cc5f15dc370b00d84048312a1a8cf7d634841ababe4f2424c260e6526df2522",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/room-polished-final/report.json",
+          "sha256": "7992d37254bbe7674dbaae1d70484519b5310122bb3c258acd272ebeeaff52ab",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/client-dom-polished-final/report.json",
+          "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/normal-polished-final/mobile-menu.png",
+          "sha256": "4cc871ba4e57e3f71eb2d21412e67e669177c4f6a67765ce857623c43a8b4579",
+          "kind": "image",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-ui-suite/normal-entry/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "hex-ui-suite",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "reviewer": "root and hex007_ui_audit",
+        "method": "Viewed final normal-entry screenshots; native card framing, controls, dock/detail, and lobby checked",
+        "result": "pass",
+        "conclusion": "Neutral ticket kit with native I–VI cards; no clipped or covered choice controls in attached PC and simulated-touch scenes."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-normal-entry-browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/current-polished-verified.json",
+          "sha256": "4a6231a86a69e2da91ae146fb1abf5f0a2ca3bf84970bcf076283da998486c5c",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/current-polished-visual.json",
+          "sha256": "1cc5f15dc370b00d84048312a1a8cf7d634841ababe4f2424c260e6526df2522",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/room-polished-final/report.json",
+          "sha256": "7992d37254bbe7674dbaae1d70484519b5310122bb3c258acd272ebeeaff52ab",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/client-dom-polished-final/report.json",
+          "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/normal-polished-final/mobile-menu.png",
+          "sha256": "4cc871ba4e57e3f71eb2d21412e67e669177c4f6a67765ce857623c43a8b4579",
+          "kind": "image",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-ui-suite/normal-entry/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "hex-ui-suite",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "reviewer": "root and hex007_ui_audit",
+        "method": "Viewed final normal-entry screenshots; native card framing, controls, dock/detail, and lobby checked",
+        "result": "pass",
+        "conclusion": "Neutral ticket kit with native I–VI cards; no clipped or covered choice controls in attached PC and simulated-touch scenes."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-normal-entry-browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/current-polished-verified.json",
+          "sha256": "4a6231a86a69e2da91ae146fb1abf5f0a2ca3bf84970bcf076283da998486c5c",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/current-polished-visual.json",
+          "sha256": "1cc5f15dc370b00d84048312a1a8cf7d634841ababe4f2424c260e6526df2522",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/room-polished-final/report.json",
+          "sha256": "7992d37254bbe7674dbaae1d70484519b5310122bb3c258acd272ebeeaff52ab",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/client-dom-polished-final/report.json",
+          "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/normal-polished-final/mobile-menu.png",
+          "sha256": "4cc871ba4e57e3f71eb2d21412e67e669177c4f6a67765ce857623c43a8b4579",
+          "kind": "image",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-ui-suite/scale-and-overlap/pc/prts",
+      "category": "ui-layout",
+      "target": "hex-ui-suite",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "reviewer": "root and hex007_ui_audit",
+        "method": "Viewed final normal-entry screenshots; native card framing, controls, dock/detail, and lobby checked",
+        "result": "pass",
+        "conclusion": "Neutral ticket kit with native I–VI cards; no clipped or covered choice controls in attached PC and simulated-touch scenes."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-normal-entry-browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/current-polished-verified.json",
+          "sha256": "4a6231a86a69e2da91ae146fb1abf5f0a2ca3bf84970bcf076283da998486c5c",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/current-polished-visual.json",
+          "sha256": "1cc5f15dc370b00d84048312a1a8cf7d634841ababe4f2424c260e6526df2522",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/room-polished-final/report.json",
+          "sha256": "7992d37254bbe7674dbaae1d70484519b5310122bb3c258acd272ebeeaff52ab",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/client-dom-polished-final/report.json",
+          "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/normal-polished-final/pc-offer-prts.png",
+          "sha256": "d0675804d93df9bd107ce6e0a9d45e53662101c166d1cbabda1df7f701bcf808",
+          "kind": "image",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-ui-suite/scale-and-overlap/pc/industrial",
+      "category": "ui-layout",
+      "target": "hex-ui-suite",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "reviewer": "root and hex007_ui_audit",
+        "method": "Viewed final normal-entry screenshots; native card framing, controls, dock/detail, and lobby checked",
+        "result": "pass",
+        "conclusion": "Neutral ticket kit with native I–VI cards; no clipped or covered choice controls in attached PC and simulated-touch scenes."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-normal-entry-browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/current-polished-verified.json",
+          "sha256": "4a6231a86a69e2da91ae146fb1abf5f0a2ca3bf84970bcf076283da998486c5c",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/current-polished-visual.json",
+          "sha256": "1cc5f15dc370b00d84048312a1a8cf7d634841ababe4f2424c260e6526df2522",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/room-polished-final/report.json",
+          "sha256": "7992d37254bbe7674dbaae1d70484519b5310122bb3c258acd272ebeeaff52ab",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/client-dom-polished-final/report.json",
+          "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/normal-polished-final/pc-offer-industrial.png",
+          "sha256": "2f7cba808b9b7f5ee9fbab832c0f2e990a0a812688aa7fafca1c4be9ff41ce30",
+          "kind": "image",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-ui-suite/scale-and-overlap/pc/champion",
+      "category": "ui-layout",
+      "target": "hex-ui-suite",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "reviewer": "root and hex007_ui_audit",
+        "method": "Viewed final normal-entry screenshots; native card framing, controls, dock/detail, and lobby checked",
+        "result": "pass",
+        "conclusion": "Neutral ticket kit with native I–VI cards; no clipped or covered choice controls in attached PC and simulated-touch scenes."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-normal-entry-browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/current-polished-verified.json",
+          "sha256": "4a6231a86a69e2da91ae146fb1abf5f0a2ca3bf84970bcf076283da998486c5c",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/current-polished-visual.json",
+          "sha256": "1cc5f15dc370b00d84048312a1a8cf7d634841ababe4f2424c260e6526df2522",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/room-polished-final/report.json",
+          "sha256": "7992d37254bbe7674dbaae1d70484519b5310122bb3c258acd272ebeeaff52ab",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/client-dom-polished-final/report.json",
+          "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/normal-polished-final/pc-offer-champion.png",
+          "sha256": "ce9d84e45426ed9e6a2557ee8af297f6d9f35cf39065c346ec6ff24118bb9cc4",
+          "kind": "image",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-ui-suite/scale-and-overlap/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "hex-ui-suite",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "reviewer": "root and hex007_ui_audit",
+        "method": "Viewed final normal-entry screenshots; native card framing, controls, dock/detail, and lobby checked",
+        "result": "pass",
+        "conclusion": "Neutral ticket kit with native I–VI cards; no clipped or covered choice controls in attached PC and simulated-touch scenes."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-normal-entry-browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/current-polished-verified.json",
+          "sha256": "4a6231a86a69e2da91ae146fb1abf5f0a2ca3bf84970bcf076283da998486c5c",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/current-polished-visual.json",
+          "sha256": "1cc5f15dc370b00d84048312a1a8cf7d634841ababe4f2424c260e6526df2522",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/room-polished-final/report.json",
+          "sha256": "7992d37254bbe7674dbaae1d70484519b5310122bb3c258acd272ebeeaff52ab",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/client-dom-polished-final/report.json",
+          "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/normal-polished-final/mobile-offer-prts.png",
+          "sha256": "ed247e235c1a2c552ac871b427301857d7f585a6872f1f7fc3c0cd95d37403d4",
+          "kind": "image",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-ui-suite/scale-and-overlap/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "hex-ui-suite",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "reviewer": "root and hex007_ui_audit",
+        "method": "Viewed final normal-entry screenshots; native card framing, controls, dock/detail, and lobby checked",
+        "result": "pass",
+        "conclusion": "Neutral ticket kit with native I–VI cards; no clipped or covered choice controls in attached PC and simulated-touch scenes."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-normal-entry-browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/current-polished-verified.json",
+          "sha256": "4a6231a86a69e2da91ae146fb1abf5f0a2ca3bf84970bcf076283da998486c5c",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/current-polished-visual.json",
+          "sha256": "1cc5f15dc370b00d84048312a1a8cf7d634841ababe4f2424c260e6526df2522",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/room-polished-final/report.json",
+          "sha256": "7992d37254bbe7674dbaae1d70484519b5310122bb3c258acd272ebeeaff52ab",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/client-dom-polished-final/report.json",
+          "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/normal-polished-final/mobile-offer-industrial.png",
+          "sha256": "a8d488e38e7f7ac287562b6eb8d47629c40c82f8cd3fbc31a8f18bec33138088",
+          "kind": "image",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-ui-suite/scale-and-overlap/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "hex-ui-suite",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "reviewer": "root and hex007_ui_audit",
+        "method": "Viewed final normal-entry screenshots; native card framing, controls, dock/detail, and lobby checked",
+        "result": "pass",
+        "conclusion": "Neutral ticket kit with native I–VI cards; no clipped or covered choice controls in attached PC and simulated-touch scenes."
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-normal-entry-browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/current-polished-verified.json",
+          "sha256": "4a6231a86a69e2da91ae146fb1abf5f0a2ca3bf84970bcf076283da998486c5c",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/current-polished-visual.json",
+          "sha256": "1cc5f15dc370b00d84048312a1a8cf7d634841ababe4f2424c260e6526df2522",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/room-polished-final/report.json",
+          "sha256": "7992d37254bbe7674dbaae1d70484519b5310122bb3c258acd272ebeeaff52ab",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/client-dom-polished-final/report.json",
+          "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/normal-polished-final/mobile-offer-champion.png",
+          "sha256": "200366b7772d1b7e7bf93aee5e630e12c286a7ff1ef5e97c2b41e20ce62feec7",
+          "kind": "image",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-ui-suite/keyboard-and-touch/pc/prts",
+      "category": "ui-layout",
+      "target": "hex-ui-suite",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-normal-entry-browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/current-polished-verified.json",
+          "sha256": "4a6231a86a69e2da91ae146fb1abf5f0a2ca3bf84970bcf076283da998486c5c",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/current-polished-visual.json",
+          "sha256": "1cc5f15dc370b00d84048312a1a8cf7d634841ababe4f2424c260e6526df2522",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/room-polished-final/report.json",
+          "sha256": "7992d37254bbe7674dbaae1d70484519b5310122bb3c258acd272ebeeaff52ab",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/client-dom-polished-final/report.json",
+          "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/normal-polished-final/pc-offer-prts.png",
+          "sha256": "d0675804d93df9bd107ce6e0a9d45e53662101c166d1cbabda1df7f701bcf808",
+          "kind": "image",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-ui-suite/keyboard-and-touch/pc/industrial",
+      "category": "ui-layout",
+      "target": "hex-ui-suite",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-normal-entry-browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/current-polished-verified.json",
+          "sha256": "4a6231a86a69e2da91ae146fb1abf5f0a2ca3bf84970bcf076283da998486c5c",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/current-polished-visual.json",
+          "sha256": "1cc5f15dc370b00d84048312a1a8cf7d634841ababe4f2424c260e6526df2522",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/room-polished-final/report.json",
+          "sha256": "7992d37254bbe7674dbaae1d70484519b5310122bb3c258acd272ebeeaff52ab",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/client-dom-polished-final/report.json",
+          "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/normal-polished-final/pc-offer-industrial.png",
+          "sha256": "2f7cba808b9b7f5ee9fbab832c0f2e990a0a812688aa7fafca1c4be9ff41ce30",
+          "kind": "image",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-ui-suite/keyboard-and-touch/pc/champion",
+      "category": "ui-layout",
+      "target": "hex-ui-suite",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-normal-entry-browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/current-polished-verified.json",
+          "sha256": "4a6231a86a69e2da91ae146fb1abf5f0a2ca3bf84970bcf076283da998486c5c",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/current-polished-visual.json",
+          "sha256": "1cc5f15dc370b00d84048312a1a8cf7d634841ababe4f2424c260e6526df2522",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/room-polished-final/report.json",
+          "sha256": "7992d37254bbe7674dbaae1d70484519b5310122bb3c258acd272ebeeaff52ab",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/client-dom-polished-final/report.json",
+          "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/normal-polished-final/pc-offer-champion.png",
+          "sha256": "ce9d84e45426ed9e6a2557ee8af297f6d9f35cf39065c346ec6ff24118bb9cc4",
+          "kind": "image",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-ui-suite/keyboard-and-touch/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "hex-ui-suite",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-normal-entry-browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/current-polished-verified.json",
+          "sha256": "4a6231a86a69e2da91ae146fb1abf5f0a2ca3bf84970bcf076283da998486c5c",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/current-polished-visual.json",
+          "sha256": "1cc5f15dc370b00d84048312a1a8cf7d634841ababe4f2424c260e6526df2522",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/room-polished-final/report.json",
+          "sha256": "7992d37254bbe7674dbaae1d70484519b5310122bb3c258acd272ebeeaff52ab",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/client-dom-polished-final/report.json",
+          "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/normal-polished-final/mobile-offer-prts.png",
+          "sha256": "ed247e235c1a2c552ac871b427301857d7f585a6872f1f7fc3c0cd95d37403d4",
+          "kind": "image",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-ui-suite/keyboard-and-touch/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "hex-ui-suite",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-normal-entry-browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/current-polished-verified.json",
+          "sha256": "4a6231a86a69e2da91ae146fb1abf5f0a2ca3bf84970bcf076283da998486c5c",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/current-polished-visual.json",
+          "sha256": "1cc5f15dc370b00d84048312a1a8cf7d634841ababe4f2424c260e6526df2522",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/room-polished-final/report.json",
+          "sha256": "7992d37254bbe7674dbaae1d70484519b5310122bb3c258acd272ebeeaff52ab",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/client-dom-polished-final/report.json",
+          "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/normal-polished-final/mobile-offer-industrial.png",
+          "sha256": "a8d488e38e7f7ac287562b6eb8d47629c40c82f8cd3fbc31a8f18bec33138088",
+          "kind": "image",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/hex-ui-suite/keyboard-and-touch/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "hex-ui-suite",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-normal-entry-browser",
+        "browser": "Edge headless",
+        "renderer": "software WebGL",
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/current-polished-verified.json",
+          "sha256": "4a6231a86a69e2da91ae146fb1abf5f0a2ca3bf84970bcf076283da998486c5c",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/current-polished-visual.json",
+          "sha256": "1cc5f15dc370b00d84048312a1a8cf7d634841ababe4f2424c260e6526df2522",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/room-polished-final/report.json",
+          "sha256": "7992d37254bbe7674dbaae1d70484519b5310122bb3c258acd272ebeeaff52ab",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/client-dom-polished-final/report.json",
+          "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/normal-polished-final/mobile-offer-champion.png",
+          "sha256": "200366b7772d1b7e7bf93aee5e630e12c286a7ff1ef5e97c2b41e20ce62feec7",
+          "kind": "image",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "rules/hex-ui-preservation/server-core/logic/default",
+      "category": "rules",
+      "target": "hex-ui-preservation",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-candidate-node",
+        "runtimeExecution": "authoritative and embedded core"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/assembly.json",
+          "sha256": "a8f8cf8c04313bf7be4097bdfcfa277ea3f8b745ca374cbbad22c3495bcc7abe",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/client-dom-polished-final/report.json",
+          "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/network-polished-final/report.json",
+          "sha256": "6cde175b24fa4dbb89de4169e72c6cdde16f2f97b72dedfba591f4bf66bffd1c",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "rules/hex-ui-preservation/embedded-core/logic/default",
+      "category": "rules",
+      "target": "hex-ui-preservation",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-candidate-node",
+        "runtimeExecution": "authoritative and embedded core"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/assembly.json",
+          "sha256": "a8f8cf8c04313bf7be4097bdfcfa277ea3f8b745ca374cbbad22c3495bcc7abe",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/client-dom-polished-final/report.json",
+          "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/network-polished-final/report.json",
+          "sha256": "6cde175b24fa4dbb89de4169e72c6cdde16f2f97b72dedfba591f4bf66bffd1c",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "rules/hex-ui-preservation/rank-growth/logic/default",
+      "category": "rules",
+      "target": "hex-ui-preservation",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-candidate-node",
+        "runtimeExecution": "authoritative and embedded core"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/assembly.json",
+          "sha256": "a8f8cf8c04313bf7be4097bdfcfa277ea3f8b745ca374cbbad22c3495bcc7abe",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/client-dom-polished-final/report.json",
+          "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/network-polished-final/report.json",
+          "sha256": "6cde175b24fa4dbb89de4169e72c6cdde16f2f97b72dedfba591f4bf66bffd1c",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "rules/hex-ui-preservation/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "hex-ui-preservation",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-candidate-node",
+        "runtimeExecution": "authoritative and embedded core"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/assembly.json",
+          "sha256": "a8f8cf8c04313bf7be4097bdfcfa277ea3f8b745ca374cbbad22c3495bcc7abe",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/client-dom-polished-final/report.json",
+          "sha256": "d951c1ce07bb1189a96f22f79f9cee1a6a95f98049d8a0c5d47cfd4ac79c487a",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/network-polished-final/report.json",
+          "sha256": "6cde175b24fa4dbb89de4169e72c6cdde16f2f97b72dedfba591f4bf66bffd1c",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "docs/hex-ui-suite/links-and-state/node/default",
+      "category": "docs",
+      "target": "hex-ui-suite",
+      "surface": "links-and-state",
+      "device": "node",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "full-byte-hash-equivalence-and-state"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/freeze-equivalence.json",
+          "sha256": "61f3f0232e4880f4d3d267d8265dc1b8f8f15adc8ccf0a51b3009d3c0a8f64af",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "rules/half-diamond-207/server-core/logic/default",
+      "category": "rules",
+      "target": "half-diamond-207",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-candidate-node",
+        "runtimeExecution": "authoritative and embedded core"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/half-diamond-tests-final-319400bf.json",
+          "sha256": "75e68ddee2de4ec29d46834464c52e6c85a43af383f62fe88be593a0d7bdfdfc",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/integration.json",
+          "sha256": "e63d4caeecfc0008a2a728b8e6db1171682697df2fcb70a4c3973ac5f70fd9fc",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "rules/half-diamond-207/embedded-core/logic/default",
+      "category": "rules",
+      "target": "half-diamond-207",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-candidate-node",
+        "runtimeExecution": "authoritative and embedded core"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/half-diamond-tests-final-319400bf.json",
+          "sha256": "75e68ddee2de4ec29d46834464c52e6c85a43af383f62fe88be593a0d7bdfdfc",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/integration.json",
+          "sha256": "e63d4caeecfc0008a2a728b8e6db1171682697df2fcb70a4c3973ac5f70fd9fc",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "rules/half-diamond-207/rank-growth/logic/default",
+      "category": "rules",
+      "target": "half-diamond-207",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-candidate-node",
+        "runtimeExecution": "authoritative and embedded core"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/half-diamond-tests-final-319400bf.json",
+          "sha256": "75e68ddee2de4ec29d46834464c52e6c85a43af383f62fe88be593a0d7bdfdfc",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/integration.json",
+          "sha256": "e63d4caeecfc0008a2a728b8e6db1171682697df2fcb70a4c3973ac5f70fd9fc",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "rules/half-diamond-207/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "half-diamond-207",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-candidate-node",
+        "runtimeExecution": "authoritative and embedded core"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/half-diamond-tests-final-319400bf.json",
+          "sha256": "75e68ddee2de4ec29d46834464c52e6c85a43af383f62fe88be593a0d7bdfdfc",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/integration.json",
+          "sha256": "e63d4caeecfc0008a2a728b8e6db1171682697df2fcb70a4c3973ac5f70fd9fc",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "rules/knight-discipline-207/server-core/logic/default",
+      "category": "rules",
+      "target": "knight-discipline-207",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-candidate-node",
+        "runtimeExecution": "authoritative and embedded core"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/knight-discipline-tests-final-319400bf.json",
+          "sha256": "8d765f0b70c75ce48d25ee1b8f4adcf92d15f9421cefb5a934979d2e35629728",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/integration.json",
+          "sha256": "e63d4caeecfc0008a2a728b8e6db1171682697df2fcb70a4c3973ac5f70fd9fc",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "rules/knight-discipline-207/embedded-core/logic/default",
+      "category": "rules",
+      "target": "knight-discipline-207",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-candidate-node",
+        "runtimeExecution": "authoritative and embedded core"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/knight-discipline-tests-final-319400bf.json",
+          "sha256": "8d765f0b70c75ce48d25ee1b8f4adcf92d15f9421cefb5a934979d2e35629728",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/integration.json",
+          "sha256": "e63d4caeecfc0008a2a728b8e6db1171682697df2fcb70a4c3973ac5f70fd9fc",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "rules/knight-discipline-207/rank-growth/logic/default",
+      "category": "rules",
+      "target": "knight-discipline-207",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-candidate-node",
+        "runtimeExecution": "authoritative and embedded core"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/knight-discipline-tests-final-319400bf.json",
+          "sha256": "8d765f0b70c75ce48d25ee1b8f4adcf92d15f9421cefb5a934979d2e35629728",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/integration.json",
+          "sha256": "e63d4caeecfc0008a2a728b8e6db1171682697df2fcb70a4c3973ac5f70fd9fc",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "rules/knight-discipline-207/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "knight-discipline-207",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "actual-candidate-node",
+        "runtimeExecution": "authoritative and embedded core"
+      },
+      "evidence": [
+        {
+          "path": "reports/hex007/knight-discipline-tests-final-319400bf.json",
+          "sha256": "8d765f0b70c75ce48d25ee1b8f4adcf92d15f9421cefb5a934979d2e35629728",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        },
+        {
+          "path": "reports/hex007/integration.json",
+          "sha256": "e63d4caeecfc0008a2a728b8e6db1171682697df2fcb70a4c3973ac5f70fd9fc",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Local implementation preview, not approval of a formal ZIP/APK or cloud update.",
+    "Android UA/isMobile/hasTouch is simulated; software WebGL is not hardware performance acceptance.",
+    "Previous HEX006 audio listening, complete mobile effects/range, physical Android and WAN limitations remain open.",
+    "Existing Kaltsit plus flesh-rejection equipment refresh-order interaction is recorded separately; it was not changed by this task."
+  ],
+  "exactGameEquivalence": {
+    "path": "reports/hex007/freeze-equivalence.json",
+    "sha256": "61f3f0232e4880f4d3d267d8265dc1b8f8f15adc8ccf0a51b3009d3c0a8f64af",
+    "kind": "report"
+  }
+}

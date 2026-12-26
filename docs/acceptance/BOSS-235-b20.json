@@ -1,0 +1,907 @@
+{
+  "schema": 1,
+  "id": "BOSS-235-b20",
+  "version": "2.1.2",
+  "status": "draft",
+  "scope": [
+    {
+      "category": "rules",
+      "targets": [
+        "duke234"
+      ],
+      "requirements": [
+        "BOSS-235-01",
+        "BOSS-235-02",
+        "BOSS-235-03"
+      ]
+    },
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "duke234"
+      ],
+      "requirements": [
+        "BOSS-235-04"
+      ]
+    }
+  ],
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9",
+    "coreSHA256": "e5c33d7cc6d18baaadd1939485a09622702f8d246946f5e347021feeb3c621a4",
+    "configSHA256": "7753050906aa058b0d6bcfa1dec46e779bd81346b3b58aeca7e0b3183598b202",
+    "manifestSHA256": "243ea20b338e8cfc143955b09caf93770b472fbc593ba982f40c08a205124d9d",
+    "inventorySHA256": "1497e46c4f1c733c402b99656117abfac3fbd83b76ca70b7b57fd1444b00ae93",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "duke235-v1-e5c33d7cc6d18baa-7753050906aa058b"
+  },
+  "cases": [
+    {
+      "id": "rules/duke234/server-core/logic/default",
+      "category": "rules",
+      "target": "duke234",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/core-b20.json",
+          "sha256": "2e9c6bbabf09dbd9ac522c6058c4434a526f1219d0a7a8d32698fbb796cdc819",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/baseline-core-b20.json",
+          "sha256": "f906ee2e1429b0704c6378506e7a07f92903236202d6e2c5cdb7561cd753c244",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/network-b20.json",
+          "sha256": "7f60e55215d4f2009376091dfbbba255beb9bdaf743459e16852fbbd7dc8900f",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/control-expiry-b20.json",
+          "sha256": "8ee5cd3d391f1392fd785f903aad3f5aa78f2ef711fa2b28a84f79f0fc22bf6a",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke234/roster-b20.json",
+          "sha256": "4f903f9e0a17a13cb828b545718752138922eed7848f986618c98300f1abcea1",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke234/windup-b20.json",
+          "sha256": "36291d6f23ea0ddb90eada18d57d2a7a8b497adeaabdcc55c30ab46c5c10659f",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        }
+      ]
+    },
+    {
+      "id": "rules/duke234/embedded-core/logic/default",
+      "category": "rules",
+      "target": "duke234",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/core-b20.json",
+          "sha256": "2e9c6bbabf09dbd9ac522c6058c4434a526f1219d0a7a8d32698fbb796cdc819",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/baseline-core-b20.json",
+          "sha256": "f906ee2e1429b0704c6378506e7a07f92903236202d6e2c5cdb7561cd753c244",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/network-b20.json",
+          "sha256": "7f60e55215d4f2009376091dfbbba255beb9bdaf743459e16852fbbd7dc8900f",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/control-expiry-b20.json",
+          "sha256": "8ee5cd3d391f1392fd785f903aad3f5aa78f2ef711fa2b28a84f79f0fc22bf6a",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke234/roster-b20.json",
+          "sha256": "4f903f9e0a17a13cb828b545718752138922eed7848f986618c98300f1abcea1",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke234/windup-b20.json",
+          "sha256": "36291d6f23ea0ddb90eada18d57d2a7a8b497adeaabdcc55c30ab46c5c10659f",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        }
+      ]
+    },
+    {
+      "id": "rules/duke234/rank-growth/logic/default",
+      "category": "rules",
+      "target": "duke234",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/core-b20.json",
+          "sha256": "2e9c6bbabf09dbd9ac522c6058c4434a526f1219d0a7a8d32698fbb796cdc819",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/baseline-core-b20.json",
+          "sha256": "f906ee2e1429b0704c6378506e7a07f92903236202d6e2c5cdb7561cd753c244",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/network-b20.json",
+          "sha256": "7f60e55215d4f2009376091dfbbba255beb9bdaf743459e16852fbbd7dc8900f",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/control-expiry-b20.json",
+          "sha256": "8ee5cd3d391f1392fd785f903aad3f5aa78f2ef711fa2b28a84f79f0fc22bf6a",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke234/roster-b20.json",
+          "sha256": "4f903f9e0a17a13cb828b545718752138922eed7848f986618c98300f1abcea1",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke234/windup-b20.json",
+          "sha256": "36291d6f23ea0ddb90eada18d57d2a7a8b497adeaabdcc55c30ab46c5c10659f",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        }
+      ]
+    },
+    {
+      "id": "rules/duke234/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "duke234",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/core-b20.json",
+          "sha256": "2e9c6bbabf09dbd9ac522c6058c4434a526f1219d0a7a8d32698fbb796cdc819",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/baseline-core-b20.json",
+          "sha256": "f906ee2e1429b0704c6378506e7a07f92903236202d6e2c5cdb7561cd753c244",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/network-b20.json",
+          "sha256": "7f60e55215d4f2009376091dfbbba255beb9bdaf743459e16852fbbd7dc8900f",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/control-expiry-b20.json",
+          "sha256": "8ee5cd3d391f1392fd785f903aad3f5aa78f2ef711fa2b28a84f79f0fc22bf6a",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke234/roster-b20.json",
+          "sha256": "4f903f9e0a17a13cb828b545718752138922eed7848f986618c98300f1abcea1",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke234/windup-b20.json",
+          "sha256": "36291d6f23ea0ddb90eada18d57d2a7a8b497adeaabdcc55c30ab46c5c10659f",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/duke234/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 浏览器，正常菜单进入后布置固定对局场景，电脑端"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b20/visual-pc/1797682356471/report.json",
+          "sha256": "86992474507045f6c35d26703ccb386dc0121c6f96ac6d4dadaff3f3bb91ff1e",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-pc/1797682356471/q-contact.png",
+          "sha256": "6b346e446b5a2ba11a0a4dfe1c0d8dde2313576679c7517b21212b6d2715fa3f",
+          "kind": "image",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-pc/1797682356471/q-residence.png",
+          "sha256": "fd43b877ca9b2506929e7ab1caaf30fc80fa967fe4b6db72dc2cc9083dce197a",
+          "kind": "image",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-pc/1797682356471/r-ready.png",
+          "sha256": "b9e49ec33e0a42abfeb096804ae195c9134a6e99fd51d231e6778d6e77ae166b",
+          "kind": "image",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/core-b20.json",
+          "sha256": "2e9c6bbabf09dbd9ac522c6058c4434a526f1219d0a7a8d32698fbb796cdc819",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/column-b20.json",
+          "sha256": "f7dac3c3680c735382f16c5195d55105a41897b7209e0c6b56690bb2adbd5637",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "血雾首次接触和连续停留两秒时都可见控制反馈，核对 0.35 秒和满级 1.2 秒事件。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 浏览器，正常菜单进入后布置固定对局场景，模拟触屏"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b20/visual-mobile/1797682356476/report.json",
+          "sha256": "d2195ae16f610ae89cfdb7dab349988c8e650aba63c746d142161a7efe56aa7e",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-mobile/1797682356476/q-contact.png",
+          "sha256": "888a782c1a10f29888f535d311e6d108a2c9584c5fdada81c78c2455dc9f6690",
+          "kind": "image",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-mobile/1797682356476/q-residence.png",
+          "sha256": "8c0e97aaa68f615e71836f67f46edb732c5a0e9e6727b9272203427351860c8e",
+          "kind": "image",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-mobile/1797682356476/r-ready.png",
+          "sha256": "907857ff893be4c9d9fbb959f81e00ced1d62e9c8c72d5e82d693417911c0329",
+          "kind": "image",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/core-b20.json",
+          "sha256": "2e9c6bbabf09dbd9ac522c6058c4434a526f1219d0a7a8d32698fbb796cdc819",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/column-b20.json",
+          "sha256": "f7dac3c3680c735382f16c5195d55105a41897b7209e0c6b56690bb2adbd5637",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "血雾首次接触和连续停留两秒时都可见控制反馈，核对 0.35 秒和满级 1.2 秒事件。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 浏览器，正常菜单进入后布置固定对局场景，电脑端"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b20/visual-pc/1797682356471/report.json",
+          "sha256": "86992474507045f6c35d26703ccb386dc0121c6f96ac6d4dadaff3f3bb91ff1e",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-pc/1797682356471/r-aim.png",
+          "sha256": "b865f4c533ca2a75ca8b42cab82a11cfc1f01c61f59b34f37509027ae7047980",
+          "kind": "image",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-pc/1797682356471/r-hit.png",
+          "sha256": "4f8181e3d59ffe0382875125a13526fcbee125199cfc967dd6dbd03479b3e4a1",
+          "kind": "image",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/core-b20.json",
+          "sha256": "2e9c6bbabf09dbd9ac522c6058c4434a526f1219d0a7a8d32698fbb796cdc819",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/column-b20.json",
+          "sha256": "f7dac3c3680c735382f16c5195d55105a41897b7209e0c6b56690bb2adbd5637",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "血柱穿过沿途兵线，终点落在首名干员处。另核对空放、分帧及同帧事件。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 浏览器，正常菜单进入后布置固定对局场景，模拟触屏"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b20/visual-mobile/1797682356476/report.json",
+          "sha256": "d2195ae16f610ae89cfdb7dab349988c8e650aba63c746d142161a7efe56aa7e",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-mobile/1797682356476/r-aim.png",
+          "sha256": "0b0e0f22191934ce8450d95724a8194ee7f57ccb59fc9365bf42dc7a0f88ef96",
+          "kind": "image",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-mobile/1797682356476/r-hit.png",
+          "sha256": "5ac4256a37dfd3f59d5d7b845d9a394465988a3d1e47319bcb64acd0821598fd",
+          "kind": "image",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/core-b20.json",
+          "sha256": "2e9c6bbabf09dbd9ac522c6058c4434a526f1219d0a7a8d32698fbb796cdc819",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/column-b20.json",
+          "sha256": "f7dac3c3680c735382f16c5195d55105a41897b7209e0c6b56690bb2adbd5637",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "血柱穿过沿途兵线，终点落在首名干员处。另核对空放、分帧及同帧事件。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 浏览器，正常菜单进入后布置固定对局场景，电脑端"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b20/visual-pc/1797682356471/report.json",
+          "sha256": "86992474507045f6c35d26703ccb386dc0121c6f96ac6d4dadaff3f3bb91ff1e",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-pc/1797682356471/r-hit.png",
+          "sha256": "4f8181e3d59ffe0382875125a13526fcbee125199cfc967dd6dbd03479b3e4a1",
+          "kind": "image",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-pc/1797682356471/r-spawn.png",
+          "sha256": "33cc6677b38fe4844c5b8379a6d238c1848fb5a623d3ad67da716edc7c24b6f8",
+          "kind": "image",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/core-b20.json",
+          "sha256": "2e9c6bbabf09dbd9ac522c6058c4434a526f1219d0a7a8d32698fbb796cdc819",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/column-b20.json",
+          "sha256": "f7dac3c3680c735382f16c5195d55105a41897b7209e0c6b56690bb2adbd5637",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "三名小兵与干员各出现一只新生血裔。以命中帧核对后方小兵没有受到血柱伤害。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 浏览器，正常菜单进入后布置固定对局场景，模拟触屏"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b20/visual-mobile/1797682356476/report.json",
+          "sha256": "d2195ae16f610ae89cfdb7dab349988c8e650aba63c746d142161a7efe56aa7e",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-mobile/1797682356476/r-hit.png",
+          "sha256": "5ac4256a37dfd3f59d5d7b845d9a394465988a3d1e47319bcb64acd0821598fd",
+          "kind": "image",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-mobile/1797682356476/r-spawn.png",
+          "sha256": "d701109084b579ba29909d2265053b6e9aa0d07a0c5327346c3b866a7b32f110",
+          "kind": "image",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/core-b20.json",
+          "sha256": "2e9c6bbabf09dbd9ac522c6058c4434a526f1219d0a7a8d32698fbb796cdc819",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/column-b20.json",
+          "sha256": "f7dac3c3680c735382f16c5195d55105a41897b7209e0c6b56690bb2adbd5637",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "三名小兵与干员各出现一只新生血裔。以命中帧核对后方小兵没有受到血柱伤害。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 浏览器，正常菜单进入后布置固定对局场景，电脑端"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b20/visual-pc/1797682356471/report.json",
+          "sha256": "86992474507045f6c35d26703ccb386dc0121c6f96ac6d4dadaff3f3bb91ff1e",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-pc/1797682356471/r-aim.png",
+          "sha256": "b865f4c533ca2a75ca8b42cab82a11cfc1f01c61f59b34f37509027ae7047980",
+          "kind": "image",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-pc/1797682356471/r-hit.png",
+          "sha256": "4f8181e3d59ffe0382875125a13526fcbee125199cfc967dd6dbd03479b3e4a1",
+          "kind": "image",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/core-b20.json",
+          "sha256": "2e9c6bbabf09dbd9ac522c6058c4434a526f1219d0a7a8d32698fbb796cdc819",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/column-b20.json",
+          "sha256": "f7dac3c3680c735382f16c5195d55105a41897b7209e0c6b56690bb2adbd5637",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "指示器射程 32，目标计数 4。共享视野下超过旧射程的干员实际命中。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 浏览器，正常菜单进入后布置固定对局场景，模拟触屏"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b20/visual-mobile/1797682356476/report.json",
+          "sha256": "d2195ae16f610ae89cfdb7dab349988c8e650aba63c746d142161a7efe56aa7e",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-mobile/1797682356476/r-aim.png",
+          "sha256": "0b0e0f22191934ce8450d95724a8194ee7f57ccb59fc9365bf42dc7a0f88ef96",
+          "kind": "image",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-mobile/1797682356476/r-hit.png",
+          "sha256": "5ac4256a37dfd3f59d5d7b845d9a394465988a3d1e47319bcb64acd0821598fd",
+          "kind": "image",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/core-b20.json",
+          "sha256": "2e9c6bbabf09dbd9ac522c6058c4434a526f1219d0a7a8d32698fbb796cdc819",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/column-b20.json",
+          "sha256": "f7dac3c3680c735382f16c5195d55105a41897b7209e0c6b56690bb2adbd5637",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "指示器射程 32，目标计数 4。共享视野下超过旧射程的干员实际命中。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 浏览器，正常菜单进入后布置固定对局场景，电脑端"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b20/visual-pc/1797682356471/report.json",
+          "sha256": "86992474507045f6c35d26703ccb386dc0121c6f96ac6d4dadaff3f3bb91ff1e",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke234/b20/sound-check/1797682319526/report.json",
+          "sha256": "e99ab694568826c4cc0e7d85d0e7866f6a81d56f904448ef8bcbff687770d2af",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-pc/1797682356471/review.wav",
+          "sha256": "30fc98cae4ce9e56e0c774887cf4e7e13b5d4642487af0601cf59e17ffa114c2",
+          "kind": "audio",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        }
+      ],
+      "review": {
+        "method": "audio",
+        "by": "Codex",
+        "note": "复听浏览器播放缓冲按实际触发时间合成的音频，能分辨两次控制、血柱、血裔攻击与返回音，未发现多目标同时出柱的重音。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 浏览器，正常菜单进入后布置固定对局场景，模拟触屏"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b20/visual-mobile/1797682356476/report.json",
+          "sha256": "d2195ae16f610ae89cfdb7dab349988c8e650aba63c746d142161a7efe56aa7e",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke234/b20/sound-check/1797682319526/report.json",
+          "sha256": "e99ab694568826c4cc0e7d85d0e7866f6a81d56f904448ef8bcbff687770d2af",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-mobile/1797682356476/review.wav",
+          "sha256": "3545865b2f966199c20fdd1437de2aacaa990d73ebec9201d7875608e2e2e41f",
+          "kind": "audio",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        }
+      ],
+      "review": {
+        "method": "audio",
+        "by": "Codex",
+        "note": "复听浏览器播放缓冲按实际触发时间合成的音频，能分辨两次控制、血柱、血裔攻击与返回音，未发现多目标同时出柱的重音。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge 浏览器，正常菜单进入后布置固定对局场景，电脑端"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b20/visual-pc/1797682356471/report.json",
+          "sha256": "86992474507045f6c35d26703ccb386dc0121c6f96ac6d4dadaff3f3bb91ff1e",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-pc/1797682356471/returned.png",
+          "sha256": "5378009b5a8f963d49f893dc1e70840011dd0a14c76297131cc9d1f288225a44",
+          "kind": "image",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-pc/1797682356471/cleanup.png",
+          "sha256": "66ac05f3610064900134f41eaf9c16efeee2b633cc227d2b79e9c1fd84f5acaf",
+          "kind": "image",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/core-b20.json",
+          "sha256": "2e9c6bbabf09dbd9ac522c6058c4434a526f1219d0a7a8d32698fbb796cdc819",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/column-b20.json",
+          "sha256": "f7dac3c3680c735382f16c5195d55105a41897b7209e0c6b56690bb2adbd5637",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/duke234/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge 浏览器，正常菜单进入后布置固定对局场景，模拟触屏"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke235/b20/visual-mobile/1797682356476/report.json",
+          "sha256": "d2195ae16f610ae89cfdb7dab349988c8e650aba63c746d142161a7efe56aa7e",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-mobile/1797682356476/returned.png",
+          "sha256": "62a80bcda60570c2e8fb35d29eda5b34b51f72a2860bce44b1cecb74f5362564",
+          "kind": "image",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/b20/visual-mobile/1797682356476/cleanup.png",
+          "sha256": "2345821a14fced6362bb2d472781a46cd32f47c678014abda21b8bdcff43bf26",
+          "kind": "image",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/core-b20.json",
+          "sha256": "2e9c6bbabf09dbd9ac522c6058c4434a526f1219d0a7a8d32698fbb796cdc819",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        },
+        {
+          "path": "reports/duke235/column-b20.json",
+          "sha256": "f7dac3c3680c735382f16c5195d55105a41897b7209e0c6b56690bb2adbd5637",
+          "kind": "report",
+          "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "本机未发布的审核预览，双端交互为电脑端与模拟触屏，未实测安卓真机、硬件性能或公网。",
+    "视觉用例从正常入口进入后固定目标位置。首轮在血裔普攻后读取血量，已将血柱伤害取样改为命中帧再复测；后续追击仍可攻击后排。",
+    "本次不生成正式安装包，不改旧版、云服和远端。"
+  ],
+  "checks": {
+    "core": {
+      "path": "reports/duke235/core-b20.json",
+      "sha256": "2e9c6bbabf09dbd9ac522c6058c4434a526f1219d0a7a8d32698fbb796cdc819",
+      "kind": "report",
+      "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+    },
+    "baseline-core": {
+      "path": "reports/duke235/baseline-core-b20.json",
+      "sha256": "f906ee2e1429b0704c6378506e7a07f92903236202d6e2c5cdb7561cd753c244",
+      "kind": "report",
+      "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+    },
+    "column": {
+      "path": "reports/duke235/column-b20.json",
+      "sha256": "f7dac3c3680c735382f16c5195d55105a41897b7209e0c6b56690bb2adbd5637",
+      "kind": "report",
+      "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+    },
+    "network": {
+      "path": "reports/duke235/network-b20.json",
+      "sha256": "7f60e55215d4f2009376091dfbbba255beb9bdaf743459e16852fbbd7dc8900f",
+      "kind": "report",
+      "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+    },
+    "control-expiry": {
+      "path": "reports/duke235/control-expiry-b20.json",
+      "sha256": "8ee5cd3d391f1392fd785f903aad3f5aa78f2ef711fa2b28a84f79f0fc22bf6a",
+      "kind": "report",
+      "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+    },
+    "roster": {
+      "path": "reports/duke234/roster-b20.json",
+      "sha256": "4f903f9e0a17a13cb828b545718752138922eed7848f986618c98300f1abcea1",
+      "kind": "report",
+      "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+    },
+    "windup": {
+      "path": "reports/duke234/windup-b20.json",
+      "sha256": "36291d6f23ea0ddb90eada18d57d2a7a8b497adeaabdcc55c30ab46c5c10659f",
+      "kind": "report",
+      "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+    },
+    "sound": {
+      "path": "reports/duke234/b20/sound-check/1797682319526/report.json",
+      "sha256": "e99ab694568826c4cc0e7d85d0e7866f6a81d56f904448ef8bcbff687770d2af",
+      "kind": "report",
+      "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+    },
+    "pc": {
+      "path": "reports/duke235/b20/visual-pc/1797682356471/report.json",
+      "sha256": "86992474507045f6c35d26703ccb386dc0121c6f96ac6d4dadaff3f3bb91ff1e",
+      "kind": "report",
+      "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+    },
+    "mobile": {
+      "path": "reports/duke235/b20/visual-mobile/1797682356476/report.json",
+      "sha256": "d2195ae16f610ae89cfdb7dab349988c8e650aba63c746d142161a7efe56aa7e",
+      "kind": "report",
+      "runtimeSHA256": "8ba1dfd14834e0f2b8052cb2ebbf397d9ab57a0c69b1d4b912cc37059dbbffe9"
+    }
+  },
+  "reviewedAt": "2026-12-19T12:15:14.377Z"
+}

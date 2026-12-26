@@ -1,0 +1,445 @@
+{
+  "schema": 1,
+  "id": "HEX-003",
+  "kind": "design-review-ready",
+  "passed": true,
+  "readyForUserReview": true,
+  "userApproved": false,
+  "implemented": false,
+  "createdAt": "2026-11-16T09:52:05.133Z",
+  "subjects": {
+    "art-source/hex003/card-manifest.json": "d1406fd9ce9c588092ce6e600af915c98802eb21f0c5f882813c758f8ce36548",
+    "art-source/hex003/prior-rules-design-v2.json": "5704b13a3410bce81d2d3f41ff955406bd2750baba5ad56faa531e81d346bf34",
+    "art-source/hex002/mode-rules.json": "2ee5c73c1598d5e6b25862e6e0f1b174a12486097d505c99e91105397a59f509",
+    "docs/design/hex-mode.md": "432d08c376630d9b0f9d8ca6ebd8cb4450058896fa418680a58cb53c36dd7940",
+    "docs/design/hex-cards.md": "7ff2fca8371e90f1931cabbcd7374813922caa41e0e2e7644a6db98af8779654",
+    "tools/export-hex003-cards.cjs": "f3f4c38e9fd0d1046228cae7578af420bedfd6c36c2a0d0f6a661c5b32f60ace",
+    "tools/render-hex003-cards.cjs": "cc72ce08dc511f9a99e4466216f9d7b3007e0b39a2b6db4ff266f39c9696c3a9",
+    "art-source/hex001/catalog.json": "c5cd4957256fff2d4c104a4db118213dbe4454fe70837446883b6b026766741a",
+    "art-source/hex001/user-series-proposals-20261114.json": "628005772bb04972b55ac6e0f35979fd33b0abeded6f37c5c4e12fbbb1fef883"
+  },
+  "rulesSHA256": "2ee5c73c1598d5e6b25862e6e0f1b174a12486097d505c99e91105397a59f509",
+  "manifestSHA256": "d1406fd9ce9c588092ce6e600af915c98802eb21f0c5f882813c758f8ce36548",
+  "weights": [
+    {
+      "rarity": "I",
+      "weight": 26
+    },
+    {
+      "rarity": "II",
+      "weight": 22
+    },
+    {
+      "rarity": "III",
+      "weight": 18
+    },
+    {
+      "rarity": "IV",
+      "weight": 15
+    },
+    {
+      "rarity": "V",
+      "weight": 11
+    },
+    {
+      "rarity": "VI",
+      "weight": 8
+    }
+  ],
+  "previousWeights": [
+    {
+      "rarity": "I",
+      "weight": 40
+    },
+    {
+      "rarity": "II",
+      "weight": 27
+    },
+    {
+      "rarity": "III",
+      "weight": 17
+    },
+    {
+      "rarity": "IV",
+      "weight": 9
+    },
+    {
+      "rarity": "V",
+      "weight": 5
+    },
+    {
+      "rarity": "VI",
+      "weight": 2
+    }
+  ],
+  "highChance": {
+    "VVI": {
+      "before": 7,
+      "after": 19
+    },
+    "IVVI": {
+      "before": 16,
+      "after": 34
+    }
+  },
+  "preserved": [
+    {
+      "path": "art-source/hex001/catalog.json",
+      "sha256": "c5cd4957256fff2d4c104a4db118213dbe4454fe70837446883b6b026766741a",
+      "role": "原20张卡片与审核身份"
+    },
+    {
+      "path": "art-source/hex001/user-series-proposals-20261114.json",
+      "sha256": "628005772bb04972b55ac6e0f35979fd33b0abeded6f37c5c4e12fbbb1fef883",
+      "role": "五个盟约系列、17个阶级版本提案，尚未批准"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "reports/hex003/export-final-with-readme.json",
+      "sha256": "0b80fcc5ff8a85914def51dc8c742e32430654f3411d16cbe9ce6c7d6b7fb47a",
+      "kind": "report"
+    },
+    {
+      "path": "reports/hex003/render-final/report.json",
+      "sha256": "ad44c26e40572722bf6b238e41b07106aec5d791b1a50ae2333fceac399caf26",
+      "kind": "report"
+    },
+    {
+      "path": "reports/hex003/png-integrity-final.json",
+      "sha256": "c083b519fe9ad226a639eb2c4b7b5ebd8c28356df743be88cab036580cef987d",
+      "kind": "report"
+    }
+  ],
+  "checks": [
+    {
+      "name": "六阶严格递减概率合计100，高阶概率上调",
+      "passed": true
+    },
+    {
+      "name": "原生三框/六徽记/高阶TV来源和哈希核对",
+      "passed": true
+    },
+    {
+      "name": "框和徽记按nativeRect复位，原始PNG字节保持",
+      "passed": true
+    },
+    {
+      "name": "VI原生底板无数字，独立VI补字适配说明",
+      "passed": true
+    },
+    {
+      "name": "12张PNG比例164/212与透明边完整性",
+      "passed": true
+    },
+    {
+      "name": "电脑四类切换/空白模板/放大/独立反馈/导出/新规则链接",
+      "passed": true
+    },
+    {
+      "name": "模拟手机无横向溢出/触控切换/放大关闭",
+      "passed": true
+    },
+    {
+      "name": "旧20张catalog与17阶盟约提案哈希保持，原审核页逐字节复建",
+      "passed": true
+    }
+  ],
+  "visualReview": {
+    "status": "passed",
+    "reviewer": "Codex primary agent",
+    "method": "view_image审看最终六阶总览、四类布局、手机六阶/VI放大及VI空白PNG，独立子代理核对原生来源与VI底板",
+    "scope": "独立卡面审核产物，不是游戏UI或战斗验收",
+    "htmlSHA256": "c544285977b892871318aafd30c22b07e3f3599eceeddba688651081f97a2bda",
+    "images": [
+      {
+        "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\海克斯_I-VI_卡面总览.png",
+        "sha256": "f4f67cef9a21a275a18cd931904a01f5d5003728e425777f34b35a1b4a270e8f",
+        "bytes": 448145,
+        "role": "six-tier-overview"
+      },
+      {
+        "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_I_示例.png",
+        "sha256": "ae8b0c55fe1acdba9b98c0993d1b0c5e7a73ff0f684e5279b039ec6586fb5d33",
+        "bytes": 89527,
+        "role": "sample-I"
+      },
+      {
+        "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_II_示例.png",
+        "sha256": "02af0e0280052551832d2069427cb634d311561d2dc2fe71da7f34d0c68da492",
+        "bytes": 90437,
+        "role": "sample-II"
+      },
+      {
+        "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_III_示例.png",
+        "sha256": "41f751445b939700758ab1ab3ca38cd6cb1aba5f8bc5de8aa8e86eb2d60b5557",
+        "bytes": 92982,
+        "role": "sample-III"
+      },
+      {
+        "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_IV_示例.png",
+        "sha256": "865c84566c03d7582a0c79a3469dfc29a0a4bc926c6f8b44b38a6110c7543b9b",
+        "bytes": 93663,
+        "role": "sample-IV"
+      },
+      {
+        "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_V_示例.png",
+        "sha256": "bba23c6086043df996c1f15481e464397154bbb222d6096d18737657acc2985a",
+        "bytes": 117591,
+        "role": "sample-V"
+      },
+      {
+        "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_VI_示例.png",
+        "sha256": "16f034e16c0c487af6320f0ea904dd2438bcb048b7df6f40df806217f60db5d2",
+        "bytes": 116161,
+        "role": "sample-VI"
+      },
+      {
+        "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_I_空白模板.png",
+        "sha256": "4231db49b856ed6099528744f2d8b23a07b80d5854ce066804052c3ebfedcfc3",
+        "bytes": 71532,
+        "role": "template-I"
+      },
+      {
+        "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_II_空白模板.png",
+        "sha256": "3598247389d4ebb22fbaa742cef475672963f8ce5e14830a46f0911c9cd747b6",
+        "bytes": 72619,
+        "role": "template-II"
+      },
+      {
+        "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_III_空白模板.png",
+        "sha256": "f201691c741cff0c8da2e823a0eac2ced1a6e961c90300ceb78eefa166c38bc6",
+        "bytes": 75292,
+        "role": "template-III"
+      },
+      {
+        "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_IV_空白模板.png",
+        "sha256": "84e97cbbb97b22252ac3adf31081712d64cf9ca5b7563350562032955004a0a8",
+        "bytes": 76021,
+        "role": "template-IV"
+      },
+      {
+        "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_V_空白模板.png",
+        "sha256": "13a05dba9f87dd116ce45f960b0fb0c34245ed44b1e2307dd8fbc37b53d5a3f3",
+        "bytes": 100823,
+        "role": "template-V"
+      },
+      {
+        "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_VI_空白模板.png",
+        "sha256": "92014eafac734a04d3f37f8cd1e07645e5c7a5d54c582f37e724b39df8a1336e",
+        "bytes": 99630,
+        "role": "template-VI"
+      },
+      {
+        "path": "D:\\CodexBuild\\ark-moba-sync197\\reports\\hex003\\render-final\\pc-covenant.png",
+        "sha256": "59dabfe86b670ae5622a2f09f191eb91b70cdac5be2d94bdce8b4d85c6b08413",
+        "bytes": 448165,
+        "role": "desktop-category-covenant"
+      },
+      {
+        "path": "D:\\CodexBuild\\ark-moba-sync197\\reports\\hex003\\render-final\\pc-projectile.png",
+        "sha256": "388547347f5395196da635c32f0ba5488ad4d9a1aa389778d415502dcde915eb",
+        "bytes": 452888,
+        "role": "desktop-category-projectile"
+      },
+      {
+        "path": "D:\\CodexBuild\\ark-moba-sync197\\reports\\hex003\\render-final\\pc-active.png",
+        "sha256": "d41e957c3da5c7ce82496591388beb074bfc01089f5c9600dd850623169d61b0",
+        "bytes": 450375,
+        "role": "desktop-category-active"
+      },
+      {
+        "path": "D:\\CodexBuild\\ark-moba-sync197\\reports\\hex003\\render-final\\pc-collectible.png",
+        "sha256": "6cb68744ab3ef57cb9f543ffacc2e69e904f5035608ae3ca431fd5d6a948076f",
+        "bytes": 441028,
+        "role": "desktop-category-collectible"
+      },
+      {
+        "path": "D:\\CodexBuild\\ark-moba-sync197\\reports\\hex003\\render-final\\mobile-detail-VI.png",
+        "sha256": "db0b1831a5e114696ade2ca114c91732d17a42c87f6580ad02412c10a7e07453",
+        "bytes": 68325,
+        "role": "mobile-sixth-detail"
+      },
+      {
+        "path": "D:\\CodexBuild\\ark-moba-sync197\\reports\\hex003\\render-final\\mobile-six-tier.png",
+        "sha256": "c4b4104fefdc17715c0b48fb41047731d78c8d7ffdf74cd01e8cc3adaa5230e2",
+        "bytes": 124843,
+        "role": "mobile-overview"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "name": "海克斯_I-VI_卡面审核.html",
+      "bytes": 166756,
+      "sha256": "c544285977b892871318aafd30c22b07e3f3599eceeddba688651081f97a2bda",
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\海克斯_I-VI_卡面审核.html"
+    },
+    {
+      "name": "卡面素材清单.json",
+      "bytes": 9207,
+      "sha256": "d1406fd9ce9c588092ce6e600af915c98802eb21f0c5f882813c758f8ce36548",
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\卡面素材清单.json"
+    },
+    {
+      "name": "卡面阅读说明.txt",
+      "bytes": 384,
+      "sha256": "ddd1ff565d54e1b9a3985d4f87b50297d10d6feb3e5a55c30d69b6b0c910948d",
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\卡面阅读说明.txt"
+    },
+    {
+      "name": "原生素材/chess_frame_normal--texture2d.png",
+      "bytes": 13783,
+      "sha256": "5bad6bd70175896ab83c36e4c96e43dd66c739dd66cf334f75e2bb9e17d76e11",
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\原生素材\\chess_frame_normal--texture2d.png"
+    },
+    {
+      "name": "原生素材/chess_level_icon_1--texture2d.png",
+      "bytes": 1306,
+      "sha256": "5dde6e4f80c36de1e96d24a20a81a306f8cd83f4d91c821d54fcf137f94548c6",
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\原生素材\\chess_level_icon_1--texture2d.png"
+    },
+    {
+      "name": "原生素材/chess_level_icon_2--texture2d.png",
+      "bytes": 1432,
+      "sha256": "652a93391ab7aaf92842d4dc1e43a5c54053551f41d861b23210f9216bad1e76",
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\原生素材\\chess_level_icon_2--texture2d.png"
+    },
+    {
+      "name": "原生素材/chess_level_icon_3--texture2d.png",
+      "bytes": 1717,
+      "sha256": "b2c4e2475df8d78691afd32ec63b6a68064f760287ab41471a14537a829f156c",
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\原生素材\\chess_level_icon_3--texture2d.png"
+    },
+    {
+      "name": "原生素材/chess_level_icon_4--texture2d.png",
+      "bytes": 1814,
+      "sha256": "3ced66a83a9ac03b13924ae18b0c3571d256df8bda8e715058fdd507e65a22db",
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\原生素材\\chess_level_icon_4--texture2d.png"
+    },
+    {
+      "name": "原生素材/chess_frame_level_five--texture2d.png",
+      "bytes": 17553,
+      "sha256": "5908c69f3ac1ebea166ef22c9f38552b0d21ce43234c1fa416511e6e830e1e02",
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\原生素材\\chess_frame_level_five--texture2d.png"
+    },
+    {
+      "name": "原生素材/chess_level_icon_5--texture2d.png",
+      "bytes": 2334,
+      "sha256": "4e25d581412b32c0b94a2c25195fe0c34d1e4fe0f426431689c69b5a23103be7",
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\原生素材\\chess_level_icon_5--texture2d.png"
+    },
+    {
+      "name": "原生素材/frame_highlv_tv--sprite.png",
+      "bytes": 3417,
+      "sha256": "715f6522308f4e2264698a74d228584a893dd7d3a55b2d8b5221bdd3f330eadc",
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\原生素材\\frame_highlv_tv--sprite.png"
+    },
+    {
+      "name": "原生素材/chess_frame_level_six--texture2d.png",
+      "bytes": 17096,
+      "sha256": "ceebb3e171f2afd10b92c1b68d264decaac072fe52551f3b0ce7218133869138",
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\原生素材\\chess_frame_level_six--texture2d.png"
+    },
+    {
+      "name": "原生素材/chess_level_icon_6--texture2d.png",
+      "bytes": 1809,
+      "sha256": "8aaccb0255f94a6a82d51b6d3de9bfe8735f7c29ca2f6d255957009d29b6839c",
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\原生素材\\chess_level_icon_6--texture2d.png"
+    },
+    {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\海克斯_I-VI_卡面总览.png",
+      "sha256": "f4f67cef9a21a275a18cd931904a01f5d5003728e425777f34b35a1b4a270e8f",
+      "bytes": 448145,
+      "role": "six-tier-overview"
+    },
+    {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_I_示例.png",
+      "sha256": "ae8b0c55fe1acdba9b98c0993d1b0c5e7a73ff0f684e5279b039ec6586fb5d33",
+      "bytes": 89527,
+      "role": "sample-I"
+    },
+    {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_II_示例.png",
+      "sha256": "02af0e0280052551832d2069427cb634d311561d2dc2fe71da7f34d0c68da492",
+      "bytes": 90437,
+      "role": "sample-II"
+    },
+    {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_III_示例.png",
+      "sha256": "41f751445b939700758ab1ab3ca38cd6cb1aba5f8bc5de8aa8e86eb2d60b5557",
+      "bytes": 92982,
+      "role": "sample-III"
+    },
+    {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_IV_示例.png",
+      "sha256": "865c84566c03d7582a0c79a3469dfc29a0a4bc926c6f8b44b38a6110c7543b9b",
+      "bytes": 93663,
+      "role": "sample-IV"
+    },
+    {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_V_示例.png",
+      "sha256": "bba23c6086043df996c1f15481e464397154bbb222d6096d18737657acc2985a",
+      "bytes": 117591,
+      "role": "sample-V"
+    },
+    {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_VI_示例.png",
+      "sha256": "16f034e16c0c487af6320f0ea904dd2438bcb048b7df6f40df806217f60db5d2",
+      "bytes": 116161,
+      "role": "sample-VI"
+    },
+    {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_I_空白模板.png",
+      "sha256": "4231db49b856ed6099528744f2d8b23a07b80d5854ce066804052c3ebfedcfc3",
+      "bytes": 71532,
+      "role": "template-I"
+    },
+    {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_II_空白模板.png",
+      "sha256": "3598247389d4ebb22fbaa742cef475672963f8ce5e14830a46f0911c9cd747b6",
+      "bytes": 72619,
+      "role": "template-II"
+    },
+    {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_III_空白模板.png",
+      "sha256": "f201691c741cff0c8da2e823a0eac2ced1a6e961c90300ceb78eefa166c38bc6",
+      "bytes": 75292,
+      "role": "template-III"
+    },
+    {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_IV_空白模板.png",
+      "sha256": "84e97cbbb97b22252ac3adf31081712d64cf9ca5b7563350562032955004a0a8",
+      "bytes": 76021,
+      "role": "template-IV"
+    },
+    {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_V_空白模板.png",
+      "sha256": "13a05dba9f87dd116ce45f960b0fb0c34245ed44b1e2307dd8fbc37b53d5a3f3",
+      "bytes": 100823,
+      "role": "template-V"
+    },
+    {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯六阶卡面_审核稿\\PNG\\海克斯_VI_空白模板.png",
+      "sha256": "92014eafac734a04d3f37f8cd1e07645e5c7a5d54c582f37e724b39df8a1336e",
+      "bytes": 99630,
+      "role": "template-VI"
+    }
+  ],
+  "poolReady": false,
+  "gameChanged": false,
+  "packagesBuilt": false,
+  "cloudDeployed": false,
+  "githubPushed": false,
+  "limitations": [
+    "保持原生PNG字节和颜色；从Texture2D按nativeRect复位，不将trim徽记拉成正方形。",
+    "I–IV共用normal是本次适配，原框只有三类，不宣称有六张不同原画或完整Unity像素复刻。",
+    "标题、图标、效果示意和高阶TV位置为MOBA审核排版，不宣称原Unity完整定位；高阶附加对象引用尚未解析。",
+    "本次卡内图案和文案仅展示四类排版，不新增或批准实际海克斯效果；原20张及17阶盟约提案保持。",
+    "VI原生徽记PNG只有底板、未含可见数字；本稿单独叠加VI文字用于识别，原图字节不变。",
+    "Desktop headless Edge and simulated mobile only.",
+    "PNG is browser rendering of original low-resolution resources at 2x display scale, not newly recovered high-resolution original art.",
+    "No gameplay, combat balance, physical Android or online feature testing.",
+    "高阶卡池仍未补齐；原20张和17阶盟约具体效果、六阶卡面及新概率继续等待审核。"
+  ]
+}

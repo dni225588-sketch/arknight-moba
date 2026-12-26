@@ -1,0 +1,113 @@
+{
+  "id": "UI-223",
+  "kind": "ui-audio",
+  "stage": "preview",
+  "authorized": true,
+  "status": "complete",
+  "authorizationSource": "用户要求隐藏卡西米尔竞技场入口，制作与《生命流》氛围相近的原创主界面音乐，并采用 PRTS 美术风格。",
+  "summary": "PRTS 终端为本地 u9 默认主题，保留圣城精修、工业图鉴和 PRTS 竞技。隐藏卡西米尔竞技场入口，加入原创循环配乐《穹光回流》。",
+  "sourceBaseline": "docs/releases/UI-221-u6-source.json",
+  "sourceSHA256": "7d41e59d74f83f4381a52ff1f50591bc0db7856aec96cd3e5a1b5181d0ce5bd4",
+  "requirements": [
+    {
+      "id": "UI-223-01",
+      "category": "ui-layout",
+      "targets": [
+        "map-picker",
+        "music-control"
+      ],
+      "text": "主菜单、手机选图、建房等不再显示竞技场入口，保留地图资源与旧对局兼容，增加主界面音乐控制。"
+    },
+    {
+      "id": "UI-223-02",
+      "category": "vfx-audio",
+      "targets": [
+        "lobby-music"
+      ],
+      "text": "创作原创氛围音乐并只在主界面循环，保护已有音效及禁选和对局配乐。"
+    },
+    {
+      "id": "UI-223-03",
+      "category": "ui-layout",
+      "targets": [
+        "selection",
+        "draft-deploy",
+        "battle-hud",
+        "panels",
+        "results"
+      ],
+      "text": "新增 PRTS 黑白灰终端视觉，覆盖默认主题，保留旧版可切换。"
+    }
+  ],
+  "nextAction": "保留本地预览，正式整合时从最新基线重建并完成缺测项目及发行验证。",
+  "remaining": [],
+  "affected": [
+    {
+      "category": "ui-layout",
+      "targets": [
+        "map-picker",
+        "music-control",
+        "selection",
+        "draft-deploy",
+        "battle-hud",
+        "panels",
+        "results"
+      ]
+    },
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "lobby-music"
+      ]
+    }
+  ],
+  "candidate": {
+    "version": "2.0.13",
+    "source": "docs/releases/UI-223-u9-source.json",
+    "sourceSHA256": "8cbd0a3dd7c4bd9ab3973f089e6ba511077c9e6ea362b2c6a6b36c0fed6c6dd6",
+    "inventory": "docs/releases/UI-223-u9-files.json",
+    "inventorySHA256": "6aa365ad2eb92356af958cacaae44ea77145525b3551496047d5ed0418ea1e76",
+    "preview": true,
+    "formalRelease": false,
+    "tag": "u9",
+    "game": ".local/ui221/u9/game",
+    "mapArtId": "laterano216",
+    "fingerprint": {
+      "runtimeSHA256": "956b1a805f60f071b87e1b6f19cea63fe137589b9f37a181e4416848797b4e4b",
+      "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+      "configSHA256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd",
+      "manifestSHA256": "4b33767b400e6334c487ffdb23965818779f0fa667eb73e57405c578c554c1ac",
+      "inventorySHA256": "6aa365ad2eb92356af958cacaae44ea77145525b3551496047d5ed0418ea1e76",
+      "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+      "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+      "capability": "wall213-v1-f36695259beab3a4-2d1eb0d3b70a1638"
+    },
+    "status": "preview",
+    "acceptance": "docs/acceptance/UI-223-u9.json"
+  },
+  "limitations": [
+    "仅独立本机预览，未发布、未替换正式版和并行性能候选。前台启动器为模拟请求与路径核对，未启动实际监听。",
+    "Edge 本地资源路由和横屏触控模拟，未测试手机真机和真实联机。PC 键盘为控件聚焦后确认以及局内快捷键，未覆盖全程无鼠标导航。",
+    "1V1 训练开启兵线后通过测试接口定位中路并触发胜负，5V5 到预选。没有在本版等待整场自然结算。",
+    "回录使用浏览器内音频节点，未验证真实扬声器。未进行帧率或正式发行验收。"
+  ],
+  "results": {
+    "launcher": "tools/启动新版UI.cmd",
+    "legacy": "node tools/play-ui221.cjs u6",
+    "audio": {
+      "title": "穹光回流",
+      "seconds": 160,
+      "bpm": 72,
+      "file": "art-source/hall223/return-of-light.ogg",
+      "sha256": "c1c0ed80730ae8fa76ed2f1ad58ff13643048f038f0ededc3212854bd862540a"
+    },
+    "compatibility": "保留旧地图和联机内核，旧选图回退圣城。编成、禁选、部署、局内信息、装备、设置和结算覆盖双端四主题。",
+    "shots": 178,
+    "testedReports": 24,
+    "passedReports": 24,
+    "acceptanceRows": {
+      "passed": 124,
+      "total": 138
+    }
+  }
+}

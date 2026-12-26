@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "kind": "workflow-only",
+  "taskId": "GITHUB-206",
+  "id": "GITHUB-206",
+  "passed": true,
+  "createdAt": "2026-11-17T05:18:11.158Z",
+  "sourceCommit": "4009a75bb3d573a5033f4f0048a2b6161fd9d602",
+  "testedIndexTree": "58a09fe4c5382d25c89cea4cf4e6305572dd13c1",
+  "checks": [
+    {
+      "name": "Raw index preserves working source bytes and excludes package/signing/cache files",
+      "passed": true
+    },
+    {
+      "name": "Clean checkout repository/workflow/native/portable-source checks",
+      "passed": true,
+      "checks": 8
+    },
+    {
+      "name": "Clean checkout current baseline regression shards",
+      "passed": true,
+      "suites": 10
+    },
+    {
+      "name": "Latest206 snapshot restore, actual preview HTTP host, dual-core rules and portable snapshot",
+      "passed": true,
+      "currencyCases": 13,
+      "halfDiamondCases": 10,
+      "applicableLegacyCases": 31,
+      "embeddedCases": 6
+    },
+    {
+      "name": "GitHub source branch actually received source commit",
+      "passed": true,
+      "remoteCommit": "4009a75bb3d573a5033f4f0048a2b6161fd9d602"
+    }
+  ],
+  "subjects": {
+    "AGENTS.md": "0b319654552db98ad8cc2fc22de58e1a3bbc1161f2403cdcfb9f60ddd188276f",
+    ".gitattributes": "241c2a3ac1a5c291c260c4d6008e38d29c55c508dc759feee3593414b6f1f46c",
+    ".gitignore": "6356ac8b7775a2cfcf1a9a420079924f5c3710ba3dce9ed09a5e8fb26f489606",
+    ".github/workflows/ci.yml": "e8178930d5209df6f02c0efc7c5e3e30b409f345a26c89701e62bdff84d47fae",
+    "package.json": "249f94c66389b2ff190b4df4955a807de3c0eada2c9dbc2b9525d492b1522ce8",
+    "README.md": "1f9cf4c42cade8d1443205dc72a93630a1c21bc192478d6a503abd27e8741e30",
+    "CHANGELOG.md": "724e4919f4a587ac12a95025b4f951544e1d474de06b92e50b3ce004367a4386",
+    "tools/workflow.cjs": "9ce97ac82a2a3c0e04b38e90bd8991005f5c73598e9e0bf6ebccf3b5626c0438",
+    "tools/build.cjs": "5b6028da5fbe4a1d5ef5c8ecad5527f3bc8239cb87d34f8d268a746aa7286d43",
+    "tools/restore-hex206-snapshot.cjs": "1b9f0237fdd648f52d723622768f46b3ad838d0f3839f5a9921998bc6e6b2c4a",
+    "tools/start-hex206-from-repository.cjs": "4f526a4c7bd129f51b6114be6112523264b788c9168ef555f47daa2a2214291d",
+    "docs/releases/HEX-007-b1-source.json": "94f6d7a4e0348ba510af4ae5c30e52ec3e74725ae3b9e4acc6bf45fb2b30b26f",
+    "docs/releases/HEX-007-b1-files.json": "79c598938f54e3bde2c62940d4e5c5883ff59f6fc02316ac66dc04322b66f62e"
+  },
+  "evidence": [
+    {
+      "path": "reports/github206/index-byte-audit.json",
+      "sha256": "c30dec84fbc76bd2de97718a546dbf862d055188bd8f012aad50e4257d6a0725"
+    },
+    {
+      "path": "reports/github206/clean-base-validation.json",
+      "sha256": "57eec557a80020747ddf7836f0b8e50cc124c7f70da1fecc816a620e227e056a"
+    },
+    {
+      "path": "reports/github206/clean-regression-validation.json",
+      "sha256": "06d2869d0248f8dfe4d526778d08baf05e996087b8280565153d15870e224acb"
+    },
+    {
+      "path": "reports/github206/clean-hex206-validation.json",
+      "sha256": "5a457722d7fff40171a7466eec6a98c0bea6388363bec74ea53dd191df088efe"
+    },
+    {
+      "path": "reports/github206/scratch-cleanup-rejected.json",
+      "sha256": "9caae8b109bcf6951a16089935a51beee82b2b659018d16e080d28ac242863fb"
+    }
+  ],
+  "archivedCleanReports": "reports/github206/clean-evidence",
+  "publication": {
+    "repository": "dni225588-sketch/arknight-moba",
+    "visibility": "private",
+    "branch": "codex/release199-cloud-ui",
+    "pullRequest": 11,
+    "url": "https://github.com/dni225588-sketch/arknight-moba/pull/11",
+    "sourcePushVerified": true
+  },
+  "limitations": [
+    "Local clean validation ran on Windows Node22; remote GitHub checks are tracked separately.",
+    "No new formal package/gameplay/visual/physical-device/performance approval, cloud deployment or main merge."
+  ],
+  "scratchCleanup": {
+    "schema": 1,
+    "id": "GITHUB-206-scratch-cleanup",
+    "completed": false,
+    "target": "D:/CodexBuild/ark-moba-sync197/.local/github206-clean-b1",
+    "action": "Remove only owned clean-checkout test export after evidence archival",
+    "rejectedByAutomaticApproval": true,
+    "reason": "blocked by policy",
+    "processWasNotStarted": true,
+    "retried": false,
+    "sourcePublicationUnaffected": true
+  }
+}

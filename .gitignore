@@ -16,6 +16,15 @@ coverage/
 __pycache__/
 *.pyc
 reports/
+# Local integration overlays and one-off browser audit builds are reproducible.
+art-source/talulah202/integration/staging/
+art-source/talulah202/integration/materialization-active.json
+# Local review transactions and historical trial copies are not maintenance input.
+art-source/talulah202/integration/review-updates/
+art-source/talulah202/integration/review-update-active.json
+art-source/talulah202/integration/*-test.json
+isolated-*/
+art-source/talulah202/runtime-preview/*-audit-build/
 *.bundle
 *.zip
 *.7z
@@ -38,6 +47,15 @@ reports/
 *.pem
 *.key
 *.mobileprovision
+*.idsig
+signing.json
+local.properties
+*keystore*.properties
+native/android/app/src/main/assets/game/
+native/android/cache/
+native/android/outputs/
+native/android/verification/
+native/pc/verification/
 
 # Local IDE configuration
 .idea/

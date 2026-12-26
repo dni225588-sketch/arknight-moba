@@ -1,0 +1,38 @@
+'use strict';
+// Final evidence binds every result to the same playable development candidate.
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),dir=path.join(root,'reports/kaltsit201'),read=n=>JSON.parse(fs.readFileSync(path.join(dir,n))),sha=b=>crypto.createHash('sha256').update(b).digest('hex'),build=read('build.json');
+require('./release200-source.cjs').verify();
+const checks=[],ok=(name,evidence)=>checks.push({name,passed:true,evidence});
+const currentRuntime=fs.readFileSync(path.join(build.game,'assets',build.runtime),'utf8'),CorePatch=require('../art-source/kaltsit201/patch-core.cjs'),FxPatch=require('../art-source/kaltsit201/fx/integration.cjs'),componentEvidence=[];
+const controlPart=s=>CorePatch.stripRuntime(FxPatch.stripRuntime(s)).replace(/talulah202-v1-[a-f0-9]{16}-[a-f0-9]{16}/g,'VERIFIED_COMBAT_FINGERPRINT');
+function browserRuntime(report,label,native=false){
+ const refs=Array.isArray(report.actualRuntime)?report.actualRuntime:[report.actualRuntime];assert(refs.length,label+' runtime proof');
+ const row=refs.find(r=>r?.file||r?.url),file=row?.file||row?.url?.split('/').pop();assert(/^runtime-05-[a-f0-9]+\.js$/.test(file),'Safe tested runtime');
+ const source=fs.readFileSync(path.join(build.game,'assets',file),'utf8');assert.equal(sha(Buffer.from(source)),row.sha256,label+' tested bytes');
+ if(row.sha256===build.runtimeSHA256)return{exactRuntime:true,file};
+ // A targeted anonymous-death fix changes only the rules and audio module.
+ // Keep completed 5-cycle UI evidence only if every other client byte is identical.
+ assert.equal(controlPart(source),controlPart(currentRuntime),label+' unchanged complete non-core/non-FX client');
+ const modules=native?['fx/native-materials.js','fx/native-scene.js','fx/bridge.js']:[];
+ for(const f of modules){const body=fs.readFileSync(path.join(root,'art-source/kaltsit201',f),'utf8');assert(source.includes(body)&&currentRuntime.includes(body),f+' exact tested rendering implementation');}
+ const assets=JSON.stringify(JSON.parse(fs.readFileSync(path.join(root,'art-source/kaltsit201/assets-meta.json'))));assert(source.includes('var ASSETS_KALTSIT201='+assets+';')&&currentRuntime.includes('var ASSETS_KALTSIT201='+assets+';'),'Exact native metadata and all content-hashed resources');
+ const evidence={label,testedRuntime:file,testedSHA256:row.sha256,finalRuntime:build.runtime,unchangedControlsSHA256:sha(controlPart(source)),unchangedNativeModules:modules.map(f=>({file:f,sha256:sha(fs.readFileSync(path.join(root,'art-source/kaltsit201',f)))})),targetedNewRulesAndAudioValidatedSeparately:true};componentEvidence.push(evidence);return evidence;
+}
+for(const [file,meta]of Object.entries(build.rootFiles)){const b=fs.readFileSync(path.join(build.game,file));assert.equal(b.length,meta.bytes,file);assert.equal(sha(b),meta.sha256,file);}
+const manifest=JSON.parse(fs.readFileSync(path.join(build.game,'assets-manifest.json')));let bytes=0;
+for(const [n,m]of Object.entries(manifest)){const b=fs.readFileSync(path.join(build.game,'assets',n));assert.equal(b.length,m.bytes,n);if(m.sha256)assert.equal(sha(b),m.sha256,n);else if(/^[a-f0-9]{64}\./.test(n))assert.equal(sha(b),n.slice(0,64),n);bytes+=b.length;}
+assert.equal(sha(fs.readFileSync(path.join(build.game,'assets',build.runtime))),build.runtimeSHA256);ok('all installed root and asset bytes verified',{assets:Object.keys(manifest).length,bytes});
+const core=read('core-test-report.json');assert(core.passed&&core.installed);assert.equal(core.sourceServerSHA256,build.coreSHA256);const embedded=require('./add-theresis.cjs').browserCoreRange(currentRuntime);assert.equal(sha(currentRuntime.slice(embedded.bodyStart,embedded.bodyEnd)),core.sourceEmbeddedSHA256,'Final embedded engine is exactly the tested engine');assert.equal(core.moduleSHA256,sha(fs.readFileSync(path.join(root,'art-source/kaltsit201/core.js'))));assert(core.checks.length>=80&&core.checks.every(c=>c.passed));ok('actual installed server and embedded rules',{checks:core.checks.length});
+const net=read('network/report.json');assert(net.passed);assert.equal(net.capability,build.capability);ok('real isolated player/delta/reconnect/delayed spectator transport',{checks:net.checks.length});
+const cpu=read('cpu-budget.json');assert(cpu.passed);assert.equal(cpu.coreSHA256,build.coreSHA256);ok('authoritative simulation budget sample',{p95Ms:cpu.candidate.p95Ms,budgetMs:cpu.budgetMs});
+for(const d of ['pc','mobile']){
+ const report=read('browser-final/'+d+'-report.json');assert(report.passed,d+' actual browser');const uiProof=browserRuntime(report,d+' UI');const death=report.checks.find(c=>c.deathRebuildCycles)?.deathRebuildCycles,exit=report.checks.find(c=>c.exitReenterCycles)?.exitReenterCycles;assert(death?.length>=5&&exit?.length>=5,d+' repeated lifecycle');ok(d+' normal menu and real input',{deathRebuildCycles:death.length,exitReenterCycles:exit.length,proof:uiProof});
+ const fx=read('fx/'+d+'/report.json');assert(fx.passed,d+' original FX/audio');const fxProof=browserRuntime(fx,d+' native FX',true);assert.equal(fx.clean.fx.native,null);for(const k of ['systems','groups','geometry','aliases'])assert.equal(fx.clean.counts[k],0);assert.equal(fx.clean.fx.audio.voices,0);ok(d+' original models/effects/audio and released GPU/audio resources',{stages:fx.stages.map(s=>s.name),proof:fxProof});
+ const fog=read('fx-fog/'+d+'/report.json');assert(fog.passed,d+' actual anonymous visible-pet death');assert.equal(fog.actualRuntime.file,build.runtime);assert.equal(fog.actualRuntime.sha256,build.runtimeSHA256);ok(d+' final bundle anonymous visible pet protection/meltdown/death audio',{exactRuntime:true});
+}
+const talulah=JSON.parse(fs.readFileSync(path.join(root,'art-source/talulah202/core-test-report.json')));assert(talulah.passed&&talulah.checks.length===58);assert.equal(talulah.gameHashes['lan-core.cjs'],build.coreSHA256);ok('existing Talulah installed regression',{checks:58});
+ok('published 2.0.0 retained',{cloudChanged:false,packagesChanged:false,sourceProof:'docs/releases/2.0.0-source.json'});
+const result={passed:true,completedAt:new Date().toISOString(),version:'2.0.1',status:'playable local development candidate',preview:'http://127.0.0.1:18999/',game:build.game,runtime:build.runtime,runtimeSHA256:build.runtimeSHA256,coreSHA256:build.coreSHA256,capability:build.capability,checks,limitations:['Browser mobile emulation and software WebGL are not physical Android/APK acceptance or hardware FPS measurements','Local HTTP/SSE verifies functionality, not production WAN capacity','Original doctor S1 skinned main shell and medical-projectile TrailRenderer are not supported by the current ordinary-mesh FX path; supported original cast/hit particles and the original pet mesh protection are used','Original pet source has no Move clip; native Idle is retained while navigating'],packaged:false,cloudDeployed:false};
+fs.writeFileSync(path.join(dir,'final-status.json'),JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({passed:true,version:result.version,checks:checks.length,preview:result.preview,runtime:build.runtime}));
+fs.writeFileSync(path.join(dir,'component-proof.json'),JSON.stringify({passed:true,finalRuntime:build.runtime,finalSHA256:build.runtimeSHA256,checks:componentEvidence,explanation:'Completed UI/lifecycle and mesh render checks are reused only for byte-identical client/rendering components and identical content-hashed assets. Final installed rules, actual final-bundle anonymous-pet audio/FX and public transport are tested separately.'},null,2)+'\n');

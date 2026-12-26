@@ -1,0 +1,182 @@
+/* PRTS selection. Priority layer comes before the optional theme layers.
+   The neutral canvas and the action strip frame the actual operator art. */
+@layer prtsSelection223 {
+html.ui221:not(.industrial20):not(.champion23){
+ --u-bg:#101316!important;--u-panel:#1d2328!important;--u-raised:#31363c!important;
+ --u-line:#50565c!important;--u-sub:#bfc6ca!important;--u-ink:#fff!important;
+ --u-accent:#20bff4!important;--u-gold:#ffcd44!important;--u-halo:#19b8ed38!important;
+ --u-danger:#fc5d54!important;--u-numerals:"Bahnschrift SemiCondensed","Arial Narrow",Consolas,monospace!important;
+ --numbers:"Bahnschrift Condensed","Arial Narrow","Arial",sans-serif;
+ --tape:repeating-linear-gradient(116deg,transparent 0 4px,currentColor 4px 6px);
+ --slots:repeating-linear-gradient(90deg,#fff9 0 1px,transparent 1px 4px,#fff9 4px 6px,transparent 6px 9px,#fff9 9px 10px,transparent 10px 13px);
+ & #select {
+  --u-accent:#20bff4!important; --u-gold:#ffca32!important;--u-line:#485057!important;
+  background:linear-gradient(0deg,#161a1dee,transparent 21%),linear-gradient(135deg,#e7eaeb,#aeb8bc)!important;
+  color:#11161a!important;
+ }
+ & #select::before{
+  content:""!important;position:absolute!important;inset:0!important;z-index:-2!important;
+  background:var(--field221,linear-gradient(#a4b2b5,#cdd5d9)) 50% 50% / cover no-repeat!important;
+  height:100%!important;width:100%!important;pointer-events:none!important;transform:none!important;
+  filter:grayscale(1) contrast(1.2) blur(3px)!important;opacity:.27!important;mix-blend-mode:multiply!important;
+ }
+ & #select::after{
+  content:""!important;position:absolute!important;inset:0!important;z-index:-1!important;pointer-events:none!important;
+  width:100%!important;height:100%!important;opacity:1!important;transform:none!important;
+  background:linear-gradient(108deg,transparent 48%,#fff2 48% 56%,transparent 56%),
+             linear-gradient(180deg,#fff5,transparent 41%,#171e2440 64%,#0d1014e6 99%),
+             repeating-linear-gradient(0deg,transparent 0 52px,#fff2 52px 53px),
+             repeating-linear-gradient(90deg,transparent 0 52px,#fff2 52px 53px)!important;
+ }
+ & #select :is(button,input,select,#uQuery221,.heroCard,.sumCard,.sumSlot,#selDetail,.portraitFrame19,.hcName,.hcRole){border-radius:0!important}
+ & #select :is(#mobileSelectHead152,h2) :is(select,button:not(#hallMusic223)),& #select #hallMusic223{
+    color:#fff!important;background:#181c21e8!important;border:1px solid #ffffff21!important;box-shadow:none!important;
+ }
+ & #select :is(#mobileSelectHead152,h2) :is(button,select):hover{background:#29363d!important;border-color:#20bff4!important}
+ & #select h2 :is(button svg,.themeControl20 span){color:#d9dee0!important}
+ & #select #uFilters221{background:#0000!important;padding:0!important;gap:7px!important}
+ & #select #uRoles221{background:#15191df0!important;gap:1px!important}
+ & #select #uRoles221 button{color:#e2e8ea!important;text-shadow:none!important;box-shadow:none!important;border:0!important}
+ & #select #uRoles221 button:hover{background:#36464e!important}
+ & #select #uRoles221 button[aria-pressed=true]{
+   background:#fff!important;color:#13191e!important;box-shadow:inset 0 -4px #1fbdf2!important;
+ }
+ & #select :is(#uQuery221,#uFavorites221){
+   background:#fff!important;box-shadow:0 2px 6px #081a2821!important;border:0!important;color:#1e2a31!important;
+ }
+ & #select #uFavorites221[aria-pressed=true]{background:#f7cf55!important}
+ & #select #uFavorites221[aria-pressed=true] svg{fill:#26292e!important}
+ & #select #uQuery221:focus-within{box-shadow:0 0 0 2px #0eaedc inset!important}
+ & #select #uInput221{color:#0a1519!important;caret-color:#008ac0!important}
+ & #select #uQuery221 svg,& #select #uInput221::placeholder{color:#50595d!important}
+ & #select #uReset221{background:#ebeff3!important}
+ & #select #uCount221{color:#0f151a!important;font-weight:800!important}
+ & #select #uEmpty221{background:#151b21e6!important;color:white!important}
+ & #select #selectCards{scrollbar-color:#1c272f66 transparent!important}
+ & #select #selectCards .heroCard{
+   --foil221:#ced3d3!important;box-shadow:0 2px 5px #0c141b36!important;
+   border:0!important;background:#15181bf5!important;isolation:isolate!important;
+ }
+ & #select #selectCards .heroCard .portraitFrame19{
+   background:linear-gradient(117deg,#fff6 15%,transparent 15% 69%,#fff4 69% 80%,transparent 80%),
+      radial-gradient(ellipse at center,#fff 2%,var(--foil221) 75%)!important;
+   height:calc(100% - 18px)!important;
+ }
+ & #select #selectCards .heroCard .portraitFrame19::before{
+   content:""!important;opacity:1!important;inset:0!important;
+   background:repeating-linear-gradient(90deg,#29343d11 0 1px, transparent 1px 27px),
+   repeating-linear-gradient(0deg,#29343d11 0 1px, transparent 1px 27px)!important;
+ }
+ & #select #selectCards .heroCard .portraitFrame19::after{
+   background:linear-gradient(0deg,#15181b 0%,#111418bd 11%,#0d10153d 29%,transparent 43%)!important;
+ }
+ & #select #selectCards .heroCard .portraitFrame19 img.nativeAvatar1511{
+   filter:drop-shadow(3px 5px 3px #09172140)!important;
+   transition:transform .16s ease-out;
+ }
+ & #select #selectCards .heroCard .hcName{color:#fff!important;letter-spacing:.035em!important;text-shadow:0 1px 4px #000e!important}
+ & #select #selectCards .heroCard .hcRole{color:#c4ccd1!important;font-size:clamp(11px,.78vw,13px)!important}
+ & #select #selectCards .heroCard .prtsIndex{
+  background:#101417f5!important;color:#fff!important;padding:3px 6px!important;border:0!important;
+  box-shadow:none!important;font-weight:800!important;
+ }
+ & #select #selectCards .heroCard[data-ui-favorite] .prtsIndex{background:#ffd557!important;color:#101417!important}
+ & #select #selectCards .heroCard.sel{
+    --foil221:#26c3ef!important;
+    box-shadow:0 2px 6px #063e5555!important;background:#062a3a!important;
+ }
+ & #select #selectCards .heroCard.sel::before{box-shadow:0 0 0 3px #20bff4 inset!important}
+ & #select #selectCards .heroCard.sel .hcName{color:#52d4ff!important}
+ & #select #selectCards .heroCard.sel::after{background:#20bff4!important;color:black!important;clip-path:polygon(28% 0,100% 0,100% 100%,0 100%)!important}
+ & #select #selectCards .heroCard:hover:not(.sel)::before{content:""!important;position:absolute!important;inset:0!important;z-index:4!important;box-shadow:0 0 0 2px #fff inset!important;pointer-events:none!important}
+ & #select #selDetail {
+   background:linear-gradient(115deg,#20262aed,#101418fa 84%)!important; color:#fff!important;
+   border:0!important;box-shadow:0 4px 18px #050d1938!important;
+ }
+ & #select #uBanner221{
+   background:linear-gradient(116deg,transparent 0 56%,#fff9 56% 64%,transparent 64%),linear-gradient(138deg,#f0f2f3,#a7b3b9)!important;
+ }
+ & #select #uBanner221::before{
+   background:linear-gradient(0deg,#1a2024 0%,#0d141b99 19%,transparent 53%),linear-gradient(112deg,#18324231,transparent 45%)!important;
+ }
+ & #select #uBanner221::after{
+   content:""!important;position:absolute!important;inset:0!important;box-shadow:none!important;z-index:-1!important;width:100%!important;height:100%!important;
+   background:repeating-linear-gradient(90deg,transparent 0 36px,#747e8730 36px 37px),repeating-linear-gradient(0deg,transparent 0 36px,#747e8730 36px 37px)!important;
+ }
+ & #select #uFile221{background:#111519f2!important;color:white!important;border:0!important;border-left:4px solid #20bff4!important;line-height:1.16!important;font-weight:700!important}
+ & #select #uFile221::before{content:"PRTS / "!important;color:#acd9ea!important}
+ & #select #uMark221{background:#15191ef5!important;color:white!important;border:0!important;box-shadow:0 3px 8px #0004!important}
+ & #select #uMark221[aria-pressed=true]{background:#ffce42!important;color:black!important}
+ & #select #selDetail img.big{border:1px solid #ffffff9c!important;box-shadow:0 2px 9px #0004!important;border-radius:0!important}
+ & #select #selDetail .ddName{font-family:var(--u-font)!important;font-weight:900!important;letter-spacing:.055em!important;color:white!important;text-shadow:0 2px 8px #000d!important}
+ & #select #selDetail .ddRole{color:#58d6ff!important}
+ & #select #selDetail .ddSec{
+   color:#141a1f!important;background:linear-gradient(112deg,#f5f6f7 0 35%,transparent 35% 36%,#777f8545 36%)!important;
+   border:0!important;border-left:5px solid #20bff4!important;font-weight:800!important;padding-block:3px!important;
+ }
+ & #select #selDetail .recommendPreview17 b{color:#f7f8f9!important}
+ & #select #selDetail .recommendPreview17 img{background:#15191e!important;border-color:#73818a99!important;border-radius:0!important}
+ & #select #selDetail .recommendPreview17 small,& #select #selDetail .ddLine{color:#c9d0d4!important}
+ & #select #summonPick{background:linear-gradient(114deg,#11161be8 0 24%,#252b31ef 24%)!important;border:0!important;box-shadow:inset 4px 0 #1ebff3!important}
+ & #select #summonPick .sumSlot.sel{outline-color:#20bff4!important}
+ & #select #summonPick :is(.sumSlot,.sumCard){background:#11161a!important;border-color:#788189!important}
+ & #select .mapCaption17{color:#fff!important}
+ & #select #mapStudio25{color:white!important;text-decoration:underline!important;text-underline-offset:3px!important}
+ & #select button.mapCard17{background:linear-gradient(104deg,#0f151bea 0 36%,#10171f83 47%,transparent),var(--art221) center/cover!important;border:1px solid #fff7!important}
+ & #select button.mapCard17:is(:hover,.selected){border-color:#20bff4!important;box-shadow:inset 0 0 0 2px #20bff4!important}
+ & #select button.mapCard17.selected i{background:#20bff4!important;color:#071821!important}
+ & #select button.mapCard17 small{color:#6edbff!important}
+ & #select #hex206-entry{
+   background:linear-gradient(117deg,#21252af7 0 64%,#30353b 64% 67%,#22282d 67% 76%,#363b3f 76%),#1d2125!important;
+   border:0!important;box-shadow:inset 5px 0 #ffcf46!important;color:#ffcf46!important;
+ }
+ & #select #hex206-entry .hex207-entry-glyph i{background:#11161d!important;border-color:#ffcf46!important;color:#ffcf46!important}
+ & #select #hex206-entry .hex207-entry-meta{color:#cdd3d7!important}
+ & #select .prtsSelectActions>button{background:#33383df2!important;color:#fff!important;border:0!important;box-shadow:0 2px 8px #07090f4a!important;letter-spacing:.025em!important}
+ & #select .prtsSelectActions>button:hover{background:#50585f!important}
+ & #select .prtsSelectActions #draftQuick149s{background:#f7f8f9!important;color:#0e181e!important}
+ & #select .prtsSelectActions #startBtn{
+   color:#08171e!important;clip-path:none!important;
+   background:linear-gradient(115deg,#20bff4 0 81%,#54d0ff 81% 83%,#1bb7eb 83% 90%,#12acde 90%)!important;
+   border:0!important;box-shadow:none!important;
+ }
+ & #select .prtsSelectActions #startBtn:hover{filter:brightness(1.12)!important}
+ &.mobile149o #select :is(#mobileDrawerBack152,#mapPicker17){background:#191d21f7!important;color:white!important}
+ &.mobile149o #select #mobileDrawerBack152 button{background:#20bff4!important;color:#101519!important}
+ & #select #mobilePrep152 button{background:#20252a!important;color:white!important;border:0!important}
+ & #select #mobilePrep152 button b{color:#53d5ff!important}
+
+ &:not(.mobile149o) #select>h2{
+   isolation:isolate!important;color:white!important;padding-bottom:0!important;margin-top:calc(-1 * clamp(5px,.8vh,12px))!important;
+   background:transparent!important;border:0!important;
+ }
+ &:not(.mobile149o) #select>h2::before{
+   content:""!important;position:absolute!important;inset:-22px -50vw 0!important;z-index:-1!important;
+   background:linear-gradient(115deg,#101317 0 48%,#202529 48% 54%,#1b2024 54% 54.3%,#161a1df7 54.3%)!important;
+   opacity:1!important;mask:none!important;box-shadow:0 4px 14px #14202735!important;
+ }
+ &:not(.mobile149o) #select>h2::after{
+   content:""!important;position:absolute!important;left:0!important;bottom:-2px!important;height:4px!important;
+   width:85px!important;background:#20bff4!important;filter:none!important;
+ }
+ &:not(.mobile149o) #select #uSeal221{width:85px!important;height:auto!important;color:white!important;filter:none!important;aspect-ratio:auto!important;margin-right:9px!important;border-right:1px solid #ffffff52!important;display:block!important}
+ &:not(.mobile149o) #select #uSeal221 svg{display:none!important}
+ &:not(.mobile149o) #select #uSeal221::before{content:"PRTS";display:block;font:900 italic 26px/1 Arial,sans-serif;letter-spacing:-1.75px}
+ &:not(.mobile149o) #select #uSeal221::after{content:"";display:block;margin:4px 0 0 2px;background:var(--slots);width:59px;height:6px}
+ &:not(.mobile149o) #select #uTitle221 b{color:#fff!important;font:800 clamp(22px,2vw,35px)/1.25 var(--u-font)!important;letter-spacing:.04em!important;text-shadow:none!important}
+ &:not(.mobile149o) #select #uTitle221 small{font:600 11px var(--numbers)!important;letter-spacing:.11em!important;color:#aab2ba!important}
+ &:not(.mobile149o) #select #uTitle221 small::before{content:"// ";color:#20bff4}
+ &:not(.mobile149o) #select #uBanner221{height:clamp(178px,30vh,384px)!important}
+ &.mobile149o #select #mobileSelectHead152{background:#11161bf5!important;border:0!important;box-shadow:-62px 0 #14191d,62px 0 #14191d!important;padding-block:3px!important}
+ &.mobile149o #select #mobileSelectHead152 strong{color:white!important}
+ &.mobile149o #select #mobileSelectHead152 strong::before{content:"PRTS";font:900 italic 15px Arial;letter-spacing:-.6px;color:#55d2ff;margin-right:8px}
+ &.mobile149o #select #uBanner221::before{background:linear-gradient(0deg,#1c2227,transparent 32%)!important}
+ &.mobile149o #select #selectCards .heroCard .hcRole{font-size:10px!important}
+ &.mobile149o #select #selectCards .heroCard .portraitFrame19{height:calc(100% - 14px)!important}
+ &.mobile149o #select #uFile221::before{content:none!important}
+ &.mobile149o #select #uFilters221{gap:4px!important}
+ &.mobile149o #select #uRoles221 button{padding:0 clamp(4px,.86vw,9px)!important}
+ @media(max-width:1180px){& #select #uTitle221 small{display:none!important}}
+ @media(max-width:780px){& #select #mobileSelectHead152 strong::before{display:none!important}}
+}
+}

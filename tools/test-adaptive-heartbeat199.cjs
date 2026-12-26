@@ -1,0 +1,22 @@
+'use strict';
+const assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs'),path=require('node:path'),p=require('../art-source/network199/adaptive-heartbeat.cjs');
+let time=1000,requests=[],resolve,reject;
+const LAN={token:'A',active:true,room:{phase:'playing'},lastRx:1000},document={hidden:false},navigator={onLine:true},performance={now:()=>time};
+const ctx={LAN,document,navigator,performance,Promise,Map,Number,Math,lanNotice(){},lanApi(action){assert.equal(action,'heartbeat');requests.push({at:time,token:LAN.token});return new Promise((a,b)=>{resolve=a;reject=b;});},setInterval(){return 123},clearInterval(){}};
+const install=vm.runInNewContext('('+p.installAdaptiveHeartbeat199.toString()+')',ctx),scheduler=install(),flush=async()=>{await Promise.resolve();await Promise.resolve();await Promise.resolve();};
+(async()=>{
+ scheduler.step();assert.equal(requests.length,1);
+ time=3000;scheduler.step();assert.equal(requests.length,1,'no overlapping heartbeats for same token');
+ resolve({});await flush();time=4000;LAN.lastRx=4000;scheduler.step();assert.equal(requests.length,1,'normal stays 4 seconds');
+ time=5000;LAN.lastRx=5000;scheduler.step();assert.equal(requests.length,2);resolve({});await flush();
+ time=7100;scheduler.step();assert.equal(requests.length,3,'stale gets 1 second');
+ time=9000;scheduler.step();assert.equal(requests.length,3,'unresponsive request remains bounded');
+ reject(Error('network timeout'));await flush();time=10000;scheduler.step();assert.equal(requests.length,3,'failed connection backs off');time=11001;scheduler.step();assert.equal(requests.length,4);resolve({});await flush();
+ document.hidden=true;time=20000;scheduler.step();assert.equal(requests.length,5,'background keeps normal heartbeat');resolve({});await flush();time+=1000;scheduler.step();assert.equal(requests.length,5,'background not accelerated');
+ document.hidden=false;navigator.onLine=false;time+=4000;scheduler.step();assert.equal(requests.length,6,'offline indicator cannot suppress reachable LAN');reject(Error('offline'));await flush();time+=1000;scheduler.step();assert.equal(requests.length,6,'unreachable network probes back off');
+ time+=3001;navigator.onLine=true;LAN.active=false;LAN.room.phase='loading';LAN.lastRx=time;scheduler.step();assert.equal(requests.length,7);resolve({});await flush();time+=1000;scheduler.step();assert.equal(requests.length,7,'loading stays normal cadence');
+ LAN.active=true;LAN.room.phase='playing';for(let i=0;i<2;i++){time+=1000;LAN.lastRx=time;scheduler.step();}assert.equal(requests.length,7,'resource wait while SSE receives snapshots stays normal');
+ LAN.token='B';time+=1000;scheduler.step();assert.equal(requests.length,8);LAN.token='A';time+=1000;scheduler.step();assert.equal(requests.length,9);time+=3000;scheduler.step();assert.equal(requests.length,9,'token churn cannot overlap heartbeat for same token');
+ const game=path.resolve(__dirname,'../game'),html=fs.readFileSync(path.join(game,'moba_single.html'),'utf8'),runtime=html.match(/data-runtime-05="assets\/([^"]+)"/)[1],src=fs.readFileSync(path.join(game,'assets',runtime),'utf8'),out=p.patchRuntime(src);assert.equal(p.stripRuntime(out),src);assert.equal(p.patchRuntime(out),out);
+ scheduler.stop();console.log(JSON.stringify({passed:true,checks:['normal 4s','stale playing 1s','one in-flight per token including token churn','timeout backoff','background 4s','offline indicator cannot block LAN','loading and resource waiting','idempotent exact inverse']}));
+})().catch(e=>{console.error(e.stack);process.exitCode=1});

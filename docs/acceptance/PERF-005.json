@@ -1,0 +1,380 @@
+{
+  "schema": 1,
+  "id": "PERF-005",
+  "version": "2.0.6",
+  "status": "draft",
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "c53b5bf8fca04a73ab8a93be88a7a9a193286b9e5582845360b26adc5eac9a54",
+    "coreSHA256": "2c5c4226310a2e42e965b06849dd1bff2bbb5dcca86e848e63a200fc16752c4a",
+    "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+    "manifestSHA256": "4f74de819099e88e7a1b1874f3fc0aaf6ad59c69e8519705704242f27421852e",
+    "inventorySHA256": "eb29b1e932eb840e6c683faefcda8879cdf1dcfe23c2974fc4c739637eb45bd2",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "hex206-v1-2c5c4226310a2e42-c4b2bb935908db8e"
+  },
+  "scope": [
+    {
+      "category": "rules",
+      "targets": [
+        "target-selection",
+        "snapshot"
+      ],
+      "requirements": [
+        "PERF-005-R1",
+        "PERF-005-R2"
+      ]
+    },
+    {
+      "category": "pc-performance",
+      "targets": [
+        "frame-and-animation"
+      ],
+      "requirements": [
+        "PERF-005-R3"
+      ]
+    },
+    {
+      "category": "docs",
+      "targets": [
+        "handoff-and-evidence"
+      ],
+      "requirements": [
+        "PERF-005-R4"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "rules/target-selection/server-core/logic/default",
+      "category": "rules",
+      "target": "target-selection",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf005/actual-core-b1.json",
+          "sha256": "6b37fabb0d8017cbc2d607b3f4476d66b3f341190c7fd5b6ac34b32382a77015",
+          "kind": "report",
+          "runtimeSHA256": "c53b5bf8fca04a73ab8a93be88a7a9a193286b9e5582845360b26adc5eac9a54"
+        },
+        {
+          "path": "reports/perf005/combined-b1.json",
+          "sha256": "de18ec1cb875aefbc76cab8c37115c440ca53865014f40300f72b91cbce1b7aa",
+          "kind": "report",
+          "runtimeSHA256": "c53b5bf8fca04a73ab8a93be88a7a9a193286b9e5582845360b26adc5eac9a54"
+        }
+      ],
+      "note": "Four actual-engine normal/hex comparisons preserve ordered snapshots, targets, positions, animation and cooldowns. Snapshot implementation retained; all comparisons are to each engine own parent."
+    },
+    {
+      "id": "rules/target-selection/embedded-core/logic/default",
+      "category": "rules",
+      "target": "target-selection",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf005/actual-core-b1.json",
+          "sha256": "6b37fabb0d8017cbc2d607b3f4476d66b3f341190c7fd5b6ac34b32382a77015",
+          "kind": "report",
+          "runtimeSHA256": "c53b5bf8fca04a73ab8a93be88a7a9a193286b9e5582845360b26adc5eac9a54"
+        },
+        {
+          "path": "reports/perf005/combined-b1.json",
+          "sha256": "de18ec1cb875aefbc76cab8c37115c440ca53865014f40300f72b91cbce1b7aa",
+          "kind": "report",
+          "runtimeSHA256": "c53b5bf8fca04a73ab8a93be88a7a9a193286b9e5582845360b26adc5eac9a54"
+        }
+      ],
+      "note": "Four actual-engine normal/hex comparisons preserve ordered snapshots, targets, positions, animation and cooldowns. Snapshot implementation retained; all comparisons are to each engine own parent."
+    },
+    {
+      "id": "rules/target-selection/rank-growth/logic/default",
+      "category": "rules",
+      "target": "target-selection",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/target-selection/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "target-selection",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/snapshot/server-core/logic/default",
+      "category": "rules",
+      "target": "snapshot",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf005/actual-core-b1.json",
+          "sha256": "6b37fabb0d8017cbc2d607b3f4476d66b3f341190c7fd5b6ac34b32382a77015",
+          "kind": "report",
+          "runtimeSHA256": "c53b5bf8fca04a73ab8a93be88a7a9a193286b9e5582845360b26adc5eac9a54"
+        },
+        {
+          "path": "reports/perf005/combined-b1.json",
+          "sha256": "de18ec1cb875aefbc76cab8c37115c440ca53865014f40300f72b91cbce1b7aa",
+          "kind": "report",
+          "runtimeSHA256": "c53b5bf8fca04a73ab8a93be88a7a9a193286b9e5582845360b26adc5eac9a54"
+        }
+      ],
+      "note": "Four actual-engine normal/hex comparisons preserve ordered snapshots, targets, positions, animation and cooldowns. Snapshot implementation retained; all comparisons are to each engine own parent."
+    },
+    {
+      "id": "rules/snapshot/embedded-core/logic/default",
+      "category": "rules",
+      "target": "snapshot",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf005/actual-core-b1.json",
+          "sha256": "6b37fabb0d8017cbc2d607b3f4476d66b3f341190c7fd5b6ac34b32382a77015",
+          "kind": "report",
+          "runtimeSHA256": "c53b5bf8fca04a73ab8a93be88a7a9a193286b9e5582845360b26adc5eac9a54"
+        },
+        {
+          "path": "reports/perf005/combined-b1.json",
+          "sha256": "de18ec1cb875aefbc76cab8c37115c440ca53865014f40300f72b91cbce1b7aa",
+          "kind": "report",
+          "runtimeSHA256": "c53b5bf8fca04a73ab8a93be88a7a9a193286b9e5582845360b26adc5eac9a54"
+        }
+      ],
+      "note": "Four actual-engine normal/hex comparisons preserve ordered snapshots, targets, positions, animation and cooldowns. Snapshot implementation retained; all comparisons are to each engine own parent."
+    },
+    {
+      "id": "rules/snapshot/rank-growth/logic/default",
+      "category": "rules",
+      "target": "snapshot",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/snapshot/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "snapshot",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "pc-performance/frame-and-animation/opening-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "frame-and-animation",
+      "surface": "opening-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "browser": "Headless Edge",
+        "canvas": "2560x1440",
+        "scope": "fixed10-player normal offline,2runs per source"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf005/hardware-comparison-v1.json",
+          "sha256": "4b25a1d2eeb5a4bedf414ed358bb271af387e08676bb253c35504fdae7885786",
+          "kind": "report",
+          "runtimeSHA256": "c53b5bf8fca04a73ab8a93be88a7a9a193286b9e5582845360b26adc5eac9a54"
+        }
+      ],
+      "note": "Scoped measured frame ranges recorded, with explicit background/dt/GC and causality limits. First-use spikes remain; no all-device or full-match claim."
+    },
+    {
+      "id": "pc-performance/frame-and-animation/walking-frame-time/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "frame-and-animation",
+      "surface": "walking-frame-time",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware",
+        "browser": "Headless Edge",
+        "canvas": "2560x1440",
+        "scope": "fixed10-player normal offline,2runs per source"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf005/hardware-comparison-v1.json",
+          "sha256": "4b25a1d2eeb5a4bedf414ed358bb271af387e08676bb253c35504fdae7885786",
+          "kind": "report",
+          "runtimeSHA256": "c53b5bf8fca04a73ab8a93be88a7a9a193286b9e5582845360b26adc5eac9a54"
+        }
+      ],
+      "note": "Scoped measured frame ranges recorded, with explicit background/dt/GC and causality limits. First-use spikes remain; no all-device or full-match claim."
+    },
+    {
+      "id": "pc-performance/frame-and-animation/first-use-effects/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "frame-and-animation",
+      "surface": "first-use-effects",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf005/hardware-comparison-v1.json",
+          "sha256": "4b25a1d2eeb5a4bedf414ed358bb271af387e08676bb253c35504fdae7885786",
+          "kind": "report",
+          "runtimeSHA256": "c53b5bf8fca04a73ab8a93be88a7a9a193286b9e5582845360b26adc5eac9a54"
+        },
+        {
+          "path": "reports/perf005/spine-integrity-b1.json",
+          "sha256": "68dc3fcb9b03400cd45a5e222e216466139f86c7ff4f9f2d411330cb44cd0957",
+          "kind": "report",
+          "runtimeSHA256": "c53b5bf8fca04a73ab8a93be88a7a9a193286b9e5582845360b26adc5eac9a54"
+        }
+      ],
+      "note": "Client/animation/resources retained. Full first-use and native lifetime acceptance not established."
+    },
+    {
+      "id": "pc-performance/frame-and-animation/resource-lifecycle/pc-hardware/default",
+      "category": "pc-performance",
+      "target": "frame-and-animation",
+      "surface": "resource-lifecycle",
+      "device": "pc-hardware",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc-hardware",
+        "renderer": "hardware"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf005/hardware-comparison-v1.json",
+          "sha256": "4b25a1d2eeb5a4bedf414ed358bb271af387e08676bb253c35504fdae7885786",
+          "kind": "report",
+          "runtimeSHA256": "c53b5bf8fca04a73ab8a93be88a7a9a193286b9e5582845360b26adc5eac9a54"
+        },
+        {
+          "path": "reports/perf005/spine-integrity-b1.json",
+          "sha256": "68dc3fcb9b03400cd45a5e222e216466139f86c7ff4f9f2d411330cb44cd0957",
+          "kind": "report",
+          "runtimeSHA256": "c53b5bf8fca04a73ab8a93be88a7a9a193286b9e5582845360b26adc5eac9a54"
+        }
+      ],
+      "note": "Client/animation/resources retained. Full first-use and native lifetime acceptance not established."
+    },
+    {
+      "id": "docs/handoff-and-evidence/links-and-state/node/default",
+      "category": "docs",
+      "target": "handoff-and-evidence",
+      "surface": "links-and-state",
+      "device": "node",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "node",
+        "runtime": "v22.14.0"
+      },
+      "evidence": [
+        {
+          "path": "reports/perf005/final-integrity-b1.json",
+          "sha256": "2356b9745ab2a6c646dfa08651ea0f204b13930202cf18da6e9a400bedb2e789",
+          "kind": "report",
+          "runtimeSHA256": "c53b5bf8fca04a73ab8a93be88a7a9a193286b9e5582845360b26adc5eac9a54"
+        }
+      ],
+      "note": "Full source and parent inventories plus maintained input hashes verified; experimental development candidate correctly rejected by formal package gate."
+    }
+  ],
+  "limitations": [
+    "Only two runs per source, with fixed legal roster/native RNG and private timing wrappers. Background load, thermals, GC and variable real frame dt are not fully isolated.",
+    "Direction input follows a fountain-area route with blocked/stationary periods; it is not20seconds of continuous walking or a full-map match.",
+    "The unchanged snapshot path also measures faster in candidate runs. Do not attribute every measured difference solely to the visibility-source cache.",
+    "Node alternating fixed-step traces show roughly+1.8% normal/-1.2% hex CPU change, not a stable tick gain. Browser observations are recorded independently.",
+    "Opening still includes159–285ms maximum frames and driver/program-info waits. These are not claimed solved.",
+    "Timed scopes overlap. Main Three counters exclude separate Spine/foreground renderers. No native-package, low-spec, physical Android, full Hex GPU match, long-session or WAN acceptance.",
+    "Native ordinary simulation data and specified guarded instance/prototype method overrides only; not arbitrary side-effect proxies or global Array/Math monkeypatch equivalence.",
+    "Actual combined semantics cover eight measured simulation seconds per engine/mode after20second warmup; six cards and mid-lane placement are disclosed stress fixtures.",
+    "No new snapshot-index or distance-predicate patch is in B1, despite their code and negative evidence being retained.",
+    "Acceptance remains draft. Rank matrices, full first-use coverage, full resource lifetime, low-spec, long match, Android, native packages, actual Hex GPU play and WAN remain unverified."
+  ]
+}

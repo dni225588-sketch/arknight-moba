@@ -1,0 +1,5546 @@
+{
+  "schema": 1,
+  "id": "TRIO-209",
+  "version": "2.0.9",
+  "status": "draft",
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197",
+    "coreSHA256": "a49a6d5507df93aab7b956887d58861dae9fe367c748eadff3cf8d096a102a86",
+    "configSHA256": "62fbf913d07e065cab1b39eeba8edeb6a84d773073c2809fbf05b9c50ec43680",
+    "manifestSHA256": "560fdb7a319069a6b9bfb1d1db76285f89e81b8f017ca4a896573b811b8703fb",
+    "inventorySHA256": "acf37366d73a1cf38d4fd3c521111efd5bcf150e313e57c3bc0774af7ce099e4",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "trio209-v1-a49a6d5507df93aa-62fbf913d07e065c"
+  },
+  "scope": [
+    {
+      "category": "operator",
+      "targets": [
+        "ray",
+        "magallan",
+        "lee"
+      ],
+      "requirements": [
+        "TRIO-209-R1"
+      ]
+    },
+    {
+      "category": "rules",
+      "targets": [
+        "ray",
+        "magallan",
+        "lee"
+      ],
+      "requirements": [
+        "TRIO-209-R2"
+      ]
+    },
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "ray",
+        "magallan",
+        "lee"
+      ],
+      "requirements": [
+        "TRIO-209-R3"
+      ]
+    },
+    {
+      "category": "network",
+      "targets": [
+        "ray",
+        "magallan",
+        "lee"
+      ],
+      "requirements": [
+        "TRIO-209-R4"
+      ]
+    },
+    {
+      "category": "platform",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "requirements": [
+        "TRIO-209-R5"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "operator/ray/select-avatar/pc/prts",
+      "category": "operator",
+      "target": "ray",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/avatar-prts-ray.png",
+          "sha256": "4d679d1239dc222de622f6117ebb41d209f6034ce64b11ea54d7bc89bf8e514b",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/select-avatar/pc/industrial",
+      "category": "operator",
+      "target": "ray",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/avatar-industrial-ray.png",
+          "sha256": "0978e37b836663a79fd695e2421086baf4c0912ed2413ca214aff6d5a2ec81dd",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/select-avatar/pc/champion",
+      "category": "operator",
+      "target": "ray",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/avatar-champion-ray.png",
+          "sha256": "61b5dca26fc0d67264d979dcdd862bace360c65b536503653c6bcd039e5a79ce",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/select-avatar/mobile-simulated/prts",
+      "category": "operator",
+      "target": "ray",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/avatar-prts-ray.png",
+          "sha256": "d6924678b569691e97aa40942f990c8b3cb29edfb9e15839c9fe00c0f51eacfd",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/select-avatar/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "ray",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/avatar-industrial-ray.png",
+          "sha256": "b76f78321064816abc3c06e62c432eb8f45083711aee94fe112f656ec37c6a9e",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/select-avatar/mobile-simulated/champion",
+      "category": "operator",
+      "target": "ray",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/avatar-champion-ray.png",
+          "sha256": "610bc9e84bf432bece2f59a8395bb90659c9f69f8bae42189be1c03ab776b15b",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/detail-avatar/pc/prts",
+      "category": "operator",
+      "target": "ray",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/detail-prts-ray.png",
+          "sha256": "da49c2e7c77b3914167cda6ac8efadf6e4fc55b2ad7aba6c81544dfe072f5e49",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/detail-avatar/pc/industrial",
+      "category": "operator",
+      "target": "ray",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/detail-industrial-ray.png",
+          "sha256": "da49c2e7c77b3914167cda6ac8efadf6e4fc55b2ad7aba6c81544dfe072f5e49",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/detail-avatar/pc/champion",
+      "category": "operator",
+      "target": "ray",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/detail-champion-ray.png",
+          "sha256": "da49c2e7c77b3914167cda6ac8efadf6e4fc55b2ad7aba6c81544dfe072f5e49",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/detail-avatar/mobile-simulated/prts",
+      "category": "operator",
+      "target": "ray",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/detail-prts-ray.png",
+          "sha256": "bc15aebed1d3ced405447c41bccfe5d1438473d936af7a66f221b747a806576a",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/detail-avatar/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "ray",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/detail-industrial-ray.png",
+          "sha256": "bc15aebed1d3ced405447c41bccfe5d1438473d936af7a66f221b747a806576a",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/detail-avatar/mobile-simulated/champion",
+      "category": "operator",
+      "target": "ray",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/detail-champion-ray.png",
+          "sha256": "bc15aebed1d3ced405447c41bccfe5d1438473d936af7a66f221b747a806576a",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/bp-seat/pc/prts",
+      "category": "operator",
+      "target": "ray",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/bp-seat/pc/industrial",
+      "category": "operator",
+      "target": "ray",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/bp-seat/pc/champion",
+      "category": "operator",
+      "target": "ray",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/bp-seat/mobile-simulated/prts",
+      "category": "operator",
+      "target": "ray",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/bp-seat/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "ray",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/bp-seat/mobile-simulated/champion",
+      "category": "operator",
+      "target": "ray",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/lobby-avatar/pc/prts",
+      "category": "operator",
+      "target": "ray",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/lobby-avatar/pc/industrial",
+      "category": "operator",
+      "target": "ray",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/lobby-avatar/pc/champion",
+      "category": "operator",
+      "target": "ray",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/lobby-avatar/mobile-simulated/prts",
+      "category": "operator",
+      "target": "ray",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/lobby-avatar/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "ray",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/lobby-avatar/mobile-simulated/champion",
+      "category": "operator",
+      "target": "ray",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/minimap/pc/prts",
+      "category": "operator",
+      "target": "ray",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/minimap/pc/industrial",
+      "category": "operator",
+      "target": "ray",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/minimap/pc/champion",
+      "category": "operator",
+      "target": "ray",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/minimap/mobile-simulated/prts",
+      "category": "operator",
+      "target": "ray",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/minimap/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "ray",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/minimap/mobile-simulated/champion",
+      "category": "operator",
+      "target": "ray",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/bp-background/pc/prts",
+      "category": "operator",
+      "target": "ray",
+      "surface": "bp-background",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/bp-prts-ray.png",
+          "sha256": "549dbaa74ce666eac14028aa1a2af311676a98678e73e06598978af1ef59b928",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/bp-background/pc/industrial",
+      "category": "operator",
+      "target": "ray",
+      "surface": "bp-background",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/bp-industrial-ray.png",
+          "sha256": "073adf0274521b33f8131df1da8e890357af3f0192d064205dd61d9a2d5fe887",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/bp-background/pc/champion",
+      "category": "operator",
+      "target": "ray",
+      "surface": "bp-background",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/bp-champion-ray.png",
+          "sha256": "4522ad0c588fa1fa12f52132898ef99bc880714a697a9fda5ebccd5ef21cf2b1",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/bp-background/mobile-simulated/prts",
+      "category": "operator",
+      "target": "ray",
+      "surface": "bp-background",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/bp-prts-ray.png",
+          "sha256": "526bec3dc08ed09f3ad217415afd0592a807a55d1d867f0206b15edd2b90c422",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/bp-background/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "ray",
+      "surface": "bp-background",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/bp-industrial-ray.png",
+          "sha256": "1e0272a464b81fd92f4927afefd0604e7c556c5efc24e32bd8e8a775cc5369f6",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/bp-background/mobile-simulated/champion",
+      "category": "operator",
+      "target": "ray",
+      "surface": "bp-background",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/bp-champion-ray.png",
+          "sha256": "504a797550d72b9414904bef690f7bca124d35b3dda792ec9547ed90b831efa6",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/deployment/pc/prts",
+      "category": "operator",
+      "target": "ray",
+      "surface": "deployment",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/deployment-prts-ray.png",
+          "sha256": "a1c17f645dc35f8be9bde584108281189aa806e91c617a214cf79270c614b866",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/deployment/pc/industrial",
+      "category": "operator",
+      "target": "ray",
+      "surface": "deployment",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/deployment-industrial-ray.png",
+          "sha256": "a1c17f645dc35f8be9bde584108281189aa806e91c617a214cf79270c614b866",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/deployment/pc/champion",
+      "category": "operator",
+      "target": "ray",
+      "surface": "deployment",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/deployment-champion-ray.png",
+          "sha256": "7443026c4975b42c063cd78a7fcc9df5ec98b5eafba1d38c0bdac41d3368aa2a",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/deployment/mobile-simulated/prts",
+      "category": "operator",
+      "target": "ray",
+      "surface": "deployment",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/deployment-prts-ray.png",
+          "sha256": "3a1bbf6a5005171bbf08b4aaa721de85e53a3dae6c91d1ee52fa31df83e19b6e",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/deployment/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "ray",
+      "surface": "deployment",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/deployment-industrial-ray.png",
+          "sha256": "3a1bbf6a5005171bbf08b4aaa721de85e53a3dae6c91d1ee52fa31df83e19b6e",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/deployment/mobile-simulated/champion",
+      "category": "operator",
+      "target": "ray",
+      "surface": "deployment",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/deployment-champion-ray.png",
+          "sha256": "3a1bbf6a5005171bbf08b4aaa721de85e53a3dae6c91d1ee52fa31df83e19b6e",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/ray/original-chibi/pc/prts",
+      "category": "operator",
+      "target": "ray",
+      "surface": "original-chibi",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/original-chibi/pc/industrial",
+      "category": "operator",
+      "target": "ray",
+      "surface": "original-chibi",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/original-chibi/pc/champion",
+      "category": "operator",
+      "target": "ray",
+      "surface": "original-chibi",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/original-chibi/mobile-simulated/prts",
+      "category": "operator",
+      "target": "ray",
+      "surface": "original-chibi",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/original-chibi/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "ray",
+      "surface": "original-chibi",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/original-chibi/mobile-simulated/champion",
+      "category": "operator",
+      "target": "ray",
+      "surface": "original-chibi",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/selection-voice/pc/prts",
+      "category": "operator",
+      "target": "ray",
+      "surface": "selection-voice",
+      "device": "pc",
+      "theme": "prts",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/selection-voice/pc/industrial",
+      "category": "operator",
+      "target": "ray",
+      "surface": "selection-voice",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/selection-voice/pc/champion",
+      "category": "operator",
+      "target": "ray",
+      "surface": "selection-voice",
+      "device": "pc",
+      "theme": "champion",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/selection-voice/mobile-simulated/prts",
+      "category": "operator",
+      "target": "ray",
+      "surface": "selection-voice",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/selection-voice/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "ray",
+      "surface": "selection-voice",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/selection-voice/mobile-simulated/champion",
+      "category": "operator",
+      "target": "ray",
+      "surface": "selection-voice",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/skill-icons/pc/prts",
+      "category": "operator",
+      "target": "ray",
+      "surface": "skill-icons",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/skill-icons/pc/industrial",
+      "category": "operator",
+      "target": "ray",
+      "surface": "skill-icons",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/skill-icons/pc/champion",
+      "category": "operator",
+      "target": "ray",
+      "surface": "skill-icons",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/skill-icons/mobile-simulated/prts",
+      "category": "operator",
+      "target": "ray",
+      "surface": "skill-icons",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/skill-icons/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "ray",
+      "surface": "skill-icons",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/skill-icons/mobile-simulated/champion",
+      "category": "operator",
+      "target": "ray",
+      "surface": "skill-icons",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/bindings/pc/prts",
+      "category": "operator",
+      "target": "ray",
+      "surface": "bindings",
+      "device": "pc",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/bindings/pc/industrial",
+      "category": "operator",
+      "target": "ray",
+      "surface": "bindings",
+      "device": "pc",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/bindings/pc/champion",
+      "category": "operator",
+      "target": "ray",
+      "surface": "bindings",
+      "device": "pc",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/bindings/mobile-simulated/prts",
+      "category": "operator",
+      "target": "ray",
+      "surface": "bindings",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/bindings/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "ray",
+      "surface": "bindings",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/ray/bindings/mobile-simulated/champion",
+      "category": "operator",
+      "target": "ray",
+      "surface": "bindings",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/select-avatar/pc/prts",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/avatar-prts-magallan.png",
+          "sha256": "c0b18a038795771c5ee1f628f041bf74d691d1ba4b5839501f99a0caa6783eaf",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/select-avatar/pc/industrial",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/avatar-industrial-magallan.png",
+          "sha256": "d598e3ee69500fff5cb3d4259c4a04f1fb47e9b4ac325b1901da348ccc2cfc25",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/select-avatar/pc/champion",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/avatar-champion-magallan.png",
+          "sha256": "347735ea2254d58b1e424fc0a52698dd388e0e5bb491b182cba2a4bbc523087c",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/select-avatar/mobile-simulated/prts",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/avatar-prts-magallan.png",
+          "sha256": "e31cc0678aca1ad69d2c53e54c384c8a5f8e4527edf9d22891dfe915e8034672",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/select-avatar/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/avatar-industrial-magallan.png",
+          "sha256": "546846f02797d3da3fb900708726ece0f35a5741bb2f1a59139db51a4db1bb45",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/select-avatar/mobile-simulated/champion",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/avatar-champion-magallan.png",
+          "sha256": "09a542d599012cdddb8adc05fe5ebfc600a3d4c88dda03595e5645e3cc38cf34",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/detail-avatar/pc/prts",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/detail-prts-magallan.png",
+          "sha256": "6d3d74e7e8fa2857c0f3646f85586ea0651a82549dc0d44c1fc1a0043afc775f",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/detail-avatar/pc/industrial",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/detail-industrial-magallan.png",
+          "sha256": "a6310af220f2c8bb24c96c4ff46b5aa18fdd8921c87c772dc9b1b29f0637c997",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/detail-avatar/pc/champion",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/detail-champion-magallan.png",
+          "sha256": "a6310af220f2c8bb24c96c4ff46b5aa18fdd8921c87c772dc9b1b29f0637c997",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/detail-avatar/mobile-simulated/prts",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/detail-prts-magallan.png",
+          "sha256": "54cbed61c6fafa99b1ade427f5ac60a27438050a02142041b45ff4433ab44f80",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/detail-avatar/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/detail-industrial-magallan.png",
+          "sha256": "54cbed61c6fafa99b1ade427f5ac60a27438050a02142041b45ff4433ab44f80",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/detail-avatar/mobile-simulated/champion",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/detail-champion-magallan.png",
+          "sha256": "54cbed61c6fafa99b1ade427f5ac60a27438050a02142041b45ff4433ab44f80",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/bp-seat/pc/prts",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/bp-seat/pc/industrial",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/bp-seat/pc/champion",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/bp-seat/mobile-simulated/prts",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/bp-seat/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/bp-seat/mobile-simulated/champion",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/lobby-avatar/pc/prts",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/lobby-avatar/pc/industrial",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/lobby-avatar/pc/champion",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/lobby-avatar/mobile-simulated/prts",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/lobby-avatar/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/lobby-avatar/mobile-simulated/champion",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/minimap/pc/prts",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/minimap/pc/industrial",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/minimap/pc/champion",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/minimap/mobile-simulated/prts",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/minimap/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/minimap/mobile-simulated/champion",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/bp-background/pc/prts",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "bp-background",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/bp-prts-magallan.png",
+          "sha256": "5b5ede0ea4f523b912d0f78b36d46cf436104735ed1522a17e3c1ca5eebb3322",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/bp-background/pc/industrial",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "bp-background",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/bp-industrial-magallan.png",
+          "sha256": "5bf7139ebbc28f300751b12e8ee90d06a12210e3e4191486c6c7c5963acfc85a",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/bp-background/pc/champion",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "bp-background",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/bp-champion-magallan.png",
+          "sha256": "7945c9e854a421a7ff8c31e0cc36b570c9b39835c6902426fcc3ac732fe17111",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/bp-background/mobile-simulated/prts",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "bp-background",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/bp-prts-magallan.png",
+          "sha256": "eacfa35b255b4a7dda8add82a17c0eb3dcaf4169ec8eb3ae5b940f5853f2f35a",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/bp-background/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "bp-background",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/bp-industrial-magallan.png",
+          "sha256": "56c1a07739939b8553c2d128c8e7d60a3615b07fcba88030c2eb7e5ae3be0c29",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/bp-background/mobile-simulated/champion",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "bp-background",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/bp-champion-magallan.png",
+          "sha256": "f0efdc30a6a101bb644781d7cb78f1bd24db8073cca2ad39426e921e21a13e2c",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/deployment/pc/prts",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "deployment",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/deployment-prts-magallan.png",
+          "sha256": "16ef48ee1c6f447e5dd5389ec3ca703beb99215b0bbf6576cceb8da63685c615",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/deployment/pc/industrial",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "deployment",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/deployment-industrial-magallan.png",
+          "sha256": "16ef48ee1c6f447e5dd5389ec3ca703beb99215b0bbf6576cceb8da63685c615",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/deployment/pc/champion",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "deployment",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/deployment-champion-magallan.png",
+          "sha256": "32e50708fe41322ec67e8577ff842d4d7934176f54a150eee118c9eb63eceac5",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/deployment/mobile-simulated/prts",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "deployment",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/deployment-prts-magallan.png",
+          "sha256": "cced43d5a8589d3403f23b18b0b4cc5f09363dacc5785bbc91affce50bccead7",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/deployment/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "deployment",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/deployment-industrial-magallan.png",
+          "sha256": "cced43d5a8589d3403f23b18b0b4cc5f09363dacc5785bbc91affce50bccead7",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/deployment/mobile-simulated/champion",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "deployment",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/deployment-champion-magallan.png",
+          "sha256": "cced43d5a8589d3403f23b18b0b4cc5f09363dacc5785bbc91affce50bccead7",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/magallan/original-chibi/pc/prts",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "original-chibi",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/original-chibi/pc/industrial",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "original-chibi",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/original-chibi/pc/champion",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "original-chibi",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/original-chibi/mobile-simulated/prts",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "original-chibi",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/original-chibi/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "original-chibi",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/original-chibi/mobile-simulated/champion",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "original-chibi",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/selection-voice/pc/prts",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "selection-voice",
+      "device": "pc",
+      "theme": "prts",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/selection-voice/pc/industrial",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "selection-voice",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/selection-voice/pc/champion",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "selection-voice",
+      "device": "pc",
+      "theme": "champion",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/selection-voice/mobile-simulated/prts",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "selection-voice",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/selection-voice/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "selection-voice",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/selection-voice/mobile-simulated/champion",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "selection-voice",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/skill-icons/pc/prts",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "skill-icons",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/skill-icons/pc/industrial",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "skill-icons",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/skill-icons/pc/champion",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "skill-icons",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/skill-icons/mobile-simulated/prts",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "skill-icons",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/skill-icons/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "skill-icons",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/skill-icons/mobile-simulated/champion",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "skill-icons",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/bindings/pc/prts",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "bindings",
+      "device": "pc",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/bindings/pc/industrial",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "bindings",
+      "device": "pc",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/bindings/pc/champion",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "bindings",
+      "device": "pc",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/bindings/mobile-simulated/prts",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "bindings",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/bindings/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "bindings",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/magallan/bindings/mobile-simulated/champion",
+      "category": "operator",
+      "target": "magallan",
+      "surface": "bindings",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/select-avatar/pc/prts",
+      "category": "operator",
+      "target": "lee",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/avatar-prts-lee.png",
+          "sha256": "2a5127dede04fb4873872b23200dc7f97b4e696d3d34a4b869a3ca2b14501365",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/select-avatar/pc/industrial",
+      "category": "operator",
+      "target": "lee",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/avatar-industrial-lee.png",
+          "sha256": "591828160e8aec3033f702c5f4955a4cee3ab267ae740085f5643924c85cef89",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/select-avatar/pc/champion",
+      "category": "operator",
+      "target": "lee",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/avatar-champion-lee.png",
+          "sha256": "3801b2f4fa44d60add0ca934f05c7e452ee0f6257969d465c689cab0f606568b",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/select-avatar/mobile-simulated/prts",
+      "category": "operator",
+      "target": "lee",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/avatar-prts-lee.png",
+          "sha256": "dcc73721843082912a6f7d461ef958f7bc8434851b67000f3710760eb073aa72",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/select-avatar/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "lee",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/avatar-industrial-lee.png",
+          "sha256": "678c96fd258742fbac8cba383665e912b480a4fb002474f80487cbbc3d54a1ec",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/select-avatar/mobile-simulated/champion",
+      "category": "operator",
+      "target": "lee",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/avatar-champion-lee.png",
+          "sha256": "8a756e0d4c9f504ff537690cc403500fc2a0a93d8a2c719835306f94a7a23bc6",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/detail-avatar/pc/prts",
+      "category": "operator",
+      "target": "lee",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/detail-prts-lee.png",
+          "sha256": "634757542b5720d9dec950cf82bef2f060561f4f493321228adc1cb00e4d3b00",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/detail-avatar/pc/industrial",
+      "category": "operator",
+      "target": "lee",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/detail-industrial-lee.png",
+          "sha256": "634757542b5720d9dec950cf82bef2f060561f4f493321228adc1cb00e4d3b00",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/detail-avatar/pc/champion",
+      "category": "operator",
+      "target": "lee",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/detail-champion-lee.png",
+          "sha256": "634757542b5720d9dec950cf82bef2f060561f4f493321228adc1cb00e4d3b00",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/detail-avatar/mobile-simulated/prts",
+      "category": "operator",
+      "target": "lee",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/detail-prts-lee.png",
+          "sha256": "8cb8e3d91242d3c19c6cad38c82183bd645eda5a59fbce9ebcd1427e3e33fefb",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/detail-avatar/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "lee",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/detail-industrial-lee.png",
+          "sha256": "8cb8e3d91242d3c19c6cad38c82183bd645eda5a59fbce9ebcd1427e3e33fefb",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/detail-avatar/mobile-simulated/champion",
+      "category": "operator",
+      "target": "lee",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/detail-champion-lee.png",
+          "sha256": "8cb8e3d91242d3c19c6cad38c82183bd645eda5a59fbce9ebcd1427e3e33fefb",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/bp-seat/pc/prts",
+      "category": "operator",
+      "target": "lee",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/bp-seat/pc/industrial",
+      "category": "operator",
+      "target": "lee",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/bp-seat/pc/champion",
+      "category": "operator",
+      "target": "lee",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/bp-seat/mobile-simulated/prts",
+      "category": "operator",
+      "target": "lee",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/bp-seat/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "lee",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/bp-seat/mobile-simulated/champion",
+      "category": "operator",
+      "target": "lee",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/lobby-avatar/pc/prts",
+      "category": "operator",
+      "target": "lee",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/lobby-avatar/pc/industrial",
+      "category": "operator",
+      "target": "lee",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/lobby-avatar/pc/champion",
+      "category": "operator",
+      "target": "lee",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/lobby-avatar/mobile-simulated/prts",
+      "category": "operator",
+      "target": "lee",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/lobby-avatar/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "lee",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/lobby-avatar/mobile-simulated/champion",
+      "category": "operator",
+      "target": "lee",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/minimap/pc/prts",
+      "category": "operator",
+      "target": "lee",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/minimap/pc/industrial",
+      "category": "operator",
+      "target": "lee",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/minimap/pc/champion",
+      "category": "operator",
+      "target": "lee",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/minimap/mobile-simulated/prts",
+      "category": "operator",
+      "target": "lee",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/minimap/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "lee",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/minimap/mobile-simulated/champion",
+      "category": "operator",
+      "target": "lee",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/bp-background/pc/prts",
+      "category": "operator",
+      "target": "lee",
+      "surface": "bp-background",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/bp-prts-lee.png",
+          "sha256": "fccd12a00f4619238fe00ea01838b89baba38067c7bc2ff2fb7003c1066de55c",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/bp-background/pc/industrial",
+      "category": "operator",
+      "target": "lee",
+      "surface": "bp-background",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/bp-industrial-lee.png",
+          "sha256": "a51dbb14c4d2731a0567f2bc5ed22e9fee6dcd89560e2364889f99751ceda351",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/bp-background/pc/champion",
+      "category": "operator",
+      "target": "lee",
+      "surface": "bp-background",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/bp-champion-lee.png",
+          "sha256": "5bb7533b2c204bf294685001ba10aa6b8e5b1ae1d387fc53a035c78e03bf5e80",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/bp-background/mobile-simulated/prts",
+      "category": "operator",
+      "target": "lee",
+      "surface": "bp-background",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/bp-prts-lee.png",
+          "sha256": "f74c4b2eab19484b2937f8b5e475e96236dfcbce24de910a97c3fff60b719e4e",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/bp-background/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "lee",
+      "surface": "bp-background",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/bp-industrial-lee.png",
+          "sha256": "5f6d54a75554e866567f3676f5f2734e377eb14f4aab0689c0fe427b34fe7e27",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/bp-background/mobile-simulated/champion",
+      "category": "operator",
+      "target": "lee",
+      "surface": "bp-background",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/bp-champion-lee.png",
+          "sha256": "2c9262f9926bbb875bd0cba8a207c466db876c0a452bb4aa27459abc45d327b9",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/deployment/pc/prts",
+      "category": "operator",
+      "target": "lee",
+      "surface": "deployment",
+      "device": "pc",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/deployment-prts-lee.png",
+          "sha256": "dafa942d6852f38fba670031a97833a223d61511791dc10dfac79b660400a72a",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/deployment/pc/industrial",
+      "category": "operator",
+      "target": "lee",
+      "surface": "deployment",
+      "device": "pc",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/deployment-industrial-lee.png",
+          "sha256": "dafa942d6852f38fba670031a97833a223d61511791dc10dfac79b660400a72a",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/deployment/pc/champion",
+      "category": "operator",
+      "target": "lee",
+      "surface": "deployment",
+      "device": "pc",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/report.json",
+          "sha256": "e765776a3e239689c0e5918b005b67471a203ae1d571f0a9ee9de480b57c55f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/pc/deployment-champion-lee.png",
+          "sha256": "9295f8acf0eb52f8200cacd93bc66a1bd99e852bf3e512a1b9938abe223502fd",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/deployment/mobile-simulated/prts",
+      "category": "operator",
+      "target": "lee",
+      "surface": "deployment",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/deployment-prts-lee.png",
+          "sha256": "ef62cdbbc700efc2a0a6d4ff3dbd7a8d2f51ae72e9588bc19a35a91d8afc74f6",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/deployment/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "lee",
+      "surface": "deployment",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/deployment-industrial-lee.png",
+          "sha256": "3d628882876e1ebfa7c79b38e26f8fe235b4adea1065557b6af724f4519cef8c",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/deployment/mobile-simulated/champion",
+      "category": "operator",
+      "target": "lee",
+      "surface": "deployment",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看最终候选对应设备和主题的构图、干员身份与前景遮挡。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/report.json",
+          "sha256": "804576a7c437b1183e4962961ca7c12135de5425aeaa78252efaacfc4d32dbef",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        },
+        {
+          "path": "reports/trio209/b2/presentation-final/mobile/deployment-champion-lee.png",
+          "sha256": "3d628882876e1ebfa7c79b38e26f8fe235b4adea1065557b6af724f4519cef8c",
+          "kind": "image",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "operator/lee/original-chibi/pc/prts",
+      "category": "operator",
+      "target": "lee",
+      "surface": "original-chibi",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/original-chibi/pc/industrial",
+      "category": "operator",
+      "target": "lee",
+      "surface": "original-chibi",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/original-chibi/pc/champion",
+      "category": "operator",
+      "target": "lee",
+      "surface": "original-chibi",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/original-chibi/mobile-simulated/prts",
+      "category": "operator",
+      "target": "lee",
+      "surface": "original-chibi",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/original-chibi/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "lee",
+      "surface": "original-chibi",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/original-chibi/mobile-simulated/champion",
+      "category": "operator",
+      "target": "lee",
+      "surface": "original-chibi",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/selection-voice/pc/prts",
+      "category": "operator",
+      "target": "lee",
+      "surface": "selection-voice",
+      "device": "pc",
+      "theme": "prts",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/selection-voice/pc/industrial",
+      "category": "operator",
+      "target": "lee",
+      "surface": "selection-voice",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/selection-voice/pc/champion",
+      "category": "operator",
+      "target": "lee",
+      "surface": "selection-voice",
+      "device": "pc",
+      "theme": "champion",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/selection-voice/mobile-simulated/prts",
+      "category": "operator",
+      "target": "lee",
+      "surface": "selection-voice",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/selection-voice/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "lee",
+      "surface": "selection-voice",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/selection-voice/mobile-simulated/champion",
+      "category": "operator",
+      "target": "lee",
+      "surface": "selection-voice",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/skill-icons/pc/prts",
+      "category": "operator",
+      "target": "lee",
+      "surface": "skill-icons",
+      "device": "pc",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/skill-icons/pc/industrial",
+      "category": "operator",
+      "target": "lee",
+      "surface": "skill-icons",
+      "device": "pc",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/skill-icons/pc/champion",
+      "category": "operator",
+      "target": "lee",
+      "surface": "skill-icons",
+      "device": "pc",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/skill-icons/mobile-simulated/prts",
+      "category": "operator",
+      "target": "lee",
+      "surface": "skill-icons",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/skill-icons/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "lee",
+      "surface": "skill-icons",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/skill-icons/mobile-simulated/champion",
+      "category": "operator",
+      "target": "lee",
+      "surface": "skill-icons",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/bindings/pc/prts",
+      "category": "operator",
+      "target": "lee",
+      "surface": "bindings",
+      "device": "pc",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/bindings/pc/industrial",
+      "category": "operator",
+      "target": "lee",
+      "surface": "bindings",
+      "device": "pc",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/bindings/pc/champion",
+      "category": "operator",
+      "target": "lee",
+      "surface": "bindings",
+      "device": "pc",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/bindings/mobile-simulated/prts",
+      "category": "operator",
+      "target": "lee",
+      "surface": "bindings",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/bindings/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "lee",
+      "surface": "bindings",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/lee/bindings/mobile-simulated/champion",
+      "category": "operator",
+      "target": "lee",
+      "surface": "bindings",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/ray/server-core/logic/default",
+      "category": "rules",
+      "target": "ray",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/rules-final.json",
+          "sha256": "8a4854b5a76203283d0274d4a32661c51c7040f3e607087c75b3beb3702f94dd",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "rules/ray/embedded-core/logic/default",
+      "category": "rules",
+      "target": "ray",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/rules-final.json",
+          "sha256": "8a4854b5a76203283d0274d4a32661c51c7040f3e607087c75b3beb3702f94dd",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "rules/ray/rank-growth/logic/default",
+      "category": "rules",
+      "target": "ray",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/ray/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "ray",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/rules-final.json",
+          "sha256": "8a4854b5a76203283d0274d4a32661c51c7040f3e607087c75b3beb3702f94dd",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "rules/magallan/server-core/logic/default",
+      "category": "rules",
+      "target": "magallan",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/rules-final.json",
+          "sha256": "8a4854b5a76203283d0274d4a32661c51c7040f3e607087c75b3beb3702f94dd",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "rules/magallan/embedded-core/logic/default",
+      "category": "rules",
+      "target": "magallan",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/rules-final.json",
+          "sha256": "8a4854b5a76203283d0274d4a32661c51c7040f3e607087c75b3beb3702f94dd",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "rules/magallan/rank-growth/logic/default",
+      "category": "rules",
+      "target": "magallan",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/magallan/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "magallan",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/rules-final.json",
+          "sha256": "8a4854b5a76203283d0274d4a32661c51c7040f3e607087c75b3beb3702f94dd",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "rules/lee/server-core/logic/default",
+      "category": "rules",
+      "target": "lee",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/rules-final.json",
+          "sha256": "8a4854b5a76203283d0274d4a32661c51c7040f3e607087c75b3beb3702f94dd",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "rules/lee/embedded-core/logic/default",
+      "category": "rules",
+      "target": "lee",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/rules-final.json",
+          "sha256": "8a4854b5a76203283d0274d4a32661c51c7040f3e607087c75b3beb3702f94dd",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "rules/lee/rank-growth/logic/default",
+      "category": "rules",
+      "target": "lee",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/lee/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "lee",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/rules-final.json",
+          "sha256": "8a4854b5a76203283d0274d4a32661c51c7040f3e607087c75b3beb3702f94dd",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/ray/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "ray",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/ray/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "ray",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/ray/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "ray",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/ray/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "ray",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/ray/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "ray",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/ray/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "ray",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/ray/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "ray",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/ray/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "ray",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/ray/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "ray",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "audio",
+        "note": "浏览器运行原版音频的解码、播放和技能结束清理检查。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/client-final/ray-client.json",
+          "sha256": "f97faa6e1ce84e51df96f0df60178619aff14757787b3b85a743fe22913419e7",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/ray/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "ray",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/ray/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "ray",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/client-final/ray-client.json",
+          "sha256": "f97faa6e1ce84e51df96f0df60178619aff14757787b3b85a743fe22913419e7",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/ray/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "ray",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/magallan/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "magallan",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/magallan/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "magallan",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/magallan/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "magallan",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/magallan/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "magallan",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/magallan/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "magallan",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/magallan/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "magallan",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/magallan/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "magallan",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/magallan/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "magallan",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/magallan/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "magallan",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "audio",
+        "note": "浏览器运行原版音频的解码、播放和技能结束清理检查。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/client-final/magallan-client.json",
+          "sha256": "ea0b026fccff204555814ac6543bebcdadd895aff6f454d1141e23ff8066897f",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/magallan/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "magallan",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/magallan/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "magallan",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/client-final/magallan-client.json",
+          "sha256": "ea0b026fccff204555814ac6543bebcdadd895aff6f454d1141e23ff8066897f",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/magallan/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "magallan",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/lee/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "lee",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/lee/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "lee",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/lee/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "lee",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/lee/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "lee",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/lee/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "lee",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/lee/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "lee",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/lee/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "lee",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/lee/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "lee",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "visual",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/lee/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "lee",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "review": {
+        "by": "Codex",
+        "method": "audio",
+        "note": "浏览器运行原版音频的解码、播放和技能结束清理检查。"
+      },
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/client-final/lee-client.json",
+          "sha256": "3fe9f0a864d35999efdd92ed7ac0db57ea47c9dc5c3b599b2adc2a51e8ef483b",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/lee/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "lee",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": "audio",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/lee/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "lee",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "renderer": "software"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/client-final/lee-client.json",
+          "sha256": "3fe9f0a864d35999efdd92ed7ac0db57ea47c9dc5c3b599b2adc2a51e8ef483b",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/lee/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "lee",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "evidence": []
+    },
+    {
+      "id": "network/ray/command-and-delta/loopback/default",
+      "category": "network",
+      "target": "ray",
+      "surface": "command-and-delta",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/network/proof.json",
+          "sha256": "6e8b424a4950dc5c9b264ba8de43b7f2f127c89ecf8d01f3410f4a14f3a68e8c",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "network/ray/visibility/loopback/default",
+      "category": "network",
+      "target": "ray",
+      "surface": "visibility",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/network/proof.json",
+          "sha256": "6e8b424a4950dc5c9b264ba8de43b7f2f127c89ecf8d01f3410f4a14f3a68e8c",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "network/ray/control-expiry/loopback/default",
+      "category": "network",
+      "target": "ray",
+      "surface": "control-expiry",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": []
+    },
+    {
+      "id": "network/ray/reconnect/loopback/default",
+      "category": "network",
+      "target": "ray",
+      "surface": "reconnect",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": []
+    },
+    {
+      "id": "network/ray/spectator/loopback/default",
+      "category": "network",
+      "target": "ray",
+      "surface": "spectator",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/network/reconnect-spectator.json",
+          "sha256": "eddd73b0e78335205572969823dcfc0901424025885d1898b103eb29adf31912",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "network/magallan/command-and-delta/loopback/default",
+      "category": "network",
+      "target": "magallan",
+      "surface": "command-and-delta",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/network/proof.json",
+          "sha256": "6e8b424a4950dc5c9b264ba8de43b7f2f127c89ecf8d01f3410f4a14f3a68e8c",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "network/magallan/visibility/loopback/default",
+      "category": "network",
+      "target": "magallan",
+      "surface": "visibility",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/network/proof.json",
+          "sha256": "6e8b424a4950dc5c9b264ba8de43b7f2f127c89ecf8d01f3410f4a14f3a68e8c",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "network/magallan/control-expiry/loopback/default",
+      "category": "network",
+      "target": "magallan",
+      "surface": "control-expiry",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": []
+    },
+    {
+      "id": "network/magallan/reconnect/loopback/default",
+      "category": "network",
+      "target": "magallan",
+      "surface": "reconnect",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/network/reconnect-spectator.json",
+          "sha256": "eddd73b0e78335205572969823dcfc0901424025885d1898b103eb29adf31912",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "network/magallan/spectator/loopback/default",
+      "category": "network",
+      "target": "magallan",
+      "surface": "spectator",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/network/reconnect-spectator.json",
+          "sha256": "eddd73b0e78335205572969823dcfc0901424025885d1898b103eb29adf31912",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "network/lee/command-and-delta/loopback/default",
+      "category": "network",
+      "target": "lee",
+      "surface": "command-and-delta",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/network/proof.json",
+          "sha256": "6e8b424a4950dc5c9b264ba8de43b7f2f127c89ecf8d01f3410f4a14f3a68e8c",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "network/lee/visibility/loopback/default",
+      "category": "network",
+      "target": "lee",
+      "surface": "visibility",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": []
+    },
+    {
+      "id": "network/lee/control-expiry/loopback/default",
+      "category": "network",
+      "target": "lee",
+      "surface": "control-expiry",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": []
+    },
+    {
+      "id": "network/lee/reconnect/loopback/default",
+      "category": "network",
+      "target": "lee",
+      "surface": "reconnect",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": []
+    },
+    {
+      "id": "network/lee/spectator/loopback/default",
+      "category": "network",
+      "target": "lee",
+      "surface": "spectator",
+      "device": "loopback",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "loopback"
+      },
+      "evidence": []
+    },
+    {
+      "id": "platform/pc/native-source/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "platform"
+      },
+      "evidence": []
+    },
+    {
+      "id": "platform/pc/package-integrity/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "deliver",
+      "status": "passed",
+      "environment": {
+        "device": "platform"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/package/pc-distribution-inventory.json",
+          "sha256": "ad3092f4b87969fe9f919bff6f1d9a5e4f9bebe905742fc78540c4a3fd4117f5",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    },
+    {
+      "id": "platform/android/native-source/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "platform"
+      },
+      "evidence": []
+    },
+    {
+      "id": "platform/android/package-integrity/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "deliver",
+      "status": "passed",
+      "environment": {
+        "device": "platform"
+      },
+      "evidence": [
+        {
+          "path": "reports/trio209/b2/package/android-distribution-inventory.json",
+          "sha256": "d4e263803bcbdde771b0cf179e0bc9a95c8ae5d0ef0fd137d3c8591656ad035a",
+          "kind": "report",
+          "runtimeSHA256": "6976a3e55616bcf0dbf875c5c22135b65299df79cdd65e50e16950cd02dca197"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "独立双端预览。场景、设备、效果及音频以逐项收据为准。"
+  ]
+}

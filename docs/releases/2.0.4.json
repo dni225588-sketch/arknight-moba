@@ -1,0 +1,213 @@
+{
+  "schema": 1,
+  "passed": true,
+  "version": "2.0.4",
+  "createdAt": "2026-11-13T14:59:19.324Z",
+  "directory": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.4",
+  "source": {
+    "schema": 1,
+    "version": "2.0.4",
+    "build": "ark-moba-release-204",
+    "date": "2026-11-13",
+    "createdAt": "2026-11-13T14:06:14.156Z",
+    "game": ".local/release204/game-r2",
+    "runtime": "runtime-05-9f734b66a1ee345b16a8.js",
+    "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef",
+    "bootstrap": "bootstrap199-2592c097613c9bd3901a.js",
+    "coreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+    "configSHA256": "e0b6e4d6de86836f7adbb3c43aab53a89f44f84d4a7304cf6f243848f716d73e",
+    "roots": {
+      "moba_single.html": {
+        "bytes": 921544,
+        "sha256": "8fb1eebd441cde909ad12eea414744d8feb4048bad92c461681bb4862c9b4553"
+      },
+      "lan-server.cjs": {
+        "bytes": 97640,
+        "sha256": "20d22dc0efd21e54cfe006dd4bb95c846c0fce19fb6df94418eede8fd420ca44"
+      },
+      "lan-core.cjs": {
+        "bytes": 943437,
+        "sha256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982"
+      },
+      "lan-config.json": {
+        "bytes": 14695326,
+        "sha256": "e0b6e4d6de86836f7adbb3c43aab53a89f44f84d4a7304cf6f243848f716d73e"
+      },
+      "PRTS地图编辑器.html": {
+        "bytes": 4854361,
+        "sha256": "6aa7bd87ef25612b1b6c0ff76ec0dd1ebf2206095902a35020c34c87c681f72c"
+      },
+      "editor-map.js": {
+        "bytes": 59,
+        "sha256": "d77f8ee35df047e201dacf434a5e3c5a42510340ac0ed4bd8baa0cab6cf3c934"
+      },
+      "assets-manifest.json": {
+        "bytes": 396962,
+        "sha256": "7d60bad4106c77a70bc56d522d61a28b1c340031fe999e91a205b977e566987b"
+      },
+      "地图工作室说明.txt": {
+        "bytes": 1917,
+        "sha256": "b6d518289d84206360c5114980072a5bfbb0cc0ac329480304a73b663fdfd771"
+      }
+    },
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "talulah202-v1-fbbe15bd0471eafa-e0b6e4d6de86836f",
+    "assets": 3576,
+    "assetBytes": 553127377,
+    "fileInventorySHA256": "b0044a527fd2079d55b4c09e86ac3f045efd41d5ca07977012986c4e6c968982",
+    "baseSource": "docs/releases/2.0.5-preview-source.json",
+    "baseSourceSHA256": "67bc265fffe8d2ebcb43541a23979aac0e83296869f0b9b64862d085a1e2fbd3",
+    "baseInventory": "docs/releases/2.0.5-preview-files.json",
+    "baseInventorySHA256": "ab5a2e0b65f5f5b8322b4c8279630679f46acc8610295ed48441e2a98d7be7c2",
+    "sourceBuildInputs": {
+      "art-source/release204/hud-layout.cjs": "93a8e6a17f66e1f15f9840c8f76a2a2303007cabef2e351d6fa33dd65230fdc3",
+      "art-source/release204/hud-safearea.cjs": "1cfe92d6c79350a0031b26958c362e42770af4a76918d9dab41e3ab269af8edf",
+      "art-source/release204/hud-rank-pips.cjs": "045430394d35baacbcb03ef0f983a9458262bb34f2695bb9a02345aeb232446a",
+      "tools/build-release204-r2.cjs": "e4055f0b0c21f552ee8f98defcb0a23d49d8ab0856ef7e54597d3e792a3195fe",
+      "art-source/release204/hud-layout-r2.cjs": "bfd8d7fbc5efcc5ab45383de233c997fe6939438115755c187162ad27fb50114",
+      "art-source/release204/game-identity.cjs": "14449c08291be2dd9052031ab17fb080d0d69c5dabd5e1a58a7305d0a5bd5643",
+      "art-source/release204/native-base203.json": "ad196c527e9377afdb3fdb257bfbb6d879aa0bc3d36d8979742fcde25b4f7c63",
+      "art-source/release204/native-identity.cjs": "4269ecfe91e67713264beef09d2e6bdf2a18709cc08355ef0aba6b8b4873acd5",
+      "tools/prepare-native204.cjs": "67cf9c2f518fbd4fbb62975b8a7e0ab68c546fce6335c0ee52076993f021e13b"
+    },
+    "layers": [
+      {
+        "name": "art-source/performance204/movement.cjs",
+        "sha256": "cced9b0863492609059b497cb335ac77eb78b07ffd5547d5a4b137ef0427c34e"
+      },
+      {
+        "name": "art-source/performance204/warmup.cjs",
+        "sha256": "238eac09b53f5a41f8dc661571b61e1108b87fc3733b7669fae3f7773215a907"
+      },
+      {
+        "name": "art-source/performance205/foreground.cjs",
+        "sha256": "fd7e71cada94bc3831d0beb7c26f84e3f1bd5c6612abda59787e6abdaa8d13ca"
+      },
+      {
+        "name": "art-source/performance205/replay.cjs",
+        "sha256": "1b7d839b3146db457a7450a631f4c1092c0aae603964803cd83c7a2d9d20415f"
+      },
+      {
+        "name": "art-source/performance205/separation.cjs",
+        "sha256": "99b686d4e8e64df2236b3f05e717278d3a9c088fcd3642b4b61fdefa394781a5"
+      },
+      {
+        "name": "art-source/release204/hud-layout-r2.cjs",
+        "sha256": "bfd8d7fbc5efcc5ab45383de233c997fe6939438115755c187162ad27fb50114"
+      },
+      {
+        "name": "art-source/release204/game-identity.cjs",
+        "sha256": "14449c08291be2dd9052031ab17fb080d0d69c5dabd5e1a58a7305d0a5bd5643"
+      }
+    ],
+    "unchanged": [
+      "authoritative server core",
+      "map/collisions",
+      "all existing image/audio/model assets",
+      "combat and input functions outside version identifiers",
+      "inherited performance layers"
+    ]
+  },
+  "sourceReceipt": "docs/releases/2.0.4-r2-source.json",
+  "sourceSHA256": "d1b0d3f3a4d46f1987990e1a8aca8ca8d30690e4f3f4010db2f4d896ed2d5b0f",
+  "inventory": "docs/releases/2.0.4-r2-files.json",
+  "inventorySHA256": "b0044a527fd2079d55b4c09e86ac3f045efd41d5ca07977012986c4e6c968982",
+  "fingerprint": {
+    "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef",
+    "coreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+    "configSHA256": "e0b6e4d6de86836f7adbb3c43aab53a89f44f84d4a7304cf6f243848f716d73e",
+    "manifestSHA256": "7d60bad4106c77a70bc56d522d61a28b1c340031fe999e91a205b977e566987b",
+    "inventorySHA256": "b0044a527fd2079d55b4c09e86ac3f045efd41d5ca07977012986c4e6c968982",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "talulah202-v1-fbbe15bd0471eafa-e0b6e4d6de86836f"
+  },
+  "platforms": {
+    "pc": {
+      "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.4\\灰烬交汇_v2.0.4_PC.zip",
+      "bytes": 431993990,
+      "sha256": "6935c818b8c205140c4eac6e0bd3ee0da583199504bd3d95551f601d2e62466d",
+      "proof": "reports/hud002/pc-build-proof.json",
+      "proofSHA256": "9411b638b1fe486342232f72c920142b64b476f6eca0f8773e27ec803ed64222",
+      "nativeVersion": "2.0.4.0"
+    },
+    "android": {
+      "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.4\\灰烬交汇_v2.0.4_安卓.apk",
+      "bytes": 418812080,
+      "sha256": "cc6442bc3fbd807251839848836baca3c9a91d254e207c58565e9b68b24a2886",
+      "proof": "reports/hud002/android-apk-integrity.json",
+      "proofSHA256": "aa90b324cace478bda12f22e16249e67199a706d0241d63da8fb1d80af25da02",
+      "version": "2.0.4",
+      "versionCode": 2000400,
+      "previousVersionCode": 2000300,
+      "signerSHA256": "23df8679b86458906de5dbe8548ac5f5273550a9ba2dfa456d38bf4033ed184c",
+      "signatureVerified": true,
+      "upgradeContinuityVerified": true,
+      "actualAndroidDeviceTested": false
+    }
+  },
+  "validation": {
+    "acceptance": "docs/acceptance/HUD-002.json",
+    "acceptanceSHA256": "b5c0eec2ae892351c14876017524a6a548c22a0a1e8fb93d49fb2ef0a00342ea",
+    "workflowGate": {
+      "passed": true,
+      "phase": "deliver",
+      "version": "2.0.4",
+      "game": "D:\\CodexBuild\\ark-moba-sync197\\.local\\release204\\game-r2",
+      "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef",
+      "fingerprint": {
+        "runtimeSHA256": "9f734b66a1ee345b16a85cbd6769d7c1abc836f2c14f4a939f5d719ebb24e5ef",
+        "coreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+        "configSHA256": "e0b6e4d6de86836f7adbb3c43aab53a89f44f84d4a7304cf6f243848f716d73e",
+        "manifestSHA256": "7d60bad4106c77a70bc56d522d61a28b1c340031fe999e91a205b977e566987b",
+        "inventorySHA256": "b0044a527fd2079d55b4c09e86ac3f045efd41d5ca07977012986c4e6c968982",
+        "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+        "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+        "capability": "talulah202-v1-fbbe15bd0471eafa-e0b6e4d6de86836f"
+      },
+      "requiredCases": 33,
+      "localEvidenceVerified": true
+    }
+  },
+  "files": [
+    {
+      "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.4\\灰烬交汇_v2.0.4_PC.zip",
+      "bytes": 431993990,
+      "sha256": "6935c818b8c205140c4eac6e0bd3ee0da583199504bd3d95551f601d2e62466d"
+    },
+    {
+      "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.4\\灰烬交汇_v2.0.4_安卓.apk",
+      "bytes": 418812080,
+      "sha256": "cc6442bc3fbd807251839848836baca3c9a91d254e207c58565e9b68b24a2886"
+    },
+    {
+      "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.4\\2.0.4-source.json",
+      "bytes": 4702,
+      "sha256": "d1b0d3f3a4d46f1987990e1a8aca8ca8d30690e4f3f4010db2f4d896ed2d5b0f"
+    },
+    {
+      "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.4\\2.0.4-files.json",
+      "bytes": 704362,
+      "sha256": "b0044a527fd2079d55b4c09e86ac3f045efd41d5ca07977012986c4e6c968982"
+    },
+    {
+      "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.4\\更新与使用说明.md",
+      "bytes": 1525,
+      "sha256": "a45260ca9042531a4a9c0370fe4a6940286f19c436ee17340aec4ace58be82cf"
+    },
+    {
+      "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.4\\SHA256SUMS.txt",
+      "bytes": 453,
+      "sha256": "4b5551857369c9e956d63b81c654d469464dc94d43852ed07fb9d86cabc18686"
+    }
+  ],
+  "limitations": [
+    "Physical Android/WebView validation is not established by package integrity or simulated-phone UI tests.",
+    "This native delivery does not deploy or update cloud services.",
+    "Historical CORE-PARITY-001 remains a separately tracked issue; no combat parity correction is claimed here."
+  ],
+  "baselineUpdated": false,
+  "cloudDeployed": false,
+  "githubPushed": false
+}

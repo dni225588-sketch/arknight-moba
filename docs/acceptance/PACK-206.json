@@ -1,0 +1,277 @@
+{
+  "schema": 1,
+  "id": "PACK-206-preview-packaging",
+  "version": "2.0.6",
+  "status": "draft",
+  "preview": true,
+  "formalRelease": false,
+  "fingerprint": {
+    "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5",
+    "coreSHA256": "52230a66280db2316991e265c643f2f63307eeb9852efdc3312dd628eda08e4e",
+    "configSHA256": "c4b2bb935908db8e77477b19cae14732d4c8e6030b3b4b48478709b47d2f9ed5",
+    "manifestSHA256": "a18995a46e0e732f3303e3efc1f01817b046ab50907b0552a5192f422c321013",
+    "inventorySHA256": "79c598938f54e3bde2c62940d4e5c5883ff59f6fc02316ac66dc04322b66f62e",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "hex206-v1-52230a66280db231-c4b2bb935908db8e"
+  },
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "scope": [
+    {
+      "category": "platform",
+      "targets": [
+        "pc",
+        "android"
+      ]
+    },
+    {
+      "category": "rules",
+      "targets": [
+        "frozen-game-preservation"
+      ]
+    },
+    {
+      "category": "docs",
+      "targets": [
+        "preview-delivery"
+      ]
+    }
+  ],
+  "requirements": [
+    "PACK-206-R1",
+    "PACK-206-R2",
+    "PACK-206-R3",
+    "PACK-206-R4"
+  ],
+  "upstreamAcceptance": {
+    "path": "docs/acceptance/HEX-007.json",
+    "sha256": "ff87ce6f43fa98e24a0918766b225e74f8589d5d4b06fffd269f9a27098065fd",
+    "scope": "Same immutable gameplay source; no new release approval."
+  },
+  "cases": [
+    {
+      "id": "platform/pc/native-source/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "native-preview-exe-extraction-and-actual-loopback-host",
+        "nativeVersion": "2.0.6.0"
+      },
+      "evidence": [
+        {
+          "path": "reports/package206/pc-proof.json",
+          "sha256": "21b9c477335d0fde7e8d266ef8646ec19887431b058dc715fcd9e014d0a4b124",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "platform/pc/package-integrity/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "deliver",
+      "status": "passed",
+      "environment": {
+        "kind": "native-preview-exe-extraction-and-actual-loopback-host",
+        "nativeVersion": "2.0.6.0"
+      },
+      "evidence": [
+        {
+          "path": "reports/package206/pc-proof.json",
+          "sha256": "21b9c477335d0fde7e8d266ef8646ec19887431b058dc715fcd9e014d0a4b124",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "platform/android/native-source/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "signed-preview-apk-static-integrity",
+        "nativeVersion": "2.0.6-preview",
+        "applicationId": "cn.prts.arknightmoba.hexpreview",
+        "actualAndroidDeviceTested": false
+      },
+      "evidence": [
+        {
+          "path": "reports/package206/android-proof.json",
+          "sha256": "033767da61bf072c4ae7993cbb9ae7dd603b5a5223787a979b6447ece0718104",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "platform/android/package-integrity/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "review": null,
+      "phase": "deliver",
+      "status": "passed",
+      "environment": {
+        "kind": "signed-preview-apk-static-integrity",
+        "nativeVersion": "2.0.6-preview",
+        "applicationId": "cn.prts.arknightmoba.hexpreview",
+        "actualAndroidDeviceTested": false
+      },
+      "evidence": [
+        {
+          "path": "reports/package206/android-proof.json",
+          "sha256": "033767da61bf072c4ae7993cbb9ae7dd603b5a5223787a979b6447ece0718104",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    },
+    {
+      "id": "rules/frozen-game-preservation/server-core/logic/default",
+      "category": "rules",
+      "target": "frozen-game-preservation",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "exact-frozen-source-byte-preservation",
+        "runtimeExecution": false
+      },
+      "evidence": [
+        {
+          "path": "reports/package206/source-integrity.json",
+          "sha256": "e347b7ff2e89dbf567c7b3b9fafe2a7ecbeca8b873d784a6172a52321feefbac",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ],
+      "note": "This task preserves exact frozen gameplay bytes. The upstream HEX007 receipt retains behavior tests at the identical fingerprint."
+    },
+    {
+      "id": "rules/frozen-game-preservation/embedded-core/logic/default",
+      "category": "rules",
+      "target": "frozen-game-preservation",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "exact-frozen-source-byte-preservation",
+        "runtimeExecution": false
+      },
+      "evidence": [
+        {
+          "path": "reports/package206/source-integrity.json",
+          "sha256": "e347b7ff2e89dbf567c7b3b9fafe2a7ecbeca8b873d784a6172a52321feefbac",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ],
+      "note": "This task preserves exact frozen gameplay bytes. The upstream HEX007 receipt retains behavior tests at the identical fingerprint."
+    },
+    {
+      "id": "rules/frozen-game-preservation/rank-growth/logic/default",
+      "category": "rules",
+      "target": "frozen-game-preservation",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "exact-frozen-source-byte-preservation",
+        "runtimeExecution": false
+      },
+      "evidence": [
+        {
+          "path": "reports/package206/source-integrity.json",
+          "sha256": "e347b7ff2e89dbf567c7b3b9fafe2a7ecbeca8b873d784a6172a52321feefbac",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ],
+      "note": "This task preserves exact frozen gameplay bytes. The upstream HEX007 receipt retains behavior tests at the identical fingerprint."
+    },
+    {
+      "id": "rules/frozen-game-preservation/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "frozen-game-preservation",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "exact-frozen-source-byte-preservation",
+        "runtimeExecution": false
+      },
+      "evidence": [
+        {
+          "path": "reports/package206/source-integrity.json",
+          "sha256": "e347b7ff2e89dbf567c7b3b9fafe2a7ecbeca8b873d784a6172a52321feefbac",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ],
+      "note": "This task preserves exact frozen gameplay bytes. The upstream HEX007 receipt retains behavior tests at the identical fingerprint."
+    },
+    {
+      "id": "docs/preview-delivery/links-and-state/node/default",
+      "category": "docs",
+      "target": "preview-delivery",
+      "surface": "links-and-state",
+      "device": "node",
+      "theme": "default",
+      "review": null,
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "kind": "exact-frozen-source-byte-preservation",
+        "runtimeExecution": false
+      },
+      "evidence": [
+        {
+          "path": "reports/package206/delivery-verification.json",
+          "sha256": "24ab6dabae6dadf076f11d554661e3d7b472b1a7984269f1fbf986cbfbf80cad",
+          "kind": "report",
+          "runtimeSHA256": "319400bf102533ec49029d67fca719e0b0435dabdabd9a2c83fbc9007936c3d5"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Installable preview, not a formally approved release.",
+    "Android preview has a separate application ID and preview certificate; it coexists with the official app.",
+    "Actual Android device/performance and WAN/cloud deployment are not established by signature or package checks."
+  ]
+}

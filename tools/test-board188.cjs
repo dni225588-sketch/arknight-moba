@@ -6,7 +6,9 @@ const rootPath = path.resolve(__dirname, '..'), read = f => fs.readFileSync(path
 const THREE = require(path.join(rootPath, 'game/assets/72c8a8302444fb39cb8e04be1f556b2fdca798e606a99b4b37c8cfe3e3ee3272.js'));
 const { Navigator } = require('../game/lan-core.cjs'), config = JSON.parse(read('game/lan-config.json')),
   map = config.maps17['sanctuary-forest-185'].map, snapshot = JSON.stringify(map), old = config.maps17['summoners-rift-14-1'].map;
-const runtimePath = read('game/moba_single.html').match(/src="(assets\/runtime-05-[^"]+)"/)[1], runtime = read('game/' + runtimePath),
+const runtimeMatch = read('game/moba_single.html').match(/(?:src|data-runtime-05)="(assets\/runtime-05-[^"]+)"/);
+assert(runtimeMatch, 'Expected a runtime-05 script or loader data reference');
+const runtimePath = runtimeMatch[1], runtime = read('game/' + runtimePath),
   start = runtime.indexOf('function arenaBoundaryPlan182('), end = runtime.indexOf('function arenaBoundary182(', start);
 assert(start >= 0 && end > start);
 const inside = (q, ps) => { let t = false; for (let i = 0, j = ps.length - 1; i < ps.length; j = i++) { const a = ps[i], b = ps[j]; if ((a.z > q.z) !== (b.z > q.z) && q.x < (b.x - a.x) * (q.z - a.z) / (b.z - a.z) + a.x) t = !t; } return t; };

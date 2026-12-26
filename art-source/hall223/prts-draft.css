@@ -1,0 +1,276 @@
+/* UI-223-03. Deployment surfaces only. Earlier cascade layer takes
+   precedence over the important legacy finishes without changing geometry. */
+@layer prtsDraft223 {
+  html.ui221:not(.industrial20):not(.champion23) {
+    & :is(#deploymentLoad,#schemePick21,#draftPanel149s,#matchDeployment,#lanPanel){
+      --draft-black:#15181a;--draft-slate:#33393d;--draft-white:#f2f4f5;
+      --draft-serial:"Arial Narrow","Bahnschrift Condensed",Consolas,monospace;
+      --draft-blue223:#20bff4;--draft-warn:#ffcf32;
+      --draft-hatch:repeating-linear-gradient(120deg,transparent 0 4px,#ffffff30 4px 6px);
+      --draft-cuts:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%);
+      --u-gold:#ffcf32!important;--u-accent:#20bff4!important;
+      --u-bg:#131618!important;--u-panel:#24292d!important;--u-raised:#393f43!important;
+      --u-ink:#f9fafa!important;--u-line:#50585b!important;--u-sub:#c0c7cb!important;
+      font-variant-numeric:tabular-nums;
+    }
+    & :is(#schemePick21,#draftPanel149s,#lanPanel) :is(button,select,input,textarea,kbd){
+      border-radius:0!important;box-shadow:none!important;text-shadow:none!important
+    }
+    & :is(#schemePick21,#draftPanel149s,#lanPanel) :is(button,input,textarea,select):focus-visible{
+      outline:2px solid #20bff4!important;outline-offset:-2px!important
+    }
+
+    /* Map photography stays underneath the contrast plate only. */
+    & #deploymentLoad{
+      background:
+        linear-gradient(107deg,#f1f3f4 0%,#e8ebedfa 32%,#e8ebedeb 45%,#161819bf 45.1%,#161819bf 45.8%,transparent 46%),
+        var(--field221,none) center 25% / cover no-repeat,#8c9aa1!important;
+      background-blend-mode:normal,luminosity!important;color:#16191c!important;
+    }
+    & #deploymentLoad .loadGrid{
+      background:linear-gradient(90deg,#1114 1px,transparent 1px),linear-gradient(#1114 1px,transparent 1px)!important;
+      background-size:44px 44px!important;opacity:.14!important
+    }
+    & #deploymentLoad .loadEyebrow{
+      color:white!important;border-color:#20bff4!important;background:#15181a!important;
+      font-family:var(--draft-serial)!important;letter-spacing:.2em!important
+    }
+    & #deploymentLoad h1{color:#101315!important;letter-spacing:.015em!important;text-shadow:none!important}
+    & #deploymentLoad .loadSub{color:#374146!important;font-weight:600!important;letter-spacing:.06em!important}
+    & #deploymentLoad .loadTag{
+      color:#fff!important;background:#191d1f!important;clip-path:var(--draft-cuts)!important;
+      border-color:#191d1f!important;box-shadow:inset 4px 0 #20bff4!important
+    }
+    & #deploymentLoad .loadBottom{
+      background:var(--draft-hatch) right 88px top 17% / 86px 8px no-repeat,#111416f5!important;
+      border-color:#191b1d!important;border-left-color:#20bff4!important;box-shadow:none!important
+    }
+    & #deploymentLoad #loadPercent{font-family:var(--draft-serial)!important;letter-spacing:-.04em!important;color:#fff!important}
+    & #deploymentLoad #loadTrack{background:#4a4f52!important}
+    & #deploymentLoad #loadFill{background:linear-gradient(90deg,#20bff4 calc(100% - 6px),#fff 0)!important}
+    & #deploymentLoad #loadRetry{color:#101315!important;background:#ffcf32!important}
+    @media(max-width:860px),(max-height:530px){
+      & #deploymentLoad{
+        background:linear-gradient(104deg,#eef1f3 0%,#e8ebedee 54%,transparent 76%),var(--field221,none) center/cover no-repeat,#849399!important;
+        background-blend-mode:normal,luminosity!important
+      }
+    }
+
+    /* First use. White equipment sheet with numbered control banks. */
+    & #schemePick21{background:#0e1114b8!important;color-scheme:light}
+    & #schemePick21 .u21pick{
+      background:#eef0f1!important;border:1px solid #15181a!important;
+      box-shadow:0 14px 50px #0006!important
+    }
+    & #schemePick21 .u21mast{
+      background:var(--draft-hatch) right 24px center / 18% 14px no-repeat,#16191b!important;
+      border-bottom:3px solid #20bff4!important
+    }
+    & #schemePick21 .u21identity small{color:#c2c9ce!important;font-family:var(--draft-serial)!important}
+    & #schemePick21 .u21identity h2 span{color:#20bff4!important;border-color:#20bff4!important}
+    & #schemePick21 .u21pickNote{background:#dce1e3!important;color:#353a3d!important;border-color:#141619!important}
+    & #schemePick21 .u21opt{
+      --rail:#20bff4;
+      color:#16191c!important;background:white!important;border:1px solid #aeb6bb!important;
+      border-top:4px solid var(--rail)!important;clip-path:var(--draft-cuts)!important
+    }
+    & #schemePick21 .u21opt:nth-child(2){--rail:#ffce32}
+    & #schemePick21 .u21optHead{border-color:#c8ced1!important}
+    & #schemePick21 .u21optHead::after{
+      content:"01";position:absolute;top:12px;right:18px;font:700 34px/1 var(--draft-serial);
+      color:#c8ced0;letter-spacing:-.06em;pointer-events:none
+    }
+    & #schemePick21 .u21opt:nth-child(2) .u21optHead::after{content:"02"}
+    & #schemePick21 :is(.u21optHead small,.u21keys span,.u21optTag){color:#3b4247!important}
+    & #schemePick21 .u21keys kbd{background:#25292c!important;border-color:#42494d!important;color:white!important}
+    & #schemePick21 .u21optTag{border-color:#c3c8cb!important}
+    & #schemePick21 .u21optTag::after{color:#121517!important}
+    & #schemePick21 .u21opt:is(:hover,:focus-visible){
+      background:#f8fafb!important;outline:2px solid #141719!important;outline-offset:-2px!important
+    }
+    & #schemePick21 .u21opt:is(:hover,:focus-visible) .u21optHead::after{color:#192024!important}
+    & #schemePick21 .u21pickFoot{background:#1a1e21!important;color:#e6e9ea!important}
+
+    /* Formation. All existing profile transforms, card crops and the
+       countdown grid remain native for both two and ten operators. */
+    & #matchDeployment{
+      background:linear-gradient(118deg,#d7dbdddb 0 26%,#b4bbc1c9 26.1% 69%,#e7e9eae0 69.1%),
+        var(--field221,none) center/cover no-repeat,#76848c!important;
+      background-blend-mode:normal,luminosity!important
+    }
+    & #matchDeployment::before{
+      background:repeating-linear-gradient(90deg,#12171930 0 1px,transparent 1px 64px),
+        repeating-linear-gradient(0deg,#12171930 0 1px,transparent 1px 64px)!important;opacity:.24!important
+    }
+    & #matchDeployment>header,& #matchDeployment>footer{
+      border-color:#181b1e!important;border-left-color:#20bff4!important;
+      background:linear-gradient(115deg,#262c30 30%,#15191b 30.1%)!important;
+      box-shadow:none!important;color:#fff!important
+    }
+    & #matchDeployment>header>small{font-family:var(--draft-serial)!important;color:#20bff4!important}
+    & #matchDeployment>header h2{letter-spacing:.06em!important;line-height:1.1!important;margin:0!important}
+    & #matchDeployment>header h2 small{margin-top:3px!important;line-height:1.05!important}
+    &.mobile149o #matchDeployment>header h2{font-size:16px!important;transform:translateY(-2px)!important}
+    &.mobile149o #matchDeployment .deploymentRows:has(.deployRow.blue>.deployCard:only-child) .deployVersus{box-sizing:border-box!important;padding-block:10px!important}
+    & #matchDeployment :is(#deploymentStatus,header h2 small,footer small,header>span){color:#e3e7e9!important}
+    & #matchDeployment .deployRow{--team164:#20bff4!important;--team179:#20bff4!important;filter:none!important}
+    & #matchDeployment .deployRow.red{--team164:#f66259!important;--team179:#f66259!important}
+    & #matchDeployment .deployCard{
+      background:#22282c!important;border-color:#191d20!important;border-top-color:var(--team179)!important;
+      box-shadow:none!important;border-radius:0!important
+    }
+    & #matchDeployment .deployCard.mine{border-color:var(--team179)!important}
+    & #matchDeployment .deployCard.mine::before{background:#ffcf32!important;color:#101316!important}
+    & #matchDeployment .deployCard::after{background:linear-gradient(0deg,#0a0c0ef7 0%,#101215bc 15%,transparent 42%)!important}
+    & #matchDeployment .deployCard .deployPortrait::after,& #matchDeployment .deployVersus>b::before{
+      display:none!important;content:none!important;background:none!important
+    }
+    & #matchDeployment .deployReady179{
+      color:#fff!important;background:#101316eb!important;box-shadow:inset 2px 0 var(--team179)!important
+    }
+    & #matchDeployment .deployReady179::after{color:white!important}
+    & #matchDeployment .deployCard.loaded.artDecoded179 .deployReady179::before{background:#20bff4!important;border-radius:0!important}
+    & #matchDeployment .deployTrack i{background:var(--team179)!important}
+    & #matchDeployment .deploySummons>span{border-color:#ffffff66!important;border-radius:0!important;background:#101416!important}
+    & #matchDeployment .deployVersus{background:#171a1df2!important;border-color:#15181b!important}
+    & #matchDeployment .deployVersus>b{
+      font-family:"Bahnschrift Condensed","Arial Narrow",Arial,sans-serif!important;
+      color:white!important;text-shadow:none!important;letter-spacing:-.08em!important
+    }
+    & #matchDeployment .deployTeam179{color:#59d1fa!important}
+    & #matchDeployment .deployTeam179.enemy{color:#ff8c82!important}
+    & #matchDeployment .deployVersus>i{background:#859197!important}
+    & #matchDeployment .deployCountdown179{border-color:#6c777e!important;text-shadow:none!important}
+    & #matchDeployment .deployCountdown179 strong{font-family:var(--draft-serial)!important;color:#ffcf32!important}
+    & #matchDeployment .deployCountdown179 small{color:#e7edef!important}
+    @media(min-width:720px) and (orientation:landscape){
+      & #matchDeployment .deploymentRows:has(.deployRow.blue>.deployCard:only-child):has(.deployRow.red>.deployCard:only-child) .deployVersus{
+        background:
+          var(--draft-hatch) center top / 100% 5px no-repeat,
+          var(--draft-hatch) center bottom / 100% 5px no-repeat,
+          linear-gradient(116deg,#15191c 0 38%,#22282b 38.2% 64%,#15191c 64.2%)!important;
+        border-color:transparent!important
+      }
+      & #matchDeployment .deploymentRows:has(.deployRow.blue>.deployCard:only-child) .deployVersus>i{
+        background:repeating-linear-gradient(to bottom,#dee6e9 0 5px,transparent 5px 9px)!important;opacity:.6!important
+      }
+      & #matchDeployment .deploymentRows:has(.deployRow.blue>.deployCard:only-child) .deployCountdown179{border-color:transparent!important}
+    }
+
+    /* Draft. Keep blue/red identification out of the roster portraits. */
+    & #draftPanel149s{
+      --draft-accent:#20bff4!important;--draft-ink:white!important;--draft-bg:#15181a!important;
+      --draft-panel:#25292d!important;--draft-muted:#c1c8cb!important;
+      --draft-blue:#20bff4!important;--draft-red:#fa7466!important;--draft-line:#4e5559!important;
+      background:#171b1e!important
+    }
+    & #draftPanel149s :is(.draftHeader149s,.draftFooter149s){
+      background:#15181b!important;border-color:#343b40!important
+    }
+    & #draftPanel149s .draftBrand149s>small,& #draftPanel149s #draftRound149s{
+      color:#20bff4!important;font-family:var(--draft-serial)!important
+    }
+    & #draftPanel149s .draftClock149s{
+      background:#eff1f2!important;color:#121518!important;border:1px solid #eff1f2!important;
+      border-radius:0!important;box-shadow:inset 3px 0 #ffcf32!important
+    }
+    & #draftPanel149s .draftClock149s :is(b,small){color:#131619!important;font-family:var(--draft-serial)!important}
+    & #draftPanel149s #bpArenaBar1516{background:#111416!important;border-color:#111416!important}
+    & #draftPanel149s :is(.draftTeam149s,.draftFooterTeam149s,.bpArenaBlue1516){--side:#20bff4!important}
+    & #draftPanel149s :is(.draftTeam149s.red,.draftFooterTeam149s.red,.bpArenaRed1516){--side:#f86258!important}
+    & #draftPanel149s :is(.bpArenaBlue1516,.bpArenaRed1516){
+      --slope:107deg;background:
+        linear-gradient(var(--slope),#e6eaec 0 57%,#adb6bc 57.1% 59%,#2c3236 59.1%)!important;
+      box-shadow:inset 0 -3px var(--side)!important
+    }
+    & #draftPanel149s .bpArenaRed1516{--slope:-107deg}
+    & #draftPanel149s .bpTeamName1516 :is(small,b){color:#131619!important;text-shadow:none!important;opacity:1!important}
+    & #draftPanel149s .bpTeamName1516 img{filter:grayscale(1) brightness(.6)!important}
+    & #draftPanel149s .isTurn1516::after{background:var(--side)!important;box-shadow:none!important}
+    & #draftPanel149s .bpArenaMark1516{
+      background:linear-gradient(107deg,#2c3236 0 15%,#111417 15.2% 84%,#2c3236 84.2%)!important;
+      color:#fff!important
+    }
+    & #draftPanel149s .bpArenaMark1516 b{color:#fff!important;text-shadow:none!important;font-family:var(--draft-serial)!important}
+    & #draftPanel149s .draftBan149s{border-color:#646e73!important;background:#15181b!important;box-shadow:none!important}
+    & #draftPanel149s .draftTeam149s{background:#090b0d!important}
+    & #draftPanel149s .draftSlot149s{
+      background:linear-gradient(113deg,#31363a 0 43%,#24292c 43.5%)!important;
+      box-shadow:none!important;border-color:var(--side)!important
+    }
+    & #draftPanel149s .draftTeam149s.red .draftSlot149s{
+      background:linear-gradient(-113deg,#31363a 0 43%,#24292c 43.5%)!important
+    }
+    & #draftPanel149s .draftSlot149s.mine:not(.turn){border-color:#ffcf32!important}
+    & #draftPanel149s .draftSlot149s.turn{outline-color:var(--side)!important;box-shadow:inset 0 -3px var(--side)!important}
+    & #draftPanel149s .draftEmptyPortrait149s{color:#ffffff32!important;font-family:var(--draft-serial)!important}
+    & #draftPanel149s .draftSlotInfo149s small{font-family:var(--draft-serial)!important}
+    & #draftPanel149s :is(.draftPoolHeader149s,.draftFilters149s){
+      background:#e7ebed!important;color:#1b1f22!important;border-color:#a2abb0!important
+    }
+    & #draftPanel149s :is(.draftPoolHeader149s h2,#draftAvailable149s),& #draftPanel149s .draftFilters149s button{color:#1e2226!important}
+    & #draftPanel149s .draftFilters149s button:is(.active,[aria-pressed="true"]){background:#171a1d!important;color:white!important}
+    & #draftPanel149s .draftFilters149s button:hover:not(.active){background:#20bff4!important;color:#0b1114!important}
+    & #draftPanel149s .draftGrid149s{background:#171a1df5!important;scrollbar-color:#879398 #171a1d!important}
+    & #draftPanel149s .draftHeroName149s{background:#15181bf2!important;color:white!important}
+    & #draftPanel149s .selected .draftHeroName149s{background:#20bff4!important;color:#111619!important}
+    & #draftPanel149s .draftPrimary149s:enabled{
+      background:#20bff4!important;color:#0c1418!important;clip-path:var(--draft-cuts)!important
+    }
+    & #draftPanel149s .draftPrimary149s:disabled{background:#42484c!important;color:#c0c8cc!important}
+    & #draftPanel149s .draftPrimary149s:enabled:hover{background:#8ce2ff!important}
+    @media(max-width:1100px),(max-height:620px){
+      & #draftPanel149s :is(.bpArenaBlue1516,.bpArenaRed1516){
+        background:linear-gradient(var(--slope),#e6eaec 0 68%,#b4bdc1 68.2% 70%,#292e32 70.2%)!important
+      }
+    }
+
+    /* Room directory, host setup and team seats share the same utility colors. */
+    & #lanPanel{
+      background:linear-gradient(118deg,#171b1e 0 34%,#24292d 34.1% 78%,#191d20 78.1%)!important
+    }
+    & #lanPanel.cloudLobby199{
+      --online199-accent:#20bff4!important;--online199-accent-ink:#0b171c!important;
+      background:linear-gradient(115deg,#f1f3f4 0 53%,#e7ebed 53.1% 76%,#eff1f2 76.1%)!important;
+      border-top:4px solid #20bff4!important;color:#171d21!important
+    }
+    & #lanPanel.cloudLobby199 :is(.cloudEmpty199,.cloudRoom199,.cloudRoom199:hover){
+      background:#fff!important;color:#4c545a!important;border-color:#b6c0c6!important
+    }
+    & #lanPanel.cloudLobby199 :is(.cloudForm199,.cloudDirectory199,.cloudDirectory199 header,.cloudSummary199,.cloudFooter199,#lanStatus){
+      background:transparent!important;color:#262c31!important;border-color:#abb5ba!important
+    }
+    & #lanPanel.cloudLobby199 :is(.cloudEyebrow199,#cloudNetwork199){color:#00779c!important}
+    & #lanPanel.cloudLobby199 :is(input:not([type=checkbox]),textarea,select){
+      color:#14212a!important;background:white!important;border:1px solid #99a7ad!important
+    }
+    & #lanPanel.cloudLobby199 input::placeholder{color:#5c6870!important}
+    & #lanPanel .roomHeader{
+      background:linear-gradient(111deg,#f1f3f4 0 51%,#a5afb4 51.1% 52%,#15181b 52.1%)!important;
+      border-color:#111416!important;box-shadow:inset 4px 0 #20bff4!important
+    }
+    & #lanPanel .roomHeader :is(h1,p,small){color:#15191c!important;text-shadow:none!important}
+    & #lanPanel .roomHeader small{font-family:var(--draft-serial)!important}
+    & #lanPanel :is(.roomSidebar,.roomNote,.roomFooter,.roomMode,.roomFacts,.cloudEmpty199,.roomCode,.seatCaption,.seatState){
+      background:#252a2e!important;color:#d3d9dc!important;border-color:#464e53!important;border-radius:0!important
+    }
+    & #lanPanel :is(input,textarea){background:#121618!important;color:white!important}
+    & #lanPanel .roomTeam.blue{--side:#20bff4!important}
+    & #lanPanel .roomTeam.red{--side:#ff7267!important}
+    & #lanPanel .roomSeat,& #lanPanel .roomSeat.vacant .seatArt{
+      background:linear-gradient(118deg,#31373b 0 58%,#292d31 58.2%)!important;border-radius:0!important
+    }
+    & #lanPanel :is(.seatIndex,.hostBadge){background:#101315e6!important}
+    & #lanPanel .seatState.ready,& #lanPanel .phase199{color:#5ad5ff!important}
+    & #lanPanel .cloudRoom199{
+      background:#292e32!important;border-color:#4b5258!important;
+      border-left-color:#20bff4!important;border-radius:0!important
+    }
+    & #lanPanel .cloudRoom199:hover{background:#383f44!important}
+    & #lanPanel :is(.primary,#lanStart,#lanCreate,#lanReady,[data-join199]):enabled{
+      color:#0f1518!important;background:#20bff4!important;border-color:#20bff4!important
+    }
+    & #lanPanel button:enabled:hover{border-color:#fff!important}
+  }
+}
+

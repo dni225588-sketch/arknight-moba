@@ -1,0 +1,4400 @@
+{
+  "schema": 1,
+  "id": "BOSS-234-b7",
+  "version": "2.1.0",
+  "status": "draft",
+  "scope": [
+    {
+      "category": "map",
+      "targets": [
+        "sanguine231"
+      ],
+      "requirements": [
+        "BOSS-234-01"
+      ]
+    },
+    {
+      "category": "rules",
+      "targets": [
+        "duke234"
+      ],
+      "requirements": [
+        "BOSS-234-04"
+      ]
+    },
+    {
+      "category": "operator",
+      "targets": [
+        "duke234"
+      ],
+      "requirements": [
+        "BOSS-234-03",
+        "BOSS-234-05",
+        "BOSS-234-07"
+      ]
+    },
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "duke234"
+      ],
+      "requirements": [
+        "BOSS-234-02",
+        "BOSS-234-06",
+        "BOSS-234-08"
+      ]
+    },
+    {
+      "category": "input-regression",
+      "targets": [
+        "duke234"
+      ],
+      "requirements": [
+        "BOSS-234-03"
+      ]
+    },
+    {
+      "category": "network",
+      "targets": [
+        "duke234"
+      ],
+      "requirements": [
+        "BOSS-234-04"
+      ]
+    },
+    {
+      "category": "ui-layout",
+      "targets": [
+        "duke234"
+      ],
+      "requirements": [
+        "BOSS-234-03"
+      ]
+    },
+    {
+      "category": "avatar",
+      "targets": [
+        "duke234"
+      ],
+      "requirements": [
+        "BOSS-234-07"
+      ]
+    }
+  ],
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0",
+    "coreSHA256": "be1e5ab073a2bb58642d1d2cb1655f664c010a7562bf7a9e496a66fbcd82fbca",
+    "configSHA256": "6064fe301dbeaf282df92c2649b531ac985eceb30d128b3b7331ba237f556b46",
+    "manifestSHA256": "6f9507a9e0391e43d67844628feba5f54f9b782671e7f9e5014c419f6bba60dd",
+    "inventorySHA256": "a81569db512c19e4a5c63239f9fda52a695b476aa0cd81c1884660905f9c279a",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "duke234-v1-be1e5ab073a2bb58-6064fe301dbeaf28"
+  },
+  "cases": [
+    {
+      "id": "map/sanguine231/collision-and-paths/pc/default",
+      "category": "map",
+      "target": "sanguine231",
+      "surface": "collision-and-paths",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Shared duel geometry / two Match engines and browser entry"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/engines.json",
+          "sha256": "21aff6eb377416cc2a658a49cee38ae5c37581a756310785dbfb7f44f1ab5d49",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/pc.json",
+          "sha256": "424bb391bbe699e067e6cc0644a4bb574b23de1856fe29ab2b010cc0fddea695",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "map/sanguine231/collision-and-paths/mobile-simulated/default",
+      "category": "map",
+      "target": "sanguine231",
+      "surface": "collision-and-paths",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Shared duel geometry / two Match engines and browser entry"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/engines.json",
+          "sha256": "21aff6eb377416cc2a658a49cee38ae5c37581a756310785dbfb7f44f1ab5d49",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/mobile.json",
+          "sha256": "6bda65ec3f1e303fc7e8b62e89dd827f39a80977877d85ebd6b31668f014a46a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "map/sanguine231/three-base-entrances/pc/default",
+      "category": "map",
+      "target": "sanguine231",
+      "surface": "three-base-entrances",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/sanguine231/three-base-entrances/mobile-simulated/default",
+      "category": "map",
+      "target": "sanguine231",
+      "surface": "three-base-entrances",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/sanguine231/occlusion/pc/default",
+      "category": "map",
+      "target": "sanguine231",
+      "surface": "occlusion",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/sanguine231/occlusion/mobile-simulated/default",
+      "category": "map",
+      "target": "sanguine231",
+      "surface": "occlusion",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/sanguine231/walls-and-seams/pc/default",
+      "category": "map",
+      "target": "sanguine231",
+      "surface": "walls-and-seams",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/sanguine231/walls-and-seams/mobile-simulated/default",
+      "category": "map",
+      "target": "sanguine231",
+      "surface": "walls-and-seams",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "map/sanguine231/old-maps-retained/pc/default",
+      "category": "map",
+      "target": "sanguine231",
+      "surface": "old-maps-retained",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Shared duel geometry / two Match engines and browser entry"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/engines.json",
+          "sha256": "21aff6eb377416cc2a658a49cee38ae5c37581a756310785dbfb7f44f1ab5d49",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/pc.json",
+          "sha256": "424bb391bbe699e067e6cc0644a4bb574b23de1856fe29ab2b010cc0fddea695",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "map/sanguine231/old-maps-retained/mobile-simulated/default",
+      "category": "map",
+      "target": "sanguine231",
+      "surface": "old-maps-retained",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Shared duel geometry / two Match engines and browser entry"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/engines.json",
+          "sha256": "21aff6eb377416cc2a658a49cee38ae5c37581a756310785dbfb7f44f1ab5d49",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/mobile.json",
+          "sha256": "6bda65ec3f1e303fc7e8b62e89dd827f39a80977877d85ebd6b31668f014a46a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "rules/duke234/server-core/logic/default",
+      "category": "rules",
+      "target": "duke234",
+      "surface": "server-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "mode": "Node / Match authority and embedded offline engine"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/core-b7.json",
+          "sha256": "a9e29a95d105a6da87f7e9cc3baf2e4f758679be93910ebe92e18d70b70ffb81",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/roster-b7.json",
+          "sha256": "4cc8ba88b719418ca81698229a117393a51f8acfd72154ddb197acf003c9e14a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/engines.json",
+          "sha256": "21aff6eb377416cc2a658a49cee38ae5c37581a756310785dbfb7f44f1ab5d49",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/theresis-b7.json",
+          "sha256": "f498d1661c0868f876108932c29b3d93af4f86c0e6d25f59cb056297379a155e",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "rules/duke234/embedded-core/logic/default",
+      "category": "rules",
+      "target": "duke234",
+      "surface": "embedded-core",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "mode": "Node / Match authority and embedded offline engine"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/core-b7.json",
+          "sha256": "a9e29a95d105a6da87f7e9cc3baf2e4f758679be93910ebe92e18d70b70ffb81",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/roster-b7.json",
+          "sha256": "4cc8ba88b719418ca81698229a117393a51f8acfd72154ddb197acf003c9e14a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/engines.json",
+          "sha256": "21aff6eb377416cc2a658a49cee38ae5c37581a756310785dbfb7f44f1ab5d49",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/theresis-b7.json",
+          "sha256": "f498d1661c0868f876108932c29b3d93af4f86c0e6d25f59cb056297379a155e",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "rules/duke234/rank-growth/logic/default",
+      "category": "rules",
+      "target": "duke234",
+      "surface": "rank-growth",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "mode": "Node / Match authority and embedded offline engine"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/core-b7.json",
+          "sha256": "a9e29a95d105a6da87f7e9cc3baf2e4f758679be93910ebe92e18d70b70ffb81",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/roster-b7.json",
+          "sha256": "4cc8ba88b719418ca81698229a117393a51f8acfd72154ddb197acf003c9e14a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/engines.json",
+          "sha256": "21aff6eb377416cc2a658a49cee38ae5c37581a756310785dbfb7f44f1ab5d49",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/theresis-b7.json",
+          "sha256": "f498d1661c0868f876108932c29b3d93af4f86c0e6d25f59cb056297379a155e",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "rules/duke234/invalid-and-interrupted-input/logic/default",
+      "category": "rules",
+      "target": "duke234",
+      "surface": "invalid-and-interrupted-input",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "mode": "Node / Match authority and embedded offline engine"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/core-b7.json",
+          "sha256": "a9e29a95d105a6da87f7e9cc3baf2e4f758679be93910ebe92e18d70b70ffb81",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/roster-b7.json",
+          "sha256": "4cc8ba88b719418ca81698229a117393a51f8acfd72154ddb197acf003c9e14a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/engines.json",
+          "sha256": "21aff6eb377416cc2a658a49cee38ae5c37581a756310785dbfb7f44f1ab5d49",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/theresis-b7.json",
+          "sha256": "f498d1661c0868f876108932c29b3d93af4f86c0e6d25f59cb056297379a155e",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "operator/duke234/select-avatar/pc/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/roster-prts.png",
+          "kind": "image",
+          "sha256": "cdfed40df2746410573339c470851cf4ccc97df95ed3edea4fe60756f51babac",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "干员格显示独立头像，脸部居中可辨。"
+      }
+    },
+    {
+      "id": "operator/duke234/select-avatar/pc/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/roster-industrial.png",
+          "kind": "image",
+          "sha256": "054a867ca6d576e4590264bf9d6315209c3abacb339e05e5a05043c02274f834",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "干员格显示独立头像，脸部居中可辨。"
+      }
+    },
+    {
+      "id": "operator/duke234/select-avatar/pc/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/roster-champion.png",
+          "kind": "image",
+          "sha256": "5b7903a73f6f0df73da0c7c8ed77e50a252efc8dace2b3432a56c8ee329e4c04",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "干员格显示独立头像，脸部居中可辨。"
+      }
+    },
+    {
+      "id": "operator/duke234/select-avatar/mobile-simulated/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/roster-prts.png",
+          "kind": "image",
+          "sha256": "674652489e1b6c5d81cdc71b476bc9301c5e0bbbf0d3b6e24f521b3d318ebb8c",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "干员格显示独立头像，脸部居中可辨。"
+      }
+    },
+    {
+      "id": "operator/duke234/select-avatar/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/roster-industrial.png",
+          "kind": "image",
+          "sha256": "354b063dde722d831d795d5034b361f45cf07607004d9ab10d1f4dce699cf0be",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "干员格显示独立头像，脸部居中可辨。"
+      }
+    },
+    {
+      "id": "operator/duke234/select-avatar/mobile-simulated/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/roster-champion.png",
+          "kind": "image",
+          "sha256": "6e2d401d456bf1a0f85f4d2623170d675b2b33f2668d2f664e627ebff94bffc3",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "干员格显示独立头像，脸部居中可辨。"
+      }
+    },
+    {
+      "id": "operator/duke234/detail-avatar/pc/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/roster-prts.png",
+          "kind": "image",
+          "sha256": "cdfed40df2746410573339c470851cf4ccc97df95ed3edea4fe60756f51babac",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "详情栏显示独立头像，未裁掉主体。"
+      }
+    },
+    {
+      "id": "operator/duke234/detail-avatar/pc/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/roster-industrial.png",
+          "kind": "image",
+          "sha256": "054a867ca6d576e4590264bf9d6315209c3abacb339e05e5a05043c02274f834",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "详情栏显示独立头像，未裁掉主体。"
+      }
+    },
+    {
+      "id": "operator/duke234/detail-avatar/pc/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/roster-champion.png",
+          "kind": "image",
+          "sha256": "5b7903a73f6f0df73da0c7c8ed77e50a252efc8dace2b3432a56c8ee329e4c04",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "详情栏显示独立头像，未裁掉主体。"
+      }
+    },
+    {
+      "id": "operator/duke234/detail-avatar/mobile-simulated/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/roster-prts.png",
+          "kind": "image",
+          "sha256": "674652489e1b6c5d81cdc71b476bc9301c5e0bbbf0d3b6e24f521b3d318ebb8c",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "详情栏显示独立头像，未裁掉主体。"
+      }
+    },
+    {
+      "id": "operator/duke234/detail-avatar/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/roster-industrial.png",
+          "kind": "image",
+          "sha256": "354b063dde722d831d795d5034b361f45cf07607004d9ab10d1f4dce699cf0be",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "详情栏显示独立头像，未裁掉主体。"
+      }
+    },
+    {
+      "id": "operator/duke234/detail-avatar/mobile-simulated/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/roster-champion.png",
+          "kind": "image",
+          "sha256": "6e2d401d456bf1a0f85f4d2623170d675b2b33f2668d2f664e627ebff94bffc3",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "详情栏显示独立头像，未裁掉主体。"
+      }
+    },
+    {
+      "id": "operator/duke234/bp-seat/pc/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/seat-prts.png",
+          "kind": "image",
+          "sha256": "9ce044e8e0a3282ce8d89a95ddd014ab933b8137be319601558bb5fc18d693ad",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "锁定席位的小头像和角色对应，锁定后可见完整待机小人。"
+      }
+    },
+    {
+      "id": "operator/duke234/bp-seat/pc/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/seat-industrial.png",
+          "kind": "image",
+          "sha256": "8aeb070a6251b69507905b2392d36d1d5a1d814d071696c5488df7467069c771",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "锁定席位的小头像和角色对应，锁定后可见完整待机小人。"
+      }
+    },
+    {
+      "id": "operator/duke234/bp-seat/pc/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/seat-champion.png",
+          "kind": "image",
+          "sha256": "42e3fca3ef8a831ed06913c42d49d10043fe42296d011ebac4582769cab12b12",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "锁定席位的小头像和角色对应，锁定后可见完整待机小人。"
+      }
+    },
+    {
+      "id": "operator/duke234/bp-seat/mobile-simulated/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/seat-prts.png",
+          "kind": "image",
+          "sha256": "0a07671f94b3ae4de2b425e72c7c7a0cde6c48954b7c74159747e05aed52a6f9",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "锁定席位的小头像和角色对应，锁定后可见完整待机小人。"
+      }
+    },
+    {
+      "id": "operator/duke234/bp-seat/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/seat-industrial.png",
+          "kind": "image",
+          "sha256": "c239fb78c714ba24914c1702e8d64184d4e62507f105d047f9c5297bd0bf7ffb",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "锁定席位的小头像和角色对应，锁定后可见完整待机小人。"
+      }
+    },
+    {
+      "id": "operator/duke234/bp-seat/mobile-simulated/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/seat-champion.png",
+          "kind": "image",
+          "sha256": "ab26c66f2891ecf7e3b1944f7e218d3addb535a76ca77262930056ee8a56fe67",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "锁定席位的小头像和角色对应，锁定后可见完整待机小人。"
+      }
+    },
+    {
+      "id": "operator/duke234/lobby-avatar/pc/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/lobby-avatar/pc/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/lobby-avatar/pc/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/lobby-avatar/mobile-simulated/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/lobby-avatar/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/lobby-avatar/mobile-simulated/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/minimap/pc/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "战斗头像已核对，小地图独立裁切待复核"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/game-prts.png",
+          "kind": "image",
+          "sha256": "dfac66b899c589d0e8d172001b2e76a1b380fc583e09b358d0975d70e524987a",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "operator/duke234/minimap/pc/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "战斗头像已核对，小地图独立裁切待复核"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/game-industrial.png",
+          "kind": "image",
+          "sha256": "78244a9ac9d9e399dd3ecfd58bd28f26202ff11422f3325175ba871d10700c16",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "operator/duke234/minimap/pc/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "战斗头像已核对，小地图独立裁切待复核"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/game-champion.png",
+          "kind": "image",
+          "sha256": "82489bd54c8731802c689356bd4f79a401168d881947632d6ae2306bda16f969",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "operator/duke234/minimap/mobile-simulated/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "战斗头像已核对，小地图独立裁切待复核"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/game-prts.png",
+          "kind": "image",
+          "sha256": "eb5f6d7f2642e8d7ee81394fdb9c0de15707cc00bf7240fb4a5d0909362d9360",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "operator/duke234/minimap/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "战斗头像已核对，小地图独立裁切待复核"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/game-industrial.png",
+          "kind": "image",
+          "sha256": "3c39af8304a683a6712b447773c2879e992d2653c9ff487313c2b9293c4e585f",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "operator/duke234/minimap/mobile-simulated/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "战斗头像已核对，小地图独立裁切待复核"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/game-champion.png",
+          "kind": "image",
+          "sha256": "78e4a25caaa68a7a8025d726262ab22816c112bf37205f017bf8060ac099e946",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "operator/duke234/bp-background/pc/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-background",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/bp-prts.png",
+          "kind": "image",
+          "sha256": "39872c04a22f87c520ec38aa798b0c941e7052535474a4fe962cbccfcd5c22c9",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "BOSS 无精二，使用附件 1024 像素剧情立绘，头部可见。"
+      }
+    },
+    {
+      "id": "operator/duke234/bp-background/pc/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-background",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/bp-industrial.png",
+          "kind": "image",
+          "sha256": "dca93d2d70bae5433b2ae7fa9b1caf71a09d17e68238d5c71c59525b075bac63",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "BOSS 无精二，使用附件 1024 像素剧情立绘，头部可见。"
+      }
+    },
+    {
+      "id": "operator/duke234/bp-background/pc/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-background",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/bp-champion.png",
+          "kind": "image",
+          "sha256": "2197285b1c75256f13775f87549578ffce1cc4e6f6d56fc86841acc1b362d332",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "BOSS 无精二，使用附件 1024 像素剧情立绘，头部可见。"
+      }
+    },
+    {
+      "id": "operator/duke234/bp-background/mobile-simulated/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-background",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/bp-prts.png",
+          "kind": "image",
+          "sha256": "afe1d35ebf74b75327dbca2ddeda01a955e55ee2230797c0fd5057c376206183",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "BOSS 无精二，使用附件 1024 像素剧情立绘，头部可见。"
+      }
+    },
+    {
+      "id": "operator/duke234/bp-background/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-background",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/bp-industrial.png",
+          "kind": "image",
+          "sha256": "45cce8d3072d4bb1f990af5aa7f7f216ef09c80e41deddb00ffd9467288fb791",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "BOSS 无精二，使用附件 1024 像素剧情立绘，头部可见。"
+      }
+    },
+    {
+      "id": "operator/duke234/bp-background/mobile-simulated/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bp-background",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/bp-champion.png",
+          "kind": "image",
+          "sha256": "2c7ce32bc360f28966065c713537f5810f297a323f48de65c4b25cc99d167be0",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "BOSS 无精二，使用附件 1024 像素剧情立绘，头部可见。"
+      }
+    },
+    {
+      "id": "operator/duke234/deployment/pc/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "deployment",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/deploy-prts.png",
+          "kind": "image",
+          "sha256": "00e51ee5ac6822f7c2210884b3b547a5ccfa95ed6b1e40c7bce828ec8e4c7c9e",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "部署卡采用剧情立绘，脸部和躯干可见。"
+      }
+    },
+    {
+      "id": "operator/duke234/deployment/pc/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "deployment",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/deploy-industrial.png",
+          "kind": "image",
+          "sha256": "bce84dcac599f7f980067556bed0f86f746dce7e977b6e05dcfc4f5cfdaa7598",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "部署卡采用剧情立绘，脸部和躯干可见。"
+      }
+    },
+    {
+      "id": "operator/duke234/deployment/pc/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "deployment",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/deploy-champion.png",
+          "kind": "image",
+          "sha256": "fcc3cf5f303fe93001edc2670828696f4c428706743130fdc5ebd4faa8cfb66b",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "部署卡采用剧情立绘，脸部和躯干可见。"
+      }
+    },
+    {
+      "id": "operator/duke234/deployment/mobile-simulated/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "deployment",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/deploy-prts.png",
+          "kind": "image",
+          "sha256": "156a5dee9a880ce8469fdc90befe8a0d96af2b31b88f2409415bd9de436ca2e2",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "部署卡采用剧情立绘，脸部和躯干可见。"
+      }
+    },
+    {
+      "id": "operator/duke234/deployment/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "deployment",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/deploy-industrial.png",
+          "kind": "image",
+          "sha256": "6f7d81c9ecf28af08dbaef0c19cce2fbc8f130e19cc38e4f5c2f95a8a065d81a",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "部署卡采用剧情立绘，脸部和躯干可见。"
+      }
+    },
+    {
+      "id": "operator/duke234/deployment/mobile-simulated/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "deployment",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/deploy-champion.png",
+          "kind": "image",
+          "sha256": "3bdf831af11374ffb5335e00a8a75dfb1939d79597599ca8f669aead8ef25c55",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "部署卡采用剧情立绘，脸部和躯干可见。"
+      }
+    },
+    {
+      "id": "operator/duke234/original-chibi/pc/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "original-chibi",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/seat-prts.png",
+          "kind": "image",
+          "sha256": "9ce044e8e0a3282ce8d89a95ddd014ab933b8137be319601558bb5fc18d693ad",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "原版 Spine 待机可见，帧计数递增，编队池未遮住本体。"
+      }
+    },
+    {
+      "id": "operator/duke234/original-chibi/pc/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "original-chibi",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/seat-industrial.png",
+          "kind": "image",
+          "sha256": "8aeb070a6251b69507905b2392d36d1d5a1d814d071696c5488df7467069c771",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "原版 Spine 待机可见，帧计数递增，编队池未遮住本体。"
+      }
+    },
+    {
+      "id": "operator/duke234/original-chibi/pc/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "original-chibi",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/seat-champion.png",
+          "kind": "image",
+          "sha256": "42e3fca3ef8a831ed06913c42d49d10043fe42296d011ebac4582769cab12b12",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "原版 Spine 待机可见，帧计数递增，编队池未遮住本体。"
+      }
+    },
+    {
+      "id": "operator/duke234/original-chibi/mobile-simulated/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "original-chibi",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/seat-prts.png",
+          "kind": "image",
+          "sha256": "0a07671f94b3ae4de2b425e72c7c7a0cde6c48954b7c74159747e05aed52a6f9",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "原版 Spine 待机可见，帧计数递增，编队池未遮住本体。"
+      }
+    },
+    {
+      "id": "operator/duke234/original-chibi/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "original-chibi",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/seat-industrial.png",
+          "kind": "image",
+          "sha256": "c239fb78c714ba24914c1702e8d64184d4e62507f105d047f9c5297bd0bf7ffb",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "原版 Spine 待机可见，帧计数递增，编队池未遮住本体。"
+      }
+    },
+    {
+      "id": "operator/duke234/original-chibi/mobile-simulated/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "original-chibi",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/seat-champion.png",
+          "kind": "image",
+          "sha256": "ab26c66f2891ecf7e3b1944f7e218d3addb535a76ca77262930056ee8a56fe67",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "原版 Spine 待机可见，帧计数递增，编队池未遮住本体。"
+      }
+    },
+    {
+      "id": "operator/duke234/selection-voice/pc/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "selection-voice",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "mode": "附件未确认入队语音"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/selection-voice/pc/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "selection-voice",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "mode": "附件未确认入队语音"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/selection-voice/pc/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "selection-voice",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "mode": "附件未确认入队语音"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/selection-voice/mobile-simulated/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "selection-voice",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "附件未确认入队语音"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/selection-voice/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "selection-voice",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "附件未确认入队语音"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/selection-voice/mobile-simulated/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "selection-voice",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "附件未确认入队语音"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/skill-icons/pc/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "skill-icons",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/visual-pc/1797606031154/report.json",
+          "sha256": "624f5850a0732a54fe01cff51891bd0dd5847be95dfd53a0b35514c6f8b2fd8a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/visual-pc/1797606031154/fog.png",
+          "kind": "image",
+          "sha256": "fb15915421ac9ac59a2b266a11a8b437d6dc67e934d5427bb67747c2005dc3b0",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "战斗中可见 Q 冷却、E 充能、R 锁定和猩红资源。"
+      }
+    },
+    {
+      "id": "operator/duke234/skill-icons/pc/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "skill-icons",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/skill-icons/pc/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "skill-icons",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/skill-icons/mobile-simulated/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "skill-icons",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/visual-mobile/1797606073264/report.json",
+          "sha256": "97abb4637904d1d07d6cd04bc19b5bc2ac2dd0bd59210b872810a6e9c6e99916",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/visual-mobile/1797606073264/fog.png",
+          "kind": "image",
+          "sha256": "d3dfb055ae1358f4fd0dad3d63fc29b1abb6b64f57614f473061f7d9a471338b",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "战斗中可见 Q 冷却、E 充能、R 锁定和猩红资源。"
+      }
+    },
+    {
+      "id": "operator/duke234/skill-icons/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "skill-icons",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/skill-icons/mobile-simulated/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "skill-icons",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/bindings/pc/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bindings",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/hud-pc/1797606036250/report.json",
+          "sha256": "dbfaa000e71ad0d1238eba852ab5bf4e3883b1e835ae14fec52ebd647cf77f78",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "operator/duke234/bindings/pc/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bindings",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/bindings/pc/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bindings",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/bindings/mobile-simulated/prts",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bindings",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/hud-mobile/1797606077268/report.json",
+          "sha256": "8996823f1d06c942168bfe8bc15c19b2ef7ecaf154ed16a8cf361df8084e4f6f",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "operator/duke234/bindings/mobile-simulated/industrial",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bindings",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "operator/duke234/bindings/mobile-simulated/champion",
+      "category": "operator",
+      "target": "duke234",
+      "surface": "bindings",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "vfx-audio/duke234/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / default"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/visual-pc/1797606031154/report.json",
+          "sha256": "624f5850a0732a54fe01cff51891bd0dd5847be95dfd53a0b35514c6f8b2fd8a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/visual-pc/1797606031154/fog.png",
+          "kind": "image",
+          "sha256": "fb15915421ac9ac59a2b266a11a8b437d6dc67e934d5427bb67747c2005dc3b0",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/visual-pc/1797606031154/spawn.png",
+          "kind": "image",
+          "sha256": "aba1641ff4b17baaec1ff96eaa3b376578f89d53df2fc47a66f13e9d779910f4",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/visual-pc/1797606031154/r.png",
+          "kind": "image",
+          "sha256": "4352d7660a121ba436fc3c04e5a557eb47f00a38c0b53aec7fd901fdce76b48d",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "Q 血雾落在目标脚下，E 转化时本体抬手，R 自制红金血柱出现并进入支配。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / default"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/visual-mobile/1797606073264/report.json",
+          "sha256": "97abb4637904d1d07d6cd04bc19b5bc2ac2dd0bd59210b872810a6e9c6e99916",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/visual-mobile/1797606073264/fog.png",
+          "kind": "image",
+          "sha256": "d3dfb055ae1358f4fd0dad3d63fc29b1abb6b64f57614f473061f7d9a471338b",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/visual-mobile/1797606073264/spawn.png",
+          "kind": "image",
+          "sha256": "4c9f2806608c6613c8bc76eb8afd045104c996693a951f4c709b0e217a21726c",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/visual-mobile/1797606073264/r.png",
+          "kind": "image",
+          "sha256": "27f89f4fea7a714ab882403e331e217514cc45d455fb66b4e050617e13141bf7",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "Q 血雾落在目标脚下，E 转化时本体抬手，R 自制红金血柱出现并进入支配。"
+      }
+    },
+    {
+      "id": "vfx-audio/duke234/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "R 首个命中点、分帧及同帧通过，其余技能所有距离未覆盖"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/visual-pc/1797606031154/report.json",
+          "sha256": "624f5850a0732a54fe01cff51891bd0dd5847be95dfd53a0b35514c6f8b2fd8a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/visual-pc/1797606031154/r.png",
+          "kind": "image",
+          "sha256": "4352d7660a121ba436fc3c04e5a557eb47f00a38c0b53aec7fd901fdce76b48d",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/column-b7.json",
+          "sha256": "e17b57755cc1f56115176ff8310fe01ba808f4d6ef2bd6ae6b3d419d98316d23",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/duke234/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "R 首个命中点、分帧及同帧通过，其余技能所有距离未覆盖"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/visual-mobile/1797606073264/report.json",
+          "sha256": "97abb4637904d1d07d6cd04bc19b5bc2ac2dd0bd59210b872810a6e9c6e99916",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/visual-mobile/1797606073264/r.png",
+          "kind": "image",
+          "sha256": "27f89f4fea7a714ab882403e331e217514cc45d455fb66b4e050617e13141bf7",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/column-b7.json",
+          "sha256": "e17b57755cc1f56115176ff8310fe01ba808f4d6ef2bd6ae6b3d419d98316d23",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/duke234/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "R 首个命中点、分帧及同帧通过，其余技能所有距离未覆盖"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/visual-pc/1797606031154/report.json",
+          "sha256": "624f5850a0732a54fe01cff51891bd0dd5847be95dfd53a0b35514c6f8b2fd8a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/visual-pc/1797606031154/r.png",
+          "kind": "image",
+          "sha256": "4352d7660a121ba436fc3c04e5a557eb47f00a38c0b53aec7fd901fdce76b48d",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/column-b7.json",
+          "sha256": "e17b57755cc1f56115176ff8310fe01ba808f4d6ef2bd6ae6b3d419d98316d23",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/duke234/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "R 首个命中点、分帧及同帧通过，其余技能所有距离未覆盖"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/visual-mobile/1797606073264/report.json",
+          "sha256": "97abb4637904d1d07d6cd04bc19b5bc2ac2dd0bd59210b872810a6e9c6e99916",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/visual-mobile/1797606073264/r.png",
+          "kind": "image",
+          "sha256": "27f89f4fea7a714ab882403e331e217514cc45d455fb66b4e050617e13141bf7",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/column-b7.json",
+          "sha256": "e17b57755cc1f56115176ff8310fe01ba808f4d6ef2bd6ae6b3d419d98316d23",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/duke234/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "R 首个命中点、分帧及同帧通过，其余技能所有距离未覆盖"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/visual-pc/1797606031154/report.json",
+          "sha256": "624f5850a0732a54fe01cff51891bd0dd5847be95dfd53a0b35514c6f8b2fd8a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/visual-pc/1797606031154/r.png",
+          "kind": "image",
+          "sha256": "4352d7660a121ba436fc3c04e5a557eb47f00a38c0b53aec7fd901fdce76b48d",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/column-b7.json",
+          "sha256": "e17b57755cc1f56115176ff8310fe01ba808f4d6ef2bd6ae6b3d419d98316d23",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/duke234/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "R 首个命中点、分帧及同帧通过，其余技能所有距离未覆盖"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/visual-mobile/1797606073264/report.json",
+          "sha256": "97abb4637904d1d07d6cd04bc19b5bc2ac2dd0bd59210b872810a6e9c6e99916",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/visual-mobile/1797606073264/r.png",
+          "kind": "image",
+          "sha256": "27f89f4fea7a714ab882403e331e217514cc45d455fb66b4e050617e13141bf7",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/column-b7.json",
+          "sha256": "e17b57755cc1f56115176ff8310fe01ba808f4d6ef2bd6ae6b3d419d98316d23",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/duke234/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "已回听软件混音，普攻、Q、E、血裔及血珀可分辨。实战软件输出有采样，默认设备待测。"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/visual-pc/1797606031154/report.json",
+          "sha256": "624f5850a0732a54fe01cff51891bd0dd5847be95dfd53a0b35514c6f8b2fd8a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/sound-check/1797606119381/report.json",
+          "sha256": "c7d18210cdac152223f5ea0a87ce505898644351b696db55c2d4b25875d6719b",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/sound-check/1797606119381/mix.wav",
+          "kind": "audio",
+          "sha256": "70e9d1555f67f1a3ae38c4b73c9f795302fb5e9a4d5fc6041633f8275fe523a1",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/duke234/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "已回听软件混音，普攻、Q、E、血裔及血珀可分辨。实战软件输出有采样，默认设备待测。"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/visual-mobile/1797606073264/report.json",
+          "sha256": "97abb4637904d1d07d6cd04bc19b5bc2ac2dd0bd59210b872810a6e9c6e99916",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/sound-check/1797606119381/report.json",
+          "sha256": "c7d18210cdac152223f5ea0a87ce505898644351b696db55c2d4b25875d6719b",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/sound-check/1797606119381/mix.wav",
+          "kind": "audio",
+          "sha256": "70e9d1555f67f1a3ae38c4b73c9f795302fb5e9a4d5fc6041633f8275fe523a1",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/duke234/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "WebAudio and overlay expiry"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/visual-pc/1797606031154/report.json",
+          "sha256": "624f5850a0732a54fe01cff51891bd0dd5847be95dfd53a0b35514c6f8b2fd8a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/column-b7.json",
+          "sha256": "e17b57755cc1f56115176ff8310fe01ba808f4d6ef2bd6ae6b3d419d98316d23",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/sound-check/1797606119381/report.json",
+          "sha256": "c7d18210cdac152223f5ea0a87ce505898644351b696db55c2d4b25875d6719b",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/duke234/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "duke234",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "WebAudio and overlay expiry"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/visual-mobile/1797606073264/report.json",
+          "sha256": "97abb4637904d1d07d6cd04bc19b5bc2ac2dd0bd59210b872810a6e9c6e99916",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/column-b7.json",
+          "sha256": "e17b57755cc1f56115176ff8310fe01ba808f4d6ef2bd6ae6b3d419d98316d23",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/sound-check/1797606119381/report.json",
+          "sha256": "c7d18210cdac152223f5ea0a87ce505898644351b696db55c2d4b25875d6719b",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "input-regression/duke234/keyboard-directions/logic/default",
+      "category": "input-regression",
+      "target": "duke234",
+      "surface": "keyboard-directions",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "logic",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "input-regression/duke234/point-and-click/logic/default",
+      "category": "input-regression",
+      "target": "duke234",
+      "surface": "point-and-click",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "logic",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "input-regression/duke234/stop-cancel/logic/default",
+      "category": "input-regression",
+      "target": "duke234",
+      "surface": "stop-cancel",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "logic",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "input-regression/duke234/obstacle-routes/logic/default",
+      "category": "input-regression",
+      "target": "duke234",
+      "surface": "obstacle-routes",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "logic",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "input-regression/duke234/touch-direction/logic/default",
+      "category": "input-regression",
+      "target": "duke234",
+      "surface": "touch-direction",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "logic",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "input-regression/duke234/online-heartbeat/logic/default",
+      "category": "input-regression",
+      "target": "duke234",
+      "surface": "online-heartbeat",
+      "device": "logic",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "logic",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "network/duke234/command-and-delta/loopback/default",
+      "category": "network",
+      "target": "duke234",
+      "surface": "command-and-delta",
+      "device": "loopback",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback",
+        "mode": "Localhost HTTP / SSE"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/network-b7.json",
+          "sha256": "e7296d2b7f041e04aa5f5f92f3bc4d25151cc6c07d65d461b2c70a453db767a6",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "network/duke234/visibility/loopback/default",
+      "category": "network",
+      "target": "duke234",
+      "surface": "visibility",
+      "device": "loopback",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback",
+        "mode": "Localhost HTTP / SSE"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/network-b7.json",
+          "sha256": "e7296d2b7f041e04aa5f5f92f3bc4d25151cc6c07d65d461b2c70a453db767a6",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "network/duke234/control-expiry/loopback/default",
+      "category": "network",
+      "target": "duke234",
+      "surface": "control-expiry",
+      "device": "loopback",
+      "theme": "default",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "loopback",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "network/duke234/reconnect/loopback/default",
+      "category": "network",
+      "target": "duke234",
+      "surface": "reconnect",
+      "device": "loopback",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback",
+        "mode": "Localhost HTTP / SSE"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/network-b7.json",
+          "sha256": "e7296d2b7f041e04aa5f5f92f3bc4d25151cc6c07d65d461b2c70a453db767a6",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "network/duke234/spectator/loopback/default",
+      "category": "network",
+      "target": "duke234",
+      "surface": "spectator",
+      "device": "loopback",
+      "theme": "default",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "loopback",
+        "mode": "Localhost HTTP / SSE"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/network-b7.json",
+          "sha256": "e7296d2b7f041e04aa5f5f92f3bc4d25151cc6c07d65d461b2c70a453db767a6",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/duke234/normal-entry/pc/prts",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/seat-prts.png",
+          "kind": "image",
+          "sha256": "9ce044e8e0a3282ce8d89a95ddd014ab933b8137be319601558bb5fc18d693ad",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/deploy-prts.png",
+          "kind": "image",
+          "sha256": "00e51ee5ac6822f7c2210884b3b547a5ccfa95ed6b1e40c7bce828ec8e4c7c9e",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/game-prts.png",
+          "kind": "image",
+          "sha256": "dfac66b899c589d0e8d172001b2e76a1b380fc583e09b358d0975d70e524987a",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/pc.json",
+          "sha256": "424bb391bbe699e067e6cc0644a4bb574b23de1856fe29ab2b010cc0fddea695",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/pc-deploy.png",
+          "kind": "image",
+          "sha256": "4e179d64618b56a95e0d25b05d73fba49a2e77215a767881d518849bf4a52741",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "编队、锁定、部署和对局入口可用。试炼标题另由真实入口核实。"
+      }
+    },
+    {
+      "id": "ui-layout/duke234/normal-entry/pc/industrial",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/seat-industrial.png",
+          "kind": "image",
+          "sha256": "8aeb070a6251b69507905b2392d36d1d5a1d814d071696c5488df7467069c771",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/deploy-industrial.png",
+          "kind": "image",
+          "sha256": "bce84dcac599f7f980067556bed0f86f746dce7e977b6e05dcfc4f5cfdaa7598",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/game-industrial.png",
+          "kind": "image",
+          "sha256": "78244a9ac9d9e399dd3ecfd58bd28f26202ff11422f3325175ba871d10700c16",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/pc.json",
+          "sha256": "424bb391bbe699e067e6cc0644a4bb574b23de1856fe29ab2b010cc0fddea695",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/pc-deploy.png",
+          "kind": "image",
+          "sha256": "4e179d64618b56a95e0d25b05d73fba49a2e77215a767881d518849bf4a52741",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "编队、锁定、部署和对局入口可用。试炼标题另由真实入口核实。"
+      }
+    },
+    {
+      "id": "ui-layout/duke234/normal-entry/pc/champion",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/seat-champion.png",
+          "kind": "image",
+          "sha256": "42e3fca3ef8a831ed06913c42d49d10043fe42296d011ebac4582769cab12b12",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/deploy-champion.png",
+          "kind": "image",
+          "sha256": "fcc3cf5f303fe93001edc2670828696f4c428706743130fdc5ebd4faa8cfb66b",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/game-champion.png",
+          "kind": "image",
+          "sha256": "82489bd54c8731802c689356bd4f79a401168d881947632d6ae2306bda16f969",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/pc.json",
+          "sha256": "424bb391bbe699e067e6cc0644a4bb574b23de1856fe29ab2b010cc0fddea695",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/pc-deploy.png",
+          "kind": "image",
+          "sha256": "4e179d64618b56a95e0d25b05d73fba49a2e77215a767881d518849bf4a52741",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "编队、锁定、部署和对局入口可用。试炼标题另由真实入口核实。"
+      }
+    },
+    {
+      "id": "ui-layout/duke234/normal-entry/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/seat-prts.png",
+          "kind": "image",
+          "sha256": "0a07671f94b3ae4de2b425e72c7c7a0cde6c48954b7c74159747e05aed52a6f9",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/deploy-prts.png",
+          "kind": "image",
+          "sha256": "156a5dee9a880ce8469fdc90befe8a0d96af2b31b88f2409415bd9de436ca2e2",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/game-prts.png",
+          "kind": "image",
+          "sha256": "eb5f6d7f2642e8d7ee81394fdb9c0de15707cc00bf7240fb4a5d0909362d9360",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/mobile.json",
+          "sha256": "6bda65ec3f1e303fc7e8b62e89dd827f39a80977877d85ebd6b31668f014a46a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/mobile-deploy.png",
+          "kind": "image",
+          "sha256": "f2798c4e7bca09cb788016b9e01301959a6fea19bdfb7ffe266e87978808f101",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "编队、锁定、部署和对局入口可用。试炼标题另由真实入口核实。"
+      }
+    },
+    {
+      "id": "ui-layout/duke234/normal-entry/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/seat-industrial.png",
+          "kind": "image",
+          "sha256": "c239fb78c714ba24914c1702e8d64184d4e62507f105d047f9c5297bd0bf7ffb",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/deploy-industrial.png",
+          "kind": "image",
+          "sha256": "6f7d81c9ecf28af08dbaef0c19cce2fbc8f130e19cc38e4f5c2f95a8a065d81a",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/game-industrial.png",
+          "kind": "image",
+          "sha256": "3c39af8304a683a6712b447773c2879e992d2653c9ff487313c2b9293c4e585f",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/mobile.json",
+          "sha256": "6bda65ec3f1e303fc7e8b62e89dd827f39a80977877d85ebd6b31668f014a46a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/mobile-deploy.png",
+          "kind": "image",
+          "sha256": "f2798c4e7bca09cb788016b9e01301959a6fea19bdfb7ffe266e87978808f101",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "编队、锁定、部署和对局入口可用。试炼标题另由真实入口核实。"
+      }
+    },
+    {
+      "id": "ui-layout/duke234/normal-entry/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/seat-champion.png",
+          "kind": "image",
+          "sha256": "ab26c66f2891ecf7e3b1944f7e218d3addb535a76ca77262930056ee8a56fe67",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/deploy-champion.png",
+          "kind": "image",
+          "sha256": "3bdf831af11374ffb5335e00a8a75dfb1939d79597599ca8f669aead8ef25c55",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/game-champion.png",
+          "kind": "image",
+          "sha256": "78e4a25caaa68a7a8025d726262ab22816c112bf37205f017bf8060ac099e946",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/mobile.json",
+          "sha256": "6bda65ec3f1e303fc7e8b62e89dd827f39a80977877d85ebd6b31668f014a46a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/mobile-deploy.png",
+          "kind": "image",
+          "sha256": "f2798c4e7bca09cb788016b9e01301959a6fea19bdfb7ffe266e87978808f101",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "编队、锁定、部署和对局入口可用。试炼标题另由真实入口核实。"
+      }
+    },
+    {
+      "id": "ui-layout/duke234/scale-and-overlap/pc/prts",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "failed",
+      "environment": {
+        "device": "pc",
+        "mode": "BP 锁定遮挡已修，战斗浮字仍重叠"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/visual-pc/1797606031154/report.json",
+          "sha256": "624f5850a0732a54fe01cff51891bd0dd5847be95dfd53a0b35514c6f8b2fd8a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/visual-pc/1797606031154/r.png",
+          "kind": "image",
+          "sha256": "4352d7660a121ba436fc3c04e5a557eb47f00a38c0b53aec7fd901fdce76b48d",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/pc.json",
+          "sha256": "424bb391bbe699e067e6cc0644a4bb574b23de1856fe29ab2b010cc0fddea695",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/pc-engaged.png",
+          "kind": "image",
+          "sha256": "ed51e14f067567d38592ac9171888cffc1a9b42e9e90a8de38f0e584c68465f9",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/duke234/scale-and-overlap/pc/industrial",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duke234/scale-and-overlap/pc/champion",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duke234/scale-and-overlap/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "failed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "BP 锁定遮挡已修，战斗浮字仍重叠"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/visual-mobile/1797606073264/report.json",
+          "sha256": "97abb4637904d1d07d6cd04bc19b5bc2ac2dd0bd59210b872810a6e9c6e99916",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/visual-mobile/1797606073264/r.png",
+          "kind": "image",
+          "sha256": "27f89f4fea7a714ab882403e331e217514cc45d455fb66b4e050617e13141bf7",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/mobile.json",
+          "sha256": "6bda65ec3f1e303fc7e8b62e89dd827f39a80977877d85ebd6b31668f014a46a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/trial-3704d3d856a2/mobile-engaged.png",
+          "kind": "image",
+          "sha256": "9b4668a47b3cc20a5a92d49debb58fc551f8ba46592211e8c5b1738e8775ef3d",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/duke234/scale-and-overlap/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duke234/scale-and-overlap/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duke234/keyboard-and-touch/pc/prts",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/hud-pc/1797606036250/report.json",
+          "sha256": "dbfaa000e71ad0d1238eba852ab5bf4e3883b1e835ae14fec52ebd647cf77f78",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/duke234/keyboard-and-touch/pc/industrial",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duke234/keyboard-and-touch/pc/champion",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duke234/keyboard-and-touch/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/hud-mobile/1797606077268/report.json",
+          "sha256": "8996823f1d06c942168bfe8bc15c19b2ef7ecaf154ed16a8cf361df8084e4f6f",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/duke234/keyboard-and-touch/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/duke234/keyboard-and-touch/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "duke234",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/duke234/select-avatar/pc/prts",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/roster-prts.png",
+          "kind": "image",
+          "sha256": "cdfed40df2746410573339c470851cf4ccc97df95ed3edea4fe60756f51babac",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "干员格显示独立头像，脸部居中可辨。"
+      }
+    },
+    {
+      "id": "avatar/duke234/select-avatar/pc/industrial",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/roster-industrial.png",
+          "kind": "image",
+          "sha256": "054a867ca6d576e4590264bf9d6315209c3abacb339e05e5a05043c02274f834",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "干员格显示独立头像，脸部居中可辨。"
+      }
+    },
+    {
+      "id": "avatar/duke234/select-avatar/pc/champion",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "select-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/roster-champion.png",
+          "kind": "image",
+          "sha256": "5b7903a73f6f0df73da0c7c8ed77e50a252efc8dace2b3432a56c8ee329e4c04",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "干员格显示独立头像，脸部居中可辨。"
+      }
+    },
+    {
+      "id": "avatar/duke234/select-avatar/mobile-simulated/prts",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/roster-prts.png",
+          "kind": "image",
+          "sha256": "674652489e1b6c5d81cdc71b476bc9301c5e0bbbf0d3b6e24f521b3d318ebb8c",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "干员格显示独立头像，脸部居中可辨。"
+      }
+    },
+    {
+      "id": "avatar/duke234/select-avatar/mobile-simulated/industrial",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/roster-industrial.png",
+          "kind": "image",
+          "sha256": "354b063dde722d831d795d5034b361f45cf07607004d9ab10d1f4dce699cf0be",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "干员格显示独立头像，脸部居中可辨。"
+      }
+    },
+    {
+      "id": "avatar/duke234/select-avatar/mobile-simulated/champion",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "select-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/roster-champion.png",
+          "kind": "image",
+          "sha256": "6e2d401d456bf1a0f85f4d2623170d675b2b33f2668d2f664e627ebff94bffc3",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "干员格显示独立头像，脸部居中可辨。"
+      }
+    },
+    {
+      "id": "avatar/duke234/detail-avatar/pc/prts",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/roster-prts.png",
+          "kind": "image",
+          "sha256": "cdfed40df2746410573339c470851cf4ccc97df95ed3edea4fe60756f51babac",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "详情栏显示独立头像，未裁掉主体。"
+      }
+    },
+    {
+      "id": "avatar/duke234/detail-avatar/pc/industrial",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/roster-industrial.png",
+          "kind": "image",
+          "sha256": "054a867ca6d576e4590264bf9d6315209c3abacb339e05e5a05043c02274f834",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "详情栏显示独立头像，未裁掉主体。"
+      }
+    },
+    {
+      "id": "avatar/duke234/detail-avatar/pc/champion",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "detail-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/roster-champion.png",
+          "kind": "image",
+          "sha256": "5b7903a73f6f0df73da0c7c8ed77e50a252efc8dace2b3432a56c8ee329e4c04",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "详情栏显示独立头像，未裁掉主体。"
+      }
+    },
+    {
+      "id": "avatar/duke234/detail-avatar/mobile-simulated/prts",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/roster-prts.png",
+          "kind": "image",
+          "sha256": "674652489e1b6c5d81cdc71b476bc9301c5e0bbbf0d3b6e24f521b3d318ebb8c",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "详情栏显示独立头像，未裁掉主体。"
+      }
+    },
+    {
+      "id": "avatar/duke234/detail-avatar/mobile-simulated/industrial",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/roster-industrial.png",
+          "kind": "image",
+          "sha256": "354b063dde722d831d795d5034b361f45cf07607004d9ab10d1f4dce699cf0be",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "详情栏显示独立头像，未裁掉主体。"
+      }
+    },
+    {
+      "id": "avatar/duke234/detail-avatar/mobile-simulated/champion",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "detail-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/roster-champion.png",
+          "kind": "image",
+          "sha256": "6e2d401d456bf1a0f85f4d2623170d675b2b33f2668d2f664e627ebff94bffc3",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "详情栏显示独立头像，未裁掉主体。"
+      }
+    },
+    {
+      "id": "avatar/duke234/bp-seat/pc/prts",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/seat-prts.png",
+          "kind": "image",
+          "sha256": "9ce044e8e0a3282ce8d89a95ddd014ab933b8137be319601558bb5fc18d693ad",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "锁定席位的小头像和角色对应，锁定后可见完整待机小人。"
+      }
+    },
+    {
+      "id": "avatar/duke234/bp-seat/pc/industrial",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/seat-industrial.png",
+          "kind": "image",
+          "sha256": "8aeb070a6251b69507905b2392d36d1d5a1d814d071696c5488df7467069c771",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "锁定席位的小头像和角色对应，锁定后可见完整待机小人。"
+      }
+    },
+    {
+      "id": "avatar/duke234/bp-seat/pc/champion",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "bp-seat",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "mode": "Edge / pc / champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/seat-champion.png",
+          "kind": "image",
+          "sha256": "42e3fca3ef8a831ed06913c42d49d10043fe42296d011ebac4582769cab12b12",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "锁定席位的小头像和角色对应，锁定后可见完整待机小人。"
+      }
+    },
+    {
+      "id": "avatar/duke234/bp-seat/mobile-simulated/prts",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/seat-prts.png",
+          "kind": "image",
+          "sha256": "0a07671f94b3ae4de2b425e72c7c7a0cde6c48954b7c74159747e05aed52a6f9",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "锁定席位的小头像和角色对应，锁定后可见完整待机小人。"
+      }
+    },
+    {
+      "id": "avatar/duke234/bp-seat/mobile-simulated/industrial",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / industrial"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/seat-industrial.png",
+          "kind": "image",
+          "sha256": "c239fb78c714ba24914c1702e8d64184d4e62507f105d047f9c5297bd0bf7ffb",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "锁定席位的小头像和角色对应，锁定后可见完整待机小人。"
+      }
+    },
+    {
+      "id": "avatar/duke234/bp-seat/mobile-simulated/champion",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "bp-seat",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "Edge / mobile-simulated / champion"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/seat-champion.png",
+          "kind": "image",
+          "sha256": "ab26c66f2891ecf7e3b1944f7e218d3addb535a76ca77262930056ee8a56fe67",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ],
+      "review": {
+        "method": "visual",
+        "by": "Codex",
+        "note": "锁定席位的小头像和角色对应，锁定后可见完整待机小人。"
+      }
+    },
+    {
+      "id": "avatar/duke234/lobby-avatar/pc/prts",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/duke234/lobby-avatar/pc/industrial",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/duke234/lobby-avatar/pc/champion",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "lobby-avatar",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/duke234/lobby-avatar/mobile-simulated/prts",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/duke234/lobby-avatar/mobile-simulated/industrial",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/duke234/lobby-avatar/mobile-simulated/champion",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "lobby-avatar",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "未完成该单元的全部检查"
+      },
+      "evidence": []
+    },
+    {
+      "id": "avatar/duke234/minimap/pc/prts",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "战斗头像已核对，小地图独立裁切待复核"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/game-prts.png",
+          "kind": "image",
+          "sha256": "dfac66b899c589d0e8d172001b2e76a1b380fc583e09b358d0975d70e524987a",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "avatar/duke234/minimap/pc/industrial",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "战斗头像已核对，小地图独立裁切待复核"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/game-industrial.png",
+          "kind": "image",
+          "sha256": "78244a9ac9d9e399dd3ecfd58bd28f26202ff11422f3325175ba871d10700c16",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "avatar/duke234/minimap/pc/champion",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "minimap",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "pc",
+        "mode": "战斗头像已核对，小地图独立裁切待复核"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+          "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-pc/1797606025052/game-champion.png",
+          "kind": "image",
+          "sha256": "82489bd54c8731802c689356bd4f79a401168d881947632d6ae2306bda16f969",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "avatar/duke234/minimap/mobile-simulated/prts",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "战斗头像已核对，小地图独立裁切待复核"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/game-prts.png",
+          "kind": "image",
+          "sha256": "eb5f6d7f2642e8d7ee81394fdb9c0de15707cc00bf7240fb4a5d0909362d9360",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "avatar/duke234/minimap/mobile-simulated/industrial",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "战斗头像已核对，小地图独立裁切待复核"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/game-industrial.png",
+          "kind": "image",
+          "sha256": "3c39af8304a683a6712b447773c2879e992d2653c9ff487313c2b9293c4e585f",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    },
+    {
+      "id": "avatar/duke234/minimap/mobile-simulated/champion",
+      "category": "avatar",
+      "target": "duke234",
+      "surface": "minimap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "status": "unverified",
+      "environment": {
+        "device": "mobile-simulated",
+        "mode": "战斗头像已核对，小地图独立裁切待复核"
+      },
+      "evidence": [
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+          "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+          "kind": "report",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        },
+        {
+          "path": "reports/duke234/b7/bp-mobile/1797606025056/game-champion.png",
+          "kind": "image",
+          "sha256": "78e4a25caaa68a7a8025d726262ab22816c112bf37205f017bf8060ac099e946",
+          "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "BOSS 无精二，使用附件剧情立绘。没有确认入队语音。动作名和时长核对不等于逐帧验收全部动作。",
+    "PC 及模拟触屏使用 Edge，技能验证含固定等级、站位和模拟单位死亡。音效仅做软件输出捕获与回听，未验证默认设备、扬声器及安卓真机。",
+    "交战浮字重叠，远端小兵可能被手机战绩栏遮住。",
+    "仅本机回环，外部云状态请求受跨域限制，未测公网或硬件帧率。未打包、部署或推送。"
+  ],
+  "checks": {
+    "core": {
+      "path": "reports/duke234/core-b7.json",
+      "sha256": "a9e29a95d105a6da87f7e9cc3baf2e4f758679be93910ebe92e18d70b70ffb81",
+      "kind": "report",
+      "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+    },
+    "theresis": {
+      "path": "reports/duke234/theresis-b7.json",
+      "sha256": "f498d1661c0868f876108932c29b3d93af4f86c0e6d25f59cb056297379a155e",
+      "kind": "report",
+      "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+    },
+    "roster": {
+      "path": "reports/duke234/roster-b7.json",
+      "sha256": "4cc8ba88b719418ca81698229a117393a51f8acfd72154ddb197acf003c9e14a",
+      "kind": "report",
+      "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+    },
+    "network": {
+      "path": "reports/duke234/network-b7.json",
+      "sha256": "e7296d2b7f041e04aa5f5f92f3bc4d25151cc6c07d65d461b2c70a453db767a6",
+      "kind": "report",
+      "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+    },
+    "column": {
+      "path": "reports/duke234/column-b7.json",
+      "sha256": "e17b57755cc1f56115176ff8310fe01ba808f4d6ef2bd6ae6b3d419d98316d23",
+      "kind": "report",
+      "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+    },
+    "assets": {
+      "path": "reports/duke234/assets-b7.json",
+      "sha256": "0aea7480580721331730c07cc1a00acee104c5a02c122c4959a21348921a94ff",
+      "kind": "report",
+      "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+    },
+    "launcher": {
+      "path": "reports/duke234/launcher-b7.json",
+      "sha256": "2efba4ceb05cb6663b8712f89ef8f7bacec83cee9d2111c290dae72d39d6608f",
+      "kind": "report",
+      "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+    },
+    "mix": {
+      "path": "reports/duke234/b7/sound-check/1797606119381/report.json",
+      "sha256": "c7d18210cdac152223f5ea0a87ce505898644351b696db55c2d4b25875d6719b",
+      "kind": "report",
+      "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+    },
+    "engines": {
+      "path": "reports/duke234/trial-3704d3d856a2/engines.json",
+      "sha256": "21aff6eb377416cc2a658a49cee38ae5c37581a756310785dbfb7f44f1ab5d49",
+      "kind": "report",
+      "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+    },
+    "trial-pc": {
+      "path": "reports/duke234/trial-3704d3d856a2/pc.json",
+      "sha256": "424bb391bbe699e067e6cc0644a4bb574b23de1856fe29ab2b010cc0fddea695",
+      "kind": "report",
+      "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+    },
+    "visual-pc": {
+      "path": "reports/duke234/b7/visual-pc/1797606031154/report.json",
+      "sha256": "624f5850a0732a54fe01cff51891bd0dd5847be95dfd53a0b35514c6f8b2fd8a",
+      "kind": "report",
+      "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+    },
+    "hud-pc": {
+      "path": "reports/duke234/b7/hud-pc/1797606036250/report.json",
+      "sha256": "dbfaa000e71ad0d1238eba852ab5bf4e3883b1e835ae14fec52ebd647cf77f78",
+      "kind": "report",
+      "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+    },
+    "bp-pc": {
+      "path": "reports/duke234/b7/bp-pc/1797606025052/report.json",
+      "sha256": "b2846be223e234b0db3a417a8e066671bc01c941e2bea9a14ccb2c84aa37f65a",
+      "kind": "report",
+      "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+    },
+    "trial-mobile": {
+      "path": "reports/duke234/trial-3704d3d856a2/mobile.json",
+      "sha256": "6bda65ec3f1e303fc7e8b62e89dd827f39a80977877d85ebd6b31668f014a46a",
+      "kind": "report",
+      "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+    },
+    "visual-mobile": {
+      "path": "reports/duke234/b7/visual-mobile/1797606073264/report.json",
+      "sha256": "97abb4637904d1d07d6cd04bc19b5bc2ac2dd0bd59210b872810a6e9c6e99916",
+      "kind": "report",
+      "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+    },
+    "hud-mobile": {
+      "path": "reports/duke234/b7/hud-mobile/1797606077268/report.json",
+      "sha256": "8996823f1d06c942168bfe8bc15c19b2ef7ecaf154ed16a8cf361df8084e4f6f",
+      "kind": "report",
+      "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+    },
+    "bp-mobile": {
+      "path": "reports/duke234/b7/bp-mobile/1797606025056/report.json",
+      "sha256": "bb44f437d177d5199402151a88b373ad0a6b588f6f36009fb5f77702511341d3",
+      "kind": "report",
+      "runtimeSHA256": "3704d3d856a2c18340e97a761c29f2f11f90532978b5c0ac943a5bfb097184a0"
+    }
+  }
+}

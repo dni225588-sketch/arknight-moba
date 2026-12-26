@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "id": "HUD-003",
+  "kind": "verified local client fix, not native release",
+  "passed": true,
+  "version": "2.0.4",
+  "preview": true,
+  "formalRelease": false,
+  "completedAt": "2026-11-14T07:17:44.599Z",
+  "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743",
+  "fingerprint": {
+    "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743",
+    "coreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+    "configSHA256": "e0b6e4d6de86836f7adbb3c43aab53a89f44f84d4a7304cf6f243848f716d73e",
+    "manifestSHA256": "9ce97c5fb14c8e92aaa16ca3d03b5bdc8e1205f303b78fde61ce3e5952001d4e",
+    "inventorySHA256": "5623ef7290177db1b51cce1ee6af0004ccad5053f9d27d0988185c56d6143390",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "talulah202-v1-fbbe15bd0471eafa-e0b6e4d6de86836f"
+  },
+  "source": {
+    "path": "docs/releases/HUD-003-b2-source.json",
+    "sha256": "80adc6cfb5e17a7e906d7991d4f7ec12178101df705fcc8a16cef31ac4846cac"
+  },
+  "inventory": {
+    "path": "docs/releases/HUD-003-b2-files.json",
+    "sha256": "5623ef7290177db1b51cce1ee6af0004ccad5053f9d27d0988185c56d6143390"
+  },
+  "rootCauses": [
+    {
+      "issue": "loading HUD leak and unintended learning",
+      "detail": "Talulah independent frame loop enabled on LAN.active/local23 while PC FX warmup reopened deployment; its z-index exceeded deployment and activation/learn/confirm lacked UI-stage checks.",
+      "observedBefore": {
+        "warmupHitTestVisibleFrames": 69,
+        "skillLvBefore": [
+          0,
+          0,
+          0
+        ],
+        "skillLvAfter": [
+          1,
+          0,
+          0
+        ],
+        "pointsBefore": 1,
+        "pointsAfter": 0
+      },
+      "evidence": {
+        "path": "reports/hud003/baseline-smoke-r2/report.json",
+        "sha256": "697aec22886e0c760883b15e8097e86f8cfc45ac31b25f51f3ff02a6058c2be4"
+      }
+    },
+    {
+      "issue": "automatic guard E",
+      "detail": "Existing design retained: Q/W/R initial skillLv [0,0,0]; E extra rank follows levels 1/5/9/13/17 -> 1/2/3/4/5, no skill point spent."
+    }
+  ],
+  "changes": [
+    "New reversible lifecycle layer hides battle skill bars during menus/loading/deployment and clears pending Talulah aim.",
+    "Shared aim/commit/learn/mobile and outgoing skill/learn/talulahExtra command gates cover custom and ordinary controls without intercepting loading API, movement heartbeats or training actions.",
+    "Retain read-only replay display exception; no frozen source or native package overwritten."
+  ],
+  "validation": {
+    "logicChecks": 10,
+    "sharedChecks": 21,
+    "browserContexts": 12,
+    "settledMobileFollowUps": 1,
+    "visualImages": 67,
+    "acceptanceCases": 40,
+    "mechanical": {
+      "path": "reports/hud003/candidate-b2-reanalysis/report.json",
+      "sha256": "d843d61127109828e324ed2d0cff6ae954a377d7aa3b975ca693d2cf88a922de",
+      "kind": "report",
+      "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+    },
+    "visual": {
+      "path": "reports/hud003/visual-review-b2.json",
+      "sha256": "1a90748bc5b7528193664f9571a926ec5b7dd81032bade30135397ee0dbf87e3",
+      "kind": "report",
+      "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+    },
+    "followUp": {
+      "path": "reports/hud003/candidate-b2-mobile-wisdel-prts-settled/report.json",
+      "sha256": "30a651296c2788290648715a18d778d40677a49858765ad58db78baff7e07ed8",
+      "kind": "report",
+      "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+    },
+    "logic": {
+      "path": "reports/hud003/logic.json",
+      "sha256": "c19b33eb57ac0a39f120af545093141fc0b881b890bdb24f5766b62109e3621f",
+      "kind": "report",
+      "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+    },
+    "shared": {
+      "path": "reports/hud003/shared-unit.json",
+      "sha256": "00cccc23ca3e5a3932f72dc64fc98fccae4ab33379c4fb4773ade6aeb576ba94",
+      "kind": "report",
+      "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+    },
+    "staticReview": {
+      "path": "reports/hud003/static-review.json",
+      "sha256": "ffa072b5043dfe884cad1161a1ee773a95f8d3aa959fbf3e0ea51c6fb0c0fcd8",
+      "kind": "report",
+      "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+    },
+    "assembly": {
+      "path": "reports/hud003/assembly-b2.json",
+      "sha256": "c27e0559bfd4407a45b775da02c8309f33f5f056fda9232717386854ee200553",
+      "kind": "report",
+      "runtimeSHA256": "cadbe3a923208d97db34e204b04992ed3a21d47a8c64b0fce3c0910dbdd0f743"
+    },
+    "acceptance": {
+      "path": "docs/acceptance/HUD-003.json",
+      "sha256": "512982aaf306395619532e11f612cbd5bcfa3cc483fe1022ed5286248b40af6d"
+    }
+  },
+  "preserved": {
+    "officialSource": "docs/releases/2.0.4-r2-source.json",
+    "officialSourceSHA256": "d1b0d3f3a4d46f1987990e1a8aca8ca8d30690e4f3f4010db2f4d896ed2d5b0f",
+    "officialDelivery": "docs/releases/2.0.4.json",
+    "HEXCatalogSHA256": "c5cd4957256fff2d4c104a4db118213dbe4454fe70837446883b6b026766741a",
+    "allAssetsAndCoreConfigMapUnchanged": true
+  },
+  "packagesBuilt": false,
+  "cloudDeployed": false,
+  "githubPushed": false,
+  "limitations": [
+    "候选为源码本地修复预览，未更新正式安装包/云端。",
+    "电脑与模拟手机三主题，非实体Android/原生宿主/硬件性能验收。",
+    "普通栏实际覆盖维什戴尔；凯尔希/其他干员只共享入口静态/逻辑检查，未逐个实战复验。",
+    "联机观战、断线重连、完整回放未做本轮端到端；其上下文保护只有逻辑和静态证据。",
+    "未改音效/特效/素材/地图/内核；不新增音频或性能验收。",
+    "原始12会话报告保留failed：手机原生无warmup分支造成旧QA适用性要求失败；另有绑定原始trace的只读重分析报告，未改写旧结果。"
+  ]
+}

@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#243639"><title>PRTS · 手机作战终端</title><script id="shell-theme199-initial">(function(){
+ 'use strict';
+ const root=document.documentElement,valid=['prts','industrial','champion'];
+ function read(){try{const value=localStorage.getItem('ark-ui-theme23')||(localStorage.getItem('ark-champion23')==='0'?(localStorage.getItem('ark-ui-theme20')||'industrial'):'champion');return valid.includes(value)?value:'champion';}catch{return 'champion';}}
+ function apply(){const value=read();root.classList.add('prts12');root.classList.toggle('champion23',value==='champion');root.classList.toggle('industrial20',value!=='prts');root.dataset.theme199=value;const meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content={prts:'#151719',industrial:'#202124',champion:'#243639'}[value];return value;}
+ window.__ARK_SHELL_THEME199=Object.freeze({apply});apply();
+})();</script><link rel="stylesheet" href="terminal.css"></head>
+<body><main><header><span class="brand"><i></i> PRTS / FIELD OPERATIONS</span><span class="device">MOBILE TERMINAL · v2.0.3</span></header>
+<section class="terminal"><div class="identity"><p class="eyebrow">ARKNIGHTS / FAN-MADE MOBA</p><h1>灰烬交汇</h1><p class="tagline">掌上作战终端<span>READY FOR TACTICAL DEPLOYMENT</span></p><div class="accent"><b></b><i></i></div><p class="note">横屏战场 · 触屏操作<br>人机演习 / 轮选 BP / 5V5 联机</p><div class="releaseNote"><b>v2.0.3 内置云联机</b><span>直接进入大厅 · 创建与加入房间<br>延迟观战 · 离线资源随包携带</span></div><small>非商业同人作品<br>素材版权归原权利人所有</small></div>
+<div class="operations"><a class="offline action" href="https://appassets.androidplatform.net/cloud"><span><small>01 / CLOUD OPERATION</small><strong>云端联机</strong><em>创建 / 加入房间 · 延迟观战</em></span><b aria-hidden="true">↗</b></a>
+<a class="offline action secondary199" href="https://appassets.androidplatform.net/offline"><span><small>02 / OFFLINE OPERATION</small><strong>离线作战</strong><em>快速作战 / 人机演习 · 无需网络</em></span><b aria-hidden="true">↗</b></a>
+<details class="lanAdvanced199"><summary>高级：连接电脑房主 <span>LAN / DIRECT</span></summary><form id="connectForm"><label for="hostAddress"><strong>电脑房主地址</strong><span class="compatible">PC v2.0.3</span></label><div class="address"><input id="hostAddress" name="host" type="text" inputmode="url" autocomplete="url" spellcheck="false" placeholder="192.168.1.8:8787" aria-label="电脑房主地址"><button type="submit">连接 →</button></div><p>电脑启动局域网房主后，填写其联机地址。手机仅作为客户端，不能在本机启动房主服务。</p><p id="formStatus" role="status"></p></form></details>
+<details><summary>操作帮助 <span>03 / FIELD MANUAL</span></summary><div class="help"><p><b>移动</b> 左侧虚拟摇杆；<b>技能</b> 右侧拖拽瞄准，移到取消区放弃。未解锁技能可点按加点。</p><p><b>云联机</b> 进入大厅后创建或加入房间，双方准备后由房主开始。观战有固定延迟，不能操作场上单位。首次连接需要网络，战场图片和音效使用安装包内资源。</p><p><b>局域网</b> 电脑运行房主服务后，在高级入口连接。电脑防火墙需允许游戏端口，通常为 8787；跨网络需要可达地址。</p><p><b>返回</b> 使用手机返回键或系统返回手势。确认后先退出房间，再回到此页。切到后台会暂停画面与声音，并断开活动云连接；返回前台后自动重连。</p><p><b>性能</b> 手机建议横屏并根据设备降低游戏画质。</p></div></details>
+</div></section><footer><span>PRTS / RHODES ISLAND</span><span>CLOUD + OFFLINE · ANDROID 2.0.3 <i></i></span></footer></main>
+<script src="terminal.js"></script></body></html>

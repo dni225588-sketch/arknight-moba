@@ -1,0 +1,2360 @@
+{
+  "schema": 1,
+  "id": "MAP-216-c8",
+  "version": "2.0.13",
+  "status": "draft",
+  "fingerprint": {
+    "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49",
+    "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+    "configSHA256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd",
+    "manifestSHA256": "ad094774096687a2348fffc8d9d0483a4604dd5b32fe37549c6946a4ead63693",
+    "inventorySHA256": "0ad3ec57f3a4e62f27403cd5332446f27a751557829c9602be91a18918c0b83a",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "wall213-v1-f36695259beab3a4-2d1eb0d3b70a1638"
+  },
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "scope": [
+    {
+      "category": "ui-layout",
+      "targets": [
+        "art-selection",
+        "battlefield",
+        "minimap",
+        "overhead",
+        "jungle-walls",
+        "island-rim",
+        "highland-gates",
+        "towers"
+      ],
+      "requirements": [
+        "MAP-216-05",
+        "MAP-216-06",
+        "MAP-216-08",
+        "MAP-216-09",
+        "MAP-216-10",
+        "MAP-216-12",
+        "MAP-216-14"
+      ]
+    },
+    {
+      "category": "rules",
+      "targets": [
+        "map-integrity"
+      ],
+      "requirements": [
+        "MAP-216-07",
+        "MAP-216-11",
+        "MAP-216-13",
+        "MAP-216-15"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "ui-layout/art-selection/normal-entry/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Fixed in-memory tower inspection on verified original bytes"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/pc-prts/browser.json",
+          "sha256": "3f77831f5f3c3e92fc753b5f40d589f3ebfd65b2d2c77cef51e7a9067e79f867",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-prts/01-art.png",
+          "sha256": "9e9385bb8255e24dac6d8ce6ed1cdebe1723d1f4fa0c816b3ce65cefeecfebc2",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对常规设置的地图美术选项。"
+      }
+    },
+    {
+      "id": "ui-layout/art-selection/normal-entry/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Uninstrumented local assets"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/pc-industrial/browser.json",
+          "sha256": "9219844d90f1897a7839b0fc05263adace4a6afc9eb1ef84ef0fab543a539cd5",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-industrial/01-art.png",
+          "sha256": "022a4ad8b3d45598bb7c472af8c5e8faf51c2e221ea7fd297a2b6f60f9158605",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对常规设置的地图美术选项。"
+      }
+    },
+    {
+      "id": "ui-layout/art-selection/normal-entry/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Uninstrumented local assets"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/pc-champion/browser.json",
+          "sha256": "f1500aab416789f81e7711970e7bfd8232865c0c8501d66af700c29084467e9b",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-champion/01-art.png",
+          "sha256": "c0353c0950bd56f365b894c946dcd72d2433c257b930cf351facfb8bc4504bc6",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对常规设置的地图美术选项。"
+      }
+    },
+    {
+      "id": "ui-layout/art-selection/normal-entry/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Fixed in-memory tower inspection on verified original bytes"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/mobile-prts/browser.json",
+          "sha256": "69fa019f8ae60dc256f481f70850a721e65272c4f2afdb2318b5debc55a18c56",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-prts/01-art.png",
+          "sha256": "705915a31dd0132a0712234c06019a7281f8fc8f5dfa95af9196b51ecf93fd3a",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对常规设置的地图美术选项。"
+      }
+    },
+    {
+      "id": "ui-layout/art-selection/normal-entry/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Uninstrumented local assets"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/mobile-industrial/browser.json",
+          "sha256": "8e3638209460c7ccf05a74bc4a0745cacd50b3ea3747021154fbcfba37f1a226",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-industrial/01-art.png",
+          "sha256": "72e2f730627ea416d7f11355e0595f9ef9ae6731be941a3db5bf9de364a0ca18",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对常规设置的地图美术选项。"
+      }
+    },
+    {
+      "id": "ui-layout/art-selection/normal-entry/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Uninstrumented local assets"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/mobile-champion/browser.json",
+          "sha256": "31bf75526a33899cbb6ba2e2c687c5eec70e0e2a88d6789f82640a8f81724cbd",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-champion/01-art.png",
+          "sha256": "0e0dd9bc83d4b348384bc3dd06910b483274094e5ed080c1938b332c47d08567",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对常规设置的地图美术选项。"
+      }
+    },
+    {
+      "id": "ui-layout/art-selection/scale-and-overlap/pc/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/art-selection/scale-and-overlap/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/art-selection/scale-and-overlap/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/art-selection/scale-and-overlap/mobile-simulated/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/art-selection/scale-and-overlap/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/art-selection/scale-and-overlap/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/art-selection/keyboard-and-touch/pc/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/art-selection/keyboard-and-touch/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/art-selection/keyboard-and-touch/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/art-selection/keyboard-and-touch/mobile-simulated/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/art-selection/keyboard-and-touch/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/art-selection/keyboard-and-touch/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/battlefield/normal-entry/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Fixed in-memory tower inspection on verified original bytes"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/pc-prts/browser.json",
+          "sha256": "3f77831f5f3c3e92fc753b5f40d589f3ebfd65b2d2c77cef51e7a9067e79f867",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-prts/02-base.png",
+          "sha256": "4dd5f8df3db994573149009166c4a3de1d371c5f8e505b7ab31e2119f7753d33",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-prts/03-center.png",
+          "sha256": "9f7014734ec6457195c5239efcee3eeaf04d77619f2e60b5ac1e25f4a6191987",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-prts/05-road.png",
+          "sha256": "86d727f95df9f94a1e0fe72e071b72933d0dbdb66a91f2acf0fa2b9d28ed611d",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对训练场当前主题的场景和界面。"
+      }
+    },
+    {
+      "id": "ui-layout/battlefield/normal-entry/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/battlefield/normal-entry/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/battlefield/normal-entry/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Fixed in-memory tower inspection on verified original bytes"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/mobile-prts/browser.json",
+          "sha256": "69fa019f8ae60dc256f481f70850a721e65272c4f2afdb2318b5debc55a18c56",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-prts/02-base.png",
+          "sha256": "70e337963fecb49060659f0f2b52b38cd63966a1e0a34af43789c434f5371954",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-prts/03-center.png",
+          "sha256": "004cf9cf79385141c8f53cb5feacdef32d2af07f800a84922689532f65a6ffca",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-prts/05-road.png",
+          "sha256": "9bb34ba3dd1320ff82a050b3772b3323916e20fd8d3e0f9e92b39e7e9168766c",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对训练场当前主题的场景和界面。"
+      }
+    },
+    {
+      "id": "ui-layout/battlefield/normal-entry/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/battlefield/normal-entry/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/battlefield/scale-and-overlap/pc/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/battlefield/scale-and-overlap/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/battlefield/scale-and-overlap/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/battlefield/scale-and-overlap/mobile-simulated/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/battlefield/scale-and-overlap/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/battlefield/scale-and-overlap/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/battlefield/keyboard-and-touch/pc/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/battlefield/keyboard-and-touch/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/battlefield/keyboard-and-touch/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/battlefield/keyboard-and-touch/mobile-simulated/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/battlefield/keyboard-and-touch/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/battlefield/keyboard-and-touch/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/minimap/normal-entry/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Fixed in-memory tower inspection on verified original bytes"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/pc-prts/browser.json",
+          "sha256": "3f77831f5f3c3e92fc753b5f40d589f3ebfd65b2d2c77cef51e7a9067e79f867",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-prts/03-center.png",
+          "sha256": "9f7014734ec6457195c5239efcee3eeaf04d77619f2e60b5ac1e25f4a6191987",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对训练场当前主题的场景和界面。"
+      }
+    },
+    {
+      "id": "ui-layout/minimap/normal-entry/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/minimap/normal-entry/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/minimap/normal-entry/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Fixed in-memory tower inspection on verified original bytes"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/mobile-prts/browser.json",
+          "sha256": "69fa019f8ae60dc256f481f70850a721e65272c4f2afdb2318b5debc55a18c56",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-prts/03-center.png",
+          "sha256": "004cf9cf79385141c8f53cb5feacdef32d2af07f800a84922689532f65a6ffca",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对训练场当前主题的场景和界面。"
+      }
+    },
+    {
+      "id": "ui-layout/minimap/normal-entry/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/minimap/normal-entry/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/minimap/scale-and-overlap/pc/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/minimap/scale-and-overlap/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/minimap/scale-and-overlap/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/minimap/scale-and-overlap/mobile-simulated/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/minimap/scale-and-overlap/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/minimap/scale-and-overlap/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/minimap/keyboard-and-touch/pc/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/minimap/keyboard-and-touch/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/minimap/keyboard-and-touch/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/minimap/keyboard-and-touch/mobile-simulated/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/minimap/keyboard-and-touch/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/minimap/keyboard-and-touch/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/normal-entry/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/crown216-overhead-4608.json",
+          "sha256": "e327f2598b5add3eb1cfb0bccda2b520a7c7c9fda2d07ede54c2bd32497e9682",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/crown216-俯视全景-4608.png",
+          "sha256": "4d9c2e5f9c6d38d8f772b542f767bad0beb19341b3016a6282408aa3e7c03a0f",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "全地图俯视实拍，检查塔位、双方颜色和三路轮廓。"
+      }
+    },
+    {
+      "id": "ui-layout/overhead/normal-entry/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/normal-entry/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/normal-entry/mobile-simulated/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/normal-entry/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/normal-entry/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/scale-and-overlap/pc/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/scale-and-overlap/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/scale-and-overlap/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/scale-and-overlap/mobile-simulated/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/scale-and-overlap/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/scale-and-overlap/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/keyboard-and-touch/pc/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/keyboard-and-touch/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/keyboard-and-touch/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/keyboard-and-touch/mobile-simulated/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/keyboard-and-touch/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/overhead/keyboard-and-touch/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/jungle-walls/normal-entry/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Fixed in-memory tower inspection on verified original bytes"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/pc-prts/browser.json",
+          "sha256": "3f77831f5f3c3e92fc753b5f40d589f3ebfd65b2d2c77cef51e7a9067e79f867",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-prts/04-bay.png",
+          "sha256": "25d8b303ad561962e44ab6a9c32e2bbb701417916faf5b69c8655d4968d0f0aa",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-prts/05-road.png",
+          "sha256": "86d727f95df9f94a1e0fe72e071b72933d0dbdb66a91f2acf0fa2b9d28ed611d",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对训练场当前主题的场景和界面。"
+      }
+    },
+    {
+      "id": "ui-layout/jungle-walls/normal-entry/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/jungle-walls/normal-entry/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/jungle-walls/normal-entry/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Fixed in-memory tower inspection on verified original bytes"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/mobile-prts/browser.json",
+          "sha256": "69fa019f8ae60dc256f481f70850a721e65272c4f2afdb2318b5debc55a18c56",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-prts/04-bay.png",
+          "sha256": "42a1ae815a363f7ddeaa280108e5e3db547c90006869b50982391c34eecc2aef",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-prts/05-road.png",
+          "sha256": "9bb34ba3dd1320ff82a050b3772b3323916e20fd8d3e0f9e92b39e7e9168766c",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对训练场当前主题的场景和界面。"
+      }
+    },
+    {
+      "id": "ui-layout/jungle-walls/normal-entry/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/jungle-walls/normal-entry/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/jungle-walls/scale-and-overlap/pc/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/jungle-walls/scale-and-overlap/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/jungle-walls/scale-and-overlap/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/jungle-walls/scale-and-overlap/mobile-simulated/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/jungle-walls/scale-and-overlap/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/jungle-walls/scale-and-overlap/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/jungle-walls/keyboard-and-touch/pc/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/jungle-walls/keyboard-and-touch/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/jungle-walls/keyboard-and-touch/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/jungle-walls/keyboard-and-touch/mobile-simulated/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/jungle-walls/keyboard-and-touch/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/jungle-walls/keyboard-and-touch/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/island-rim/normal-entry/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Fixed in-memory tower inspection on verified original bytes"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/pc-prts/browser.json",
+          "sha256": "3f77831f5f3c3e92fc753b5f40d589f3ebfd65b2d2c77cef51e7a9067e79f867",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-prts/07-rim.png",
+          "sha256": "a317cb01967df6d9d83df49394734a6488024c256ac4939506f656d0e17de590",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对训练场当前主题的场景和界面。"
+      }
+    },
+    {
+      "id": "ui-layout/island-rim/normal-entry/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/island-rim/normal-entry/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/island-rim/normal-entry/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Fixed in-memory tower inspection on verified original bytes"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/mobile-prts/browser.json",
+          "sha256": "69fa019f8ae60dc256f481f70850a721e65272c4f2afdb2318b5debc55a18c56",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-prts/07-rim.png",
+          "sha256": "3f18665e801bf51a25184a1180fe14d154cc41e2dc0f9ed1ffb5e6219b47b6f2",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对训练场当前主题的场景和界面。"
+      }
+    },
+    {
+      "id": "ui-layout/island-rim/normal-entry/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/island-rim/normal-entry/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/island-rim/scale-and-overlap/pc/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/island-rim/scale-and-overlap/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/island-rim/scale-and-overlap/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/island-rim/scale-and-overlap/mobile-simulated/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/island-rim/scale-and-overlap/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/island-rim/scale-and-overlap/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/island-rim/keyboard-and-touch/pc/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/island-rim/keyboard-and-touch/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/island-rim/keyboard-and-touch/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/island-rim/keyboard-and-touch/mobile-simulated/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/island-rim/keyboard-and-touch/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/island-rim/keyboard-and-touch/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/highland-gates/normal-entry/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Fixed in-memory tower inspection on verified original bytes"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/pc-prts/browser.json",
+          "sha256": "3f77831f5f3c3e92fc753b5f40d589f3ebfd65b2d2c77cef51e7a9067e79f867",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-prts/08-blue-mid.png",
+          "sha256": "03d2acfa2d82d6f08db8c5a27af692cc257f96d374a29ce855a613abde199d27",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-prts/09-blue-side.png",
+          "sha256": "66f87199aaa6f7d5f0fbed6a2026d7f9dcdf006b4ac4b3d6413de3601d615189",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-prts/10-red-mid.png",
+          "sha256": "6d4e7cc38537e0eb2791f7d27a8ba53890526d4fe6cd485e4965f0f8230df8b7",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-prts/11-red-side.png",
+          "sha256": "bc3014c1e4e7ef5de225a3b84f8fc07a0d08cae04441656399019779f035650d",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对训练场当前主题的场景和界面。"
+      }
+    },
+    {
+      "id": "ui-layout/highland-gates/normal-entry/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Uninstrumented local assets"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/pc-industrial/browser.json",
+          "sha256": "9219844d90f1897a7839b0fc05263adace4a6afc9eb1ef84ef0fab543a539cd5",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-industrial/08-blue-mid.png",
+          "sha256": "99cc7259a83bf91c8ba52fead61e724a42efcfca4e520904863d62749a634373",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-industrial/09-blue-side.png",
+          "sha256": "dd58873b52a16547dae0d4e0ea433b02c2ce506acee37da0fc71f6ca4707bf2b",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-industrial/10-red-mid.png",
+          "sha256": "4afa59b138610425633d25bbfe230c7f262507e4fa59f0ef4f790b8d25ec7004",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-industrial/11-red-side.png",
+          "sha256": "f3be013477ea9e0d2b47f80ca0dbd81e01536a7170e6bcb9640965b4be3064b1",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对训练场当前主题的场景和界面。"
+      }
+    },
+    {
+      "id": "ui-layout/highland-gates/normal-entry/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Uninstrumented local assets"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/pc-champion/browser.json",
+          "sha256": "f1500aab416789f81e7711970e7bfd8232865c0c8501d66af700c29084467e9b",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-champion/08-blue-mid.png",
+          "sha256": "3dec6fe6648188a4881931747bd11f5a2bca7d6014149fe83cb23e6a656c1915",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-champion/09-blue-side.png",
+          "sha256": "d6677a1c35b23f7985c0cb081d958addf2ec177fadd38f882fdd66d49a2ccb7d",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-champion/10-red-mid.png",
+          "sha256": "1d93cf79ec9117df54ce77c9205b1f76c99ed05931bb6de439acc562f7a62331",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-champion/11-red-side.png",
+          "sha256": "7ea0c3495311c550985f16caf9d3212e2964bb33fb7de5d5c5a4d322551b986e",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对训练场当前主题的场景和界面。"
+      }
+    },
+    {
+      "id": "ui-layout/highland-gates/normal-entry/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Fixed in-memory tower inspection on verified original bytes"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/mobile-prts/browser.json",
+          "sha256": "69fa019f8ae60dc256f481f70850a721e65272c4f2afdb2318b5debc55a18c56",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-prts/08-blue-mid.png",
+          "sha256": "19e8f4c739d44c917e10e6e9c4a60725446d51e1454a3f41a15f8ec2651a5612",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-prts/09-blue-side.png",
+          "sha256": "5960dae2add5816c3a33f733dcb3df5ec1fcc68d0ef4c033f565b9d11d921242",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-prts/10-red-mid.png",
+          "sha256": "d01a2d5d28a5c125f48ea01b2f168cf8583c625ef9cf64117d4ed53536c16d37",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-prts/11-red-side.png",
+          "sha256": "030299d55c65aaf1a870a027c33bd9852ab742639304ef41e200ed7af9aa556b",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对训练场当前主题的场景和界面。"
+      }
+    },
+    {
+      "id": "ui-layout/highland-gates/normal-entry/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Uninstrumented local assets"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/mobile-industrial/browser.json",
+          "sha256": "8e3638209460c7ccf05a74bc4a0745cacd50b3ea3747021154fbcfba37f1a226",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-industrial/08-blue-mid.png",
+          "sha256": "5f8a4edfd2e9f9c02c4b7e7f7e3d2219b94f81804ac630c0c76f2c3fe4c2e7a4",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-industrial/09-blue-side.png",
+          "sha256": "96838f47c2a49ec8d1868e63620d6b978b2ff301ec0f5d005de638d7421bd534",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-industrial/10-red-mid.png",
+          "sha256": "f216422ebb162e4fc0b8d0f199625d1f795e9e86971791168348962b30e54945",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-industrial/11-red-side.png",
+          "sha256": "4aa5eb8ca8a9f30d02566729457309803308a2fcc4c3910edbf485a7ce052568",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对训练场当前主题的场景和界面。"
+      }
+    },
+    {
+      "id": "ui-layout/highland-gates/normal-entry/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Uninstrumented local assets"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/mobile-champion/browser.json",
+          "sha256": "31bf75526a33899cbb6ba2e2c687c5eec70e0e2a88d6789f82640a8f81724cbd",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-champion/08-blue-mid.png",
+          "sha256": "5f7bdf5a6a8db40ac76c331287839fad55d18e343ad9b54bfe8a5e5d97880090",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-champion/09-blue-side.png",
+          "sha256": "b5f0d663ab4413d09bd7f5f6a56329d5f87519504553214030825f20f625b3d0",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-champion/10-red-mid.png",
+          "sha256": "adddc45f2b841eb34ef17172cd44aa78125de92fc5dec0779608d4179b124c79",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-champion/11-red-side.png",
+          "sha256": "e605817ee657e71c07d2807f1801c3c93c258579193702a870be28f71d0f865f",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "核对训练场当前主题的场景和界面。"
+      }
+    },
+    {
+      "id": "ui-layout/highland-gates/scale-and-overlap/pc/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/highland-gates/scale-and-overlap/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/highland-gates/scale-and-overlap/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/highland-gates/scale-and-overlap/mobile-simulated/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/highland-gates/scale-and-overlap/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/highland-gates/scale-and-overlap/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/highland-gates/keyboard-and-touch/pc/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/highland-gates/keyboard-and-touch/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/highland-gates/keyboard-and-touch/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/highland-gates/keyboard-and-touch/mobile-simulated/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/highland-gates/keyboard-and-touch/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/highland-gates/keyboard-and-touch/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/towers/normal-entry/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Fixed in-memory tower inspection on verified original bytes"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/pc-prts/browser.json",
+          "sha256": "3f77831f5f3c3e92fc753b5f40d589f3ebfd65b2d2c77cef51e7a9067e79f867",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-prts/12-sentinel.png",
+          "sha256": "4e39b44f7644997cbaac8a5a5115d7215d97242a604dd2495e9a8a945eaaa815",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-prts/13-ember.png",
+          "sha256": "f37ac75f308360b5969181ed995fb6ba1ac9c9e5f415ea8b8d8f1a8284356ff5",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/tower-details/details.json",
+          "sha256": "968a4e8bfff53cd4ec8b18d490f929cb0bcd8fa5d3bfa5fe241187c6b82906c1",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/tower-details/蓝方外塔.png",
+          "sha256": "fdd8eda26c50008ffb96ec708e6ca35dcbed7ecc342d78aa9a12374f8d4cbea6",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/tower-details/红方内塔.png",
+          "sha256": "a7502b4bcbdd8327a6d6efc2c3d312f1a20b493c640a548016f209decd25873b",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/tower-details/蓝方高地塔.png",
+          "sha256": "ccd8983945d52c4cbb6232b36e1266a72ecc511861e75dbd4e63eaf63d8caa12",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/tower-details/红方外塔.png",
+          "sha256": "b4a8bca1a110f03c2a8c0dcdd11177bc3bcd85cd291bdedc4440f3c1594b8a52",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "检查双方外塔及高地塔、远近轮廓、队色和血条。"
+      }
+    },
+    {
+      "id": "ui-layout/towers/normal-entry/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Uninstrumented local assets"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/pc-industrial/browser.json",
+          "sha256": "9219844d90f1897a7839b0fc05263adace4a6afc9eb1ef84ef0fab543a539cd5",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-industrial/12-sentinel.png",
+          "sha256": "bf01cd2c8fae8f52cb190bb2ceaa0de4bf5932fd856d12069f1bc5e5f6ac3d79",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-industrial/13-ember.png",
+          "sha256": "cd05715d7a0846a492f4b16b19338e3c9ba48b8cdeb9f7186dc981737c92aabf",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "检查双方外塔及高地塔、远近轮廓、队色和血条。"
+      }
+    },
+    {
+      "id": "ui-layout/towers/normal-entry/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Uninstrumented local assets"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/pc-champion/browser.json",
+          "sha256": "f1500aab416789f81e7711970e7bfd8232865c0c8501d66af700c29084467e9b",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-champion/12-sentinel.png",
+          "sha256": "8bcc6bb765f99969734d8babec4e25e9eb5ba90ae0cde81097d69888711cec29",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-champion/13-ember.png",
+          "sha256": "a8970330a302388519187cc5fa1bee02c29c06ef0e52e12171aebe9aacf7b74d",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "检查双方外塔及高地塔、远近轮廓、队色和血条。"
+      }
+    },
+    {
+      "id": "ui-layout/towers/normal-entry/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Fixed in-memory tower inspection on verified original bytes"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/mobile-prts/browser.json",
+          "sha256": "69fa019f8ae60dc256f481f70850a721e65272c4f2afdb2318b5debc55a18c56",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-prts/12-sentinel.png",
+          "sha256": "b05d22983df5a01b8c0f4660be6e100274148fa567e04ffad9e1b27f7581ac2d",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-prts/13-ember.png",
+          "sha256": "0230e0c5208bf1261023d97e21b23218c58c14827b91f15e4e35188194063bfc",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "检查双方外塔及高地塔、远近轮廓、队色和血条。"
+      }
+    },
+    {
+      "id": "ui-layout/towers/normal-entry/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Uninstrumented local assets"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/mobile-industrial/browser.json",
+          "sha256": "8e3638209460c7ccf05a74bc4a0745cacd50b3ea3747021154fbcfba37f1a226",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-industrial/12-sentinel.png",
+          "sha256": "1bd5d27dd3cd5ac3d7c71da5e5c9eefcd0c9b3081b36cde96d2d76a509c081fb",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-industrial/13-ember.png",
+          "sha256": "5db9ae2fbf5aa90355c47131117d457cc5734fa70d67b758cdb5f8bc1b5faa2d",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "检查双方外塔及高地塔、远近轮廓、队色和血条。"
+      }
+    },
+    {
+      "id": "ui-layout/towers/normal-entry/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Uninstrumented local assets"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/mobile-champion/browser.json",
+          "sha256": "31bf75526a33899cbb6ba2e2c687c5eec70e0e2a88d6789f82640a8f81724cbd",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-champion/12-sentinel.png",
+          "sha256": "afb00fd3f6356f908ec36aa99cbc57f9efc81ac4bb65074ed40ca4442ba5841a",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-champion/13-ember.png",
+          "sha256": "9f284b9d71e4139610baff0d5e1fa4da5865ee4099d39db4119a45f8efad09ee",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "检查双方外塔及高地塔、远近轮廓、队色和血条。"
+      }
+    },
+    {
+      "id": "ui-layout/towers/scale-and-overlap/pc/prts",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "prts",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Fixed in-memory tower inspection on verified original bytes"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/pc-prts/browser.json",
+          "sha256": "3f77831f5f3c3e92fc753b5f40d589f3ebfd65b2d2c77cef51e7a9067e79f867",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-prts/12-sentinel.png",
+          "sha256": "4e39b44f7644997cbaac8a5a5115d7215d97242a604dd2495e9a8a945eaaa815",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-prts/13-ember.png",
+          "sha256": "f37ac75f308360b5969181ed995fb6ba1ac9c9e5f415ea8b8d8f1a8284356ff5",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/tower-details/details.json",
+          "sha256": "968a4e8bfff53cd4ec8b18d490f929cb0bcd8fa5d3bfa5fe241187c6b82906c1",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/tower-details/蓝方外塔.png",
+          "sha256": "fdd8eda26c50008ffb96ec708e6ca35dcbed7ecc342d78aa9a12374f8d4cbea6",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/tower-details/红方内塔.png",
+          "sha256": "a7502b4bcbdd8327a6d6efc2c3d312f1a20b493c640a548016f209decd25873b",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/tower-details/蓝方高地塔.png",
+          "sha256": "ccd8983945d52c4cbb6232b36e1266a72ecc511861e75dbd4e63eaf63d8caa12",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/tower-details/红方外塔.png",
+          "sha256": "b4a8bca1a110f03c2a8c0dcdd11177bc3bcd85cd291bdedc4440f3c1594b8a52",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "检查双方外塔及高地塔、远近轮廓、队色和血条。"
+      }
+    },
+    {
+      "id": "ui-layout/towers/scale-and-overlap/pc/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Uninstrumented local assets"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/pc-industrial/browser.json",
+          "sha256": "9219844d90f1897a7839b0fc05263adace4a6afc9eb1ef84ef0fab543a539cd5",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-industrial/12-sentinel.png",
+          "sha256": "bf01cd2c8fae8f52cb190bb2ceaa0de4bf5932fd856d12069f1bc5e5f6ac3d79",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-industrial/13-ember.png",
+          "sha256": "cd05715d7a0846a492f4b16b19338e3c9ba48b8cdeb9f7186dc981737c92aabf",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "检查双方外塔及高地塔、远近轮廓、队色和血条。"
+      }
+    },
+    {
+      "id": "ui-layout/towers/scale-and-overlap/pc/champion",
+      "status": "passed",
+      "environment": {
+        "device": "pc",
+        "theme": "champion",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Uninstrumented local assets"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/pc-champion/browser.json",
+          "sha256": "f1500aab416789f81e7711970e7bfd8232865c0c8501d66af700c29084467e9b",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-champion/12-sentinel.png",
+          "sha256": "8bcc6bb765f99969734d8babec4e25e9eb5ba90ae0cde81097d69888711cec29",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/pc-champion/13-ember.png",
+          "sha256": "a8970330a302388519187cc5fa1bee02c29c06ef0e52e12171aebe9aacf7b74d",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "检查双方外塔及高地塔、远近轮廓、队色和血条。"
+      }
+    },
+    {
+      "id": "ui-layout/towers/scale-and-overlap/mobile-simulated/prts",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Fixed in-memory tower inspection on verified original bytes"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/mobile-prts/browser.json",
+          "sha256": "69fa019f8ae60dc256f481f70850a721e65272c4f2afdb2318b5debc55a18c56",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-prts/12-sentinel.png",
+          "sha256": "b05d22983df5a01b8c0f4660be6e100274148fa567e04ffad9e1b27f7581ac2d",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-prts/13-ember.png",
+          "sha256": "0230e0c5208bf1261023d97e21b23218c58c14827b91f15e4e35188194063bfc",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "检查双方外塔及高地塔、远近轮廓、队色和血条。"
+      }
+    },
+    {
+      "id": "ui-layout/towers/scale-and-overlap/mobile-simulated/industrial",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Uninstrumented local assets"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/mobile-industrial/browser.json",
+          "sha256": "8e3638209460c7ccf05a74bc4a0745cacd50b3ea3747021154fbcfba37f1a226",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-industrial/12-sentinel.png",
+          "sha256": "1bd5d27dd3cd5ac3d7c71da5e5c9eefcd0c9b3081b36cde96d2d76a509c081fb",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-industrial/13-ember.png",
+          "sha256": "5db9ae2fbf5aa90355c47131117d457cc5734fa70d67b758cdb5f8bc1b5faa2d",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "检查双方外塔及高地塔、远近轮廓、队色和血条。"
+      }
+    },
+    {
+      "id": "ui-layout/towers/scale-and-overlap/mobile-simulated/champion",
+      "status": "passed",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion",
+        "renderer": "Chromium / SwiftShader",
+        "diagnostics": "Uninstrumented local assets"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/mobile-champion/browser.json",
+          "sha256": "31bf75526a33899cbb6ba2e2c687c5eec70e0e2a88d6789f82640a8f81724cbd",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-champion/12-sentinel.png",
+          "sha256": "afb00fd3f6356f908ec36aa99cbc57f9efc81ac4bb65074ed40ca4442ba5841a",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/mobile-champion/13-ember.png",
+          "sha256": "9f284b9d71e4139610baff0d5e1fa4da5865ee4099d39db4119a45f8efad09ee",
+          "kind": "image",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "检查双方外塔及高地塔、远近轮廓、队色和血条。"
+      }
+    },
+    {
+      "id": "ui-layout/towers/keyboard-and-touch/pc/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/towers/keyboard-and-touch/pc/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/towers/keyboard-and-touch/pc/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "pc",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/towers/keyboard-and-touch/mobile-simulated/prts",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "prts"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/towers/keyboard-and-touch/mobile-simulated/industrial",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "industrial"
+      },
+      "evidence": []
+    },
+    {
+      "id": "ui-layout/towers/keyboard-and-touch/mobile-simulated/champion",
+      "status": "not_run",
+      "environment": {
+        "device": "mobile-simulated",
+        "theme": "champion"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/map-integrity/server-core/logic/default",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "theme": "default",
+        "engine": "Node.js v24.18.0 / win32 / headless, no host"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/integrity.json",
+          "sha256": "973e54bc2ce5b0649f0f0a24534e0f63e1b8df47793ca2e0550c74d6d22766ac",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/layout-import.json",
+          "sha256": "ab6a39aeab463ff3abb3c4076a2c73c172165b26c2af110066b6d95f6a311a1b",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ]
+    },
+    {
+      "id": "rules/map-integrity/embedded-core/logic/default",
+      "status": "passed",
+      "environment": {
+        "device": "logic",
+        "theme": "default",
+        "engine": "Node.js v24.18.0 / win32 / headless, no host"
+      },
+      "evidence": [
+        {
+          "path": "reports/crown216/c8/integrity.json",
+          "sha256": "973e54bc2ce5b0649f0f0a24534e0f63e1b8df47793ca2e0550c74d6d22766ac",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        },
+        {
+          "path": "reports/crown216/c8/layout-import.json",
+          "sha256": "ab6a39aeab463ff3abb3c4076a2c73c172165b26c2af110066b6d95f6a311a1b",
+          "kind": "report",
+          "runtimeSHA256": "233499acda1470998b90bd11bc18d9d46476de2aec8c95baf77fb93446d71f49"
+        }
+      ]
+    },
+    {
+      "id": "rules/map-integrity/rank-growth/logic/default",
+      "status": "not_run",
+      "environment": {
+        "device": "logic",
+        "theme": "default"
+      },
+      "evidence": []
+    },
+    {
+      "id": "rules/map-integrity/invalid-and-interrupted-input/logic/default",
+      "status": "not_run",
+      "environment": {
+        "device": "logic",
+        "theme": "default"
+      },
+      "evidence": []
+    }
+  ],
+  "limitations": [
+    "仅本地预览，原发行版本、安装包和云端均未更新。",
+    "先前自动审批以 blocked by policy 拒绝隐藏后台启动本地服务。没有执行该操作或复试。本轮 Chromium 读取隔离目录中的文件，没有实际监听端口或测量在线会话。",
+    "使用 Chromium 软件渲染验证电脑与模拟触屏训练场的三种界面主题。真机性能及正式发布另行验证。",
+    "双内核模拟 70 秒，验证首领计时，未覆盖完整对局。完整发行矩阵保持草案。",
+    "导出为布局 JSON。随附的独立布局编辑器修复了 Arena160 定义范围；渲染外观由游戏客户端加载。"
+  ]
+}

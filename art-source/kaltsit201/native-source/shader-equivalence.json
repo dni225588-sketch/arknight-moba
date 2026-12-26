@@ -1,0 +1,80 @@
+{
+  "scope": "Local original source program equivalence; renderer uses actual source material state",
+  "rows": [
+    {
+      "shader": "Torappu/Particles/Disturb/Disturb Origin",
+      "currentRawSHA256": "c68deaffe70a28f1b51317d3c1e268b6162c399d74cca11bc4052cbf210acda8",
+      "priorShader": "Torappu/Particles/Disturb/Disturb Origin",
+      "priorRawSHA256": "78b59d8a5a30258230f5c9e75ba487f536bf54cebbc91c7d651d2cfa5b009b4a",
+      "programs": [
+        {
+          "type": 15,
+          "keywords": [],
+          "current": "cc1c31f410babbf1d6f7cc837871cc885019379db245a8273bfb8f69c64fbdad",
+          "prior": "cc1c31f410babbf1d6f7cc837871cc885019379db245a8273bfb8f69c64fbdad"
+        },
+        {
+          "type": 17,
+          "keywords": [],
+          "current": "0b78765f087e8e2cb80c0aa08309d45b5ace394938cc8d3f9509fe15d8531b35",
+          "prior": "0b78765f087e8e2cb80c0aa08309d45b5ace394938cc8d3f9509fe15d8531b35"
+        }
+      ],
+      "allProgramsIdentical": true,
+      "stateAndPropertiesIdentical": true,
+      "aliasAllowed": true,
+      "baseFamilyProgramAllowed": true,
+      "policy": "Exact program/pass/property equivalence; source material retains actual state"
+    },
+    {
+      "shader": "Torappu/Particles/Dissolve/Dissolve AB (VertexColor Major)",
+      "currentRawSHA256": "49f63c250725e82f3d75b79a649a0aaddec4c8c88d46b3cccdbf4ef13e1067f8",
+      "priorShader": "Torappu/Particles/Dissolve/Dissolve AB (VertexColor Major)",
+      "priorRawSHA256": "0e604394db358f01ff96bb2328518010a614d7e47334ba7a53e5cf25fad5acd5",
+      "programs": [
+        {
+          "type": 15,
+          "keywords": [],
+          "current": "1d992f3979fe3e227081cb35a04535985f8447bc4b117e5de58f6eb0aeee5229",
+          "prior": "1d992f3979fe3e227081cb35a04535985f8447bc4b117e5de58f6eb0aeee5229"
+        },
+        {
+          "type": 17,
+          "keywords": [],
+          "current": "3c605bd8ba9066b501e662c58a6c27580a3deebea10227b87276536ccfd93b55",
+          "prior": "3c605bd8ba9066b501e662c58a6c27580a3deebea10227b87276536ccfd93b55"
+        }
+      ],
+      "allProgramsIdentical": true,
+      "stateAndPropertiesIdentical": true,
+      "aliasAllowed": true,
+      "baseFamilyProgramAllowed": true,
+      "policy": "Exact program/pass/property equivalence; source material retains actual state"
+    },
+    {
+      "shader": "Torappu/Particles/Dissolve/Dissolve Add (VertexColor Major)",
+      "currentRawSHA256": "e6e969a8852ad5edb7d2a8a93db100c3f7ad62c682f66c35db077a61d83db0d6",
+      "priorShader": "Torappu/Particles/Dissolve/Dissolve AB (VertexColor Major)",
+      "priorRawSHA256": "0e604394db358f01ff96bb2328518010a614d7e47334ba7a53e5cf25fad5acd5",
+      "programs": [
+        {
+          "type": 15,
+          "keywords": [],
+          "current": "1d992f3979fe3e227081cb35a04535985f8447bc4b117e5de58f6eb0aeee5229",
+          "prior": "1d992f3979fe3e227081cb35a04535985f8447bc4b117e5de58f6eb0aeee5229"
+        },
+        {
+          "type": 17,
+          "keywords": [],
+          "current": "3c605bd8ba9066b501e662c58a6c27580a3deebea10227b87276536ccfd93b55",
+          "prior": "3c605bd8ba9066b501e662c58a6c27580a3deebea10227b87276536ccfd93b55"
+        }
+      ],
+      "allProgramsIdentical": true,
+      "stateAndPropertiesIdentical": false,
+      "aliasAllowed": false,
+      "baseFamilyProgramAllowed": true,
+      "policy": "Same VertexColor Major vertex/fragment programs; Add/AB pass blend differs intentionally. Reuse translated program family with the ACTUAL native per-material blend state; do not alias Add proof to AB proof."
+    }
+  ]
+}

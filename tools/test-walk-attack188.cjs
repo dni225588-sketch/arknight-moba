@@ -24,7 +24,21 @@ test('移动不清除另行设置的CD，目标失效取消也维持原timer边�
 test('强化普攻的弹药/治疗延至发射且只消费一次，移动不抹已发奖励',()=>{const {m,p,d}=make('exusiai');p.skillLv=[1,0,0];p.hp=p.maxHp*.5;p.buffs.exusiai0={t:10,charges:6,maxCharges:6};m.beginAmmo149m(p,0,p.buffs.exusiai0,6);assert(m.attack(p,d));assert.equal(p.buffs.exusiai0.charges,6);assert.equal(m.events.filter(e=>e.type==='exusiaiAmmoHeal51').length,0);while(p.attack188.phase==='windup')m.tick(.005);assert.equal(p.buffs.exusiai0.charges,5);assert.equal(m.events.filter(e=>e.type==='exusiaiAmmoHeal51').length,1);assert(m.intent(p.id,{type:'move',x:1,z:0}));step(m,70);assert.equal(p.buffs.exusiai0.charges,5);assert.equal(m.events.filter(e=>e.type==='exusiaiAmmoHeal51').length,1);assert.equal(attacks(m).length,1);});
 test('双击强化前摇提交后正常命中，眩晕前置拒绝不保留伪动作',()=>{const {m,p,d}=make('mlynar');p.buffs.double23={t:5};assert(m.attack(p,d));assert(p.buffs.double23);assert(m.intent(p.id,{type:'moveTo',x:4,z:0}));step(m,100);assert(hits(m).length>=1);const f=make();f.p.stun=1;assert.equal(f.m.attack(f.p,f.d),false);assert.equal(f.p.attack188,undefined);});
 test('训练锁血目标的Dionysus附效仍只结算一次',()=>{const {m,p,d}=make('dionysus');assert(m.attack(p,d));while(p.attack188.phase==='windup')m.tick(.005);m.intent(p.id,{type:'move',x:1,z:0});step(m,70);assert.equal(hits(m).length,1);assert.equal(m.state23(p).neuro[d.id].n,10);});
-test('全部可用干员普通目标普攻能完成前摇并发射/命中，无跨角色脚本异常',()=>{const heroes=Object.values(JSON.parse(cfgRaw).heroes).filter(h=>h.key&&h.implemented!==false&&!h.disabled&&!h.previewOnly).map(h=>h.key);assert(heroes.length>=20);for(const hero of heroes){const {m,p,d}=make(hero);const started=m.attack(p,d);assert.equal(started,true,'start '+hero);step(m,160);assert(attacks(m).length>=1,'launch '+hero);assert(hits(m).length>=1,'hit '+hero);}});
+function doctorBasic201(){
+ // The doctor's targeted basic heals an ally through its authoritative .24s
+ // contact protocol. It must not be coerced into the damaging attack188 path.
+ const c=JSON.parse(cfgRaw);c.solids=[];c.map.walls23=[];c.openingFountain171={enabled:false};
+ const m=new Match(c,[{id:'p',hero:'kaltsit',team:'A'},{id:'healing-ally',hero:'chen',team:'A'},{id:'healing-enemy',hero:'chen',team:'E'}],{fillAI:false});
+ m.t=20;m.wave=1e9;m.ai=()=>{};m.visible=()=>true;m.units=m.units.filter(u=>u.kind==='hero');
+ const p=m.players.find(u=>u.id==='p'),ally=m.players.find(u=>u.id==='healing-ally'),enemy=m.players.find(u=>u.id==='healing-enemy');
+ Object.assign(p,{x:0,z:0,level:6,skillLv:[0,0,0],input:{x:0,z:0},cd:0});m.stats(p);p.hp=p.maxHp;
+ Object.assign(ally,{x:0,z:3});ally.hp=ally.maxHp*.5;Object.assign(enemy,{x:0,z:-3});const hp=ally.hp,enemyHp=enemy.hp;
+ assert.equal(m.attack(p,enemy),false,'doctor must reject damaging enemy basic');assert.equal(m.attack(p,ally),true,'doctor starts targeted healing');
+ const start=m.events.find(e=>e.type==='kaltsit201'&&e.action==='healStart'&&e.from===p.id&&e.to===ally.id);assert(start);assert.equal(start.windup,.24);
+ for(let i=0;i<60;i++){m.intent(p.id,{type:'move',x:0,z:0});m.tick(.005);}
+ const healed=m.events.filter(e=>e.type==='kaltsit201'&&e.action==='healHit'&&e.from===p.id&&e.to===ally.id);assert.equal(healed.length,1);assert(ally.hp>hp);assert.equal(enemy.hp,enemyHp);assert.equal(attacks(m).length,0);assert.equal(hits(m).length,0);
+}
+test('全部可用干员的伤害普攻或医师治疗普攻完成各自前摇，无跨角色脚本异常',()=>{const heroes=Object.values(JSON.parse(cfgRaw).heroes).filter(h=>h.key&&h.implemented!==false&&!h.disabled&&!h.previewOnly).map(h=>h.key);assert(heroes.length>=20);for(const hero of heroes){if(hero==='kaltsit'){doctorBasic201();continue;}const {m,p,d}=make(hero);const started=m.attack(p,d);assert.equal(started,true,'start '+hero);step(m,160);assert(attacks(m).length>=1,'launch '+hero);assert(hits(m).length>=1,'hit '+hero);}});
 for(const [hero,bot]of [['chen',false],['schwarz',false],['chen',true],['schwarz',true]])test(`${hero}/${bot?'AI':'player'} 连续六次真实发射与原atkCd对齐，无额外前摇、无双重命中`,()=>{
  const {m,p,d}=make(hero,bot);p.target=d.id;p.attackUntil=m.t+100;const interval=p.atkCd;let count=0;
  for(let i=0;i<15000&&count<6;i++){m.tick(.005);count=attacks(m).length;}

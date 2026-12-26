@@ -1,0 +1,13 @@
+'use strict';
+const fs=require('fs'),path=require('path'),Module=require('module');
+const file=path.join(__dirname,'test-edge-aligned-jungle-browser.cjs');let source=fs.readFileSync(file,'utf8');
+const a='D:/CodexBuild/ark-moba-sync197/art-source/sample202/edge-aligned-jungle-experiment.cjs',b='D:/CodexBuild/ark-moba-sync197/tools/experiment-continuous-paving203.cjs';if(source.split(a).length!==2)throw Error('fixture anchor changed');
+source=source.replace(a,b).replaceAll('edge-facility-plus061-candidate',process.env.ARCHITECTURE203_COMBINED==='1'?'architecture203-candidate':'edge-footing-all-candidate');
+const oldProbe='const probeExpressionOriginal=cityProbe.expression;';
+if(source.split(oldProbe).length!==2)throw Error('probe adapter anchor changed');
+source=source.replace(oldProbe,"const rawFloorProbe203=cityProbe.expression;const probeExpressionOriginal=o=>rawFloorProbe203(o).replace('mesh.geometry.boundingBox.min.y>=.028&&mesh.geometry.boundingBox.max.y<=.053','mesh.geometry.boundingBox.min.y>=.036&&mesh.geometry.boundingBox.max.y<=.061');");
+process.env.EDGE_ALIGNED_VARIANT='facilityplus061';process.env.EDGE_061_CUSTOM_PANEL='1';process.env.EDGE_061_CLIPPED_CORE='1';
+if(process.env.ARCHITECTURE203_COMBINED==='1')for(const k of ['PIT_BALANCED','PIT_CLOSURE_TEST','PIT_CLOSURE_SAFE','PIT_PANEL_FIT','PIT_DRAGON_FIT'])process.env[k]='1';
+process.argv=[process.argv[0],file,process.env.ARCHITECTURE203_LABEL||'edge-native-continuous203','--sites='+(process.env.ARCHITECTURE203_SITES||'seal-a-east'),'--shots='+(process.env.ARCHITECTURE203_SHOTS||'normal'),'--game=D:/CodexBuild/ark-moba-grass199-native-20261109/game'];
+if(process.env.ARCHITECTURE203_MOBILE==='1')process.argv.push('--mobile');
+const m=new Module(file,module);m.filename=file;m.paths=Module._nodeModulePaths(__dirname);m._compile(source,file);

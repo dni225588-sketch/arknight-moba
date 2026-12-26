@@ -1,0 +1,1373 @@
+{
+  "schema": 1,
+  "owner": "archet",
+  "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\PersistentData\\Bundles\\battle\\prefabs\\[uc]projectiles.ab",
+  "sourceBundleSHA256": "4fe6672c65b56cf6f593c9daadda11e61956c89ecd7fd0e91bf95996a65d1dc4",
+  "roots": [
+    {
+      "container": "dyn/battle/prefabs/[uc]projectiles/projectile_chr_archet_s2.prefab",
+      "rootPathID": "963559387538859568"
+    },
+    {
+      "container": "dyn/battle/prefabs/[uc]projectiles/projectile_chr_archet_s2_graphic.prefab",
+      "rootPathID": "1775499990270600322"
+    },
+    {
+      "container": "dyn/battle/prefabs/[uc]projectiles/projectile_chr_archet_s2_logic.prefab",
+      "rootPathID": "-4791752502656382029"
+    }
+  ],
+  "objects": [
+    {
+      "pathID": "-4791752502656382029",
+      "type": "GameObject",
+      "name": "projectile_chr_archet_s2_logic",
+      "sourceObjectSHA256": "a830c83346f8caa9cda9a89f7e8914a35ba87685ed845077ca33191b44fd6b80",
+      "tree": {
+        "m_Component": [
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": -5606969448095626317
+            }
+          },
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": -1111913152943895629
+            }
+          },
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": 7398840080155724723
+            }
+          },
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": -2929127177241506893
+            }
+          },
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": -2091318434683368525
+            }
+          }
+        ],
+        "m_Layer": 14,
+        "m_Name": "projectile_chr_archet_s2_logic",
+        "m_Tag": 0,
+        "m_IsActive": true
+      }
+    },
+    {
+      "pathID": "-2091318434683368525",
+      "type": "MonoBehaviour",
+      "name": "",
+      "sourceObjectSHA256": "ff4e90cdfad119b114b54d358c17aea787ae6ed779b5e0858e44d9094114a81f",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -4791752502656382029
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": -4054596790361807532
+        },
+        "m_Name": "",
+        "_selector": {
+          "m_FileID": 0,
+          "m_PathID": 6694569790609279923
+        },
+        "_resetRangeSelectorByBB": 0,
+        "_ignoreRangeScale": 1,
+        "_interval": 0.0,
+        "_waitFirstPeriod": 0,
+        "_firstPeriod": -1.0,
+        "_onlyCheckHitWhenReachTarget": 1,
+        "_onlyCheckHitWhenStop": 0,
+        "_exceptTraceTarget": 0,
+        "_hitPasserby": 0,
+        "_ignoreSmallEps": 0,
+        "_effectsWhenSelectPredict": 0.0,
+        "_selectEffectOnGround": 0,
+        "_effectsWhenSelect": [],
+        "_playAudioWhenSelect": 0,
+        "_intervalBbKey": "interval",
+        "_limitedHitTimesBbKey": "",
+        "_limitedHitTimes": 0,
+        "_stopWhenLimitedHitTimesUsedUp": 0,
+        "_exceptSource": 0,
+        "_bounceTimesAsDamageTimes": 1,
+        "_perDamageInterval": 0.15000000596046448,
+        "_allowRepetitionIfNoTarget": 0,
+        "_isChainLightingUse": 0,
+        "_bounceBBKey": "",
+        "_atkScaleRatePerBounce": 1.0,
+        "_canSelectAllExceptTracetarget": 0,
+        "_dealHitWithOtherSelector": 0,
+        "_hitTraceTargetIfNoOtherTarget": 0,
+        "_useMapPosIfTargetInvalid": 0,
+        "_hitSelector": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "_fixAllowRepetitionIfNoTarget": 0,
+        "_bounceConditionValidator": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "_sortTargetsByHitCountAsc": 0,
+        "_notApplyBounceAtkScale": 0,
+        "_onlyApplyAppendAtkScaleAfterStartBounceOnce": 0,
+        "_bounceAtkScaleBlackboard": "",
+        "_overWriteAtkScale": 0,
+        "_baseAtkScaleBlackboard": "",
+        "_overwritedMainEffectAfterFirstHit": "",
+        "_assignHasStartBounceToBB": 0,
+        "_dontHitWhenTargetDead": 0
+      }
+    },
+    {
+      "pathID": "6694569790609279923",
+      "type": "MonoBehaviour",
+      "name": "",
+      "sourceObjectSHA256": "782a3e196003478d65f482d7791f84c550113fdd00a2ffb30c4da11a26f6ca84",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1709882259917884339
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": -3972924282260466511
+        },
+        "m_Name": "",
+        "_targetSide": 2,
+        "_targetMotion": 3,
+        "_targetCategory": 1,
+        "_ignoreTargetFree": 0,
+        "_limitTargetNum": 0,
+        "_maxTargetNum": 1
+      }
+    },
+    {
+      "pathID": "1709882259917884339",
+      "type": "GameObject",
+      "name": "Selector",
+      "sourceObjectSHA256": "a3aab3e0c8e05dcfd9358d8e79ddc04fb063b7e35a5b823dae753c7b1a96f757",
+      "tree": {
+        "m_Component": [
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": 8002175712693701555
+            }
+          },
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": 1374132729805523891
+            }
+          },
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": -6381417928092038221
+            }
+          },
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": 6694569790609279923
+            }
+          }
+        ],
+        "m_Layer": 14,
+        "m_Name": "Selector",
+        "m_Tag": 0,
+        "m_IsActive": true
+      }
+    },
+    {
+      "pathID": "-6381417928092038221",
+      "type": "CircleCollider2D",
+      "name": "",
+      "sourceObjectSHA256": "10e0e694ff25d9b7f04adf6aa77efa3b27eead7f9ef3ead2e52482a0db1bb74d",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1709882259917884339
+        },
+        "m_Enabled": 1,
+        "m_Density": 1.0,
+        "m_Material": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_IsTrigger": true,
+        "m_UsedByEffector": false,
+        "m_UsedByComposite": false,
+        "m_Offset": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_Radius": 1.5
+      }
+    },
+    {
+      "pathID": "1374132729805523891",
+      "type": "MonoBehaviour",
+      "name": "",
+      "sourceObjectSHA256": "256cad98edfd8338f148bc0c975d52b61a3ef4219902415239cce7a8a991abda",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1709882259917884339
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 4158870186494526771
+        },
+        "m_Name": "",
+        "_useBlackboardRangeId": 0,
+        "_extendable": 0
+      }
+    },
+    {
+      "pathID": "8002175712693701555",
+      "type": "Transform",
+      "name": "",
+      "sourceObjectSHA256": "56bd75ee3db416f85a5ea56e4ebeb5cc9a94acd11a7e4939dc13e038d68a3a40",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1709882259917884339
+        },
+        "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_Children": [],
+        "m_Father": {
+          "m_FileID": 0,
+          "m_PathID": -5606969448095626317
+        }
+      }
+    },
+    {
+      "pathID": "-5606969448095626317",
+      "type": "Transform",
+      "name": "",
+      "sourceObjectSHA256": "6b217bfae81541f3baceee1528f5fc220ec7bfcab13a8c0c1bf9a4d77cebd08d",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -4791752502656382029
+        },
+        "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_Children": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 8002175712693701555
+          }
+        ],
+        "m_Father": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    },
+    {
+      "pathID": "-2929127177241506893",
+      "type": "MonoBehaviour",
+      "name": "",
+      "sourceObjectSHA256": "5ef9fb096c7ba38db9abed7fed2e6441b21c38d821a446b0da49eb82fa862182",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -4791752502656382029
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 611145763668919351
+        },
+        "m_Name": "",
+        "_rotateToTarget": 1,
+        "_forceReachedWhenTimeup": 0,
+        "_useSourceDirection": 0,
+        "_useTargetDirection": 0,
+        "_useStartToTarget": 0,
+        "_awayFromSourceAsDirection": 0,
+        "_flyToTargetLocationOnly": 0,
+        "_useSourceDirectionRandomArcAngleStart": 0,
+        "_useSourceToTargetRandomArcAngleStart": 0,
+        "_useSourceDirectionArcAngleWithRatio": 0,
+        "_useSourceToTargetArcAngleWithRatio": 0,
+        "_sourceDirectionArcAngleRatio": 0.0,
+        "_sourceToTargetArcAngle": 0.0,
+        "_adjustSourceToTargetArcAngleBySourceFace": 0,
+        "_flyToPredefinedLocation": 0,
+        "_predefinedLocation": 0,
+        "_freezeRotationZ": 0,
+        "_freezeRotationXY": 0,
+        "_exactMatchCameraForward": 0,
+        "_resetToTargetPosWhenReached": 0,
+        "_resetToTracetargetMapPosV3": 0,
+        "_handleWithIBuildableTarget": 0,
+        "_forceResetToTargetPosWhenReached": 0,
+        "_fixProjectileZWhenReached": 0,
+        "_fixOnProjectileReached": 0,
+        "_onlyReachedInTime": 0.0,
+        "_moveType": 1,
+        "_moveTypeData": {
+          "data": []
+        },
+        "_speed": 10.0,
+        "_speedKey": "",
+        "_distance": 0.0,
+        "_comeBack": 0,
+        "_comeBackSpeedScale": 0.25,
+        "_delayToStart": 0.0,
+        "_delayAfterReached": 0.0,
+        "_delayToReachAfterHit": 0.0,
+        "_clearTraceTargetWhenReached": 1,
+        "_updateDelayTimeOnlyOnce": 0,
+        "_skipSmoothLerpDirection": 0,
+        "_addInertia": 0,
+        "_turnSpeed": 0.0,
+        "_useDynamicSpeed": 0,
+        "_deltaSpeedPerSec": 0.0,
+        "_finalSpeed": 0.0,
+        "_randomOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "_forceUseTargetMountPoint": 0,
+        "_rotateToTargetOnDelayToStart": 0,
+        "_drawFuncTurnAndWaveDebugLine": 0,
+        "_fixProjectileHasReached": 0,
+        "_speedAfterFirstReach": 6.0,
+        "_delayToBounce": 0.0,
+        "_followLogicProjectile": 0
+      }
+    },
+    {
+      "pathID": "7398840080155724723",
+      "type": "MonoBehaviour",
+      "name": "",
+      "sourceObjectSHA256": "6e5f7eb24899ccbf207ec22027f727410726dfb119b545765f327937296dc6c5",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -4791752502656382029
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 6834194400804168919
+        },
+        "m_Name": "",
+        "_effectsWhenStart": [],
+        "_effectsWhenReached": [],
+        "_effectsWhenHit": [
+          "archet_skill_02_hit"
+        ],
+        "_effectsToTargetWhenStart": [],
+        "_effectsToTileWhenStart": [],
+        "_effectsWhenStop": [],
+        "_effectOnTrigger": [],
+        "_replaceHitEffectAfterFirstHit": 0,
+        "_repalceEffectsWhenHit": [],
+        "_onlyPlayHitEffectOnTraceTarget": 0,
+        "_onlyPlayHitEffectOnNotTraceTarget": 0,
+        "_onlyPlayHitEffectOnce": 0,
+        "_clearHitEffectOnStop": 0,
+        "_clearPlayEffectOnStop": 0,
+        "_clearEffectsOnTileOnStop": 0,
+        "_clearReachedEffectWhenStop": 0,
+        "_alwaysPlayStartEffects": 0,
+        "_playStartEffectOnlyOnProjectile": 0,
+        "_useSourceFaceVector": 0,
+        "_useSourceFaceVectorOnHit": 0,
+        "_useSourceFaceVectorOnStart": 0,
+        "_forceReachTargetGround": 0,
+        "_followTargetGround": 0,
+        "_replaceMainEffectWhenReach": 1,
+        "_mainEffectToReplace": "archet_skill_02_trail_02",
+        "_useTraceTargetWhenReach": 0,
+        "_setReachEffectOnProjectile": 0,
+        "_syncEffectScaleViaProjectile": 0
+      }
+    },
+    {
+      "pathID": "-1111913152943895629",
+      "type": "MonoBehaviour",
+      "name": "",
+      "sourceObjectSHA256": "2de62f01ed14cd96dc5286c4f58f15bbf1ca8f4190998503cd30f3b7b52df257",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -4791752502656382029
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": -8618586052409963097
+        },
+        "m_Name": "",
+        "_randomDelayToBorn": 0.0,
+        "_randomDelayToBornKey": "",
+        "_bodyTransform": {
+          "m_FileID": 0,
+          "m_PathID": -5606969448095626317
+        },
+        "_keepAlreadyHitTime": -1.0,
+        "_mainEffect": "",
+        "_clearMainEffectWhenReached": 0,
+        "_actionController": {
+          "_detachBuffsWhenTargetLeave": 0,
+          "_detachAllBuffsWhenStopped": 0,
+          "_onlyAddBuffsToTraceTarget": 0,
+          "_onlyAddBuffsToTargetOnce": 0,
+          "_dontAddBuffs": 0,
+          "_excludeAttachments": 0,
+          "_useSelfBlackboard": 0,
+          "_extraBuffsInTheEnd": [],
+          "_useExtraBuffsWhenStopHit": 0,
+          "_addExtraBuffsWhenReached": 0,
+          "_detachAllExtraBuffsWhenStopped": 0
+        },
+        "_fixDealHitTargetLeft": 0,
+        "_stopGraphicProjectileWhenClearMainEffect": 0,
+        "_overrideAudioSignal": "",
+        "_fireProjectileReachedEvent": 0,
+        "_eliminatableStatus": 0,
+        "_movementAdjustableStatus": 0,
+        "_managedBySource": 0,
+        "_projectileType": 0,
+        "_containsChildrenBehaviours": 0,
+        "_canHitSameTargetMultipleTimes": 0,
+        "_lifeTimeType": 1,
+        "_lifeTime": 5.0
+      }
+    },
+    {
+      "pathID": "1775499990270600322",
+      "type": "GameObject",
+      "name": "projectile_chr_archet_s2_graphic",
+      "sourceObjectSHA256": "d7ee498a1ad127c8576a9080d648ea00a21abf335d8acbed4b49b49a2cff7050",
+      "tree": {
+        "m_Component": [
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": -260528623579044734
+            }
+          },
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": -6760489033409174398
+            }
+          },
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": 4387082030407541890
+            }
+          },
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": -564047523372342142
+            }
+          }
+        ],
+        "m_Layer": 14,
+        "m_Name": "projectile_chr_archet_s2_graphic",
+        "m_Tag": 0,
+        "m_IsActive": true
+      }
+    },
+    {
+      "pathID": "-564047523372342142",
+      "type": "MonoBehaviour",
+      "name": "",
+      "sourceObjectSHA256": "aae4335c67a56608a96732223867a2fbb6f16e55e9cc577ba6debbaff019b341",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1775499990270600322
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": -4054596790361807532
+        },
+        "m_Name": "",
+        "_selector": {
+          "m_FileID": 0,
+          "m_PathID": -3856675839099214718
+        },
+        "_resetRangeSelectorByBB": 0,
+        "_ignoreRangeScale": 1,
+        "_interval": 0.0,
+        "_waitFirstPeriod": 0,
+        "_firstPeriod": -1.0,
+        "_onlyCheckHitWhenReachTarget": 1,
+        "_onlyCheckHitWhenStop": 0,
+        "_exceptTraceTarget": 0,
+        "_hitPasserby": 0,
+        "_ignoreSmallEps": 0,
+        "_effectsWhenSelectPredict": 0.0,
+        "_selectEffectOnGround": 0,
+        "_effectsWhenSelect": [],
+        "_playAudioWhenSelect": 0,
+        "_intervalBbKey": "interval",
+        "_limitedHitTimesBbKey": "",
+        "_limitedHitTimes": 0,
+        "_stopWhenLimitedHitTimesUsedUp": 0,
+        "_exceptSource": 0,
+        "_bounceTimesAsDamageTimes": 1,
+        "_perDamageInterval": 0.15000000596046448,
+        "_allowRepetitionIfNoTarget": 0,
+        "_isChainLightingUse": 0,
+        "_bounceBBKey": "",
+        "_atkScaleRatePerBounce": 1.0,
+        "_canSelectAllExceptTracetarget": 0,
+        "_dealHitWithOtherSelector": 0,
+        "_hitTraceTargetIfNoOtherTarget": 0,
+        "_useMapPosIfTargetInvalid": 0,
+        "_hitSelector": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "_fixAllowRepetitionIfNoTarget": 0,
+        "_bounceConditionValidator": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "_sortTargetsByHitCountAsc": 0,
+        "_notApplyBounceAtkScale": 0,
+        "_onlyApplyAppendAtkScaleAfterStartBounceOnce": 0,
+        "_bounceAtkScaleBlackboard": "",
+        "_overWriteAtkScale": 0,
+        "_baseAtkScaleBlackboard": "",
+        "_overwritedMainEffectAfterFirstHit": "",
+        "_assignHasStartBounceToBB": 0,
+        "_dontHitWhenTargetDead": 0
+      }
+    },
+    {
+      "pathID": "-3856675839099214718",
+      "type": "MonoBehaviour",
+      "name": "",
+      "sourceObjectSHA256": "5272339b4a95b08d62d9fd845d3e7c049a114bbe81d90394f9194308e9d1d068",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 5530270597505475714
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": -3972924282260466511
+        },
+        "m_Name": "",
+        "_targetSide": 2,
+        "_targetMotion": 3,
+        "_targetCategory": 1,
+        "_ignoreTargetFree": 0,
+        "_limitTargetNum": 0,
+        "_maxTargetNum": 1
+      }
+    },
+    {
+      "pathID": "5530270597505475714",
+      "type": "GameObject",
+      "name": "Selector",
+      "sourceObjectSHA256": "009b2a3dea2a252ee1979d827a8210410050aa47f0591095f98b4efdb1a8fd61",
+      "tree": {
+        "m_Component": [
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": -7378065860864514942
+            }
+          },
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": -8151457648435010430
+            }
+          },
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": -9116962158877940606
+            }
+          },
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": -3856675839099214718
+            }
+          }
+        ],
+        "m_Layer": 14,
+        "m_Name": "Selector",
+        "m_Tag": 0,
+        "m_IsActive": true
+      }
+    },
+    {
+      "pathID": "-9116962158877940606",
+      "type": "CircleCollider2D",
+      "name": "",
+      "sourceObjectSHA256": "9cf40cd00f747419b2bd7bc8d7aac45035a70ecb5b768f85cbedecd11cdeefa0",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 5530270597505475714
+        },
+        "m_Enabled": 1,
+        "m_Density": 1.0,
+        "m_Material": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_IsTrigger": true,
+        "m_UsedByEffector": false,
+        "m_UsedByComposite": false,
+        "m_Offset": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_Radius": 1.5
+      }
+    },
+    {
+      "pathID": "-8151457648435010430",
+      "type": "MonoBehaviour",
+      "name": "",
+      "sourceObjectSHA256": "fa46d93b3ae03bf18a70c5381e2d215e59fea89aa7e8ce420f92845373b0ac4f",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 5530270597505475714
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 4158870186494526771
+        },
+        "m_Name": "",
+        "_useBlackboardRangeId": 0,
+        "_extendable": 0
+      }
+    },
+    {
+      "pathID": "-7378065860864514942",
+      "type": "Transform",
+      "name": "",
+      "sourceObjectSHA256": "c1f8bc907cf2459cda3d4a7d1c468fec300d53193de362773cbb90252501ac13",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 5530270597505475714
+        },
+        "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_Children": [],
+        "m_Father": {
+          "m_FileID": 0,
+          "m_PathID": -260528623579044734
+        }
+      }
+    },
+    {
+      "pathID": "-260528623579044734",
+      "type": "Transform",
+      "name": "",
+      "sourceObjectSHA256": "b40914763fb90d1243cfa88ab3dd31a420168f0ea1e3963b1a2f84d9d8a95517",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1775499990270600322
+        },
+        "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_Children": [
+          {
+            "m_FileID": 0,
+            "m_PathID": -7378065860864514942
+          }
+        ],
+        "m_Father": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    },
+    {
+      "pathID": "4387082030407541890",
+      "type": "MonoBehaviour",
+      "name": "",
+      "sourceObjectSHA256": "885de9a87f472bf5beb1975805df981ab5d722dbcc1698f465cf890f0845357b",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1775499990270600322
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 611145763668919351
+        },
+        "m_Name": "",
+        "_rotateToTarget": 1,
+        "_forceReachedWhenTimeup": 0,
+        "_useSourceDirection": 0,
+        "_useTargetDirection": 0,
+        "_useStartToTarget": 0,
+        "_awayFromSourceAsDirection": 0,
+        "_flyToTargetLocationOnly": 0,
+        "_useSourceDirectionRandomArcAngleStart": 0,
+        "_useSourceToTargetRandomArcAngleStart": 0,
+        "_useSourceDirectionArcAngleWithRatio": 0,
+        "_useSourceToTargetArcAngleWithRatio": 0,
+        "_sourceDirectionArcAngleRatio": 0.0,
+        "_sourceToTargetArcAngle": 0.0,
+        "_adjustSourceToTargetArcAngleBySourceFace": 0,
+        "_flyToPredefinedLocation": 0,
+        "_predefinedLocation": 0,
+        "_freezeRotationZ": 0,
+        "_freezeRotationXY": 0,
+        "_exactMatchCameraForward": 0,
+        "_resetToTargetPosWhenReached": 0,
+        "_resetToTracetargetMapPosV3": 0,
+        "_handleWithIBuildableTarget": 0,
+        "_forceResetToTargetPosWhenReached": 0,
+        "_fixProjectileZWhenReached": 0,
+        "_fixOnProjectileReached": 0,
+        "_onlyReachedInTime": 0.0,
+        "_moveType": 1,
+        "_moveTypeData": {
+          "data": []
+        },
+        "_speed": 10.0,
+        "_speedKey": "",
+        "_distance": 0.0,
+        "_comeBack": 0,
+        "_comeBackSpeedScale": 0.25,
+        "_delayToStart": 0.0,
+        "_delayAfterReached": 0.0,
+        "_delayToReachAfterHit": 0.0,
+        "_clearTraceTargetWhenReached": 1,
+        "_updateDelayTimeOnlyOnce": 0,
+        "_skipSmoothLerpDirection": 0,
+        "_addInertia": 0,
+        "_turnSpeed": 0.0,
+        "_useDynamicSpeed": 0,
+        "_deltaSpeedPerSec": 0.0,
+        "_finalSpeed": 0.0,
+        "_randomOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "_forceUseTargetMountPoint": 0,
+        "_rotateToTargetOnDelayToStart": 0,
+        "_drawFuncTurnAndWaveDebugLine": 0,
+        "_fixProjectileHasReached": 0,
+        "_speedAfterFirstReach": 6.0,
+        "_delayToBounce": 0.0,
+        "_followLogicProjectile": 0
+      }
+    },
+    {
+      "pathID": "-6760489033409174398",
+      "type": "MonoBehaviour",
+      "name": "",
+      "sourceObjectSHA256": "6ca142970fd129c24e4a15f880e83f3cf263d0daf1e24cff0ad240404367c028",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1775499990270600322
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": -8618586052409963097
+        },
+        "m_Name": "",
+        "_randomDelayToBorn": 0.0,
+        "_randomDelayToBornKey": "",
+        "_bodyTransform": {
+          "m_FileID": 0,
+          "m_PathID": -260528623579044734
+        },
+        "_keepAlreadyHitTime": -1.0,
+        "_mainEffect": "archet_skill_02_trail_01",
+        "_clearMainEffectWhenReached": 0,
+        "_actionController": {
+          "_detachBuffsWhenTargetLeave": 0,
+          "_detachAllBuffsWhenStopped": 0,
+          "_onlyAddBuffsToTraceTarget": 0,
+          "_onlyAddBuffsToTargetOnce": 0,
+          "_dontAddBuffs": 0,
+          "_excludeAttachments": 0,
+          "_useSelfBlackboard": 0,
+          "_extraBuffsInTheEnd": [],
+          "_useExtraBuffsWhenStopHit": 0,
+          "_addExtraBuffsWhenReached": 0,
+          "_detachAllExtraBuffsWhenStopped": 0
+        },
+        "_fixDealHitTargetLeft": 0,
+        "_stopGraphicProjectileWhenClearMainEffect": 0,
+        "_overrideAudioSignal": "",
+        "_fireProjectileReachedEvent": 0,
+        "_eliminatableStatus": 0,
+        "_movementAdjustableStatus": 0,
+        "_managedBySource": 0,
+        "_projectileType": 0,
+        "_containsChildrenBehaviours": 0,
+        "_canHitSameTargetMultipleTimes": 0,
+        "_lifeTimeType": 1,
+        "_lifeTime": 5.0
+      }
+    },
+    {
+      "pathID": "963559387538859568",
+      "type": "GameObject",
+      "name": "projectile_chr_archet_s2",
+      "sourceObjectSHA256": "6237f39fbb49e14ffcf0dc1a6fc776ae27d8e892572d485e269f4bcdf47ff8dc",
+      "tree": {
+        "m_Component": [
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": 5644636722156545584
+            }
+          },
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": 7073832229461567024
+            }
+          },
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": 1970669928558241328
+            }
+          },
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": 7553597509745649200
+            }
+          },
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": 3015778390995904048
+            }
+          }
+        ],
+        "m_Layer": 14,
+        "m_Name": "projectile_chr_archet_s2",
+        "m_Tag": 0,
+        "m_IsActive": true
+      }
+    },
+    {
+      "pathID": "3015778390995904048",
+      "type": "MonoBehaviour",
+      "name": "",
+      "sourceObjectSHA256": "34567ffcb4db2953dae0d79d0466d3c19506ee993a6668f69298fdec5984456c",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 963559387538859568
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": -4054596790361807532
+        },
+        "m_Name": "",
+        "_selector": {
+          "m_FileID": 0,
+          "m_PathID": 7494719969602709040
+        },
+        "_resetRangeSelectorByBB": 0,
+        "_ignoreRangeScale": 1,
+        "_interval": 0.0,
+        "_waitFirstPeriod": 0,
+        "_firstPeriod": -1.0,
+        "_onlyCheckHitWhenReachTarget": 1,
+        "_onlyCheckHitWhenStop": 0,
+        "_exceptTraceTarget": 0,
+        "_hitPasserby": 0,
+        "_ignoreSmallEps": 0,
+        "_effectsWhenSelectPredict": 0.0,
+        "_selectEffectOnGround": 0,
+        "_effectsWhenSelect": [],
+        "_playAudioWhenSelect": 0,
+        "_intervalBbKey": "interval",
+        "_limitedHitTimesBbKey": "",
+        "_limitedHitTimes": 0,
+        "_stopWhenLimitedHitTimesUsedUp": 0,
+        "_exceptSource": 0,
+        "_bounceTimesAsDamageTimes": 1,
+        "_perDamageInterval": 0.15000000596046448,
+        "_allowRepetitionIfNoTarget": 0,
+        "_isChainLightingUse": 0,
+        "_bounceBBKey": "",
+        "_atkScaleRatePerBounce": 1.0,
+        "_canSelectAllExceptTracetarget": 0,
+        "_dealHitWithOtherSelector": 0,
+        "_hitTraceTargetIfNoOtherTarget": 0,
+        "_useMapPosIfTargetInvalid": 0,
+        "_hitSelector": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "_fixAllowRepetitionIfNoTarget": 0,
+        "_bounceConditionValidator": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "_sortTargetsByHitCountAsc": 0,
+        "_notApplyBounceAtkScale": 0,
+        "_onlyApplyAppendAtkScaleAfterStartBounceOnce": 0,
+        "_bounceAtkScaleBlackboard": "",
+        "_overWriteAtkScale": 0,
+        "_baseAtkScaleBlackboard": "",
+        "_overwritedMainEffectAfterFirstHit": "",
+        "_assignHasStartBounceToBB": 0,
+        "_dontHitWhenTargetDead": 0
+      }
+    },
+    {
+      "pathID": "7494719969602709040",
+      "type": "MonoBehaviour",
+      "name": "",
+      "sourceObjectSHA256": "8d8ee4c920c6bde1c1810d58bca04e1ef60b2c31a4bd57267150924e05018147",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -4351872871603624400
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": -3972924282260466511
+        },
+        "m_Name": "",
+        "_targetSide": 2,
+        "_targetMotion": 3,
+        "_targetCategory": 1,
+        "_ignoreTargetFree": 0,
+        "_limitTargetNum": 0,
+        "_maxTargetNum": 1
+      }
+    },
+    {
+      "pathID": "-4351872871603624400",
+      "type": "GameObject",
+      "name": "Selector",
+      "sourceObjectSHA256": "d792e34afbab4e0924b2cb21b176047e3bbd22705de6902b1ab33e26b0479a3e",
+      "tree": {
+        "m_Component": [
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": -4805125721595894224
+            }
+          },
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": -8578286494342765008
+            }
+          },
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": 7415423598547052080
+            }
+          },
+          {
+            "component": {
+              "m_FileID": 0,
+              "m_PathID": 7494719969602709040
+            }
+          }
+        ],
+        "m_Layer": 14,
+        "m_Name": "Selector",
+        "m_Tag": 0,
+        "m_IsActive": true
+      }
+    },
+    {
+      "pathID": "7415423598547052080",
+      "type": "CircleCollider2D",
+      "name": "",
+      "sourceObjectSHA256": "faa2ca5abdf9300633b4b4d22badc57f92e239d4a613c5c7ca9fd645d3318545",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -4351872871603624400
+        },
+        "m_Enabled": 1,
+        "m_Density": 1.0,
+        "m_Material": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_IsTrigger": true,
+        "m_UsedByEffector": false,
+        "m_UsedByComposite": false,
+        "m_Offset": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_Radius": 1.5
+      }
+    },
+    {
+      "pathID": "-8578286494342765008",
+      "type": "MonoBehaviour",
+      "name": "",
+      "sourceObjectSHA256": "4da7816466a45bbeeabc0bee0b23f89b99d86b54ad36938df5e99fe361303710",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -4351872871603624400
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 4158870186494526771
+        },
+        "m_Name": "",
+        "_useBlackboardRangeId": 0,
+        "_extendable": 0
+      }
+    },
+    {
+      "pathID": "-4805125721595894224",
+      "type": "Transform",
+      "name": "",
+      "sourceObjectSHA256": "55c4f577b928105f9cab1d9909e64d1ef623bdfef45562e0c66c3ae5385122df",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -4351872871603624400
+        },
+        "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_Children": [],
+        "m_Father": {
+          "m_FileID": 0,
+          "m_PathID": 5644636722156545584
+        }
+      }
+    },
+    {
+      "pathID": "5644636722156545584",
+      "type": "Transform",
+      "name": "",
+      "sourceObjectSHA256": "9a4009bc890efb45d648b1f2597340b948395fd755778c642c6fe5939d01bf13",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 963559387538859568
+        },
+        "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_Children": [
+          {
+            "m_FileID": 0,
+            "m_PathID": -4805125721595894224
+          }
+        ],
+        "m_Father": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    },
+    {
+      "pathID": "7553597509745649200",
+      "type": "MonoBehaviour",
+      "name": "",
+      "sourceObjectSHA256": "0c2131124c44a465a32a11e558f4946887b10d40e421756e41ce1ee35d3291ac",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 963559387538859568
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 611145763668919351
+        },
+        "m_Name": "",
+        "_rotateToTarget": 1,
+        "_forceReachedWhenTimeup": 0,
+        "_useSourceDirection": 0,
+        "_useTargetDirection": 0,
+        "_useStartToTarget": 0,
+        "_awayFromSourceAsDirection": 0,
+        "_flyToTargetLocationOnly": 0,
+        "_useSourceDirectionRandomArcAngleStart": 0,
+        "_useSourceToTargetRandomArcAngleStart": 0,
+        "_useSourceDirectionArcAngleWithRatio": 0,
+        "_useSourceToTargetArcAngleWithRatio": 0,
+        "_sourceDirectionArcAngleRatio": 0.0,
+        "_sourceToTargetArcAngle": 0.0,
+        "_adjustSourceToTargetArcAngleBySourceFace": 0,
+        "_flyToPredefinedLocation": 0,
+        "_predefinedLocation": 0,
+        "_freezeRotationZ": 0,
+        "_freezeRotationXY": 0,
+        "_exactMatchCameraForward": 0,
+        "_resetToTargetPosWhenReached": 0,
+        "_resetToTracetargetMapPosV3": 0,
+        "_handleWithIBuildableTarget": 0,
+        "_forceResetToTargetPosWhenReached": 0,
+        "_fixProjectileZWhenReached": 0,
+        "_fixOnProjectileReached": 0,
+        "_onlyReachedInTime": 0.0,
+        "_moveType": 1,
+        "_moveTypeData": {
+          "data": []
+        },
+        "_speed": 10.0,
+        "_speedKey": "",
+        "_distance": 0.0,
+        "_comeBack": 0,
+        "_comeBackSpeedScale": 0.25,
+        "_delayToStart": 0.0,
+        "_delayAfterReached": 0.0,
+        "_delayToReachAfterHit": 0.0,
+        "_clearTraceTargetWhenReached": 1,
+        "_updateDelayTimeOnlyOnce": 0,
+        "_skipSmoothLerpDirection": 0,
+        "_addInertia": 0,
+        "_turnSpeed": 0.0,
+        "_useDynamicSpeed": 0,
+        "_deltaSpeedPerSec": 0.0,
+        "_finalSpeed": 0.0,
+        "_randomOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "_forceUseTargetMountPoint": 0,
+        "_rotateToTargetOnDelayToStart": 0,
+        "_drawFuncTurnAndWaveDebugLine": 0,
+        "_fixProjectileHasReached": 0,
+        "_speedAfterFirstReach": 6.0,
+        "_delayToBounce": 0.0,
+        "_followLogicProjectile": 0
+      }
+    },
+    {
+      "pathID": "1970669928558241328",
+      "type": "MonoBehaviour",
+      "name": "",
+      "sourceObjectSHA256": "8770111c5432564ba9a6ef62ec5348b65ea6aeb8d4e6883f5dff324e892a39cb",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 963559387538859568
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 6834194400804168919
+        },
+        "m_Name": "",
+        "_effectsWhenStart": [],
+        "_effectsWhenReached": [],
+        "_effectsWhenHit": [
+          "archet_skill_02_hit"
+        ],
+        "_effectsToTargetWhenStart": [],
+        "_effectsToTileWhenStart": [],
+        "_effectsWhenStop": [],
+        "_effectOnTrigger": [],
+        "_replaceHitEffectAfterFirstHit": 0,
+        "_repalceEffectsWhenHit": [],
+        "_onlyPlayHitEffectOnTraceTarget": 0,
+        "_onlyPlayHitEffectOnNotTraceTarget": 0,
+        "_onlyPlayHitEffectOnce": 0,
+        "_clearHitEffectOnStop": 0,
+        "_clearPlayEffectOnStop": 0,
+        "_clearEffectsOnTileOnStop": 0,
+        "_clearReachedEffectWhenStop": 0,
+        "_alwaysPlayStartEffects": 0,
+        "_playStartEffectOnlyOnProjectile": 0,
+        "_useSourceFaceVector": 0,
+        "_useSourceFaceVectorOnHit": 0,
+        "_useSourceFaceVectorOnStart": 0,
+        "_forceReachTargetGround": 0,
+        "_followTargetGround": 0,
+        "_replaceMainEffectWhenReach": 1,
+        "_mainEffectToReplace": "archet_skill_02_trail_02",
+        "_useTraceTargetWhenReach": 0,
+        "_setReachEffectOnProjectile": 0,
+        "_syncEffectScaleViaProjectile": 0
+      }
+    },
+    {
+      "pathID": "7073832229461567024",
+      "type": "MonoBehaviour",
+      "name": "",
+      "sourceObjectSHA256": "49cb264ce2c6d8a5c5976798e242295f45636a846151c5a330d10379d560266d",
+      "tree": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 963559387538859568
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": -8618586052409963097
+        },
+        "m_Name": "",
+        "_randomDelayToBorn": 0.0,
+        "_randomDelayToBornKey": "",
+        "_bodyTransform": {
+          "m_FileID": 0,
+          "m_PathID": 5644636722156545584
+        },
+        "_keepAlreadyHitTime": -1.0,
+        "_mainEffect": "archet_skill_02_trail_01",
+        "_clearMainEffectWhenReached": 0,
+        "_actionController": {
+          "_detachBuffsWhenTargetLeave": 0,
+          "_detachAllBuffsWhenStopped": 0,
+          "_onlyAddBuffsToTraceTarget": 0,
+          "_onlyAddBuffsToTargetOnce": 0,
+          "_dontAddBuffs": 0,
+          "_excludeAttachments": 0,
+          "_useSelfBlackboard": 0,
+          "_extraBuffsInTheEnd": [],
+          "_useExtraBuffsWhenStopHit": 0,
+          "_addExtraBuffsWhenReached": 0,
+          "_detachAllExtraBuffsWhenStopped": 0
+        },
+        "_fixDealHitTargetLeft": 0,
+        "_stopGraphicProjectileWhenClearMainEffect": 0,
+        "_overrideAudioSignal": "",
+        "_fireProjectileReachedEvent": 0,
+        "_eliminatableStatus": 0,
+        "_movementAdjustableStatus": 0,
+        "_managedBySource": 0,
+        "_projectileType": 0,
+        "_containsChildrenBehaviours": 0,
+        "_canHitSameTargetMultipleTimes": 0,
+        "_lifeTimeType": 1,
+        "_lifeTime": 5.0
+      }
+    }
+  ],
+  "note": "Original serialized fields and hashes; this is not a rebuilt Unity assetbundle or a tested particle player. Non-finite original floats are stored as strings."
+}

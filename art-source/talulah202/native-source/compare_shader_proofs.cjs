@@ -1,0 +1,13 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+const old=path.resolve(__dirname,'../../vfx194/shared/custom-material-proof'),now=path.join(__dirname,'shaders'),read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+const canonical=v=>Array.isArray(v)?v.map(canonical):v&&typeof v==='object'?Object.fromEntries(Object.entries(v).sort(([a],[b])=>a.localeCompare(b)).map(([k,x])=>[k,canonical(x)])):v;
+const hash=v=>crypto.createHash('sha256').update(JSON.stringify(canonical(v))).digest('hex');
+const state=form=>({properties:form.m_PropInfo,subshaders:form.m_SubShaders.map(s=>({lod:s.m_LOD,tags:s.m_Tags,passes:s.m_Passes.map(p=>({state:p.m_State,name:p.m_State?.name}))}))});
+const rows=[];
+for(const file of fs.readdirSync(now).filter(n=>n.endsWith('-provenance.json'))){const current=read(path.join(now,file)),oldFile=path.join(old,file),stem=file.slice(0,-'-provenance.json'.length);if(!fs.existsSync(oldFile)){rows.push({shader:current.shader,currentRawSHA256:current.rawSHA256,priorProof:false,compatible:false,reason:'No previous same-name shader proof; full source assembly retained for manual translation.'});continue;}
+ const prior=read(oldFile),cform=read(path.join(now,stem+'-form.json')).form,pform=read(path.join(old,stem+'-form.json')).form;
+ const programs=current.programs.map(p=>({type:p.programType,keywords:p.keywords,currentDXBCSHA256:p.DXBC_SHA256,priorDXBCSHA256:prior.programs.find(q=>p.programType===q.programType&&JSON.stringify(p.keywords)===JSON.stringify(q.keywords))?.DXBC_SHA256||null}));
+ const stateHash=hash(state(cform)),priorStateHash=hash(state(pform));rows.push({shader:current.shader,currentRawSHA256:current.rawSHA256,priorRawSHA256:prior.rawSHA256,priorProof:true,programs,allCurrentDXBCIdentical:programs.every(p=>p.currentDXBCSHA256===p.priorDXBCSHA256),allPriorProgramsPresent:prior.programs.every(p=>programs.some(q=>q.type===p.programType&&JSON.stringify(q.keywords)===JSON.stringify(p.keywords))),stateAndPropertiesIdentical:stateHash===priorStateHash,currentStateSHA256:stateHash,priorStateSHA256:priorStateHash,compatible:programs.every(p=>p.currentDXBCSHA256===p.priorDXBCSHA256)&&stateHash===priorStateHash});
+}
+const result={scope:'Windows D3D11 source program comparison; not browser visual acceptance',rows,sourceModified:false};fs.writeFileSync(path.join(__dirname,'shader-equivalence.json'),JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(rows.map(r=>({shader:r.shader,compatible:r.compatible,dxbc:r.allCurrentDXBCIdentical,state:r.stateAndPropertiesIdentical}))));

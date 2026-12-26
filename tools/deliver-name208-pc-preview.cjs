@@ -1,0 +1,17 @@
+'use strict';
+const fs=require('node:fs'), path=require('node:path'), assert=require('node:assert/strict'), W=require('./workflow.cjs');
+const root=path.resolve(__dirname,'..'),read=p=>JSON.parse(fs.readFileSync(path.resolve(root,p),'utf8').replace(/^\uFEFF/,''));
+const meta=read('docs/releases/2.0.8-preview-source.json'), receipt=read('.local/name208/pc-build/build-proof-preview.json'), host=read('reports/name208/package/pc-host/native-host.json'), battle=read('reports/name208/package/pc-battle.json');
+assert(host.passed&&host.cleanup&&host.testedExeFromZip&&host.inventoryChecked&&battle.passed&&receipt.passed);
+assert.equal(W.fileHash(path.join(root,battle.screenshot.path)),battle.screenshot.sha256);
+assert.equal(battle.runtimeSHA256,meta.runtimeSHA256);assert.equal(host.runtimeSHA256,meta.runtimeSHA256);
+assert.deepEqual(receipt.fingerprint,host.fingerprint);assert.equal(host.zip.sha256,receipt.zip.sha256);
+const name='灰烬交汇_v2.0.8_PC预览版.zip',folder=path.join(process.env.USERPROFILE,'Desktop','项目','Arknight MOBA','灰烬交汇_v2.0.8_预览版'),dest=path.join(folder,name);
+assert.equal(path.basename(receipt.zip.file),name);assert.equal(path.basename(receipt.exe.file),'灰烬交汇_v2.0.8_PC预览版.exe');
+assert.equal(receipt.nativeVersion,'2.0.8.0');assert.equal(receipt.version,'2.0.8');
+assert.equal(W.fileHash(receipt.zip.file),receipt.zip.sha256);fs.mkdirSync(folder,{recursive:true});
+if(!fs.existsSync(dest))fs.copyFileSync(receipt.zip.file,dest,fs.constants.COPYFILE_EXCL);
+assert.equal(fs.statSync(dest).size,receipt.zip.bytes);assert.equal(W.fileHash(dest),receipt.zip.sha256);
+const files=['.local/name208/native-pc/preparation.json','.local/name208/pc-build/build-proof-preview.json','reports/name208/package/pc-host/native-host.json','reports/name208/package/pc-battle.json'];
+const proof={passed:true,preview:true,formalRelease:false,platform:'pc',version:meta.version,nativeVersion:receipt.nativeVersion,exeName:path.basename(receipt.exe.file),applicationBuild:meta.build,fingerprint:host.fingerprint,runtimeSHA256:battle.runtimeSHA256,artifact:{file:dest,bytes:receipt.zip.bytes,sha256:receipt.zip.sha256},packageFiles:Object.keys(read('docs/releases/2.0.8-preview-files.json').files).length,evidence:files.map(file=>({file,sha256:W.fileHash(path.join(root,file))}))};
+fs.writeFileSync(path.join(root,'reports/name208/package/pc-proof.json'),JSON.stringify(proof,null,2)+'\n');console.log(proof);

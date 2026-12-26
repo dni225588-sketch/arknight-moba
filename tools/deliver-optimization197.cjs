@@ -1,4 +1,5 @@
 'use strict';
+throw new Error("RETIRED_HISTORICAL_PUBLISHER: This version-specific historical entry is disabled. It must not promote game, deliver files, or rewrite published release records. Use the current isolated candidate and docs/workflow.md; historical source remains for audit.");
 const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');

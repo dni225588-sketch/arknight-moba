@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "task": "CLOUD-211",
+  "completedAt": "2026-11-26T05:03:31.745Z",
+  "version": "2.0.11",
+  "source": "docs/releases/2.0.11-source.json",
+  "sourceSHA256": "d445660632b1622a83c901e776a7ff9ccc454c12d9b9900de0edcb9971259917",
+  "fingerprint": {
+    "runtimeSHA256": "e7a77354667701b5e7d02e7aca0f3cf383e92ec2d7cd307a3573d3cedce9592c",
+    "coreSHA256": "c663d1535c2bfe2721352fa279ef1719d5705da9f22bfcf861591d0ac6f4031b",
+    "configSHA256": "24841d41108aa4350c428c918a9fdc24ee20a6bd26c590ce47158e125cd6596c",
+    "manifestSHA256": "81a5bbb2a49f6ea86a610495c4c6929cd5a3add78f7faddf6cc13b668962814e",
+    "inventorySHA256": "0bcd98768645f8a7fa0c03fedff7db07e56bf34db7d732c7045281bc7a86b6df",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "skadi210-v1-c663d1535c2bfe27-24841d41108aa435"
+  },
+  "cloudDeployed": true,
+  "rollback": "/opt/ark-moba/releases/2.0.3",
+  "checks": {
+    "remoteFiles": 3806,
+    "publicReleaseMatches": true,
+    "apkRoomCreated": true,
+    "independentCodeJoin": true,
+    "adjustedDisplayDensity": true,
+    "defaultLandscapeFormReachable": false,
+    "readyUiConsistentlySynced": false,
+    "readyAfterManualToggle": true,
+    "testRoomReleased": true,
+    "physicalPhoneTested": false,
+    "privateVisibilityVerified": false,
+    "fullMatchStarted": false
+  },
+  "review": {
+    "directory": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\启动界面审核稿_2.0.11",
+    "variants": [
+      "A 原画首映",
+      "B 深海终端",
+      "C 圣堂沙盘"
+    ],
+    "userApproved": false,
+    "productionUiModified": false
+  },
+  "evidence": {
+    "deployment": {
+      "path": "reports/cloud211/deploy.json",
+      "sha256": "7b91e6598853541f74d16931e08d6917c2e1556caaab68b846f4dfd58c945dba"
+    },
+    "publicAssets": {
+      "path": "reports/cloud211/public-readiness.json",
+      "sha256": "e2ec3a3a59473c83d5197fdacb4cad2117f9f20ad64074785665cbd8f54d8a1a"
+    },
+    "androidPublicSession": {
+      "path": "reports/cloud211/mobile-public.json",
+      "sha256": "240c80c99b7f26885428d867f73c10075acb49fbceb435a531d455262a267e80"
+    },
+    "readyDiagnostic": {
+      "path": "reports/cloud211/ready-state-diagnostic.json",
+      "sha256": "059fb014f47ac05525ba731866531cd98fd7755b0211717b179b6274ed218698"
+    },
+    "scrollReview": {
+      "path": "reports/cloud211/scroll-review/result.json",
+      "sha256": "de819df8a7c4f2a09d548be3bc7d0f17c7c1e242da9c5ccc0abf1f636ae6197b"
+    },
+    "scrollReview1097": {
+      "path": "reports/cloud211/scroll-review/1097x617/result.json",
+      "sha256": "0707ca38d5b1ae62810fedc341a2ee308ba7ba6e6a1a30fe27bfefaebf53dafd"
+    },
+    "launcherDrafts": {
+      "path": "reports/cloud211/launcher-review.json",
+      "sha256": "0da1c72599c4ab9b13fe92bb88a17e1a6fa87558db208b002462dd8bf22effa3"
+    }
+  }
+}

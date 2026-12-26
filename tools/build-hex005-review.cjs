@@ -1,0 +1,38 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),dir=path.join(root,'art-source/hex005');
+const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
+const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+const inputs=['art-source/hex001/catalog.json','art-source/hex001/user-series-proposals-20261114.json','art-source/hex002/mode-rules.json','art-source/hex003/card-manifest.json','art-source/hex004/catalog.json','art-source/hex005/icons/icon-map.json','art-source/hex005/collectibles/catalog.json','art-source/hex005/collectibles/addition-list.json'];
+const original=read(inputs[0]),series=read(inputs[1]),icons=read(inputs[5]).mapping;
+const oldAmmo=read(inputs[4]).candidates;
+const collectibles=[...read(inputs[6]).items,...read(inputs[7]).items];
+const enemyReport='reports/hex005/enemy-candidates.json',enemyTracked='art-source/hex005/enemy/candidates.json';
+if(fs.existsSync(path.join(root,enemyReport)))fs.copyFileSync(path.join(root,enemyReport),path.join(root,enemyTracked));
+const enemies=read(enemyTracked).candidates;inputs.push(enemyTracked);
+const clone=o=>JSON.parse(JSON.stringify(o));
+const cards=original.cards.map(c=>({...clone(c),origin:'保留初稿',stage:'design',implemented:false,userApproved:false,canOffer:false}));
+for(const c of cards){const i=icons[c.id]||collectibles.find(x=>x.id===c.id);assert(i?.icon,'Native icon missing: '+c.id);c.icon=clone(i.icon);c.iconRole=i.role||'original-collectible';c.iconQualification=i.qualification||'原生藏品图标；玩法为MOBA改编。';if(c.category==='projectile')c.material=oldAmmo.find(x=>x.id===c.id);}
+const roman=['','I','II','III','IV','V','VI'];
+const rankText={UP01:{1:'获得一定比例的最大生命、护甲和法抗。',2:'获得比I阶更高比例的最大生命、护甲和法抗。',3:'可以与一定范围内的队友分担伤害。',4:'受到伤害时，反弹一定比例的伤害。'},UP02:{5:'一定范围内没有队友时，大幅提高最大生命与攻击力。'},UP03:Object.fromEntries([1,2,3,4,5].map(n=>[n,'立即获得一笔龙门币；金额随阶级提高。'])),UP04:Object.fromEntries([1,2,3].map(n=>[n,'被击败后，有概率立即原地复活；各阶概率待定。'])),UP05:Object.fromEntries([1,2,3,4].map(n=>[n,'技能完整结束时，有概率返还一定比例的技能冷却；概率随阶级提高。']))};
+for(const s of series.series)for(const n of s.ranks){const i=icons[s.id];cards.push({id:s.id+'-'+roman[n],family:s.id,category:'covenant',name:s.name+' '+roman[n],rarity:n,tagline:'用户盟约系列',description:rankText[s.id][n],rules:[...s.userSpecified,'各阶比例、范围与未给定数值保留待定；本页阶级是审核展示，不表示已纳入刷新池。',s.id==='UP01'?'与原A03坚守分别保留；两者如何取舍或同族互斥仍待审核。':'同族升阶替换、领取和叠加规则仍待审核。'],synergy:[],source:{name:'PRTS 卫戍协议盟约；用户MOBA设定',url:i.sourceURL,original:'借用对应原生盟约图标；本页效果按用户新设定，不冒充原版各阶数值。'},adaptation:'保留用户给定方向；未指定参数不代填批准。',reviewQuestions:s.open,icon:clone(i.icon),iconRole:i.role,iconQualification:i.qualification,origin:'用户系列',stage:'design',implemented:false,userApproved:false,canOffer:false});}
+for(const i of collectibles.filter(x=>!/^C0[1-5]$/.test(x.id))){cards.push({id:i.id,category:'collectible',name:i.name,rarity:i.suggestedRarity,tagline:i.introduction,description:i.proposedMOBA,rules:[i.proposedMOBA,...i.limitations],synergy:[],source:{name:'PRTS 原作藏品',url:i.sourceURL,original:i.original},adaptation:'藏品图为原生图标。稀有度由本审核稿建议；新增玩法尚未实装。'+(i.userRequested?' 用户指定修订已保留。':''),reviewQuestions:i.limitations,icon:clone(i.icon),iconRole:'original-collectible',iconQualification:'原生Sprite图标，原作效果与MOBA设定分开说明。',nativeItemId:i.nativeItemId,origin:i.id.startsWith('UC')?'用户藏品':'补充候选',stage:i.id==='UC09'?'reference':'design',implemented:false,userApproved:false,canOffer:false});}
+const find=id=>cards.find(c=>c.id===id);
+find('UC04').rules.unshift('用户更正：这是第4图生还者合约；不修改第3图左轮弹巢，也不修改旧P03/P04投掷物。');
+find('UC04').adaptation+=' 20%完整保留，不加隐藏上限；击杀口径、加算/乘算基准仍待定。';
+find('UC05').adaptation+=' 字面保留每5龙门币/+5攻速；任何经济换算另行审核。';
+find('UC09').description='负面藏品参考：敌方血攻防+25%，己方指挥经验-50%；是否进入可选池待审。';
+find('UC09').rules=['原作确为负面藏品，不自动把敌方增益翻转为己方增益。','如果按原作方向加入MOBA：敌方最大生命、攻击力、护甲+25%；持有者经验-50%是建议转换，尚未批准。','建议作为特殊事件/挑战候选，而非普通正收益六选之一；进入方式待审。'];
+find('UC09').reviewQuestions=['是否保留负面方向作为挑战事件？','指挥经验转对局经验的对象与范围是否接受？'];
+find('UC10').rules=['获得时，仅随机指定一名敌方干员，并随机赋予一种排异反应。','该排异在本局永久保留，死亡不重新随机；灯火与结局效果删除。','建议随机池先采用标准四类；加强型和复合型仅作资料，不混入基础池。','建议由权威对局端抽取并保存目标、类型和触发状态，重连恢复；这些生命周期细节待审。'];
+find('UC10').research='rejections';
+find('UC12').rules=['获得正确的友方“猎潮的骑士”召唤物，跟随召唤者；不是“最后的骑士”Boss。','移动时沿可通行路线跟随，在召唤者附近保持站位；没有合法视野时不穿草追敌。','战斗建议优先响应召唤者当前目标，攻击后归队；脱离随从半径时停止追击并返回。','召唤者死亡、骑士被击败后的去留与再次召唤规则待审。','原作部署人数+1不直接移植为MOBA额外英雄席位；不继承Boss冰冻、复活和数值。','原生动画、普攻/技能/音效和缺失移动动作见骑士资料页；本页没有实装召唤AI。'];
+find('UC12').research='knight';find('UC12').reviewQuestions=['骑士被击败后本局永久消失，还是允许再召唤？','召唤者死亡时暂退、守尸或返回基地？','原作无Move时，是否接受另行适配跟随移动动作？'];
+for(const c of oldAmmo.filter(x=>['P06','P07','P08'].includes(x.id))){const i=icons[c.id];cards.push({id:c.id,category:'projectile',name:c.name,rarity:{P06:2,P07:3,P08:4}[c.id],tagline:c.theme,description:c.use,rules:[c.flight,c.impact,...c.limits],synergy:[],source:{name:'PRTS 来源干员与原生素材',url:c.sourceURL,original:c.original},adaptation:'仅素材候选；阶级为展示建议，具体替换规则待审。',reviewQuestions:c.limits,icon:clone(i.icon),iconRole:i.role,iconQualification:i.qualification,origin:'既有素材候选',stage:'material',material:c,implemented:false,userApproved:false,canOffer:false});}
+for(const [index,c]of enemies.entries()){cards.push({id:c.id,category:'projectile',name:c.name,rarity:[3,4,6,2,3,3][index],tagline:c.sourceLocation,description:c.description,rules:[...c.limitations],synergy:[],source:{name:'PRTS '+c.original,url:c.sourceURL,original:c.description},adaptation:'图标为来源单位的原生图鉴头像，不是弹体独立图标；阶级仅为展示建议。原生Attack→projectile绑定已核对，完整粒子与音效仍有缺项。',reviewQuestions:['是否选择此素材进入弹体效果设计？','弹速、命中范围、附带效果与六阶分配均待审。'],icon:clone(c.icon),iconRole:'original-enemy-handbook',iconQualification:'来源单位头像；具体弹体纹理另见素材预览。',origin:'新增敌方素材',stage:'material',material:{preview:c.preview,audio:c.audio,limits:c.limitations,nativeRoots:c.nativeRoots.map(x=>x.asset||x.name||x),sourceLocation:c.sourceLocation},implemented:false,userApproved:false,canOffer:false});}
+assert.equal(new Set(cards.map(x=>x.id)).size,cards.length);assert.equal(cards.length,61);
+for(const c of cards){assert(fs.existsSync(path.join(root,c.icon.path)),c.id+' icon');assert.equal(hash(fs.readFileSync(path.join(root,c.icon.path))),c.icon.sha256);c.balanceStatus='not-playtested';c.cardFingerprint=hash(JSON.stringify(c));}
+for(const c of original.cards){const n=find(c.id);for(const k of ['description','rules','fullDescription','source','adaptation','reviewQuestions'])assert.deepEqual(n[k],c[k],c.id+' preserved '+k);}
+const catalog={schema:1,meta:{id:'HEX-005',version:'review-v1',date:'2026-11-16',status:'review-preview',implemented:false,userReviewed:false,officialGameVersion:'2.0.5',count:cards.length},categories:original.categories,commonRules:['每局最多获得6个海克斯；0、3、6、9、12、15分钟各一次。','盟约、投掷物替换、额外技能、藏品四类；稀有度I–VI。','六阶概率26/22/18/15/11/8为此前调整的待审方案，未实装。','原20卡规则保留；新增17个盟约阶级、12件用户藏品、3件补充藏品和6种敌方弹体。','本页稀有度为MOBA建议；素材候选与负面藏品不自动进入刷新池。','卡框沿用可露希尔原生I–IV普通框、V框和VI框；VI字样为独立排版层，图标不改色。','本页审核记录独立存储，旧HEX001–004与其反馈不被覆盖。'],userCorrections:[{target:'UC04',replaces:'早先误写p3',text:'第4图生还者合约：每击杀一名敌人永久叠加20%血攻。'},{target:'UC05',text:'每5源石锭替换为每5龙门币，未擅自换算500。'},{target:'UC06',text:'自身商店-50%，新增敌店+20%。'},{target:'UC10',text:'只保留单名随机敌方干员、本局永久一种随机排异。'},{target:'UC12',text:'正确友方猎潮骑士，跟随召唤者。'}],inputHashes:Object.fromEntries(inputs.map(p=>[p,hash(fs.readFileSync(path.join(root,p)))])),cards};
+fs.writeFileSync(path.join(dir,'catalog.json'),JSON.stringify(catalog,null,2)+'\n');
+console.log(JSON.stringify({cards:cards.length,counts:Object.fromEntries(['covenant','collectible','projectile','active'].map(k=>[k,cards.filter(c=>c.category===k).length])),nativeIcons:new Set(cards.map(c=>c.icon.path)).size,old20Preserved:true,catalogSHA256:hash(fs.readFileSync(path.join(dir,'catalog.json')))}));

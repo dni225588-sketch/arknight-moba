@@ -1,0 +1,207 @@
+{
+  "schema": 1,
+  "id": "RELEASE-205",
+  "kind": "verified and delivered PC/Android release",
+  "passed": true,
+  "version": "2.0.5",
+  "completedAt": "2026-11-14T12:12:56.490Z",
+  "runtimeSHA256": "6f5011272d8bad4bf8b126de9701612f5f47d5377cbf8dde9f9ee83586181c48",
+  "fingerprint": {
+    "runtimeSHA256": "6f5011272d8bad4bf8b126de9701612f5f47d5377cbf8dde9f9ee83586181c48",
+    "coreSHA256": "0c9d21b0b59134cfbe56c77f265504265bb217b9948b893558023b48570be42e",
+    "configSHA256": "1e7ae15757c9d7fd1a76d09131e2a31fc89807fa2ac192976acd6c47daa9383d",
+    "manifestSHA256": "6637d8de9d1be10956ef9e675290f25b9f3a775f468aa4a9a6b73d2a1bf397b4",
+    "inventorySHA256": "92241a0c588b6c0be2e38685e926dd09f8e47c23ca32d13a341adb11450e19a7",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "talulah202-v1-0c9d21b0b59134cf-1e7ae15757c9d7fd"
+  },
+  "source": {
+    "path": "docs/releases/2.0.5-b1-source.json",
+    "sha256": "8ba4a7416c83fc8dc7d8f889ebbe86e083f9f4f579f78fb86a7945b99c6d6c63"
+  },
+  "inventory": {
+    "path": "docs/releases/2.0.5-b1-files.json",
+    "sha256": "92241a0c588b6c0be2e38685e926dd09f8e47c23ca32d13a341adb11450e19a7"
+  },
+  "acceptance": {
+    "path": "docs/acceptance/2.0.5.json",
+    "sha256": "6c38ce070433450e930940f5f628b722e0544217821a2635a3b0d8e57303a0e7",
+    "status": "approved",
+    "cases": 67
+  },
+  "delivery": {
+    "path": "docs/releases/2.0.5.json",
+    "sha256": "0d64839909a7c16f1f8b9e62744e9aa25383de84d00e28c05dd1aa986f6c0f58"
+  },
+  "directory": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.5",
+  "rootCause": "先前取消V全图视野，但普通canvas wheel处理器仍能把camZoom在0.5–4之间修改。该入口未随之前视野约束一起关闭。",
+  "changes": [
+    "从冻结EMOTE-001 B3构建，完整继承HUD-003 B2、2.0.4 R2与既有性能层；六张原生终端表情进入正式包。",
+    "普通作战/观战视野使用默认2.2，滚轮及浏览器组合缩放、手机pinch不再改变视野；正常开局/resize/复活恢复一致。",
+    "保留相机跟随、自由平移和设备分辨率适配；回放独立缩放工具和显式离线诊断预览保留，不恢复V全图视野。",
+    "Android生成原生层显式setSupportZoom(false)，版本2.0.5/2000500，同签名升级，PC正式2.0.5.0及独立缓存身份。"
+  ],
+  "mergeProof": {
+    "parent": {
+      "path": "docs/releases/EMOTE-001-b3-source.json",
+      "sha256": "8c54b174f8b2f385622c4449e4637dff1bba646a7ab86bd869f3ad03de7e09d1"
+    },
+    "fullRuntimeReverseToParent": true,
+    "serverReverseToParent": true,
+    "authoritativeCoreUnchanged": true,
+    "configIdentityOnlyChanged": true,
+    "mapAndSolidsUnchanged": true,
+    "allExistingAssetsRetained": true,
+    "sourceInputsFrozen": true
+  },
+  "validation": {
+    "reports": {
+      "assembly": {
+        "path": "reports/release205/assembly-b1.json",
+        "sha256": "23d59f8f2ea2d1e391cbc2d31ce0cae6a3641d22d812cf3e70302f2e75942853",
+        "passed": true
+      },
+      "core": {
+        "path": "reports/release205/core-b1.json",
+        "sha256": "13afc83f8ce521b16671e9647939137455df0dcf102c8e7764adb8892e22b350",
+        "passed": true
+      },
+      "network": {
+        "path": "reports/release205/network-b1/report.json",
+        "sha256": "6afe9edbdf55cd45c0013402e4ae73213f4e61d0c72c52c3b8c5138414a3d7db",
+        "passed": true
+      },
+      "emote": {
+        "path": "reports/release205/emote-b1/report.json",
+        "sha256": "31c47cdaba81ebe350db6bb9592d5ad74208b8201b07b53ba54059aa0c6fa586",
+        "passed": true
+      },
+      "hud": {
+        "path": "reports/release205/hud-b1/report.json",
+        "sha256": "cb36b35e17867c06ee5b7f86b6ca143f95ada7e02bb561d7cf902a45627cdb7b",
+        "passed": true
+      },
+      "uiVisual": {
+        "path": "reports/release205/visual-b1.json",
+        "sha256": "6d6f4cdfbf1482f1374260f9373101096a2abff8d7014fb0a134bea22e30177a",
+        "passed": true
+      },
+      "viewSource": {
+        "path": "reports/release205/view-source-b1.json",
+        "sha256": "85d83383c40ac9e148fa95dfbfef46269e5991fefb84760824cc679e0d5af6d9",
+        "passed": true
+      },
+      "viewBrowser": {
+        "path": "reports/release205/view-b1-r2/report.json",
+        "sha256": "ffa046cd5cbc330494b09e3e5116eb877272338a090ad8432edec538a04e52ba",
+        "passed": true
+      },
+      "viewVisual": {
+        "path": "reports/release205/view-b1-r2/visual-review-r2.json",
+        "sha256": "f9c6049043966a96ed3b237e66a8e5eb7c77d05e62da94e4670d1571d9db591f",
+        "passed": true
+      },
+      "nativeSource": {
+        "path": "reports/release205/native-final-source.json",
+        "sha256": "3fc5ef6b1e07c8e026d4ed167aaa2c7b5deed211963ad89b78aae4acf6f1c674",
+        "passed": true
+      },
+      "nativePackages": {
+        "path": "reports/release205/native-packages-b1.json",
+        "sha256": "72d197f5ba8a9005078709a67b9689124829cf98d39348628a3c31e01db69fea",
+        "passed": true
+      },
+      "pcHost": {
+        "path": "reports/release205/native-host-b1/native-host.json",
+        "sha256": "4a22f164c1a5ab1b72ec1fbebe2368366f10680e10a6cdeacd741e8bfa461d5f",
+        "passed": true
+      },
+      "androidIntegrity": {
+        "path": "reports/release205/android-apk-integrity-b1.json",
+        "sha256": "316e0182aea3ba9fa014a1fdd1703ac533598d33041beb01232e1cacefa6b9ab",
+        "passed": true
+      },
+      "packageGate": {
+        "path": "reports/release205/package-gate-b1.json",
+        "sha256": "cc0d2bb000d07d0137089c0c3b942256b91536bc6c5cca3ad9475983d73c89f2",
+        "passed": true
+      },
+      "deliverGate": {
+        "path": "reports/release205/deliver-gate-b1.json",
+        "sha256": "cbb48777abcaa40d27ac5cca77086119301ad723d6a37d953e46c26e899bc0e9",
+        "passed": true
+      }
+    },
+    "coreChecks": 22,
+    "publicLoopbackNetworkChecks": 22,
+    "emoteUIContexts": 8,
+    "hudUIContexts": 12,
+    "uiReviewedImages": 144,
+    "cameraSourceChecks": 17,
+    "cameraBrowserChecks": 50,
+    "cameraContexts": 6,
+    "cameraReviewedImages": 14,
+    "physicalAndroidTested": false,
+    "WANTested": false,
+    "newHardwarePerformanceClaim": false
+  },
+  "previousFailuresPreserved": [
+    {
+      "path": "reports/release205/view-b1/report.json",
+      "sha256": "30aead01d0994f9f89bd3a609a327d03956c0fe9e2199ccc09f81854cf17607a",
+      "passed": false,
+      "reason": "初版view harness最早capture observer的microtask早于后续guard、触摸vector错读z；原失败和harness保留，修正采集为最终defaultPrevented及实际y后r2完整重跑通过，产品字节未改。"
+    },
+    {
+      "path": "reports/release205/native-preparation-failure.json",
+      "sha256": "652b28b6209bf8344e7e219e98bab43a78bbd94900f88cd32ce660d31352ae49",
+      "passed": false,
+      "reason": "首次native准备未完整反向setSupportZoom新增行，保留小型失败目录；修正后native-b2全38原生输入通过，最终源码和签名构建验证另行完成。"
+    }
+  ],
+  "artifacts": {
+    "pc": {
+      "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.5\\灰烬交汇_v2.0.5_PC.zip",
+      "bytes": 432158961,
+      "sha256": "812493135559989b528ff7741dd1f7ca6b9ccb42b96d5d343b2edfd6d3530529",
+      "proof": "reports/release205/pc-build-proof-b1.json",
+      "proofSHA256": "839aadb8ccd8ae5116311d73d97c2bead4ac61daf1c1410414a6bdef1b348304",
+      "nativeVersion": "2.0.5.0"
+    },
+    "android": {
+      "file": "C:\\Users\\20769\\Desktop\\项目\\Arknight MOBA\\灰烬交汇_v2.0.5\\灰烬交汇_v2.0.5_安卓.apk",
+      "bytes": 418976394,
+      "sha256": "411a5eb83dd7d9c09f307df0450442f0885c656a380143df4435600275403361",
+      "proof": "reports/release205/android-apk-integrity-b1.json",
+      "proofSHA256": "316e0182aea3ba9fa014a1fdd1703ac533598d33041beb01232e1cacefa6b9ab",
+      "version": "2.0.5",
+      "versionCode": 2000500,
+      "previousVersionCode": 2000400,
+      "signerSHA256": "23df8679b86458906de5dbe8548ac5f5273550a9ba2dfa456d38bf4033ed184c",
+      "signatureVerified": true,
+      "upgradeContinuityVerified": true,
+      "actualAndroidDeviceTested": false
+    }
+  },
+  "packagesBuilt": true,
+  "delivered": true,
+  "cloudDeployed": false,
+  "githubPushed": false,
+  "cleanupPerformed": false,
+  "preserved": [
+    "旧正式包与历史来源/验收收据",
+    "全部原版小人、干员展示、语音、补充特效/音效和旧地图/碰撞",
+    "HEX-001审核稿继续待用户审核，不实装",
+    "既有CORE-PARITY-001及其他未完成的性能/真机/WAN问题，不宣称已修复"
+  ],
+  "limitations": [
+    "电脑Headless Edge与模拟手机三主题，不是Android真机或硬件性能验收。",
+    "本机HTTP/SSE及延时观战不等于WAN或云端已更新；本轮不部署云端。",
+    "未更改干员素材/语音/音效/地图/碰撞，不宣称重新完成其全量视觉或音频验收。",
+    "回放独立缩放浏览工具保留；正常作战/观战视野固定默认，平移和跟随保留。",
+    "手机选择面板可能暂时覆盖非交互世界标签；确认捕获画面中的自身血蓝条及技能/加点控件避让。",
+    "PC实际原生EXE宿主和包内文件通过；Android实际APK完整性和签名升级检查通过，仍未Android真机安装/渲染验收。"
+  ],
+  "nextAction": "2.0.5已交付；后续维护从2.0.5-b1-source.json续接，不从历史game203或旧204 R2丢失HUD/表情/视野层。云端本轮未更新；部署需单独匹配新指纹/版本并沿部署门禁，HEX继续待审核。"
+}

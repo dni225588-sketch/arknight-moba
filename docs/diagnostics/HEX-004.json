@@ -1,0 +1,422 @@
+{
+  "schema": 1,
+  "id": "HEX-004",
+  "kind": "asset-research-review-ready",
+  "passed": true,
+  "readyForUserReview": true,
+  "implemented": false,
+  "userApproved": false,
+  "createdAt": "2026-11-16T10:14:19.316Z",
+  "subjects": {
+    "art-source/hex004/catalog.json": "04ac015936edf791a44359c38280989aa690d5a8462e47780388321266d01dc9",
+    "art-source/hex004/model-preview.html": "39cdc0d9d148a5ff34f5e891a5b2b4ba7c87f587d0e8625c83943c42d61a7f54",
+    "docs/design/hex-projectile-materials.md": "d4828578285d389b0cdf6d15254dd21cb04f4443f72ebfa44054b8aade1f99e1",
+    "tools/export-hex004-materials.cjs": "4824978d0f5706453bb59f275f9522a9e69ad227a22e1d6be9cab2778af3947a",
+    "tools/render-hex004-model.cjs": "ec1ecf55f4f143448c0ce4947236ad4cb501c43c0c35b3d2c0f8facb286a56a4",
+    "tools/render-hex004-materials.cjs": "1750fcfc6c65a066914130643094732842b459a6f5f56f4d64c1042eda16d06a",
+    "art-source/hex004/enemy/source-manifest.json": "964fe0255009bc89b89c9851387fcdd994872df16228872c2f7bc43f36b8e6c4",
+    "art-source/hex004/operators/native-v2/operator-summary.json": "b0325c67d52adf09b53c4650b77bf594923b5972c3ac1a106e547a394eb4da0b",
+    "art-source/hex004/operators/native-v2/operator-candidates.json": "5ba597840a7589f5574600edf03d74d247294ad36b81b59ff8721c939f9e4e6a",
+    "art-source/hex004/existing/source-links.json": "a4408ef01af0b51fa4123dd52ab6ac62d2d5407105287ed4fc3071e0fc16bd09"
+  },
+  "scope": [
+    {
+      "category": "docs",
+      "targets": [
+        "hex-projectile-materials"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "P01",
+      "name": "托生莲座",
+      "class": "model-adaptation",
+      "priority": 5,
+      "proofs": [
+        {
+          "path": "art-source/hex004/enemy/source-manifest.json",
+          "sha256": "964fe0255009bc89b89c9851387fcdd994872df16228872c2f7bc43f36b8e6c4"
+        },
+        {
+          "path": "art-source/hex004/enemy/animations.json",
+          "sha256": "51f517bee2f766571adda13d8197043acb1d37680fb0256dd540ee3bfc277ffa"
+        }
+      ],
+      "preview": {
+        "path": "art-source/hex004/previews/lotus-move.png",
+        "sha256": "97ccbb00a35ded71d8099b27e612070c3c395b5278e18ab9cd031c9d462b0c5a",
+        "kind": "原生骨骼Move动作渲染",
+        "background": "#162935"
+      },
+      "audio": 0
+    },
+    {
+      "id": "P02",
+      "name": "源石虫酸液",
+      "class": "native-projectile",
+      "priority": 3,
+      "proofs": [
+        {
+          "path": "art-source/hex004/enemy/source-manifest.json",
+          "sha256": "964fe0255009bc89b89c9851387fcdd994872df16228872c2f7bc43f36b8e6c4"
+        },
+        {
+          "path": "art-source/hex004/enemy/acid/original-prefabs.json",
+          "sha256": "5311281ac9f46dc5ad475973dd37ddac069321003e2c709f90aaa1e176e4c485"
+        }
+      ],
+      "preview": {
+        "path": "art-source/hex004/enemy/acid/source-textures-contact.png",
+        "sha256": "a9e8b81c602c1e44a8057ac6321d8d43b79b835f9672ba87d9dff5f012e49faa",
+        "kind": "原始粒子纹理总览，不是成品酸液弹",
+        "background": "#191f2c"
+      },
+      "audio": 2
+    },
+    {
+      "id": "P03",
+      "name": "空弦·箭矢追猎",
+      "class": "native-projectile",
+      "priority": 2,
+      "proofs": [
+        {
+          "path": "art-source/hex004/operators/native-v2/operator-summary.json",
+          "sha256": "b0325c67d52adf09b53c4650b77bf594923b5972c3ac1a106e547a394eb4da0b"
+        },
+        {
+          "path": "art-source/hex004/operators/native-v2/archet/effects-prefab-graph.json",
+          "bytes": 1117671,
+          "sha256": "b1be7b16f5246bd1103d0706354d6655268053d3c4b342e7ca885d94e9583463"
+        },
+        {
+          "path": "art-source/hex004/operators/native-v2/archet/projectile-prefab-graph.json",
+          "bytes": 39756,
+          "sha256": "8dba81a37f746ea3b38e6c6679dc2bb3e2d9328c847edda3f9b326a2ad5cdc43"
+        }
+      ],
+      "preview": {
+        "path": "art-source/hex004/operators/native-v2/archet/textures/archet_01---3742956587324753874.png",
+        "sha256": "81b0511ba98ff16fc1bcaceadf5c9e8b5f04bad949dfe9d2546d717778932d35",
+        "kind": "原始archet_01纹理，需组合网格/粒子材质",
+        "background": "#172739"
+      },
+      "audio": 3
+    },
+    {
+      "id": "P04",
+      "name": "白雪·凝武飞镖",
+      "class": "native-projectile",
+      "priority": 1,
+      "proofs": [
+        {
+          "path": "art-source/hex004/operators/native-v2/operator-summary.json",
+          "sha256": "b0325c67d52adf09b53c4650b77bf594923b5972c3ac1a106e547a394eb4da0b"
+        },
+        {
+          "path": "art-source/hex004/operators/native-v2/yuki/effects-prefab-graph.json",
+          "bytes": 1194496,
+          "sha256": "7c3e2d9fe66b9b0efdbbf8ae259cac61d050abffa868739527160a0cdf64e34e"
+        },
+        {
+          "path": "art-source/hex004/operators/native-v2/yuki/projectile-prefab-graph.json",
+          "bytes": 35470,
+          "sha256": "db94770bf0949ba419a53cb47802fa92fba0fb123bdd1be921ed91782885675f"
+        }
+      ],
+      "preview": {
+        "path": "art-source/hex004/operators/native-v2/yuki/textures/huixuanbiao_02--979183509147053550.png",
+        "sha256": "181eb6aca72889aa7b74f3c3e5195e11034b2cc29b400dd1f1f46c1da2709d82",
+        "kind": "原生huixuanbiao_02旋刃纹理，非完整粒子录像",
+        "background": "#aebcc4"
+      },
+      "audio": 3
+    },
+    {
+      "id": "P05",
+      "name": "伊桑·悠悠球",
+      "class": "weapon-adaptation",
+      "priority": 6,
+      "proofs": [
+        {
+          "path": "art-source/hex004/operators/native-v2/operator-summary.json",
+          "sha256": "b0325c67d52adf09b53c4650b77bf594923b5972c3ac1a106e547a394eb4da0b"
+        },
+        {
+          "path": "art-source/hex004/operators/native-v2/ethan/effects-prefab-graph.json",
+          "bytes": 1257027,
+          "sha256": "dc9cd2e965a6d9c7bb4522d1cedb8965acb616e94e0d567d2965742cd8ecc0fc"
+        },
+        {
+          "path": "art-source/hex004/operators/native-v2/ethan/yoyo-atlas-parts.json",
+          "sha256": "c2335c8848edd3230dfbe8fb0e408e4565cd458b97fd36703b3e1360655381fc"
+        }
+      ],
+      "preview": {
+        "path": "art-source/hex004/operators/native-v2/ethan/yoyo-C_Yoyo_A.png",
+        "sha256": "57a5c0cb1e778dedc277e3c789049402a6ed64af9ec877fb737e61fdb94001d3",
+        "kind": "原角色atlas悠悠球部件，原生29×29",
+        "background": "#ccd5d9"
+      },
+      "audio": 4
+    },
+    {
+      "id": "P06",
+      "name": "刻俄柏·飞斧",
+      "class": "existing-runtime",
+      "priority": 4,
+      "proofs": [
+        {
+          "path": "art-source/hex004/existing/source-links.json",
+          "sha256": "a4408ef01af0b51fa4123dd52ab6ac62d2d5407105287ed4fc3071e0fc16bd09"
+        },
+        {
+          "path": "art-source/vfx194/ranged/ceobe/projectile-placement-source.json",
+          "sha256": "4e0e28d4aec0a930762ee735cccb96915f4243f5e50f19041cab5c6d644eef0e"
+        }
+      ],
+      "preview": {
+        "source": ".local/release205/game-b1/assets/29f4fdd2a4a5f34cc4a632e8502f4070a3aae2a49be22a84cb52a8aea554b91a.png",
+        "path": "art-source/hex004/existing/ceobe-axe.png",
+        "bytes": 21498,
+        "sha256": "29f4fdd2a4a5f34cc4a632e8502f4070a3aae2a49be22a84cb52a8aea554b91a",
+        "role": "existing MOBA exported sprite, not complete native particle rendering",
+        "kind": "现有MOBA导出的飞斧Sprite，不是完整粒子效果",
+        "background": "#aebcc4"
+      },
+      "audio": 2
+    },
+    {
+      "id": "P07",
+      "name": "澄闪·蓝白电光",
+      "class": "existing-runtime",
+      "priority": 7,
+      "proofs": [
+        {
+          "path": "art-source/hex004/existing/source-links.json",
+          "sha256": "a4408ef01af0b51fa4123dd52ab6ac62d2d5407105287ed4fc3071e0fc16bd09"
+        },
+        {
+          "path": "art-source/vfx194/ranged/bound-native-source.json",
+          "sha256": "08834a0e6d667dbade03364aadd49a7e36f73b2ab7f00c72f210675792edff71"
+        }
+      ],
+      "preview": {
+        "source": ".local/release205/game-b1/assets/8977d2755647f45c8ff3c328b3b5a0200efd6664034517f2530f86587dedb683.png",
+        "path": "art-source/hex004/existing/goldenglow-core.png",
+        "bytes": 40310,
+        "sha256": "8977d2755647f45c8ff3c328b3b5a0200efd6664034517f2530f86587dedb683",
+        "role": "existing MOBA exported sprite, not complete native particle rendering",
+        "kind": "现有MOBA电光核心Sprite，非完整原生粒子",
+        "background": "#192c42"
+      },
+      "audio": 2
+    },
+    {
+      "id": "P08",
+      "name": "艾雅法拉·夏日水球",
+      "class": "existing-runtime",
+      "priority": 8,
+      "proofs": [
+        {
+          "path": "art-source/hex004/existing/source-links.json",
+          "sha256": "a4408ef01af0b51fa4123dd52ab6ac62d2d5407105287ed4fc3071e0fc16bd09"
+        },
+        {
+          "path": "art-source/vfx194/ranged/eyja/native-assets.json",
+          "sha256": "7adc9b7562417be8590cd646af1345f8255d9a493b36180c6e8ba337fa765dad"
+        },
+        {
+          "path": "art-source/vfx194/ranged/eyja/phase-mapping.json",
+          "sha256": "d203f847d6a77962b456e95f434c638ed16502ee7c8083b070e2fed4306a839c"
+        }
+      ],
+      "preview": {
+        "source": "art-source/vfx194/ranged/eyja/textures/fdbc9ffa8fb5847c09820cbf9c867133ba874bade99ed17e2fdb26b5fa4e214a.png",
+        "path": "art-source/hex004/existing/eyja-water-component.png",
+        "bytes": 25633,
+        "sha256": "fdbc9ffa8fb5847c09820cbf9c867133ba874bade99ed17e2fdb26b5fa4e214a",
+        "role": "original particle texture component, not assembled water projectile",
+        "kind": "原始water_32水泡图集，非成品水球截图",
+        "background": "#193246"
+      },
+      "audio": 0
+    }
+  ],
+  "sourceWebReferences": [
+    {
+      "url": "https://prts.wiki/w/托生莲座",
+      "claim": "原作是不进行普通攻击的飞行接驳单位。",
+      "consulted": "2026-11-16",
+      "qualification": "PRTS交叉核对原作身份/机制；本地原包与对象证明具体资源，不以网页推断已实装。"
+    },
+    {
+      "url": "https://prts.wiki/w/酸液源石虫",
+      "claim": "原作是远程攻击敌人，命中带腐蚀防御效果。",
+      "consulted": "2026-11-16",
+      "qualification": "PRTS交叉核对原作身份/机制；本地原包与对象证明具体资源，不以网页推断已实装。"
+    },
+    {
+      "url": "https://prts.wiki/w/空弦#技能",
+      "claim": "原作S2箭矢会向未选过的邻近敌人弹射。",
+      "consulted": "2026-11-16",
+      "qualification": "PRTS交叉核对原作身份/机制；本地原包与对象证明具体资源，不以网页推断已实装。"
+    },
+    {
+      "url": "https://prts.wiki/w/白雪#技能",
+      "claim": "原作S2以回旋大飞镖改变攻击，附带减速和持续法伤。",
+      "consulted": "2026-11-16",
+      "qualification": "PRTS交叉核对原作身份/机制；本地原包与对象证明具体资源，不以网页推断已实装。"
+    },
+    {
+      "url": "https://prts.wiki/w/伊桑",
+      "claim": "原作是范围攻击；悠悠球武器与缠绕意象可借用。",
+      "consulted": "2026-11-16",
+      "qualification": "PRTS交叉核对原作身份/机制；本地原包与对象证明具体资源，不以网页推断已实装。"
+    },
+    {
+      "url": "https://prts.wiki/w/刻俄柏",
+      "claim": "借用其投掷武器视觉；不随图元附赠原技能控制效果。",
+      "consulted": "2026-11-16",
+      "qualification": "PRTS交叉核对原作身份/机制；本地原包与对象证明具体资源，不以网页推断已实装。"
+    },
+    {
+      "url": "https://prts.wiki/w/澄闪",
+      "claim": "原作有浮游单元；把电光改为普攻弹体是MOBA适配。",
+      "consulted": "2026-11-16",
+      "qualification": "PRTS交叉核对原作身份/机制；本地原包与对象证明具体资源，不以网页推断已实装。"
+    },
+    {
+      "url": "https://prts.wiki/w/艾雅法拉",
+      "claim": "来源为艾雅法拉夏日皮肤，不是纯烬艾雅法拉。",
+      "consulted": "2026-11-16",
+      "qualification": "PRTS交叉核对原作身份/机制；本地原包与对象证明具体资源，不以网页推断已实装。"
+    }
+  ],
+  "checks": [
+    {
+      "name": "8组实物来源/对象/依赖与哈希已记录",
+      "passed": true
+    },
+    {
+      "name": "莲座原生Move骨骼渲染并明确非原生攻击弹体",
+      "passed": true
+    },
+    {
+      "name": "酸液/空弦/白雪独立弹体与飞行/命中参数找到",
+      "passed": true
+    },
+    {
+      "name": "悠悠球29x29原生部件与返程缺口分开记录",
+      "passed": true
+    },
+    {
+      "name": "新增飞斧/电光/水泡的运行图元与原生粒子边界明确",
+      "passed": true
+    },
+    {
+      "name": "16段关联声音可访问并加载媒体元数据，不宣称已试听",
+      "passed": true
+    },
+    {
+      "name": "电脑/模拟手机8图、3/2/3筛选、放大和莲座GIF通过",
+      "passed": true
+    },
+    {
+      "name": "62个选件文件逐个复制哈希一致，合计7.66MiB",
+      "passed": true
+    },
+    {
+      "name": "原20卡片和17阶盟约提案哈希保持",
+      "passed": true
+    }
+  ],
+  "evidence": [
+    {
+      "path": "reports/hex004/export-final-v2.json",
+      "sha256": "13ae2f98923eaa1897b9740478540f570b01d04a3aa1a8cbb2286025315ae226",
+      "kind": "report"
+    },
+    {
+      "path": "reports/hex004/material-review-final-v2/report.json",
+      "sha256": "88e04aa21fb5e9f309956e48837b22203c7c86c2b92dc581d7cb1d9117940256",
+      "kind": "report"
+    },
+    {
+      "path": "reports/hex004/model-render-v1/report.json",
+      "sha256": "edaf0d6a7482d94298f19beb710dffe98d300ca83df96bb98fb42c0b385d2582",
+      "kind": "report"
+    }
+  ],
+  "review": {
+    "reviewer": "Codex primary agent",
+    "method": "view_image审看最终电脑8项总览、手机莲座动作弹窗，以及原始莲座骨骼静帧和选用图元；子代理独立核对新增3组来源",
+    "status": "passed",
+    "scope": "素材审核页与原生骨骼/纹理预览，非Unity粒子最终画面或游戏验收",
+    "images": [
+      {
+        "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯弹体素材_审核稿_v2\\弹体素材总览.png",
+        "sha256": "e0ea93a463257bce03f14555fb398392419b5b145bf7988bd77ecfcb4025ddf9",
+        "bytes": 201559,
+        "role": "pc-overview"
+      },
+      {
+        "path": "D:\\CodexBuild\\ark-moba-sync197\\reports\\hex004\\material-review-final-v2\\pc-lotus-motion.png",
+        "sha256": "7c6cc23b90076fe8c9796811a1f8cbc35ca8bb06f4a56f495aca4debc188882f",
+        "bytes": 243810,
+        "role": "pc-original-model-motion"
+      },
+      {
+        "path": "D:\\CodexBuild\\ark-moba-sync197\\reports\\hex004\\material-review-final-v2\\mobile-overview.png",
+        "sha256": "d6ab89d2ff419414fc45b06da1c006cc1a83624ffa2a8de191ef9137e5f9fc6a",
+        "bytes": 241345,
+        "role": "mobile-simulated-overview"
+      },
+      {
+        "path": "D:\\CodexBuild\\ark-moba-sync197\\reports\\hex004\\material-review-final-v2\\mobile-simulated-lotus-motion.png",
+        "sha256": "73ae0209862957f01ee9cfa527bd86245bc8b49f84194ccece6de8526cac97de",
+        "bytes": 83610,
+        "role": "mobile-simulated-original-model-motion"
+      }
+    ],
+    "modelImage": {
+      "path": "art-source/hex004/previews/lotus-move.png",
+      "sha256": "97ccbb00a35ded71d8099b27e612070c3c395b5278e18ab9cd031c9d462b0c5a"
+    }
+  },
+  "artifacts": {
+    "directory": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯弹体素材_审核稿_v2",
+    "html": {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯弹体素材_审核稿_v2\\弹体素材_审核.html",
+      "sha256": "7b91afb38abb58391f7b1fc28c18194a00d760a9e0e007b13248a2fca2e67923"
+    },
+    "contactSheet": {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯弹体素材_审核稿_v2\\弹体素材总览.png",
+      "sha256": "e0ea93a463257bce03f14555fb398392419b5b145bf7988bd77ecfcb4025ddf9"
+    },
+    "inventory": {
+      "path": "C:\\Users\\20769\\Documents\\Codex\\output\\海克斯弹体素材_审核稿_v2\\选件文件库存.json",
+      "sha256": "8c5cb84068953a9233c86c92a145741de587e1bfc480794f2f0fe245b0706460"
+    },
+    "selectedFiles": 62,
+    "selectedBytes": 8032103,
+    "soundClips": 16
+  },
+  "audioListened": false,
+  "fullNativeParticleRender": false,
+  "gameChanged": false,
+  "packagesBuilt": false,
+  "cloudDeployed": false,
+  "githubPushed": false,
+  "limitations": [
+    "没有把这些素材注册到海克斯或正式游戏。",
+    "现有运行Sprite与原版完整粒子效果分开标注。",
+    "不因找到素材就批准伤害、护盾、弹射或减防规则。",
+    "本轮只提取小量选件，未复制完整AB包或构建新安装包。",
+    "Desktop headless Edge and simulated mobile, not game or physical-device acceptance.",
+    "Audio metadata loading proves valid accessible media, not audition or cue timing.",
+    "Original component previews and existing runtime sprites do not establish full native particle rendering.",
+    "有效干员提取目录为operators/native-v2；首轮partial仅保留，不随选件包复制。",
+    "莲座无原生射击/命中音效记录，夏日水球声音未核对。"
+  ]
+}

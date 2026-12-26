@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "performance205",
+  "label": "持续帧性能审核预览 · 未正式发布",
+  "baseVersion": "2.0.3",
+  "gameVersion": "2.0.3",
+  "gameBuild": "ark-moba-release-203",
+  "formalRelease": false,
+  "nodeMajor": 22,
+  "baselineSource": "docs/releases/2.0.4-preview-source.json",
+  "baselineInventory": "docs/releases/2.0.4-preview-files.json",
+  "baselineSourceSHA256": "9cffc9b6b797af9d12f47d7c8ae5ad189076f8dfbe925fe2f9824bf2b36b75a6",
+  "baselineInventorySHA256": "593e919ffe01d37354537bba007b39125bc64409d8d539c35644cd76726f1b2c",
+  "baselineRuntimeSHA256": "4a70df0da856e8fcc43fd581b82db24525f55a2843734b381b24f68109b42f55",
+  "defaultGame": ".local/performance205/game",
+  "previewRoot": ".local/performance205",
+  "sourceReceipt": "docs/releases/2.0.5-preview-source.json",
+  "fileInventory": "docs/releases/2.0.5-preview-files.json",
+  "buildReport": "reports/performance205/build.json",
+  "defaultPort": 19008,
+  "layers": [
+    "art-source/performance205/foreground.cjs",
+    "art-source/performance205/replay.cjs",
+    "art-source/performance205/separation.cjs"
+  ],
+  "tests": [
+    "art-source/performance205/foreground.test.cjs",
+    "art-source/performance205/replay.test.cjs",
+    "art-source/performance205/separation.test.cjs"
+  ],
+  "unchanged": [
+    "combat rules and authoritative server core (client replay and equivalent collision broadphase only optimized)",
+    "server and protocol",
+    "configuration and balance",
+    "map and collisions",
+    "existing art, effects and audio",
+    "B6 input, material preparation and GPU ownership cleanup",
+    "inherited presentation overlays"
+  ]
+}

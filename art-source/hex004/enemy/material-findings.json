@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "HEX-004-ENEMY",
+  "kind": "material-sourcing-not-game-integration",
+  "manifest": {
+    "path": "art-source/hex004/enemy/source-manifest.json",
+    "sha256": "964fe0255009bc89b89c9851387fcdd994872df16228872c2f7bc43f36b8e6c4"
+  },
+  "recommended": [
+    {
+      "id": "P01",
+      "label": "托生莲座",
+      "readiness": "original-Spine-model-extracted",
+      "previewUse": "Render Idle/Move using Spine3.8; original RGBA atlas works directly.",
+      "assets": "art-source/hex004/enemy/models/lotus/enemy_2090_skzjbc.{skel,atlas,png}",
+      "reason": "Distinctive small moving carrier, suitable for a rare alternate projectile after adapting scale/facing/movement.",
+      "limits": [
+        "No original basic attack/shot/hit audio established.",
+        "Do not spawn original enemy AI or carry/transport logic.",
+        "Its Move is a looping model animation, not a source attack projectile."
+      ]
+    },
+    {
+      "id": "P02",
+      "label": "源石虫酸液",
+      "readiness": "original-projectile-trail-hit-and-audio-extracted",
+      "previewUse": "Original five particle textures are separately visible; full Unity particle result has not been reconstructed.",
+      "assets": "art-source/hex004/enemy/acid",
+      "reason": "Actual independent projectile already binds flight effect and hit effect, with exact original attack/impact WAVs.",
+      "limits": [
+        "Source texture sheet is not final projectile footage.",
+        "The enemy model requires split-alpha shader handling if previewed, not the projectile itself.",
+        "Armor reduction/rate/counts are game rules, not implied by reusing a graphic."
+      ]
+    }
+  ],
+  "audioListened": false,
+  "actualParticleRender": false,
+  "gameWrites": false,
+  "bytesTotal": 1930770
+}

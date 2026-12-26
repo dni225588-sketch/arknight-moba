@@ -1,0 +1,1933 @@
+{
+  "schema": 1,
+  "id": "RELEASE-2520",
+  "version": "2.5.2",
+  "status": "approved",
+  "scope": [
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "theresis"
+      ],
+      "requirements": [
+        "REL252-01"
+      ]
+    },
+    {
+      "category": "ui-layout",
+      "targets": [
+        "fullscreen"
+      ],
+      "requirements": [
+        "REL252-02"
+      ]
+    },
+    {
+      "category": "platform",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "requirements": [
+        "REL252-03",
+        "REL252-04"
+      ]
+    }
+  ],
+  "rules": {
+    "workflowSHA256": "9a9dadb97a9331cda2abc6af98186cfafef7d185cebe9a370be26b293f186eb5",
+    "presentationSHA256": "3072a3a290e381b141e015549405004f64d6e96614cd573c09686729c47f4eca",
+    "templatesSHA256": "ae74c110e3f295776f24fcc7dcdc1269dfa9bb1038ce0f8d24e2d29a5d7b5337"
+  },
+  "fingerprint": {
+    "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365",
+    "coreSHA256": "47f7fa8ba07f5f66d86eb91498e04c8fa5f3c52caee406ca4483beece56fb7bd",
+    "configSHA256": "25a93be404d2a764d70047bd5dd082f8be3e43a7c55392c946b2f4a96219361a",
+    "manifestSHA256": "9d0bd61e7abc13293bc414473a907349280854de913864b8651267010e59eabd",
+    "inventorySHA256": "6ea5f41d8ec6e2e615ebbeae995479d9d71234bc343285c29a8bc62b3dc3f8da",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "op250-v1-47f7fa8ba07f5f66-25a93be404d2a764"
+  },
+  "cases": [
+    {
+      "id": "vfx-audio/theresis/cast/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "cast",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "pc"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/fx/pc/report.json",
+          "kind": "report",
+          "sha256": "cbfa3451481743d15e3fa34bcd04a5accf52f00e99bd345f959a7c983f547a47",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/pc/attack-windup.png",
+          "kind": "image",
+          "sha256": "9a6f029c121ddc30fe0fd446f7ea3d8eb73763608c6fab88eac32ab3e816badb",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/pc/left-cast.png",
+          "kind": "image",
+          "sha256": "5916a311e7e62fbd1825941646d5331954402444939925347f1ae88db216792e",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/pc/right-cast.png",
+          "kind": "image",
+          "sha256": "0d8c14c9372fda875d8b0317bdde757d9a3798b528976840fdee8d0be2385f47",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/qa-review.json",
+          "kind": "report",
+          "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看电脑和模拟手机起手、触及点、左右飞行、分身及结束画面。普攻弧线与剑身向目标衔接。电脑八个方向的剑弧朝向与瞄准和命中位置一致，草内隐匿，结束后无残留。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis/cast/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "cast",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/fx/mobile/report.json",
+          "kind": "report",
+          "sha256": "6f29a8f06bd12856951ff883c82fea3fa31e3c934a3d6603be1e2a9e51a122c1",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/mobile/attack-windup.png",
+          "kind": "image",
+          "sha256": "e87e3ba5536b9d7c78684d6e86a952f738c0c35ac7370043cac78d6a3dd7b272",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/mobile/left-cast.png",
+          "kind": "image",
+          "sha256": "22e745f4da1204538bb973c241bb54d42dc4f0a15af1c11b72cb8d948fa15dc0",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/mobile/right-cast.png",
+          "kind": "image",
+          "sha256": "7f2feae75e17621611e1acff96158bd7bf91469e1e0472b55e9618f5b320b6a7",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/qa-review.json",
+          "kind": "report",
+          "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看电脑和模拟手机起手、触及点、左右飞行、分身及结束画面。普攻弧线与剑身向目标衔接。电脑八个方向的剑弧朝向与瞄准和命中位置一致，草内隐匿，结束后无残留。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis/travel/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "travel",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "pc"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/fx/pc/report.json",
+          "kind": "report",
+          "sha256": "cbfa3451481743d15e3fa34bcd04a5accf52f00e99bd345f959a7c983f547a47",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/pc/left.png",
+          "kind": "image",
+          "sha256": "c67ba903fcac7cae2d858cf068ef00a97834889b40a15133ae624ea327ea78f4",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/pc/right.png",
+          "kind": "image",
+          "sha256": "b8e87b7f7a44d0f2f31947b3b2b7c6681200722490c3bb740fb98e3df0de0290",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/pc/shades-left.png",
+          "kind": "image",
+          "sha256": "33504036ac94209edd9e22e39b3e210d1d0b07f7422d94dd6d20707581e126f2",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/direction/directions.json",
+          "kind": "report",
+          "sha256": "1385af9343fd438022dc2fdd96b5c4f7952e902bb3dc577edff750403c1f44e3",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/direction/特雷西斯Q_八向试射.png",
+          "kind": "image",
+          "sha256": "3c2d78f703e8aa22bfe5c69db6e6b6424c249facfa5327ca10c2bc65ed50e050",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/direction/特雷西斯Q_八向命中.png",
+          "kind": "image",
+          "sha256": "4e9d2ac46d51bd3c005cf787174958c21cf25b26568ee45947dd664aefbe347f",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/qa-review.json",
+          "kind": "report",
+          "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看电脑和模拟手机起手、触及点、左右飞行、分身及结束画面。普攻弧线与剑身向目标衔接。电脑八个方向的剑弧朝向与瞄准和命中位置一致，草内隐匿，结束后无残留。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis/travel/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "travel",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/fx/mobile/report.json",
+          "kind": "report",
+          "sha256": "6f29a8f06bd12856951ff883c82fea3fa31e3c934a3d6603be1e2a9e51a122c1",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/mobile/left.png",
+          "kind": "image",
+          "sha256": "e7d3cfbc695e9f7d87d85b71caa99e5eacee38279f9cc664e8b791b3049481f7",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/mobile/right.png",
+          "kind": "image",
+          "sha256": "b3f4cc321cdb459d3d29a0b1701356422823f554bf4e7d4174627d5482dca136",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/mobile/shades-left.png",
+          "kind": "image",
+          "sha256": "11b874475c3921392d392ae6c6090e67fd2b0a2f9c3b3996462067207646d994",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/qa-review.json",
+          "kind": "report",
+          "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看电脑和模拟手机起手、触及点、左右飞行、分身及结束画面。普攻弧线与剑身向目标衔接。电脑八个方向的剑弧朝向与瞄准和命中位置一致，草内隐匿，结束后无残留。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis/impact/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "impact",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "pc"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/fx/pc/report.json",
+          "kind": "report",
+          "sha256": "cbfa3451481743d15e3fa34bcd04a5accf52f00e99bd345f959a7c983f547a47",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/pc/attack.png",
+          "kind": "image",
+          "sha256": "1b1ca94d6f846bb539777b2a4819c6f0b8fe5a5d577d63cbfe5e22d94c476a04",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/pc/right-hit.png",
+          "kind": "image",
+          "sha256": "89142f05c765768427671ca3b0acb1a84c501a582ca2a14bd069680c16021d12",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/pc/left-hit.png",
+          "kind": "image",
+          "sha256": "b3e930ff3b4a300464ea9a76c0a26baa7b3cc67e3450fc6a8548caa26f658abe",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/pc/shades-left-hit.png",
+          "kind": "image",
+          "sha256": "d89803aa7e31d1ec4aedb794accf80e0e03724c7a8eaf64e0aba3fcf385d3c98",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/direction/directions.json",
+          "kind": "report",
+          "sha256": "1385af9343fd438022dc2fdd96b5c4f7952e902bb3dc577edff750403c1f44e3",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/direction/特雷西斯Q_八向试射.png",
+          "kind": "image",
+          "sha256": "3c2d78f703e8aa22bfe5c69db6e6b6424c249facfa5327ca10c2bc65ed50e050",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/direction/特雷西斯Q_八向命中.png",
+          "kind": "image",
+          "sha256": "4e9d2ac46d51bd3c005cf787174958c21cf25b26568ee45947dd664aefbe347f",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/qa-review.json",
+          "kind": "report",
+          "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看电脑和模拟手机起手、触及点、左右飞行、分身及结束画面。普攻弧线与剑身向目标衔接。电脑八个方向的剑弧朝向与瞄准和命中位置一致，草内隐匿，结束后无残留。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis/impact/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "impact",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/fx/mobile/report.json",
+          "kind": "report",
+          "sha256": "6f29a8f06bd12856951ff883c82fea3fa31e3c934a3d6603be1e2a9e51a122c1",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/mobile/attack.png",
+          "kind": "image",
+          "sha256": "6d8ceea5c387da8f05c09a3168ee29ceb90ed8ecc8b095cdff97397932ece1b2",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/mobile/right-hit.png",
+          "kind": "image",
+          "sha256": "26ff2a9f3e0b24b615f29f4b1dac7bf2a844ecd54405b6c21f595af6c5cdae45",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/mobile/left-hit.png",
+          "kind": "image",
+          "sha256": "4e542c9e540e1a8db525e1025553695cdfce0575888546ef1fcaa86183f452e6",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/mobile/shades-left-hit.png",
+          "kind": "image",
+          "sha256": "961e3baf619e1845e8511966cac382368cde996964dcbcba56fe3d235a8dee6a",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/qa-review.json",
+          "kind": "report",
+          "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看电脑和模拟手机起手、触及点、左右飞行、分身及结束画面。普攻弧线与剑身向目标衔接。电脑八个方向的剑弧朝向与瞄准和命中位置一致，草内隐匿，结束后无残留。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis/range-alignment/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "range-alignment",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "pc"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/fx/pc/report.json",
+          "kind": "report",
+          "sha256": "cbfa3451481743d15e3fa34bcd04a5accf52f00e99bd345f959a7c983f547a47",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/pc/left-indicator.png",
+          "kind": "image",
+          "sha256": "cc03cf88e1be626124ddb3ddd3a188327abe84e07f60da02799f997b715ad5e3",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/pc/right-indicator.png",
+          "kind": "image",
+          "sha256": "76fd906a1b0d58b67ffc6e5a0f9c56850840aa2aeb2f2b8a86a486966d531d22",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/pc/left.png",
+          "kind": "image",
+          "sha256": "c67ba903fcac7cae2d858cf068ef00a97834889b40a15133ae624ea327ea78f4",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/pc/right.png",
+          "kind": "image",
+          "sha256": "b8e87b7f7a44d0f2f31947b3b2b7c6681200722490c3bb740fb98e3df0de0290",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/direction/directions.json",
+          "kind": "report",
+          "sha256": "1385af9343fd438022dc2fdd96b5c4f7952e902bb3dc577edff750403c1f44e3",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/direction/特雷西斯Q_八向试射.png",
+          "kind": "image",
+          "sha256": "3c2d78f703e8aa22bfe5c69db6e6b6424c249facfa5327ca10c2bc65ed50e050",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/direction/特雷西斯Q_八向命中.png",
+          "kind": "image",
+          "sha256": "4e9d2ac46d51bd3c005cf787174958c21cf25b26568ee45947dd664aefbe347f",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/qa-review.json",
+          "kind": "report",
+          "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看电脑和模拟手机起手、触及点、左右飞行、分身及结束画面。普攻弧线与剑身向目标衔接。电脑八个方向的剑弧朝向与瞄准和命中位置一致，草内隐匿，结束后无残留。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis/range-alignment/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "range-alignment",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/fx/mobile/report.json",
+          "kind": "report",
+          "sha256": "6f29a8f06bd12856951ff883c82fea3fa31e3c934a3d6603be1e2a9e51a122c1",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/mobile/left-indicator.png",
+          "kind": "image",
+          "sha256": "28f3dde2210278d44c967af1445fe920365dd70bb365412df5fa969039c7213d",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/mobile/right-indicator.png",
+          "kind": "image",
+          "sha256": "09d405ba7050162eb1485f1d0a10e612f6fb7dc2f50f6fac53108d7f7311022a",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/mobile/left.png",
+          "kind": "image",
+          "sha256": "e7d3cfbc695e9f7d87d85b71caa99e5eacee38279f9cc664e8b791b3049481f7",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/mobile/right.png",
+          "kind": "image",
+          "sha256": "b3f4cc321cdb459d3d29a0b1701356422823f554bf4e7d4174627d5482dca136",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/qa-review.json",
+          "kind": "report",
+          "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "审看电脑和模拟手机起手、触及点、左右飞行、分身及结束画面。普攻弧线与剑身向目标衔接。电脑八个方向的剑弧朝向与瞄准和命中位置一致，草内隐匿，结束后无残留。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis/audio/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "audio",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "pc"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/fx/pc/report.json",
+          "kind": "report",
+          "sha256": "cbfa3451481743d15e3fa34bcd04a5accf52f00e99bd345f959a7c983f547a47",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/pc/review.wav",
+          "kind": "audio",
+          "sha256": "cecd281b00b5707ac195267fb1b6cbd266224c65ac994c63a51e45b66ba29f8e",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/qa-review.json",
+          "kind": "report",
+          "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "audio",
+        "note": "实听双端 Web Audio 按实际触发时序和增益重混的录音。挥剑、接触、Q 重击和分身声音可辨，触控按钮反馈保留，无局内台词或削波。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis/audio/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "audio",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/fx/mobile/report.json",
+          "kind": "report",
+          "sha256": "6f29a8f06bd12856951ff883c82fea3fa31e3c934a3d6603be1e2a9e51a122c1",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/mobile/review.wav",
+          "kind": "audio",
+          "sha256": "50d75fef8d87af2a591fdef1019b3b9ecb737ca213728c6bfe78a77d49273afc",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/qa-review.json",
+          "kind": "report",
+          "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "audio",
+        "note": "实听双端 Web Audio 按实际触发时序和增益重混的录音。挥剑、接触、Q 重击和分身声音可辨，触控按钮反馈保留，无局内台词或削波。"
+      }
+    },
+    {
+      "id": "vfx-audio/theresis/cleanup/pc/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "cleanup",
+      "device": "pc",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "pc"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/fx/pc/report.json",
+          "kind": "report",
+          "sha256": "cbfa3451481743d15e3fa34bcd04a5accf52f00e99bd345f959a7c983f547a47",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/pc/cleanup.png",
+          "kind": "image",
+          "sha256": "4e04fabc87ca843935d040795a8bdeb9e4250a7369588f6e12dd162e10967765",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/pc/outside.png",
+          "kind": "image",
+          "sha256": "e2f7b89f5d4110dab041027939cc73a11af26526d5f95d3f6df1424e6c15eabb",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/pc/hidden.png",
+          "kind": "image",
+          "sha256": "cbd68db6a970b81514e8c856fa23850e418ca7412533dfd427bdb8f230366bb1",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/pc/revealed.png",
+          "kind": "image",
+          "sha256": "bd796c348c905031fd0ff45aade54d675e1ce2ffcffc8038c2c7285d9d8e9895",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ]
+    },
+    {
+      "id": "vfx-audio/theresis/cleanup/mobile-simulated/default",
+      "category": "vfx-audio",
+      "target": "theresis",
+      "surface": "cleanup",
+      "device": "mobile-simulated",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/fx/mobile/report.json",
+          "kind": "report",
+          "sha256": "6f29a8f06bd12856951ff883c82fea3fa31e3c934a3d6603be1e2a9e51a122c1",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/mobile/cleanup.png",
+          "kind": "image",
+          "sha256": "9968662973bfde0de01f07bfc48ed85fa969e89d48f25c3fc0de9f93cc4ad913",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/mobile/outside.png",
+          "kind": "image",
+          "sha256": "d9ed4d1a041f491492a7ae40a83c2d07c869d5ba0b1ff301c4843b63c2242c32",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/mobile/hidden.png",
+          "kind": "image",
+          "sha256": "00c0db06e1b3474e059714b382fe1678f92b9867decf7bde37a40a2559ea780a",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/fx/mobile/revealed.png",
+          "kind": "image",
+          "sha256": "4fd37bb8a8d4850cf546632000e870a77107cd617994097a833915d04495a59c",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/fullscreen/normal-entry/pc/prts",
+      "category": "ui-layout",
+      "target": "fullscreen",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "environment": {
+        "device": "pc"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/screen/b1.json",
+          "kind": "report",
+          "sha256": "ecb0009ab85e24854238a33cdcdf91046be31a84def46bc280f4b0c58e732f18",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-prts-switch-entry.png",
+          "kind": "image",
+          "sha256": "5db756c632efffbd31cf4b49823c6ec9f84f9b869cc90b6db549a3061342707a",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-prts-switch-loading.png",
+          "kind": "image",
+          "sha256": "239e3642d6664f12270a481250c3b110d487e75f9fffc6db9f4d095e69fdd69a",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-prts-switch-deployment.png",
+          "kind": "image",
+          "sha256": "2eb9a4bebf5452b37fbf3920edb4515ee6fd25d353c022ff945ecdd4c0044a25",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-prts-switch-battle.png",
+          "kind": "image",
+          "sha256": "20a6cb1e7ed6f8313006ae5db574ac91fa8b501ba8cf679fb68926ce88cf8b33",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/qa-review.json",
+          "kind": "report",
+          "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "逐项核对 1V1 快速演习、5V5 同图及试炼的全屏状态与画面。两端从选人到部署和战斗均铺满窗口，部署卡与操作区没有外框遮挡。窗口对照组保持窗口。"
+      }
+    },
+    {
+      "id": "ui-layout/fullscreen/normal-entry/pc/industrial",
+      "category": "ui-layout",
+      "target": "fullscreen",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "environment": {
+        "device": "pc"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/screen/b1.json",
+          "kind": "report",
+          "sha256": "ecb0009ab85e24854238a33cdcdf91046be31a84def46bc280f4b0c58e732f18",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-industrial-switch-entry.png",
+          "kind": "image",
+          "sha256": "bde1aa37ce0ecc0e6b25efb9fff3bf08d76d75664b2dbedcbffc2c622e9f4848",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-industrial-switch-loading.png",
+          "kind": "image",
+          "sha256": "0c603f761fb68f156353be02ea7737decbea4c503371ecdce093cbb032fc6baf",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-industrial-switch-deployment.png",
+          "kind": "image",
+          "sha256": "abecacfa87355259831a0fe8e02f2eb3990aaf35466f5bc2d91a7e6813b0ca67",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-industrial-switch-battle.png",
+          "kind": "image",
+          "sha256": "01d8253025c166de09deeef1d060dbb7d75d2676fe44323002de4628a5c87d5f",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/qa-review.json",
+          "kind": "report",
+          "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "电脑和横屏触控模拟的工业主题从选图到 1V1 开局持续全屏，双卡、对阵标识及操作区完整。"
+      }
+    },
+    {
+      "id": "ui-layout/fullscreen/normal-entry/pc/champion",
+      "category": "ui-layout",
+      "target": "fullscreen",
+      "surface": "normal-entry",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "environment": {
+        "device": "pc"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/screen/b1.json",
+          "kind": "report",
+          "sha256": "ecb0009ab85e24854238a33cdcdf91046be31a84def46bc280f4b0c58e732f18",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-champion-switch-entry.png",
+          "kind": "image",
+          "sha256": "93e05db3e73617d35ed77389e76352b1a8220e686f83c385bd26186d70247140",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-champion-switch-loading.png",
+          "kind": "image",
+          "sha256": "ec95d8b36b27df59400447aa131b0ec46da76a563dd161f47912eb5e24a0cec3",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-champion-switch-deployment.png",
+          "kind": "image",
+          "sha256": "6fd51a46e3f3afe0c00432fa60f2f04a58a67ab437c842653e3112baa4fb2331",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-champion-switch-battle.png",
+          "kind": "image",
+          "sha256": "66c5999dbb7aad69b703f86609b405b3aa8c29627957f7118544dd81c89688e7",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/qa-review.json",
+          "kind": "report",
+          "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "竞技主题双端 1V1 入口、部署卡和局内可见，外层与游戏视口一致，全屏保持。"
+      }
+    },
+    {
+      "id": "ui-layout/fullscreen/normal-entry/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "fullscreen",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/screen/b1.json",
+          "kind": "report",
+          "sha256": "ecb0009ab85e24854238a33cdcdf91046be31a84def46bc280f4b0c58e732f18",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-prts-switch-entry.png",
+          "kind": "image",
+          "sha256": "04e9ca4d6b3579c4f5e4ba5d5718a85b0560ed16708e3a219f5eb77d198aa27a",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-prts-switch-loading.png",
+          "kind": "image",
+          "sha256": "1959de995d09e5d744dd9fcf586fa46f70eb4dbcffcd5fccd79cb4569dd3284a",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-prts-switch-deployment.png",
+          "kind": "image",
+          "sha256": "6dec284572e6e7a40af5978a648e08a28c16c8771b573dd86fa993c94352b9e0",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-prts-switch-battle.png",
+          "kind": "image",
+          "sha256": "ddda9603c543621d61b35fbb8a152bd23db5c005f2398cd7ba6b5501878c9790",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/qa-review.json",
+          "kind": "report",
+          "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "逐项核对 1V1 快速演习、5V5 同图及试炼的全屏状态与画面。两端从选人到部署和战斗均铺满窗口，部署卡与操作区没有外框遮挡。窗口对照组保持窗口。"
+      }
+    },
+    {
+      "id": "ui-layout/fullscreen/normal-entry/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "fullscreen",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/screen/b1.json",
+          "kind": "report",
+          "sha256": "ecb0009ab85e24854238a33cdcdf91046be31a84def46bc280f4b0c58e732f18",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-industrial-switch-entry.png",
+          "kind": "image",
+          "sha256": "6336a00e3a86df3cd22b90da4327ca4450ee45f943a600c5fb5ba09f7b5856cc",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-industrial-switch-loading.png",
+          "kind": "image",
+          "sha256": "219a782b00e70e51b65662da3cc4bd6c9898c34d222b86869688a0d4424eead9",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-industrial-switch-deployment.png",
+          "kind": "image",
+          "sha256": "8eb93b7253608c64c925d8ce100ea0de6580a3262e5def56c34c39385148f504",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-industrial-switch-battle.png",
+          "kind": "image",
+          "sha256": "726d7503eca39144ba5e2709a5bab8de8bf11f99192b5d01ce157adf904e9ec5",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/qa-review.json",
+          "kind": "report",
+          "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "电脑和横屏触控模拟的工业主题从选图到 1V1 开局持续全屏，双卡、对阵标识及操作区完整。"
+      }
+    },
+    {
+      "id": "ui-layout/fullscreen/normal-entry/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "fullscreen",
+      "surface": "normal-entry",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/screen/b1.json",
+          "kind": "report",
+          "sha256": "ecb0009ab85e24854238a33cdcdf91046be31a84def46bc280f4b0c58e732f18",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-champion-switch-entry.png",
+          "kind": "image",
+          "sha256": "142df76cc5bab398cd5e61f1a452287963ee62fe754e5dd389b4abbe27be4ce1",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-champion-switch-loading.png",
+          "kind": "image",
+          "sha256": "8c53b53534d63da351f7e09e67642065e5481982feaa31c2d0ffba4ccf2cfea8",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-champion-switch-deployment.png",
+          "kind": "image",
+          "sha256": "d6b40dbce99cd8d9fd793acc105d56c918ffa0c797afc6972281bfaa96f44b1f",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-champion-switch-battle.png",
+          "kind": "image",
+          "sha256": "d3e952c194cba9fb9ce811d774084c70419d93bc76f04b694b86ccbf7a83c165",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/qa-review.json",
+          "kind": "report",
+          "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "竞技主题双端 1V1 入口、部署卡和局内可见，外层与游戏视口一致，全屏保持。"
+      }
+    },
+    {
+      "id": "ui-layout/fullscreen/scale-and-overlap/pc/prts",
+      "category": "ui-layout",
+      "target": "fullscreen",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "environment": {
+        "device": "pc"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/screen/b1.json",
+          "kind": "report",
+          "sha256": "ecb0009ab85e24854238a33cdcdf91046be31a84def46bc280f4b0c58e732f18",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-prts-switch-entry.png",
+          "kind": "image",
+          "sha256": "5db756c632efffbd31cf4b49823c6ec9f84f9b869cc90b6db549a3061342707a",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-prts-switch-loading.png",
+          "kind": "image",
+          "sha256": "239e3642d6664f12270a481250c3b110d487e75f9fffc6db9f4d095e69fdd69a",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-prts-switch-deployment.png",
+          "kind": "image",
+          "sha256": "2eb9a4bebf5452b37fbf3920edb4515ee6fd25d353c022ff945ecdd4c0044a25",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-prts-switch-battle.png",
+          "kind": "image",
+          "sha256": "20a6cb1e7ed6f8313006ae5db574ac91fa8b501ba8cf679fb68926ce88cf8b33",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/qa-review.json",
+          "kind": "report",
+          "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "逐项核对 1V1 快速演习、5V5 同图及试炼的全屏状态与画面。两端从选人到部署和战斗均铺满窗口，部署卡与操作区没有外框遮挡。窗口对照组保持窗口。"
+      }
+    },
+    {
+      "id": "ui-layout/fullscreen/scale-and-overlap/pc/industrial",
+      "category": "ui-layout",
+      "target": "fullscreen",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "environment": {
+        "device": "pc"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/screen/b1.json",
+          "kind": "report",
+          "sha256": "ecb0009ab85e24854238a33cdcdf91046be31a84def46bc280f4b0c58e732f18",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-industrial-switch-entry.png",
+          "kind": "image",
+          "sha256": "bde1aa37ce0ecc0e6b25efb9fff3bf08d76d75664b2dbedcbffc2c622e9f4848",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-industrial-switch-loading.png",
+          "kind": "image",
+          "sha256": "0c603f761fb68f156353be02ea7737decbea4c503371ecdce093cbb032fc6baf",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-industrial-switch-deployment.png",
+          "kind": "image",
+          "sha256": "abecacfa87355259831a0fe8e02f2eb3990aaf35466f5bc2d91a7e6813b0ca67",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-industrial-switch-battle.png",
+          "kind": "image",
+          "sha256": "01d8253025c166de09deeef1d060dbb7d75d2676fe44323002de4628a5c87d5f",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/qa-review.json",
+          "kind": "report",
+          "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "电脑和横屏触控模拟的工业主题从选图到 1V1 开局持续全屏，双卡、对阵标识及操作区完整。"
+      }
+    },
+    {
+      "id": "ui-layout/fullscreen/scale-and-overlap/pc/champion",
+      "category": "ui-layout",
+      "target": "fullscreen",
+      "surface": "scale-and-overlap",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "environment": {
+        "device": "pc"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/screen/b1.json",
+          "kind": "report",
+          "sha256": "ecb0009ab85e24854238a33cdcdf91046be31a84def46bc280f4b0c58e732f18",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-champion-switch-entry.png",
+          "kind": "image",
+          "sha256": "93e05db3e73617d35ed77389e76352b1a8220e686f83c385bd26186d70247140",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-champion-switch-loading.png",
+          "kind": "image",
+          "sha256": "ec95d8b36b27df59400447aa131b0ec46da76a563dd161f47912eb5e24a0cec3",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-champion-switch-deployment.png",
+          "kind": "image",
+          "sha256": "6fd51a46e3f3afe0c00432fa60f2f04a58a67ab437c842653e3112baa4fb2331",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-champion-switch-battle.png",
+          "kind": "image",
+          "sha256": "66c5999dbb7aad69b703f86609b405b3aa8c29627957f7118544dd81c89688e7",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/qa-review.json",
+          "kind": "report",
+          "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "竞技主题双端 1V1 入口、部署卡和局内可见，外层与游戏视口一致，全屏保持。"
+      }
+    },
+    {
+      "id": "ui-layout/fullscreen/scale-and-overlap/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "fullscreen",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/screen/b1.json",
+          "kind": "report",
+          "sha256": "ecb0009ab85e24854238a33cdcdf91046be31a84def46bc280f4b0c58e732f18",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-prts-switch-entry.png",
+          "kind": "image",
+          "sha256": "04e9ca4d6b3579c4f5e4ba5d5718a85b0560ed16708e3a219f5eb77d198aa27a",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-prts-switch-loading.png",
+          "kind": "image",
+          "sha256": "1959de995d09e5d744dd9fcf586fa46f70eb4dbcffcd5fccd79cb4569dd3284a",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-prts-switch-deployment.png",
+          "kind": "image",
+          "sha256": "6dec284572e6e7a40af5978a648e08a28c16c8771b573dd86fa993c94352b9e0",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-prts-switch-battle.png",
+          "kind": "image",
+          "sha256": "ddda9603c543621d61b35fbb8a152bd23db5c005f2398cd7ba6b5501878c9790",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/qa-review.json",
+          "kind": "report",
+          "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "逐项核对 1V1 快速演习、5V5 同图及试炼的全屏状态与画面。两端从选人到部署和战斗均铺满窗口，部署卡与操作区没有外框遮挡。窗口对照组保持窗口。"
+      }
+    },
+    {
+      "id": "ui-layout/fullscreen/scale-and-overlap/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "fullscreen",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/screen/b1.json",
+          "kind": "report",
+          "sha256": "ecb0009ab85e24854238a33cdcdf91046be31a84def46bc280f4b0c58e732f18",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-industrial-switch-entry.png",
+          "kind": "image",
+          "sha256": "6336a00e3a86df3cd22b90da4327ca4450ee45f943a600c5fb5ba09f7b5856cc",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-industrial-switch-loading.png",
+          "kind": "image",
+          "sha256": "219a782b00e70e51b65662da3cc4bd6c9898c34d222b86869688a0d4424eead9",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-industrial-switch-deployment.png",
+          "kind": "image",
+          "sha256": "8eb93b7253608c64c925d8ce100ea0de6580a3262e5def56c34c39385148f504",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-industrial-switch-battle.png",
+          "kind": "image",
+          "sha256": "726d7503eca39144ba5e2709a5bab8de8bf11f99192b5d01ce157adf904e9ec5",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/qa-review.json",
+          "kind": "report",
+          "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "电脑和横屏触控模拟的工业主题从选图到 1V1 开局持续全屏，双卡、对阵标识及操作区完整。"
+      }
+    },
+    {
+      "id": "ui-layout/fullscreen/scale-and-overlap/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "fullscreen",
+      "surface": "scale-and-overlap",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/screen/b1.json",
+          "kind": "report",
+          "sha256": "ecb0009ab85e24854238a33cdcdf91046be31a84def46bc280f4b0c58e732f18",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-champion-switch-entry.png",
+          "kind": "image",
+          "sha256": "142df76cc5bab398cd5e61f1a452287963ee62fe754e5dd389b4abbe27be4ce1",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-champion-switch-loading.png",
+          "kind": "image",
+          "sha256": "8c53b53534d63da351f7e09e67642065e5481982feaa31c2d0ffba4ccf2cfea8",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-champion-switch-deployment.png",
+          "kind": "image",
+          "sha256": "d6b40dbce99cd8d9fd793acc105d56c918ffa0c797afc6972281bfaa96f44b1f",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-champion-switch-battle.png",
+          "kind": "image",
+          "sha256": "d3e952c194cba9fb9ce811d774084c70419d93bc76f04b694b86ccbf7a83c165",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/qa-review.json",
+          "kind": "report",
+          "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ],
+      "review": {
+        "by": "Codex",
+        "method": "visual",
+        "note": "竞技主题双端 1V1 入口、部署卡和局内可见，外层与游戏视口一致，全屏保持。"
+      }
+    },
+    {
+      "id": "ui-layout/fullscreen/keyboard-and-touch/pc/prts",
+      "category": "ui-layout",
+      "target": "fullscreen",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "prts",
+      "phase": "package",
+      "environment": {
+        "device": "pc"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/screen/b1.json",
+          "kind": "report",
+          "sha256": "ecb0009ab85e24854238a33cdcdf91046be31a84def46bc280f4b0c58e732f18",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-prts-switch-entry.png",
+          "kind": "image",
+          "sha256": "5db756c632efffbd31cf4b49823c6ec9f84f9b869cc90b6db549a3061342707a",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-prts-switch-loading.png",
+          "kind": "image",
+          "sha256": "239e3642d6664f12270a481250c3b110d487e75f9fffc6db9f4d095e69fdd69a",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-prts-switch-deployment.png",
+          "kind": "image",
+          "sha256": "2eb9a4bebf5452b37fbf3920edb4515ee6fd25d353c022ff945ecdd4c0044a25",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-prts-switch-battle.png",
+          "kind": "image",
+          "sha256": "20a6cb1e7ed6f8313006ae5db574ac91fa8b501ba8cf679fb68926ce88cf8b33",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/fullscreen/keyboard-and-touch/pc/industrial",
+      "category": "ui-layout",
+      "target": "fullscreen",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "industrial",
+      "phase": "package",
+      "environment": {
+        "device": "pc"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/screen/b1.json",
+          "kind": "report",
+          "sha256": "ecb0009ab85e24854238a33cdcdf91046be31a84def46bc280f4b0c58e732f18",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-industrial-switch-entry.png",
+          "kind": "image",
+          "sha256": "bde1aa37ce0ecc0e6b25efb9fff3bf08d76d75664b2dbedcbffc2c622e9f4848",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-industrial-switch-loading.png",
+          "kind": "image",
+          "sha256": "0c603f761fb68f156353be02ea7737decbea4c503371ecdce093cbb032fc6baf",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-industrial-switch-deployment.png",
+          "kind": "image",
+          "sha256": "abecacfa87355259831a0fe8e02f2eb3990aaf35466f5bc2d91a7e6813b0ca67",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-industrial-switch-battle.png",
+          "kind": "image",
+          "sha256": "01d8253025c166de09deeef1d060dbb7d75d2676fe44323002de4628a5c87d5f",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/fullscreen/keyboard-and-touch/pc/champion",
+      "category": "ui-layout",
+      "target": "fullscreen",
+      "surface": "keyboard-and-touch",
+      "device": "pc",
+      "theme": "champion",
+      "phase": "package",
+      "environment": {
+        "device": "pc"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/screen/b1.json",
+          "kind": "report",
+          "sha256": "ecb0009ab85e24854238a33cdcdf91046be31a84def46bc280f4b0c58e732f18",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-champion-switch-entry.png",
+          "kind": "image",
+          "sha256": "93e05db3e73617d35ed77389e76352b1a8220e686f83c385bd26186d70247140",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-champion-switch-loading.png",
+          "kind": "image",
+          "sha256": "ec95d8b36b27df59400447aa131b0ec46da76a563dd161f47912eb5e24a0cec3",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-champion-switch-deployment.png",
+          "kind": "image",
+          "sha256": "6fd51a46e3f3afe0c00432fa60f2f04a58a67ab437c842653e3112baa4fb2331",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/pc-champion-switch-battle.png",
+          "kind": "image",
+          "sha256": "66c5999dbb7aad69b703f86609b405b3aa8c29627957f7118544dd81c89688e7",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/fullscreen/keyboard-and-touch/mobile-simulated/prts",
+      "category": "ui-layout",
+      "target": "fullscreen",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "prts",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/screen/b1.json",
+          "kind": "report",
+          "sha256": "ecb0009ab85e24854238a33cdcdf91046be31a84def46bc280f4b0c58e732f18",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-prts-switch-entry.png",
+          "kind": "image",
+          "sha256": "04e9ca4d6b3579c4f5e4ba5d5718a85b0560ed16708e3a219f5eb77d198aa27a",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-prts-switch-loading.png",
+          "kind": "image",
+          "sha256": "1959de995d09e5d744dd9fcf586fa46f70eb4dbcffcd5fccd79cb4569dd3284a",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-prts-switch-deployment.png",
+          "kind": "image",
+          "sha256": "6dec284572e6e7a40af5978a648e08a28c16c8771b573dd86fa993c94352b9e0",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-prts-switch-battle.png",
+          "kind": "image",
+          "sha256": "ddda9603c543621d61b35fbb8a152bd23db5c005f2398cd7ba6b5501878c9790",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/fullscreen/keyboard-and-touch/mobile-simulated/industrial",
+      "category": "ui-layout",
+      "target": "fullscreen",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "industrial",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/screen/b1.json",
+          "kind": "report",
+          "sha256": "ecb0009ab85e24854238a33cdcdf91046be31a84def46bc280f4b0c58e732f18",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-industrial-switch-entry.png",
+          "kind": "image",
+          "sha256": "6336a00e3a86df3cd22b90da4327ca4450ee45f943a600c5fb5ba09f7b5856cc",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-industrial-switch-loading.png",
+          "kind": "image",
+          "sha256": "219a782b00e70e51b65662da3cc4bd6c9898c34d222b86869688a0d4424eead9",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-industrial-switch-deployment.png",
+          "kind": "image",
+          "sha256": "8eb93b7253608c64c925d8ce100ea0de6580a3262e5def56c34c39385148f504",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-industrial-switch-battle.png",
+          "kind": "image",
+          "sha256": "726d7503eca39144ba5e2709a5bab8de8bf11f99192b5d01ce157adf904e9ec5",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ]
+    },
+    {
+      "id": "ui-layout/fullscreen/keyboard-and-touch/mobile-simulated/champion",
+      "category": "ui-layout",
+      "target": "fullscreen",
+      "surface": "keyboard-and-touch",
+      "device": "mobile-simulated",
+      "theme": "champion",
+      "phase": "package",
+      "environment": {
+        "device": "mobile-simulated"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/screen/b1.json",
+          "kind": "report",
+          "sha256": "ecb0009ab85e24854238a33cdcdf91046be31a84def46bc280f4b0c58e732f18",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-champion-switch-entry.png",
+          "kind": "image",
+          "sha256": "142df76cc5bab398cd5e61f1a452287963ee62fe754e5dd389b4abbe27be4ce1",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-champion-switch-loading.png",
+          "kind": "image",
+          "sha256": "8c53b53534d63da351f7e09e67642065e5481982feaa31c2d0ffba4ccf2cfea8",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-champion-switch-deployment.png",
+          "kind": "image",
+          "sha256": "d6b40dbce99cd8d9fd793acc105d56c918ffa0c797afc6972281bfaa96f44b1f",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/screen/b1/mobile-simulated-champion-switch-battle.png",
+          "kind": "image",
+          "sha256": "d3e952c194cba9fb9ce811d774084c70419d93bc76f04b694b86ccbf7a83c165",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ]
+    },
+    {
+      "id": "platform/pc/native-source/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "platform"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/native/preflight.json",
+          "kind": "report",
+          "sha256": "3babfea54628080c203875e1c617103c87018d423d759847c730917d74d10704",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/pc/native-source.json",
+          "kind": "report",
+          "sha256": "39c5a8d76d4e1b1d3b651e8c642c426c113c16ae4cf1010f57ae67a8f039d03d",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ]
+    },
+    {
+      "id": "platform/pc/package-integrity/platform/default",
+      "category": "platform",
+      "target": "pc",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "phase": "deliver",
+      "environment": {
+        "device": "platform",
+        "mode": "Windows 实际 EXE 解包、启动与对局入口"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/native/pc/proof.json",
+          "kind": "report",
+          "sha256": "1e1874165a62178a24a1b267b6722b6c5f20853de2ec2e14f35fe300d0a07af4",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/pc/normal-entry.json",
+          "kind": "report",
+          "sha256": "b29b707f863479d9c5be48429128a67643cc0ff2665bfe71a287e052b2499a49",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/pc/trial-entry.json",
+          "kind": "report",
+          "sha256": "7b51eafe9c76022514aadfc6a6356612f54eae88d393cd7d3c712d8ae703466e",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/pc/artifact.json",
+          "kind": "report",
+          "sha256": "e33cd7cca753d11661cff78fd4b155c7018419ed5d48347c5632a4dff93d54c4",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/pc/trial-locked.png",
+          "kind": "image",
+          "sha256": "21d12bbdc34fe87d622cf081817f7ef2c6d398a8d496c2eec47010176aa4e028",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/pc/trial-dev-on.png",
+          "kind": "image",
+          "sha256": "d135b9bc8a0bb575dcf8669f80e68d009581a108cdb12eca97cb5ddcb7aa9e18",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/pc/trial-dev-roster.png",
+          "kind": "image",
+          "sha256": "111bd53c9266607a8b3b51dd9510cf980f9b244389924635d4042e4ed3b2d171",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/pc/trial-deploy.png",
+          "kind": "image",
+          "sha256": "0868a76076917f46df9869765679cb119e572204101326ecc918e39dbb95168b",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/pc/trial-battle.png",
+          "kind": "image",
+          "sha256": "2387fe0eefc1c4700892b866dfc0e64d460c9f98c37f3c7a4c60b543a8774f91",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/pc/terminal-validated/tests.json",
+          "kind": "report",
+          "sha256": "d76513db0cd4c49ce0df05926c4a38117106119870d49c9b341288ba240c8abf",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/pc/roster.png",
+          "kind": "image",
+          "sha256": "98c3961e6feb0cc2d7432b95746a3809edb7481bfbf3f0b56fe98903122bc345",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/pc/deployment.png",
+          "kind": "image",
+          "sha256": "55d91345e77f9628b50210bb6d49ff0f116c17c08ce20747ee9576d96791eb29",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/pc/learned-q.png",
+          "kind": "image",
+          "sha256": "74255c5a0bc317b39e6963b6f6102f3af8b44911dfb1e8f2644ffacb6548ebaa",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/pc/q-rank-5.png",
+          "kind": "image",
+          "sha256": "5ed1ad023a7333b79fcb3d49ed129d14d3009fa5a56644921b63ff2066b34c88",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ]
+    },
+    {
+      "id": "platform/android/native-source/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "native-source",
+      "device": "platform",
+      "theme": "default",
+      "phase": "package",
+      "environment": {
+        "device": "platform"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/native/preflight.json",
+          "kind": "report",
+          "sha256": "3babfea54628080c203875e1c617103c87018d423d759847c730917d74d10704",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/android/native-source.json",
+          "kind": "report",
+          "sha256": "1b3778e05c148cfaca0efebc07b18dad72d0aeabccd11df0e6a4711e20d697cb",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ]
+    },
+    {
+      "id": "platform/android/package-integrity/platform/default",
+      "category": "platform",
+      "target": "android",
+      "surface": "package-integrity",
+      "device": "platform",
+      "theme": "default",
+      "phase": "deliver",
+      "environment": {
+        "device": "platform",
+        "mode": "APK 签名及资源核对、Edge 模拟触屏"
+      },
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/rel252/b1/native/android/apk-integrity.json",
+          "kind": "report",
+          "sha256": "14f30ca2a40bdb5dbc66b45f0dd8f320ecd83d59d2c086e2cbec96188151cdf3",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/android/apk-touch-entry.json",
+          "kind": "report",
+          "sha256": "ce426fb5cda9d4378f6a7de49af4e2c409dd583ae6b4a78af5defc35591eb9c0",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/android/trial-entry.json",
+          "kind": "report",
+          "sha256": "e0bac95391fed8b26f4334a2ae5f9408bf354066c5cc93758b312bc1d921f4ad",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/android/artifact.json",
+          "kind": "report",
+          "sha256": "18e2ce08893acaef75d4e34d0de196b5cc5052d410c2cb7da1a8c130d4d68262",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/android/trial-locked.png",
+          "kind": "image",
+          "sha256": "1c5aa65cf02fa8a07e5bfd744e15a7f7019a8140db82796e99d433ea08fccb7a",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/android/trial-dev-on.png",
+          "kind": "image",
+          "sha256": "f6fab034e89912f9bde3ccb922c1afaba5d8523009506db78c13ba2118bdbc99",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/android/trial-dev-roster.png",
+          "kind": "image",
+          "sha256": "988aa3b0e20cf6bfea9add5281a82bfc03c44855880c035e211aecae8a892949",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/android/trial-deploy.png",
+          "kind": "image",
+          "sha256": "983be19df0b8299e3d06397d9446926c2abe3476acbead110f02b51586888387",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/android/trial-battle.png",
+          "kind": "image",
+          "sha256": "ca5aa23daf95cd46d8b01df4ac7e2d67e53524aad3c1a6b069ce5c507b881dc9",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        },
+        {
+          "path": "reports/rel252/b1/native/android/apk-touch-entry.png",
+          "kind": "image",
+          "sha256": "3b124ff45d9cf5d4cae4df5ac66cce50f4cfc80366df1e1dcc56b2242f910f73",
+          "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "电脑采用本机 Edge 浏览器，手机采用横屏触控模拟。未做安卓真机、硬件帧率或公网联机验收。",
+    "手机浏览器全屏测试使用 Alt+Enter 进入，触屏选人、开局并通过局内菜单退出。安卓原生沉浸全屏不走桌面外壳。",
+    "特效验收使用受控站位、等级与生命值，音效通过实际触发的 Web Audio 缓冲区离线重混，未测试实体扬声器。",
+    "仅本地正式包，未部署云端或推送远程仓库。"
+  ],
+  "reviewedAt": "2026-12-20T16:17:22.667Z",
+  "checks": {
+    "preflight": {
+      "path": "reports/rel252/b1/native/preflight.json",
+      "kind": "report",
+      "sha256": "3babfea54628080c203875e1c617103c87018d423d759847c730917d74d10704",
+      "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+    },
+    "native-pc": {
+      "path": "reports/rel252/b1/native/pc/native-source.json",
+      "kind": "report",
+      "sha256": "39c5a8d76d4e1b1d3b651e8c642c426c113c16ae4cf1010f57ae67a8f039d03d",
+      "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+    },
+    "native-android": {
+      "path": "reports/rel252/b1/native/android/native-source.json",
+      "kind": "report",
+      "sha256": "1b3778e05c148cfaca0efebc07b18dad72d0aeabccd11df0e6a4711e20d697cb",
+      "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+    },
+    "fullscreen": {
+      "path": "reports/rel252/b1/screen/b1.json",
+      "kind": "report",
+      "sha256": "ecb0009ab85e24854238a33cdcdf91046be31a84def46bc280f4b0c58e732f18",
+      "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+    },
+    "directions": {
+      "path": "reports/rel252/b1/fx/direction/directions.json",
+      "kind": "report",
+      "sha256": "1385af9343fd438022dc2fdd96b5c4f7952e902bb3dc577edff750403c1f44e3",
+      "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+    },
+    "pc": {
+      "path": "reports/rel252/b1/fx/pc/report.json",
+      "kind": "report",
+      "sha256": "cbfa3451481743d15e3fa34bcd04a5accf52f00e99bd345f959a7c983f547a47",
+      "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+    },
+    "mobile": {
+      "path": "reports/rel252/b1/fx/mobile/report.json",
+      "kind": "report",
+      "sha256": "6f29a8f06bd12856951ff883c82fea3fa31e3c934a3d6603be1e2a9e51a122c1",
+      "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+    },
+    "review": {
+      "path": "reports/rel252/b1/qa-review.json",
+      "kind": "report",
+      "sha256": "d81d808ff58984cf2a827784e77dd563e4dc6f916e2c08b2bc148efd659b0743",
+      "runtimeSHA256": "ac8a8cdecc48279fad1e5811b8905413cff9b48d7d82a36f7f233561bd8f5365"
+    }
+  },
+  "sourceChecks": {
+    "playtest": "f6efd309d4bcf208fb703921d6589484b74b6d9b22976a7296e1858fecbab344",
+    "base": "2.5.1",
+    "configOnlyVersionChanged": true,
+    "unchangedServerAndEmbeddedCores": true
+  }
+}

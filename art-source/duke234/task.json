@@ -1,0 +1,277 @@
+{
+  "id": "BOSS-234",
+  "kind": "combat",
+  "stage": "preview",
+  "status": "in_progress",
+  "authorized": true,
+  "authorizationSource": "用户指定可开始制作血魔大君，专属试炼大君方兵线替换为大君之触和大君之赐。补充本体高于普通干员，参考特雷西斯。仅本地制作与验证。 用户上传 arknights_materials_sanguinarch_full.zip 并要求按原有流程使用五组源文件，R 保留自制。 用户反馈血珀过小、疑似敌方无法破坏，并要求自制特效贴合现有效果。 用户要求通关解锁、原职业分类、替换头像、选人过渡修复和特效调整并打包双端新版。 用户要求缩小大君之触、血池塔命中带坏血、双草丛同款宝箱生命提高约 50%，并参考上传录像调整效果、排查普攻白球。",
+  "sourceBaseline": "docs/releases/THER-233-m2-source.json",
+  "sourceSHA256": "28a1c6edc0c9ba72fd68cfdd74e19562b4a63d184e5789ee851b0718eb742481",
+  "summary": "血魔大君专属试炼的兵线比例、血池防御塔与双侧草丛宝箱。按上传录像调整特效并修复普攻双弹道。",
+  "requirements": [
+    {
+      "id": "BOSS-234-01",
+      "category": "map",
+      "targets": [
+        "sanguine231"
+      ],
+      "status": "in_progress",
+      "text": "独立单路试炼，仅大君侧替换大君之触及大君之赐，略强化兵线。"
+    },
+    {
+      "id": "BOSS-234-02",
+      "category": "vfx-audio",
+      "targets": [
+        "duke234"
+      ],
+      "status": "in_progress",
+      "text": "独立原创建模表现、血柱、血雾、血珀及新生血裔和战斗音效。"
+    },
+    {
+      "id": "BOSS-234-03",
+      "category": "operator",
+      "targets": [
+        "duke234"
+      ],
+      "status": "in_progress",
+      "text": "可操作术士、红血条、图标、加点、充能、锁定及双端输入。"
+    },
+    {
+      "id": "BOSS-234-04",
+      "category": "rules",
+      "targets": [
+        "duke234"
+      ],
+      "status": "verified",
+      "text": "参考特雷西斯设置高于普通干员的BOSS面板和成长。血液代偿、濒死免伤、坏血、殷红敕令、解控Q、两充能E、单体定向R致死支配5秒，返回原血量。服务端和离线核对。"
+    },
+    {
+      "id": "BOSS-234-05",
+      "category": "operator",
+      "targets": [
+        "duke234"
+      ],
+      "status": "verified",
+      "text": "恢复原版素材流程，五组角色和单位占位表现在完成原件接入前不得记作正式验收。R 血柱按用户要求自制。"
+    },
+    {
+      "id": "BOSS-234-06",
+      "category": "vfx-audio",
+      "targets": [
+        "duke234"
+      ],
+      "status": "verified",
+      "text": "保留自制 R 血柱画法和音效，验证分帧及同帧到达时均截在首个命中点，未命中保持原射程，结束无残留。不得更改玩法和命中判定。"
+    },
+    {
+      "id": "BOSS-234-07",
+      "category": "operator",
+      "targets": [
+        "duke234"
+      ],
+      "status": "verified",
+      "text": "按附件原件接入本体、血珀、新生血裔及两类试炼兵的骨骼和贴图，替换头像和立绘，适配动作、脚底与比例。BOSS 无精二，头像与剧情立绘各用独立来源。"
+    },
+    {
+      "id": "BOSS-234-08",
+      "category": "vfx-audio",
+      "targets": [
+        "duke234"
+      ],
+      "status": "verified",
+      "text": "用附件战斗音效适配普攻和 Q/E 等表现，保留自制 R 音画和原命中点校正，保留战斗判定。"
+    },
+    {
+      "id": "BOSS-234-09",
+      "category": "vfx-audio",
+      "targets": [
+        "duke234"
+      ],
+      "status": "verified",
+      "text": "放大血珀，保留原件和落脚点，明确显示敌我生命条，复查电脑和模拟手机。"
+    },
+    {
+      "id": "BOSS-234-10",
+      "category": "rules",
+      "targets": [
+        "duke234"
+      ],
+      "status": "verified",
+      "text": "验证并修复敌方选中和破坏血珀，伤害与正常衰减区分，友方不可攻击，击破后不再转化。"
+    },
+    {
+      "id": "BOSS-234-11",
+      "category": "vfx-audio",
+      "targets": [
+        "duke234"
+      ],
+      "status": "verified",
+      "supersedes": [
+        "BOSS-234-06"
+      ],
+      "text": "自制特效向现有技能风格靠拢。R 仍为自制，保留原声音、时序、首个命中点及同帧/跨帧配对，复核消散。"
+    },
+    {
+      "id": "BOSS-234-12",
+      "category": "rules",
+      "targets": [
+        "duke234"
+      ],
+      "status": "verified",
+      "text": "通关血魔大君的试炼后独立解锁，未通关不能选，失败不解锁。"
+    },
+    {
+      "id": "BOSS-234-13",
+      "category": "ui-layout",
+      "targets": [
+        "roster"
+      ],
+      "status": "verified",
+      "text": "按原作八职业整理全员的展示、筛选和搜索，保留对战属性与分路。"
+    },
+    {
+      "id": "BOSS-234-14",
+      "category": "ui-layout",
+      "targets": [
+        "deployment"
+      ],
+      "status": "verified",
+      "text": "排查选人结束到加载页延迟并改善过渡，复测正常入口耗时。"
+    },
+    {
+      "id": "BOSS-234-15",
+      "category": "avatar",
+      "targets": [
+        "duke234"
+      ],
+      "status": "in_progress",
+      "text": "大君使用剧情图独立头肩头像，覆盖编队、战斗、BP 及共享入口，部署和 BP 全身构图保留。 仅替代第 07 项头像来源，保留五组骨骼与适配要求。",
+      "supersedes": [
+        "BOSS-234-07"
+      ]
+    },
+    {
+      "id": "BOSS-234-16",
+      "category": "ui-layout",
+      "targets": [
+        "deployment"
+      ],
+      "status": "verified",
+      "text": "打包 2.1.1 双端可运行版本，保留历史包，未通过正式门禁标为预览。"
+    },
+    {
+      "id": "BOSS-234-17",
+      "category": "ui-layout",
+      "targets": [
+        "trial-entries"
+      ],
+      "status": "verified",
+      "text": "在特雷西斯和血魔大君的试炼按钮左侧各显示本人的头像，保留完整名称、整块点击范围及两项独立解锁。电脑和模拟触屏检查。"
+    },
+    {
+      "id": "BOSS-234-18",
+      "category": "vfx-audio",
+      "targets": [
+        "duke234"
+      ],
+      "text": "只缩小大君之触的实际显示和对应血条高度，保留大君之赐、碰撞和战斗数值。",
+      "status": "in_progress"
+    },
+    {
+      "id": "BOSS-234-19",
+      "category": "rules",
+      "targets": [
+        "duke234"
+      ],
+      "text": "血魔大君专属试炼的敌方塔改为血池防御塔，命中附带坏血，保留原塔攻击机制和己方、普通单挑图。",
+      "status": "in_progress"
+    },
+    {
+      "id": "BOSS-234-20",
+      "category": "rules",
+      "targets": [
+        "duke234"
+      ],
+      "text": "沿用特雷西斯试炼两侧草丛宝箱，血量提升 50%，保留原试炼奖励、抢夺和补空位机制，独立于原试炼。",
+      "status": "in_progress"
+    },
+    {
+      "id": "BOSS-234-21",
+      "category": "vfx-audio",
+      "targets": [
+        "duke234"
+      ],
+      "text": "参考用户 00.29.05.01 录屏的暗红流血、暗色边缘、范围血雾、弧形拖尾与命中反馈，保留自制 R、原技能判定和既有音效。",
+      "status": "in_progress"
+    },
+    {
+      "id": "BOSS-234-22",
+      "category": "vfx-audio",
+      "targets": [
+        "duke234"
+      ],
+      "text": "排查大君普攻白色光球，去除重复的通用弹道，保留海克斯替换、其他干员和单次伤害。",
+      "status": "in_progress"
+    }
+  ],
+  "affected": [
+    {
+      "category": "map",
+      "targets": [
+        "sanguine231"
+      ]
+    },
+    {
+      "category": "rules",
+      "targets": [
+        "duke234"
+      ]
+    },
+    {
+      "category": "operator",
+      "targets": [
+        "duke234"
+      ]
+    },
+    {
+      "category": "vfx-audio",
+      "targets": [
+        "duke234"
+      ]
+    },
+    {
+      "category": "input-regression",
+      "targets": [
+        "duke234"
+      ]
+    },
+    {
+      "category": "network",
+      "targets": [
+        "duke234"
+      ]
+    },
+    {
+      "category": "ui-layout",
+      "targets": [
+        "duke234",
+        "roster",
+        "deployment",
+        "trial-entries"
+      ]
+    },
+    {
+      "category": "avatar",
+      "targets": [
+        "duke234",
+        "theresis"
+      ]
+    }
+  ],
+  "remaining": [
+    "专属入队语音未接入，联机大厅头像等未验项见收据",
+    "战斗浮字重叠及手机战绩栏遮挡",
+    "默认音频设备、安卓真机与公网未实测"
+  ],
+  "nextAction": "核对双核与双端实战截图，验证草丛宝箱可见性、坏血和单次普攻。"
+}

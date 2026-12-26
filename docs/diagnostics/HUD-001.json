@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "HUD-001",
+  "kind": "read-only-diagnostic",
+  "passed": true,
+  "runtimeSHA256": "44dd3adad9f34a27953fba224377c7e35bff53183dcab68eae5b5e6872946735",
+  "fingerprint": {
+    "runtimeSHA256": "44dd3adad9f34a27953fba224377c7e35bff53183dcab68eae5b5e6872946735",
+    "coreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+    "configSHA256": "c2309c38c87baf606f2c85b4c929d19f8c8ec32278af81949959111e0e33dae5",
+    "manifestSHA256": "16aaf11e66cc27e1a86703f85bd9cdc5f18acfdf9b1677cb19e0f2e27227640c",
+    "inventorySHA256": "ab5a2e0b65f5f5b8322b4c8279630679f46acc8610295ed48441e2a98d7be7c2",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "talulah202-v1-fbbe15bd0471eafa-c2309c38c87baf60"
+  },
+  "createdAt": "2026-11-13T13:19:22.693Z",
+  "request": "核查塔露拉技能栏位大小是否与其他角色不同",
+  "result": {
+    "confirmed": true,
+    "pcViewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "themes": [
+      "prts",
+      "industrial",
+      "champion"
+    ],
+    "talulahButton": {
+      "width": 50,
+      "height": 50,
+      "padding": 0,
+      "gapFromSource": 8
+    },
+    "referenceWisdelButton": {
+      "width": 55,
+      "height": 55,
+      "padding": 3,
+      "gapFromSource": 9
+    },
+    "cause": "塔露拉使用独立t202四技能栏，未继承通用playerhud194单格尺寸与间距；单格尺寸差异与四格造成的整体宽度增加是不同问题。"
+  },
+  "sources": [
+    {
+      "path": "art-source/talulah202/runtime-preview/client-hook.js",
+      "sha256": "e0bf080cc8da86d6bd7fbb16e6c1a6b98f7c6b3c1f43ce638450b5c119884203"
+    },
+    {
+      "path": "art-source/playerhud194/style.css",
+      "sha256": "63b3ac3f5329fcd5c7cdff544364d01c336fc5f02e50910391f535a24c5f1d24"
+    }
+  ],
+  "evidence": {
+    "path": "reports/hud001/pc-dimensions.json",
+    "sha256": "e2c90cf7fb85ff14b8a0f49588ba97bd9f7496879c597c86ddab113e1d05a796"
+  },
+  "suggestedFix": "后续统一单格尺寸/间距/图标内边距，四技能只增加总宽；保留Q/空格/E/R及等级、灰态、自动成长。",
+  "limitations": [
+    "本轮仅只读确认，没有修改样式或游戏字节。",
+    "PC三主题已从正常菜单进入训练营测实际DOM；手机固定52px与通用自适应规则差异仅源码核查，未记作手机实测。",
+    "不构成新版本发布批准。"
+  ]
+}

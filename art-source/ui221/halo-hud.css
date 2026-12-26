@@ -1,0 +1,121 @@
+/* UI-221 · Inlaid compass rose, brushed brass and blue crystal.
+   Static paint only. Native hit regions, states and resource values are retained. */
+@layer haloHud221 {
+  html.ui221 {
+    --hh-enamel:linear-gradient(137deg,#253e50f5 0%,#102537f5 35%,#091625f7 75%,#142d3ff5);
+    --hh-brass:linear-gradient(113deg,#9a713f,var(--u-gold) 14%,#fff3cc 25%,#ae8147 46%,#e9c287 63%,#ffebbc 80%,#966839);
+    --hh-crystal:linear-gradient(155deg,#fff9 0%,transparent 42%,#122c4920 45%,transparent 87%),var(--u-accent);
+    --hh-shadow:0 3px 9px #05122557,inset 0 1px #fff2,inset 0 -2px #01091e60;
+    --hh-star:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%22-64%20-64%20128%20128%22%3E%3Cg%20opacity%3D%22.205%22%20fill%3D%22none%22%20stroke%3D%22%23dfbd7e%22%20stroke-width%3D%221%22%3E%3Ccircle%20r%3D%2254%22%2F%3E%3Ccircle%20r%3D%2248%22%20stroke-dasharray%3D%221.6%204.68%22%2F%3E%3Ccircle%20r%3D%2242%22%2F%3E%3Cpath%20d%3D%22M0%20-55%2016%20-16%2055%200%2016%2016%200%2055%20-16%2016%20-55%200%20-16%20-16Z%20M-38%20-38%200%20-23%2038%20-38%2023%200%2038%2038%200%2023%20-38%2038%20-23%200Z%22%2F%3E%3Ccircle%20r%3D%2229%22%2F%3E%3Cpath%20d%3D%22M0%20-42%206%20-6%2042%200%206%206%200%2042%20-6%206%20-42%200%20-6%20-6Z%22%20fill%3D%22%23dbb277%22%20fill-opacity%3D%22.25%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+    --hh-gilded:linear-gradient(125deg,#fff1bd 0%,var(--u-gold) 40%,#d8a75b 42%,#ffe4a4 96%);
+    --hh-tone:color-mix(in srgb,var(--u-accent) 25%,#172f48);
+  }
+
+  /* Hairlines paint inside the transparent border, keeping the dock footprint intact. */
+  html.ui221:not(.mobile149o) #combatDock.playerHud194 {
+    border-color:transparent!important;
+    background:
+      linear-gradient(90deg,transparent,var(--u-accent),transparent) center top / 42% 1px no-repeat padding-box,
+      linear-gradient(90deg,transparent,#dbbc7566 30%,#f9e5b0aa 50%,#dbbc7566 70%,transparent) center bottom 4px / 85% 1px no-repeat padding-box,
+      var(--hh-star) left -60px center / 178px 178px no-repeat padding-box,
+      var(--hh-star) right -60px center / 178px 178px no-repeat padding-box,
+      radial-gradient(ellipse at 50% -36%,var(--hh-tone),transparent 64%) padding-box,
+      var(--hh-enamel) padding-box,
+      var(--hh-brass) border-box!important;
+    border-radius:6px!important;
+    box-shadow:0 8px 23px #04132670,0 0 0 1px #0e1a29cc,
+      inset 0 0 0 2px #060f1bb3,inset 0 0 0 3px #eed39832!important;
+  }
+  html.ui221 #combatDock .portraitHud148 {
+    border-color:#ffdfac!important;
+    box-shadow:0 0 0 1px #7c5c3e,0 2px 4px #0007!important;
+  }
+  html.ui221 #combatDock #dockName {color:#fff5dc!important;text-shadow:0 1px 2px #050d1b!important}
+  html.ui221 #combatDock #dockLevel {
+    color:#ffdfa1!important;background:linear-gradient(#253d52,#0b1b2b)!important;
+    border-color:#b48b55!important;box-shadow:inset 0 0 0 1px #08131e!important;
+  }
+  html.ui221 #combatDock .vital {
+    background:#050f1f!important;
+    box-shadow:0 0 0 1px #060f19,0 1px 0 1px #d8e8ff30!important;
+  }
+  /* Keep the native low-life red and mana colors under the bevels. */
+  html.ui221 #combatDock .vital i {
+    background-image:linear-gradient(#fff4 0%,#fff1 36%,#06132125 40%,#041c3845)!important;
+    box-shadow:inset 0 1px #e1fffd77,inset -1px 0 #d6faff88!important;
+  }
+  html.ui221 #combatDock .vital span {text-shadow:0 1px 1px #071525,0 0 3px #030b13,0 -1px 2px #081627!important}
+  html.ui221 #combatDock #experienceFill {background:var(--hh-brass)!important}
+  html.ui221 #combatDock :is(.skillLearn:not(.logosEvolve195),#passiveLearn):enabled,
+  html.ui221.mobile149o .mobileLearn149o:not(.logosEvolve195):enabled{
+    color:#132338!important;background:var(--hh-gilded)!important;
+    border-color:#ffecc2!important;
+    box-shadow:inset 0 0 0 1px #a47a40,0 2px 5px #0006,0 0 7px #ffd6852e!important;
+    text-shadow:0 1px #fff7!important;
+  }
+  html.ui221:not(.mobile149o) #combatDock .dockAux{border-left-color:#d5b16c55!important}
+  html.ui221:not(.mobile149o) #combatDock :is(.auxSlot button,.skillAction:not(.noMana,.active,.aim)){
+    border-color:transparent!important;
+    background:linear-gradient(#0d1c2d,#07131b) padding-box,var(--hh-brass) border-box!important;
+    border-radius:5px!important;
+  }
+  html.ui221:not(.mobile149o) #combatDock .skillAction.unlearned{
+    background:linear-gradient(#0a1726,#07131c) padding-box,linear-gradient(130deg,#d3dce1,#4a6776 40%,#89a0a9) border-box!important;
+  }
+  html.ui221 #combatDock :is(.skillAction:not(.unlearned),.auxSlot button) kbd{
+    color:#091725!important;background:var(--hh-crystal)!important;box-shadow:0 1px 3px #0009!important;
+  }
+  html.ui221 #combatDock .skillSlot .skillName,
+  html.ui221 #combatDock .auxSlot small{color:#f1efe7!important;text-shadow:0 1px 2px #030d19!important}
+  html.ui221 #combatDock .skillSlot .skillState{color:#c8d7df!important}
+
+  html.ui221 :is(#tacticalTop .tacticalTools,#prtsMore .prtsToolDrawer,#tacticalRoster163,
+    #costDock147,#skillTooltip,#combatToast,#trainingMini176,#trainingToggle176,#mobileShop149o,#mobileMenu149o,#mobileCost149o){
+    background:var(--hh-enamel) padding-box,var(--hh-brass) border-box!important;
+    border-color:transparent!important;
+    box-shadow:var(--hh-shadow)!important;
+    color:var(--u-ink)!important;
+  }
+  html.ui221 #matchSummary {
+    border-color:transparent!important;
+    background:var(--hh-star) left -23px center / 99px 99px no-repeat padding-box,
+      var(--hh-enamel) padding-box,var(--hh-brass) border-box!important;
+    box-shadow:var(--hh-shadow)!important;
+  }
+  html.ui221 #matchSummary strong {color:#fff2d0!important;text-shadow:0 1px 3px #010b16!important}
+  html.ui221 #matchSummary::before {color:var(--u-gold)!important}
+  html.ui221 #tacticalTop .tacticalTools button[data-tool="shop"] {
+    background:var(--hh-crystal)!important;box-shadow:inset 0 0 0 1px #fff6,0 2px 4px #0003!important;
+  }
+
+  html.ui221.mobile149o #combatDock.playerHud194>section{
+    background:var(--hh-enamel)!important;
+    box-shadow:0 0 0 2px #0a1a29,0 0 0 3px #d5ae6a,var(--hh-shadow)!important;
+  }
+  html.ui221.mobile149o #mobileMinimap149o{
+    border-color:var(--u-gold)!important;box-shadow:0 0 0 2px #142538ce,0 2px 8px #010a1f6b!important;
+  }
+  html.ui221.mobile149o #mobileControls149o #mobileAttack149o:not(.kaltsitDeploy201){
+    border-color:transparent!important;
+    background:var(--hh-star) center / 98% auto no-repeat padding-box,
+      radial-gradient(circle at 50% 20%,var(--hh-tone),#0a1c30 85%) padding-box,
+      var(--hh-brass) border-box!important;
+    box-shadow:inset 0 0 0 3px #081627,inset 0 0 0 4px #ffe3aa77,0 3px 8px #03132970!important;
+    color:#ffe7b1!important;
+  }
+  html.ui221.mobile149o #mobileControls149o :is(.mobileSummon149o,#mobileRecall149o){
+    border-color:#dab779!important;
+  }
+  html.ui221.mobile149o #mobileControls149o .mobileSkill149o .mobileLabel149o{
+    border-color:var(--u-gold)!important;background:#132538!important;
+  }
+  html.ui221.mobile149o #mobileControls149o #mobileStick149o{
+    background:radial-gradient(circle,#0b17213b 36%,#0c223755 37%,#0e20322e 63%,#11284180 64%,#10213760 67%,#e2c58e7d 68%,#0b21353d 70%)!important;
+  }
+  html.ui221.mobile149o #mobileControls149o .mobileStickKnob149o {
+    border-color:#eece93!important;
+    background:radial-gradient(circle at 36% 24%,#497186dd,#10283be6 74%)!important;
+    box-shadow:inset 0 0 0 2px #102636,inset 0 0 0 3px #bfe6e257,0 3px 6px #0004!important;
+  }
+}
+

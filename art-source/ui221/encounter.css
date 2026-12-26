@@ -1,0 +1,56 @@
+/* Map stills come from the actual rendered arenas. Only the two-card
+   formation changes. Preserve the game's art framing and countdown. */
+html.ui221[data-scenery221=duel]{--field221:url(duelend.webp)}
+html.ui221[data-scenery221=city]{--field221:url(churchfull.webp)}
+/* Older landscape rules set a top and bottom inset plus a translateY(-50%).
+   Keep the three icons inside the actual clipped preview on touch screens. */
+@layer encounter221 {
+html.ui221:not(.mobile149o) #draftPanel149s .draftSkillPreview149s{
+ transform:none!important; bottom:auto!important; top:16px!important; left:18px!important; margin:0!important;
+}
+html.ui221.mobile149o #draftPanel149s .draftSkillPreview149s{
+ display:flex!important; position:absolute!important; left:auto!important; right:9px!important; top:auto!important; bottom:8px!important;
+ height:26px!important; width:max-content!important; gap:4px!important; margin:0!important; transform:none!important; align-items:center!important;
+}
+html.ui221.mobile149o #draftPanel149s .draftSkillPreview149s>span { width:24px!important; height:24px!important; }
+}
+@layer encounter221 {
+  html.ui221.mobile149o :is(#matchBoard,#shop) .shortcut221{display:none!important}
+  html.ui221[data-scenery221] #deploymentLoad{
+    background:linear-gradient(90deg,#071622f7,#091d29cf 29%,transparent 72%),linear-gradient(0deg,#05141ef5,#0a172411 68%),var(--field221) center 22%/cover no-repeat,var(--u-bg)!important;
+  }
+  html.ui221[data-scenery221] #deploymentLoad .loadScene,html.ui221[data-scenery221] #deploymentLoad::after{display:none!important}
+  html.ui221 body:has(#deploymentLoad:not([hidden]):not(.leaving))>#replayLibraryButton165{visibility:hidden!important}
+  html.ui221[data-scenery221] #matchDeployment{
+    background:linear-gradient(115deg,#071925ef,#142b39ce 48%,#081621ea),var(--field221) center/cover no-repeat,var(--u-bg)!important;
+  }
+  @media(min-width:720px) and (orientation:landscape){
+    html.ui221 #matchDeployment .deploymentRows:has(.deployRow.blue>.deployCard:only-child):has(.deployRow.red>.deployCard:only-child){
+      --portrait-width:min(28vw,41vh,440px);--portrait-height:calc(var(--portrait-width) * 1.50);
+      display:grid!important;grid-template-columns:var(--portrait-width) min(18vw,226px) var(--portrait-width)!important;
+      grid-template-rows:minmax(0,1fr)!important;justify-content:center!important;align-items:center!important;
+      height:100%!important;max-width:none!important;max-height:var(--portrait-height)!important;
+    }
+    html.ui221.mobile149o #matchDeployment .deploymentRows:has(.deployRow.blue>.deployCard:only-child):has(.deployRow.red>.deployCard:only-child){
+      --portrait-width:min(33vw,73vh);--portrait-height:calc(var(--portrait-width) * .8);
+    }
+    html.ui221 #matchDeployment .deploymentRows:has(.deployRow.blue>.deployCard:only-child):has(.deployRow.red>.deployCard:only-child) .deployRow{
+      height:100%!important;width:100%!important;max-width:none!important;grid-template-rows:minmax(0,1fr)!important;
+    }
+    html.ui221 #matchDeployment .deploymentRows:has(.deployRow.blue>.deployCard:only-child):has(.deployRow.red>.deployCard:only-child) .deployVersus{
+      display:flex!important;flex-direction:column!important;align-self:center!important;
+      align-items:center!important;justify-content:center!important;gap:clamp(6px,1.8vh,24px)!important;height:100%!important;
+    }
+    html.ui221 #matchDeployment .deploymentRows:has(.deployRow.blue>.deployCard:only-child):has(.deployRow.red>.deployCard:only-child) .deployVersus>i{
+      flex:0 1 16%!important;min-height:0!important;max-height:90px!important;width:1px!important;
+      background:linear-gradient(transparent,var(--u-gold),transparent)!important;
+    }
+    html.ui221 #matchDeployment .deploymentRows:has(.deployRow.blue>.deployCard:only-child):has(.deployRow.red>.deployCard:only-child) .deployVersus>b{
+      font:italic 900 clamp(36px,6vw,98px)/1 "Segoe UI",sans-serif!important;letter-spacing:-.04em!important;
+      padding-right:.12em!important;text-shadow:0 1px 24px #ffba5544!important;
+    }
+    html.ui221 #matchDeployment .deploymentRows:has(.deployRow.blue>.deployCard:only-child):has(.deployRow.red>.deployCard:only-child) .deployTeam179{
+      font:600 clamp(10px,1.05vw,16px)/1.3 var(--u-font)!important;letter-spacing:.13em!important;
+    }
+  }
+}

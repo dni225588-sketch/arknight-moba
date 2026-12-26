@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128">
+<title>虚弱</title>
+<defs>
+<linearGradient id="base" x2="0" y2="1"><stop stop-color="#1c1a1d"/><stop offset=".74" stop-color="#3c393b"/><stop offset="1" stop-color="#615e60"/></linearGradient>
+<linearGradient id="color" x2=".15" y2="1"><stop stop-color="#562686"/><stop offset=".58" stop-color="#9554ce"/><stop offset="1" stop-color="#db87ff"/></linearGradient>
+<filter id="lift" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.2"/></filter>
+<g id="glyph"><path fill-rule="evenodd" d="M8 29 34 34Q62 15 94 34L120 29 105 47Q64 92 23 47ZM32 43Q61 77 96 43 63 21 32 43Z"/>
+   <path d="M64 27 76 42 64 61 52 42Z"/>
+   <path d="M21 62 64 82 107 62 100 79 64 98 28 79ZM37 92 64 105 91 92 64 120Z"/>
+   <path d="M23 8 34 12 36 28 25 24ZM105 8 94 12 92 28 103 24ZM5 47 15 57 19 79 9 67ZM123 47 113 57 109 79 119 67Z"/></g>
+</defs>
+<path fill="url(#base)" d="M0 0H128V128H0Z"/>
+<path fill="url(#color)" d="M0 0H128V62L64 128 0 62Z"/>
+   <path fill="#351351" opacity=".72" d="M0 15 64 48 128 15V38L64 80 0 38ZM0 68 64 102 128 68 64 124Z"/>
+   <path fill="#f19cff" opacity=".52" d="M8 0H19L26 55ZM42 0H63L66 60ZM103 0H120L99 72Z"/>
+<use href="#glyph" opacity=".65" transform="translate(0 3)" filter="url(#lift)"/>
+<use href="#glyph" fill="#fff"/>
+</svg>

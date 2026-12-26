@@ -1,0 +1,28 @@
+/* UI-221 • shared contrast and controls. Colors follow the existing theme flags. */
+html.ui221{
+ --u-bg:#0b171f;--u-panel:#122630;--u-raised:#1b3740;--u-ink:#f4f6f2;--u-sub:#adbec2;
+ --u-line:#36505a;--u-accent:#72e6ce;--u-gold:#ecc88a;--u-danger:#ff8089;
+ --u-shadow:0 14px 48px #0008,0 1px 0 #ffffff0f inset;
+ --u-font:"Segoe UI","Microsoft YaHei UI","Microsoft YaHei",Arial,sans-serif;
+ --u-numerals:Consolas,"Lucida Console",monospace;
+ --u-halo:color-mix(in srgb,var(--u-accent) 18%,transparent);
+ --u-surface:linear-gradient(120deg,var(--u-raised),var(--u-panel));
+ --u-clock:185deg;
+}
+html.ui221.industrial20:not(.champion23){
+ --u-bg:#12191f;--u-panel:#1a252b;--u-raised:#2a3941;--u-line:#46545a;--u-accent:#ffd35b;--u-gold:#ffce92;--u-sub:#c2c8c9;
+}
+html.ui221.champion23{
+ --u-bg:#0e1420;--u-panel:#172433;--u-raised:#23384b;--u-line:#3a5164;--u-accent:#ff7793;--u-gold:#f6d39a;--u-sub:#b5c5d4;
+}
+html.ui221 :where(#select,#lanPanel,#draft149s,#settings21,#matchBoard,#shop,#equipmentBook171,#trainingPanel176,#notice21,#replayLibrary165) *{
+ scrollbar-color:color-mix(in srgb,var(--u-accent) 40%,var(--u-line)) #0a161e55;scrollbar-width:thin;
+}
+html.ui221 :is(button,[role="button"],a,select,input,[tabindex]):focus-visible{
+ outline:2px solid var(--u-accent)!important;outline-offset:-3px!important;
+}
+html.ui221 :is(button,select,[role="button"]) {touch-action:manipulation}
+html.ui221 button:active:not(:disabled){filter:brightness(.91)}
+@media (prefers-reduced-motion:reduce){
+ html.ui221 :where(#select,#settings21,#deploymentLoad,#matchDeployment,#shop,#matchBoard,#combatDock) *{scroll-behavior:auto!important;transition-duration:0s!important}
+}

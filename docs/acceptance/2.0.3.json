@@ -1,0 +1,364 @@
+{
+  "schema": 1,
+  "id": "release-2.0.3-legacy-baseline",
+  "version": "2.0.3",
+  "status": "legacy-baseline",
+  "fingerprint": {
+    "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7",
+    "coreSHA256": "fbbe15bd0471eafa5ec26c16971de95f2208c8a3c985889db870e2dc45f9f982",
+    "configSHA256": "c2309c38c87baf606f2c85b4c929d19f8c8ec32278af81949959111e0e33dae5",
+    "manifestSHA256": "d77eb0614a9c4b770ddb8938d5e8ccecba43c2b50c66366eb4838dc415e9f7e8",
+    "inventorySHA256": "703f317d7cf3ab05acb752bcb20bad764c208da2eb3c003ea25afa9f54025ed1",
+    "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+    "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+    "capability": "talulah202-v1-fbbe15bd0471eafa-c2309c38c87baf60"
+  },
+  "scope": [
+    {
+      "category": "avatar",
+      "targets": [
+        "theresis",
+        "kaltsit"
+      ],
+      "requirements": [
+        "LEGACY-AVATAR-NATIVE-ROUTING"
+      ]
+    },
+    {
+      "category": "deployment",
+      "targets": [
+        "talulah",
+        "viviana",
+        "jian",
+        "kaltsit"
+      ],
+      "requirements": [
+        "LEGACY-DEPLOYMENT-E2"
+      ]
+    },
+    {
+      "category": "bp-background",
+      "targets": [
+        "viviana",
+        "jian"
+      ],
+      "requirements": [
+        "LEGACY-BP-E2"
+      ]
+    },
+    {
+      "category": "rules",
+      "targets": [
+        "game"
+      ],
+      "requirements": [
+        "LEGACY-BATTLE-MAP-EQUIVALENCE"
+      ]
+    },
+    {
+      "category": "platform",
+      "targets": [
+        "pc",
+        "android"
+      ],
+      "requirements": [
+        "LEGACY-PACKAGE-INTEGRITY"
+      ]
+    },
+    {
+      "category": "network",
+      "targets": [
+        "cloud"
+      ],
+      "requirements": [
+        "LEGACY-DEPLOYED-BYTES-READINESS"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "legacy-source-equivalence-202-to-203",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/presentation203/equivalence.json",
+          "sha256": "b64d104af3ff44070dfd95e38508a16d492dfbe311c4a80687c27b7b3b27672d",
+          "kind": "report",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        },
+        {
+          "path": "reports/release203/validation.json",
+          "sha256": "ecff85a616124716f936ecb5c43149d7d40b530e77260e60837d8e8fe57e1864",
+          "kind": "report",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        }
+      ]
+    },
+    {
+      "id": "legacy-avatars-final-pc-champion-menu",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/presentation203/avatars-5fb-plain-pc/report.json",
+          "sha256": "52133fd30f917a45c9979b0848a3f436d9d6e4f0a3ebd504d1b6b8c6a5f15df1",
+          "kind": "report",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        },
+        {
+          "path": "reports/presentation203/avatars-5fb-plain-pc/champion-menu.png",
+          "sha256": "e26964fec199de8a145a5e9d3c99f8aefacb4ad21f793e82f3cd4b0731e35006",
+          "kind": "image",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        }
+      ]
+    },
+    {
+      "id": "legacy-pc-deployment-4-e2-cases",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/presentation203/pc/deployment-report.json",
+          "sha256": "929d310bc9c4e48c1bac660186a2471dca2f39c738fcf81c09e126bb463d3db8",
+          "kind": "report",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        },
+        {
+          "path": "reports/presentation203/pc/talulah-deployment-e2.png",
+          "sha256": "d4250d828f3791da96d9b9c3721a37e227899926a468b38669f03692e5600b8f",
+          "kind": "image",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        },
+        {
+          "path": "reports/presentation203/pc/viviana-deployment-e2.png",
+          "sha256": "6aaf98aa49eae1d0970fe9f2daecd2e76c4a21552222fea97f32e1a02121153f",
+          "kind": "image",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        },
+        {
+          "path": "reports/presentation203/pc/jian-deployment-e2.png",
+          "sha256": "479f3924294c1d7c7c7c73e90475d0ad830621de892d94dc0d14df57d18e7a61",
+          "kind": "image",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        },
+        {
+          "path": "reports/presentation203/pc/kaltsit-deployment-e2.png",
+          "sha256": "56751e731281349605a5be430b9fe31c537ddafa3a965b27a62888e362e064c7",
+          "kind": "image",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        }
+      ]
+    },
+    {
+      "id": "legacy-pc-bp-2-e2-cases",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/presentation203/pc/bp-report.json",
+          "sha256": "485485dfbc9b3475327ea9398adcedc67699d7bfa624325b5385603a3b49a05e",
+          "kind": "report",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        },
+        {
+          "path": "reports/presentation203/pc/viviana-bp-e2.png",
+          "sha256": "5be0628f0f0d1e5552fccac27b04e9bb25b1463139dcfb67b6f32824a1f72d45",
+          "kind": "image",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        },
+        {
+          "path": "reports/presentation203/pc/jian-bp-e2.png",
+          "sha256": "4b64dd7a1a977c6a3c9c616af60b806e0b020f876f5abefd9dd8ba054ae43297",
+          "kind": "image",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        }
+      ]
+    },
+    {
+      "id": "legacy-mobile-deployment-4-e2-cases",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/presentation203/mobile/deployment-report.json",
+          "sha256": "a893c2e1df8dff9ea21fc24d82bc2e1c3c2e90c27937c95dc94b14f88219dd0f",
+          "kind": "report",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        },
+        {
+          "path": "reports/presentation203/mobile/talulah-deployment-e2.png",
+          "sha256": "430150f027d0de1b7d7af909be14b60177797b075d8df0aed6b7c6fb3372f3ce",
+          "kind": "image",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        },
+        {
+          "path": "reports/presentation203/mobile/viviana-deployment-e2.png",
+          "sha256": "192e3be34214f513b8ef8b2ec7b1c54ce69c371b4862fdd61d6074521a3d8fb6",
+          "kind": "image",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        },
+        {
+          "path": "reports/presentation203/mobile/jian-deployment-e2.png",
+          "sha256": "a310ff136c8e7a5f9462848476e68ba4f3310194623000786cfbdb57bdd3d34f",
+          "kind": "image",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        },
+        {
+          "path": "reports/presentation203/mobile/kaltsit-deployment-e2.png",
+          "sha256": "8d50e2111f3fa73f748ce4602af251e8724704dfd373454131b2df6566746e56",
+          "kind": "image",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        }
+      ]
+    },
+    {
+      "id": "legacy-mobile-bp-2-e2-cases",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/presentation203/mobile/bp-report.json",
+          "sha256": "15e625808f7950e0f2f4d7dee8411f90e3c98dec77ec7afdc6e465c0c123511a",
+          "kind": "report",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        },
+        {
+          "path": "reports/presentation203/mobile/viviana-bp-e2.png",
+          "sha256": "95938a29c0040b7b0be86ca167f0ca6ca0646b17f214d4bf9d65c12014101a6f",
+          "kind": "image",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        },
+        {
+          "path": "reports/presentation203/mobile/jian-bp-e2.png",
+          "sha256": "ab1c353b1a6f4374a39acfb9d04a0854bf7fa2661c001c6bb64650853f7b0bf7",
+          "kind": "image",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        }
+      ]
+    },
+    {
+      "id": "legacy-pc-package-and-native-host-integrity",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/release203/pc-release.json",
+          "sha256": "48b96721f24b948246681150a352b41431983eb9209519207d81c4bb92c99438",
+          "kind": "report",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        },
+        {
+          "path": "reports/release203/pc-host-smoke.json",
+          "sha256": "29c3443b24d9db11b5b84e0a715462c7da54ad49c383dde125691f3203b16098",
+          "kind": "report",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        }
+      ]
+    },
+    {
+      "id": "legacy-android-package-signature-and-upgrade-integrity",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/release203/android-release.json",
+          "sha256": "a88e851c1d9f8c039bc21d81beebd94959d4728135119d63dd8267e527083a5c",
+          "kind": "report",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        }
+      ]
+    },
+    {
+      "id": "legacy-cloud-installed-bytes-and-readonly-readiness",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "reports/release203/cloud-deployment.json",
+          "sha256": "4c8552c33958723374915ace501d0f7cfa3fc3c28eca6d1d04114629deb14b59",
+          "kind": "report",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        },
+        {
+          "path": "reports/release203/cloud-ready.json",
+          "sha256": "03902dbab7ce5eaa316205926c55daaf6894c09767018228b13badfc32e3f8fa",
+          "kind": "report",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        }
+      ]
+    },
+    {
+      "id": "legacy-avatars-final-bp-seats",
+      "status": "unverified",
+      "evidence": [
+        {
+          "path": "reports/presentation203/avatar-paths-5fb0/report.json",
+          "sha256": "6c3c7503618fc73c0c5e0c3c513f22f29b401371658a791996aad1276ee306f1",
+          "kind": "report",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        }
+      ]
+    },
+    {
+      "id": "legacy-avatars-final-minimap",
+      "status": "unverified",
+      "evidence": [
+        {
+          "path": "reports/presentation203/avatar-paths-5fb0/report.json",
+          "sha256": "6c3c7503618fc73c0c5e0c3c513f22f29b401371658a791996aad1276ee306f1",
+          "kind": "report",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        }
+      ]
+    },
+    {
+      "id": "legacy-avatars-complete-waiting-room-path",
+      "status": "unverified",
+      "evidence": [
+        {
+          "path": "reports/presentation203/avatar-paths-5fb0/report.json",
+          "sha256": "6c3c7503618fc73c0c5e0c3c513f22f29b401371658a791996aad1276ee306f1",
+          "kind": "report",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        }
+      ]
+    },
+    {
+      "id": "legacy-avatars-final-mobile-no-probe-menu",
+      "status": "unverified",
+      "evidence": []
+    },
+    {
+      "id": "legacy-android-physical-device",
+      "status": "unverified",
+      "evidence": [
+        {
+          "path": "reports/release203/android-release.json",
+          "sha256": "a88e851c1d9f8c039bc21d81beebd94959d4728135119d63dd8267e527083a5c",
+          "kind": "report",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        }
+      ]
+    },
+    {
+      "id": "legacy-real-gpu-performance",
+      "status": "unverified",
+      "evidence": []
+    },
+    {
+      "id": "legacy-full-room-wan-performance",
+      "status": "unverified",
+      "evidence": [
+        {
+          "path": "reports/release203/cloud-deployment.json",
+          "sha256": "4c8552c33958723374915ace501d0f7cfa3fc3c28eca6d1d04114629deb14b59",
+          "kind": "report",
+          "runtimeSHA256": "5fb0433e19828b7d9bde7ad3741c817c98c9f75baf383be2999d2e9e28aa7ba7"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "这是从 2.0.3 既有证据整理的历史基线，不是按本次固定工作流程重新批准；未填写新规则批准哈希，也不允许据此发布新候选。",
+    "passed 只覆盖所列报告和截图的实际范围：最终 PC champion 菜单的两头像、PC/手机模拟各四部署精二与薇薇安娜/锏 BP 背景；未宣称所有头像消费者或所有主题在最终原始字节上均已复验。",
+    "三主题旧头像报告使用较早候选和只读探针，未纳入这里的最终原始字节 passed 项；最终手机无探针菜单仍为 unverified。",
+    "avatar-paths-5fb0 报告实际 passed:false，重载后探针未定义；等待卡仅有局部观察，完整等待路径、BP 席位和小地图不计为通过。",
+    "战斗、地图、碰撞及既有网络逻辑的历史结果只凭所列精确来源等价报告有限复用，不声称在 2.0.3 重新跑过完整战斗回归。",
+    "PC/mobile 画面为浏览器及软件 WebGL/手机模拟，不能证明真实 GPU 性能；APK 签名、解包与升级连续性不能证明实体 Android/WebView 运行。",
+    "云端检查为已安装字节、端点和只读就绪核验，不是满房 WAN 压测；切换前观察为空房，但当时没有锁住入场。",
+    "reports/ 与图片按既有 .gitignore 不追踪。这里记录真实文件哈希供归档恢复后核验；干净克隆缺少原始证据时不可据本收据补称新门禁通过。"
+  ]
+}

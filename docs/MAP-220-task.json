@@ -1,0 +1,124 @@
+{
+  "id": "MAP-220",
+  "kind": "duel-environment",
+  "stage": "preview",
+  "authorized": true,
+  "status": "complete",
+  "authorizationSource": "用户要求同步更新 1V1 地图，保留原版。",
+  "summary": "拉特兰 · 天律长廊，单路对决独立预览，与性能优化任务并行。",
+  "sourceBaseline": "docs/releases/PERF-218-l7-source.json",
+  "sourceSHA256": "9968dd3e9cef913aa42d0935c04328fa5c51b43beece8819209930cae17a5417",
+  "requirements": [
+    {
+      "id": "MAP-220-01",
+      "category": "ui-layout",
+      "targets": [
+        "duel-battlefield",
+        "overhead"
+      ],
+      "text": "为单人对决添加圣城长廊、圣堂、园艺、云海和同款防御塔，提供独立入口和俯视图。"
+    },
+    {
+      "id": "MAP-220-02",
+      "category": "rules",
+      "targets": [
+        "map-integrity"
+      ],
+      "text": "保留地图尺寸、泉水、塔、草、墙体与 1V1 规则，不覆盖 5V5 和原版。"
+    }
+  ],
+  "affected": [
+    {
+      "category": "ui-layout",
+      "targets": [
+        "duel-battlefield",
+        "overhead"
+      ]
+    },
+    {
+      "category": "rules",
+      "targets": [
+        "map-integrity"
+      ]
+    }
+  ],
+  "nextAction": "保持独立本机预览。正式整合时须从当时的新基线构建，并完成对应阶段验收。",
+  "remaining": [],
+  "candidate": {
+    "version": "2.0.13",
+    "source": "docs/releases/MAP-220-d3-source.json",
+    "sourceSHA256": "92c56172ecdf9f38662f5c661185993d5a0cd0ba2b5fb77eb2e88258598af1e7",
+    "inventory": "docs/releases/MAP-220-d3-files.json",
+    "inventorySHA256": "1a4e888b93d207f1ad5e09f6c0a84666149a3787ad3f866960f29ef861573390",
+    "preview": true,
+    "formalRelease": false,
+    "tag": "d3",
+    "game": ".local/duel220/d3/game",
+    "mapArtId": "laterano216",
+    "fingerprint": {
+      "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8",
+      "coreSHA256": "f36695259beab3a4a6cd17962d22ebcd48dd09b741a0f169555302f2acc09223",
+      "configSHA256": "2d1eb0d3b70a16387c0c963ee861ce75531b649a310a56e26b0599f9497036dd",
+      "manifestSHA256": "66bcc2df213e32d8576fe5166b2a7fd1aa843e87488ad20a3e80e6944ac0a2c9",
+      "inventorySHA256": "1a4e888b93d207f1ad5e09f6c0a84666149a3787ad3f866960f29ef861573390",
+      "mapSHA256": "e8711b1eb54c34f932edc5b61b859e4a5651ff4cd367953e4c2672654a0e55dd",
+      "solidsSHA256": "3f11c140a780210bd77c293371f59bddeb1d38c9420d000a1c265dff88afbf49",
+      "capability": "wall213-v1-f36695259beab3a4-2d1eb0d3b70a1638"
+    },
+    "acceptance": "docs/acceptance/MAP-220-d3.json",
+    "status": "preview"
+  },
+  "limitations": [
+    "独立本机预览，没有发布、监听服务、进行真实双人联网或真机测试。",
+    "俯视与斜视图使用临时正交相机，单独复核，不冒充正常操作入口。",
+    "模拟触屏使用桌面 Edge，训练营对位使用测试接口。未全面覆盖键盘和触屏操作、等级成长与异常输入。",
+    "帧间隔只取电脑端开场出兵后 5 秒。不能代表持续交战、5V5 或联机表现。"
+  ],
+  "results": {
+    "layout": "保留原 1V1 单路、2 塔、2 草丛、8 墙、1170 碰撞体，校验两套引擎。",
+    "duelSHA256": "87c9f5d50bb560cd161730989d3f5962eb512f9476e1e4ca15fe9609948c4a8c",
+    "solidsSHA256": "1963d728956a3c50274d0a11efd9cb43bed3d134414820728f4987fea4cf8230",
+    "launcher": "tools/启动拉特兰1V1.cmd",
+    "actualEntry": "快速演习，双方各 1 干员，兵线推进，原版与 5V5 菜单检查通过。",
+    "views": [
+      "pc-prts",
+      "pc-industrial",
+      "pc-champion",
+      "mobile-prts",
+      "mobile-industrial",
+      "mobile-champion"
+    ],
+    "art": [
+      {
+        "path": "reports/duel220/d3/overhead.png",
+        "sha256": "98e3971ea34fae63d535c30929efc3bdcacdfac785e6d98af54d663f413f20ae",
+        "kind": "image",
+        "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+      },
+      {
+        "path": "reports/duel220/d3/vista.png",
+        "sha256": "37b8eb148900fb4971390dc0015702f8d20a8fa3b7c32fd6a0afc24fa804dc8d",
+        "kind": "image",
+        "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+      },
+      {
+        "path": "reports/duel220/d3/center.png",
+        "sha256": "ffc6d61a62df1d1714c02efdf3b9a351276e22db856ec0d56421dbb919d30f82",
+        "kind": "image",
+        "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+      },
+      {
+        "path": "reports/duel220/d3/chapel.png",
+        "sha256": "d5534cbc4e8f5cea89982da64b8a688cea8a111264c51fc2fca6073d524e116c",
+        "kind": "image",
+        "runtimeSHA256": "3497bb746aad10d617f7752684dac0702d8c1e38077147e60afae17d7b3e70d8"
+      }
+    ],
+    "perf": {
+      "scope": "Edge 1920x1080，开局出兵 5 秒",
+      "frames": 720,
+      "p95Ms": 7.099999999998545,
+      "over50ms": 0
+    }
+  }
+}

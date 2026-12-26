@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "kind": "native-Spine-atlas-region-extraction-not-free-projectile",
+  "sourceBundle": "D:\\Hypergryph Launcher\\games\\Arknights Game\\Arknights_Data\\StreamingAssets\\AB\\Windows\\chararts\\char_355_ethan.ab",
+  "sourceBundleSHA256": "5eeae02807fb7fb5734e245bd35bdd9232a4a986460ede0b132a1f4d37a3d175",
+  "atlas": {
+    "pathID": "-748495746696285844",
+    "sourceObjectSHA256": "6a5ac7b2a29054f0e3fd2989f1e30b1daa77a4113c06aaeb5450e6adc3778db5",
+    "name": "char_355_ethan.atlas",
+    "size": [
+      256,
+      256
+    ]
+  },
+  "rgbTexture": {
+    "pathID": "4760046484409333467",
+    "name": "char_355_ethan",
+    "sourceObjectSHA256": "dc084ebda7ca705009938033a686eac7d3e330ae8eab7189a1c8cfbf8f5e270c"
+  },
+  "alphaTexture": {
+    "pathID": "5435817923641240382",
+    "name": "char_355_ethan[alpha]",
+    "sourceObjectSHA256": "b415c81bb81c22ad64fdee75e82cef06ecbd03447e23315024a411ebc42d3a08"
+  },
+  "operation": "Use native RGB with separately packed native alpha texture red channel as alpha; crop exact unrotated C_Yoyo_A/B regions. No redraw, recolor or upscale.",
+  "regions": [
+    {
+      "region": "C_Yoyo_A",
+      "xy": [
+        95,
+        3
+      ],
+      "size": [
+        29,
+        29
+      ],
+      "rotate": false,
+      "path": "art-source/hex004/operators/native-v2/ethan/yoyo-C_Yoyo_A.png",
+      "sha256": "57a5c0cb1e778dedc277e3c789049402a6ed64af9ec877fb737e61fdb94001d3",
+      "bytes": 1385
+    },
+    {
+      "region": "C_Yoyo_B",
+      "xy": [
+        104,
+        72
+      ],
+      "size": [
+        29,
+        29
+      ],
+      "rotate": false,
+      "path": "art-source/hex004/operators/native-v2/ethan/yoyo-C_Yoyo_B.png",
+      "sha256": "9223986cdd216ece63ba33ab1bf53e22c2bb42f3d1e10441e98caa16a065e5a9",
+      "bytes": 1345
+    }
+  ],
+  "limitation": "29x29 native weapon parts only. Requires new MOBA flight/return behavior and sizing; original Ethan attack is area attack, not independent projectile."
+}

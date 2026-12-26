@@ -43,6 +43,20 @@ if(process.argv.includes('--check-cosmetic-switch')){
     return {passed:true,oldBoundaryRestored:true,cachedGroundShaderDisabled:true,resourcesReused:true,collisionUnchanged:true};
   })()\`);\n report.sanctuary = await run(`);
 }
+if(process.argv.includes('--check-rebuild-resources')){
+  replace('report.sanctuary = await run(',`report.rebuildResources=await run(\`(()=>{
+    if(!cityActive187())return {skipped:true};
+    const mode=CITY187.mode,before=JSON.stringify({map:MAP,solids:SOLIDS}),samples=[];
+    for(let i=0;i<8;i++){
+      CITY187.mode='off';buildArena160();renderer.render(scene,camera);
+      CITY187.mode=mode;buildArena160();renderer.render(scene,camera);
+      samples.push({geometries:renderer.info.memory.geometries,textures:renderer.info.memory.textures});
+    }
+    const tail=samples.slice(2);if(tail.some(x=>x.geometries!==tail[0].geometries||x.textures!==tail[0].textures))throw Error('renderer resources grow on repeated rebuild');
+    if(before!==JSON.stringify({map:MAP,solids:SOLIDS}))throw Error('rebuild changed map or solids');
+    return {passed:true,cycles:8,samples,scope:'in-page visual arena off/on rebuild; renderer tracked resources only'};
+  })()\`);\n report.sanctuary = await run(`);
+}
 // GPU mode is an explicit comparative measurement option; the usual fixture
 // stays software-rendered, low priority and entirely in the background.
 if(process.argv.includes('--hardware-gpu')){

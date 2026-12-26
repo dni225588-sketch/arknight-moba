@@ -1,0 +1,12 @@
+'use strict';
+// Audit every projected triangle edge of the two relocated native wall panels.
+const fs=require('fs'),assert=require('assert/strict');
+const map=require('../reports/sanctuary/edge-facility-last4-candidate-map.json'),report=require('../reports/sanctuary/edge-facade039-margin.json');
+const m=require('../art-source/church186/native/church-candidates.json').models.find(x=>x.id==='S_Outworld_WallB_18'),wall=map.walls23.find(w=>w.id==='sr-wall-039').points;
+const instances=report.church186Before.metadata.instances.filter(x=>x.wallId==='sr-wall-039'&&x.role==='wall-bay'&&x.transform.x < -40.3&&x.transform.x > -40.4&&x.transform.z < -18&&x.transform.z > -25);assert.equal(instances.length,2);
+const cross=(a,b,c)=>(b.x-a.x)*(c.z-a.z)-(b.z-a.z)*(c.x-a.x);
+function pd(p,a,b){const x=b.x-a.x,z=b.z-a.z,t=Math.max(0,Math.min(1,((p.x-a.x)*x+(p.z-a.z)*z)/(x*x+z*z||1)));return Math.hypot(p.x-a.x-x*t,p.z-a.z-z*t)}
+function sd(a,b,c,d){let p=cross(a,b,c),q=cross(a,b,d),r=cross(c,d,a),s=cross(c,d,b);if(p*q<=0&&r*s<=0&&Math.max(Math.min(a.x,b.x),Math.min(c.x,d.x))<=Math.min(Math.max(a.x,b.x),Math.max(c.x,d.x))+1e-9&&Math.max(Math.min(a.z,b.z),Math.min(c.z,d.z))<=Math.min(Math.max(a.z,b.z),Math.max(c.z,d.z))+1e-9)return 0;return Math.min(pd(a,c,d),pd(b,c,d),pd(c,a,b),pd(d,a,b))}
+function inside(p){let v=false;for(let i=0,j=wall.length-1;i<wall.length;j=i++){let a=wall[i],b=wall[j];if((a.z>p.z)!==(b.z>p.z)&&p.x<(b.x-a.x)*(p.z-a.z)/(b.z-a.z)+a.x)v=!v}return v;}
+let results=[];for(const it of instances){let t=it.transform,c=Math.cos(t.yaw),s=Math.sin(t.yaw),p=[];for(let i=0;i<m.positions.length;i+=3){let x=m.positions[i]*t.sx,z=m.positions[i+2]*t.sz;p.push({x:t.x+c*x-s*z,z:t.z+s*x+c*z})}let min=Infinity,outside=0,edges=0;for(const v of p)if(!inside(v))outside++;for(let i=0;i<m.indices.length;i+=3){let ids=m.indices.slice(i,i+3);for(let e=0;e<3;e++){let a=p[ids[e]],b=p[ids[(e+1)%3]];edges++;for(let j=0;j<wall.length;j++)min=Math.min(min,sd(a,b,wall[j],wall[(j+1)%wall.length]));}}results.push({transform:t,vertices:p.length,projectedTriangleEdges:edges,outsideVertices:outside,minEdgeClearance:min});assert.equal(outside,0);assert(min>=.15-1e-8,'panel lacks .15 WU collision margin');}
+fs.writeFileSync('reports/sanctuary/edge-facade039-clearance.json',JSON.stringify({mapHash:require('crypto').createHash('sha256').update(JSON.stringify(map)).digest('hex'),results},null,2));console.log(JSON.stringify(results));

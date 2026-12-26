@@ -1,6 +1,6 @@
 {
   "name": "ash-crossroads-moba",
-  "version": "1.9.7",
+  "version": "2.0.3",
   "private": true,
   "description": "灰烬交汇 MOBA 私有协作基线",
   "engines": {
@@ -8,7 +8,17 @@
   },
   "scripts": {
     "start": "node tools/start.cjs",
+    "preview:hex206": "node tools/start-hex206-from-repository.cjs",
+    "verify:hex206": "node tools/restore-hex206-snapshot.cjs --verify-only",
+    "preview:kaltsit": "node tools/start-kaltsit201.cjs --port 18999 --managed-host",
+    "build:kaltsit": "node tools/build-kaltsit201.cjs --require-fx --require-release",
+    "test:kaltsit": "node tools/test-kaltsit201-core.cjs --game=.local/kaltsit201/game",
     "check": "node tools/check.cjs",
+    "workflow:resume": "node tools/workflow.cjs resume",
+    "workflow:check": "node tools/workflow.cjs check",
+    "workflow:release": "node tools/workflow.cjs gate",
+    "workflow:export-deploy": "node tools/workflow.cjs export-deploy",
+    "test:workflow": "node --test tools/tests/workflow.test.cjs",
     "test": "node --test tools/tests/player-commands.test.cjs tools/tests/minion-bodies.test.cjs tools/tests/combat-polish200.test.cjs",
     "test:regression": "node tools/ci-regression.cjs",
     "build": "node tools/build.cjs",

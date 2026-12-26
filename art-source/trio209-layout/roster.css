@@ -1,0 +1,6 @@
+/* The desktop PRTS and Industrial rosters use a scrolling grid. Keep every
+   operator row at its intrinsic height as more operators join the roster. */
+html.prts12:not(.mobile149o):not(.champion23) #selectCards {
+  grid-auto-rows: max-content;
+  align-content: start;
+}
