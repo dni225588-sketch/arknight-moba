@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'self' file: 'unsafe-inline';script-src 'self' file:;img-src 'self' file: data:;font-src 'none';object-src 'none';base-uri 'none'">
+<title>灰烬交汇　｜　作战结算 · 评分审核稿</title>
+<link rel="stylesheet" href="post.css">
+</head>
+<body data-theme="champion">
+<div id="city"></div><div id="sky"></div><div id="stars"></div>
+<div id="app">
+  <header>
+    <div class="project">
+      <div class="mark" aria-hidden="true"><svg viewBox="0 0 52 52"><path fill="none" stroke="currentColor" d="M26 2 50 26 26 50 2 26Z M26 8 44 26 26 44 8 26Z"/><path fill="currentColor" d="M11 34 26 13 41 34 26 26Z M17 35 26 30 35 35 26 34Z"/><path fill="#0b161f" d="M21 28 26 19 27 26Z"/></svg></div>
+      <div><b>作战结算</b><small id="place"></small></div>
+    </div>
+    <div id="victory"></div>
+    <div class="case"><label for="examples">切换战例</label><div class="select-wrap"><select id="examples" title="切换内核模拟战例"></select></div></div>
+  </header>
+  <main>
+    <aside class="focus" id="profile" aria-label="干员表现"></aside>
+    <section id="stats" aria-label="战报">
+      <div class="tabs"><nav id="nav" aria-label="战报视图"></nav>
+        <button class="subtle" id="self"></button></div>
+      <div id="board"></div>
+    </section>
+  </main>
+  <footer>
+    <div class="preview"><i></i>审核样稿<span></span><span id="source"></span></div>
+    <div class="keys"><kbd>↑</kbd><kbd>↓</kbd> 切换干员 <kbd>←</kbd><kbd>→</kbd> 切换视图</div>
+    <div class="tools">
+      <div id="palettes" aria-label="预览配色">
+        <button data-color="champion" title="荣光" aria-label="荣光配色" aria-pressed="true"></button>
+        <button data-color="prts" title="PRTS" aria-label="PRTS 配色" aria-pressed="false"></button>
+        <button data-color="industrial" title="工业" aria-label="工业配色" aria-pressed="false"></button>
+      </div>
+      <button class="link" id="rules">评分规则 <span>?</span></button>
+    </div>
+  </footer>
+</div>
+<div id="tip" role="tooltip" hidden></div>
+<div id="speak" aria-live="polite" class="sr"></div>
+<dialog id="manual" aria-labelledby="legend"></dialog>
+<script src="examples.js"></script>
+<script src="score.js"></script>
+<script src="screen.js"></script>
+</body></html>

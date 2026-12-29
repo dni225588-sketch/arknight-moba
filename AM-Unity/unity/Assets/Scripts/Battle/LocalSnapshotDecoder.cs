@@ -72,3 +72,32 @@ namespace AshLan
         }
     }
 }
+
+#if UNITY_STANDALONE_WIN && !UNITY_EDITOR
+namespace AshLan
+{
+    // PM-01. A null report means use the existing scoreboard unchanged.
+    public partial class Snapshot
+    {
+        public PostMatchReport257 post257;
+    }
+
+    [Serializable] public sealed class PostMatchReport257
+    {
+        public int schema, seconds;
+        public string mode, winner;
+        public PostMatchPlayer257[] players;
+    }
+
+    [Serializable] public sealed class PostMatchPlayer257
+    {
+        public string id, team, hero, role, grade, why, award;
+        public int level, kills, deaths, assists, cs, gold, worth;
+        public int damage, taken, building, epic, heals, shields, control;
+        // Negative means not applicable. Rank zero is unranked.
+        public int participation, score10, rank;
+        public int[] points, weights;
+        public string[] badges;
+    }
+}
+#endif

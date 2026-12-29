@@ -675,5 +675,218 @@ function ashTuning256(c) {
    return {owns,act,cleanse};
  }
 })();
+;
+(function(){
+// PC post-match prototype. All writes stay on one eligible match. No history of
+// player positions, item plans, fog state, or mid-game extra wire data.
+function installReport257(score) {
+  const start = ashFinishSolo87, seat = ashSeatFrame254, sessions = new WeakMap();
+  const valid = n => Number.isFinite(n) && n > 0 ? n : 0;
+  function startCounters(m, opt) {
+    const solo = m.players.length === 2;
+    const role = p => solo ? 'duel' : (m.c.draftRoles163?.[p.id] || p.draftRole163 ||
+        (p.support38 ? 'support' : p.homeLane38 || p.lane || 'flex'));
+    const records = new Map(m.players.map(p=>[p.id,{
+      id:p.id,team:p.team,hero:p.hero,role:role(p), damage:0,taken:0,building:0,epic:0,
+      heals:0,shields:0,control:0, lastCC:new Map()
+    }]));
+    // An individual hit is measured only after resistance, guard and shields.
+    // The credited health loss cannot exceed the health left before the hit.
+    const resolve = p => {
+      if(!p)return null;
+      let row = p.kind==='hero' ? records.get(p.id) : null;
+      if(!row && !['minion','tower','base','camp','crab'].includes(p.kind)){
+        const owner=m.heroOwner170(p);
+        row=records.get(owner?.id);
+        if(!row && p.kind==='spawn234' && p.ownerId)row=records.get(p.ownerId);
+      }
+      return row?.team===p.team ? row : null;
+    };
+    const health=m.trainingObserve176, heal=m.heal, protect=m.shield23, control=m.recordHeroImpact170;
+    function loss(source,target,amount,absorbed,magic,truth){
+      const ok=health.call(this,source,target,amount,absorbed,magic,truth);
+      if(!valid(amount)||!target||source?.team===target.team)return ok;
+      const victim=target.kind==='hero'?records.get(target.id):undefined;
+      const structure=target.kind==='tower'||target.kind==='base';
+      const epic=target.team==='N' && (target.epic163==='baron'||target.epic163==='dragon');
+      if(!victim&&!structure&&!epic)return ok;
+      const who=resolve(source);
+      if(!who||who.id===target.id)return ok;
+      if(victim && victim.team!==who.team){
+        who.damage+=amount;
+        victim.taken+=amount;
+      }else if(structure && (target.team==='A'||target.team==='E'))who.building+=amount;
+      else if(epic)who.epic+=amount;
+      return ok;
+    }
+    function restore(target,amount,source,kind,...args){
+      const out=heal.call(this,target,amount,source,kind,...args);
+      if(source && target!==source && source.team===target?.team && target?.kind==='hero' &&
+          records.has(target.id) && (kind===undefined || kind==='ability') && valid(out)){
+        const who=resolve(source);
+        if(who && who.id!==target.id)who.heals+=out;
+      }
+      return out;
+    }
+    function absorb(source,target,amount,seconds,...args){
+      const before=valid(target?.shield);
+      const out=protect.call(this,source,target,amount,seconds,...args);
+      const gain=valid(target?.shield)-before;
+      if(gain>0 && seconds>0 && target?.kind==='hero' && source?.team===target.team &&
+          source!==target && target.alive && records.has(target.id)){
+        const who=resolve(source);
+        if(who && who.id!==target.id)who.shields+=gain;
+      }
+      return out;
+    }
+    function effect(source,target,kind,...args){
+      const out=control.call(this,source,target,kind,...args);
+      if(out && kind==='control' && target?.kind==='hero' && records.has(target.id)){
+        const who=resolve(source);
+        if(who && who.team!==target.team && m.t >= (who.lastCC.get(target.id)??-1)){
+          who.lastCC.set(target.id,m.t+3);
+          who.control++;
+        }
+      }
+      return out;
+    }
+    Object.defineProperties(m,{
+      trainingObserve176:{value:loss,writable:true,configurable:true},
+      heal:{value:restore,writable:true,configurable:true},
+      shield23:{value:absorb,writable:true,configurable:true},
+      recordHeroImpact170:{value:effect,writable:true,configurable:true}
+    });
+    const mode=opt.trial?(opt.dukeTrial?'dukeTrial':'regentTrial'):solo?(m.c.hex206?.enabled?'hexDuel':'duel'):(m.c.hex206?.enabled?'hex':'standard');
+    let complete;
+    return function end(roster) {
+      if(complete)return complete;
+      if(!Array.isArray(roster)||roster.length!==records.size)return null;
+      const prices=new Map(m.c.items.map(i=>[i.id,Math.floor(i.cost||0)]));
+      const players=roster.map(p=>{
+        const x=records.get(p.id);
+        if(!x || p.team!==x.team || typeof p.hero!=='string')return null;
+        const gold=Math.floor(p.gold);
+        return {id:p.id,team:x.team,hero:x.hero,role:x.role,level:p.level,kills:p.kills,
+          deaths:p.deaths,assists:p.assists,cs:p.cs,gold,
+          worth:gold+(p.items||[]).reduce((n,key)=>n+(prices.get(key)||0),0),
+          damage:Math.round(x.damage),taken:Math.round(x.taken),building:Math.round(x.building),
+          epic:Math.round(x.epic),heals:Math.round(x.heals),shields:Math.round(x.shields),control:x.control};
+      });
+      if(players.some(x=>!x))return null;
+      complete=score({mode,winner:m.result,seconds:Math.floor(m.t),players});
+      return complete;
+    };
+  }
+  ashFinishSolo87=function(reply,options){
+    const out=start(reply,options),m=battle;
+    if(options && !options.training && !options.seats?.length && !m?.c.training176 &&
+       !m?.c.devSandbox && m?.[ashContact87] && m.c.pcOffline256 && !m.result &&
+       (m.players.length===2||m.players.length===10) &&
+       m.players.some(p=>p.id==='local' && !p.bot) &&
+       ['trainingObserve176','heal','shield23','recordHeroImpact170','heroOwner170'].every(k=>typeof m[k]==='function') &&
+       !sessions.has(m))sessions.set(m,startCounters(m,options));
+    return out;
+  };
+  ashSeatFrame254=function(view,side,player){
+    const frame=seat(view,side,player);
+    if(!view.winner || player!=='local' || side!==perspective ||
+       (view.winner!=='A'&&view.winner!=='E') || battle?.result!==view.winner || !sessions.has(battle))return frame;
+    // Rating is optional: corrupt or incomplete data must never prevent exit, rewards or retry.
+    try{
+      const report=sessions.get(battle)(frame.roster);
+      return report?{...frame,post257:report}:frame;
+    }catch(_){
+      sessions.delete(battle);
+      return frame;
+    }
+  };
+}
+
+// PM-02. Pure whole-match score. Only complete, trusted solo results enter here.
+// The integer score is in tenths. The result of each axis is already in 0..100.
+function rate257(input) {
+  const schema=1;
+  if(!input || !['A','E'].includes(input.winner) || !Number.isSafeInteger(input.seconds) ||
+      input.seconds<0 || input.seconds>86400 || !Array.isArray(input.players))return null;
+  const solo=['duel','hexDuel','dukeTrial','regentTrial'].includes(input.mode);
+  if(!solo && !['standard','hex'].includes(input.mode))return null;
+  const rows=input.players, size=solo?2:10;
+  const columns=['level','kills','deaths','assists','cs','gold','worth','damage','taken',
+    'building','epic','heals','shields','control'];
+  const key=x=>typeof x==='string' && x.length>0 && x.length<=96;
+  if(rows.length!==size || rows.some(p=>!p || !key(p.id) || !key(p.hero) ||
+      !['A','E'].includes(p.team) || columns.some(k=>!Number.isSafeInteger(p[k]) ||
+        p[k]<0 || p[k]>1e9) || p.level<1 || p.level>18 || p.gold>p.worth) ||
+     new Set(rows.map(p=>p.id)).size!==size || rows.filter(p=>p.team==='A').length!==size/2)return null;
+  // Damage, cooperation (duel: exchanges), survival, objectives, resources.
+  const weights={
+    top:[23,19,27,17,14],jungle:[22,22,17,25,14],mid:[30,22,14,16,18],
+    bot:[32,16,14,18,20],support:[12,40,28,12,8],flex:[23,23,20,18,16],
+    duel:[29,19,19,21,12]
+  };
+  const time=Math.max(1,input.seconds/60);
+  const clamp=v=>Math.max(0,Math.min(100,Math.round(v)));
+  const band=v=>v>=95?'S+':v>=90?'S':v>=85?'S−':v>=80?'A+':v>=75?'A':v>=70?'A−':
+    v>=65?'B+':v>=60?'B':v>=55?'B−':v>=50?'C+':v>=40?'C':'D';
+  const total=(xs,f)=>xs.reduce((v,p)=>v+f(p),0);
+  const mean=f=>total(rows,f)/size;
+  const objective=p=>p.building+0.35*p.epic;
+  const help=p=>p.heals+Math.min(0.35*p.shields,time*150)+250*p.control;
+  const kd=p=>p.kills+p.assists;
+  const kills={};
+  for(const team of ['A','E'])kills[team]=total(rows.filter(p=>p.team===team),p=>p.kills);
+  // The field mean gives context; a lower bound avoids maxing an axis on a tap.
+  const scaled=(value,avg,floor)=>clamp(68*Math.sqrt(value/Math.max(avg,floor*time)));
+  const damage=mean(p=>p.damage),incoming=mean(p=>p.taken),push=mean(objective);
+  const worth=mean(p=>p.worth),cs=mean(p=>p.cs),helped=mean(help);
+  const players=rows.map(p=>{
+    const role=solo?'duel':typeof p.role==='string' &&
+      Object.prototype.hasOwnProperty.call(weights,p.role) && p.role!=='duel'?p.role:'flex';
+    const supp=role==='support',jungle=role==='jungle';
+    const participation=solo||!kills[p.team]?-1:clamp(100*kd(p)/kills[p.team]);
+    const output=scaled(p.damage,damage*(supp?0.65:1),supp?140:260);
+    const utility=scaled(help(p),helped,100);
+    const engagement=clamp(Math.max(0,participation)*1.6);
+    const duel=clamp(50*p.damage/Math.max(p.taken,100*time)+16*(p.kills-p.deaths)/time+
+      Math.min(15,10*p.control/time));
+    const cooperation=solo?duel:supp?clamp(0.4*engagement+0.6*utility):
+      clamp(0.6*engagement+0.4*Math.max(utility,engagement*0.75));
+    const survival=100/(1+2.4*p.deaths/time);
+    const pressure=scaled(p.taken,incoming,220);
+    const defense=clamp(survival*(0.62+0.0038*pressure));
+    const structure=scaled(objective(p),push*(supp?0.5:1),supp?30:60);
+    const farm=scaled(p.cs,cs*(supp?0.35:jungle?0.75:1),supp?0.4:1.5);
+    const value=scaled(p.worth,worth*(supp?0.7:1),140);
+    const economy=clamp((supp?0.8:0.55)*value+(supp?0.2:0.45)*farm);
+    // Passive gold, taking damage and CS alone cannot produce a grade. A thin
+    // contribution also scales down the survival and wealth axes together.
+    const impact=Math.max(p.damage+help(p)+objective(p),kd(p)*500);
+    const factor=Math.min(1,impact/(time*150));
+    const why=input.seconds<180?'short':impact<time*20?'inactive':'';
+    const points=[output,cooperation,clamp(defense*factor),structure,clamp(economy*factor)];
+    const w=weights[role];
+    const score10=why?-1:clamp(total(points.map((v,i)=>v*w[i]),n=>n)/100);
+    const row={id:p.id,team:p.team,hero:p.hero,role};
+    for(const k of columns)row[k]=p[k];
+    return {...row,participation,points,weights:w.slice(),score10,grade:why?'—':band(score10),
+      why,rank:0,award:'',badges:[]};
+  });
+  if(!solo)for(const team of ['A','E']){
+    const group=players.filter(p=>p.team===team && p.score10>=0);
+    for(const p of group){
+      p.rank=1+group.filter(q=>q.score10>p.score10).length;
+      if(p.rank===1)p.award=team===input.winner?'MVP':'SVP';
+    }
+    for(const [name,f] of [['damage',p=>p.damage],['assist',p=>p.assists],['tank',p=>p.taken],
+       ['siege',p=>p.building],['epic',p=>p.epic],['heal',p=>p.heals],['control',p=>p.control]]){
+      const top=Math.max(0,...group.map(f));
+      if(top>0)for(const p of group)if(f(p)===top)p.badges.push(name);
+    }
+  }
+  return {schema,seconds:input.seconds,mode:input.mode,winner:input.winner,players};
+}
+
+installReport257(rate257);
+})();
 "; } }
 #endif
