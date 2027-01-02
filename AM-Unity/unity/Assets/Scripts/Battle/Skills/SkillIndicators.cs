@@ -566,7 +566,7 @@ namespace AshLan
             if(fist)
             {
                 int power=Mathf.RoundToInt(100*(CalciumState.Read(me)?.charge??0));
-                IndicatorHint=$"重拳 {power}%    距离 {end.magnitude:0.##}    宽 {spec.FullWidth:0.##}    "+(blocked?"遇墙停止":"松开冲锋");
+                IndicatorHint=$"重拳 {power}%    距离 {end.magnitude:0.##} 单位    宽 {spec.FullWidth:0.##} 单位    "+(blocked?"遇墙停止":"松开冲锋");
                 return true;
             }
             if(me.hero=="saria" && spec.area==SkillArea.Aura)
@@ -574,44 +574,44 @@ namespace AshLan
                 var follow=slot==2?CalciumState.Read(me):null;
                 if(follow!=null)
                     IndicatorHint=follow.phase=="ground"
-                        ?$"钙质化    引导 {follow.remaining:0.0} 秒    半径 {spec.reach:0.##}"
-                        :$"钙质化    可再次施放 {follow.remaining:0.0} 秒    半径 {spec.reach:0.##}";
-                else IndicatorHint=$"药物配置    半径 {spec.reach:0.##}    治疗友方、伤害并减速敌方";
+                        ?$"钙质化    引导 {follow.remaining:0.0} 秒    半径 {spec.reach:0.##} 单位"
+                        :$"钙质化    可再次施放 {follow.remaining:0.0} 秒    半径 {spec.reach:0.##} 单位";
+                else IndicatorHint=$"药物配置    半径 {spec.reach:0.##} 单位    治疗友方、伤害并减速敌方";
                 return true;
             }
             if(injector)
             {
                 float stun=(float?)parameters?.Skill?["stun"]??.4f;
-                IndicatorHint=$"激素枪    射程 {spec.reach:0.##}    宽 {spec.FullWidth:0.##}"+
+                IndicatorHint=$"激素枪    射程 {spec.reach:0.##} 单位    宽 {spec.FullWidth:0.##} 单位"+
                     (invalid?"    请选择发射方向":target==null?"":healing?"    预计治疗队友":$"    预计眩晕敌方 {stun:0.##} 秒");
                 return true;
             }
             if(lance)
             {
-                IndicatorHint=$"骑枪突进    最远 {spec.reach:0.##}    宽 {spec.FullWidth:0.##}    "+
+                IndicatorHint=$"骑枪突进    最远 {spec.reach:0.##} 单位    宽 {spec.FullWidth:0.##} 单位    "+
                     (target!=null?"首名敌方干员拦截":blocked?"地形截停":"敌方干员可拦截");
                 return true;
             }
-            if(returning){IndicatorHint=$"回锚    半径 {returnRadius:0.##}    范围内 {hits}";return true;}
+            if(returning){IndicatorHint=$"回锚    半径 {returnRadius:0.##} 单位    范围内 {hits}";return true;}
             if(invalid && spec.pick==SkillLock.Operator)
             {
-                IndicatorHint=$"射程 {spec.reach:0.##}    "+(me.hero=="typhon"?"请选择可见的敌方干员":OperatorTargeting.Hint(me.hero,parameters));
+                IndicatorHint=$"射程 {spec.reach:0.##} 单位    "+(me.hero=="typhon"?"请选择可见的敌方干员":OperatorTargeting.Hint(me.hero,parameters));
                 return true;
             }
             if(spec.pick==SkillLock.Flame)
             {
-                IndicatorHint=$"射程 {spec.reach:0.##}    爆炸半径 {spec.radius:0.##} → {spec.secondary:0.##}"+
+                IndicatorHint=$"射程 {spec.reach:0.##} 单位    爆炸半径 {spec.radius:0.##} 单位 → {spec.secondary:0.##} 单位"+
                     (blocked?"    弹道受阻":invalid?"    范围内无可见敌方干员":"");
                 return true;
             }
-            if(paths.tooFar){IndicatorHint=$"射程 {spec.reach:0.##}    超出 Mon3tr 的冲锋距离";return true;}
+            if(paths.tooFar){IndicatorHint=$"射程 {spec.reach:0.##} 单位    超出 Mon3tr 的冲锋距离";return true;}
             if(bottles)
             {
-                IndicatorHint=$"射程 {spec.reach:0.##}    "+(grid.count==0?"中心落点受阻":
-                    $"香槟 × {grid.count}    消耗 {grid.coins} 枚    触发 {grid.triggerRadius:0.##}   爆炸 {grid.blastRadius:0.##}   可触发 {hits}");
+                IndicatorHint=$"射程 {spec.reach:0.##} 单位    "+(grid.count==0?"中心落点受阻":
+                    $"香槟 × {grid.count}    消耗 {grid.coins} 枚    触发 {grid.triggerRadius:0.##} 单位   爆炸 {grid.blastRadius:0.##} 单位   可触发 {hits}");
                 return true;
             }
-            if(invalid && me.hero=="swire2" && slot==0){IndicatorHint=$"射程 {spec.reach:0.##}    请选择受伤的友方干员";return true;}
+            if(invalid && me.hero=="swire2" && slot==0){IndicatorHint=$"射程 {spec.reach:0.##} 单位    请选择受伤的友方干员";return true;}
             string state=invalid?(target==null && spec.NeedsTarget?"未锁定":"落点受阻"):
                 blocked?"地形截断":capped?"已限距":spec.pick==SkillLock.Trap && target!=null?"预判触发":target!=null?(target==me?"自身":target.team==me.team?"锁定友方":"锁定敌方"):
                 spec.area==SkillArea.Dash || spec.area==SkillArea.Empower?"":$"范围内 {hits}";

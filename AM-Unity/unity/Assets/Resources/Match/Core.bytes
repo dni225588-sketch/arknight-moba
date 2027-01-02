@@ -96,7 +96,6 @@ const SkillText = (function createSkillText(limits) {
                     case 'half': value = nums(value).map(n => n / 2); break;
                     case 'double': value = nums(value).map(n => n * 2); break;
                     case 'hundredth': value = nums(value).map(n => n / 100); break;
-                    case 'yards': value = nums(value).map(n => n * 18.75); break;
                     case 'ceil': value = nums(value).map(Math.ceil); break;
                     case 'floor': value = nums(value).map(Math.floor); break;
                     case 'round2': value = nums(value).map(n => Number(n.toFixed(2))); break;
@@ -3123,7 +3122,7 @@ function stockBase2510(u){
   }
   return r;
  };
- var E_DESC="与距离 12 内的一名友方英雄建立 5 秒协约，双方获得 50→130 + 35% 攻击力护盾；自己增加 15%→25% 攻速，队友增加 8% 攻速。范围内没有友方英雄但存在敌方干员时，改为协约敌方单位：偷取其 20% 攻速与 6%/8%/10% 攻击力，只对一个目标生效，自身获得同样的加成。同时存在敌方与友方干员时优先选择友方。不扣除队友攻速。";
+ var E_DESC="与 12 单位内的一名友方英雄建立 5 秒协约，双方获得 50→130 + 35% 攻击力护盾；自己增加 15%→25% 攻速，队友增加 8% 攻速。范围内没有友方英雄但存在敌方干员时，改为协约敌方单位：偷取其 20% 攻速与 6%/8%/10% 攻击力，只对一个目标生效，自身获得同样的加成。同时存在敌方与友方干员时优先选择友方。不扣除队友攻速。";
  var Q_DESC="装填 6 发强化弹，每次普攻造成 18→50 + 115% 攻击力物理伤害，发射时回复自身 4% 最大生命。持续最多 7 秒，弹药耗尽或到期后开始冷却。";
  var baseSkill=P.skill;
  P.skill=function(p,i,point){
@@ -3136,8 +3135,8 @@ function stockBase2510(u){
     if(String(ex.desc[k]).indexOf("装填 4 发强化弹")===0)ex.desc[k]=Q_DESC;
     else if(String(ex.desc[k]).indexOf("E 与距离 12 内")===0)ex.desc[k]="E "+E_DESC;}}
    if(ex.skills){for(var j=0;j<ex.skills.length;j++){var sk=ex.skills[j];
-    if(sk&&sk.label&&String(sk.label).indexOf("Q ·")===0)sk.desc=Q_DESC+" 冷却 12→9 秒，结束起算；法力 40；沿用普攻距离 16。";
-    if(sk&&sk.label&&String(sk.label).indexOf("E ·")===0)sk.desc=E_DESC+" 冷却 16.5→13 秒；法力 65；超出 18 距离 1 秒后协约结束，护盾可保留至原到期时间。";}}
+    if(sk&&sk.label&&String(sk.label).indexOf("Q ·")===0)sk.desc=Q_DESC+" 冷却 12→9 秒，结束起算；法力 40；沿用普攻距离 16 单位。";
+    if(sk&&sk.label&&String(sk.label).indexOf("E ·")===0)sk.desc=E_DESC+" 冷却 16.5→13 秒；法力 65；双方距离超过 18 单位并持续 1 秒后协约结束，护盾可保留至原到期时间。";}}
   }
   return baseSkill.call(this,p,i,point);
  };

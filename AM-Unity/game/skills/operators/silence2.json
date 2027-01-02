@@ -59,7 +59,7 @@
       "label": "Q",
       "name": "进取之心",
       "kind": "buff",
-      "desc": "攻击力提高{{owner.mechanics1512.q.ad}}点，普通攻击射程增加{{owner.mechanics1512.q.rangeAdd}}，持续{{owner.mechanics1512.q.duration}}秒。期间普通攻击改为治疗范围内一名受伤的友方干员，回复量为（攻击力+{{owner.mechanics1512.basic.ap|percent}}源石技艺强度）×{{owner.mechanics1512.q.heal|percent}}。{{entry.autoHeal|if:站定自动治疗，优先治疗指定目标，否则选择生命值比例最低者（含自身），比例相同时优先选择最近的目标。:需要普通攻击指令，优先治疗指定目标，否则选择生命值比例最低者。}}移动时暂停治疗。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics1512.q.cd}}秒。",
+      "desc": "攻击力提高{{owner.mechanics1512.q.ad}}点，普通攻击射程增加{{owner.mechanics1512.q.rangeAdd}}单位，持续{{owner.mechanics1512.q.duration}}秒。期间普通攻击改为治疗范围内一名受伤的友方干员，回复量为（攻击力+{{owner.mechanics1512.basic.ap|percent}}源石技艺强度）×{{owner.mechanics1512.q.heal|percent}}。{{entry.autoHeal|if:站定自动治疗，优先治疗指定目标，否则选择生命值比例最低者（含自身），比例相同时优先选择最近的目标。:需要普通攻击指令，优先治疗指定目标，否则选择生命值比例最低者。}}移动时暂停治疗。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics1512.q.cd}}秒。",
       "aggro170": "support",
       "modules": {
         "timing": {
@@ -119,7 +119,7 @@
       "label": "E",
       "name": "俯瞰视界",
       "kind": "circle",
-      "desc": "在{{owner.mechanics1512.e.range}}单位内部署夜灯，持续{{owner.mechanics1512.e.duration}}秒。半径{{owner.mechanics1512.e.radius}}内的友方干员获得「无声砥柱」效果，减伤提高至原来的{{owner.mechanics1512.e.multiplier}}倍，最高为{{owner.mechanics1512.aura.max|times:owner.mechanics1512.e.multiplier|percent}}。每秒回复{{owner.mechanics1512.e.base}}（+{{owner.mechanics1512.e.ad|percent}}攻击力，+{{owner.mechanics1512.e.ap|percent}}源石技艺强度）点生命值。施法者阵亡时夜灯消失，再次施放会替换原有夜灯。同名治疗不叠加。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics1512.e.cd}}秒。",
+      "desc": "在{{owner.mechanics1512.e.range}}单位内部署夜灯，持续{{owner.mechanics1512.e.duration}}秒。半径{{owner.mechanics1512.e.radius}}单位内的友方干员获得「无声砥柱」效果，减伤提高至原来的{{owner.mechanics1512.e.multiplier}}倍，最高为{{owner.mechanics1512.aura.max|times:owner.mechanics1512.e.multiplier|percent}}。每秒回复{{owner.mechanics1512.e.base}}（+{{owner.mechanics1512.e.ad|percent}}攻击力，+{{owner.mechanics1512.e.ap|percent}}源石技艺强度）点生命值。施法者阵亡时夜灯消失，再次施放会替换原有夜灯。同名治疗不叠加。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics1512.e.cd}}秒。",
       "aggro170": "support",
       "modules": {
         "timing": {
@@ -186,7 +186,7 @@
       "label": "R",
       "name": "无畏者协议",
       "kind": "buff",
-      "desc": "{{owner.mechanics1512.r.duration}}秒内，半径{{owner.mechanics1512.r.radius}}内的友方干员受到致命伤害时保留{{owner.mechanics1512.r.floorHealth}}点生命值，随后{{owner.mechanics1512.r.floorDuration}}秒内再受致命伤害时仍将生命值设为该值。泉水攻击与强制死亡不触发。每次施放对每名干员最多触发{{owner.mechanics1512.r.usesPerTarget}}次，触发后离开范围仍受保护，不触发复活或技能重置。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics1512.r.cd}}秒。",
+      "desc": "{{owner.mechanics1512.r.duration}}秒内，半径{{owner.mechanics1512.r.radius}}单位内的友方干员受到致命伤害时保留{{owner.mechanics1512.r.floorHealth}}点生命值，随后{{owner.mechanics1512.r.floorDuration}}秒内再受致命伤害时仍将生命值设为该值。泉水攻击与强制死亡不触发。每次施放对每名干员最多触发{{owner.mechanics1512.r.usesPerTarget}}次，触发后离开范围仍受保护，不触发复活或技能重置。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics1512.r.cd}}秒。",
       "aggro170": "support",
       "modules": {
         "timing": {
@@ -270,7 +270,7 @@
       "key": "KeyH",
       "label": "H / 恢复键",
       "name": "医疗探机",
-      "desc": "使用恢复键在脚下部署医疗探机，持续{{entry.duration}}秒。半径{{entry.radius}}内的友方干员每秒回复目标{{entry.healMaxHealthPerSecond|percent}}最大生命值，全程共回复{{entry.healMaxHealthPerSecond|times:entry.duration|percent}}，受治疗加成和重伤影响。可在满生命值时部署，与夜灯独立。已有探机时无法重复部署。探机不可被攻击，施法者阵亡后仍持续至到期。不消耗法力值，冷却时间{{entry.cd}}秒。",
+      "desc": "使用恢复键在脚下部署医疗探机，持续{{entry.duration}}秒。半径{{entry.radius}}单位内的友方干员每秒回复目标{{entry.healMaxHealthPerSecond|percent}}最大生命值，全程共回复{{entry.healMaxHealthPerSecond|times:entry.duration|percent}}，受治疗加成和重伤影响。可在满生命值时部署，与夜灯独立。已有探机时无法重复部署。探机不可被攻击，施法者阵亡后仍持续至到期。不消耗法力值，冷却时间{{entry.cd}}秒。",
       "modules": {
         "timing": {
           "cooldown": 42,

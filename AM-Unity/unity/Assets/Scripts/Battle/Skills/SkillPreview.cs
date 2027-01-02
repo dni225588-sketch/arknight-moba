@@ -72,7 +72,7 @@ namespace AshLan
                     guide.Parameters = new SkillParameters(hero, skill, i, guide);
                     card.aim[i] = guide;
                     if (card.id == "kaltsit" && i == 3 && card.skillDescriptions?.Length > i)
-                        card.skillDescriptions[i] = $"指定 {guide.range:0.##} 范围内的可通行地点让 Mon3tr 驻守。再次使用可召回，恢复跟随。";
+                        card.skillDescriptions[i] = $"指定 {guide.range:0.##} 单位内的可通行地点让 Mon3tr 驻守。再次使用可召回，恢复跟随。";
                     if (active && skill?["desc"] != null && i < card.skillDescriptions.Length)
                         card.skillDescriptions[i] = (string)skill["desc"];
                 }

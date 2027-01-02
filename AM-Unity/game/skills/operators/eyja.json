@@ -149,7 +149,7 @@
       "label": "E",
       "name": "Skill_Loop",
       "kind": "eyje",
-      "desc": "在{{entry.range}}单位内指定位置，对半径{{entry.radius}}内的敌人造成{{entry.ad|scaledPercent}}技能强度的源石技艺伤害。在落点召唤星术师，属性与「点燃」相同，以星术师为中心索敌，持续{{entry.companion159F.duration}}秒。消耗{{entry.mana}}点法力值，冷却时间{{entry.cd|cooldowns}}秒。",
+      "desc": "在{{entry.range}}单位内指定位置，对半径{{entry.radius}}单位内的敌人造成{{entry.ad|scaledPercent}}技能强度的源石技艺伤害。在落点召唤星术师，属性与「点燃」相同，以星术师为中心索敌，持续{{entry.companion159F.duration}}秒。消耗{{entry.mana}}点法力值，冷却时间{{entry.cd|cooldowns}}秒。",
       "aggro170": "area",
       "modules": {
         "timing": {
@@ -213,7 +213,7 @@
       "label": "R",
       "name": "Skill_Start",
       "kind": "eyjr",
-      "desc": "普通攻击伤害提高至{{entry.attackDamageRatio|percent}}，攻击间隔缩短至{{entry.attackIntervalMultiplier|percent}}，持续{{entry.duration}}秒。普通攻击命中时对周围敌人造成范围伤害，爆炸半径为{{entry.splashRadius|times:global.linePadding}}。施放时结束「点燃」并移除对应星术师，保留「熔岩」的星术师。期间不能施放「点燃」。消耗{{entry.mana}}点法力值，冷却时间{{entry.cd|cooldowns}}秒。",
+      "desc": "普通攻击伤害提高至{{entry.attackDamageRatio|percent}}，攻击间隔缩短至{{entry.attackIntervalMultiplier|percent}}，持续{{entry.duration}}秒。普通攻击命中时对周围敌人造成范围伤害，爆炸半径为{{entry.splashRadius|times:global.linePadding}}单位。施放时结束「点燃」并移除对应星术师，保留「熔岩」的星术师。期间不能施放「点燃」。消耗{{entry.mana}}点法力值，冷却时间{{entry.cd|cooldowns}}秒。",
       "aggro170": "basicBuff",
       "modules": {
         "timing": {
@@ -250,7 +250,7 @@
       "descVariants": [
         {
           "when": "entry.springRide",
-          "desc": "淘气包向前冲刺{{entry.range}}单位，遇墙停止。对路径两侧{{entry.radius}}单位内的每个敌人各造成一次{{entry.springRide.baseDamage}}（+{{entry.springRide.artsRatio|percent}}技能强度）源石技艺伤害，并使存活的目标眩晕{{entry.springRide.stun}}秒。首领与地图目标免疫该眩晕。\n淘气包停驻{{entry.springRide.guard.duration}}秒，拥有{{entry.springRide.guard.maxHp}}（+{{entry.springRide.guard.sourceMaxHealthRatio|percent}}自身最大生命值）点生命值，可被攻击。每{{entry.springRide.guard.attackInterval}}秒攻击{{entry.springRide.guard.range}}单位内的敌人，造成{{entry.springRide.guard.baseDamage}}（+{{entry.springRide.guard.artsRatio|percent}}技能强度）源石技艺伤害。\n停驻期间可免费再次施放，立即传送至淘气包处并骑乘{{entry.springRide.duration}}秒。定身或魅惑时无法骑乘，骑乘不会触发「火山学者」的冷却缩减。移动速度提高{{entry.springRide.speedAndReductionRatio|percent}}，受到的敌方非真实伤害降低{{entry.springRide.speedAndReductionRatio|percent}}，仅可移动。每{{entry.springRide.volcano.interval}}秒向半径{{entry.springRide.volcano.radius}}内至多{{entry.springRide.volcano.maxTargets}}个敌人发射火山弹，最多{{entry.springRide.volcano.maxHits}}轮，每轮重新选取目标，不攻击建筑。停驻攻击和火山弹均只锁定可见目标，优先选择干员，命中前丢失视野则不造成伤害。冲刺和停驻攻击按初次施放时的技能强度计算，火山弹每轮重新计算。每发造成{{entry.springRide.volcano.baseDamage}}（+{{entry.springRide.volcano.artsRatio|percent}}技能强度）源石技艺伤害。冲刺和骑乘都会结束「点燃」。消耗{{entry.mana}}点法力值，冷却时间{{entry.cd|cooldowns}}秒。"
+          "desc": "淘气包向前冲刺{{entry.range}}单位，遇墙停止。对路径两侧{{entry.radius}}单位内的每个敌人各造成一次{{entry.springRide.baseDamage}}（+{{entry.springRide.artsRatio|percent}}技能强度）源石技艺伤害，并使存活的目标眩晕{{entry.springRide.stun}}秒。首领与地图目标免疫该眩晕。\n淘气包停驻{{entry.springRide.guard.duration}}秒，拥有{{entry.springRide.guard.maxHp}}（+{{entry.springRide.guard.sourceMaxHealthRatio|percent}}自身最大生命值）点生命值，可被攻击。每{{entry.springRide.guard.attackInterval}}秒攻击{{entry.springRide.guard.range}}单位内的敌人，造成{{entry.springRide.guard.baseDamage}}（+{{entry.springRide.guard.artsRatio|percent}}技能强度）源石技艺伤害。\n停驻期间可免费再次施放，立即传送至淘气包处并骑乘{{entry.springRide.duration}}秒。定身或魅惑时无法骑乘，骑乘不会触发「火山学者」的冷却缩减。移动速度提高{{entry.springRide.speedAndReductionRatio|percent}}，受到的敌方非真实伤害降低{{entry.springRide.speedAndReductionRatio|percent}}，仅可移动。每{{entry.springRide.volcano.interval}}秒向半径{{entry.springRide.volcano.radius}}单位内至多{{entry.springRide.volcano.maxTargets}}个敌人发射火山弹，最多{{entry.springRide.volcano.maxHits}}轮，每轮重新选取目标，不攻击建筑。停驻攻击和火山弹均只锁定可见目标，优先选择干员，命中前丢失视野则不造成伤害。冲刺和停驻攻击按初次施放时的技能强度计算，火山弹每轮重新计算。每发造成{{entry.springRide.volcano.baseDamage}}（+{{entry.springRide.volcano.artsRatio|percent}}技能强度）源石技艺伤害。冲刺和骑乘都会结束「点燃」。消耗{{entry.mana}}点法力值，冷却时间{{entry.cd|cooldowns}}秒。"
         }
       ]
     }

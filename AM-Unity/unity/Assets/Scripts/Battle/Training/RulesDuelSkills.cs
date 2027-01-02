@@ -53,8 +53,8 @@ namespace AshLan
                 return $"{duelSkillNames[me.Cast.Slot]}  {me.CastRemaining:0.0}s" +
                     (me.Cast.Invulnerable ? $"   无敌 · 已斩 {me.Cast.Strikes} 次" : "");
             if (me.Eyja != null && (me.Eyja.RRemaining > 0 || me.Eyja.QRemaining > 0))
-                return $"自动索敌 {me.Eyja.AutoRange:0.#}   指定普攻 {me.Eyja.Range:0.#}" +
-                    (me.Eyja.RRemaining > 0 ? "   溅射 6.3" : "");
+                return $"自动索敌 {me.Eyja.AutoRange:0.##} 单位   指定普攻 {me.Eyja.Range:0.##} 单位" +
+                    (me.Eyja.RRemaining > 0 ? "   溅射 6.3 单位" : "");
             if (skills != null && skills.Points > 0)
                 return $"技能点 {skills.Points}   " + (TouchInterface ? "点 + 学习或升级" : "点 + 或 Ctrl + 技能键升级");
             var gear = rulesDuel.Loadout;

@@ -86,7 +86,7 @@ namespace AshLan
                 phase=phase,other=other.id,portrait=other.hero,end=end,duration=duration,
                 title=incoming?"耀骑士临光已锁定你":"已锁定 · "+ScoreOperatorName(target.hero),
                 detail=incoming?"即将抵达你身边":
-                    $"落地半径 {(float?)NearlUltimate(caster)?["landingRadius"]??6.5f:0.##} · 受击中断，可移动和施法"
+                    $"落地半径 {(float?)NearlUltimate(caster)?["landingRadius"]??6.5f:0.##} 单位 · 受击中断，可移动和施法"
             };
         }
 

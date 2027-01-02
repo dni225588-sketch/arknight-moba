@@ -41,7 +41,7 @@
       "key": "KeyQ",
       "label": "Q · 天空大扫除",
       "name": "天空大扫除",
-      "desc": "向指定方向位移最多{{entry.dash}}单位，无法穿墙。攻击速度提高{{entry.attackSpeedRatio|percent}}，装填{{entry.ammo}}发强化弹，最多持续{{entry.duration}}秒。沿用普通攻击射程（基础为{{owner.base.range}}），每次普通攻击消耗一发，造成{{entry.baseDamage}}（+{{entry.attackDamageRatio|percent}}攻击力）物理伤害。\n发射时立即回复自身最大生命值的{{entry.healMaxHealthRatio|percent}}，主弹被取消也不撤销治疗。发射{{entry.splashDelay}}秒后，以发射时目标所在位置为中心，对半径{{entry.splashRadius}}内的敌人（包括主目标）造成{{entry.splashAdRatio|ranks:entry.splashGrowth|percent}}攻击力的物理伤害。\n剩余弹药首次降至{{entry.ammo|times:global.yanAmmoRatio|floor}}发或以下时，若持有炎国字汇，补充{{entry.ammo|times:global.yanAmmoRatio|ceil}}发。强化弹生效期间无法重复施放。\n消耗{{entry.mana}}点法力值，弹药耗尽或到期后进入冷却，冷却时间{{entry.cooldowns}}秒。R期间施放只位移，不装填弹药，立即进入冷却。",
+      "desc": "向指定方向位移最多{{entry.dash}}单位，无法穿墙。攻击速度提高{{entry.attackSpeedRatio|percent}}，装填{{entry.ammo}}发强化弹，最多持续{{entry.duration}}秒。沿用普通攻击射程（基础为{{owner.base.range}}单位），每次普通攻击消耗一发，造成{{entry.baseDamage}}（+{{entry.attackDamageRatio|percent}}攻击力）物理伤害。\n发射时立即回复自身最大生命值的{{entry.healMaxHealthRatio|percent}}，主弹被取消也不撤销治疗。发射{{entry.splashDelay}}秒后，以发射时目标所在位置为中心，对半径{{entry.splashRadius}}单位内的敌人（包括主目标）造成{{entry.splashAdRatio|ranks:entry.splashGrowth|percent}}攻击力的物理伤害。\n剩余弹药首次降至{{entry.ammo|times:global.yanAmmoRatio|floor}}发或以下时，若持有炎国字汇，补充{{entry.ammo|times:global.yanAmmoRatio|ceil}}发。强化弹生效期间无法重复施放。\n消耗{{entry.mana}}点法力值，弹药耗尽或到期后进入冷却，冷却时间{{entry.cooldowns}}秒。R期间施放只位移，不装填弹药，立即进入冷却。",
       "kind": "buff",
       "aggro170": "basicBuff",
       "modules": {
@@ -101,7 +101,7 @@
       "key": "KeyE",
       "label": "E · 开火成瘾症",
       "name": "开火成瘾症",
-      "desc": "获得{{entry.baseShield}}（+{{entry.shieldAdRatio|percent}}攻击力）点护盾，攻击速度提高{{entry.attackSpeedMultiplier|minusOne|ranks:entry.attackSpeedGrowth|percent}}，持续{{entry.duration}}秒。无需目标即可获得上述效果。\n优先与{{entry.range}}单位内最靠近指定位置的队友缔结协约。该队友获得等量护盾，攻击速度提高{{entry.allyAttackSpeedRatio|percent}}。双方距离超过{{entry.breakDistance}}并持续{{entry.breakGrace}}秒时，协约结束，剩余护盾保留至原定到期时间。\n若范围内没有队友，改与范围内最靠近指定位置的敌方干员缔结协约。目标攻击速度降低{{entry.enemyAttackSpeedReduction|percent}}，攻击力降低{{entry.enemyAttackReduction|percent}}，自身额外获得目标当前攻击力的{{entry.stealAdRatio|ranks:entry.stealAdGrowth|percent}}。敌方减益不叠加，后施加的协约覆盖原减益。协约到期、任一方阵亡或离线、双方距离超过{{entry.breakDistance}}时，移除减益和额外攻击力。消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
+      "desc": "获得{{entry.baseShield}}（+{{entry.shieldAdRatio|percent}}攻击力）点护盾，攻击速度提高{{entry.attackSpeedMultiplier|minusOne|ranks:entry.attackSpeedGrowth|percent}}，持续{{entry.duration}}秒。无需目标即可获得上述效果。\n优先与{{entry.range}}单位内最靠近指定位置的队友缔结协约。该队友获得等量护盾，攻击速度提高{{entry.allyAttackSpeedRatio|percent}}。双方距离超过{{entry.breakDistance}}单位并持续{{entry.breakGrace}}秒时，协约结束，剩余护盾保留至原定到期时间。\n若范围内没有队友，改与范围内最靠近指定位置的敌方干员缔结协约。目标攻击速度降低{{entry.enemyAttackSpeedReduction|percent}}，攻击力降低{{entry.enemyAttackReduction|percent}}，自身额外获得目标当前攻击力的{{entry.stealAdRatio|ranks:entry.stealAdGrowth|percent}}。敌方减益不叠加，后施加的协约覆盖原减益。协约到期、任一方阵亡或离线、双方距离超过{{entry.breakDistance}}单位时，移除减益和额外攻击力。消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
       "kind": "circle",
       "aggro170": "targetedDebuff",
       "modules": {
@@ -166,7 +166,7 @@
       "key": "KeyR",
       "label": "R · 使命必达！",
       "name": "使命必达！",
-      "desc": "向指定方向位移最多{{entry.dash}}单位，无法穿墙。装填{{entry.ammo}}轮弹药，最多持续{{entry.duration}}秒。普通攻击射程变为{{entry.attackRange}}，每轮连射{{entry.volleySize}}发，每发按{{entry.attackDamageRatio|ranks:entry.attackGrowth|percent}}攻击力计算，整轮合并造成一次相当于{{entry.attackDamageRatio|ranks:entry.attackGrowth|times:entry.volleySize|percent}}攻击力的物理伤害。每轮只触发一次装备和天赋判定，轮次间隔最短为{{entry.minAttackInterval}}秒。优先消耗本技能的弹药，原有Q弹药保留并继续计时。剩余弹药首次降至{{entry.ammo|times:global.yanAmmoRatio|floor}}轮或以下时，若持有炎国字汇，补充{{entry.ammo|times:global.yanAmmoRatio|ceil}}轮。\n新约信标选中剩余复活时间最长的已阵亡队友，使其剩余复活时间缩短{{global.features1512.beacon.respawnReduction|percent}}。期间新阵亡的队友也享受该效果，本次施放中每名队友最多触发一次。\n再次施放可提前结束。消耗{{entry.mana}}点法力值，技能结束后进入冷却，冷却时间{{entry.cooldowns}}秒。",
+      "desc": "向指定方向位移最多{{entry.dash}}单位，无法穿墙。装填{{entry.ammo}}轮弹药，最多持续{{entry.duration}}秒。普通攻击射程变为{{entry.attackRange}}单位，每轮连射{{entry.volleySize}}发，每发按{{entry.attackDamageRatio|ranks:entry.attackGrowth|percent}}攻击力计算，整轮合并造成一次相当于{{entry.attackDamageRatio|ranks:entry.attackGrowth|times:entry.volleySize|percent}}攻击力的物理伤害。每轮只触发一次装备和天赋判定，轮次间隔最短为{{entry.minAttackInterval}}秒。优先消耗本技能的弹药，原有Q弹药保留并继续计时。剩余弹药首次降至{{entry.ammo|times:global.yanAmmoRatio|floor}}轮或以下时，若持有炎国字汇，补充{{entry.ammo|times:global.yanAmmoRatio|ceil}}轮。\n新约信标选中剩余复活时间最长的已阵亡队友，使其剩余复活时间缩短{{global.features1512.beacon.respawnReduction|percent}}。期间新阵亡的队友也享受该效果，本次施放中每名队友最多触发一次。\n再次施放可提前结束。消耗{{entry.mana}}点法力值，技能结束后进入冷却，冷却时间{{entry.cooldowns}}秒。",
       "kind": "line",
       "aggro170": "basicBuff",
       "modules": {
@@ -217,7 +217,7 @@
       "talentId": "exusiaiTalentExusiai23",
       "id": "exusiai23",
       "name": "火力电台／铳弹协约",
-      "desc": "自身或{{entry.radius}}单位内的队友消耗弹药并有效命中敌方干员时，积累一点火力，每{{entry.internalCooldown}}秒最多触发一次。弹药强化的普通攻击、风笛的强化突进和黑在R期间施放的Q均可触发，末发和被护盾吸收的伤害也计入。未消耗弹药、未命中、目标无敌时不触发，轰炸和装备附加伤害也不计入。\n积累{{entry.hitsRequired}}点火力后清空火力，在本次命中位置预警{{entry.windup}}秒。若自身仍存活，对半径{{entry.blastRadius}}内的敌人造成{{entry.attackDamageRatio|percent}}攻击力的物理伤害，并回复自身最大生命值的{{entry.healMaxHealthRatio|percent}}。每强化一级天赋，轰炸额外造成{{entry.attackGrowth|percent}}攻击力的物理伤害。",
+      "desc": "自身或{{entry.radius}}单位内的队友消耗弹药并有效命中敌方干员时，积累一点火力，每{{entry.internalCooldown}}秒最多触发一次。弹药强化的普通攻击、风笛的强化突进和黑在R期间施放的Q均可触发，末发和被护盾吸收的伤害也计入。未消耗弹药、未命中、目标无敌时不触发，轰炸和装备附加伤害也不计入。\n积累{{entry.hitsRequired}}点火力后清空火力，在本次命中位置预警{{entry.windup}}秒。若自身仍存活，对半径{{entry.blastRadius}}单位内的敌人造成{{entry.attackDamageRatio|percent}}攻击力的物理伤害，并回复自身最大生命值的{{entry.healMaxHealthRatio|percent}}。每强化一级天赋，轰炸额外造成{{entry.attackGrowth|percent}}攻击力的物理伤害。",
       "on": true,
       "innate": true,
       "modules": {

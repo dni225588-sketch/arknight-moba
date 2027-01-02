@@ -43,8 +43,8 @@ test('Unity bundles, card art, audio, skins and operator atlases',()=>{
     assert(roster.heroes.some(h=>h.id==='patriot'));
     assert.deepEqual(cfg.heroes.jian.skills,source.heroes.jian.skills);
     assert.deepEqual(cfg.heroes.jian.skills.map(skill=>skill.maxLevel),[5,5,3]);
-    assert.equal(cfg.heroes.jian.skills[1].range,275/18.75);
-    assert.match(cfg.heroes.jian.skills[1].desc,/最远275码（14\.67单位）/);
+    assert.equal(cfg.heroes.jian.skills[1].range,44/3);
+    assert.match(cfg.heroes.jian.skills[1].desc,/自动锁定14\.67单位内.*最远14\.67单位/);
     // The web client supplies these recommendations in BUILDS17 and SHOP_BUILDS160.
     assert.deepEqual(cfg.heroes.kaltsit.recommendedBuild149m,
         ['arena_3115','arena_3116','arena_3152','arena_3065','arena_3157','arena_3089']);

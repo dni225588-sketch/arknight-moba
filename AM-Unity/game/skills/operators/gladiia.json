@@ -94,7 +94,7 @@
       "name": "缺水的大洋裂断",
       "kind": "gladiiaQ171",
       "aggro170": "direction",
-      "desc": "{{owner.mechanics171.q.windup}}秒后向前方挥出长{{owner.mechanics171.q.range}}、宽{{owner.mechanics171.q.width}}的钩索，对沿途敌人造成{{owner.mechanics171.q.damageBase}}（+{{owner.mechanics171.q.damageAD|percent}}攻击力）物理伤害。将命中的敌方干员、小兵和非首领野怪向自身牵引最多{{owner.mechanics171.q.pull.distance}}单位，至多拉到身前{{owner.mechanics171.q.pull.stopDistanceToCaster}}单位处。钩索和牵引均受墙体阻挡。\n消耗{{entry.mana}}点法力值，最多储存{{owner.mechanics171.q.charges}}次，每{{owner.mechanics171.q.recharge}}秒依次恢复一次，施放间隔至少{{owner.mechanics171.q.recastGate}}秒。",
+      "desc": "{{owner.mechanics171.q.windup}}秒后向前方挥出长{{owner.mechanics171.q.range}}单位、宽{{owner.mechanics171.q.width}}单位的钩索，对沿途敌人造成{{owner.mechanics171.q.damageBase}}（+{{owner.mechanics171.q.damageAD|percent}}攻击力）物理伤害。将命中的敌方干员、小兵和非首领野怪向自身牵引最多{{owner.mechanics171.q.pull.distance}}单位，至多拉到身前{{owner.mechanics171.q.pull.stopDistanceToCaster}}单位处。钩索和牵引均受墙体阻挡。\n消耗{{entry.mana}}点法力值，最多储存{{owner.mechanics171.q.charges}}次，每{{owner.mechanics171.q.recharge}}秒依次恢复一次，施放间隔至少{{owner.mechanics171.q.recastGate}}秒。",
       "modules": {
         "targeting": {
           "castRange": 20,
@@ -176,7 +176,7 @@
       "name": "缺水的掌握怒海",
       "kind": "gladiiaE171",
       "aggro170": "direction",
-      "desc": "在{{owner.mechanics171.e.duration}}秒内向前突进{{owner.mechanics171.e.range}}单位，遇墙停止。对宽{{owner.mechanics171.e.width}}的路径内每个敌方战斗单位造成一次{{owner.mechanics171.e.damageBase}}（+{{owner.mechanics171.e.damageAD|percent}}攻击力）物理伤害，并使其减速{{owner.mechanics171.e.slow|percent}}，持续{{owner.mechanics171.e.slowDuration}}秒。首领、史诗野怪、地图目标和免疫控制的单位不受减速。\n突进结束后{{owner.mechanics171.e.followup.window}}秒内，钩索或漩涡对敌方干员造成伤害时，返还本次突进总冷却时间的{{owner.mechanics171.e.followup.refundFractionOfCastCooldown|percent}}，护盾吸收也生效。每次施放钩索或漩涡各限一次，最多触发{{owner.mechanics171.e.followup.maxTriggersPerE}}次，累计返还不超过{{owner.mechanics171.e.followup.maxRefundFraction|percent}}。\n消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics171.e.cooldown}}秒。",
+      "desc": "在{{owner.mechanics171.e.duration}}秒内向前突进{{owner.mechanics171.e.range}}单位，遇墙停止。对宽{{owner.mechanics171.e.width}}单位的路径内每个敌方战斗单位造成一次{{owner.mechanics171.e.damageBase}}（+{{owner.mechanics171.e.damageAD|percent}}攻击力）物理伤害，并使其减速{{owner.mechanics171.e.slow|percent}}，持续{{owner.mechanics171.e.slowDuration}}秒。首领、史诗野怪、地图目标和免疫控制的单位不受减速。\n突进结束后{{owner.mechanics171.e.followup.window}}秒内，钩索或漩涡对敌方干员造成伤害时，返还本次突进总冷却时间的{{owner.mechanics171.e.followup.refundFractionOfCastCooldown|percent}}，护盾吸收也生效。每次施放钩索或漩涡各限一次，最多触发{{owner.mechanics171.e.followup.maxTriggersPerE}}次，累计返还不超过{{owner.mechanics171.e.followup.maxRefundFraction|percent}}。\n消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics171.e.cooldown}}秒。",
       "modules": {
         "targeting": {
           "castRange": 6,
@@ -258,7 +258,7 @@
       "name": "缺水的碎漩狂舞",
       "kind": "gladiiaR171",
       "aggro170": "targetedChannel",
-      "desc": "锁定{{owner.mechanics171.r.range}}单位内可见的敌方战斗单位。若指定地面，则从符合条件的目标中选取距指定位置不超过{{owner.mechanics171.r.targetRadius}}单位且最近的目标。{{owner.mechanics171.r.windup}}秒后在目标原位置形成半径{{owner.mechanics171.r.radius}}的漩涡，持续{{owner.mechanics171.r.duration}}秒。若主目标仍在圈内，使其定身{{owner.mechanics171.r.initialRoot}}秒。圈内敌人减速{{owner.mechanics171.r.slow|percent}}，在漩涡形成后第{{owner.mechanics171.r.pulseTimes}}秒各受到{{owner.mechanics171.r.pulseDamageBase}}（+{{owner.mechanics171.r.pulseDamageAD|percent}}攻击力）源石技艺伤害，并向中心牵引最多{{owner.mechanics171.r.pulsePull.distance}}单位。\n正常结束时，将中心半径{{owner.mechanics171.r.finalPull.catchRadius}}内的敌人向身前{{owner.mechanics171.r.finalPull.stopDistanceToCaster}}单位处牵引最多{{owner.mechanics171.r.finalPull.maxDistance}}单位，不追加伤害。牵引遇墙停止，首领免疫控制，不能选中建筑。\n引导时可移动，不能普通攻击、施放技能、使用主动装备或主动取消。眩晕、击飞、沉默、压制或阵亡会打断引导。消耗{{entry.mana}}点法力值，结束或中断后进入{{owner.mechanics171.r.cooldown}}秒冷却。",
+      "desc": "锁定{{owner.mechanics171.r.range}}单位内可见的敌方战斗单位。若指定地面，则从符合条件的目标中选取距指定位置不超过{{owner.mechanics171.r.targetRadius}}单位且最近的目标。{{owner.mechanics171.r.windup}}秒后在目标原位置形成半径{{owner.mechanics171.r.radius}}单位的漩涡，持续{{owner.mechanics171.r.duration}}秒。若主目标仍在圈内，使其定身{{owner.mechanics171.r.initialRoot}}秒。圈内敌人减速{{owner.mechanics171.r.slow|percent}}，在漩涡形成后第{{owner.mechanics171.r.pulseTimes}}秒各受到{{owner.mechanics171.r.pulseDamageBase}}（+{{owner.mechanics171.r.pulseDamageAD|percent}}攻击力）源石技艺伤害，并向中心牵引最多{{owner.mechanics171.r.pulsePull.distance}}单位。\n正常结束时，将中心半径{{owner.mechanics171.r.finalPull.catchRadius}}单位内的敌人向身前{{owner.mechanics171.r.finalPull.stopDistanceToCaster}}单位处牵引最多{{owner.mechanics171.r.finalPull.maxDistance}}单位，不追加伤害。牵引遇墙停止，首领免疫控制，不能选中建筑。\n引导时可移动，不能普通攻击、施放技能、使用主动装备或主动取消。眩晕、击飞、沉默、压制或阵亡会打断引导。消耗{{entry.mana}}点法力值，结束或中断后进入{{owner.mechanics171.r.cooldown}}秒冷却。",
       "modules": {
         "targeting": {
           "castRange": 22,

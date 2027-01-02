@@ -79,7 +79,7 @@
       "name": "烈焰魔剑",
       "kind": "surtrQ170",
       "aggro170": "direction",
-      "desc": "对前方半径{{owner.mechanics170.q.range}}、夹角{{owner.mechanics170.q.angle}}°的扇形区域内的敌人造成{{owner.mechanics170.q.base}}（+{{owner.mechanics170.q.ap|percent}}源石技艺强度）源石技艺伤害。每命中一名敌人，回复{{owner.mechanics170.q.heal}}（+{{owner.mechanics170.q.healAP|percent}}源石技艺强度）点生命值，并消耗该目标的全部熔火。每层使伤害额外获得{{owner.molten171.q.apPerStack|percent}}源石技艺强度加成，治疗量提高{{owner.molten171.q.healPerStack|percent}}。满层时合计获得{{owner.molten171.q.apPerStack|times:owner.molten171.max|plus:owner.molten171.q.fullAP|plus:owner.mechanics170.q.ap|percent}}源石技艺强度加成，治疗量为原值的{{owner.molten171.q.healPerStack|times:owner.molten171.max|plus:owner.molten171.q.fullHeal|plusOne}}倍。消耗{{entry.mana}}点法力值，冷却时间{{entry.cd|cooldowns}}秒。",
+      "desc": "对前方半径{{owner.mechanics170.q.range}}单位、夹角{{owner.mechanics170.q.angle}}°的扇形区域内的敌人造成{{owner.mechanics170.q.base}}（+{{owner.mechanics170.q.ap|percent}}源石技艺强度）源石技艺伤害。每命中一名敌人，回复{{owner.mechanics170.q.heal}}（+{{owner.mechanics170.q.healAP|percent}}源石技艺强度）点生命值，并消耗该目标的全部熔火。每层使伤害额外获得{{owner.molten171.q.apPerStack|percent}}源石技艺强度加成，治疗量提高{{owner.molten171.q.healPerStack|percent}}。满层时合计获得{{owner.molten171.q.apPerStack|times:owner.molten171.max|plus:owner.molten171.q.fullAP|plus:owner.mechanics170.q.ap|percent}}源石技艺强度加成，治疗量为原值的{{owner.molten171.q.healPerStack|times:owner.molten171.max|plus:owner.molten171.q.fullHeal|plusOne}}倍。消耗{{entry.mana}}点法力值，冷却时间{{entry.cd|cooldowns}}秒。",
       "modules": {
         "targeting": {
           "castRange": 9,
@@ -144,7 +144,7 @@
       "name": "熔核巨影",
       "kind": "surtrE171",
       "aggro170": "direction",
-      "desc": "原地挥剑，对前方长{{owner.molten171.e.range}}、宽{{owner.molten171.e.width}}的直线区域内的敌人造成{{owner.molten171.e.base}}（+{{owner.molten171.e.ap|percent}}源石技艺强度）源石技艺伤害，并使其减速{{owner.molten171.e.slow|percent}}，持续{{owner.molten171.e.slowDuration}}秒。首段命中后{{owner.molten171.e.recast}}秒内可免费再次施放，最短间隔{{owner.molten171.e.minRecast}}秒。每段命中均叠加熔火。首段消耗{{entry.mana}}点法力值并开始冷却，冷却时间{{entry.cd|cooldowns}}秒。",
+      "desc": "原地挥剑，对前方长{{owner.molten171.e.range}}单位、宽{{owner.molten171.e.width}}单位的直线区域内的敌人造成{{owner.molten171.e.base}}（+{{owner.molten171.e.ap|percent}}源石技艺强度）源石技艺伤害，并使其减速{{owner.molten171.e.slow|percent}}，持续{{owner.molten171.e.slowDuration}}秒。首段命中后{{owner.molten171.e.recast}}秒内可免费再次施放，最短间隔{{owner.molten171.e.minRecast}}秒。每段命中均叠加熔火。首段消耗{{entry.mana}}点法力值并开始冷却，冷却时间{{entry.cd|cooldowns}}秒。",
       "modules": {
         "targeting": {
           "castRange": 10,

@@ -147,7 +147,7 @@
       "key": "KeyR",
       "label": "R · 未照耀的荣光",
       "name": "未照耀的荣光",
-      "desc": "普通攻击变为射程{{entry.range}}的剑气，优先攻击选中目标，每次至多命中{{entry.maxTargets}}个目标，对每个目标造成{{entry.damageMultiplier|ranks:entry.damageGrowth|percent}}攻击力的物理伤害。攻击速度提高{{entry.attackSpeedMultiplier|minusOne|percent}}，攻击间隔不短于{{entry.minAttackInterval}}秒。\n攻击力提高{{entry.attackBonus|ranks:entry.bonusGrowth|percent}}，替代蓄势的攻击力加成，持续{{entry.duration}}秒。每次以剑气击败敌人，该技能的攻击力加成降低{{entry.killDecay|points}}个百分点，持续时间延长{{entry.killExtension}}秒，总时长最多{{entry.maxDuration}}秒。期间击败敌方干员时，重置未声张的怒火的冷却时间。\n友方干员（{{entry.auraTargets|names}}）的普通攻击使玛恩纳周围{{entry.range}}单位内的非建筑敌人损失生命值时，玛恩纳追加{{entry.auraAdRatio|ranks:entry.auraAdGrowth|percent}}攻击力的真实伤害。\n消耗{{entry.mana}}点法力值，效果结束后进入{{entry.cooldowns}}秒冷却。",
+      "desc": "普通攻击变为射程{{entry.range}}单位的剑气，优先攻击选中目标，每次至多命中{{entry.maxTargets}}个目标，对每个目标造成{{entry.damageMultiplier|ranks:entry.damageGrowth|percent}}攻击力的物理伤害。攻击速度提高{{entry.attackSpeedMultiplier|minusOne|percent}}，攻击间隔不短于{{entry.minAttackInterval}}秒。\n攻击力提高{{entry.attackBonus|ranks:entry.bonusGrowth|percent}}，替代蓄势的攻击力加成，持续{{entry.duration}}秒。每次以剑气击败敌人，该技能的攻击力加成降低{{entry.killDecay|points}}个百分点，持续时间延长{{entry.killExtension}}秒，总时长最多{{entry.maxDuration}}秒。期间击败敌方干员时，重置未声张的怒火的冷却时间。\n友方干员（{{entry.auraTargets|names}}）的普通攻击使玛恩纳周围{{entry.range}}单位内的非建筑敌人损失生命值时，玛恩纳追加{{entry.auraAdRatio|ranks:entry.auraAdGrowth|percent}}攻击力的真实伤害。\n消耗{{entry.mana}}点法力值，效果结束后进入{{entry.cooldowns}}秒冷却。",
       "kind": "buff",
       "aggro170": "basicBuff",
       "modules": {

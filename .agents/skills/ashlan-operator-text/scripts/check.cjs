@@ -23,6 +23,7 @@ function validate(hero, summary, label) {
         assert.equal(typeof value, 'string', name);
         assert(value.trim() && value === value.trim(), name + ' 空白');
         assert.doesNotMatch(value, /[{}]|undefined|NaN|Infinity|[０-９]|[，。]{2}/, name + ' 未正确渲染');
+        assert.doesNotMatch(value, /\d\s*(?:码|米|世界单位|单位单位)/, name + ' 距离统一用单位');
         assert.doesNotMatch(value, /普攻|平A|法强|物伤|魔法伤害|法术抗性|法术穿透|浮空|魔抗|圆心角|普通攻击距离|不可选取|击晕|晕眩|敌方英雄|友方英雄|剩余冷却时间减少|普通攻击射程提高至|第一次重施|无需消耗法力值/, name + ' 术语不统一');
     }
     return rows;

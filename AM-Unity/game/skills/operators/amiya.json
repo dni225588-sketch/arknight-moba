@@ -256,7 +256,7 @@
       "label": "R",
       "name": "奇美拉",
       "kind": "buff",
-      "desc": "术师形态下，攻击力提高{{owner.mechanics1512.r.caster.ad|percent}}，普通攻击转为真实伤害，普通攻击射程增加{{owner.mechanics1512.r.caster.rangeAdd}}，并获得相当于自身{{owner.mechanics1512.r.caster.shield|percent}}最大生命值的护盾，持续{{owner.mechanics1512.r.duration}}秒。结束后疲劳{{owner.mechanics1512.r.caster.fatigue}}秒，期间无法移动、普通攻击或施放技能，随后减速{{owner.mechanics1512.r.caster.slow|percent}}，持续{{owner.mechanics1512.r.caster.slowDuration}}秒。消耗{{owner.forms1512.caster.skills.2.mana}}点法力值，冷却时间{{owner.mechanics1512.rCd}}秒。",
+      "desc": "术师形态下，攻击力提高{{owner.mechanics1512.r.caster.ad|percent}}，普通攻击转为真实伤害，普通攻击射程增加{{owner.mechanics1512.r.caster.rangeAdd}}单位，并获得相当于自身{{owner.mechanics1512.r.caster.shield|percent}}最大生命值的护盾，持续{{owner.mechanics1512.r.duration}}秒。结束后疲劳{{owner.mechanics1512.r.caster.fatigue}}秒，期间无法移动、普通攻击或施放技能，随后减速{{owner.mechanics1512.r.caster.slow|percent}}，持续{{owner.mechanics1512.r.caster.slowDuration}}秒。消耗{{owner.forms1512.caster.skills.2.mana}}点法力值，冷却时间{{owner.mechanics1512.rCd}}秒。",
       "aggro170": "basicBuff",
       "modules": {
         "timing": {
@@ -381,7 +381,7 @@
       "name": "同行之愿",
       "innate": true,
       "on": true,
-      "desc": "开局及复活时为术师。达到{{entry.unlockLevel}}级并学会R后解锁近卫和医疗，无需额外技能点。各形态同键技能共享等级和冷却时间。Q或E强化期间不能施放R，R期间不能切换形态或施放其他技能。\n近卫形态下，自身护甲提高{{entry.guardArmor}}点，源石技艺抗性提高{{entry.guardMagicResist}}点。半径{{entry.guardRadius}}内友方干员的攻击力和护甲提高{{entry.guardAura|percent}}，Q或R期间提高至{{entry.guardEmpoweredAura|percent}}。\n医疗形态下，半径{{entry.medicRadius}}内友方干员的最大生命值提高{{entry.medicAura|percent}}。普通攻击命中敌方干员时，按实际伤害（含护盾吸收量）的{{entry.heroHealRatio|percent}}治疗普通攻击射程内生命值比例最低的受伤友方干员。命中其他非建筑敌人时改为{{entry.unitHealRatio|percent}}。\n切换形态消耗{{owner.mechanics1512.shift.mana}}点法力值，耗时{{owner.mechanics1512.shift.cast}}秒，冷却时间{{owner.mechanics1512.shift.cd}}秒。开始切换时结束Q和E强化。被眩晕或击飞打断时返还已消耗法力值的{{owner.mechanics1512.shift.cancelRefund|percent}}，剩余冷却时间最多为{{owner.mechanics1512.shift.cancelCooldown}}秒。\n切换后{{owner.mechanics1512.shift.relayDuration}}秒内，Q、E或对应强化普通攻击首次使敌人损失生命值时，触发原形态的接力效果。术师对仍存活的目标追加{{owner.mechanics1512.shift.casterDamage}}（+{{owner.mechanics1512.shift.casterApRatio|percent}}源石技艺强度）源石技艺伤害，并使其减速{{owner.mechanics1512.shift.casterSlow|percent}}，持续{{owner.mechanics1512.shift.casterSlowDuration}}秒。近卫为自身提供{{owner.mechanics1512.shift.guardShield}}（+{{owner.mechanics1512.shift.guardApRatio|percent}}源石技艺强度）点护盾，持续{{owner.mechanics1512.shift.guardDuration}}秒，若先产生有效治疗，则改为保护受治疗者。医疗回复{{owner.mechanics1512.shift.medicMana}}点法力值，并使Q剩余冷却时间缩短{{owner.mechanics1512.shift.medicCooldownRefund}}秒。",
+      "desc": "开局及复活时为术师。达到{{entry.unlockLevel}}级并学会R后解锁近卫和医疗，无需额外技能点。各形态同键技能共享等级和冷却时间。Q或E强化期间不能施放R，R期间不能切换形态或施放其他技能。\n近卫形态下，自身护甲提高{{entry.guardArmor}}点，源石技艺抗性提高{{entry.guardMagicResist}}点。半径{{entry.guardRadius}}单位内友方干员的攻击力和护甲提高{{entry.guardAura|percent}}，Q或R期间提高至{{entry.guardEmpoweredAura|percent}}。\n医疗形态下，半径{{entry.medicRadius}}单位内友方干员的最大生命值提高{{entry.medicAura|percent}}。普通攻击命中敌方干员时，按实际伤害（含护盾吸收量）的{{entry.heroHealRatio|percent}}治疗普通攻击射程内生命值比例最低的受伤友方干员。命中其他非建筑敌人时改为{{entry.unitHealRatio|percent}}。\n切换形态消耗{{owner.mechanics1512.shift.mana}}点法力值，耗时{{owner.mechanics1512.shift.cast}}秒，冷却时间{{owner.mechanics1512.shift.cd}}秒。开始切换时结束Q和E强化。被眩晕或击飞打断时返还已消耗法力值的{{owner.mechanics1512.shift.cancelRefund|percent}}，剩余冷却时间最多为{{owner.mechanics1512.shift.cancelCooldown}}秒。\n切换后{{owner.mechanics1512.shift.relayDuration}}秒内，Q、E或对应强化普通攻击首次使敌人损失生命值时，触发原形态的接力效果。术师对仍存活的目标追加{{owner.mechanics1512.shift.casterDamage}}（+{{owner.mechanics1512.shift.casterApRatio|percent}}源石技艺强度）源石技艺伤害，并使其减速{{owner.mechanics1512.shift.casterSlow|percent}}，持续{{owner.mechanics1512.shift.casterSlowDuration}}秒。近卫为自身提供{{owner.mechanics1512.shift.guardShield}}（+{{owner.mechanics1512.shift.guardApRatio|percent}}源石技艺强度）点护盾，持续{{owner.mechanics1512.shift.guardDuration}}秒，若先产生有效治疗，则改为保护受治疗者。医疗回复{{owner.mechanics1512.shift.medicMana}}点法力值，并使Q剩余冷却时间缩短{{owner.mechanics1512.shift.medicCooldownRefund}}秒。",
       "modules": {
         "special": {
           "unlockLevel": 6,
@@ -471,7 +471,7 @@
         "label": "R",
         "name": "奇美拉",
         "kind": "buff",
-        "desc": "术师形态下，攻击力提高{{owner.mechanics1512.r.caster.ad|percent}}，普通攻击转为真实伤害，普通攻击射程增加{{owner.mechanics1512.r.caster.rangeAdd}}，并获得相当于自身{{owner.mechanics1512.r.caster.shield|percent}}最大生命值的护盾，持续{{owner.mechanics1512.r.duration}}秒。结束后疲劳{{owner.mechanics1512.r.caster.fatigue}}秒，期间无法移动、普通攻击或施放技能，随后减速{{owner.mechanics1512.r.caster.slow|percent}}，持续{{owner.mechanics1512.r.caster.slowDuration}}秒。消耗{{owner.forms1512.caster.skills.2.mana}}点法力值，冷却时间{{owner.mechanics1512.rCd}}秒。",
+        "desc": "术师形态下，攻击力提高{{owner.mechanics1512.r.caster.ad|percent}}，普通攻击转为真实伤害，普通攻击射程增加{{owner.mechanics1512.r.caster.rangeAdd}}单位，并获得相当于自身{{owner.mechanics1512.r.caster.shield|percent}}最大生命值的护盾，持续{{owner.mechanics1512.r.duration}}秒。结束后疲劳{{owner.mechanics1512.r.caster.fatigue}}秒，期间无法移动、普通攻击或施放技能，随后减速{{owner.mechanics1512.r.caster.slow|percent}}，持续{{owner.mechanics1512.r.caster.slowDuration}}秒。消耗{{owner.forms1512.caster.skills.2.mana}}点法力值，冷却时间{{owner.mechanics1512.rCd}}秒。",
         "aggro170": "basicBuff",
         "modules": {
           "targeting": {
@@ -612,7 +612,7 @@
         "label": "Q",
         "name": "哀恸共情",
         "kind": "buff",
-        "desc": "医疗形态下，攻击速度提高{{owner.mechanics1512.q.medic.as|percent}}，持续{{owner.mechanics1512.q.medic.duration}}秒。普通攻击对非建筑敌人造成有效伤害时，额外为自身半径{{owner.mechanics1512.q.medic.radius}}内的友方干员回复相当于普通攻击基础伤害{{owner.mechanics1512.q.medic.heal|percent}}的生命值。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics1512.qCd}}秒。",
+        "desc": "医疗形态下，攻击速度提高{{owner.mechanics1512.q.medic.as|percent}}，持续{{owner.mechanics1512.q.medic.duration}}秒。普通攻击对非建筑敌人造成有效伤害时，额外为自身半径{{owner.mechanics1512.q.medic.radius}}单位内的友方干员回复相当于普通攻击基础伤害{{owner.mechanics1512.q.medic.heal|percent}}的生命值。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics1512.qCd}}秒。",
         "aggro170": "basicBuff",
         "modules": {
           "targeting": {
@@ -644,7 +644,7 @@
         "label": "E",
         "name": "诚挚回响",
         "kind": "circle",
-        "desc": "医疗形态下，在{{owner.mechanics1512.e.medic.range}}单位内指定位置，立即开始治疗半径{{owner.mechanics1512.e.medic.radius}}内的友方干员，每隔{{owner.mechanics1512.e.medic.interval}}秒治疗一次，共{{owner.mechanics1512.e.medic.pulses}}次。每次回复{{owner.mechanics1512.e.medic.base}}（+{{owner.mechanics1512.e.medic.ad|percent}}攻击力，+{{owner.mechanics1512.e.medic.ap|percent}}源石技艺强度）点生命值。首次治疗时使范围内敌人减速{{owner.mechanics1512.e.medic.slow|percent}}，持续{{owner.mechanics1512.e.medic.slowDuration}}秒。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics1512.eCd}}秒。",
+        "desc": "医疗形态下，在{{owner.mechanics1512.e.medic.range}}单位内指定位置，立即开始治疗半径{{owner.mechanics1512.e.medic.radius}}单位内的友方干员，每隔{{owner.mechanics1512.e.medic.interval}}秒治疗一次，共{{owner.mechanics1512.e.medic.pulses}}次。每次回复{{owner.mechanics1512.e.medic.base}}（+{{owner.mechanics1512.e.medic.ad|percent}}攻击力，+{{owner.mechanics1512.e.medic.ap|percent}}源石技艺强度）点生命值。首次治疗时使范围内敌人减速{{owner.mechanics1512.e.medic.slow|percent}}，持续{{owner.mechanics1512.e.medic.slowDuration}}秒。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics1512.eCd}}秒。",
         "aggro170": "support",
         "modules": {
           "targeting": {
@@ -681,7 +681,7 @@
         "label": "R",
         "name": "慈悲愿景",
         "kind": "buff",
-        "desc": "医疗形态下，施放时自身半径{{owner.mechanics1512.r.medic.range}}内每有一名敌方干员，攻击力提高{{owner.mechanics1512.r.medic.attackPerHero|percent}}，最多计入{{owner.mechanics1512.r.medic.heroCap}}名。随后对范围内非建筑敌人造成{{owner.mechanics1512.r.medic.base}}（+{{owner.mechanics1512.r.medic.ad|percent}}攻击力，+{{owner.mechanics1512.r.medic.ap|percent}}源石技艺强度）源石技艺伤害，并使其减速{{owner.mechanics1512.r.medic.slow|percent}}、攻击速度降低{{owner.mechanics1512.r.medic.attackSlow|percent}}，持续{{owner.mechanics1512.r.medic.slowDuration}}秒。\n强化持续{{owner.mechanics1512.r.duration}}秒，普通攻击可额外攻击{{owner.mechanics1512.r.medic.extraTargets}}名非建筑敌人，对每个目标造成普通攻击伤害{{owner.mechanics1512.r.medic.shot|percent}}的真实伤害。半径{{owner.mechanics1512.r.medic.range}}内友方干员每秒回复各自{{owner.mechanics1512.r.medic.regen|percent}}最大生命值，同名回复只取最高值。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics1512.rCd}}秒。",
+        "desc": "医疗形态下，施放时自身半径{{owner.mechanics1512.r.medic.range}}单位内每有一名敌方干员，攻击力提高{{owner.mechanics1512.r.medic.attackPerHero|percent}}，最多计入{{owner.mechanics1512.r.medic.heroCap}}名。随后对范围内非建筑敌人造成{{owner.mechanics1512.r.medic.base}}（+{{owner.mechanics1512.r.medic.ad|percent}}攻击力，+{{owner.mechanics1512.r.medic.ap|percent}}源石技艺强度）源石技艺伤害，并使其减速{{owner.mechanics1512.r.medic.slow|percent}}、攻击速度降低{{owner.mechanics1512.r.medic.attackSlow|percent}}，持续{{owner.mechanics1512.r.medic.slowDuration}}秒。\n强化持续{{owner.mechanics1512.r.duration}}秒，普通攻击可额外攻击{{owner.mechanics1512.r.medic.extraTargets}}名非建筑敌人，对每个目标造成普通攻击伤害{{owner.mechanics1512.r.medic.shot|percent}}的真实伤害。半径{{owner.mechanics1512.r.medic.range}}单位内友方干员每秒回复各自{{owner.mechanics1512.r.medic.regen|percent}}最大生命值，同名回复只取最高值。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics1512.rCd}}秒。",
         "aggro170": "area",
         "modules": {
           "targeting": {

@@ -43,7 +43,7 @@
       "label": "Q",
       "name": "鞘击",
       "kind": "cone",
-      "desc": "向指定方向挥击，{{owner.mechanics152.q.windup}}秒后对半径{{owner.mechanics152.q.range}}、夹角{{owner.mechanics152.q.angle|degrees}}的扇形区域内的非建筑敌人造成{{owner.mechanics152.q.base}}（+{{owner.mechanics152.q.ad|percent}}攻击力）物理伤害，有效命中后使目标眩晕{{owner.mechanics152.q.stun}}秒，首领和地图目标除外。前摇期间被眩晕或击飞会中断施放。每个有效命中的目标提供{{owner.mechanics152.passive.stacksPerHit}}层剑意。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics152.q.cd}}秒。",
+      "desc": "向指定方向挥击，{{owner.mechanics152.q.windup}}秒后对半径{{owner.mechanics152.q.range}}单位、夹角{{owner.mechanics152.q.angle|degrees}}的扇形区域内的非建筑敌人造成{{owner.mechanics152.q.base}}（+{{owner.mechanics152.q.ad|percent}}攻击力）物理伤害，有效命中后使目标眩晕{{owner.mechanics152.q.stun}}秒，首领和地图目标除外。前摇期间被眩晕或击飞会中断施放。每个有效命中的目标提供{{owner.mechanics152.passive.stacksPerHit}}层剑意。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics152.q.cd}}秒。",
       "aggro170": "direction",
       "modules": {
         "timing": {
@@ -112,7 +112,7 @@
       "label": "E",
       "name": "赤霄·拔刀",
       "kind": "line",
-      "desc": "{{owner.mechanics152.e.windup}}秒后对前方长{{owner.mechanics152.e.range}}、宽{{owner.mechanics152.e.width}}的矩形区域内的非建筑敌人造成{{owner.mechanics152.e.physical}}（+{{owner.mechanics152.e.physicalAd|percent}}攻击力）物理伤害，再对仍存活的目标造成{{owner.mechanics152.e.magic}}（+{{owner.mechanics152.e.magicAd|percent}}攻击力，+{{owner.mechanics152.e.ap|percent}}源石技艺强度）源石技艺伤害。每段伤害每有效命中一个目标，获得{{owner.mechanics152.passive.stacksPerHit}}层剑意。若施放时剑意已满，额外使有效命中的目标减速{{owner.mechanics152.e.slow|percent}}，持续{{owner.mechanics152.e.slowTime}}秒，首领和地图目标除外。前摇期间被眩晕或击飞会中断施放。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics152.e.cd}}秒。",
+      "desc": "{{owner.mechanics152.e.windup}}秒后对前方长{{owner.mechanics152.e.range}}单位、宽{{owner.mechanics152.e.width}}单位的矩形区域内的非建筑敌人造成{{owner.mechanics152.e.physical}}（+{{owner.mechanics152.e.physicalAd|percent}}攻击力）物理伤害，再对仍存活的目标造成{{owner.mechanics152.e.magic}}（+{{owner.mechanics152.e.magicAd|percent}}攻击力，+{{owner.mechanics152.e.ap|percent}}源石技艺强度）源石技艺伤害。每段伤害每有效命中一个目标，获得{{owner.mechanics152.passive.stacksPerHit}}层剑意。若施放时剑意已满，额外使有效命中的目标减速{{owner.mechanics152.e.slow|percent}}，持续{{owner.mechanics152.e.slowTime}}秒，首领和地图目标除外。前摇期间被眩晕或击飞会中断施放。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics152.e.cd}}秒。",
       "aggro170": "direction",
       "modules": {
         "timing": {
@@ -192,7 +192,7 @@
       "label": "R",
       "name": "赤霄·绝影",
       "kind": "line",
-      "desc": "剑意达到{{owner.mechanics152.passive.max}}层时可施放，消耗全部剑意。{{owner.mechanics152.r.windup}}秒后向前方长{{owner.mechanics152.r.range}}、宽{{owner.mechanics152.r.width}}的矩形区域连续斩击{{owner.mechanics152.r.hits}}次，间隔{{owner.mechanics152.r.interval}}秒。方向和攻击属性在施放时确定，每段重新判定范围内的非建筑敌人。若有多段斩击，末段前的每段造成{{owner.mechanics152.r.physical}}（+{{owner.mechanics152.r.physicalAd|percent}}攻击力）物理伤害。末段造成{{owner.mechanics152.r.magic}}（+{{owner.mechanics152.r.magicAd|percent}}攻击力，+{{owner.mechanics152.r.ap|percent}}源石技艺强度）源石技艺伤害。施放期间持续{{owner.mechanics152.r.duration}}秒无敌并免疫控制，无法移动、普通攻击或施放其他技能。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics152.r.cd}}秒。",
+      "desc": "剑意达到{{owner.mechanics152.passive.max}}层时可施放，消耗全部剑意。{{owner.mechanics152.r.windup}}秒后向前方长{{owner.mechanics152.r.range}}单位、宽{{owner.mechanics152.r.width}}单位的矩形区域连续斩击{{owner.mechanics152.r.hits}}次，间隔{{owner.mechanics152.r.interval}}秒。方向和攻击属性在施放时确定，每段重新判定范围内的非建筑敌人。若有多段斩击，末段前的每段造成{{owner.mechanics152.r.physical}}（+{{owner.mechanics152.r.physicalAd|percent}}攻击力）物理伤害。末段造成{{owner.mechanics152.r.magic}}（+{{owner.mechanics152.r.magicAd|percent}}攻击力，+{{owner.mechanics152.r.ap|percent}}源石技艺强度）源石技艺伤害。施放期间持续{{owner.mechanics152.r.duration}}秒无敌并免疫控制，无法移动、普通攻击或施放其他技能。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics152.r.cd}}秒。",
       "aggro170": "direction",
       "modules": {
         "sequence": {

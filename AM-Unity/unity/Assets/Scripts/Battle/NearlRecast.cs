@@ -78,7 +78,7 @@ namespace AshLan
             if(chargePrompt==null || chargeHintReach!=reach)
             {
                 chargeHintReach=reach;
-                chargePrompt=$"再次施放大招    骑枪突进    最远 {reach:0.##}    免费    ";
+                chargePrompt=$"再次施放大招    骑枪突进    最远 {reach:0.##} 单位    免费    ";
                 chargeWindow2513=default;
             }
             return chargeWindow2513.Get(Mathf.CeilToInt(me.nearlRecast2513),chargePrompt," 秒内可施放");

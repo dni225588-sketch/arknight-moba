@@ -26,7 +26,7 @@ test('Unity overrides merge individual slots, replace curves and never persist i
     const heroes=m.c.heroes;
     assert.deepEqual(heroes.dionysus.skills.slice(1),dionysus.skills.slice(1));
     assert.equal(heroes.dionysus.skills[0].range,11.5);
-    assert.match(heroes.dionysus.skills[0].desc,/长度11\.5，宽度1\.8/);
+    assert.match(heroes.dionysus.skills[0].desc,/长度11\.5单位，宽度1\.8单位/);
     assert.equal(heroes.nearl2.skills[0].cd,0);
     assert.match(heroes.nearl2.skills[0].desc,/冷却时间0\/5\/4\/3\/2秒/);
     assert.match(heroes.nearl2.talents[0].desc,/永久获得0点攻击力/);

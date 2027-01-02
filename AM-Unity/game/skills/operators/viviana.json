@@ -201,7 +201,7 @@
       "label": "Q",
       "name": "光影迅捷剑",
       "kind": "vivianaQ196",
-      "desc": "学会后，普通攻击命中非建筑敌人时获得一层充能，最多{{owner.mechanics196.q.maximumStacks}}层，{{owner.mechanics196.q.stackDuration}}秒未命中后清空。\n消耗全部充能，向前方半径{{owner.mechanics196.q.radius}}、夹角{{owner.mechanics196.q.angle}}°的扇形区域斩击{{entry.initialSlashes}}次，每层充能额外斩击一次。首斩前摇与斩击间隔均为{{owner.mechanics196.q.slashInterval}}秒，期间无法移动、普通攻击或施放其他技能。以施放时的位置、朝向和源石技艺强度为准，每段重新判定目标与墙体。每次造成{{owner.mechanics196.q.damage}}（+{{owner.mechanics196.q.ap|percent}}源石技艺强度）源石技艺伤害。{{owner.mechanics196.q.finalDelay}}秒后追加末斩，造成{{owner.mechanics196.q.finalDamage}}（+{{owner.mechanics196.q.finalAP|percent}}源石技艺强度）源石技艺伤害。满层施放时，末斩额外眩晕{{owner.mechanics196.q.fullStackStun}}秒，首领免疫。消耗{{owner.mechanics196.q.mana}}点法力值，冷却时间{{owner.mechanics196.q.cd}}秒。",
+      "desc": "学会后，普通攻击命中非建筑敌人时获得一层充能，最多{{owner.mechanics196.q.maximumStacks}}层，{{owner.mechanics196.q.stackDuration}}秒未命中后清空。\n消耗全部充能，向前方半径{{owner.mechanics196.q.radius}}单位、夹角{{owner.mechanics196.q.angle}}°的扇形区域斩击{{entry.initialSlashes}}次，每层充能额外斩击一次。首斩前摇与斩击间隔均为{{owner.mechanics196.q.slashInterval}}秒，期间无法移动、普通攻击或施放其他技能。以施放时的位置、朝向和源石技艺强度为准，每段重新判定目标与墙体。每次造成{{owner.mechanics196.q.damage}}（+{{owner.mechanics196.q.ap|percent}}源石技艺强度）源石技艺伤害。{{owner.mechanics196.q.finalDelay}}秒后追加末斩，造成{{owner.mechanics196.q.finalDamage}}（+{{owner.mechanics196.q.finalAP|percent}}源石技艺强度）源石技艺伤害。满层施放时，末斩额外眩晕{{owner.mechanics196.q.fullStackStun}}秒，首领免疫。消耗{{owner.mechanics196.q.mana}}点法力值，冷却时间{{owner.mechanics196.q.cd}}秒。",
       "aggro170": "direction",
       "modules": {
         "targeting": {
@@ -281,7 +281,7 @@
       "label": "E",
       "name": "烛燃影息",
       "kind": "vivianaE196",
-      "desc": "朝瞄准方向的反方向跳跃{{owner.mechanics196.e.distance}}单位，遇墙停止。随后{{owner.mechanics196.e.duration}}秒内，普通攻击非建筑目标时改为半径{{owner.mechanics196.e.radius}}、夹角{{owner.mechanics196.e.angle}}°的{{owner.mechanics196.e.strikes}}段横扫，间隔{{owner.mechanics196.e.strikeInterval}}秒。每段造成{{owner.mechanics196.e.physicalPerStrike|percent}}普通攻击物理伤害，并造成{{owner.mechanics196.e.magicTotal|divide:owner.mechanics196.e.strikes}}（+{{owner.mechanics196.e.magicAP|divide:owner.mechanics196.e.strikes|percent}}源石技艺强度）源石技艺伤害。每次普通攻击只积累一次充能和「燃烛施明」。主目标各段物理伤害分别计算生命偷取，攻击特效仅触发一次。消耗{{owner.mechanics196.e.mana}}点法力值，冷却时间{{owner.mechanics196.e.cd}}秒。",
+      "desc": "朝瞄准方向的反方向跳跃{{owner.mechanics196.e.distance}}单位，遇墙停止。随后{{owner.mechanics196.e.duration}}秒内，普通攻击非建筑目标时改为半径{{owner.mechanics196.e.radius}}单位、夹角{{owner.mechanics196.e.angle}}°的{{owner.mechanics196.e.strikes}}段横扫，间隔{{owner.mechanics196.e.strikeInterval}}秒。每段造成{{owner.mechanics196.e.physicalPerStrike|percent}}普通攻击物理伤害，并造成{{owner.mechanics196.e.magicTotal|divide:owner.mechanics196.e.strikes}}（+{{owner.mechanics196.e.magicAP|divide:owner.mechanics196.e.strikes|percent}}源石技艺强度）源石技艺伤害。每次普通攻击只积累一次充能和「燃烛施明」。主目标各段物理伤害分别计算生命偷取，攻击特效仅触发一次。消耗{{owner.mechanics196.e.mana}}点法力值，冷却时间{{owner.mechanics196.e.cd}}秒。",
       "aggro170": "basicBuff",
       "modules": {
         "timing": {
@@ -347,7 +347,7 @@
       "label": "R",
       "name": "微光之触",
       "kind": "vivianaR196",
-      "desc": "学会后解锁「燃烛施明」。锁定{{owner.mechanics196.r.range}}单位内一名可见的敌方干员，引导{{owner.mechanics196.r.minimumCharge}}～{{owner.mechanics196.r.maximumCharge}}秒，期间目标减速{{owner.mechanics196.r.targetSlow|percent}}，自身可移动。向目标当前位置发射光弹，可穿过小兵，被敌方干员拦截，遇墙消失。爆炸半径随蓄力从{{owner.mechanics196.r.minimumRadius}}增至{{owner.mechanics196.r.maximumRadius}}，造成{{owner.mechanics196.r.damage}}（+{{owner.mechanics196.r.ap|percent}}源石技艺强度）源石技艺伤害。\n命中干员后，闪至最近命中者的近侧，重置「散华」冷却并获得「明灭」，持续{{owner.mechanics196.r.enlightenedDuration}}秒。期间攻击速度提高{{owner.mechanics196.r.enlightenedAS|percent}}，「燃烛施明」效果提高至{{owner.mechanics196.r.enlightenedPassiveMultiplier}}倍，普通攻击或技能直接命中非建筑敌人后使其源石技艺抗性降低{{owner.mechanics196.r.shred|percent}}，持续{{owner.mechanics196.r.shredDuration}}秒，不叠加。\n目标阵亡、失去目标视野、自身因眩晕、沉默、压制或击飞等中断引导，或主动取消时，返还{{owner.mechanics196.r.mana|times:owner.mechanics196.r.cancelRefund}}点法力值，冷却改为{{owner.mechanics196.r.cancelCooldown}}秒。主动普通攻击或施放其他技能可取消引导。自身阵亡不返还。消耗{{owner.mechanics196.r.mana}}点法力值，冷却时间{{owner.mechanics196.r.cd}}秒。",
+      "desc": "学会后解锁「燃烛施明」。锁定{{owner.mechanics196.r.range}}单位内一名可见的敌方干员，引导{{owner.mechanics196.r.minimumCharge}}～{{owner.mechanics196.r.maximumCharge}}秒，期间目标减速{{owner.mechanics196.r.targetSlow|percent}}，自身可移动。向目标当前位置发射光弹，可穿过小兵，被敌方干员拦截，遇墙消失。爆炸半径随蓄力从{{owner.mechanics196.r.minimumRadius}}单位增至{{owner.mechanics196.r.maximumRadius}}单位，造成{{owner.mechanics196.r.damage}}（+{{owner.mechanics196.r.ap|percent}}源石技艺强度）源石技艺伤害。\n命中干员后，闪至最近命中者的近侧，重置「散华」冷却并获得「明灭」，持续{{owner.mechanics196.r.enlightenedDuration}}秒。期间攻击速度提高{{owner.mechanics196.r.enlightenedAS|percent}}，「燃烛施明」效果提高至{{owner.mechanics196.r.enlightenedPassiveMultiplier}}倍，普通攻击或技能直接命中非建筑敌人后使其源石技艺抗性降低{{owner.mechanics196.r.shred|percent}}，持续{{owner.mechanics196.r.shredDuration}}秒，不叠加。\n目标阵亡、失去目标视野、自身因眩晕、沉默、压制或击飞等中断引导，或主动取消时，返还{{owner.mechanics196.r.mana|times:owner.mechanics196.r.cancelRefund}}点法力值，冷却改为{{owner.mechanics196.r.cancelCooldown}}秒。主动普通攻击或施放其他技能可取消引导。自身阵亡不返还。消耗{{owner.mechanics196.r.mana}}点法力值，冷却时间{{owner.mechanics196.r.cd}}秒。",
       "aggro170": "targetedChannel",
       "modules": {
         "targeting": {

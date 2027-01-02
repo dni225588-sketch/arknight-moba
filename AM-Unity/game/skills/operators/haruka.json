@@ -51,7 +51,7 @@
       "label": "Q",
       "name": "夜啼彩羽",
       "kind": "target",
-      "desc": "为{{owner.mechanics149y.q.range}}单位内的一名友方干员施加持续{{owner.mechanics149y.bubble.duration}}秒的浮泡，同时使其移动速度提高{{owner.mechanics149y.q.move|percent}}，持续{{owner.mechanics149y.q.duration}}秒。优先选择瞄准点半径{{owner.mechanics149y.q.allyPickRadius}}内最近的友方干员，无目标时保护自身。该浮泡破裂时的治疗量改为{{owner.mechanics149y.q.heal}}（+{{owner.mechanics149y.q.ap|percent}}源石技艺强度）点生命值。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics149y.q.cd}}秒。",
+      "desc": "为{{owner.mechanics149y.q.range}}单位内的一名友方干员施加持续{{owner.mechanics149y.bubble.duration}}秒的浮泡，同时使其移动速度提高{{owner.mechanics149y.q.move|percent}}，持续{{owner.mechanics149y.q.duration}}秒。优先选择瞄准点半径{{owner.mechanics149y.q.allyPickRadius}}单位内最近的友方干员，无目标时保护自身。该浮泡破裂时的治疗量改为{{owner.mechanics149y.q.heal}}（+{{owner.mechanics149y.q.ap|percent}}源石技艺强度）点生命值。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics149y.q.cd}}秒。",
       "aggro170": "allyTarget",
       "modules": {
         "timing": {
@@ -113,7 +113,7 @@
       "label": "E",
       "name": "幽隙栖萤",
       "kind": "circle",
-      "desc": "在{{owner.mechanics149y.e.range}}单位内的可行走位置放置泡泡，{{owner.mechanics149y.e.arm}}秒后生效，从放置起持续{{owner.mechanics149y.e.duration}}秒。触发半径为{{owner.mechanics149y.e.radius}}，另有{{owner.mechanics149y.e.hitPadding}}单位容差，敌人中心距泡泡不超过{{owner.mechanics149y.e.radius|plus:owner.mechanics149y.e.hitPadding}}单位时即可触发。触发时只对距泡泡最近的非建筑敌人造成{{owner.mechanics149y.e.base}}（+{{owner.mechanics149y.e.ad|percent}}攻击力，+{{owner.mechanics149y.e.ap|percent}}源石技艺强度）源石技艺伤害，有效命中时将其击飞{{owner.mechanics149y.e.air}}秒，首领免疫击飞。泡泡一经触发即消失。\n场上最多保留{{owner.mechanics149y.e.maxActive}}枚泡泡，超出时替换最早放置的泡泡，阵亡时全部消失。每次消耗{{entry.mana}}点法力值。最多储存{{owner.mechanics149y.e.charges}}次充能，每{{owner.mechanics149y.e.cd}}秒恢复一次，连续施放至少间隔{{owner.mechanics149y.e.recast}}秒。",
+      "desc": "在{{owner.mechanics149y.e.range}}单位内的可行走位置放置泡泡，{{owner.mechanics149y.e.arm}}秒后生效，从放置起持续{{owner.mechanics149y.e.duration}}秒。触发半径为{{owner.mechanics149y.e.radius}}单位，另有{{owner.mechanics149y.e.hitPadding}}单位容差，敌人中心距泡泡不超过{{owner.mechanics149y.e.radius|plus:owner.mechanics149y.e.hitPadding}}单位时即可触发。触发时只对距泡泡最近的非建筑敌人造成{{owner.mechanics149y.e.base}}（+{{owner.mechanics149y.e.ad|percent}}攻击力，+{{owner.mechanics149y.e.ap|percent}}源石技艺强度）源石技艺伤害，有效命中时将其击飞{{owner.mechanics149y.e.air}}秒，首领免疫击飞。泡泡一经触发即消失。\n场上最多保留{{owner.mechanics149y.e.maxActive}}枚泡泡，超出时替换最早放置的泡泡，阵亡时全部消失。每次消耗{{entry.mana}}点法力值。最多储存{{owner.mechanics149y.e.charges}}次充能，每{{owner.mechanics149y.e.cd}}秒恢复一次，连续施放至少间隔{{owner.mechanics149y.e.recast}}秒。",
       "aggro170": "trap",
       "modules": {
         "timing": {
@@ -189,7 +189,7 @@
       "label": "R",
       "name": "夏末游鳞",
       "kind": "line",
-      "desc": "前摇{{owner.mechanics149y.r.windup}}秒后，向指定方向施放宽{{owner.mechanics149y.r.width}}、前进{{owner.mechanics149y.r.range}}单位的浪花，速度为每秒{{owner.mechanics149y.r.speed}}单位，两侧各有{{owner.mechanics149y.r.hitPadding}}单位命中容差。为自身和沿途友方干员施加浮泡，对沿途非建筑敌人造成{{owner.mechanics149y.r.base}}（+{{owner.mechanics149y.r.ad|percent}}攻击力，+{{owner.mechanics149y.r.ap|percent}}源石技艺强度）源石技艺伤害，并将其击飞{{owner.mechanics149y.r.air}}秒。每个单位只受一次影响，首领免疫击飞。前摇期间阵亡、眩晕或击飞会打断施放。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics149y.r.cd}}秒。",
+      "desc": "前摇{{owner.mechanics149y.r.windup}}秒后，向指定方向施放宽{{owner.mechanics149y.r.width}}单位、前进{{owner.mechanics149y.r.range}}单位的浪花，速度为每秒{{owner.mechanics149y.r.speed}}单位，两侧各有{{owner.mechanics149y.r.hitPadding}}单位命中容差。为自身和沿途友方干员施加浮泡，对沿途非建筑敌人造成{{owner.mechanics149y.r.base}}（+{{owner.mechanics149y.r.ad|percent}}攻击力，+{{owner.mechanics149y.r.ap|percent}}源石技艺强度）源石技艺伤害，并将其击飞{{owner.mechanics149y.r.air}}秒。每个单位只受一次影响，首领免疫击飞。前摇期间阵亡、眩晕或击飞会打断施放。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics149y.r.cd}}秒。",
       "aggro170": "direction",
       "modules": {
         "timing": {
@@ -259,7 +259,7 @@
       "name": "浮光泡影",
       "innate": true,
       "on": true,
-      "desc": "普通攻击造成相当于自身攻击力（+{{owner.mechanics149y.basic.ap|percent}}源石技艺强度）源石技艺伤害。\n开局立即为自身和半径{{owner.mechanics149y.bubble.radius}}内尚无浮泡的一名友方干员施加浮泡，优先生命值比例最低者。此后每{{owner.mechanics149y.bubble.interval}}秒触发一次，每级被动强化使间隔缩短{{owner.mechanics149y.bubble.perPassive}}秒。\n浮泡持续{{owner.mechanics149y.bubble.duration}}秒，使下一次敌方有效伤害降低{{owner.mechanics149y.bubble.reduction|percent}}，包括真实伤害。浮泡破裂后，若目标仍存活，回复{{owner.mechanics149y.bubble.heal}}（+{{owner.mechanics149y.bubble.ap|percent}}源石技艺强度）点生命值，自身每升一级额外回复{{owner.mechanics149y.bubble.healPer}}点。重复施加会替换原浮泡，不叠加。自然到期不回复生命值。",
+      "desc": "普通攻击造成相当于自身攻击力（+{{owner.mechanics149y.basic.ap|percent}}源石技艺强度）源石技艺伤害。\n开局立即为自身和半径{{owner.mechanics149y.bubble.radius}}单位内尚无浮泡的一名友方干员施加浮泡，优先生命值比例最低者。此后每{{owner.mechanics149y.bubble.interval}}秒触发一次，每级被动强化使间隔缩短{{owner.mechanics149y.bubble.perPassive}}秒。\n浮泡持续{{owner.mechanics149y.bubble.duration}}秒，使下一次敌方有效伤害降低{{owner.mechanics149y.bubble.reduction|percent}}，包括真实伤害。浮泡破裂后，若目标仍存活，回复{{owner.mechanics149y.bubble.heal}}（+{{owner.mechanics149y.bubble.ap|percent}}源石技艺强度）点生命值，自身每升一级额外回复{{owner.mechanics149y.bubble.healPer}}点。重复施加会替换原浮泡，不叠加。自然到期不回复生命值。",
       "modules": {
         "references": [
           "mechanics149y.bubble"

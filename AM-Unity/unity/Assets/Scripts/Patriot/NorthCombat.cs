@@ -84,16 +84,16 @@ namespace AshLan
             {
                 var thrust=skill?["thrust"];
                 return label+(rage
-                    ?$"直线突刺 {Value(thrust,"range",15):0.##}，戟尖伤害 ×{Value(thrust,"tipMultiplier",1.5f):0.##} "+
+                    ?$"直线突刺 {Value(thrust,"range",15):0.##} 单位，戟尖伤害 ×{Value(thrust,"tipMultiplier",1.5f):0.##} "+
                         $"并晕眩 {Value(thrust,"tipStun",.8f):0.##} 秒，近端伤害 ×{Value(thrust,"haftMultiplier",.7f):0.##}"
-                    :$"持续 {Value(skill,"duration",5):0.##} 秒，削减半径 {Value(skill,"radius",11):0.##} 内敌人护甲"+
+                    :$"持续 {Value(skill,"duration",5):0.##} 秒，削减半径 {Value(skill,"radius",11):0.##} 单位内敌人护甲"+
                         $"并减速 {Value(skill,"slowRatio",.16f)*100:0.##}%");
             }
             if(slot==1)
             {
                 var talents=rules?.Hero?["talents"] as JArray;
                 float limit=talents?.Count>1?Value(talents[1],"maxCharges",3):3;
-                return label+$"冲锋 {Value(skill,"range",13):0.##}，可穿薄墙，撞击晕眩 {Value(skill,"stun",.65f):0.##} 秒，"+
+                return label+$"冲锋 {Value(skill,"range",13):0.##} 单位，可穿薄墙，撞击晕眩 {Value(skill,"stun",.65f):0.##} 秒，"+
                     $"补充 {Value(skill,"grantCharges",1)} 次游击（上限 {limit}），抵达后切换姿态并获得护盾";
             }
             var order=skill?["order"];
@@ -102,7 +102,7 @@ namespace AshLan
             var spear=skill?["spear"];
             return label+(TouchInterface?"拖动定向蓄力，再拖松手投出，轻点沿原方向投出。":"再按投出，")+
                 $"镜头升高，{Value(spear,"chargeDuration",2):0.##} 秒满伤，{Value(spear,"autoRelease",2.5f):0.##} 秒自动投出。"+
-                $"射程 {NorthState.SpearRange(spear,0):0.##} 至 {NorthState.SpearRange(spear,1):0.##}，宽 {NorthState.SpearRadius(spear)*2:0.##}，"+
+                $"射程 {NorthState.SpearRange(spear,0):0.##} 单位至 {NorthState.SpearRange(spear,1):0.##} 单位，宽 {NorthState.SpearRadius(spear)*2:0.##} 单位，"+
                 $"贯穿干员后每人递减 {Value(spear,"lossPerHero",.15f)*100:0.##} 个百分点，最低 {Value(spear,"minDamageRatio",.4f)*100:0.##}%，兵线和野怪不递减";
         }
         bool NorthCursor(out Point pt)
@@ -230,10 +230,10 @@ namespace AshLan
                 var spear=rules?.Skill?["spear"];
                 float windup=(float?)rules?.Skill?["order"]?["windup"]??.6f;
                 float pct=javelin?s.Power(localView.time,spear):windup>0?Mathf.Clamp01((localView.time-s.begin)/windup):1;
-                string range=NorthState.SpearRange(spear,pct).ToString("0.##");
+                string range=NorthState.SpearRange(spear,pct).ToString("0.##")+" 单位";
                 string draw=javelin && pct>=.999f
-                    ? "已蓄满   射程 "+range+"     "+s.Remaining(localView.time,spear).ToString("0.0")+" 秒后自动投出"
-                    : "毁灭之戟   "+Mathf.RoundToInt(pct*100)+"%     射程 "+range+(TouchInterface?"    再拖调整，松手投出":"     再按 "+NorthSpellKey(me)+" 投出");
+                    ? "已蓄满  射程 "+range+"  "+s.Remaining(localView.time,spear).ToString("0.0")+" 秒后自动投出"
+                    : "毁灭之戟  "+Mathf.RoundToInt(pct*100)+"%  射程 "+range+(TouchInterface?"    再拖调整，松手投出":"     再按 "+NorthSpellKey(me)+" 投出");
                 float sx=x+194;
                 DeployFill(new Rect(sx,y-43,280,25),new Color32(10,17,22,242));
                 DeployFill(new Rect(sx,y-21,280*pct,3),javelin?new Color32(255,41,67,255):ink);

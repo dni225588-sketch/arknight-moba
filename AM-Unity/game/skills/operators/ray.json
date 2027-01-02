@@ -38,7 +38,7 @@
       "label": "Q",
       "kind": "ray2090",
       "name": "巡哨伙伴",
-      "desc": "在{{entry.range}}单位内的指定地点部署沙地兽，巡逻{{entry.patrolDuration}}秒，提供半径{{entry.radius}}的真视。对其视野内的敌人，莱伊的非固定伤害提高{{entry.damageMultiplier|minusOne|percent}}，普通攻击射程从{{owner.range}}延至{{entry.rangeBonus|bonusRange}}。\n再次施放可主动召回沙地兽。沙地兽返回时向指定方向翻滚{{entry.rollDistance}}单位并立即装填{{entry.rollAmmo}}发子弹。若未翻滚，返回后{{entry.rollWindow}}秒内仍可施放翻滚。自动返航不触发翻滚。沙地兽开始返回时进入{{entry.cooldowns}}秒冷却。",
+      "desc": "在{{entry.range}}单位内的指定地点部署沙地兽，巡逻{{entry.patrolDuration}}秒，提供半径{{entry.radius}}单位的真视。对其视野内的敌人，莱伊的非固定伤害提高{{entry.damageMultiplier|minusOne|percent}}，普通攻击射程从{{owner.range}}单位延至{{entry.rangeBonus|bonusRange}}单位。\n再次施放可主动召回沙地兽。沙地兽返回时向指定方向翻滚{{entry.rollDistance}}单位并立即装填{{entry.rollAmmo}}发子弹。若未翻滚，返回后{{entry.rollWindow}}秒内仍可施放翻滚。自动返航不触发翻滚。沙地兽开始返回时进入{{entry.cooldowns}}秒冷却。",
       "modules": {
         "timing": {
           "cooldowns": [

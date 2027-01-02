@@ -116,7 +116,7 @@
       "label": "E",
       "name": "岩崩锤",
       "kind": "circle",
-      "desc": "挥锤{{owner.mechanics1512.e.windup}}秒后，对自身周围半径{{owner.mechanics1512.e.radius}}内的敌人造成{{owner.mechanics1512.e.base}}（+{{owner.mechanics1512.e.ad|percent}}攻击力，+{{owner.mechanics1512.e.armor|percent}}护甲）物理伤害，并使其减速{{owner.mechanics1512.e.slow|percent}}，持续{{owner.mechanics1512.e.slowDuration}}秒。挥锤可被眩晕或击飞打断。\n命中敌方干员或野怪时，回复自身最大生命值的{{owner.mechanics1512.e.heal|percent}}。仅命中其他单位时，回复量为原来的{{owner.mechanics1512.e.minionHealMultiplier|percent}}。未命中时不回复生命值。\n施放时若已叠满{{owner.mechanics1512.kin.pressureMax}}层碎岩，消耗全部碎岩，伤害提高{{owner.mechanics1512.e.empowerDamage|minusOne|percent}}，减速改为眩晕{{owner.mechanics1512.e.stun}}秒。\n消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics1512.e.cd}}秒。",
+      "desc": "挥锤{{owner.mechanics1512.e.windup}}秒后，对自身周围半径{{owner.mechanics1512.e.radius}}单位内的敌人造成{{owner.mechanics1512.e.base}}（+{{owner.mechanics1512.e.ad|percent}}攻击力，+{{owner.mechanics1512.e.armor|percent}}护甲）物理伤害，并使其减速{{owner.mechanics1512.e.slow|percent}}，持续{{owner.mechanics1512.e.slowDuration}}秒。挥锤可被眩晕或击飞打断。\n命中敌方干员或野怪时，回复自身最大生命值的{{owner.mechanics1512.e.heal|percent}}。仅命中其他单位时，回复量为原来的{{owner.mechanics1512.e.minionHealMultiplier|percent}}。未命中时不回复生命值。\n施放时若已叠满{{owner.mechanics1512.kin.pressureMax}}层碎岩，消耗全部碎岩，伤害提高{{owner.mechanics1512.e.empowerDamage|minusOne|percent}}，减速改为眩晕{{owner.mechanics1512.e.stun}}秒。\n消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics1512.e.cd}}秒。",
       "aggro170": "area",
       "modules": {
         "timing": {
@@ -195,7 +195,7 @@
       "label": "R",
       "name": "秽壤的血脉",
       "kind": "buff",
-      "desc": "原地蓄势{{owner.mechanics1512.r.windup}}秒，期间无敌且无法行动，使自身周围半径{{owner.mechanics1512.r.radius}}内的敌人减速{{owner.mechanics1512.r.slow|percent}}。蓄势结束时重置岩崩锤的冷却时间，攻击力提高{{owner.mechanics1512.r.attack|percent}}，护甲提高{{owner.mechanics1512.r.armor|percent}}，攻击速度提高{{owner.mechanics1512.r.as|percent}}，持续{{owner.mechanics1512.r.duration}}秒。\n获得强化后立即对范围内敌人造成{{owner.mechanics1512.r.base}}（+{{owner.mechanics1512.r.ad|percent}}强化后的攻击力）物理伤害，并使其眩晕{{owner.mechanics1512.r.stun}}秒。强化期间，普通攻击额外对主目标周围半径{{owner.mechanics1512.r.splashRadius}}内至多{{owner.mechanics1512.r.splashExtraTargets}}名敌人各造成{{owner.mechanics1512.r.splashAd|percent}}攻击力的物理伤害。\n消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics1512.r.cd}}秒。",
+      "desc": "原地蓄势{{owner.mechanics1512.r.windup}}秒，期间无敌且无法行动，使自身周围半径{{owner.mechanics1512.r.radius}}单位内的敌人减速{{owner.mechanics1512.r.slow|percent}}。蓄势结束时重置岩崩锤的冷却时间，攻击力提高{{owner.mechanics1512.r.attack|percent}}，护甲提高{{owner.mechanics1512.r.armor|percent}}，攻击速度提高{{owner.mechanics1512.r.as|percent}}，持续{{owner.mechanics1512.r.duration}}秒。\n获得强化后立即对范围内敌人造成{{owner.mechanics1512.r.base}}（+{{owner.mechanics1512.r.ad|percent}}强化后的攻击力）物理伤害，并使其眩晕{{owner.mechanics1512.r.stun}}秒。强化期间，普通攻击额外对主目标周围半径{{owner.mechanics1512.r.splashRadius}}单位内至多{{owner.mechanics1512.r.splashExtraTargets}}名敌人各造成{{owner.mechanics1512.r.splashAd|percent}}攻击力的物理伤害。\n消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics1512.r.cd}}秒。",
       "aggro170": "area",
       "modules": {
         "timing": {

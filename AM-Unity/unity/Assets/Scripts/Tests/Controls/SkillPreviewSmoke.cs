@@ -45,8 +45,8 @@ namespace AshLan
             string text = Hint(reach);
             Check(reach.area == SkillArea.Capsule && reach.reach == 24 && Math.Abs(reach.FullWidth - 7.8f) < .001f,
                 "capsule size");
-            Check(text.Contains("射程 24") && text.Contains($"宽 {7.8f:0.##}") &&
-                text.Contains($"标记宽 {5.4f:0.##}") && text.Contains("范围内 1"), "yellow line");
+            Check(text.Contains("射程 24 单位") && text.Contains($"宽 {7.8f:0.##} 单位") &&
+                text.Contains($"标记宽 {5.4f:0.##} 单位") && text.EndsWith("范围内 1"), "yellow line");
             Check(Hint(Read(first)).Contains("范围内 0") && Hint(Read(restored)) == Hint(Read(first)),
                 "restore in place");
             Check(roster.aim[0].range == 1 && roster.skillDescriptions[0] == "lobby" &&
@@ -95,7 +95,12 @@ namespace AshLan
             var swordsman = new Unit { hero = "hellagur" };
             var slash = SkillFootprint.For(swordsman, 0, rush.aim[0]);
             string distances = SkillIndicatorText.Hint(swordsman, 0, slash, default, Vector2.right * 12, "");
-            Check(distances.Contains("射程 12") && distances.Contains("冲锋 6"), "slash and dash");
+            Check(distances.Contains("射程 12 单位") && distances.Contains("冲锋 6 单位"), "slash and dash");
+            var hunt = SkillPreview.Project(Card("typhon"), JObject.Parse(
+                @"{'key':'typhon','skills':[{}, {}, {'shape':'target','range':17.25}]}"));
+            Check(OperatorTargeting.Hint("typhon",hunt.aim[2].Parameters).Contains($"{17.25f:0.##}单位内"),
+                "target hint uses the current range");
+            Check(Battlefield.SummonerHelp("flash").Contains("最远 9 单位"), "summoner range");
             var form = Card("amiya");
             form.forms = new[] { Card("amiya"), Card("amiya"), Card("amiya") };
             var kit = SkillPreview.Project(form, JObject.Parse(@"{

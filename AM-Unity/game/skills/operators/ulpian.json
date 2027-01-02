@@ -35,7 +35,7 @@
       "label": "Q",
       "name": "Skill_1_Begin",
       "kind": "proj",
-      "desc": "向指定位置抛锚，最远{{entry.range}}单位，对沿途宽{{entry.width|plus:global.linePadding|plus:global.linePadding}}的区域内的敌人造成{{entry.lineBase}}（+{{entry.lineAdRatio|scaledPercent}}攻击力）物理伤害。标记射程内距离路径不足{{entry.markDistance}}单位的可见敌人，持续{{entry.markDuration}}秒，使其受到的非固定伤害提高{{entry.damageTakenMultiplier|minusOne|percent}}。每标记一名敌人，R的剩余冷却时间缩短{{entry.anchorRefund}}秒。消耗{{entry.mana}}点法力值，冷却时间{{entry.cd|cooldowns}}秒。",
+      "desc": "向指定位置抛锚，最远{{entry.range}}单位，对沿途宽{{entry.width|plus:global.linePadding|plus:global.linePadding}}单位的区域内的敌人造成{{entry.lineBase}}（+{{entry.lineAdRatio|scaledPercent}}攻击力）物理伤害。标记射程内距离路径不足{{entry.markDistance}}单位的可见敌人，持续{{entry.markDuration}}秒，使其受到的非固定伤害提高{{entry.damageTakenMultiplier|minusOne|percent}}。每标记一名敌人，R的剩余冷却时间缩短{{entry.anchorRefund}}秒。消耗{{entry.mana}}点法力值，冷却时间{{entry.cd|cooldowns}}秒。",
       "aggro170": "direction",
       "modules": {
         "timing": {
@@ -137,7 +137,7 @@
       "label": "R",
       "name": "Skill_3_Begin",
       "kind": "anchor",
-      "desc": "向指定位置抛锚，最远{{entry.range}}单位，对沿途宽{{entry.width|plus:global.linePadding|plus:global.linePadding}}的区域内的敌人造成{{entry.base}}（+{{entry.ad|scaledPercent}}攻击力）物理伤害。{{entry.returnWindow}}秒内可免费再次施放，瞬移至锚点，对半径{{entry.returnRadius}}内的敌人造成{{entry.returnAdRatio|percent}}攻击力的物理伤害。首次施放消耗{{entry.mana}}点法力值，再次施放或窗口结束后进入冷却，冷却时间{{entry.cd|cooldowns}}秒。",
+      "desc": "向指定位置抛锚，最远{{entry.range}}单位，对沿途宽{{entry.width|plus:global.linePadding|plus:global.linePadding}}单位的区域内的敌人造成{{entry.base}}（+{{entry.ad|scaledPercent}}攻击力）物理伤害。{{entry.returnWindow}}秒内可免费再次施放，瞬移至锚点，对半径{{entry.returnRadius}}单位内的敌人造成{{entry.returnAdRatio|percent}}攻击力的物理伤害。首次施放消耗{{entry.mana}}点法力值，再次施放或窗口结束后进入冷却，冷却时间{{entry.cd|cooldowns}}秒。",
       "aggro170": "direction",
       "modules": {
         "timing": {

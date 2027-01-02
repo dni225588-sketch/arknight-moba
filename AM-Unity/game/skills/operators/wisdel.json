@@ -173,7 +173,7 @@
       "label": "R",
       "name": "Skill_3_Begin",
       "kind": "ewr195",
-      "desc": "初始无备弹。击杀普通小兵或普通野怪储存{{entry.minorKillQuarters|half|half}}发，击杀敌方干员、红蓝增益野怪或大型首领储存{{entry.majorKillQuarters|half|half}}发，最多储存{{entry.ammoCap}}发。有整发备弹时可开启，立即结束E，最多持续{{entry.duration}}秒。移动速度变为原值的{{entry.speedMultiplier|percent}}，攻击间隔变为原值的{{entry.attackIntervalMultiplier|percent}}。普通攻击发射时逐发消耗备弹，对主目标和命中点半径{{entry.radius}}内可见且未被墙体遮挡的其他敌人造成{{owner.mechanics195.r.damage|percent}}攻击力的物理伤害。期间击杀不补充备弹，最后一发及其引发的余震在技能结束后击杀敌人也不补充备弹。备弹用尽时结束，也可再次施放提前结束。未用备弹及不足整发的部分在结束或阵亡时保留。消耗{{owner.mechanics195.r.mana}}点法力值，结束后按开启时的整发备弹数计算冷却时间，每发{{owner.mechanics195.r.secondsPerRound}}秒，再乘以{{entry.cooldownMultipliers|percent}}并计入技能急速。",
+      "desc": "初始无备弹。击杀普通小兵或普通野怪储存{{entry.minorKillQuarters|half|half}}发，击杀敌方干员、红蓝增益野怪或大型首领储存{{entry.majorKillQuarters|half|half}}发，最多储存{{entry.ammoCap}}发。有整发备弹时可开启，立即结束E，最多持续{{entry.duration}}秒。移动速度变为原值的{{entry.speedMultiplier|percent}}，攻击间隔变为原值的{{entry.attackIntervalMultiplier|percent}}。普通攻击发射时逐发消耗备弹，对主目标和命中点半径{{entry.radius}}单位内可见且未被墙体遮挡的其他敌人造成{{owner.mechanics195.r.damage|percent}}攻击力的物理伤害。期间击杀不补充备弹，最后一发及其引发的余震在技能结束后击杀敌人也不补充备弹。备弹用尽时结束，也可再次施放提前结束。未用备弹及不足整发的部分在结束或阵亡时保留。消耗{{owner.mechanics195.r.mana}}点法力值，结束后按开启时的整发备弹数计算冷却时间，每发{{owner.mechanics195.r.secondsPerRound}}秒，再乘以{{entry.cooldownMultipliers|percent}}并计入技能急速。",
       "aggro170": "basicBuff",
       "modules": {
         "cost": {
@@ -238,7 +238,7 @@
       "talentId": "wisdelTalentSouvenir",
       "id": "souvenir",
       "name": "好礼",
-      "desc": "普通攻击对非建筑主目标的伤害提高至原值的{{entry.primaryMultiplier|percent}}。有效命中后{{entry.aftershockDelay}}秒，在命中点产生余震，对半径{{entry.radius}}内的敌人造成{{entry.aftershockAdRatio|percent}}攻击力的物理伤害。若余震有效命中，有{{entry.detonateChance|percent}}概率在同一范围引爆，造成{{entry.detonateAdRatio|percent}}攻击力的物理伤害，并使命中的敌人眩晕{{entry.stun}}秒。每组普通攻击最多触发一次余震。",
+      "desc": "普通攻击对非建筑主目标的伤害提高至原值的{{entry.primaryMultiplier|percent}}。有效命中后{{entry.aftershockDelay}}秒，在命中点产生余震，对半径{{entry.radius}}单位内的敌人造成{{entry.aftershockAdRatio|percent}}攻击力的物理伤害。若余震有效命中，有{{entry.detonateChance|percent}}概率在同一范围引爆，造成{{entry.detonateAdRatio|percent}}攻击力的物理伤害，并使命中的敌人眩晕{{entry.stun}}秒。每组普通攻击最多触发一次余震。",
       "on": true,
       "innate": true,
       "modules": {
@@ -264,7 +264,7 @@
       "talentId": "wisdelTalentRevenant",
       "id": "revenant",
       "name": "死魂灵的余息",
-      "desc": "本体每发射{{entry.attackCount}}组普通攻击，最后一组的伤害提高至原值的{{entry.damageMultiplier|percent}}，对命中点半径{{entry.radius}}内可见且未被墙体遮挡的其他敌人造成全额范围伤害，并使其减速{{entry.slow|percent}}，持续{{entry.slowDuration}}秒。{{entry.resetDelay}}秒未发射普通攻击或阵亡时清空计数。E的整组连射只计一次，强化覆盖整组。R期间仍使用半径{{owner.skills.2.radius}}单位的爆炸范围，不重复结算范围伤害。强化攻击仍可触发好礼。",
+      "desc": "本体每发射{{entry.attackCount}}组普通攻击，最后一组的伤害提高至原值的{{entry.damageMultiplier|percent}}，对命中点半径{{entry.radius}}单位内可见且未被墙体遮挡的其他敌人造成全额范围伤害，并使其减速{{entry.slow|percent}}，持续{{entry.slowDuration}}秒。{{entry.resetDelay}}秒未发射普通攻击或阵亡时清空计数。E的整组连射只计一次，强化覆盖整组。R期间仍使用半径{{owner.skills.2.radius}}单位的爆炸范围，不重复结算范围伤害。强化攻击仍可触发好礼。",
       "on": true,
       "innate": true,
       "modules": {

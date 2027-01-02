@@ -34,9 +34,6 @@
       "hero": "kaltsit",
       "name": "凯尔希",
       "design": "Latest submitted doctor + following/deployed Mon3tr design; Q/E adapted to five ranks by user approval",
-      "units": {
-        "yardsPerWorldUnit": 50
-      },
       "doctor": {
         "healBase": 18,
         "healPerLevel": 2,
@@ -187,7 +184,7 @@
       "label": "E",
       "name": "战术协同",
       "kind": "kaltsitE201",
-      "desc": "点按时，Mon3tr横扫前方半径{{owner.mechanics201.e.coneRange}}、夹角{{owner.mechanics201.e.coneAngle}}°的扇形区域，造成{{owner.mechanics201.e.damage}}（+{{owner.mechanics201.e.damageAP|percent}}Mon3tr源石技艺强度）物理伤害。\n拖动时，Mon3tr冲向凯尔希周围{{owner.mechanics201.pet.deployRange}}单位内的指定地点，召回时冲回跟随位置。冲锋距离最多{{owner.mechanics201.pet.dashMaxDistance}}单位，判定半径为{{owner.mechanics201.e.pathRadius}}单位，另计目标体型。对路径上可见且无遮挡的敌人造成{{owner.mechanics201.e.dashDamage}}（+{{owner.mechanics201.e.dashAP|percent}}Mon3tr源石技艺强度）物理伤害。\n消耗{{owner.mechanics201.e.mana}}点法力值，冷却时间{{owner.mechanics201.e.cd}}秒。",
+      "desc": "点按时，Mon3tr横扫前方半径{{owner.mechanics201.e.coneRange}}单位、夹角{{owner.mechanics201.e.coneAngle}}°的扇形区域，造成{{owner.mechanics201.e.damage}}（+{{owner.mechanics201.e.damageAP|percent}}Mon3tr源石技艺强度）物理伤害。\n拖动时，Mon3tr冲向凯尔希周围{{owner.mechanics201.pet.deployRange}}单位内的指定地点，召回时冲回跟随位置。冲锋距离最多{{owner.mechanics201.pet.dashMaxDistance}}单位，判定半径为{{owner.mechanics201.e.pathRadius}}单位，另计目标体型。对路径上可见且无遮挡的敌人造成{{owner.mechanics201.e.dashDamage}}（+{{owner.mechanics201.e.dashAP|percent}}Mon3tr源石技艺强度）物理伤害。\n消耗{{owner.mechanics201.e.mana}}点法力值，冷却时间{{owner.mechanics201.e.cd}}秒。",
       "modules": {
         "timing": {
           "cooldowns": [
@@ -311,7 +308,7 @@
       "name": "医师与Mon3tr",
       "innate": true,
       "on": true,
-      "desc": "凯尔希的普通攻击治疗{{owner.mechanics201.doctor.range}}单位内受伤的友方干员（含自身）或Mon3tr，回复{{owner.mechanics201.doctor.healBase}}（每升一级增加{{owner.mechanics201.doctor.healPerLevel}}，+{{owner.mechanics201.doctor.healAP|percent}}源石技艺强度）点生命值。对跟随中的Mon3tr，治疗量为原来的{{owner.mechanics201.doctor.followingPetHealMultiplier|percent}}。\nMon3tr在场时，凯尔希保留原最大生命值、护甲和源石技艺抗性的{{owner.mechanics201.doctor.aliveStatFraction|percent}}，退场时保留{{owner.mechanics201.doctor.absentStatFraction|percent}}，切换时保持生命值比例。Mon3tr继承原最大生命值的{{owner.mechanics201.pet.healthFraction|percent}}，在治疗范围内额外继承{{owner.mechanics201.pet.nearResistFraction|percent}}护甲和源石技艺抗性。跟随且相距不超过{{owner.mechanics201.doctor.followShareRange}}单位时，Mon3tr分担凯尔希所受敌方伤害的{{owner.mechanics201.doctor.followDamageShare|percent}}，泉水伤害和自身消耗除外。\nMon3tr的普通攻击射程为{{owner.mechanics201.pet.range}}，造成{{owner.mechanics201.pet.attackBase}}～{{owner.mechanics201.pet.attackAt18}}（随等级提高，+{{owner.mechanics201.pet.attackAP|percent}}源石技艺强度，+{{owner.mechanics201.pet.bonusADFraction|percent}}额外攻击力）物理伤害。",
+      "desc": "凯尔希的普通攻击治疗{{owner.mechanics201.doctor.range}}单位内受伤的友方干员（含自身）或Mon3tr，回复{{owner.mechanics201.doctor.healBase}}（每升一级增加{{owner.mechanics201.doctor.healPerLevel}}，+{{owner.mechanics201.doctor.healAP|percent}}源石技艺强度）点生命值。对跟随中的Mon3tr，治疗量为原来的{{owner.mechanics201.doctor.followingPetHealMultiplier|percent}}。\nMon3tr在场时，凯尔希保留原最大生命值、护甲和源石技艺抗性的{{owner.mechanics201.doctor.aliveStatFraction|percent}}，退场时保留{{owner.mechanics201.doctor.absentStatFraction|percent}}，切换时保持生命值比例。Mon3tr继承原最大生命值的{{owner.mechanics201.pet.healthFraction|percent}}，在治疗范围内额外继承{{owner.mechanics201.pet.nearResistFraction|percent}}护甲和源石技艺抗性。跟随且相距不超过{{owner.mechanics201.doctor.followShareRange}}单位时，Mon3tr分担凯尔希所受敌方伤害的{{owner.mechanics201.doctor.followDamageShare|percent}}，泉水伤害和自身消耗除外。\nMon3tr的普通攻击射程为{{owner.mechanics201.pet.range}}单位，造成{{owner.mechanics201.pet.attackBase}}～{{owner.mechanics201.pet.attackAt18}}（随等级提高，+{{owner.mechanics201.pet.attackAP|percent}}源石技艺强度，+{{owner.mechanics201.pet.bonusADFraction|percent}}额外攻击力）物理伤害。",
       "modules": {
         "references": [
           "mechanics201.doctor",
@@ -325,7 +322,7 @@
       "name": "不毁重构",
       "innate": true,
       "on": true,
-      "desc": "Mon3tr被击倒时，对半径{{owner.mechanics201.reconstruct.radius}}内除建筑和构造物外的敌人造成{{owner.mechanics201.reconstruct.damageBase}}～{{owner.mechanics201.reconstruct.damageAt18}}（+{{owner.mechanics201.reconstruct.damageAP|percent}}源石技艺强度）真实伤害，并眩晕{{owner.mechanics201.reconstruct.stunBase}}～{{owner.mechanics201.reconstruct.stunAt18}}秒，伤害与眩晕时间随等级提高。凯尔希每有{{owner.mechanics201.reconstruct.bonusHealthStep}}点额外最大生命值，眩晕延长{{owner.mechanics201.reconstruct.stunPerStep}}秒，最多延长{{owner.mechanics201.reconstruct.maximumBonusStun}}秒。\nMon3tr在{{owner.mechanics201.pet.respawn}}秒后重建。退场期间，战术协同和熔毁无法施放且暂停冷却，仍可点按结构加固。凯尔希阵亡时Mon3tr直接撤离，不触发爆炸。",
+      "desc": "Mon3tr被击倒时，对半径{{owner.mechanics201.reconstruct.radius}}单位内除建筑和构造物外的敌人造成{{owner.mechanics201.reconstruct.damageBase}}～{{owner.mechanics201.reconstruct.damageAt18}}（+{{owner.mechanics201.reconstruct.damageAP|percent}}源石技艺强度）真实伤害，并眩晕{{owner.mechanics201.reconstruct.stunBase}}～{{owner.mechanics201.reconstruct.stunAt18}}秒，伤害与眩晕时间随等级提高。凯尔希每有{{owner.mechanics201.reconstruct.bonusHealthStep}}点额外最大生命值，眩晕延长{{owner.mechanics201.reconstruct.stunPerStep}}秒，最多延长{{owner.mechanics201.reconstruct.maximumBonusStun}}秒。\nMon3tr在{{owner.mechanics201.pet.respawn}}秒后重建。退场期间，战术协同和熔毁无法施放且暂停冷却，仍可点按结构加固。凯尔希阵亡时Mon3tr直接撤离，不触发爆炸。",
       "modules": {
         "references": [
           "mechanics201.reconstruct"

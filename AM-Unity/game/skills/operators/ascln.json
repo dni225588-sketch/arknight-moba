@@ -34,7 +34,7 @@
       "label": "Q",
       "name": "Skill_1",
       "kind": "ascq",
-      "desc": "对自身半径{{entry.radius}}内的敌人造成{{entry.baseDamage}}（+{{entry.pulseAdRatio|percent}}攻击力）物理伤害。自身移动速度提高{{entry.moveBonus|percent}}，持续{{entry.hasteDuration}}秒。消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
+      "desc": "对自身半径{{entry.radius}}单位内的敌人造成{{entry.baseDamage}}（+{{entry.pulseAdRatio|percent}}攻击力）物理伤害。自身移动速度提高{{entry.moveBonus|percent}}，持续{{entry.hasteDuration}}秒。消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
       "aggro170": "area",
       "modules": {
         "timing": {
@@ -92,7 +92,7 @@
       "label": "E",
       "name": "Skill_2",
       "kind": "asce",
-      "desc": "向指定方向突进最多{{entry.range}}单位，遇墙停止。对落点半径{{entry.radius}}内的非建筑敌人造成{{entry.baseDamage}}（+{{entry.attackDamageRatio|percent}}攻击力）物理伤害，并使其眩晕{{entry.stunDuration}}秒，同时施加持续{{entry.slowDuration}}秒的减速，默认减速幅度为{{global.defaultSlow|percent}}。随后{{entry.duration}}秒内，普通攻击伤害变为原来的{{entry.basicMultiplier|percent}}，与R的普通攻击强化不叠加。消耗{{entry.mana}}点法力值，冷却时间{{entry.cd|cooldowns}}秒。",
+      "desc": "向指定方向突进最多{{entry.range}}单位，遇墙停止。对落点半径{{entry.radius}}单位内的非建筑敌人造成{{entry.baseDamage}}（+{{entry.attackDamageRatio|percent}}攻击力）物理伤害，并使其眩晕{{entry.stunDuration}}秒，同时施加持续{{entry.slowDuration}}秒的减速，默认减速幅度为{{global.defaultSlow|percent}}。随后{{entry.duration}}秒内，普通攻击伤害变为原来的{{entry.basicMultiplier|percent}}，与R的普通攻击强化不叠加。消耗{{entry.mana}}点法力值，冷却时间{{entry.cd|cooldowns}}秒。",
       "aggro170": "area",
       "modules": {
         "timing": {
@@ -143,7 +143,7 @@
       "label": "R",
       "name": "Skill_3_Begin",
       "kind": "ascr",
-      "desc": "对自身半径{{entry.radius}}内的敌人造成{{entry.baseDamage}}（+{{entry.attackDamageRatio|percent}}攻击力）物理伤害。接下来{{entry.duration}}秒内，普通攻击伤害变为原来的{{entry.basicMultiplier|percent}}，攻击间隔缩短{{entry.attackIntervalMultiplier|reduction}}，受到的非真实伤害降低{{entry.damageReduction|percent}}。闪避概率提高至{{entry.dodgeChance|ranks:entry.dodgeChancePerRank|percent}}，每次成功闪避回复自身{{entry.dodgeHealMaxHealthRatio|percent}}最大生命值，仍受{{owner.talents.1.dodgeInterval}}秒的闪避间隔限制。消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
+      "desc": "对自身半径{{entry.radius}}单位内的敌人造成{{entry.baseDamage}}（+{{entry.attackDamageRatio|percent}}攻击力）物理伤害。接下来{{entry.duration}}秒内，普通攻击伤害变为原来的{{entry.basicMultiplier|percent}}，攻击间隔缩短{{entry.attackIntervalMultiplier|reduction}}，受到的非真实伤害降低{{entry.damageReduction|percent}}。闪避概率提高至{{entry.dodgeChance|ranks:entry.dodgeChancePerRank|percent}}，每次成功闪避回复自身{{entry.dodgeHealMaxHealthRatio|percent}}最大生命值，仍受{{owner.talents.1.dodgeInterval}}秒的闪避间隔限制。消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
       "aggro170": "area",
       "modules": {
         "timing": {

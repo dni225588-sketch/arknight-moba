@@ -14,7 +14,9 @@
 | 全局规则 | `global` 下仅用已投影的常量、`global.features1512.beacon.respawnReduction` 和供 `names` 使用的角色表。新常量从结算接入 `Catalog.cjs` 和构建器，避免重复维护。 |
 | 布尔与模式 | `{{entry.autoHeal\|if:站定自动治疗。:需要普通攻击指令。}}` 和 `{{mode.standard\|pick:owner.mechanics167.r.shield:owner.mechanics167.r.nonStandardShield\|percent}}`。表格中的竖线在 JSON 中直接写，不加反斜线。 |
 
-`owner` 是配置，实时剩余时间、叠层数、已选目标和装备后属性应读取对局快照。说明卡上展示等级曲线或公式。不能用默认生命值换算一个固定护盾数值。普攻射程加成、施法距离、宽度及半径分别描述。血量用“目标最大生命值的…”，伤害增加用“提高…”，乘数用“变为原来的…”。公式中的不同加成在同一对括号内用逗号分隔。扇形写“半径…、夹角…”，直线写“长…、宽…”，命中容差单列。法力技能结尾写“消耗…点法力值，冷却时间…秒”。充能、再次施放和特殊资源按实际扣除时间说明。
+`owner` 是配置，实时剩余时间、叠层数、已选目标和装备后属性应读取对局快照。说明卡上展示等级曲线或公式。不能用默认生命值换算一个固定护盾数值。普攻射程加成、施法距离、宽度及半径分别描述。血量用“目标最大生命值的…”，伤害增加用“提高…”，乘数用“变为原来的…”。公式中的不同加成在同一对括号内用逗号分隔。扇形写“半径…单位、夹角…°”，直线写“长…单位、宽…单位”，命中容差单列。法力技能结尾写“消耗…点法力值，冷却时间…秒”。充能、再次施放和特殊资源按实际扣除时间说明。
+
+距离直接来自场上坐标。锏的锁定距离写 `{{entry.range|round2}}单位`，突进上限写 `{{entry.dashDistance|round2}}单位`，两者独立绑定。连续等级写 `{{entry.range|rangeRanks}}单位`。只在显示时舍入，保留结算精度。新增距离字段时检查 `Catalog.cjs` 的 `compileOperator.isDistanceField(ownerId, path)` 是否覆盖模板和源字段。不要把速度倍率、射程比例、角度或间隔误判为距离。
 
 ## 从模板生成
 
@@ -29,7 +31,7 @@
 - 路径必须存在。按 `|` 顺序应用白名单运算。数字数组默认为由低到高的等级值，以斜线连接。只有首末值足够表达时使用 `range` 或 `arrow`，相同值可用 `compact`。显示精度按实际物理量选择，保留零值。
 - `percent` 将比例乘以一百并在末尾加百分号。 `points` 只乘以一百，适合百分点。 `reduction` 按一减去乘数计算减幅。原始值已经是百分数时直接使用字段并在后面写 %。 `degrees` 将弧度转成角度并自带 °，存半角的度数字段用 `double` 后接 °。
 - `times:路径`、`plus:路径`、`minus:路径`、`divide:路径` 用于同长曲线或标量。`maximum:路径` 取两项中较大的值，适用于结算保留最低弹量等情况。 `ranks:路径` 从初值按每级增量和本行 `maxRank` 展开。 `rangeRanks`、`cooldowns`、`scaledPercent` 分别读取 `entry.rangePerRank`、`entry.cooldownReductionPerRank`、`entry.ratioGrowth`。不要将最终冷却曲线再次缩短。
-- 简单几何和计数可用 `bonusRange`、`paddedRadius`、`yards`、`half`、`double`、`count`、`minusOne`、`plusOne`。与结算相符时才用 `ceil`、`floor` 或 `round2`。按 ID 列表显示名称用 `names`。兼容旧模板的 `previous` 等于 `minusOne`，`hundredth` 将输入除以一百，`multiple` 显示倍数，`percentEach` 为曲线中的每个值分别加百分号。新等级曲线用 `percent`。只有零值确实等于没有该效果时才用 `nonzero:前缀:后缀`。
+- 简单几何和计数可用 `bonusRange`、`paddedRadius`、`half`、`double`、`count`、`minusOne`、`plusOne`。与结算相符时才用 `ceil`、`floor` 或 `round2`。按 ID 列表显示名称用 `names`。兼容旧模板的 `previous` 等于 `minusOne`，`hundredth` 将输入除以一百，`multiple` 显示倍数，`percentEach` 为曲线中的每个值分别加百分号。新等级曲线用 `percent`。只有零值确实等于没有该效果时才用 `nonzero:前缀:后缀`。
 - 条件句 `if:真文案:假文案`、`nonzero` 等要放在最后，不嵌套模板或硬写数字。 `pick:真路径:假路径` 选择值后还能继续计算，两条路径都要有效。未经审核的表达式、内联脚本、搜索替换中文、单独维护第二套摘要都不支持。
 - 每个稳定 ID 在 `summary` 中恰好出现一次，例如 `{"skillId":"chenTalentChen152"}`。天赋在原条目使用 `talentId`，摘要一律用 `skillId`。检查 `talents`、`skills`、`extra`、`extra202`、`forms`，保留美术展示顺序。
 

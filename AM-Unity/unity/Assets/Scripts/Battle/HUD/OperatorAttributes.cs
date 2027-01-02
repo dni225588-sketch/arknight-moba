@@ -117,6 +117,7 @@ namespace AshLan
         }
 
         static string StatNumber(float n,string format="0.#") => n.ToString(format,CultureInfo.InvariantCulture);
+        static string StatRange(float n) => StatNumber(n,"0.##")+" 单位";
         static string StatPercent(float n) => StatNumber(n*100)+"%";
         static string StatPair(float flat,float ratio) => StatNumber(flat)+"  /  "+StatPercent(ratio);
 
@@ -155,7 +156,7 @@ namespace AshLan
             statValues[0]=StatNumber(s.Attack);
             statValues[1]=StatNumber(s.Arts);
             statValues[2]=StatNumber(s.AttacksPerSecond,"0.00");
-            statValues[3]=StatNumber(me.range);
+            statValues[3]=StatRange(me.range);
             statValues[4]=StatPercent(s.Crit);
             statValues[5]=StatPercent(s.CritPower);
             statValues[6]=StatPair(s.ArmorFlat,s.ArmorRatio);
@@ -177,7 +178,7 @@ namespace AshLan
         }
 
         static readonly string[] AttackLabels={
-            "攻击力","源石技艺强度","攻击速度","攻击距离","暴击率","暴击伤害",
+            "攻击力","源石技艺强度","攻击速度","普攻射程","暴击率","暴击伤害",
             "护甲穿透","法术穿透","普攻吸血","全能吸血","通用增伤"
         };
         static readonly string[] DefenseLabels={
@@ -226,7 +227,7 @@ namespace AshLan
                 if(available)SampleAttributes(me,in me.Attributes);
                 for(int row=0;row<AttackLabels.Length;row++)
                 {
-                    AttributeRow(true,row,AttackLabels[row],!available?row==3?StatNumber(me.range):"—":statValues[row]);
+                    AttributeRow(true,row,AttackLabels[row],!available?row==3?StatRange(me.range):"—":statValues[row]);
                     string label=row==5 && me.UsesBlood?"血液回复":DefenseLabels[row];
                     AttributeRow(false,row,label,!available?row==6?StatNumber(me.TotalShield):"—":statValues[row+AttackLabels.Length]);
                 }

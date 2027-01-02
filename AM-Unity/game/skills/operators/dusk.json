@@ -104,7 +104,7 @@
       "label": "Q",
       "name": "工笔入化",
       "kind": "self",
-      "desc": "消耗一层充能，强化{{owner.mechanics1517.q.empowerDuration}}秒内发出的下一次普通攻击，不重置攻击间隔。强化攻击替代原伤害，从命中时起，在{{owner.mechanics1517.q.segmentOffsets}}秒时于落点半径{{owner.mechanics1517.q.splashRadius}}内共爆发{{owner.mechanics1517.q.segmentOffsets|count}}次。每次造成{{owner.mechanics1517.q.segmentBase}}（+{{owner.mechanics1517.q.segmentAD|percent}}攻击力，+{{owner.mechanics1517.q.segmentAP|percent}}源石技艺强度）源石技艺伤害，并使目标减速{{owner.mechanics1517.q.slow|percent}}，持续{{owner.mechanics1517.q.slowDuration}}秒。命中前主目标阵亡则不触发爆发。命中非建筑目标后，即使其阵亡，后续爆发仍在原落点生效。攻击建筑时只对该建筑生效。夕阵亡时停止爆发。R的额外伤害由各段均分。\n强化期间无法重复施放。消耗{{owner.mechanics1517.q.mana}}点法力值，最多储存{{owner.mechanics1517.q.maxCharges}}层充能，每{{owner.mechanics1517.q.recharge}}秒恢复一层，受技能急速影响。",
+      "desc": "消耗一层充能，强化{{owner.mechanics1517.q.empowerDuration}}秒内发出的下一次普通攻击，不重置攻击间隔。强化攻击替代原伤害，从命中时起，在{{owner.mechanics1517.q.segmentOffsets}}秒时于落点半径{{owner.mechanics1517.q.splashRadius}}单位内共爆发{{owner.mechanics1517.q.segmentOffsets|count}}次。每次造成{{owner.mechanics1517.q.segmentBase}}（+{{owner.mechanics1517.q.segmentAD|percent}}攻击力，+{{owner.mechanics1517.q.segmentAP|percent}}源石技艺强度）源石技艺伤害，并使目标减速{{owner.mechanics1517.q.slow|percent}}，持续{{owner.mechanics1517.q.slowDuration}}秒。命中前主目标阵亡则不触发爆发。命中非建筑目标后，即使其阵亡，后续爆发仍在原落点生效。攻击建筑时只对该建筑生效。夕阵亡时停止爆发。R的额外伤害由各段均分。\n强化期间无法重复施放。消耗{{owner.mechanics1517.q.mana}}点法力值，最多储存{{owner.mechanics1517.q.maxCharges}}层充能，每{{owner.mechanics1517.q.recharge}}秒恢复一层，受技能急速影响。",
       "aggro170": "basicBuff",
       "modules": {
         "cost": {
@@ -205,7 +205,7 @@
       "label": "E",
       "name": "泼墨淋漓",
       "kind": "circle",
-      "desc": "在{{owner.mechanics1517.e.castRange}}单位内指定落点，{{owner.mechanics1517.e.delay}}秒后对半径{{owner.mechanics1517.e.radius}}内的非建筑敌人造成{{owner.mechanics1517.e.base}}（+{{owner.mechanics1517.e.ap|percent}}源石技艺强度）源石技艺伤害，并使其减速{{owner.mechanics1517.e.slow|percent}}，持续{{owner.mechanics1517.e.slowDuration}}秒。若目标命中前已被减速，改为使其眩晕{{owner.mechanics1517.e.stunDuration}}秒。消耗{{owner.mechanics1517.e.mana}}点法力值，冷却时间{{owner.mechanics1517.e.cd}}秒。",
+      "desc": "在{{owner.mechanics1517.e.castRange}}单位内指定落点，{{owner.mechanics1517.e.delay}}秒后对半径{{owner.mechanics1517.e.radius}}单位内的非建筑敌人造成{{owner.mechanics1517.e.base}}（+{{owner.mechanics1517.e.ap|percent}}源石技艺强度）源石技艺伤害，并使其减速{{owner.mechanics1517.e.slow|percent}}，持续{{owner.mechanics1517.e.slowDuration}}秒。若目标命中前已被减速，改为使其眩晕{{owner.mechanics1517.e.stunDuration}}秒。消耗{{owner.mechanics1517.e.mana}}点法力值，冷却时间{{owner.mechanics1517.e.cd}}秒。",
       "aggro170": "area",
       "modules": {
         "cost": {
@@ -286,7 +286,7 @@
       "label": "R",
       "name": "写意胜形",
       "kind": "self",
-      "desc": "立即恢复{{owner.mechanics1517.r.restoreQCharge}}层Q充能，不超过{{owner.mechanics1517.q.maxCharges}}层。接下来{{owner.mechanics1517.r.duration}}秒内，普通攻击射程增加{{owner.mechanics1517.r.rangeBonus}}，每次普通攻击额外造成{{owner.mechanics1517.r.attackBonusBase}}（+{{owner.mechanics1517.r.attackBonusAP|percent}}源石技艺强度）源石技艺伤害。期间参与击杀敌方干员时，在其阵亡位置召唤小自在。\n小自在每{{owner.mechanics1517.token.searchInterval}}秒重新选择{{owner.mechanics1517.token.targetSearchRadius}}单位内最近的可见敌方干员追击。距离目标不超过{{owner.mechanics1517.token.contactRange}}时自爆，对半径{{owner.mechanics1517.token.explosionRadius}}内的敌人造成{{owner.mechanics1517.token.explosionBase}}（+{{owner.mechanics1517.token.explosionAP|percent}}源石技艺强度）源石技艺伤害。\n小自在拥有{{owner.mechanics1517.token.hpBase}}（+{{owner.mechanics1517.token.hpPerOwnerLevel}}×夕的等级）点生命值、{{owner.mechanics1517.token.armor}}点护甲、{{owner.mechanics1517.token.mr}}点源石技艺抗性和{{owner.mechanics1517.token.speed}}点移动速度。最多存在{{owner.mechanics1517.token.lifetime}}秒，技能结束或夕阵亡时消失。被击杀时不自爆，也不提供金币、经验或费用。消耗{{owner.mechanics1517.r.mana}}点法力值，冷却时间{{owner.mechanics1517.r.cd}}秒。",
+      "desc": "立即恢复{{owner.mechanics1517.r.restoreQCharge}}层Q充能，不超过{{owner.mechanics1517.q.maxCharges}}层。接下来{{owner.mechanics1517.r.duration}}秒内，普通攻击射程增加{{owner.mechanics1517.r.rangeBonus}}单位，每次普通攻击额外造成{{owner.mechanics1517.r.attackBonusBase}}（+{{owner.mechanics1517.r.attackBonusAP|percent}}源石技艺强度）源石技艺伤害。期间参与击杀敌方干员时，在其阵亡位置召唤小自在。\n小自在每{{owner.mechanics1517.token.searchInterval}}秒重新选择{{owner.mechanics1517.token.targetSearchRadius}}单位内最近的可见敌方干员追击。距离目标不超过{{owner.mechanics1517.token.contactRange}}单位时自爆，对半径{{owner.mechanics1517.token.explosionRadius}}单位内的敌人造成{{owner.mechanics1517.token.explosionBase}}（+{{owner.mechanics1517.token.explosionAP|percent}}源石技艺强度）源石技艺伤害。\n小自在拥有{{owner.mechanics1517.token.hpBase}}（+{{owner.mechanics1517.token.hpPerOwnerLevel}}×夕的等级）点生命值、{{owner.mechanics1517.token.armor}}点护甲、{{owner.mechanics1517.token.mr}}点源石技艺抗性和{{owner.mechanics1517.token.speed}}点移动速度。最多存在{{owner.mechanics1517.token.lifetime}}秒，技能结束或夕阵亡时消失。被击杀时不自爆，也不提供金币、经验或费用。消耗{{owner.mechanics1517.r.mana}}点法力值，冷却时间{{owner.mechanics1517.r.cd}}秒。",
       "aggro170": "basicBuff",
       "modules": {
         "cost": {
@@ -362,7 +362,7 @@
       "name": "渐入佳境",
       "innate": true,
       "on": true,
-      "desc": "普通攻击对落点半径{{owner.mechanics1517.basic.splashRadius}}内的敌人造成{{owner.mechanics1517.basic.ad|percent}}攻击力（+{{owner.mechanics1517.basic.ap|percent}}源石技艺强度）源石技艺伤害，主目标只受一次伤害。攻击建筑时仅命中该建筑。\n夕或小自在击杀小兵、野怪、敌方干员时，分别获得{{owner.mechanics1517.passive.gain.minionKill}}、{{owner.mechanics1517.passive.gain.monsterKill}}、{{owner.mechanics1517.passive.gain.heroKill}}层化境。助攻敌方干员时获得{{owner.mechanics1517.passive.gain.heroAssist}}层，不与击杀重复计算。化境最多叠加{{owner.mechanics1517.passive.maxStacks}}层，阵亡后保留。每层使其他来源提供的源石技艺强度提高{{owner.mechanics1517.passive.apPerStack|percent}}，总加成上限为{{owner.mechanics1517.passive.maxAPBonus|percent}}。带有技艺转换效果的装备将基础攻击力加成等量转为源石技艺强度。",
+      "desc": "普通攻击对落点半径{{owner.mechanics1517.basic.splashRadius}}单位内的敌人造成{{owner.mechanics1517.basic.ad|percent}}攻击力（+{{owner.mechanics1517.basic.ap|percent}}源石技艺强度）源石技艺伤害，主目标只受一次伤害。攻击建筑时仅命中该建筑。\n夕或小自在击杀小兵、野怪、敌方干员时，分别获得{{owner.mechanics1517.passive.gain.minionKill}}、{{owner.mechanics1517.passive.gain.monsterKill}}、{{owner.mechanics1517.passive.gain.heroKill}}层化境。助攻敌方干员时获得{{owner.mechanics1517.passive.gain.heroAssist}}层，不与击杀重复计算。化境最多叠加{{owner.mechanics1517.passive.maxStacks}}层，阵亡后保留。每层使其他来源提供的源石技艺强度提高{{owner.mechanics1517.passive.apPerStack|percent}}，总加成上限为{{owner.mechanics1517.passive.maxAPBonus|percent}}。带有技艺转换效果的装备将基础攻击力加成等量转为源石技艺强度。",
       "modules": {
         "references": [
           "mechanics1517.basic",

@@ -33,7 +33,7 @@
       "label": "Q",
       "name": "细雨无声",
       "kind": "cone",
-      "desc": "施放时立即获得普通攻击强化。眩晕、击飞、沉默、压制、时停或凝滞可打断斩击，定身只会阻止后续冲刺。前摇{{entry.windup}}秒后，对前方半径{{entry.range}}、夹角{{entry.angle}}°的扇形区域内的敌人造成{{entry.baseDamage}}（+{{entry.attackDamageRatio|percent}}施放时攻击力，+{{entry.abilityPowerRatio|percent}}施放时源石技艺强度）源石技艺伤害。命中判定计入目标体型。距离达到{{entry.edgeDistance}}单位的敌人额外受到{{entry.silenceDuration}}秒沉默，所需距离按目标体型半径的{{entry.edgeBodyRadiusRatio|percent}}缩短。前摇期间输入移动或攻击指令，斩击后会向该方向冲刺至多{{entry.dashDistance}}单位，无法穿墙。消耗{{entry.mana}}点法力值，冷却时间{{entry.cd}}秒。",
+      "desc": "施放时立即获得普通攻击强化。眩晕、击飞、沉默、压制、时停或凝滞可打断斩击，定身只会阻止后续冲刺。前摇{{entry.windup}}秒后，对前方半径{{entry.range}}单位、夹角{{entry.angle}}°的扇形区域内的敌人造成{{entry.baseDamage}}（+{{entry.attackDamageRatio|percent}}施放时攻击力，+{{entry.abilityPowerRatio|percent}}施放时源石技艺强度）源石技艺伤害。命中判定计入目标体型。距离达到{{entry.edgeDistance}}单位的敌人额外受到{{entry.silenceDuration}}秒沉默，所需距离按目标体型半径的{{entry.edgeBodyRadiusRatio|percent}}缩短。前摇期间输入移动或攻击指令，斩击后会向该方向冲刺至多{{entry.dashDistance}}单位，无法穿墙。消耗{{entry.mana}}点法力值，冷却时间{{entry.cd}}秒。",
       "aggro170": "direction",
       "modules": {
         "display": {
@@ -80,7 +80,7 @@
       "label": "E",
       "name": "阵雨连绵",
       "kind": "line",
-      "desc": "锁定{{entry.range}}单位内最靠近指定位置的可见敌人，突进至其身后{{entry.behindDistance}}单位，可穿墙。选取距离和路径命中判定均计入目标体型。对宽{{entry.width}}的路径内的敌人造成{{entry.baseDamage}}（+{{entry.abilityPowerRatio|percent}}源石技艺强度）源石技艺伤害，随后使其源石技艺抗性降低{{entry.magicResistReduction|percent}}，持续{{entry.resistReductionDuration}}秒。首次施放后{{entry.killWindow}}秒内，若敌方干员被自身击杀，或在阵亡前{{entry.assistWindow}}秒内受到过自身伤害，使周围{{entry.revealRange}}单位内的敌方干员显形{{entry.revealDuration}}秒，并可在{{entry.recastWindow}}秒内免费再次施放。再次施放不刷新此效果。消耗{{entry.mana}}点法力值，冷却时间{{entry.cd}}秒。",
+      "desc": "锁定{{entry.range}}单位内最靠近指定位置的可见敌人，突进至其身后{{entry.behindDistance}}单位，可穿墙。选取距离和路径命中判定均计入目标体型。对宽{{entry.width}}单位的路径内的敌人造成{{entry.baseDamage}}（+{{entry.abilityPowerRatio|percent}}源石技艺强度）源石技艺伤害，随后使其源石技艺抗性降低{{entry.magicResistReduction|percent}}，持续{{entry.resistReductionDuration}}秒。首次施放后{{entry.killWindow}}秒内，若敌方干员被自身击杀，或在阵亡前{{entry.assistWindow}}秒内受到过自身伤害，使周围{{entry.revealRange}}单位内的敌方干员显形{{entry.revealDuration}}秒，并可在{{entry.recastWindow}}秒内免费再次施放。再次施放不刷新此效果。消耗{{entry.mana}}点法力值，冷却时间{{entry.cd}}秒。",
       "aggro170": "direction",
       "modules": {
         "display": {
@@ -129,7 +129,7 @@
       "label": "R",
       "name": "剑雨滂沱",
       "kind": "circle",
-      "desc": "向指定位置突进至多{{entry.range}}单位，可穿墙。落地时对半径{{entry.radius}}内的敌人造成{{entry.baseDamage}}（+{{entry.abilityPowerRatio|percent}}源石技艺强度）源石技艺伤害，并使其眩晕{{entry.stunDuration}}秒。随后剑雨跟随自身，持续{{entry.duration}}秒，每{{entry.tickInterval}}秒对半径{{entry.rainRadius}}内的敌人造成{{entry.rainDamage}}（+{{entry.rainAbilityPowerRatio|percent}}施放时源石技艺强度）源石技艺伤害，最多{{entry.ticks}}轮。单个目标承受的剑雨伤害合计不超过{{entry.rainDamageCap}}点，按减伤前计算，不含落地伤害。落地伤害和剑雨均计入目标体型，墙体可阻挡，阵亡时剑雨结束。消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
+      "desc": "向指定位置突进至多{{entry.range}}单位，可穿墙。落地时对半径{{entry.radius}}单位内的敌人造成{{entry.baseDamage}}（+{{entry.abilityPowerRatio|percent}}源石技艺强度）源石技艺伤害，并使其眩晕{{entry.stunDuration}}秒。随后剑雨跟随自身，持续{{entry.duration}}秒，每{{entry.tickInterval}}秒对半径{{entry.rainRadius}}单位内的敌人造成{{entry.rainDamage}}（+{{entry.rainAbilityPowerRatio|percent}}施放时源石技艺强度）源石技艺伤害，最多{{entry.ticks}}轮。单个目标承受的剑雨伤害合计不超过{{entry.rainDamageCap}}点，按减伤前计算，不含落地伤害。落地伤害和剑雨均计入目标体型，墙体可阻挡，阵亡时剑雨结束。消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
       "aggro170": "direction",
       "modules": {
         "display": {

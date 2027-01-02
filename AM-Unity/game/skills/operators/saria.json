@@ -37,7 +37,7 @@
       "label": "Q",
       "name": "Skill_Begin",
       "kind": "sarq",
-      "desc": "{{entry.windup}}秒后向指定方向射出激素弹，射程{{entry.range}}，宽{{entry.width}}，飞行速度为每秒{{entry.speed}}单位，命中首个有效目标后消失。命中受伤的其他友方干员时，为其回复相当于{{entry.healAdRatio|scaledPercent}}攻击力的生命值。命中敌人时，造成{{entry.damage}}（+{{entry.attackRatio|percent}}攻击力）源石技艺伤害，并使其眩晕{{entry.stun}}秒。满生命值的队友和建筑不会阻挡激素弹。\n最多储存{{entry.charges}}发，依次充能，每发需{{entry.cd|cooldowns}}秒。每次施放消耗{{entry.mana}}点法力值，间隔至少{{entry.shotGap}}秒。",
+      "desc": "{{entry.windup}}秒后向指定方向射出激素弹，射程{{entry.range}}单位，宽{{entry.width}}单位，飞行速度为每秒{{entry.speed}}单位，命中首个有效目标后消失。命中受伤的其他友方干员时，为其回复相当于{{entry.healAdRatio|scaledPercent}}攻击力的生命值。命中敌人时，造成{{entry.damage}}（+{{entry.attackRatio|percent}}攻击力）源石技艺伤害，并使其眩晕{{entry.stun}}秒。满生命值的队友和建筑不会阻挡激素弹。\n最多储存{{entry.charges}}发，依次充能，每发需{{entry.cd|cooldowns}}秒。每次施放消耗{{entry.mana}}点法力值，间隔至少{{entry.shotGap}}秒。",
       "aggro170": "direction",
       "modules": {
         "timing": {
@@ -104,7 +104,7 @@
       "label": "E",
       "name": "Skill_Begin",
       "kind": "sare",
-      "desc": "为自身及周围半径{{entry.radius}}内的友方干员回复相当于{{entry.healAdRatio|scaledPercent}}攻击力的生命值。对范围内敌人造成{{entry.damageAdRatio|scaledPercent}}攻击力的源石技艺伤害，并使其中可见的敌人减速{{entry.slowRatio|percent}}，持续{{entry.slowDuration}}秒。\n消耗{{entry.mana}}点法力值，冷却时间{{entry.cd|cooldowns}}秒。",
+      "desc": "为自身及周围半径{{entry.radius}}单位内的友方干员回复相当于{{entry.healAdRatio|scaledPercent}}攻击力的生命值。对范围内敌人造成{{entry.damageAdRatio|scaledPercent}}攻击力的源石技艺伤害，并使其中可见的敌人减速{{entry.slowRatio|percent}}，持续{{entry.slowDuration}}秒。\n消耗{{entry.mana}}点法力值，冷却时间{{entry.cd|cooldowns}}秒。",
       "aggro170": "area",
       "modules": {
         "timing": {
@@ -150,7 +150,7 @@
       "label": "R",
       "name": "Skill_Loop",
       "kind": "sarr",
-      "desc": "重拳　按住蓄力，可调整方向并以{{entry.walk|percent}}的移动速度移动。松开后沿宽{{entry.width}}的路径冲锋，穿过战斗单位，遇墙停止。蓄力{{entry.chargeTime}}秒达到上限，冲锋距离由{{entry.minRange}}增至{{entry.range}}，对沿途敌人造成的物理伤害由{{entry.punchBase}}（+{{entry.attackRatio|percent}}攻击力）提高至{{entry.punchBase|double}}（+{{entry.attackRatio|plus:entry.attackRatio|percent}}攻击力），并使其眩晕{{entry.stun}}秒。\n钙质化　冲锋结束后{{entry.recastTime}}秒内，即使未命中也可免费再次施放。原地引导{{entry.channel}}秒后可自由行动，持续{{entry.duration}}秒为自身和半径{{entry.auraRadius}}内的友方干员每秒回复相当于{{entry.healPerSecondRatio|percent}}攻击力的生命值。范围内敌人减速{{global.defaultSlow|percent}}，受到的非固定伤害提高{{entry.damageTakenMultiplier|minusOne|percent}}，离开范围后还会持续{{entry.debuffDuration}}秒。\n蓄力、冲锋和引导均可被硬控、定身或沉默打断。开始蓄力时消耗{{entry.mana}}点法力值，并进入{{entry.cd|cooldowns}}秒冷却。",
+      "desc": "重拳　按住蓄力，可调整方向并以{{entry.walk|percent}}的移动速度移动。松开后沿宽{{entry.width}}单位的路径冲锋，穿过战斗单位，遇墙停止。蓄力{{entry.chargeTime}}秒达到上限，冲锋距离由{{entry.minRange}}单位增至{{entry.range}}单位，对沿途敌人造成的物理伤害由{{entry.punchBase}}（+{{entry.attackRatio|percent}}攻击力）提高至{{entry.punchBase|double}}（+{{entry.attackRatio|plus:entry.attackRatio|percent}}攻击力），并使其眩晕{{entry.stun}}秒。\n钙质化　冲锋结束后{{entry.recastTime}}秒内，即使未命中也可免费再次施放。原地引导{{entry.channel}}秒后可自由行动，持续{{entry.duration}}秒为自身和半径{{entry.auraRadius}}单位内的友方干员每秒回复相当于{{entry.healPerSecondRatio|percent}}攻击力的生命值。范围内敌人减速{{global.defaultSlow|percent}}，受到的非固定伤害提高{{entry.damageTakenMultiplier|minusOne|percent}}，离开范围后还会持续{{entry.debuffDuration}}秒。\n蓄力、冲锋和引导均可被硬控、定身或沉默打断。开始蓄力时消耗{{entry.mana}}点法力值，并进入{{entry.cd|cooldowns}}秒冷却。",
       "aggro170": "direction",
       "walk": 0.4,
       "modules": {

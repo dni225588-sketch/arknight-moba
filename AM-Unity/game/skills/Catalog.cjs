@@ -642,7 +642,6 @@ function createSkillText(limits) {
                     case 'half': value = nums(value).map(n => n / 2); break;
                     case 'double': value = nums(value).map(n => n * 2); break;
                     case 'hundredth': value = nums(value).map(n => n / 100); break;
-                    case 'yards': value = nums(value).map(n => n * 18.75); break;
                     case 'ceil': value = nums(value).map(Math.ceil); break;
                     case 'floor': value = nums(value).map(Math.floor); break;
                     case 'round2': value = nums(value).map(n => Number(n.toFixed(2))); break;
@@ -719,10 +718,36 @@ const { render } = SkillText;
 
 // Resolve authoring paths once. A mode may change the actual mechanism field
 // even if the module value and the original Chinese sentence are unchanged.
-function bindTemplate(template, record) {
+// All playfield lengths use the same x/z coordinates. Match complete field
+// names, never a substring such as "range" in summonRangeRatio.
+const lengthFields = new Set([
+    'range', 'radius', 'width', 'length', 'distance', 'reach', 'vision', 'aoe',
+    'rangeAdd', 'rangeBonus', 'rangeBonus149q', 'attackRangeBonus', 'rangePerRank',
+    'radiusPerLevel', 'widthPerLevel', 'landingRadii', 'hitTolerance', 'hitPadding',
+    'mapPadding', 'linePadding', 'axisSpacing', 'maxWallThickness', 'monsterSight',
+    'stopDistanceToCaster', 'recoil', 'dash', 'dashBeyond', 'dashContact', 'legacyDashCap',
+    'knockback', 'cloneBodySize', 'structureMargin', 'contactMargin', 'attackMargin',
+    'homeTolerance', 'summonFollowTolerance', 'pivotThreshold', 'aiMargin', 'aiAuraMargin', 'aiPursuitMargin',
+    'aiGap', 'summonOffset', 'flankOffset', 'blinkOffset', 'carryOffset', 'landingOffset',
+]);
+function isDistanceField(owner, path) {
+    const field = path.replace(/\.\d+$/, '').split('.').pop();
+    if (lengthFields.has(field) || /(?:Range|Radius|Width|Length|Distance|Reach)$/.test(field)) return true;
+    if (/^formRanges\./.test(path)) return true;
+    if (owner === 'skadi' && field === 'step') return true;
+    if (owner === 'wang' && ['link', 'contact', 'aura', 'extraOffset', 'half'].includes(field)) return true;
+    return owner === 'eyja' && field === 'offset';
+}
+
+function bindTemplate(template, record, owner) {
     assert(typeof template === 'string' && template.trim(), 'Missing description');
-    const plain = template.replace(/\{\{([^{}]+)\}\}/g, (_, token) => {
+    assert(!/(?:\}\}|[0-9０-９])\s*(?:世界单位|码|米)|\|yards\b/.test(template), 'Use 单位 for distances');
+    const plain = template.replace(/\{\{([^{}]+)\}\}/g, (match, token, offset) => {
         const parts = token.split('|');
+        if (isDistanceField(owner, parts[0])) {
+            const suffix = template.slice(offset + match.length);
+            assert(/^单位(?!单位)/.test(suffix), 'Expected 单位 after ' + match);
+        }
         for (const [i, op] of parts.entries()) {
             if (/^(if:|nonzero:|names$|multiple$)/.test(op))
                 assert(i === parts.length - 1, 'Expected terminal filter ' + op);
@@ -752,14 +777,14 @@ function bindDescriptions(def, output, texts, context) {
         const id = row.skillId ?? row.talentId;
         keys.add(id);
         try {
-            const desc = bindTemplate(record.desc, record);
+            const desc = bindTemplate(record.desc, record, def.ownerId);
             const plan = rows[id] = { desc };
             if (record.maxRank) plan.rank = record.maxRank;
             if (record.descVariants) {
                 assert(Array.isArray(record.descVariants) && record.descVariants.length && output.modeOverrides, 'Missing mode for variant');
                 plan.variants = record.descVariants.map(({ when, desc }) => {
                     assert(/^(entry|owner)\.\w+(\.\w+)*$/.test(when), 'Invalid condition ' + when);
-                    return { when, desc: bindTemplate(desc, record) };
+                    return { when, desc: bindTemplate(desc, record, def.ownerId) };
                 });
             }
             for (const text of [desc, ...(plan.variants ?? []).map(v => v.desc)]) {
@@ -1038,4 +1063,5 @@ function compileOperator(definition, base, ids = new Set(), context = base.textB
     return bindDescriptions(def, output, texts, context);
 }
 compileOperator.baseLimits = baseLimits;
+compileOperator.isDistanceField = isDistanceField;
 module.exports = { compileOperator, modules, aliases, effectInputs, render, baseLimits, createSkillText, operatorLimits };

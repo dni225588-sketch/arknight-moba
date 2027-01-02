@@ -34,7 +34,7 @@
       "name": "冲盈",
       "kind": "chongyueQ250",
       "aggro170": "direction",
-      "desc": "向前突进至多{{entry.range}}单位，随后对前方长{{entry.punchLength}}、宽{{entry.width}}的直线区域内的敌人造成{{entry.baseDamage}}（+{{entry.bonusAdRatio|percent}}额外攻击力）物理伤害。命中被定身、眩晕或击飞的敌方干员时，返还{{entry.refundRatio|percent}}充能时间，最多{{entry.refundCap}}秒。每次施放至多触发一次，触发间隔{{entry.refundCooldown}}秒。强化时护盾降至原值的{{entry.shieldMultiplier|percent}}。最多储存{{entry.charges}}次，逐次充能时间{{entry.cdRanks250}}秒，施放间隔{{entry.castInterval}}秒。",
+      "desc": "向前突进至多{{entry.range}}单位，随后对前方长{{entry.punchLength}}单位、宽{{entry.width}}单位的直线区域内的敌人造成{{entry.baseDamage}}（+{{entry.bonusAdRatio|percent}}额外攻击力）物理伤害。命中被定身、眩晕或击飞的敌方干员时，返还{{entry.refundRatio|percent}}充能时间，最多{{entry.refundCap}}秒。每次施放至多触发一次，触发间隔{{entry.refundCooldown}}秒。强化时护盾降至原值的{{entry.shieldMultiplier|percent}}。最多储存{{entry.charges}}次，逐次充能时间{{entry.cdRanks250}}秒，施放间隔{{entry.castInterval}}秒。",
       "modules": {
         "display": {
           "color": "#f3cf82"
@@ -92,7 +92,7 @@
       "name": "拂尘",
       "kind": "chongyueW250",
       "aggro170": "direction",
-      "desc": "对前方半径{{entry.range}}、夹角{{entry.angle}}°的扇形区域内的敌人造成{{entry.baseDamage}}（+{{entry.activeAdRatio|percent}}攻击力）物理伤害，并将目标击飞{{entry.airDuration}}秒，首领、史诗野怪、地图目标和不可阻挡的单位除外。{{entry.airDuration}}秒后，对首段有效命中的目标再造成{{entry.landingAdRatio|percent}}攻击力的物理伤害。主目标为最靠近扇形中线的敌方干员，若落地时靠近墙体或建筑，则额外眩晕{{entry.wallStun}}秒。强化时半径扩大至{{entry.empoweredRange}}单位，不附加蓄势伤害。冷却时间{{entry.cdRanks250}}秒。",
+      "desc": "对前方半径{{entry.range}}单位、夹角{{entry.angle}}°的扇形区域内的敌人造成{{entry.baseDamage}}（+{{entry.activeAdRatio|percent}}攻击力）物理伤害，并将目标击飞{{entry.airDuration}}秒，首领、史诗野怪、地图目标和不可阻挡的单位除外。{{entry.airDuration}}秒后，对首段有效命中的目标再造成{{entry.landingAdRatio|percent}}攻击力的物理伤害。主目标为最靠近扇形中线的敌方干员，若落地时靠近墙体或建筑，则额外眩晕{{entry.wallStun}}秒。强化时半径扩大至{{entry.empoweredRange}}单位，不附加蓄势伤害。冷却时间{{entry.cdRanks250}}秒。",
       "modules": {
         "display": {
           "color": "#f3cf82"
@@ -151,7 +151,7 @@
       "name": "归宗",
       "kind": "chongyueR250",
       "aggro170": "direction",
-      "desc": "不可阻挡地引导{{entry.windup}}秒后，在{{entry.dashDuration}}秒内向指定方向突进至多{{entry.range}}单位，擒抱宽{{entry.width}}的路径上首名可被控制的敌方干员。抵达终点时对其造成{{entry.baseDamage}}（+{{entry.bonusAdRatio|percent}}额外攻击力）物理伤害，并使其减速{{entry.slowRatio|percent}}，持续{{entry.slowDuration}}秒。撞墙或撞到建筑时额外眩晕{{entry.wallStun}}秒。命中时为冲盈恢复充能，未抓到目标不消耗蓄势。冷却时间{{entry.cdRanks250}}秒。",
+      "desc": "不可阻挡地引导{{entry.windup}}秒后，在{{entry.dashDuration}}秒内向指定方向突进至多{{entry.range}}单位，擒抱宽{{entry.width}}单位的路径上首名可被控制的敌方干员。抵达终点时对其造成{{entry.baseDamage}}（+{{entry.bonusAdRatio|percent}}额外攻击力）物理伤害，并使其减速{{entry.slowRatio|percent}}，持续{{entry.slowDuration}}秒。撞墙或撞到建筑时额外眩晕{{entry.wallStun}}秒。命中时为冲盈恢复充能，未抓到目标不消耗蓄势。冷却时间{{entry.cdRanks250}}秒。",
       "modules": {
         "display": {
           "color": "#f3cf82"
@@ -246,7 +246,7 @@
     "name": "我无",
     "kind": "chongyueE250",
     "aggro170": "direction",
-    "desc": "干员达到{{entry.autoLevels}}级时自动升级。持续{{entry.duration}}秒，移动速度降低{{entry.moveSpeedMultiplier|reduction}}，普通攻击改为对前方半径{{entry.range}}、夹角{{entry.angle}}°的扇形区域连打{{entry.tickCount}}拳，每拳造成{{entry.activeAdRatio|percent}}攻击力的物理伤害。命中敌方干员时使其减速{{entry.slowRatio|percent}}，持续{{entry.slowDuration}}秒，连拳对每人最多叠加{{entry.maxMarksPerTarget}}层止戈。再次施放或到期时打出终结拳，造成目标已损失生命值{{entry.targetMissingHealthRatio|percent}}的物理伤害，对非干员的伤害降至{{entry.nonHeroMultiplier|percent}}。主目标触发攻击特效的间隔为{{entry.onHitInterval}}秒。连拳与终结拳均可暴击，暴击倍率降至原值的{{entry.criticalMultiplier|percent}}。起手强化时，首次有效命中的连拳附加蓄势伤害。若连拳未命中，则改由终结拳对主目标附加。起手未强化时可在手动收招时消耗蓄势。终结后进入冷却，冷却时间{{entry.cdRanks250}}秒。",
+    "desc": "干员达到{{entry.autoLevels}}级时自动升级。持续{{entry.duration}}秒，移动速度降低{{entry.moveSpeedMultiplier|reduction}}，普通攻击改为对前方半径{{entry.range}}单位、夹角{{entry.angle}}°的扇形区域连打{{entry.tickCount}}拳，每拳造成{{entry.activeAdRatio|percent}}攻击力的物理伤害。命中敌方干员时使其减速{{entry.slowRatio|percent}}，持续{{entry.slowDuration}}秒，连拳对每人最多叠加{{entry.maxMarksPerTarget}}层止戈。再次施放或到期时打出终结拳，造成目标已损失生命值{{entry.targetMissingHealthRatio|percent}}的物理伤害，对非干员的伤害降至{{entry.nonHeroMultiplier|percent}}。主目标触发攻击特效的间隔为{{entry.onHitInterval}}秒。连拳与终结拳均可暴击，暴击倍率降至原值的{{entry.criticalMultiplier|percent}}。起手强化时，首次有效命中的连拳附加蓄势伤害。若连拳未命中，则改由终结拳对主目标附加。起手未强化时可在手动收招时消耗蓄势。终结后进入冷却，冷却时间{{entry.cdRanks250}}秒。",
     "autoLevels": [
       1,
       5,

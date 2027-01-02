@@ -37,7 +37,7 @@ namespace AshLan
             {
                 nearlSelectionDelay=delay;
                 nearlSelectionRadius=radius;
-                nearlSelectionHint=$"全图选择敌方干员    预警 {delay:0.##} 秒    落地半径 {radius:0.##}";
+                nearlSelectionHint=$"全图选择敌方干员    预警 {delay:0.##} 秒    落地半径 {radius:0.##} 单位";
                 nearlDuelHint=$"预警 {delay:0.##} 秒";
             }
             return nearlCount258==1?nearlDuelHint:nearlSelectionHint;

@@ -95,7 +95,7 @@
       "label": "Q",
       "name": "灿焰长刃",
       "kind": "cone",
-      "desc": "{{owner.mechanics167.q.windup}}秒后，对前方半径{{owner.mechanics167.q.range}}、夹角{{owner.mechanics167.q.angle|degrees}}的扇形区域造成{{owner.mechanics167.q.base}}（+{{owner.mechanics167.q.ad|percent}}攻击力）物理伤害，并使有效命中后仍存活的敌人眩晕{{owner.mechanics167.q.stun}}秒。学会后启用天赋，积满{{owner.mechanics167.q.threshold}}点灿焰时永久获得{{owner.mechanics167.q.reward}}点攻击力。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics167.q.cd}}秒。",
+      "desc": "{{owner.mechanics167.q.windup}}秒后，对前方半径{{owner.mechanics167.q.range}}单位、夹角{{owner.mechanics167.q.angle|degrees}}的扇形区域造成{{owner.mechanics167.q.base}}（+{{owner.mechanics167.q.ad|percent}}攻击力）物理伤害，并使有效命中后仍存活的敌人眩晕{{owner.mechanics167.q.stun}}秒。学会后启用天赋，积满{{owner.mechanics167.q.threshold}}点灿焰时永久获得{{owner.mechanics167.q.reward}}点攻击力。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics167.q.cd}}秒。",
       "aggro170": "direction",
       "modules": {
         "damage": {
@@ -173,7 +173,7 @@
       "label": "E",
       "name": "耀阳颔首",
       "kind": "selfCircle",
-      "desc": "在原地召唤耀阳，持续{{owner.mechanics167.e.life}}秒，生命值为自身最大生命值的{{owner.mechanics167.e.hp|percent}}。耀阳使半径{{owner.mechanics167.e.radius}}内的友方战斗单位（不含耀阳、建筑和棋子）受到的非真实伤害降低{{owner.mechanics167.e.reduction|percent}}。\n施放时对半径{{owner.mechanics167.e.radius}}内的敌人造成{{owner.mechanics167.e.base}}（+{{owner.mechanics167.e.ad|percent}}攻击力）物理伤害，对干员造成其中的{{owner.mechanics167.e.heroMultiplier|percent}}。该范围内的野怪优先攻击耀阳，仍受营地边界限制。耀阳可被击败，不提供奖励。受控时可施放，成功解除控制时，在技能急速结算后额外增加{{owner.mechanics167.e.cleansePenalty}}秒冷却。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics167.e.cd}}秒。",
+      "desc": "在原地召唤耀阳，持续{{owner.mechanics167.e.life}}秒，生命值为自身最大生命值的{{owner.mechanics167.e.hp|percent}}。耀阳使半径{{owner.mechanics167.e.radius}}单位内的友方战斗单位（不含耀阳、建筑和棋子）受到的非真实伤害降低{{owner.mechanics167.e.reduction|percent}}。\n施放时对半径{{owner.mechanics167.e.radius}}单位内的敌人造成{{owner.mechanics167.e.base}}（+{{owner.mechanics167.e.ad|percent}}攻击力）物理伤害，对干员造成其中的{{owner.mechanics167.e.heroMultiplier|percent}}。该范围内的野怪优先攻击耀阳，仍受营地边界限制。耀阳可被击败，不提供奖励。受控时可施放，成功解除控制时，在技能急速结算后额外增加{{owner.mechanics167.e.cleansePenalty}}秒冷却。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics167.e.cd}}秒。",
       "aggro170": "area",
       "modules": {
         "damage": {
@@ -240,7 +240,7 @@
       "label": "R",
       "name": "逐夜烁光",
       "kind": "circle",
-      "desc": "全图锁定一名可选中的敌方干员，无视视野。预警{{owner.mechanics167.r.delay}}秒后传送至目标附近，等待期间可移动、普通攻击和施放技能。受到有效敌方攻击（含小兵、野怪和护盾吸收的伤害）、目标阵亡或不可选中、无合法落点时取消。消耗{{entry.mana}}点法力值，落地或取消后进入{{owner.mechanics167.r.cd}}秒冷却。\n落地时对半径{{owner.mechanics167.r.landingRadius}}内的敌人造成{{owner.mechanics167.r.landingBase}}（+{{owner.mechanics167.r.landingAd|percent}}攻击力）物理伤害，并眩晕{{owner.mechanics167.r.landingStun}}秒。获得相当于自身{{mode.standard|pick:owner.mechanics167.r.shield:owner.mechanics167.r.nonStandardShield|percent}}最大生命值的护盾，持续{{owner.mechanics167.r.empower}}秒。期间普通攻击命中非建筑目标时额外造成目标{{owner.mechanics167.r.trueDamage|percent}}最大生命值的真实伤害。\n落地收枪{{owner.mechanics167.r.landingLock}}秒后，可在{{owner.mechanics167.r.recastWindow}}秒内免费再次施放，定身期间无法突进。在{{owner.mechanics167.r.dashDuration}}秒内向指定方向突进最多{{owner.mechanics167.r.dashRange}}单位，遇墙或首名敌方干员停止，对拦截者造成{{owner.mechanics167.r.dashBase}}（+{{owner.mechanics167.r.dashAd|percent}}攻击力）物理伤害。",
+      "desc": "全图锁定一名可选中的敌方干员，无视视野。预警{{owner.mechanics167.r.delay}}秒后传送至目标附近，等待期间可移动、普通攻击和施放技能。受到有效敌方攻击（含小兵、野怪和护盾吸收的伤害）、目标阵亡或不可选中、无合法落点时取消。消耗{{entry.mana}}点法力值，落地或取消后进入{{owner.mechanics167.r.cd}}秒冷却。\n落地时对半径{{owner.mechanics167.r.landingRadius}}单位内的敌人造成{{owner.mechanics167.r.landingBase}}（+{{owner.mechanics167.r.landingAd|percent}}攻击力）物理伤害，并眩晕{{owner.mechanics167.r.landingStun}}秒。获得相当于自身{{mode.standard|pick:owner.mechanics167.r.shield:owner.mechanics167.r.nonStandardShield|percent}}最大生命值的护盾，持续{{owner.mechanics167.r.empower}}秒。期间普通攻击命中非建筑目标时额外造成目标{{owner.mechanics167.r.trueDamage|percent}}最大生命值的真实伤害。\n落地收枪{{owner.mechanics167.r.landingLock}}秒后，可在{{owner.mechanics167.r.recastWindow}}秒内免费再次施放，定身期间无法突进。在{{owner.mechanics167.r.dashDuration}}秒内向指定方向突进最多{{owner.mechanics167.r.dashRange}}单位，遇墙或首名敌方干员停止，对拦截者造成{{owner.mechanics167.r.dashBase}}（+{{owner.mechanics167.r.dashAd|percent}}攻击力）物理伤害。",
       "aggro170": "targetedTeleport",
       "modules": {
         "timing": {

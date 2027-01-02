@@ -13,7 +13,7 @@
 | 法术抗性 | `mr` | `mrPer` | 装备和技能修正单算 |
 | 攻击速度 | `as` | `asPer` | 每秒攻击次数，莱伊有弹时计入成长，空匣和技能加速各用独立攻速 |
 | 技艺强度、技能急速 | `ap`、`haste` | 无 | 公共属性结算各计入一次 |
-| 回复、移速、普攻距离 | `mpRegen`、`speed`、`range` | 无 | 每秒资源回复、移速修正前的基础值、世界单位 |
+| 回复、移速、普攻距离 | `mpRegen`、`speed`、`range` | 无 | 每秒资源回复、移速修正前的基础值、以“单位”表示的普攻射程 |
 | 旧目录等级 | `level` | 无 | 只读兼容记录，沿用原值。左乐为 18，开局实际等级由对局设置 |
 
 - 普通法力使用 `mana`。莱伊、赫拉格、重岳使用 `none`，法力及成长、回复固定为 0。血魔大君使用 `blood`，每秒回复取 `shared.bloodRegenRatio` 乘以血液上限，`mpRegen` 固定为 0。
@@ -60,7 +60,7 @@ node -e "const {modules}=require('./AM-Unity/game/skills/Catalog.cjs');for(const
 | 施法时序 | `timing.windup`、`duration`、`interval`、`recastWindow` | 秒。明确持续时间含不含前摇，循环的间隔必须大于零。开关技能沿用显式 `toggle`。 |
 | 法力 | `cost.manaCost`、`manaRanks`、`manaRefund` | 每次消耗的点数，逐级消耗使用数组。持续扣费另标时间基准。免费用 0。 |
 | 独立资源 | `cost.charges`、`initialCharges`、`ammo`、`ammoCap`、`blood`、`energyCost` | 次、发或资源点。区分初始量、上限、消耗、溢出、补充与死亡重置。 |
-| 施法与命中 | `targeting.castRange`、`minRange`、`radius`、`width`、`maxTargets`、`shape`、`self` | 游戏世界单位。半径、线宽、命中容差和选择范围分开。另行处理排序、合法阵营和建筑例外。 |
+| 施法与命中 | `targeting.castRange`、`minRange`、`radius`、`width`、`maxTargets`、`shape`、`self` | 按战场坐标填写，文案统一写“单位”，不做比例换算。半径、线宽、命中容差和选择范围分开。另行处理排序、合法阵营和建筑例外。 |
 | 角度 | `targeting.angleDegrees` 或 `angleRadians` | 明确全角或半角。陈 Q 结算读弧度，投影给旧客户端的角度用 `degrees` 派生。不能全表乘 180/π。 |
 | 移动与弹道 | `movement.dashDistance`、`dashSpeed`、`stopDistance`、`projectile.projectileSpeed`、`projectileRadius`、`minFlightTime` | 距离、距离/秒、秒。常规普攻弹道可用 `shared.basicProjectile`。区分瞬移与位移，核对碰墙、穿透、目标死亡、飞行中断。 |
 | 伤害 | `damage.baseDamage`、`attackDamageRatio`、`bonusAttackDamageRatio`、`abilityPowerRatio`、`damageType` | 点数和倍率。分别乘总攻击力、额外攻击力、源石技艺强度。`0.85` 表示 85%。明确施法快照或逐次读取。 |

@@ -27,13 +27,14 @@ namespace AshLan
 
         internal static string SummonerHelp(string spell)
         {
+            float reach=SummonerArea(spell).reach;
             switch(spell)
             {
-                case "flash":return "闪现    最远 9    选择落点";
-                case "ignite":return "点燃    射程 12.6    仅对可见敌方干员造成 230 点真实伤害";
-                case "exhaust":return "虚弱    射程 12.6    基础减速 4 秒";
-                case "smite":return "惩戒    射程 10.8    仅限可见野怪";
-                case "heal":return "治疗    半径 12.6    治疗自己和友方干员";
+                case "flash":return $"闪现    最远 {reach:0.##} 单位    选择落点";
+                case "ignite":return $"点燃    射程 {reach:0.##} 单位    仅对可见敌方干员造成 230 点真实伤害";
+                case "exhaust":return $"虚弱    射程 {reach:0.##} 单位    基础减速 4 秒";
+                case "smite":return $"惩戒    射程 {reach:0.##} 单位    仅限可见野怪";
+                case "heal":return $"治疗    半径 {reach:0.##} 单位    治疗自己和友方干员";
                 case "ghost":return "疾跑    自身加速 6 秒";
                 case "barrier":return "屏障    自身护盾 5 秒";
                 default:return "";
@@ -75,14 +76,14 @@ namespace AshLan
             if(spell=="flash")
             {
                 string state=blocked?"地形修正":capped?"已限距":"选择落点";
-                return $"闪现    最远 9    位移 {end.magnitude:0.#}    {state}";
+                return $"闪现    最远 {SummonerArea(spell).reach:0.##} 单位    位移 {end.magnitude:0.##} 单位    {state}";
             }
-            if(spell=="heal")return $"治疗    半径 12.6    范围内 {hits} 人";
+            if(spell=="heal")return $"治疗    半径 {SummonerArea(spell).reach:0.##} 单位    范围内 {hits} 人";
             if(spell=="ghost" || spell=="barrier")return SummonerHelp(spell);
             string label=spell=="smite"?"惩戒":spell=="ignite"?"点燃":"虚弱";
             string status=target==null?(spell=="smite"?"请选择范围内的野怪":spell=="ignite"?"范围内无可见敌方干员":"范围内无有效目标"):
                 target.kind=="hero"?"已锁定干员":target.team=="N"?"已锁定野怪":"已锁定敌方单位";
-            return $"{label}    射程 {SummonerArea(spell).reach:0.#}    {status}";
+            return $"{label}    射程 {SummonerArea(spell).reach:0.##} 单位    {status}";
         }
 
         // Flash resolves only the destination. It can cross a wall if the
