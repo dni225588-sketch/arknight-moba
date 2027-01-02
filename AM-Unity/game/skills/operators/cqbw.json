@@ -47,7 +47,7 @@
       "label": "Q",
       "name": "红桃K",
       "kind": "line",
-      "desc": "向指定位置投掷炸弹，最远{{owner.mechanics1514.q.range}}单位，飞行速度为每秒{{owner.mechanics1514.q.speed}}单位。出手时向后退{{owner.mechanics1514.q.recoil}}单位，遇墙停止。炸弹碰到首个非建筑敌人或抵达落点时爆炸，对半径{{owner.mechanics1514.q.radius}}内的非建筑敌人造成{{owner.mechanics1514.q.base}}（+{{owner.mechanics1514.q.ad|percent}}攻击力）物理伤害，并使其眩晕{{owner.mechanics1514.q.stun}}秒。每次消耗{{owner.mechanics1514.q.mana}}点法力值。最多储存{{owner.mechanics1514.q.maxCharges}}次充能，每{{owner.mechanics1514.q.recharge}}秒恢复一次，连续施放至少间隔{{owner.mechanics1514.q.castInterval}}秒。",
+      "desc": "向指定位置投掷炸弹，最远{{owner.mechanics1514.q.range}}单位，飞行速度为每秒{{owner.mechanics1514.q.speed}}单位。出手时向后退{{owner.mechanics1514.q.recoil}}单位，遇墙停止。炸弹碰到首个非建筑敌人或抵达落点时爆炸，对半径{{owner.mechanics1514.q.radius}}单位内的非建筑敌人造成{{owner.mechanics1514.q.base}}（+{{owner.mechanics1514.q.ad|percent}}攻击力）物理伤害，并使其眩晕{{owner.mechanics1514.q.stun}}秒。每次消耗{{owner.mechanics1514.q.mana}}点法力值。最多储存{{owner.mechanics1514.q.maxCharges}}次充能，每{{owner.mechanics1514.q.recharge}}秒恢复一次，连续施放至少间隔{{owner.mechanics1514.q.castInterval}}秒。",
       "aggro170": "direction",
       "modules": {
         "damage": {
@@ -137,7 +137,7 @@
       "label": "E",
       "name": "惊吓盒子",
       "kind": "circle",
-      "desc": "向{{owner.mechanics1514.e.range}}单位内的可行走位置投掷惊吓盒子，{{owner.mechanics1514.e.landingDelay}}秒后落地并隐身，可被反隐发现。非建筑敌人进入半径{{owner.mechanics1514.e.triggerRadius}}内或落地满{{owner.mechanics1514.e.duration}}秒时引爆，对半径{{owner.mechanics1514.e.radius}}内的敌人造成{{owner.mechanics1514.e.base}}（+{{owner.mechanics1514.e.ad|percent}}攻击力）物理伤害，并使非建筑敌人减速{{owner.mechanics1514.e.slow|percent}}，持续{{owner.mechanics1514.e.slowDuration}}秒。建筑仅承受{{owner.mechanics1514.e.buildingMultiplier|percent}}伤害，仍受建筑防护规则限制。消耗{{owner.mechanics1514.e.mana}}点法力值，冷却时间{{owner.mechanics1514.e.cd}}秒。",
+      "desc": "向{{owner.mechanics1514.e.range}}单位内的可行走位置投掷惊吓盒子，{{owner.mechanics1514.e.landingDelay}}秒后落地并隐身，可被反隐发现。非建筑敌人进入半径{{owner.mechanics1514.e.triggerRadius}}单位内或落地满{{owner.mechanics1514.e.duration}}秒时引爆，对半径{{owner.mechanics1514.e.radius}}单位内的敌人造成{{owner.mechanics1514.e.base}}（+{{owner.mechanics1514.e.ad|percent}}攻击力）物理伤害，并使非建筑敌人减速{{owner.mechanics1514.e.slow|percent}}，持续{{owner.mechanics1514.e.slowDuration}}秒。建筑仅承受{{owner.mechanics1514.e.buildingMultiplier|percent}}伤害，仍受建筑防护规则限制。消耗{{owner.mechanics1514.e.mana}}点法力值，冷却时间{{owner.mechanics1514.e.cd}}秒。",
       "aggro170": "trap",
       "modules": {
         "damage": {
@@ -211,7 +211,7 @@
       "label": "R",
       "name": "D12",
       "kind": "cone",
-      "desc": "向前方扇形区域投出{{owner.mechanics1514.r.angles|count}}枚炸弹，飞行距离{{owner.mechanics1514.r.range}}单位，飞行速度为每秒{{owner.mechanics1514.r.speed}}单位。每枚炸弹附着于首个接触的非建筑敌人，{{owner.mechanics1514.r.attachDelay}}秒后在其位置爆炸，对半径{{owner.mechanics1514.r.radius}}内的非建筑敌人造成{{owner.mechanics1514.r.base}}（+{{owner.mechanics1514.r.ad|percent}}攻击力）物理伤害，并使其眩晕{{owner.mechanics1514.r.stun}}秒。未附着的炸弹在飞行终点爆炸，只造成伤害。多枚炸弹的伤害可叠加，眩晕仅刷新持续时间。消耗{{owner.mechanics1514.r.mana}}点法力值，冷却时间{{owner.mechanics1514.r.cd}}秒。",
+      "desc": "向前方扇形区域投出{{owner.mechanics1514.r.angles|count}}枚炸弹，飞行距离{{owner.mechanics1514.r.range}}单位，飞行速度为每秒{{owner.mechanics1514.r.speed}}单位。每枚炸弹附着于首个接触的非建筑敌人，{{owner.mechanics1514.r.attachDelay}}秒后在其位置爆炸，对半径{{owner.mechanics1514.r.radius}}单位内的非建筑敌人造成{{owner.mechanics1514.r.base}}（+{{owner.mechanics1514.r.ad|percent}}攻击力）物理伤害，并使其眩晕{{owner.mechanics1514.r.stun}}秒。未附着的炸弹在飞行终点爆炸，只造成伤害。多枚炸弹的伤害可叠加，眩晕仅刷新持续时间。消耗{{owner.mechanics1514.r.mana}}点法力值，冷却时间{{owner.mechanics1514.r.cd}}秒。",
       "aggro170": "direction",
       "modules": {
         "damage": {

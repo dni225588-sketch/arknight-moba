@@ -88,7 +88,7 @@
       "label": "Q",
       "name": "取势",
       "kind": "circle",
-      "desc": "在{{entry.range}}单位内消耗库存放置主黑棋，{{owner.mechanics167.black.arm}}秒后成型，自放置起持续{{owner.mechanics167.black.lifetime}}秒。黑棋不提供视野。主黑棋引爆时对半径{{owner.mechanics167.black.radius}}内的敌人造成{{owner.mechanics167.black.base}}（+{{owner.mechanics167.black.ap|percent}}源石技艺强度）源石技艺伤害。棋盘外额外放置{{owner.mechanics167.q.extra}}枚相连的黑棋，中心间距约{{owner.mechanics167.q.extraOffset}}单位，每枚造成主棋{{owner.mechanics167.black.extraDamage|percent}}的伤害。击杀敌方干员时补充{{owner.mechanics167.black.killReward}}枚黑棋，不超过库存上限。消耗{{entry.mana}}点法力值，放置间隔{{entry.cd}}秒。",
+      "desc": "在{{entry.range}}单位内消耗库存放置主黑棋，{{owner.mechanics167.black.arm}}秒后成型，自放置起持续{{owner.mechanics167.black.lifetime}}秒。黑棋不提供视野。主黑棋引爆时对半径{{owner.mechanics167.black.radius}}单位内的敌人造成{{owner.mechanics167.black.base}}（+{{owner.mechanics167.black.ap|percent}}源石技艺强度）源石技艺伤害。棋盘外额外放置{{owner.mechanics167.q.extra}}枚相连的黑棋，中心间距约{{owner.mechanics167.q.extraOffset}}单位，每枚造成主棋{{owner.mechanics167.black.extraDamage|percent}}的伤害。击杀敌方干员时补充{{owner.mechanics167.black.killReward}}枚黑棋，不超过库存上限。消耗{{entry.mana}}点法力值，放置间隔{{entry.cd}}秒。",
       "aggro170": "summon",
       "modules": {
         "timing": {
@@ -123,7 +123,7 @@
       "label": "E",
       "name": "连星",
       "kind": "circle",
-      "desc": "在{{entry.range}}单位内消耗库存放置主白棋，立即提供半径{{owner.mechanics167.white.vision}}的团队视野，无法侦测隐身。白棋在{{owner.mechanics167.white.arm}}秒后成型，自放置起持续{{owner.mechanics167.white.lifetime}}秒。成型后对周围敌人施加减速，敌人进入{{owner.mechanics167.white.contact}}单位内时白棋消失，对半径{{owner.mechanics167.white.radius}}内的敌人造成{{owner.mechanics167.white.base}}（+{{owner.mechanics167.white.ap|percent}}源石技艺强度）源石技艺伤害，并使其眩晕{{owner.mechanics167.white.stun}}秒。消耗{{entry.mana}}点法力值，放置间隔{{entry.cd}}秒。",
+      "desc": "在{{entry.range}}单位内消耗库存放置主白棋，立即提供半径{{owner.mechanics167.white.vision}}单位的团队视野，无法侦测隐身。白棋在{{owner.mechanics167.white.arm}}秒后成型，自放置起持续{{owner.mechanics167.white.lifetime}}秒。成型后对周围敌人施加减速，敌人进入{{owner.mechanics167.white.contact}}单位内时白棋消失，对半径{{owner.mechanics167.white.radius}}单位内的敌人造成{{owner.mechanics167.white.base}}（+{{owner.mechanics167.white.ap|percent}}源石技艺强度）源石技艺伤害，并使其眩晕{{owner.mechanics167.white.stun}}秒。消耗{{entry.mana}}点法力值，放置间隔{{entry.cd}}秒。",
       "aggro170": "summon",
       "modules": {
         "timing": {
@@ -227,7 +227,7 @@
       "name": "连星",
       "innate": true,
       "on": true,
-      "desc": "相距不超过{{owner.mechanics167.black.link}}单位且连线未被墙体阻挡的黑棋互相连接。连子达到{{owner.mechanics167.black.minGroupSize}}枚时整组激活。敌人进入组内任意已成型黑棋的{{owner.mechanics167.black.contact}}单位范围时，整组同时引爆。每枚黑棋独立对半径{{owner.mechanics167.black.radius}}内的敌人造成源石技艺伤害，并使其减速{{owner.mechanics167.black.slow|percent}}，持续{{owner.mechanics167.black.slowTime}}秒。",
+      "desc": "相距不超过{{owner.mechanics167.black.link}}单位且连线未被墙体阻挡的黑棋互相连接。连子达到{{owner.mechanics167.black.minGroupSize}}枚时整组激活。敌人进入组内任意已成型黑棋的{{owner.mechanics167.black.contact}}单位范围时，整组同时引爆。每枚黑棋独立对半径{{owner.mechanics167.black.radius}}单位内的敌人造成源石技艺伤害，并使其减速{{owner.mechanics167.black.slow|percent}}，持续{{owner.mechanics167.black.slowTime}}秒。",
       "modules": {
         "references": [
           "mechanics167.black.link",
@@ -256,7 +256,7 @@
       "name": "料敌机先",
       "innate": true,
       "on": true,
-      "desc": "黑棋连锁引爆时，每枚连子使本次爆炸无视目标{{owner.mechanics167.black.penetration}}点源石技艺抗性，最多无视{{owner.mechanics167.black.maxPenetration}}点。每枚已成型白棋使半径{{owner.mechanics167.white.aura}}内的敌人减速{{owner.mechanics167.white.slow|percent}}，持续{{owner.mechanics167.white.slowDuration}}秒，在范围内持续刷新，最多叠加{{owner.mechanics167.white.slowStacks}}层，合计减速{{owner.mechanics167.white.slow|times:owner.mechanics167.white.slowStacks|percent}}。",
+      "desc": "黑棋连锁引爆时，每枚连子使本次爆炸无视目标{{owner.mechanics167.black.penetration}}点源石技艺抗性，最多无视{{owner.mechanics167.black.maxPenetration}}点。每枚已成型白棋使半径{{owner.mechanics167.white.aura}}单位内的敌人减速{{owner.mechanics167.white.slow|percent}}，持续{{owner.mechanics167.white.slowDuration}}秒，在范围内持续刷新，最多叠加{{owner.mechanics167.white.slowStacks}}层，合计减速{{owner.mechanics167.white.slow|times:owner.mechanics167.white.slowStacks|percent}}。",
       "modules": {
         "references": [
           "mechanics167.black.penetration",

@@ -54,7 +54,7 @@
       "label": "Q",
       "name": "贯甲弩矢",
       "kind": "line",
-      "desc": "向指定方向发射穿透弩箭，射程{{owner.mechanics149m.q.range}}，宽{{owner.mechanics149m.q.width}}，两侧各额外判定{{owner.mechanics149m.q.hitPadding}}单位。对路径上的每个非建筑敌人造成{{owner.mechanics149m.q.base}}（+{{owner.mechanics149m.q.ad|percent}}攻击力）物理伤害，同一目标只命中一次。\n战术的终结期间，射程改为{{owner.mechanics149m.r.range}}，弩箭本身的伤害提高至原来的{{owner.mechanics149m.r.shotAd|percent}}。发射时消耗一发共用弹药，未命中也会消耗。强化箭和末弹的额外伤害只对首个有效命中的目标生效。\n消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics149m.q.cd}}秒。",
+      "desc": "向指定方向发射穿透弩箭，射程{{owner.mechanics149m.q.range}}单位，宽{{owner.mechanics149m.q.width}}单位，两侧各额外判定{{owner.mechanics149m.q.hitPadding}}单位。对路径上的每个非建筑敌人造成{{owner.mechanics149m.q.base}}（+{{owner.mechanics149m.q.ad|percent}}攻击力）物理伤害，同一目标只命中一次。\n战术的终结期间，射程改为{{owner.mechanics149m.r.range}}单位，弩箭本身的伤害提高至原来的{{owner.mechanics149m.r.shotAd|percent}}。发射时消耗一发共用弹药，未命中也会消耗。强化箭和末弹的额外伤害只对首个有效命中的目标生效。\n消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics149m.q.cd}}秒。",
       "aggro170": "direction",
       "modules": {
         "targeting": {
@@ -191,7 +191,7 @@
       "label": "R",
       "name": "战术的终结",
       "kind": "buff",
-      "desc": "进入瞄准姿态，最长持续{{owner.mechanics149m.r.duration}}秒，装填{{owner.mechanics149m.r.ammo}}发共用弹药。移动速度降低{{owner.mechanics149m.r.movePenalty|percent}}，普通攻击射程变为{{owner.mechanics149m.r.range}}，普通攻击造成{{owner.mechanics149m.r.shotAd|percent}}攻击力的物理伤害，攻击间隔不短于{{owner.mechanics149m.r.minimumAttackInterval}}秒。普通攻击和贯甲弩矢均在发射时消耗弹药。\n强化箭的触发间隔缩短至{{owner.mechanics149m.r.talentPeriod}}秒，额外造成{{owner.mechanics149m.r.talentBonusAd|percent}}攻击力的物理伤害，不再受射击倍率加成。对{{owner.mechanics149m.r.heavyTargets|names}}，普通攻击、贯甲弩矢及强化箭的伤害提高{{owner.mechanics149m.r.heavyBonus|percent}}。\n末弹额外造成目标已损失生命值{{owner.mechanics149m.r.lastShotMissingHp|percent}}的物理伤害，对普通野怪最多造成{{owner.mechanics149m.r.regularMonsterCap}}点，对首领最多造成{{owner.mechanics149m.r.largeMonsterCap}}点，对建筑无效。剩余弹药首次降至{{owner.mechanics149m.r.ammo|times:global.yanAmmoRatio|floor}}发或更少时，若装备炎国字汇，补充{{owner.mechanics149m.r.ammo|times:global.yanAmmoRatio|ceil}}发弹药，此时第{{owner.mechanics149m.r.ammo|times:global.yanAmmoRatio|ceil|plus:owner.mechanics149m.r.ammo}}发才是末弹。\n消耗{{entry.mana}}点法力值。再次施放、弹药耗尽或持续时间结束时退出姿态，进入{{owner.mechanics149m.r.cd}}秒冷却。",
+      "desc": "进入瞄准姿态，最长持续{{owner.mechanics149m.r.duration}}秒，装填{{owner.mechanics149m.r.ammo}}发共用弹药。移动速度降低{{owner.mechanics149m.r.movePenalty|percent}}，普通攻击射程变为{{owner.mechanics149m.r.range}}单位，普通攻击造成{{owner.mechanics149m.r.shotAd|percent}}攻击力的物理伤害，攻击间隔不短于{{owner.mechanics149m.r.minimumAttackInterval}}秒。普通攻击和贯甲弩矢均在发射时消耗弹药。\n强化箭的触发间隔缩短至{{owner.mechanics149m.r.talentPeriod}}秒，额外造成{{owner.mechanics149m.r.talentBonusAd|percent}}攻击力的物理伤害，不再受射击倍率加成。对{{owner.mechanics149m.r.heavyTargets|names}}，普通攻击、贯甲弩矢及强化箭的伤害提高{{owner.mechanics149m.r.heavyBonus|percent}}。\n末弹额外造成目标已损失生命值{{owner.mechanics149m.r.lastShotMissingHp|percent}}的物理伤害，对普通野怪最多造成{{owner.mechanics149m.r.regularMonsterCap}}点，对首领最多造成{{owner.mechanics149m.r.largeMonsterCap}}点，对建筑无效。剩余弹药首次降至{{owner.mechanics149m.r.ammo|times:global.yanAmmoRatio|floor}}发或更少时，若装备炎国字汇，补充{{owner.mechanics149m.r.ammo|times:global.yanAmmoRatio|ceil}}发弹药，此时第{{owner.mechanics149m.r.ammo|times:global.yanAmmoRatio|ceil|plus:owner.mechanics149m.r.ammo}}发才是末弹。\n消耗{{entry.mana}}点法力值。再次施放、弹药耗尽或持续时间结束时退出姿态，进入{{owner.mechanics149m.r.cd}}秒冷却。",
       "aggro170": "basicBuff",
       "modules": {
         "timing": {

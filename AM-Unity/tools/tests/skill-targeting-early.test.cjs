@@ -52,7 +52,7 @@ test('Surtr E uses the same dimensions for the tip, compatibility rows and molte
         for (const e of [hero.mechanics170.e, hero.molten171.e]) {
             assert.deepEqual([e.range, e.width], [range, width]);
         }
-        assert.ok(desc.includes('长' + range + '、宽' + width));
+        assert.ok(desc.includes('长' + range + '单位、宽' + width + '单位'));
         Object.assign(v, {x: 12, z: 3});
         const hp = v.hp;
         cast(1, 14, 0);
@@ -103,7 +103,7 @@ test('Patriot spear range interpolates between the same endpoints as the descrip
     const patriot = definition('patriot');
     Object.assign(patriot.skills[2].modules.special.spear, {minRange: 15, maxRange: 41, width: 4.6});
     const row = compileOperator(patriot, heroes.patriot);
-    assert.ok(row.skills[2].desc.includes('宽4.6，射程15至41'));
+    assert.ok(row.skills[2].desc.includes('宽4.6单位，射程15单位至41单位'));
     m.c = {...m.c, heroes: {...m.c.heroes, patriot: row}};
     cast(2, 12, 0);
     tick(20);
@@ -113,8 +113,8 @@ test('Patriot spear range interpolates between the same endpoints as the descrip
     near(release.radius, 28, 'reach');
 });
 
-test('Descriptions follow exact yard conversions and linked talent text', () => {
-    assert.ok(adjusted('jian', 0, {rangeBonus: 8}).skills[0].desc.includes('150码（8单位）'));
+test('Distance text follows world coordinates and linked talent text', () => {
+    assert.ok(adjusted('jian', 0, {rangeBonus: 8}).skills[0].desc.includes('普通攻击射程增加8单位'));
     assert.ok(adjusted('wisdel', 2, {radius: 11}).talents[1].desc.includes('R期间仍使用半径11单位的爆炸范围'));
-    assert.ok(adjusted('typhon', 2, {radius: 4.5}).skills[2].desc.includes('落点半径4.5内'));
+    assert.ok(adjusted('typhon', 2, {radius: 4.5}).skills[2].desc.includes('落点半径4.5单位内'));
 });

@@ -234,7 +234,7 @@ namespace AshLan
                 case "talulah":return "请选择范围内的友方干员或可见敌人";
                 case "typhon":
                     float reach=(float?)parameters?.Skill?["range"]??23;
-                    return $"请选择{reach:0.##}码内可见的敌方干员";
+                    return $"请选择{reach:0.##}单位内可见的敌方干员";
                 default:return "请选择范围内的可见敌人";
             }
         }

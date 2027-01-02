@@ -39,7 +39,7 @@
 
 - 从最终施放与判定函数找输入，先区分选点距离、位移上限、伤害区域、标记、吸附、实际宽度、体型补偿和等级曲线。角度在投影时统一为度，区分半角与全角。共用的值只保留一个可编辑来源。初值相等的独立效果要分别测试。
 - 单机使用 `LocalMatch.js.txt` 的 `ashSkillProfile` 读取本局生效的英雄。训练时整行替换会改变本地座位的 `AimRevision`。同一版本复用 `SkillPreview` 生成的卡片，禁止逐帧序列化或修改大厅、录像的卡片。快照只传本方允许看的状态，保留旧快照缺字段时的回退。
-- `Battle/Skills/SkillParameters.cs` 处理机制表和单位换算，`VisibleSkillGuide`、`ContextGuide` 选择形态、二段和蓄力。让黄字、地面轮廓、命中数、触屏拖动与辅助施放共用 `SkillFootprint` 或 `SkillPaths`。把数字交给 `SkillIndicatorText`，不要从中文描述反推或在 HUD 重写默认值。选中、松键、取消、再次释放都要测。
+- `Battle/Skills/SkillParameters.cs` 处理机制表和角度换算，所有战场距离用结算坐标原值并标注“单位”，`VisibleSkillGuide`、`ContextGuide` 选择形态、二段和蓄力。让黄字、地面轮廓、命中数、触屏拖动与辅助施放共用 `SkillFootprint` 或 `SkillPaths`。把数字交给 `SkillIndicatorText`，不要从中文描述反推或在 HUD 重写默认值。选中、松键、取消、再次释放都要测。
 - 预判只看可见单位。按真实规则验证终点外延、障碍、首撞、友方和中立单位。对普攻强化、全图指定、部署和召回分别写提示。若没有可预判的目标，避免把未知结果标为确定命中。两个不同字段影响同一技能时，单独改一项，再组合修改，最后恢复并换局。
 
 ## 回归

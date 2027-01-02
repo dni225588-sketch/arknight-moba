@@ -38,7 +38,7 @@ test('Stable summary IDs cover every slot, talent, alternate form and auxiliary 
             const slot = d.summary.findIndex(r => r.skillId === key);
             const projected = SkillKit.find(config, id, key);
             assert.equal(hero.desc[slot], projected.desc, id + '/' + key);
-            assert.doesNotMatch(projected.desc, /[{}]|NaN|undefined|Infinity|[０-９]/);
+            assert.doesNotMatch(projected.desc, /[{}]|NaN|undefined|Infinity|[０-９]|\d\s*(?:世界单位|码|米|单位单位)/);
         }
         assert.deepEqual(hero.desc, config.heroes[id].desc);
         assert.deepEqual(hero.textBindings, config.heroes[id].textBindings);
@@ -49,6 +49,11 @@ test('Stable summary IDs cover every slot, talent, alternate form and auxiliary 
 test('Reject unbound literals, misspelled modules, unsafe or unreachable alternatives and partial summaries', () => {
     for (const [id, edit, reason] of [
         ['chen', d => d.skills[0].desc += '冷却4秒。', /Bind literal/],
+        ['jian', d => d.skills[1].desc = '射程{{entry.range}}码', /Use 单位/],
+        ['jian', d => d.skills[0].desc = '{{entry.rangeBonus|yards}}单位', /Use 单位/],
+        ['jian', d => d.skills[1].desc = '突进{{entry.dashDistance}}', /Expected 单位/],
+        ['jian', d => d.skills[1].desc = '路径宽{{modules.targeting.width}}单位单位', /Expected 单位/],
+        ['eyja', d => d.skills[2].descVariants[0].desc = '半径{{entry.radius}}', /Expected 单位/],
         ['chen', d => d.skills[0].desc += '消耗２点。', /Bind literal/],
         ['silence2', d => d.skills[0].desc = '{{entry.autoHeal|if:启用:等待5秒}}', /Bind literal/],
         ['chen', d => d.skills[0].desc = '{{modules.wrong.manaCost}}', /Missing reference/],
@@ -61,6 +66,56 @@ test('Reject unbound literals, misspelled modules, unsafe or unreachable alterna
         ['chen', d => d.summary.pop(), /Incomplete summary/],
         ['chen', d => d.summary[0] = d.summary[1], /Expected one stable ID/],
     ]) assert.throws(() => compile(id, edit), reason);
+});
+
+test('Equipment, Hex cards and the in-game bulletin use the same length unit as operators', () => {
+    const read = name => fs.readFileSync(path.resolve(__dirname, '../../unity/Assets', name), 'utf8');
+    const client = JSON.parse(read('Resources/Match/Config.bytes'));
+    const hex = JSON.parse(read('Resources/Hex254/catalog.json')).cards;
+    const archive = read('Scripts/Frontend/Notices/BalanceArchive.cs');
+    const payload = archive.match(/string Payload = @"(.*)";/)[1].replaceAll('""', '"');
+    assert(archive.includes(require('node:crypto').createHash('sha256').update(payload).digest('hex')));
+    const card = id => hex.find(c => c.id === id).rules.join(' ');
+    assert.match(card('C03'), /半径3单位/);
+    assert.match(card('C05'), /不超过10单位/);
+    for (const { id, desc, effects160 } of config.items) {
+        const item = client.items.find(c => c.id === id);
+        assert.equal(item.desc, desc, id);
+        assert.equal(item.effects160?.text, effects160?.text, id);
+    }
+    assert.match(client.items.find(item => item.id === 'arena_3152').desc, /冲刺至多4\.5单位/);
+    for (const text of [JSON.stringify(hex), payload, ...client.items.map(item => item.desc)])
+        assert.doesNotMatch(text, /\d\s*(?:码|米|世界单位|单位单位)|(?:半径|射程|距离上限|最远|宽)\s*\d+(?:\.\d+)?(?![\d./]|\s*单位)/);
+});
+
+test('Jian keeps separate lock, dash and blink lengths with display-only rounding', () => {
+    const [q, e, r] = config.heroes.jian.skills;
+    assert.match(q.desc, /射程增加5\.33单位/);
+    assert.match(e.desc, /自动锁定14\.67单位内.*最远14\.67单位.*宽2\.2单位/);
+    assert.match(r.desc, /闪烁最多21\.33单位/);
+    const next = compile('jian', d => {
+        d.skills[1].modules.targeting.castRange = 11.456;
+        d.skills[1].modules.movement.dashDistance = 7.125;
+        d.skills[2].modules.targeting.castRange = 19.6875;
+    });
+    assert.equal(next.skills[1].range, 11.456);
+    assert.equal(next.skills[1].dashDistance, 7.125);
+    assert.equal(next.skills[2].effectiveRange, 19.6875);
+    assert.match(next.skills[1].desc, /锁定11\.46单位内.*最远7\.13单位/);
+    assert.match(next.skills[2].desc, /闪烁最多19\.69单位/);
+    assert(next.desc.includes(next.skills[1].desc));
+    assert.deepEqual(compile('jian').desc, config.heroes.jian.desc);
+});
+
+test('Lengths exclude percentages, timing, angles and unrelated steps', () => {
+    const length = compileOperator.isDistanceField;
+    for (const ref of ['base.range', 'modules.targeting.width', 'entry.visionRadius',
+        'entry.rangeBonus', 'entry.spear.maxRange', 'entry.hitTolerance', 'entry.order.guards.pivotThreshold', 'formRanges.guard'])
+        assert.equal(length('amiya', ref), true, ref);
+    assert.equal(length('skadi', 'owner.mechanics210.e.final.step'), true);
+    for (const ref of ['entry.summonRangeRatio', 'entry.edgeBodyRadiusRatio', 'entry.shotGap',
+        'entry.angleDegrees', 'owner.mechanics149w.passive.step', 'entry.speed'])
+        assert.equal(length('ceobe', ref), false, ref);
 });
 
 test('Arithmetic uses actual curves and valid zeros and rejects invalid divisions', () => {

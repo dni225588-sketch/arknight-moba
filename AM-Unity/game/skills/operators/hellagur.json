@@ -34,7 +34,7 @@
       "name": "新月",
       "kind": "hellagurQ250",
       "aggro170": "direction",
-      "desc": "普通攻击累计命中{{entry.triggerHits}}次后，下一次普通攻击改为{{entry.tickCount}}段斩击，每段造成{{entry.baseDamage}}（+{{entry.activeAdRatio|percent}}攻击力，+自身已损失生命值的{{entry.sourceMissingHealthRatio|percent}}）物理伤害。各段共享暴击判定，暴击时基础伤害与攻击力加成乘以{{entry.criticalMultiplier}}，每段以{{entry.onHitRatio|percent}}效能触发攻击特效。主动施放时以每秒{{entry.speed}}单位的速度向前冲锋至多{{entry.dashRange}}单位，对长{{entry.range}}、宽{{entry.width}}的路径内的敌人各造成与未暴击的单段斩击相同的伤害。冲锋受墙体阻挡，每次冲锋命中只积累一次普通攻击计数，主目标触发全额攻击特效。冷却时间{{entry.cdRanks250}}秒。",
+      "desc": "普通攻击累计命中{{entry.triggerHits}}次后，下一次普通攻击改为{{entry.tickCount}}段斩击，每段造成{{entry.baseDamage}}（+{{entry.activeAdRatio|percent}}攻击力，+自身已损失生命值的{{entry.sourceMissingHealthRatio|percent}}）物理伤害。各段共享暴击判定，暴击时基础伤害与攻击力加成乘以{{entry.criticalMultiplier}}，每段以{{entry.onHitRatio|percent}}效能触发攻击特效。主动施放时以每秒{{entry.speed}}单位的速度向前冲锋至多{{entry.dashRange}}单位，对长{{entry.range}}单位、宽{{entry.width}}单位的路径内的敌人各造成与未暴击的单段斩击相同的伤害。冲锋受墙体阻挡，每次冲锋命中只积累一次普通攻击计数，主目标触发全额攻击特效。冷却时间{{entry.cdRanks250}}秒。",
       "modules": {
         "display": {
           "color": "#efbb72"
@@ -160,7 +160,7 @@
       "name": "满月",
       "kind": "hellagurR250",
       "aggro170": "direction",
-      "desc": "获得额外的新月强化普通攻击。前摇{{entry.windup}}秒，随攻击速度提高缩短至最低{{entry.minWindup}}秒。随后对前方长{{entry.range}}、宽{{entry.width}}的直线区域连续斩击，每段间隔{{entry.interval}}秒，造成{{entry.baseDamage}}（+{{entry.activeAdRatio|percent}}攻击力，+目标已损失生命值的{{entry.targetMissingHealthRatio|percent}}）物理伤害。每段独立判定暴击，暴击时基础伤害与攻击力加成乘以{{entry.criticalMultiplier}}，主目标承受{{entry.onHitRatio|percent}}效能的攻击特效。按近{{entry.peakDuration}}秒内自身已损失生命值比例的最高值计算，每损失{{entry.lossStep|percent}}最大生命值追加斩击，最多{{entry.maxHits}}段。连斩期间移动速度降低{{entry.moveSpeedMultiplier|reduction}}。冷却时间{{entry.cdRanks250}}秒。",
+      "desc": "获得额外的新月强化普通攻击。前摇{{entry.windup}}秒，随攻击速度提高缩短至最低{{entry.minWindup}}秒。随后对前方长{{entry.range}}单位、宽{{entry.width}}单位的直线区域连续斩击，每段间隔{{entry.interval}}秒，造成{{entry.baseDamage}}（+{{entry.activeAdRatio|percent}}攻击力，+目标已损失生命值的{{entry.targetMissingHealthRatio|percent}}）物理伤害。每段独立判定暴击，暴击时基础伤害与攻击力加成乘以{{entry.criticalMultiplier}}，主目标承受{{entry.onHitRatio|percent}}效能的攻击特效。按近{{entry.peakDuration}}秒内自身已损失生命值比例的最高值计算，每损失{{entry.lossStep|percent}}最大生命值追加斩击，最多{{entry.maxHits}}段。连斩期间移动速度降低{{entry.moveSpeedMultiplier|reduction}}。冷却时间{{entry.cdRanks250}}秒。",
       "modules": {
         "display": {
           "color": "#efbb72"

@@ -34,7 +34,7 @@
       "label": "Q",
       "name": "纯粹的武力",
       "kind": "buff",
-      "desc": "强化{{entry.duration}}秒内下一次有效命中非建筑敌人的普通攻击，普通攻击射程增加{{entry.rangeBonus|yards}}码（{{entry.rangeBonus|round2}}单位），横扫目标方向{{entry.angle}}°的扇形区域。将普通攻击伤害加上{{entry.baseDamage}}（+{{entry.attackDamageRatio|percent}}攻击力）后，对主目标和横扫目标各造成合计值{{entry.sweepMultiplier|percent}}的物理伤害。主目标受到暴击时，横扫也会暴击并触发战栗。\n命中使目标减速，减速幅度为{{entry.slow|percent}}加上当前暴击率的{{entry.critSlow|percent}}，持续{{entry.slowDuration}}秒。最高{{entry.maxLevel}}级。消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
+      "desc": "强化{{entry.duration}}秒内下一次有效命中非建筑敌人的普通攻击，普通攻击射程增加{{entry.rangeBonus|round2}}单位，横扫目标方向{{entry.angle}}°的扇形区域。将普通攻击伤害加上{{entry.baseDamage}}（+{{entry.attackDamageRatio|percent}}攻击力）后，对主目标和横扫目标各造成合计值{{entry.sweepMultiplier|percent}}的物理伤害。主目标受到暴击时，横扫也会暴击并触发战栗。\n命中使目标减速，减速幅度为{{entry.slow|percent}}加上当前暴击率的{{entry.critSlow|percent}}，持续{{entry.slowDuration}}秒。最高{{entry.maxLevel}}级。消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
       "maxLevel": 5,
       "modules": {
         "display": {
@@ -95,7 +95,7 @@
       "label": "E",
       "name": "无声的嘲笑",
       "kind": "target",
-      "desc": "自动锁定{{entry.range|yards}}码内最近的可见非建筑敌人，优先选择干员。向目标身后{{entry.behindDistance}}单位处突进，最远{{entry.dashDistance|yards}}码（{{entry.dashDistance|round2}}单位），无法穿墙。沿宽{{entry.width}}的路径（另计目标体型）斩击{{entry.pathHits}}次，抵达目标身边时在终点半径{{entry.endRadius}}内追加斩击。\n每段造成{{entry.baseDamage}}（+{{entry.attackDamageRatio|percent}}攻击力）物理伤害，必定暴击，并叠加{{entry.shiverDuration}}秒战栗。每次施放对各目标独立计数，首次命中造成全额伤害，后续命中仅造成{{entry.repeatDamageMultiplier|percent}}伤害。\n初始有{{entry.initialCharges}}次充能，最多储存{{entry.charges}}次。每次施放消耗一次充能，任意一段命中敌方干员即返还本次充能。耗尽后进入冷却，{{entry.cd|cooldowns}}秒后恢复{{entry.rechargeAmount}}次充能。最高{{entry.maxLevel}}级，每次施放消耗{{entry.mana}}点法力值，施放间隔至少{{entry.castInterval}}秒。",
+      "desc": "自动锁定{{entry.range|round2}}单位内最近的可见非建筑敌人，优先选择干员。向目标身后{{entry.behindDistance}}单位处突进，最远{{entry.dashDistance|round2}}单位，无法穿墙。沿宽{{entry.width}}单位的路径（另计目标体型）斩击{{entry.pathHits}}次，抵达目标身边时在终点半径{{entry.endRadius}}单位内追加斩击。\n每段造成{{entry.baseDamage}}（+{{entry.attackDamageRatio|percent}}攻击力）物理伤害，必定暴击，并叠加{{entry.shiverDuration}}秒战栗。每次施放对各目标独立计数，首次命中造成全额伤害，后续命中仅造成{{entry.repeatDamageMultiplier|percent}}伤害。\n初始有{{entry.initialCharges}}次充能，最多储存{{entry.charges}}次。每次施放消耗一次充能，任意一段命中敌方干员即返还本次充能。耗尽后进入冷却，{{entry.cd|cooldowns}}秒后恢复{{entry.rechargeAmount}}次充能。最高{{entry.maxLevel}}级，每次施放消耗{{entry.mana}}点法力值，施放间隔至少{{entry.castInterval}}秒。",
       "maxLevel": 5,
       "modules": {
         "display": {
@@ -157,7 +157,7 @@
       "label": "R",
       "name": "归于宁静",
       "kind": "point",
-      "desc": "向指定方向闪烁最多{{entry.effectiveRange|yards}}码（{{entry.effectiveRange|round2}}单位），自身在{{entry.untargetableDuration}}秒内不可选中，免疫伤害和控制。动作锁定{{entry.lockDuration}}秒，期间无法移动、普通攻击或施放技能。锁定结束后，若自身仍存活，在宽{{entry.width}}的路径上（另计目标体型）引爆{{entry.hitCount}}道斩击。\n每道对非建筑敌人造成{{entry.baseDamage}}（+{{entry.attackDamageRatio|percent}}攻击力）物理伤害，并叠加{{entry.shiverDuration}}秒战栗。每次施放对各目标独立计数，首次命中造成全额伤害，后续命中仅造成{{entry.repeatDamageMultiplier|percent}}伤害。\n首次施放消耗{{entry.mana}}点法力值并立即进入冷却，冷却时间{{entry.cooldowns}}秒。之后{{entry.recastWindow}}秒内最多可免费再次施放{{entry.recastCount}}次，再次施放不延长时限。",
+      "desc": "向指定方向闪烁最多{{entry.effectiveRange|round2}}单位，自身在{{entry.untargetableDuration}}秒内不可选中，免疫伤害和控制。动作锁定{{entry.lockDuration}}秒，期间无法移动、普通攻击或施放技能。锁定结束后，若自身仍存活，在宽{{entry.width}}单位的路径上（另计目标体型）引爆{{entry.hitCount}}道斩击。\n每道对非建筑敌人造成{{entry.baseDamage}}（+{{entry.attackDamageRatio|percent}}攻击力）物理伤害，并叠加{{entry.shiverDuration}}秒战栗。每次施放对各目标独立计数，首次命中造成全额伤害，后续命中仅造成{{entry.repeatDamageMultiplier|percent}}伤害。\n首次施放消耗{{entry.mana}}点法力值并立即进入冷却，冷却时间{{entry.cooldowns}}秒。之后{{entry.recastWindow}}秒内最多可免费再次施放{{entry.recastCount}}次，再次施放不延长时限。",
       "maxLevel": 3,
       "modules": {
         "display": {

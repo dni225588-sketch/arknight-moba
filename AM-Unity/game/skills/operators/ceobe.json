@@ -46,7 +46,7 @@
       "label": "Q",
       "name": "很冰的斧",
       "kind": "line",
-      "desc": "向指定方向投出宽{{owner.mechanics149w.q.width}}、射程{{owner.mechanics149w.q.range}}的冰斧，飞行速度为每秒{{owner.mechanics149w.q.speed}}单位，两侧各有{{owner.mechanics149w.q.hitPadding}}单位命中容差。对首个命中的非建筑敌人造成{{owner.mechanics149w.q.base}}{{owner.mechanics149w.q.ad|percent|nonzero:（+:攻击力）}}（+{{owner.mechanics149w.q.ap|percent}}源石技艺强度）源石技艺伤害，并使其减速{{owner.mechanics149w.q.slow|percent}}，持续{{owner.mechanics149w.q.slowDuration}}秒。命中敌方干员后在命中位置留下冰斧，持续{{owner.mechanics149w.q.axeDuration}}秒。经过{{owner.mechanics149w.q.pickupDelay}}秒后，自身进入冰斧半径{{owner.mechanics149w.q.pickupRadius}}内即可拾取并立即刷新Q，敌人无法拾取。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics149w.q.cd}}秒。",
+      "desc": "向指定方向投出宽{{owner.mechanics149w.q.width}}单位、射程{{owner.mechanics149w.q.range}}单位的冰斧，飞行速度为每秒{{owner.mechanics149w.q.speed}}单位，两侧各有{{owner.mechanics149w.q.hitPadding}}单位命中容差。对首个命中的非建筑敌人造成{{owner.mechanics149w.q.base}}{{owner.mechanics149w.q.ad|percent|nonzero:（+:攻击力）}}（+{{owner.mechanics149w.q.ap|percent}}源石技艺强度）源石技艺伤害，并使其减速{{owner.mechanics149w.q.slow|percent}}，持续{{owner.mechanics149w.q.slowDuration}}秒。命中敌方干员后在命中位置留下冰斧，持续{{owner.mechanics149w.q.axeDuration}}秒。经过{{owner.mechanics149w.q.pickupDelay}}秒后，自身进入冰斧半径{{owner.mechanics149w.q.pickupRadius}}单位内即可拾取并立即刷新Q，敌人无法拾取。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics149w.q.cd}}秒。",
       "aggro170": "direction",
       "modules": {
         "targeting": {
@@ -180,7 +180,7 @@
       "label": "R",
       "name": "很重的枪",
       "kind": "line",
-      "desc": "前摇{{owner.mechanics149w.r.windup}}秒后向指定方向投出宽{{owner.mechanics149w.r.width}}的长枪，飞行速度为每秒{{owner.mechanics149w.r.speed}}单位，两侧各有{{owner.mechanics149w.r.hitPadding}}单位命中容差。射程取{{owner.mechanics149w.r.range}}单位与地图对角线长度加{{owner.mechanics149w.r.mapPadding}}单位中的较大值。长枪穿过小兵、野怪、建筑和墙体，只命中首名敌方干员，造成{{owner.mechanics149w.r.base}}（+{{owner.mechanics149w.r.ad|percent}}攻击力，+{{owner.mechanics149w.r.ap|percent}}源石技艺强度）物理伤害。若目标仍存活，追加相当于其命中前已损失生命值{{owner.mechanics149w.r.missingHp|percent}}的真实伤害。前摇期间阵亡或眩晕会打断施放，不返还消耗或冷却时间。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics149w.r.cd}}秒。",
+      "desc": "前摇{{owner.mechanics149w.r.windup}}秒后向指定方向投出宽{{owner.mechanics149w.r.width}}单位的长枪，飞行速度为每秒{{owner.mechanics149w.r.speed}}单位，两侧各有{{owner.mechanics149w.r.hitPadding}}单位命中容差。射程取{{owner.mechanics149w.r.range}}单位与地图对角线长度加{{owner.mechanics149w.r.mapPadding}}单位中的较大值。长枪穿过小兵、野怪、建筑和墙体，只命中首名敌方干员，造成{{owner.mechanics149w.r.base}}（+{{owner.mechanics149w.r.ad|percent}}攻击力，+{{owner.mechanics149w.r.ap|percent}}源石技艺强度）物理伤害。若目标仍存活，追加相当于其命中前已损失生命值{{owner.mechanics149w.r.missingHp|percent}}的真实伤害。前摇期间阵亡或眩晕会打断施放，不返还消耗或冷却时间。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics149w.r.cd}}秒。",
       "aggro170": "direction",
       "modules": {
         "timing": {

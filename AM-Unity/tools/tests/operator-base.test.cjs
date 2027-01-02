@@ -68,7 +68,7 @@ test('Basic attack range projects into stance and form rules, leaving independen
     const typhon = tune('typhon');
     assert.equal(typhon.skills[0].nearRange, 17);
     assert.deepEqual(typhon.skills[0].farRange, config.heroes.typhon.skills[0].farRange);
-    assert.match(typhon.skills[0].desc, /射程17/);
+    assert.match(typhon.skills[0].desc, /射程17单位/);
     const mon = tune('mon3tr');
     assert.equal(mon.mechanics170.medicalRange, 17);
     assert.equal(mon.mechanics170.meltdownRange, config.heroes.mon3tr.mechanics170.meltdownRange);

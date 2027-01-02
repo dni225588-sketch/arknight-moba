@@ -109,7 +109,7 @@
       "label": "E",
       "name": "Skill_2_Begin",
       "kind": "zle",
-      "desc": "消耗自身当前生命值的{{owner.mechanicsE154.hpCost|percent}}，获得相当于自身最大生命值{{owner.mechanicsE154.shieldRatios|percent}}的护盾，攻击力提高{{owner.mechanicsE154.attackBonuses|percent}}，持续{{owner.mechanicsE154.duration}}秒。期间普通攻击命中主目标后，还会对其周围半径{{owner.mechanicsE154.splashRadius}}内的敌人造成相同的物理伤害，优先命中最近的敌人。每次攻击最多命中{{owner.mechanicsE154.maxTargets}}个目标，包含主目标。强化期间，命中建筑主目标也可触发回复和充能判定。命中非建筑主目标时，若首次判定未触发，且仍在充能并满足触发间隔，会再判定一次。每次普通攻击只回复一次生命值。消耗{{entry.mana}}点法力值，冷却时间{{entry.cd|cooldowns}}秒。",
+      "desc": "消耗自身当前生命值的{{owner.mechanicsE154.hpCost|percent}}，获得相当于自身最大生命值{{owner.mechanicsE154.shieldRatios|percent}}的护盾，攻击力提高{{owner.mechanicsE154.attackBonuses|percent}}，持续{{owner.mechanicsE154.duration}}秒。期间普通攻击命中主目标后，还会对其周围半径{{owner.mechanicsE154.splashRadius}}单位内的敌人造成相同的物理伤害，优先命中最近的敌人。每次攻击最多命中{{owner.mechanicsE154.maxTargets}}个目标，包含主目标。强化期间，命中建筑主目标也可触发回复和充能判定。命中非建筑主目标时，若首次判定未触发，且仍在充能并满足触发间隔，会再判定一次。每次普通攻击只回复一次生命值。消耗{{entry.mana}}点法力值，冷却时间{{entry.cd|cooldowns}}秒。",
       "aggro170": "basicBuff",
       "modules": {
         "timing": {
@@ -141,7 +141,7 @@
       "label": "R",
       "name": "Skill_3",
       "kind": "zlr",
-      "desc": "施放后{{entry.sequence.duration}}秒内，受到的物理伤害和源石技艺伤害降低{{entry.damageReduction|percent}}。前摇{{entry.sequence.windup}}秒后连续斩击{{entry.sequence.tickCount}}段，间隔{{entry.sequence.interval}}秒，末段分配的伤害为其他各段的{{entry.finalWeight}}倍。每段重新判定目标。前方半径{{entry.range}}、夹角{{entry.angle}}°的扇形区域内的敌人全段合计受到施放时攻击力{{entry.coneAdRatio|ranks:entry.coneAdGrowth|percent}}的物理伤害。周围半径{{entry.auraRadius}}内、扇形区域外的可见敌方干员全段合计受到施放时攻击力{{entry.outerAdRatio|ranks:entry.outerAdGrowth|percent}}的物理伤害。消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
+      "desc": "施放后{{entry.sequence.duration}}秒内，受到的物理伤害和源石技艺伤害降低{{entry.damageReduction|percent}}。前摇{{entry.sequence.windup}}秒后连续斩击{{entry.sequence.tickCount}}段，间隔{{entry.sequence.interval}}秒，末段分配的伤害为其他各段的{{entry.finalWeight}}倍。每段重新判定目标。前方半径{{entry.range}}单位、夹角{{entry.angle}}°的扇形区域内的敌人全段合计受到施放时攻击力{{entry.coneAdRatio|ranks:entry.coneAdGrowth|percent}}的物理伤害。周围半径{{entry.auraRadius}}单位内、扇形区域外的可见敌方干员全段合计受到施放时攻击力{{entry.outerAdRatio|ranks:entry.outerAdGrowth|percent}}的物理伤害。消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
       "aggro170": "area",
       "modules": {
         "timing": {

@@ -114,7 +114,7 @@
       "label": "E",
       "kind": "lee2091",
       "name": "瞒天过海",
-      "desc": "消失{{entry.blinkDuration}}秒，期间免疫伤害。随后在{{entry.range}}单位内的指定位置现身，使半径{{entry.radius}}内的敌人眩晕{{entry.stunDuration}}秒并击退{{entry.knockbackDistance}}单位，立即引爆其身上的黄符。位移本身不造成伤害。\n消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
+      "desc": "消失{{entry.blinkDuration}}秒，期间免疫伤害。随后在{{entry.range}}单位内的指定位置现身，使半径{{entry.radius}}单位内的敌人眩晕{{entry.stunDuration}}秒并击退{{entry.knockbackDistance}}单位，立即引爆其身上的黄符。位移本身不造成伤害。\n消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
       "modules": {
         "timing": {
           "cooldowns": [
@@ -156,7 +156,7 @@
       "label": "R",
       "kind": "lee2092",
       "name": "贵客盈门",
-      "desc": "选择{{entry.range}}单位内生命值低于其最大生命值的{{entry.targetHealthThreshold|percent}}的另一名友方干员，引导{{entry.channelDuration}}秒后传送至其身边，展开半径{{entry.radius}}的法阵，持续{{entry.duration}}秒。引导时无法移动或普通攻击，受到眩晕、击飞、压制、沉默或目标阵亡时中断。\n身处阵内时，普通攻击射程变为{{entry.attackRange}}，攻击时使阵内敌人眩晕{{entry.stunDuration}}秒并击退{{entry.knockbackDistance}}单位，触发间隔{{entry.knockbackInterval}}秒。在阵内引爆黄符时，可为目标重新贴符，触发间隔{{entry.retagInterval}}秒。首领免疫控制。\n消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
+      "desc": "选择{{entry.range}}单位内生命值低于其最大生命值的{{entry.targetHealthThreshold|percent}}的另一名友方干员，引导{{entry.channelDuration}}秒后传送至其身边，展开半径{{entry.radius}}单位的法阵，持续{{entry.duration}}秒。引导时无法移动或普通攻击，受到眩晕、击飞、压制、沉默或目标阵亡时中断。\n身处阵内时，普通攻击射程变为{{entry.attackRange}}单位，攻击时使阵内敌人眩晕{{entry.stunDuration}}秒并击退{{entry.knockbackDistance}}单位，触发间隔{{entry.knockbackInterval}}秒。在阵内引爆黄符时，可为目标重新贴符，触发间隔{{entry.retagInterval}}秒。首领免疫控制。\n消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
       "modules": {
         "timing": {
           "cooldowns": [

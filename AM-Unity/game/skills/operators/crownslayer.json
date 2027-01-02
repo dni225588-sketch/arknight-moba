@@ -112,7 +112,7 @@
       "name": "烟尘蔽目",
       "kind": "crownslayerQ250",
       "aggro170": "direction",
-      "desc": "隐身{{entry.hideDuration}}秒，移动速度提高{{entry.moveSpeedRatio|percent}}，持续{{entry.hasteDuration}}秒。{{entry.duration}}秒内，前{{entry.maxHits}}次普通攻击、「硝烟震爆」或「吞咽苦厄」命中时额外造成{{entry.baseDamage}}（+{{entry.bonusAdRatio|percent}}额外攻击力）物理伤害，强化普通攻击的攻击速度提高{{entry.attackSpeedMultiplier|minusOne|percent}}。\n再次施放免费收刀，对前方长{{entry.range}}、宽{{entry.width}}的直线区域造成{{entry.finisher.baseDamage}}（+{{entry.finisher.bonusAdRatio|percent}}额外攻击力）物理伤害。每消耗一次强化，追加{{entry.finisher.damagePerStack}}（+{{entry.finisher.adRatioPerStack|percent}}攻击力）物理伤害。后续目标受到{{entry.finisher.secondaryMultiplier|percent}}伤害。对首名敌方干员只施加一种控制，按已消耗的强化次数从少到多分别为{{entry.finisher.controls.0.slowRatio|percent}}减速{{entry.finisher.controls.0.duration}}秒、{{entry.finisher.controls.1.slowRatio|percent}}减速{{entry.finisher.controls.1.duration}}秒、定身{{entry.finisher.controls.2.duration}}秒或眩晕{{entry.finisher.controls.3.duration}}秒。收刀或强化自然结束后开始冷却，自然结束不造成收刀伤害。消耗{{entry.manaRanks250}}点法力值，冷却时间{{entry.cdRanks250}}秒。",
+      "desc": "隐身{{entry.hideDuration}}秒，移动速度提高{{entry.moveSpeedRatio|percent}}，持续{{entry.hasteDuration}}秒。{{entry.duration}}秒内，前{{entry.maxHits}}次普通攻击、「硝烟震爆」或「吞咽苦厄」命中时额外造成{{entry.baseDamage}}（+{{entry.bonusAdRatio|percent}}额外攻击力）物理伤害，强化普通攻击的攻击速度提高{{entry.attackSpeedMultiplier|minusOne|percent}}。\n再次施放免费收刀，对前方长{{entry.range}}单位、宽{{entry.width}}单位的直线区域造成{{entry.finisher.baseDamage}}（+{{entry.finisher.bonusAdRatio|percent}}额外攻击力）物理伤害。每消耗一次强化，追加{{entry.finisher.damagePerStack}}（+{{entry.finisher.adRatioPerStack|percent}}攻击力）物理伤害。后续目标受到{{entry.finisher.secondaryMultiplier|percent}}伤害。对首名敌方干员只施加一种控制，按已消耗的强化次数从少到多分别为{{entry.finisher.controls.0.slowRatio|percent}}减速{{entry.finisher.controls.0.duration}}秒、{{entry.finisher.controls.1.slowRatio|percent}}减速{{entry.finisher.controls.1.duration}}秒、定身{{entry.finisher.controls.2.duration}}秒或眩晕{{entry.finisher.controls.3.duration}}秒。收刀或强化自然结束后开始冷却，自然结束不造成收刀伤害。消耗{{entry.manaRanks250}}点法力值，冷却时间{{entry.cdRanks250}}秒。",
       "modules": {
         "display": {
           "color": "#cb819a"
@@ -231,7 +231,7 @@
       "name": "硝烟震爆",
       "kind": "crownslayerW250",
       "aggro170": "direction",
-      "desc": "跃向{{entry.range}}单位内的指定地点，对落点半径{{entry.radius}}内的敌人造成{{entry.activeAdRatio|percent}}攻击力（+{{entry.jumpBonusAdRatio|percent}}额外攻击力）物理伤害。对小兵以{{entry.minionOnHitRatio|percent}}效能触发攻击特效，对其他目标以{{entry.onHitRatio|percent}}效能触发。仅首个有效命中消耗一次「烟尘蔽目」强化，优先选择最近的干员。途中被打断则不造成伤害。脱离所有敌方干员视野时，若该技能正在冷却，立即刷新一次。自上次刷新和最后一次与敌方干员互相造成有效伤害起均已过去{{entry.refreshDelay}}秒后，恢复刷新资格。消耗{{entry.mana}}点法力值，冷却时间{{entry.cdRanks250}}秒。",
+      "desc": "跃向{{entry.range}}单位内的指定地点，对落点半径{{entry.radius}}单位内的敌人造成{{entry.activeAdRatio|percent}}攻击力（+{{entry.jumpBonusAdRatio|percent}}额外攻击力）物理伤害。对小兵以{{entry.minionOnHitRatio|percent}}效能触发攻击特效，对其他目标以{{entry.onHitRatio|percent}}效能触发。仅首个有效命中消耗一次「烟尘蔽目」强化，优先选择最近的干员。途中被打断则不造成伤害。脱离所有敌方干员视野时，若该技能正在冷却，立即刷新一次。自上次刷新和最后一次与敌方干员互相造成有效伤害起均已过去{{entry.refreshDelay}}秒后，恢复刷新资格。消耗{{entry.mana}}点法力值，冷却时间{{entry.cdRanks250}}秒。",
       "modules": {
         "display": {
           "color": "#cb819a"
@@ -292,7 +292,7 @@
       "name": "烽烟行刑场",
       "kind": "crownslayerR250",
       "aggro170": "direction",
-      "desc": "消耗{{entry.mana}}点法力值和{{entry.healthCostRatio|percent}}当前生命值，{{entry.windup}}秒后在脚下展开半径{{entry.range}}的烟幕，持续{{entry.duration}}秒。每{{entry.interval}}秒消耗{{entry.healthCostPerTick|percent}}当前生命值。烟幕提供视野。在烟幕内隐身，仍可被反隐效果发现，造成伤害后显形{{entry.exposureDuration}}秒。\n再次施放引爆烟幕，造成{{entry.baseDamage}}（+{{entry.activeApRatio|percent}}源石技艺强度）源石技艺伤害，使敌方干员失明{{entry.blindDuration}}秒。若在草丛中施放后离开草丛，再次施放时只将烟幕移至脚下，下一次施放才引爆。自然结束时不会引爆。冷却时间{{entry.cdRanks250}}秒。",
+      "desc": "消耗{{entry.mana}}点法力值和{{entry.healthCostRatio|percent}}当前生命值，{{entry.windup}}秒后在脚下展开半径{{entry.range}}单位的烟幕，持续{{entry.duration}}秒。每{{entry.interval}}秒消耗{{entry.healthCostPerTick|percent}}当前生命值。烟幕提供视野。在烟幕内隐身，仍可被反隐效果发现，造成伤害后显形{{entry.exposureDuration}}秒。\n再次施放引爆烟幕，造成{{entry.baseDamage}}（+{{entry.activeApRatio|percent}}源石技艺强度）源石技艺伤害，使敌方干员失明{{entry.blindDuration}}秒。若在草丛中施放后离开草丛，再次施放时只将烟幕移至脚下，下一次施放才引爆。自然结束时不会引爆。冷却时间{{entry.cdRanks250}}秒。",
       "modules": {
         "display": {
           "color": "#cb819a"

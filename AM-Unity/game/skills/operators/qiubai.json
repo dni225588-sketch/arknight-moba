@@ -34,7 +34,7 @@
       "name": "留羽",
       "kind": "qiubaiQ250",
       "aggro170": "direction",
-      "desc": "剑气贯穿长{{entry.range}}、宽{{entry.width}}的直线区域，对沿途敌人造成{{entry.baseDamage}}（+{{entry.activeAdRatio|percent}}攻击力，+{{entry.activeApRatio|percent}}源石技艺强度）源石技艺伤害。定身首个命中的敌人{{entry.rootDuration}}秒，并回复{{entry.manaRefund}}点法力值。前{{entry.markTargets}}个命中的敌人获得落英印记。\n消耗{{entry.mana}}点法力值，冷却时间{{entry.cdRanks250}}秒。",
+      "desc": "剑气贯穿长{{entry.range}}单位、宽{{entry.width}}单位的直线区域，对沿途敌人造成{{entry.baseDamage}}（+{{entry.activeAdRatio|percent}}攻击力，+{{entry.activeApRatio|percent}}源石技艺强度）源石技艺伤害。定身首个命中的敌人{{entry.rootDuration}}秒，并回复{{entry.manaRefund}}点法力值。前{{entry.markTargets}}个命中的敌人获得落英印记。\n消耗{{entry.mana}}点法力值，冷却时间{{entry.cdRanks250}}秒。",
       "modules": {
         "display": {
           "color": "#83d9fa"
@@ -92,7 +92,7 @@
       "name": "承影",
       "kind": "qiubaiE250",
       "aggro170": "target",
-      "desc": "锁定{{entry.range}}单位内可见的非建筑敌人，突进至目标身后{{entry.dashBeyond}}单位处。若被地形挡在目标身前，则无法命中。命中时造成{{entry.baseDamage}}（+{{entry.bonusAdRatio|percent}}额外攻击力，+{{entry.activeApRatio|percent}}源石技艺强度）物理伤害，非干员目标承受{{entry.nonHeroMultiplier|percent}}的伤害。\n每次命中留下持续{{entry.slashDuration}}秒的剑痕。若目标有自己的落英印记，消耗印记并重置承影的冷却时间。目标没有印记或剑痕达到{{entry.maxSlashes}}道时，立即归鞘并进入冷却。\n归鞘时连起所有剑痕，每道剑痕和通向下一道的连线为一组，宽{{entry.sheath.width}}。对命中的敌人造成{{entry.sheath.baseDamage}}（+{{entry.sheath.bonusAdRatio|percent}}额外攻击力）物理伤害，每多命中一组，伤害提高{{entry.sheath.bonusPerSlash|percent}}。末道剑痕（不含连线）对干员、首领、史诗野怪和最大生命值至少{{entry.sheath.minMonsterHealth}}点的营地野怪（鸭爵除外）额外造成目标已损失生命值{{entry.sheath.targetMissingHealthRatio|percent}}×剑痕总数的物理伤害，对野怪最多{{entry.sheath.monsterCap}}点。\n消耗{{entry.mana}}点法力值，冷却时间{{entry.cdRanks250}}秒。",
+      "desc": "锁定{{entry.range}}单位内可见的非建筑敌人，突进至目标身后{{entry.dashBeyond}}单位处。若被地形挡在目标身前，则无法命中。命中时造成{{entry.baseDamage}}（+{{entry.bonusAdRatio|percent}}额外攻击力，+{{entry.activeApRatio|percent}}源石技艺强度）物理伤害，非干员目标承受{{entry.nonHeroMultiplier|percent}}的伤害。\n每次命中留下持续{{entry.slashDuration}}秒的剑痕。若目标有自己的落英印记，消耗印记并重置承影的冷却时间。目标没有印记或剑痕达到{{entry.maxSlashes}}道时，立即归鞘并进入冷却。\n归鞘时连起所有剑痕，每道剑痕和通向下一道的连线为一组，宽{{entry.sheath.width}}单位。对命中的敌人造成{{entry.sheath.baseDamage}}（+{{entry.sheath.bonusAdRatio|percent}}额外攻击力）物理伤害，每多命中一组，伤害提高{{entry.sheath.bonusPerSlash|percent}}。末道剑痕（不含连线）对干员、首领、史诗野怪和最大生命值至少{{entry.sheath.minMonsterHealth}}点的营地野怪（鸭爵除外）额外造成目标已损失生命值{{entry.sheath.targetMissingHealthRatio|percent}}×剑痕总数的物理伤害，对野怪最多{{entry.sheath.monsterCap}}点。\n消耗{{entry.mana}}点法力值，冷却时间{{entry.cdRanks250}}秒。",
       "modules": {
         "display": {
           "color": "#83d9fa"
@@ -170,7 +170,7 @@
       "name": "问雪",
       "kind": "qiubaiR250",
       "aggro170": "direction",
-      "desc": "持续{{entry.duration}}秒，普通攻击射程至少为{{entry.range}}，移动速度提高{{entry.moveSpeedMultiplier|minusOne|percent}}，攻击速度加成在{{entry.rampDuration}}秒内从{{entry.attackSpeedRatio|percent}}提高至{{entry.maxAttackSpeedRatio|percent}}，攻击速度上限为每秒{{entry.attackSpeedCap}}次。期间承影归鞘后的基础冷却时间改为{{entry.sheathCooldown}}秒。\n下一次普通攻击对主目标及前方{{entry.opening.angle}}°的扇形区域内共至多{{entry.opening.maxTargets}}个敌人额外造成{{entry.opening.baseDamage}}（+{{entry.opening.bonusAdRatio|percent}}额外攻击力，+{{entry.opening.activeApRatio|percent}}源石技艺强度）源石技艺伤害。结束时对周围半径{{entry.finisher.radius}}内的敌人造成{{entry.finisher.baseDamage}}（+{{entry.finisher.bonusAdRatio|percent}}额外攻击力，+{{entry.finisher.activeApRatio|percent}}源石技艺强度）源石技艺伤害。强化攻击和结束时的伤害均施加落英印记。\n消耗{{entry.mana}}点法力值，冷却时间{{entry.cdRanks250}}秒。",
+      "desc": "持续{{entry.duration}}秒，普通攻击射程至少为{{entry.range}}单位，移动速度提高{{entry.moveSpeedMultiplier|minusOne|percent}}，攻击速度加成在{{entry.rampDuration}}秒内从{{entry.attackSpeedRatio|percent}}提高至{{entry.maxAttackSpeedRatio|percent}}，攻击速度上限为每秒{{entry.attackSpeedCap}}次。期间承影归鞘后的基础冷却时间改为{{entry.sheathCooldown}}秒。\n下一次普通攻击对主目标及前方{{entry.opening.angle}}°的扇形区域内共至多{{entry.opening.maxTargets}}个敌人额外造成{{entry.opening.baseDamage}}（+{{entry.opening.bonusAdRatio|percent}}额外攻击力，+{{entry.opening.activeApRatio|percent}}源石技艺强度）源石技艺伤害。结束时对周围半径{{entry.finisher.radius}}单位内的敌人造成{{entry.finisher.baseDamage}}（+{{entry.finisher.bonusAdRatio|percent}}额外攻击力，+{{entry.finisher.activeApRatio|percent}}源石技艺强度）源石技艺伤害。强化攻击和结束时的伤害均施加落英印记。\n消耗{{entry.mana}}点法力值，冷却时间{{entry.cdRanks250}}秒。",
       "modules": {
         "display": {
           "color": "#83d9fa"
@@ -250,7 +250,7 @@
       "name": "落英",
       "innate": true,
       "on": true,
-      "desc": "普通攻击每命中{{entry.triggerHits}}次，下一次普通攻击射程至少为{{entry.empoweredRange}}，额外造成{{entry.baseDamage}}（+{{entry.bonusAdRatio|percent}}额外攻击力，+{{entry.activeApRatio|percent}}源石技艺强度）源石技艺伤害，使目标减速{{entry.slowRatio|percent}}，持续{{entry.slowDuration}}秒，并施加持续{{entry.markDuration}}秒的落英印记。被动每强化一级，基础伤害增加{{entry.damagePerRank}}点，减速幅度增加{{entry.slowPerRank|points}}个百分点。\n学会承影后，普通攻击、留羽和问雪命中带有自己落英印记的敌人时，先消耗原印记并重置承影的冷却时间，再按本次攻击效果施加新印记。",
+      "desc": "普通攻击每命中{{entry.triggerHits}}次，下一次普通攻击射程至少为{{entry.empoweredRange}}单位，额外造成{{entry.baseDamage}}（+{{entry.bonusAdRatio|percent}}额外攻击力，+{{entry.activeApRatio|percent}}源石技艺强度）源石技艺伤害，使目标减速{{entry.slowRatio|percent}}，持续{{entry.slowDuration}}秒，并施加持续{{entry.markDuration}}秒的落英印记。被动每强化一级，基础伤害增加{{entry.damagePerRank}}点，减速幅度增加{{entry.slowPerRank|points}}个百分点。\n学会承影后，普通攻击、留羽和问雪命中带有自己落英印记的敌人时，先消耗原印记并重置承影的冷却时间，再按本次攻击效果施加新印记。",
       "modules": {
         "stacks": {
           "triggerHits": 4

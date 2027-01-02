@@ -33,10 +33,16 @@ function asset(key,stem){
  assets.push({stem,key,sha256:sha(b)});
  return stem;
 }
+// Normalize only the distance vocabulary of the frozen 2.5.4 card text.
+// Keep the original coordinate values, independent of legacy yard equivalents.
+function distanceText(text) {
+ return text.replace(/世界单位(?:（\d+码）)?/g,'单位')
+     .replace(/(半径|宽|距离上限)(\d+(?:\.\d+)?)(?![\d.]|单位)/g,'$1$2单位');
+}
 const list=cards.map(({id,name,category,rarity,description,rules,icon})=>{
  assert(core.includes('"id":"'+id+'","name":'+JSON.stringify(name)+',"category":"'+category+'","rarity":'+rarity),id);
  assert(description&&rules.length>0&&rarity>=1&&rarity<=6);
- return {id,name,category,rarity,description,rules,icon:asset(icon,'art_'+id)};
+ return {id,name,category,rarity,description:distanceText(description),rules:rules.map(distanceText),icon:asset(icon,'art_'+id)};
 });
 const styles=tiers.map(({tier,roman,weight,frame,badge,tv})=>({tier,roman,weight,frame:asset(frame.path,'tier_'+tier),badge:asset(badge.path,'badge_'+tier),tv:asset(tv?.path,'tv')}));
 store('catalog.json',Buffer.from(JSON.stringify({runtime,hash,cards:list,tiers:styles,assets},null,2)+'\n'));

@@ -131,7 +131,7 @@
       "label": "E",
       "name": "电流翻涌",
       "kind": "self",
-      "desc": "进入蓄电状态，持续{{owner.mechanics1516.e.duration}}秒。获得相当于自身最大生命值{{owner.mechanics1516.e.shield|percent}}的护盾，移动速度提高{{owner.mechanics1516.e.move|percent}}，源石技艺强度提高{{owner.mechanics1516.e.apBonus|percent}}。每{{owner.mechanics1516.e.tick}}秒对半径{{owner.mechanics1516.e.radius}}内的非建筑敌人造成{{owner.mechanics1516.e.base}}（+{{owner.mechanics1516.e.ap|percent}}源石技艺强度）源石技艺伤害。期间可以移动、普通攻击和施放其他技能。\n亲自击杀非建筑敌人（包括小兵、野怪和可被攻击的召唤物）时，立即刷新Q并重置蓄电状态及剩余护盾的持续时间，不补充护盾或叠加属性。消耗{{owner.mechanics1516.e.mana}}点法力值，状态结束后进入冷却，冷却时间{{owner.mechanics1516.e.cd}}秒。",
+      "desc": "进入蓄电状态，持续{{owner.mechanics1516.e.duration}}秒。获得相当于自身最大生命值{{owner.mechanics1516.e.shield|percent}}的护盾，移动速度提高{{owner.mechanics1516.e.move|percent}}，源石技艺强度提高{{owner.mechanics1516.e.apBonus|percent}}。每{{owner.mechanics1516.e.tick}}秒对半径{{owner.mechanics1516.e.radius}}单位内的非建筑敌人造成{{owner.mechanics1516.e.base}}（+{{owner.mechanics1516.e.ap|percent}}源石技艺强度）源石技艺伤害。期间可以移动、普通攻击和施放其他技能。\n亲自击杀非建筑敌人（包括小兵、野怪和可被攻击的召唤物）时，立即刷新Q并重置蓄电状态及剩余护盾的持续时间，不补充护盾或叠加属性。消耗{{owner.mechanics1516.e.mana}}点法力值，状态结束后进入冷却，冷却时间{{owner.mechanics1516.e.cd}}秒。",
       "aggro170": "area",
       "modules": {
         "damage": {
@@ -198,7 +198,7 @@
       "label": "R",
       "name": "澄净闪耀",
       "kind": "self",
-      "desc": "标记全图当前存活的所有敌方干员，无视距离和视野。{{owner.mechanics1516.r.delay}}秒后开始放电，共{{owner.mechanics1516.r.pulses}}轮，间隔{{owner.mechanics1516.r.interval}}秒。每轮对各标记目标当前位置半径{{owner.mechanics1516.r.radius}}内的非建筑敌人造成{{owner.mechanics1516.r.base}}（+{{owner.mechanics1516.r.ap|percent}}源石技艺强度）源石技艺伤害。同轮重叠范围不重复造成伤害，每个敌人在本次施放中仅首次有效命中时眩晕{{owner.mechanics1516.r.stun}}秒。\n标记不暴露视野外敌人的位置，目标阵亡后移除标记，澄闪阵亡时结束放电。消耗{{owner.mechanics1516.r.mana}}点法力值，冷却时间{{owner.mechanics1516.r.cd}}秒。",
+      "desc": "标记全图当前存活的所有敌方干员，无视距离和视野。{{owner.mechanics1516.r.delay}}秒后开始放电，共{{owner.mechanics1516.r.pulses}}轮，间隔{{owner.mechanics1516.r.interval}}秒。每轮对各标记目标当前位置半径{{owner.mechanics1516.r.radius}}单位内的非建筑敌人造成{{owner.mechanics1516.r.base}}（+{{owner.mechanics1516.r.ap|percent}}源石技艺强度）源石技艺伤害。同轮重叠范围不重复造成伤害，每个敌人在本次施放中仅首次有效命中时眩晕{{owner.mechanics1516.r.stun}}秒。\n标记不暴露视野外敌人的位置，目标阵亡后移除标记，澄闪阵亡时结束放电。消耗{{owner.mechanics1516.r.mana}}点法力值，冷却时间{{owner.mechanics1516.r.cd}}秒。",
       "aggro170": "globalArea",
       "modules": {
         "damage": {

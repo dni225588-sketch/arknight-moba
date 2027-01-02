@@ -71,7 +71,7 @@ test('Compile aliases, curves, description references and summary from a single 
     assert.equal(h.skills[0].range,7);
     assert.equal(h.mechanics152.q.range,7);
     assert.equal(h.mechanics152.q.base[0],1);
-    assert.match(h.skills[0].desc,/半径7、.*1\/100\/130\/160\/190.*消耗0点法力值，冷却时间0\/8\.5\/8\/7\.5\/7秒/);
+    assert.match(h.skills[0].desc,/半径7单位、.*1\/100\/130\/160\/190.*消耗0点法力值，冷却时间0\/8\.5\/8\/7\.5\/7秒/);
     assert.equal(h.desc[1],h.skills[0].desc);
     q.damage.baseDamage[0]=99;
     assert.equal(h.mechanics152.q.base[0],1);
@@ -224,9 +224,10 @@ test('Jian R keeps precise combat reach and the two-decimal client projection',(
     const d=definition('jian');
     const r=compileOperator(d,config.heroes.jian).skills[2];
     assert.equal(r.range,21.33);
-    assert.equal(r.effectiveRange,400/18.75);
+    assert.equal(r.effectiveRange,64/3);
     d.skills[2].modules.targeting.castRange=19.6875;
     const next=compileOperator(d,config.heroes.jian).skills[2];
     assert.equal(next.effectiveRange,19.6875);
     assert.equal(next.range,19.69);
+    assert.match(next.desc,/闪烁最多19\.69单位/);
 });

@@ -230,7 +230,7 @@ namespace AshLan
             float reach=kind=="farWard"?500:16;
             float sight=kind=="farWard"?9:12;
             IndicatorHint=hasPoint && !legal?"投影落点不可用，重新选择":
-                $"布眼距离 {reach:0}    视野 {sight:0}    "+(hasPoint?"确认落点":"选择落点");
+                $"布眼距离 {reach:0.##} 单位    视野 {sight:0.##} 单位    "+(hasPoint?"确认落点":"选择落点");
             BeginIndicator();
             try
             {

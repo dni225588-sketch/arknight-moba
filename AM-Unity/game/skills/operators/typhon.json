@@ -149,7 +149,7 @@
       "label": "R",
       "name": "Skill_3_Begin",
       "kind": "typr",
-      "desc": "锁定{{entry.range}}单位内的可见敌方干员并获得其视野，移动速度降低{{entry.moveSpeedMultiplier|reduction}}，无法普通攻击或施放其他技能。持续至多{{entry.duration}}秒，每{{entry.interval}}秒齐射{{entry.tickCount}}支重箭，最多{{entry.volleys}}轮。目标距离超过{{entry.followRange}}单位时暂停射击。每轮预警{{entry.windup}}秒后，每支重箭对落点半径{{entry.radius}}内的敌人造成{{entry.baseDamage}}（+{{entry.activeAdRatio|percent}}攻击力）物理伤害。每支对敌方干员的伤害按其已损失生命值比例的{{entry.missingHealthRatio|percent}}提高，最多提高{{entry.maxDamageBonus|percent}}。重箭无法暴击，可触发护甲穿透和生命偷取。猎物阵亡且仍有弹药时，在原地留下半径{{entry.markRadius}}的印记并获得范围内视野，沿用剩余时长和弹药，最多持续{{entry.markDuration}}秒。自身距印记不超过{{entry.range}}单位时，向圈内最靠近中心的敌方干员或史诗野怪齐射。消耗{{entry.mana}}点法力值，可再次施放提前结束，结束后进入冷却，冷却时间{{entry.cooldowns}}秒。",
+      "desc": "锁定{{entry.range}}单位内的可见敌方干员并获得其视野，移动速度降低{{entry.moveSpeedMultiplier|reduction}}，无法普通攻击或施放其他技能。持续至多{{entry.duration}}秒，每{{entry.interval}}秒齐射{{entry.tickCount}}支重箭，最多{{entry.volleys}}轮。目标距离超过{{entry.followRange}}单位时暂停射击。每轮预警{{entry.windup}}秒后，每支重箭对落点半径{{entry.radius}}单位内的敌人造成{{entry.baseDamage}}（+{{entry.activeAdRatio|percent}}攻击力）物理伤害。每支对敌方干员的伤害按其已损失生命值比例的{{entry.missingHealthRatio|percent}}提高，最多提高{{entry.maxDamageBonus|percent}}。重箭无法暴击，可触发护甲穿透和生命偷取。猎物阵亡且仍有弹药时，在原地留下半径{{entry.markRadius}}单位的印记并获得范围内视野，沿用剩余时长和弹药，最多持续{{entry.markDuration}}秒。自身距印记不超过{{entry.range}}单位时，向圈内最靠近中心的敌方干员或史诗野怪齐射。消耗{{entry.mana}}点法力值，可再次施放提前结束，结束后进入冷却，冷却时间{{entry.cooldowns}}秒。",
       "aggro170": "target",
       "modules": {
         "timing": {

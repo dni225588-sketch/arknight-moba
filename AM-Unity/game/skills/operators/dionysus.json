@@ -67,7 +67,7 @@
       "key": "KeyQ",
       "label": "Q · 暗夜回声",
       "name": "暗夜回声",
-      "desc": "最多手动发动{{owner.mechanics1511.qRounds}}轮。每轮沿固定方向发出{{owner.mechanics1511.qWavesPerRound}}道声波，间隔{{entry.interval}}秒，长度{{entry.range}}，宽度{{entry.width}}，两侧命中容差各{{entry.hitTolerance}}。每波基础伤害为{{entry.baseDamage}}（+{{entry.attackDamageRatio|percent}}技能强度）源石技艺伤害，各轮分别造成基础伤害的{{owner.mechanics1511.qRoundDamage|percent}}。每波命中积累{{entry.neuroGain}}点神经损伤，同一轮内重复命中同一名敌方干员时，使其定身{{entry.rootDuration}}秒。\n每轮消耗{{entry.mana}}点法力值。自身存活且首波命中敌方干员、尚有下一轮时，返还本轮消耗并清空冷却，阵亡后连段结束。冷却时间{{entry.cooldowns}}秒。",
+      "desc": "最多手动发动{{owner.mechanics1511.qRounds}}轮。每轮沿固定方向发出{{owner.mechanics1511.qWavesPerRound}}道声波，间隔{{entry.interval}}秒，长度{{entry.range}}单位，宽度{{entry.width}}单位，两侧命中容差各{{entry.hitTolerance}}单位。每波基础伤害为{{entry.baseDamage}}（+{{entry.attackDamageRatio|percent}}技能强度）源石技艺伤害，各轮分别造成基础伤害的{{owner.mechanics1511.qRoundDamage|percent}}。每波命中积累{{entry.neuroGain}}点神经损伤，同一轮内重复命中同一名敌方干员时，使其定身{{entry.rootDuration}}秒。\n每轮消耗{{entry.mana}}点法力值。自身存活且首波命中敌方干员、尚有下一轮时，返还本轮消耗并清空冷却，阵亡后连段结束。冷却时间{{entry.cooldowns}}秒。",
       "kind": "line",
       "aggro170": "direction",
       "modules": {
@@ -120,7 +120,7 @@
       "key": "KeyE",
       "label": "E · 群体性谵妄",
       "name": "群体性谵妄",
-      "desc": "在{{entry.range}}单位内放置诱饵，预警{{owner.mechanics1511.eTotalDuration|minus:owner.mechanics1511.eActiveDuration}}秒后生效，立即诱导半径{{entry.radius}}内的敌方干员向中心移动{{entry.charmDuration}}秒，受韧性影响时为{{entry.resistedCharmDuration}}秒。只在生效瞬间判定诱导，无需造成伤害，不能穿墙。\n区域生效{{owner.mechanics1511.eActiveDuration}}秒，每{{entry.interval}}秒造成{{entry.baseDamage}}（+{{entry.attackDamageRatio|percent}}技能强度）源石技艺伤害，积累{{entry.neuroGain}}点神经损伤并减速{{entry.slowRatio|percent}}，持续{{entry.slowDuration}}秒。末次伤害按剩余时间折算，神经损伤不折算。诱饵不提供视野，阵亡或再次施放时清除。消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
+      "desc": "在{{entry.range}}单位内放置诱饵，预警{{owner.mechanics1511.eTotalDuration|minus:owner.mechanics1511.eActiveDuration}}秒后生效，立即诱导半径{{entry.radius}}单位内的敌方干员向中心移动{{entry.charmDuration}}秒，受韧性影响时为{{entry.resistedCharmDuration}}秒。只在生效瞬间判定诱导，无需造成伤害，不能穿墙。\n区域生效{{owner.mechanics1511.eActiveDuration}}秒，每{{entry.interval}}秒造成{{entry.baseDamage}}（+{{entry.attackDamageRatio|percent}}技能强度）源石技艺伤害，积累{{entry.neuroGain}}点神经损伤并减速{{entry.slowRatio|percent}}，持续{{entry.slowDuration}}秒。末次伤害按剩余时间折算，神经损伤不折算。诱饵不提供视野，阵亡或再次施放时清除。消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
       "kind": "circle",
       "aggro170": "area",
       "modules": {
@@ -178,7 +178,7 @@
       "key": "KeyR",
       "label": "R · 空剧场",
       "name": "空剧场",
-      "desc": "在{{entry.range}}单位内指定位置，{{entry.windup}}秒后生成半径{{entry.radius}}的剧场，持续{{entry.duration}}秒。每{{entry.interval}}秒对区域内的敌人造成{{entry.baseDamage}}（+{{entry.attackDamageRatio|percent}}技能强度）源石技艺伤害，每次有效命中积累{{entry.neuroGain}}点神经损伤。爆发后，该目标在{{owner.talents.0.immunity}}秒内不再积累神经损伤。施法者阵亡时剧场消失。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics1511.rCd}}秒。",
+      "desc": "在{{entry.range}}单位内指定位置，{{entry.windup}}秒后生成半径{{entry.radius}}单位的剧场，持续{{entry.duration}}秒。每{{entry.interval}}秒对区域内的敌人造成{{entry.baseDamage}}（+{{entry.attackDamageRatio|percent}}技能强度）源石技艺伤害，每次有效命中积累{{entry.neuroGain}}点神经损伤。爆发后，该目标在{{owner.talents.0.immunity}}秒内不再积累神经损伤。施法者阵亡时剧场消失。消耗{{entry.mana}}点法力值，冷却时间{{owner.mechanics1511.rCd}}秒。",
       "kind": "circle",
       "aggro170": "area",
       "modules": {

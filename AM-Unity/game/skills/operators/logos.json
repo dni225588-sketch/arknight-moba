@@ -261,7 +261,7 @@
       "label": "R",
       "name": "延异视阈",
       "kind": "logosR195",
-      "desc": "向指定方向展开半径{{owner.mechanics195.r.range}}、夹角{{owner.mechanics195.r.angleDegrees}}°的扇形力场，随自身移动，朝向固定，持续{{owner.mechanics195.r.duration}}秒。期间停止普通攻击，每{{owner.mechanics195.r.interval}}秒对力场内最近的至多{{owner.mechanics195.r.maximumTargets}}名可见敌方干员各造成{{owner.mechanics195.r.base}}（+{{owner.mechanics195.r.ap|percent}}源石技艺强度）源石技艺伤害。\n力场内敌方飞行道具的速度降低{{owner.mechanics195.r.projectileSpeedMultiplier|reduction}}，结束时清除仍在力场内的敌方飞行道具。演化后，若命中的干员生命值低于其最大生命值的{{owner.mechanics195.r.evolvedExecuteRatio|percent}}，则将其处决。\n可再次施放结束，无法与提喻同时开启。消耗{{owner.mechanics195.r.mana}}点法力值，冷却时间{{owner.mechanics195.r.cd}}秒。",
+      "desc": "向指定方向展开半径{{owner.mechanics195.r.range}}单位、夹角{{owner.mechanics195.r.angleDegrees}}°的扇形力场，随自身移动，朝向固定，持续{{owner.mechanics195.r.duration}}秒。期间停止普通攻击，每{{owner.mechanics195.r.interval}}秒对力场内最近的至多{{owner.mechanics195.r.maximumTargets}}名可见敌方干员各造成{{owner.mechanics195.r.base}}（+{{owner.mechanics195.r.ap|percent}}源石技艺强度）源石技艺伤害。\n力场内敌方飞行道具的速度降低{{owner.mechanics195.r.projectileSpeedMultiplier|reduction}}，结束时清除仍在力场内的敌方飞行道具。演化后，若命中的干员生命值低于其最大生命值的{{owner.mechanics195.r.evolvedExecuteRatio|percent}}，则将其处决。\n可再次施放结束，无法与提喻同时开启。消耗{{owner.mechanics195.r.mana}}点法力值，冷却时间{{owner.mechanics195.r.cd}}秒。",
       "aggro170": "area",
       "modules": {
         "timing": {

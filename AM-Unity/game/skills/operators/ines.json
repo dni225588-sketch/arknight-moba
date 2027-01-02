@@ -41,7 +41,7 @@
       "label": "Q",
       "name": "淬影投哨",
       "kind": "line",
-      "desc": "向指定位置投出影哨，最远{{entry.range}}单位。投掷路径宽{{entry.width}}，对沿途敌方干员、小兵、野怪和召唤物各造成一次{{entry.damage}}（+{{entry.pathAdRatio|percent}}攻击力）物理伤害。每有效命中一个有击杀奖励的目标，为团队回复{{entry.teamCostPerHit}}点费用，每次施放最多回复{{entry.teamCostCap}}点。影哨落在可行走位置，效果见影哨天赋。\n每次施放消耗{{entry.mana}}点法力值和一次充能。最多储存{{entry.maxCharges}}次充能，每{{entry.cooldowns}}秒恢复一次，受技能急速影响。",
+      "desc": "向指定位置投出影哨，最远{{entry.range}}单位。投掷路径宽{{entry.width}}单位，对沿途敌方干员、小兵、野怪和召唤物各造成一次{{entry.damage}}（+{{entry.pathAdRatio|percent}}攻击力）物理伤害。每有效命中一个有击杀奖励的目标，为团队回复{{entry.teamCostPerHit}}点费用，每次施放最多回复{{entry.teamCostCap}}点。影哨落在可行走位置，效果见影哨天赋。\n每次施放消耗{{entry.mana}}点法力值和一次充能。最多储存{{entry.maxCharges}}次充能，每{{entry.cooldowns}}秒恢复一次，受技能急速影响。",
       "aggro170": "direction",
       "modules": {
         "display": {
@@ -94,7 +94,7 @@
       "label": "E",
       "name": "暗夜突袭",
       "kind": "line",
-      "desc": "向指定方向突进最多{{entry.range}}单位，可以穿墙，若预定落点不可行走，则沿突进路线向起点回退至可行走位置。突进路径宽{{entry.width}}，对沿途敌方干员、小兵、野怪和召唤物造成{{entry.damage}}（+{{entry.pathAdRatio|percent}}攻击力）物理伤害，并使其眩晕{{entry.stunDuration}}秒。每有效命中一个有击杀奖励的目标，为团队回复{{entry.teamCostPerHit}}点费用，每次施放最多回复{{entry.teamCostCap}}点。\n接下来{{entry.duration}}秒内，攻击速度提高{{entry.attackSpeedRatio|ranks:entry.attackSpeedPerRank|percent}}（最高为每秒{{global.attackSpeedCap}}次），普通攻击射程增加{{entry.rangeBonus149q}}。期间普通攻击有效命中仍存活的敌方干员时，偷取其{{entry.stealRatio|percent}}攻击力，以本次强化期间首次普通攻击命中该目标时的攻击力为准。同一目标最多叠加{{entry.maxStealStacks}}层，偷取总量不超过伊内丝开启技能时攻击力的{{entry.stealCapRatio|percent}}，技能结束或任一方阵亡时归还。普通攻击有效命中敌方干员还可为团队回复{{entry.teamCostPerAttack}}点费用，每{{entry.teamCostInterval}}秒最多触发一次。消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
+      "desc": "向指定方向突进最多{{entry.range}}单位，可以穿墙，若预定落点不可行走，则沿突进路线向起点回退至可行走位置。突进路径宽{{entry.width}}单位，对沿途敌方干员、小兵、野怪和召唤物造成{{entry.damage}}（+{{entry.pathAdRatio|percent}}攻击力）物理伤害，并使其眩晕{{entry.stunDuration}}秒。每有效命中一个有击杀奖励的目标，为团队回复{{entry.teamCostPerHit}}点费用，每次施放最多回复{{entry.teamCostCap}}点。\n接下来{{entry.duration}}秒内，攻击速度提高{{entry.attackSpeedRatio|ranks:entry.attackSpeedPerRank|percent}}（最高为每秒{{global.attackSpeedCap}}次），普通攻击射程增加{{entry.rangeBonus149q}}单位。期间普通攻击有效命中仍存活的敌方干员时，偷取其{{entry.stealRatio|percent}}攻击力，以本次强化期间首次普通攻击命中该目标时的攻击力为准。同一目标最多叠加{{entry.maxStealStacks}}层，偷取总量不超过伊内丝开启技能时攻击力的{{entry.stealCapRatio|percent}}，技能结束或任一方阵亡时归还。普通攻击有效命中敌方干员还可为团队回复{{entry.teamCostPerAttack}}点费用，每{{entry.teamCostInterval}}秒最多触发一次。消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
       "aggro170": "direction",
       "modules": {
         "display": {
@@ -168,7 +168,7 @@
       "label": "R",
       "name": "独影归途",
       "kind": "buff",
-      "desc": "传送至{{entry.range|rangeRanks}}单位内自己最早放置且落点可行走的影哨。抵达时，对影哨半径{{owner.skills.0.radius}}内的敌方干员、小兵、野怪、召唤物和非棋子构造物造成{{entry.arrivalBase}}（+{{entry.arrivalAd|percent}}攻击力）物理伤害，不伤害建筑。伤害结算后再拾取影哨，步行拾取不造成伤害。\n以任一方式拾取自己的影哨，攻击力提高{{entry.attackRatio|ranks:entry.attackPerRank|percent}}，持续{{entry.duration}}秒。未学习本技能时，步行拾取仍获得基础加成。拾取还会回复生命值并缩短Q的充能时间，详见影哨天赋。\n没有可用的影哨时不消耗法力值或充能。每次施放消耗{{entry.mana}}点法力值和一次充能。最多储存{{entry.maxCharges}}次充能，每{{entry.cooldowns}}秒恢复一次，受技能急速影响。",
+      "desc": "传送至{{entry.range|rangeRanks}}单位内自己最早放置且落点可行走的影哨。抵达时，对影哨半径{{owner.skills.0.radius}}单位内的敌方干员、小兵、野怪、召唤物和非棋子构造物造成{{entry.arrivalBase}}（+{{entry.arrivalAd|percent}}攻击力）物理伤害，不伤害建筑。伤害结算后再拾取影哨，步行拾取不造成伤害。\n以任一方式拾取自己的影哨，攻击力提高{{entry.attackRatio|ranks:entry.attackPerRank|percent}}，持续{{entry.duration}}秒。未学习本技能时，步行拾取仍获得基础加成。拾取还会回复生命值并缩短Q的充能时间，详见影哨天赋。\n没有可用的影哨时不消耗法力值或充能。每次施放消耗{{entry.mana}}点法力值和一次充能。最多储存{{entry.maxCharges}}次充能，每{{entry.cooldowns}}秒恢复一次，受技能急速影响。",
       "aggro170": "area",
       "modules": {
         "display": {
@@ -240,7 +240,7 @@
       "name": "影哨",
       "innate": true,
       "on": true,
-      "desc": "施放Q或阵亡时在落点或原地留下影哨，持续{{entry.lifetime}}秒。影哨拥有{{entry.baseHealth}}（+放置时伊内丝最大生命值的{{entry.ownerHealthRatio|percent}}）点生命值。自身最多同时拥有{{entry.maxActive}}个影哨，超出时替换最早放置的影哨。影哨可被敌方普通攻击或技能摧毁，摧毁它的敌方干员获得{{entry.killReward}}金币。\n影哨在半径{{owner.skills.0.radius}}内提供团队视野和反隐，持续使敌人减速{{entry.slowRatio|percent}}。减速和显形分别持续{{entry.slowDuration}}秒和{{entry.revealDuration}}秒，在范围内不断刷新。\n落地{{entry.pickupDelay}}秒后，伊内丝进入半径{{entry.pickupRadius}}内自动拾取自己的影哨，也可通过R直接拾取。每次拾取使Q剩余充能时间缩短完整充能周期的{{owner.pickupQCooldownRefund195|percent}}，回复自身最大生命值的{{entry.healMaxHealthRatio|percent}}，并获得R的攻击力加成，不提供护盾。",
+      "desc": "施放Q或阵亡时在落点或原地留下影哨，持续{{entry.lifetime}}秒。影哨拥有{{entry.baseHealth}}（+放置时伊内丝最大生命值的{{entry.ownerHealthRatio|percent}}）点生命值。自身最多同时拥有{{entry.maxActive}}个影哨，超出时替换最早放置的影哨。影哨可被敌方普通攻击或技能摧毁，摧毁它的敌方干员获得{{entry.killReward}}金币。\n影哨在半径{{owner.skills.0.radius}}单位内提供团队视野和反隐，持续使敌人减速{{entry.slowRatio|percent}}。减速和显形分别持续{{entry.slowDuration}}秒和{{entry.revealDuration}}秒，在范围内不断刷新。\n落地{{entry.pickupDelay}}秒后，伊内丝进入半径{{entry.pickupRadius}}单位内自动拾取自己的影哨，也可通过R直接拾取。每次拾取使Q剩余充能时间缩短完整充能周期的{{owner.pickupQCooldownRefund195|percent}}，回复自身最大生命值的{{entry.healMaxHealthRatio|percent}}，并获得R的攻击力加成，不提供护盾。",
       "modules": {
         "special": {
           "lifetime": 60,

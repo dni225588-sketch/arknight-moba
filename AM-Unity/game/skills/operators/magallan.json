@@ -38,7 +38,7 @@
       "label": "Q",
       "kind": "magallan2090",
       "name": "多模式切换",
-      "desc": "依次切换制冷、激光和武装模块。切换时召回全部无人机，返航时使路径两侧{{entry.returnRadius}}单位内的敌人定身{{entry.returnRootDuration}}秒。\n制冷无人机每{{entry.frostInterval}}秒使半径{{entry.frostRadius}}内的敌人减速{{entry.frostSlow|percent}}，持续时间为{{entry.frostDuration}}秒，另按干员等级每级增加{{entry.frostDurationPerLevel}}秒。麦哲伦普通攻击时，距目标{{entry.laserRange}}单位内的每架激光无人机追加{{entry.laserDamage}}（+{{entry.laserAbilityPowerRatio|percent}}源石技艺强度）源石技艺伤害。武装无人机每{{entry.armedInterval}}秒轰击{{entry.armedRange}}单位内的可见敌人，优先选择干员，对落点半径{{entry.armedRadius}}内的敌人造成各自最大生命值{{entry.armedMaxHealthRatio|percent}}的物理伤害。\n切换间隔基础为{{entry.cd}}秒，技能每升一级，在技能急速结算后再缩短{{entry.cooldownReductionPerRank}}秒，最短{{entry.minCooldown}}秒。",
+      "desc": "依次切换制冷、激光和武装模块。切换时召回全部无人机，返航时使路径两侧{{entry.returnRadius}}单位内的敌人定身{{entry.returnRootDuration}}秒。\n制冷无人机每{{entry.frostInterval}}秒使半径{{entry.frostRadius}}单位内的敌人减速{{entry.frostSlow|percent}}，持续时间为{{entry.frostDuration}}秒，另按干员等级每级增加{{entry.frostDurationPerLevel}}秒。麦哲伦普通攻击时，距目标{{entry.laserRange}}单位内的每架激光无人机追加{{entry.laserDamage}}（+{{entry.laserAbilityPowerRatio|percent}}源石技艺强度）源石技艺伤害。武装无人机每{{entry.armedInterval}}秒轰击{{entry.armedRange}}单位内的可见敌人，优先选择干员，对落点半径{{entry.armedRadius}}单位内的敌人造成各自最大生命值{{entry.armedMaxHealthRatio|percent}}的物理伤害。\n切换间隔基础为{{entry.cd}}秒，技能每升一级，在技能急速结算后再缩短{{entry.cooldownReductionPerRank}}秒，最短{{entry.minCooldown}}秒。",
       "modules": {
         "timing": {
           "cooldown": 1,
@@ -88,7 +88,7 @@
       "label": "E",
       "kind": "magallan2091",
       "name": "专业无人机操作",
-      "desc": "在{{entry.range}}单位内的指定地点部署当前模块的无人机，提供半径{{entry.visionRadius}}的视野。制冷和激光无人机隐身{{entry.stealthDuration}}秒，武装无人机隐身{{entry.armedStealthDuration}}秒。\n每{{entry.rechargeInterval}}秒补充一架，最多储备{{entry.charges}}架，同时最多部署{{entry.summonCap}}架。每次部署消耗{{entry.mana}}点法力值。部署间隔基础为{{entry.cd}}秒，技能每升一级，在技能急速结算后再缩短{{entry.cooldownReductionPerRank}}秒，最短{{entry.minCooldown}}秒，不影响补充速度。",
+      "desc": "在{{entry.range}}单位内的指定地点部署当前模块的无人机，提供半径{{entry.visionRadius}}单位的视野。制冷和激光无人机隐身{{entry.stealthDuration}}秒，武装无人机隐身{{entry.armedStealthDuration}}秒。\n每{{entry.rechargeInterval}}秒补充一架，最多储备{{entry.charges}}架，同时最多部署{{entry.summonCap}}架。每次部署消耗{{entry.mana}}点法力值。部署间隔基础为{{entry.cd}}秒，技能每升一级，在技能急速结算后再缩短{{entry.cooldownReductionPerRank}}秒，最短{{entry.minCooldown}}秒，不影响补充速度。",
       "modules": {
         "timing": {
           "cooldown": 3,
@@ -126,7 +126,7 @@
       "label": "R",
       "kind": "magallan2092",
       "name": "花啊，绽放吧！",
-      "desc": "按当前模块施放，各模块独立冷却。\n制冷效果由减速改为定身，持续{{entry.frostDuration}}秒，结束后基础冷却时间{{entry.cd}}秒。\n激光模块在施放时开始冷却。若发射时处于眩晕、压制、击飞、沉默、时停或凝滞状态，则无法发射。蓄力{{entry.laserWindup}}秒后，麦哲伦和{{entry.laserSyncRange}}单位内的激光无人机同步发射长{{entry.range}}、宽{{entry.laserRadius|double}}的穿透光束。麦哲伦造成{{entry.laserDamage}}（+{{entry.laserAbilityPowerRatio|percent}}源石技艺强度）源石技艺伤害。每架无人机造成{{entry.droneLaserDamage}}（+{{entry.droneLaserAbilityPowerRatio|percent}}源石技艺强度）源石技艺伤害，并使目标定身{{entry.laserRootDuration}}秒。基础冷却时间{{entry.laserCooldown}}秒。\n发动时，场上未返航的武装无人机隐身至强化结束，改为每{{entry.armedInterval}}秒轰击一次，对落点半径{{entry.armedRadius}}内的敌人造成各自最大生命值{{entry.armedMaxHealthRatio|percent}}的物理伤害，无视{{entry.armedArmorIgnore|percent}}护甲。持续{{entry.armedDuration}}秒，结束后场上所有无人机销毁，基础冷却时间{{entry.armedCooldown}}秒。\n消耗{{entry.mana}}点法力值。技能每升一级，各模块冷却时间在技能急速结算后再缩短{{entry.cooldownReductionPerRank}}秒，最短{{entry.minCooldown}}秒。",
+      "desc": "按当前模块施放，各模块独立冷却。\n制冷效果由减速改为定身，持续{{entry.frostDuration}}秒，结束后基础冷却时间{{entry.cd}}秒。\n激光模块在施放时开始冷却。若发射时处于眩晕、压制、击飞、沉默、时停或凝滞状态，则无法发射。蓄力{{entry.laserWindup}}秒后，麦哲伦和{{entry.laserSyncRange}}单位内的激光无人机同步发射长{{entry.range}}单位、宽{{entry.laserRadius|double}}单位的穿透光束。麦哲伦造成{{entry.laserDamage}}（+{{entry.laserAbilityPowerRatio|percent}}源石技艺强度）源石技艺伤害。每架无人机造成{{entry.droneLaserDamage}}（+{{entry.droneLaserAbilityPowerRatio|percent}}源石技艺强度）源石技艺伤害，并使目标定身{{entry.laserRootDuration}}秒。基础冷却时间{{entry.laserCooldown}}秒。\n发动时，场上未返航的武装无人机隐身至强化结束，改为每{{entry.armedInterval}}秒轰击一次，对落点半径{{entry.armedRadius}}单位内的敌人造成各自最大生命值{{entry.armedMaxHealthRatio|percent}}的物理伤害，无视{{entry.armedArmorIgnore|percent}}护甲。持续{{entry.armedDuration}}秒，结束后场上所有无人机销毁，基础冷却时间{{entry.armedCooldown}}秒。\n消耗{{entry.mana}}点法力值。技能每升一级，各模块冷却时间在技能急速结算后再缩短{{entry.cooldownReductionPerRank}}秒，最短{{entry.minCooldown}}秒。",
       "modules": {
         "timing": {
           "cooldown": 15,

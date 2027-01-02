@@ -33,7 +33,7 @@
       "label": "Q",
       "name": "烈焰双斩",
       "kind": "talulahQ202",
-      "desc": "在{{entry.duration}}秒内强化接下来{{entry.charges}}次命中的普通攻击。每次命中时对命中点半径{{entry.radius}}内的非建筑敌人额外造成{{entry.baseDamage}}（+{{entry.attackDamageRatio|percent}}攻击力，+{{entry.abilityPowerRatio|percent}}源石技艺强度）源石技艺伤害，并叠加焰印。消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
+      "desc": "在{{entry.duration}}秒内强化接下来{{entry.charges}}次命中的普通攻击。每次命中时对命中点半径{{entry.radius}}单位内的非建筑敌人额外造成{{entry.baseDamage}}（+{{entry.attackDamageRatio|percent}}攻击力，+{{entry.abilityPowerRatio|percent}}源石技艺强度）源石技艺伤害，并叠加焰印。消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
       "modules": {
         "timing": {
           "cooldowns": [
@@ -78,7 +78,7 @@
       "label": "空格",
       "name": "蓄焰反击",
       "kind": "talulahW202",
-      "desc": "获得{{entry.shieldBase}}（+自身最大生命值的{{entry.healthRatio|percent}}）点护盾，护甲和源石技艺抗性各提高{{entry.resist}}点，持续{{entry.duration}}秒。期间储存所受敌方伤害的{{entry.storeFraction|percent}}，按减伤后的数值计算，包含护盾吸收的伤害，最多储存自身最大生命值的{{entry.storeCapMaxHealth|percent}}。再次施放时，对前方半径{{entry.range}}、夹角{{entry.coneAngle}}°的扇形区域内未被墙体遮挡的敌人造成{{entry.slashBase}}（+{{entry.abilityPowerRatio|percent}}源石技艺强度，+储存值）源石技艺伤害。斩击后防御加成结束，护盾保留至原定时间。首次施放消耗{{entry.mana}}点法力值并开始冷却，冷却时间{{entry.cooldowns}}秒。",
+      "desc": "获得{{entry.shieldBase}}（+自身最大生命值的{{entry.healthRatio|percent}}）点护盾，护甲和源石技艺抗性各提高{{entry.resist}}点，持续{{entry.duration}}秒。期间储存所受敌方伤害的{{entry.storeFraction|percent}}，按减伤后的数值计算，包含护盾吸收的伤害，最多储存自身最大生命值的{{entry.storeCapMaxHealth|percent}}。再次施放时，对前方半径{{entry.range}}单位、夹角{{entry.coneAngle}}°的扇形区域内未被墙体遮挡的敌人造成{{entry.slashBase}}（+{{entry.abilityPowerRatio|percent}}源石技艺强度，+储存值）源石技艺伤害。斩击后防御加成结束，护盾保留至原定时间。首次施放消耗{{entry.mana}}点法力值并开始冷却，冷却时间{{entry.cooldowns}}秒。",
       "modules": {
         "timing": {
           "cooldowns": [
@@ -139,7 +139,7 @@
       "label": "R",
       "name": "火雨",
       "kind": "talulahR202",
-      "desc": "原地引导{{entry.channel}}秒后，向前方长{{entry.range}}、宽{{entry.width}}的区域施放{{entry.waves}}波火雨，波次间隔{{entry.interval}}秒。额外波数为焰印永久层数乘以{{entry.perStackWaves}}后向下取整，合计最多{{entry.maxWaves}}波。每波分{{entry.columns}}列，以每秒{{entry.speed}}单位的速度推进，单颗爆炸半径{{entry.impactRadius}}单位。按敌人体型判定命中，伤害范围受火雨区域及地图边界限制。每波对同一敌人至多造成一次{{entry.baseDamage}}（+{{entry.abilityPowerRatio|percent}}源石技艺强度）源石技艺伤害，并使其减速{{entry.slow|percent}}，减速效果在{{entry.slowDuration}}秒内逐渐衰减。眩晕、击飞、沉默、压制、时停、凝滞或被迫离开起点会打断引导。定身和减速不会打断引导。消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
+      "desc": "原地引导{{entry.channel}}秒后，向前方长{{entry.range}}单位、宽{{entry.width}}单位的区域施放{{entry.waves}}波火雨，波次间隔{{entry.interval}}秒。额外波数为焰印永久层数乘以{{entry.perStackWaves}}后向下取整，合计最多{{entry.maxWaves}}波。每波分{{entry.columns}}列，以每秒{{entry.speed}}单位的速度推进，单颗爆炸半径{{entry.impactRadius}}单位。按敌人体型判定命中，伤害范围受火雨区域及地图边界限制。每波对同一敌人至多造成一次{{entry.baseDamage}}（+{{entry.abilityPowerRatio|percent}}源石技艺强度）源石技艺伤害，并使其减速{{entry.slow|percent}}，减速效果在{{entry.slowDuration}}秒内逐渐衰减。眩晕、击飞、沉默、压制、时停、凝滞或被迫离开起点会打断引导。定身和减速不会打断引导。消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
       "modules": {
         "timing": {
           "cooldowns": [
@@ -236,7 +236,7 @@
       13,
       17
     ],
-    "desc": "干员达到{{entry.autoLevels}}级时自动升级。以每秒{{entry.dashSpeed}}单位的速度冲向{{entry.range}}单位内的其他友方干员或可见敌人，距目标原位置{{entry.stopDistance}}单位时停下。冲刺不能穿墙。定身、魅惑、眩晕、击飞、沉默、压制、时停、凝滞或被强制位移会中断冲刺。若抵达时指定队友仍在{{entry.arrivalRadius}}单位内，为其提供{{entry.shieldBase}}（+{{entry.abilityPowerRatio|percent}}源石技艺强度）点护盾，持续{{entry.shieldDuration}}秒。此后{{entry.retaliationDuration}}秒内，对自身或该队友造成伤害的敌人会被叠加焰印，同一敌人对每名受保护者的触发间隔为{{entry.markInterval}}秒。冲向敌人时，对沿途半径{{entry.pathRadius}}内的敌人造成{{entry.damageBase}}（+{{entry.damageApRatio|percent}}源石技艺强度）源石技艺伤害，并灼烧{{entry.burnDuration}}秒，每{{entry.burnInterval}}秒造成{{entry.burnBase}}（+{{entry.burnApRatio|percent}}源石技艺强度）源石技艺伤害。命中判定计入目标体型，墙体可阻挡。灼烧不叠加焰印。消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
+    "desc": "干员达到{{entry.autoLevels}}级时自动升级。以每秒{{entry.dashSpeed}}单位的速度冲向{{entry.range}}单位内的其他友方干员或可见敌人，距目标原位置{{entry.stopDistance}}单位时停下。冲刺不能穿墙。定身、魅惑、眩晕、击飞、沉默、压制、时停、凝滞或被强制位移会中断冲刺。若抵达时指定队友仍在{{entry.arrivalRadius}}单位内，为其提供{{entry.shieldBase}}（+{{entry.abilityPowerRatio|percent}}源石技艺强度）点护盾，持续{{entry.shieldDuration}}秒。此后{{entry.retaliationDuration}}秒内，对自身或该队友造成伤害的敌人会被叠加焰印，同一敌人对每名受保护者的触发间隔为{{entry.markInterval}}秒。冲向敌人时，对沿途半径{{entry.pathRadius}}单位内的敌人造成{{entry.damageBase}}（+{{entry.damageApRatio|percent}}源石技艺强度）源石技艺伤害，并灼烧{{entry.burnDuration}}秒，每{{entry.burnInterval}}秒造成{{entry.burnBase}}（+{{entry.burnApRatio|percent}}源石技艺强度）源石技艺伤害。命中判定计入目标体型，墙体可阻挡。灼烧不叠加焰印。消耗{{entry.mana}}点法力值，冷却时间{{entry.cooldowns}}秒。",
     "modules": {
       "targeting": {
         "castRange": 12
