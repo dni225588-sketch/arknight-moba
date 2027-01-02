@@ -23,11 +23,12 @@ namespace AshLan
 
             using var match=new EmbeddedMatch();
             LanClient.VerifyP0Targets(match,Check);
-            foreach(string id in new[]{"sanctuary-forest-185","summoners-rift-14-1"})
+            foreach(string id in new[]{MapData.SanctuaryId,MapData.TideId})
             {
                 var options=new MatchOptions{map=id,team="A",hero="saria",grandSanctuary=true,
                     scrim=(string[])Scrim.Heroes.Clone(),record=true};
                 var layout=match.BeginRoom(options);
+                Check(layout.id==id,"room map "+id);
                 var frame=match.Step(0);
                 Check(frame.balanceP0,"opening snapshot");
                 Check(frame.units.Single(u=>u.id=="local").gear30?.vision?.trinket=="arena_3340","free yellow ward");
@@ -45,13 +46,14 @@ namespace AshLan
                 Check(ally.balanceP0 && ally.wards160.Any(w=>w.id==own.id),"allied ward");
                 var meta=match.FinishReplay();
                 var chunk=match.DrainReplay();
-                match.OpenReplay(meta);match.ReadChunk(chunk);
+                Check(match.OpenReplay(meta).id==id,"replay map "+id);
+                match.ReadChunk(chunk);
                 var replay=match.ReplayFrame(frame.time,"A");
                 Check(replay.balanceP0 && replay.wards160.Any(w=>w.id==own.id),"ally replay");
                 Check(!match.ReplayFrame(frame.time,"E").wards160.Any(w=>w.id==own.id),"enemy replay");
                 CheckProjection(layout);
                 options.hero="gladiia";options.summons=new[]{"flash","smite"};options.record=false;
-                match.BeginSolo(options);
+                Check(match.BeginSolo(options).id==id,"solo map "+id);
                 Check(match.Order(new BattleOrder{type="autoEquip171",enabled=true}.CommandJson()),"solo shop");
                 var player=match.Step(1).units.Single(u=>u.id=="local");
                 Check(player.items[0]=="arena_1103" && player.gear30.smiteP0==600,"solo smite");
@@ -73,11 +75,14 @@ namespace AshLan
             try
             {
                 using var field=new Battlefield(camera,layout,Texture2D.whiteTexture);
-                bool arena=layout.id=="summoners-rift-14-1";
-                var me=new Unit{x=arena?76:-104,z=arena?-51:42};
-                var raw=new Vector2(arena?60:-120,me.z);
+                // At exactly 16 units the cursor is inside terrain. The host
+                // projects it past the far lip of at-wall-011 on the tide field.
+                bool tide=layout.id==MapData.TideId;
+                var me=new Unit{x=tide?96:-104,z=tide?-98:42};
+                var raw=new Vector2(me.x-16,me.z);
+                var lip=tide?new Vector2(71.75845f,-99.37359f):new Vector2(-124.6288f,42);
                 Check(!field.WardLandingP0(me,"supportWard",raw,out var bad),"over-range projection");
-                Check(Mathf.Abs(Vector2.Distance(bad,new Vector2(me.x,me.z))-(arena?25.733f:20.629f))<.02f,
+                Check(Vector2.Distance(bad,lip)<.02f && Vector2.Distance(bad,new Vector2(me.x,me.z))>16,
                     "wall lip different from host "+layout.id+" "+bad);
                 Check(field.WardLandingP0(me,"supportWard",new Vector2(me.x,me.z),out _),"valid cast");
                 me.kind="hero";me.id="guest";me.alive=true;

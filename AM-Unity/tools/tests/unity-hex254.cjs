@@ -51,7 +51,7 @@ const seats=[
   {id:'local',team:'A',hero:'chen',summons:['flash','heal']},
   {id:'guest1',team:'A',hero:'eyja',summons:['flash','heal']},
   {id:'guest2',team:'E',hero:'exusiai',summons:['flash','heal']}];
-for(const opts of [{},{map:'summoners-rift-14-1'},{grandSanctuary:true}]){
+for(const opts of [{},{map:'ash-tide-11'},{grandSanctuary:true}]){
     const match=begin({...opts,seats:structuredClone(seats)});
     const first=local(), offer=aug(first);
     assert(first.hexMode && offer.round===0 && offer.token && offer.cards.length===3);

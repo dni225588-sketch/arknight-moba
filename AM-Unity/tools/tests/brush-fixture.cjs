@@ -2,7 +2,7 @@
 const { game: ctx } = require('./windows-match-fixture.cjs');
 const vm = require('node:vm');
 const {BRUSH9}=ctx.module.exports;
-const map='summoners-rift-14-1';
+const map='ash-tide-11';
 function create(hero='ulpian',mapName=map) {
   const heroes=[hero,...['saria','typhon','skadi','bagpipe','haruka'].filter(k=>k!==hero).slice(0,4),'eyja','surtr','chen','exusiai','logos'];
   const seats=heroes.map((hero,i)=>({hero,id:['local','A1','A2','A3','A4','U','V','W','X','Y'][i],team:i<5?'A':'E',theresisTrialUnlocked:true,dukeTrialUnlocked:true}));

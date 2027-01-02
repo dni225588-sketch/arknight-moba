@@ -194,7 +194,8 @@ namespace AshLan
                     BattleLabel(count,b.stacks.ToString(),buffTime,BattleGold);
                 }
                 int seconds=Mathf.Max(0,Mathf.CeilToInt(b.t));
-                string clock=seconds==0 && b.stacks>0?b.stacks+" 层":
+                string clock=b.key=="fountainSpeed159g" && activeMap?.id==MapData.TideId?"赶路":
+                    seconds==0 && b.stacks>0?b.stacks+" 层":
                     seconds<BuffTimes.Length?BuffTimes[seconds]:$"{seconds/60}:{seconds%60:00}";
                 BattleLabel(new Rect(tile.x,tile.y+30,tile.width,13),clock,buffTime,expiring?color:Color.white);
                 if(hover)Glass(tile,Color.white,1,1);
@@ -207,7 +208,7 @@ namespace AshLan
         // the selected mode so a room and a local match show the same kit.
         bool OperatorRulesP0 => localView!=null?localView.balanceP0:
             playingReplay==null && !options.training && !options.trial && !options.dukeTrial && !options.hexMode &&
-            (options.map=="summoners-rift-14-1" || options.map=="sanctuary-forest-185" && options.grandSanctuary);
+            (options.map==MapData.TideId || options.map==MapData.SanctuaryId && options.grandSanctuary);
 
         // A web-hosted room and a legacy recording keep their own base catalogue.
         bool UsesUnityText => playingReplay == null && (nativeRoom != null ||
@@ -265,6 +266,11 @@ namespace AshLan
             if(buff.stacks>0)title+="  ×"+buff.stacks;
             bool transferable=buff.key=="red"||buff.key=="blue";
             string remaining=buff.t>0?$"剩余 {Mathf.Ceil(buff.t*10)/10:0.0} 秒":"常驻";
+            if(buff.key=="fountainSpeed159g" && activeMap?.id==MapData.TideId)
+            {
+                body="当前移速加成 "+buff.value.ToString("0.#")+"%，高移速时收益递减。离开泉水后加成在 4 秒内降低，进入野区、接战或抵达前线时结束。";
+                remaining="沿兵线生效";
+            }
             float width=body.Length>168?360:body.Length>80?322:265;
             dockTip.text=body;
             float h=Mathf.Ceil(buffBody.CalcHeight(dockTip,width-22));

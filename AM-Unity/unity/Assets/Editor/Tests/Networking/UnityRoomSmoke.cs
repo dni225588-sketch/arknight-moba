@@ -35,8 +35,8 @@ public static partial class UnityRoomSmoke
         NativeRoom.TestLocalDirect=true;
         try
         {
-            VerifyPair(true,"sanctuary-forest-185");
-            VerifyPair(true,"summoners-rift-14-1");
+            VerifyPair(true,MapData.SanctuaryId);
+            VerifyPair(true,MapData.TideId);
         }
         finally {NativeRoom.TestLocalDirect=false;}
     }
@@ -114,6 +114,13 @@ public static partial class UnityRoomSmoke
             {
                 Require(snapshot.roster.Length==10 && map.id==arenaId && receivedMap==geometry && starts==1,
                     "5v5 compressed start and public roster");
+                if(arenaId==MapData.TideId)
+                {
+                    var board=JsonUtility.FromJson<Config>(receivedMap).map;
+                    Require(board.id==MapData.TideId && board.walls23.Length==93 && board.brushes.Length==39 &&
+                        board.walls23.Count(w=>w.kind=="towerFootprint")==22 && board.sightWalls?.Length==69,
+                        "Guest received the wrong tide field layout");
+                }
                 Debug.Log($"ROOM_ARENA_PASS map={arenaId} geometryChars={geometry.Length} firstViewMs={startTime.ElapsedMilliseconds} reliableBytes={host.SentBytes-before}");
                 for(int i=0;i<28;i++){core.Step(1);host.Publish(core);pump();pump();}
                 Wait(()=>snapshot.time>=1.39f,pump);

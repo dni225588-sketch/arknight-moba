@@ -5,7 +5,7 @@ namespace AshLan
 {
     public sealed partial class Battlefield
     {
-        // Exactly four texels per arena unit. Gameplay and hints always use
+        // Project the mask using the current map extents. Gameplay and hints use
         // analytic geometry. This texture is only for drawing the two views.
         const int CoverSizeP0=1024;
         Texture2D coverTextureP0;
@@ -27,14 +27,17 @@ namespace AshLan
 
         void SyncArenaCoverP0(Snapshot view)
         {
-            bool enabled=view.balanceP0 && artMap=="summoners-rift-14-1" && skillWalls.Count>0;
+            bool enabled=view.balanceP0 && (artMap==MapData.TideId || artMap==AshRules.RuleCatalog.LegacyArenaId)
+                && skillWalls.Count>0;
             if(enabled!=coverEnabledP0)
             {
                 coverEnabledP0=enabled;
                 if(enabled && !coverTextureP0)BuildArenaCoverP0();
                 BindArenaCoverP0();
             }
-            if(!enabled || view.units==null)return;
+            // All Tide towers already clear the walls. The legacy stone
+            // joints only apply to recordings with the old tower locations.
+            if(tideGround || !enabled || view.units==null)return;
             int joints=0;
             foreach(var unit in view.units)
             {
@@ -116,10 +119,17 @@ namespace AshLan
                         ? new Color32(79,170,102,108) : new Color32(111,103,92,166);
                 }
             }
+            if(tideGround)coverTextureP0.Apply(false,false);
         }
 
         void BindArenaCoverP0()
         {
+            if(tideGround)
+            {
+                tideGround.SetFloat("_CoverP0",coverEnabledP0?1:0);
+                tideGround.SetTexture("_CoverMapP0",coverTextureP0);
+                return;
+            }
             if(!relief)return;
             var properties=new MaterialPropertyBlock();
             foreach(var renderer in relief.GetComponentsInChildren<MeshRenderer>(true))

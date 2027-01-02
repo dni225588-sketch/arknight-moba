@@ -246,7 +246,7 @@ namespace AshLan
             }
             foreach(var line in map.lanes)
                 if(line?.points==null || line.points.Length>128)return false;
-            const string root="Relief/summoners-rift-14-1/Meshes/";
+            const string root="Relief/WebShared/";
             var terrain=Resources.Load<Material>("Relief/sanctuary-forest-185/Meshes/Surface");
             var stone=Resources.Load<Material>(root+"Cloister marble");
             var leaves=Resources.Load<Material>(root+"Altar flowers");

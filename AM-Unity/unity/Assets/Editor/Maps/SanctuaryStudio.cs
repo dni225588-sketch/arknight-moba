@@ -10,8 +10,8 @@ public sealed class SanctuaryStudio : EditorWindow
     const string Sanctuary = Maps + "sanctuary-forest-185.prefab";
     const string Props = "Assets/CityLandmarks/Sanctuary/Promenade/";
 
-    static readonly string[] MapIds = { "prts-duel149h", "summoners-rift-14-1", "sanctuary-forest-185" };
-    static readonly string[] MapNames = { "机关直道", "卡西米尔竞技场", "圣堂遗迹" };
+    static readonly string[] MapIds = { "prts-duel149h", "ash-tide-11", "sanctuary-forest-185" };
+    static readonly string[] MapNames = { "机关直道", "潮痕遗迹", "圣堂遗迹" };
     static readonly string[] Groups = {
         "Skyline", "Paving", "Promenade", "Orchards", "Riverbanks",
         "Brush", "Landmarks", "Olives", "Cloisters", "DragonCourt", "Handplaced",
@@ -104,7 +104,8 @@ public sealed class SanctuaryStudio : EditorWindow
         for (int i = 0; i < MapIds.Length; i++)
         {
             if (!GUILayout.Button(MapNames[i], GUILayout.Height(25))) continue;
-            var map = AssetDatabase.LoadAssetAtPath<GameObject>(Maps + MapIds[i] + ".prefab");
+            var map = AssetDatabase.LoadMainAssetAtPath(MapIds[i]=="ash-tide-11" ?
+                "Assets/Resources/AshTide11/Surface.jpg" : Maps + MapIds[i] + ".prefab");
             if (map != null) { Selection.activeObject = map; EditorGUIUtility.PingObject(map); }
         }
         EditorGUILayout.EndHorizontal();

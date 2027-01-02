@@ -29,7 +29,7 @@ public static class NeutralSmoke
         if(!Application.isBatchMode)throw new InvalidOperationException("NeutralSmoke.Run opens fresh scenes; use batch mode");
         var sheets=Sources.ToDictionary(k=>k.Key,k=>VerifySheet(k.Key,k.Value));
         using(var match=new EmbeddedMatch())
-        foreach(var map in new[]{"prts-duel149h","summoners-rift-14-1","sanctuary-forest-185"})
+        foreach(var map in new[]{"prts-duel149h","ash-tide-11","sanctuary-forest-185"})
         {
             EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);
             var data=match.Begin(new MatchOptions {map=map,training=true});

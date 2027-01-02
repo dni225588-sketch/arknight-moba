@@ -71,7 +71,7 @@ namespace AshLan
         // remains authoritative and its snapshots never opt a guest into P0.
         internal const int BalanceRevision=1;
         internal bool StandardFive=>!trainingDuel && !choice.hexMode && !choice.training &&
-            TeamSize==5 && (Map=="sanctuary-forest-185" || Map=="summoners-rift-14-1");
+            TeamSize==5 && MapData.SupportsJungle(Map);
         void CheckBalancePeer(RoomMessage hello)
         {
             if(StandardFive && hello.balanceRevision!=BalanceRevision)

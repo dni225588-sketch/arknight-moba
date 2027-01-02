@@ -8,7 +8,7 @@ const path=require('node:path');
 const vm=require('node:vm');
 const root=path.resolve(__dirname,'../..');
 const asset=name=>fs.readFileSync(path.join(root,'unity/Assets/Resources',name),'utf8');
-const forest='sanctuary-forest-185',arena='summoners-rift-14-1';
+const forest='sanctuary-forest-185',arena='ash-tide-11';
 function engine(unity=false){
     const g=vm.createContext({module:{exports:{}}});
     for(const file of ['Match/Core.bytes','Match/Draft.bytes','Match/Studio.bytes','LocalMatch.js.txt'])

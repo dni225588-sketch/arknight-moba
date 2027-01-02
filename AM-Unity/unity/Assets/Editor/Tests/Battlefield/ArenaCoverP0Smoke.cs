@@ -7,7 +7,7 @@ using UnityEngine;
 // Batch editor only. The mask and path checks also work without a GPU.
 public static class ArenaCoverP0Smoke
 {
-    const string Arena="summoners-rift-14-1";
+    const string Arena=MapData.TideId;
     const BindingFlags Hidden=BindingFlags.NonPublic|BindingFlags.Instance;
 
     static void Check(bool ok,string message)
@@ -85,7 +85,7 @@ public static class ArenaCoverP0Smoke
 
         // Match the LAN start/reconnect serialization and loading path.
         var replica=JsonUtility.FromJson<Config>(JsonUtility.ToJson(new Config{map=map})).map;
-        Check(replica.brushes.Length==39 && replica.walls23.Length==94,"deployed geometry counts");
+        Check(replica.brushes.Length==39 && replica.walls23.Length==93,"deployed geometry counts");
         var camera=new GameObject("Arena cover test").AddComponent<Camera>();
         camera.enabled=false;
         Texture2D mask=null;
@@ -104,13 +104,9 @@ public static class ArenaCoverP0Smoke
             Show(0,towers);
             mask=(Texture2D)type.GetField("coverTextureP0",Hidden).GetValue(field);
             Check(mask && mask.width==1024 && mask.height==1024,"cover mask");
-            var relief=(ArenaRelief)type.GetField("relief",Hidden).GetValue(field);
-            Check(relief && relief.tiles.Length>0,"missing terrain");
-            var tile=relief.tiles[0].GetComponent<MeshRenderer>();
-            var properties=new MaterialPropertyBlock();
-            tile.GetPropertyBlock(properties);
-            Check(properties.GetTexture("_CoverMapP0")==mask && properties.GetFloat("_CoverP0")==1 &&
-                properties.GetTexture("_Vision")!=null,"terrain mask and fog must coexist");
+            var ground=(Material)type.GetField("tideGround",Hidden).GetValue(field);
+            Check(ground && ground.GetTexture("_CoverMapP0")==mask && ground.GetFloat("_CoverP0")==1 &&
+                ground.GetTexture("_Vision")!=null,"terrain mask and fog must coexist");
             int shifted=0;
             foreach(var b in replica.brushes)
             {
@@ -120,48 +116,38 @@ public static class ArenaCoverP0Smoke
                 shifted++;
                 Check(!legal(new Vector2(old.x,old.z)) && !covers(b,old.x,old.z),"blocked anchor "+b.id);
             }
-            Check(shifted==4,"wrong anchor count");
+            Check(shifted==0,"wrong anchor count");
             var colors=mask.GetRawTextureData<Color32>();
             int green=0,stone=0;
             for(int i=0;i<colors.Length;i++)
             {
                 var c=colors[i];
                 if(c.a==0)continue;
-                var point=new Vector2((i%1024+.5f)*.25f-128,(i/1024+.5f)*.25f-128);
+                var point=new Vector2(((i%1024+.5f)/512-1)*148,((i/1024+.5f)/512-1)*148);
                 if(c.g>c.r)green++;else stone++;
                 Check(legal(point)==(c.g>c.r),"overlay disagrees with the skill footprint at "+point);
             }
-            Check(green>18000 && stone>6000,"empty or incomplete mask");
+            Check(green>8000 && green>stone,"empty or incomplete mask");
 
-            // Texel centers that are inside each closed hull and outside the
-            // permanent wall margin. Seek back to verify the reverse change.
-            var joints=new[]{
-                ("towerE4",new Vector2(37.625f,48.875f)),("towerE5",new Vector2(27.875f,19.125f)),
-                ("towerA4",new Vector2(-35.625f,-49.625f)),("towerA5",new Vector2(-26.375f,-18.875f))
-            };
-            void Joint(Vector2 p,bool open)
+            // Tide has no masonry joints. Check every live hull instead,
+            // then rewind past the destruction to verify that it closes.
+            var removed=Array.ConvertAll(towers,t=>JsonUtility.FromJson<Unit>(JsonUtility.ToJson(t)));
+            void CheckTowers(bool passable)
             {
-                int x=(int)((p.x+128)*4),z=(int)((p.y+128)*4);
-                Check((mask.GetPixel(x,z).a==0)==open && legal(p)==open,"joint state at "+p);
+                foreach(var t in towers)
+                    Check(legal(new Vector2(t.x,t.z))==passable,"tower footprint "+t.id+" open="+passable);
             }
-            var removed=(Unit[])towers.Clone();
-            foreach(var (tower,p) in joints)
-            {
-                Joint(p,false);
-                int i=Array.FindIndex(towers,u=>u.id==tower);
-                removed[i]=JsonUtility.FromJson<Unit>(JsonUtility.ToJson(towers[i]));
-                removed[i].alive=false;removed[i].hp=0;
-            }
+            CheckTowers(false);
+            foreach(var t in removed){t.alive=false;t.hp=0;}
             Show(10,removed);
-            foreach(var joint in joints)Joint(joint.Item2,true);
+            CheckTowers(true);
             Show(0,towers);
-            foreach(var joint in joints)Joint(joint.Item2,false);
+            CheckTowers(false);
             Show(0,towers,false);
-            tile.GetPropertyBlock(properties);
-            Check(properties.GetFloat("_CoverP0")==0,"legacy replay retained the overlay");
+            Check(ground.GetFloat("_CoverP0")==0,"legacy replay retained the overlay");
             if(SystemInfo.graphicsDeviceType!=UnityEngine.Rendering.GraphicsDeviceType.Null)
             {
-                var anchor=Array.Find(replica.brushes,b=>b.id=="sr-grass-018");
+                var anchor=replica.brushes[0];
                 Color32[] Frame(bool enabled)
                 {
                     Show(0,towers,enabled);
@@ -180,7 +166,7 @@ public static class ArenaCoverP0Smoke
                 Check(changed>400,"cover binding did not change the rendered terrain");
                 Debug.Log($"ARENA_COVER_RENDER_PASS pixels={changed}");
             }
-            Debug.Log($"ARENA_COVER_P0_PASS anchors={shifted} grass={green} stone={stone} joints=4");
+            Debug.Log($"ARENA_COVER_P0_PASS anchors={shifted} grass={green} stone={stone} towers=22");
         }
         finally { UnityEngine.Object.DestroyImmediate(camera.gameObject); }
         Check(!mask,"leaked cover texture");

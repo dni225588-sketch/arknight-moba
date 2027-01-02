@@ -11,6 +11,11 @@ namespace AshRules
     /// <summary>Static rule data imported from lan-config.json. Each match owns its returned data.</summary>
     public sealed class RuleCatalog
     {
+        public const string TideMapId = "ash-tide-11";
+        public const string LegacyArenaId = "summoners-rift-14-1";
+        // Map old menu/scene selections only. Replays and map tools still need the exact legacy geometry.
+        public static string ForSelection(string id) => id == LegacyArenaId ? TideMapId : id;
+
         readonly JObject sections;
         readonly JObject maps;
         readonly JObject heroes;
@@ -154,7 +159,9 @@ namespace AshRules
                     }
                 }
             }
-            MapIds = Array.AsReadOnly(maps.Properties().Select(prop => prop.Name).ToArray());
+            var mapIds = maps.Properties().Select(prop => prop.Name);
+            if (maps[TideMapId] != null) mapIds = mapIds.Select(ForSelection).Distinct(StringComparer.Ordinal);
+            MapIds = Array.AsReadOnly(mapIds.ToArray());
         }
 
         static InvalidDataException Invalid(string path, string message) =>

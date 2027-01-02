@@ -126,7 +126,7 @@ for(const mode of ['lan','native','solo','standard'])for(const side of ['A','E']
 // Timed projectiles preserve the launch minute, not the impact minute. Heat
 // is earned on landed shots, carries across players and expires after 5s.
 for(const mode of ['solo','lan','native']) {
- const m=setup(mode,'A','chen','summoners-rift-14-1'),t=middle(m,'A');
+ const m=setup(mode,'A','chen','ash-tide-11'),t=middle(m,'A');
  const [a,b]=m.players.filter(p=>p.team==='E');
  m.t=59.98;const u=near(a,t);m.tickNo++;u.maxHp=u.hp=30000;u.armor=0;
  const values=[];

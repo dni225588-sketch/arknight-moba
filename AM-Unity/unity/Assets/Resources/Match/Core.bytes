@@ -403,9 +403,12 @@ function withinRadius(a,b,r){
 // Store the chosen IDs once on the match map for guests and replay seeks.
 const sightGeometry=new WeakMap();
 function installTerrainSight(map,outlines){
- if(!outlines||!map.arena160||map.teamSize!==5||
-    !(map.id==='sanctuary-forest-185'&&map.unityJungle===10||map.id==='summoners-rift-14-1'))return;
- const towers=new Set(Object.values(outlines).map(row=>row[0]));
+ // Tide authors tower and base footprints directly in walls23. No external
+ // tower outline table is needed to enable its terrain occlusion.
+ const tide=map.id==='ash-tide-11'&&map.version==='ash-tide-11-r1';
+ if(!map.arena160||map.teamSize!==5||!(tide||outlines&&
+    (map.id==='sanctuary-forest-185'&&map.unityJungle===10||map.id==='summoners-rift-14-1')))return;
+ const towers=new Set(Object.values(outlines||{}).map(row=>row[0]));
  map.sightWalls=map.walls23.filter(w=>w.collision!==false&&w.blocking28!==false&&
   w.kind!=='towerFootprint'&&!towers.has(w.id)&&
   !Arena160.inside(map.allyBase,w.points)&&!Arena160.inside(map.enemyBase,w.points)).map(w=>w.id);
@@ -971,7 +974,7 @@ class Match{
    this.c.structures154={...s,tower:{...s.tower,heroStep,maxStacks,resetAfter}};
   }
   this.t=0;this.units=[];this.players=[];this.events=[];this.seq=0;this.eventSeq=0;this.pending13=this.pending149k();this.wave=7;this.result=null;this.nav=new Navigator(config.solids||[],this.map.halfX||84,this.map.duel149h);this.nav.setArena160?.(this.map);
-  if(config.balanceP0&&this.map.id==='summoners-rift-14-1')this.bindArenaBrushesP0();
+  if(config.balanceP0&&(this.map.id==='ash-tide-11'||this.map.id==='summoners-rift-14-1'))this.bindArenaBrushesP0();
   installTerrainSight(this.map,config.unityHulls254);
   const aiPool=config.balanceP0?AI_POOL_P0:AI_POOL167;
   for(const team of ['A','E']){const teamSeats=seats.filter(p=>p.team===team),usedHeroes=new Set(teamSeats.map(p=>p.hero));const base=team==='A'?this.map.allyBase:this.map.enemyBase;
@@ -12939,7 +12942,7 @@ const Arena160=(()=>{
   for(const f of m.fountains28)if(!['A','E'].includes(f.team)||!Number.isFinite(f.radius)||f.radius<2||f.radius>30)throw Error('泉水参数无效');
   if(m.fountains28.length!==2||new Set(m.fountains28.map(f=>f.team)).size!==2)throw Error('须保留双方各一处泉水');
   if(m.paving28){const p=m.paving28;if(p.palette?.length>32||p.palette?.some(c=>!/^#[0-9a-f]{6}$/i.test(c)))throw Error('石板配色无效');for(const a of [p.underlay,p.tiles]){if(!Array.isArray(a)||a.length>16000)throw Error('石板数量无效');for(const t of a){if(t.p.length<3||t.p.length>2048||!Number.isInteger(t.c)||t.c<0||t.c>=p.palette.length)throw Error('石板参数无效');t.p.forEach(v=>point({x:v[0],z:v[1]}));}}}
-  m.arena160=true;const source185=(raw.sourceMapId157==='sanctuary-forest-185'||raw.id==='sanctuary-forest-185'||raw.id==='custom-sanctuary-forest-185')?'sanctuary-forest-185':id;m.id='custom-'+source185;m.sourceMapId157=source185;m.layout='ark-three-lane';m.mode='standard';m.teamSize=5;m.half=m.halfZ=h;m.view9={az:Math.PI*1.5,el:.78,north:'x',east:'z'};
+  m.arena160=true;const source185=(raw.sourceMapId157==='ash-tide-11'||raw.id==='ash-tide-11'||raw.id==='custom-ash-tide-11')?'ash-tide-11':(raw.sourceMapId157==='sanctuary-forest-185'||raw.id==='sanctuary-forest-185'||raw.id==='custom-sanctuary-forest-185')?'sanctuary-forest-185':id;m.id='custom-'+source185;m.sourceMapId157=source185;m.layout='ark-three-lane';m.mode='standard';m.teamSize=5;m.half=m.halfZ=h;m.view9={az:Math.PI*1.5,el:.78,north:'x',east:'z'};
   m.arenaDecor160=copy(base?.arenaDecor160||raw.arenaDecor160||[]);m.theme=copy(base?.theme||m.theme);if(base?.mob)m.mob=copy(base.mob);m.solids23=solids(m);m.solids149j=copy(m.solids23);return m;
  }
  function warnings(m){const messages=[];for(const q of [...m.camps,...m.objectives,...m.crabs])if(m.walls23.some(w=>w.collision!==false&&w.blocking28!==false&&inside(q,w.points)))messages.push((q.name||q.id||'营地')+'中心落在阻挡墙体内，请调整位置');for(const l of m.lanes)for(const q of l.points.slice(1,-1))if(m.walls23.some(w=>w.collision!==false&&w.blocking28!==false&&inside(q,w.points))){messages.push(l.id+'路存在墙内路点，兵线会尝试绕行');break;}return [...new Set(messages)];}

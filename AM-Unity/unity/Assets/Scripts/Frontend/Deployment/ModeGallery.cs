@@ -24,7 +24,7 @@ namespace AshLan
         {
             if(FixedLineup)return -1;
             if(options.map=="prts-duel149h" && !options.training && !options.draft)return 2;
-            if(options.map!="sanctuary-forest-185")return -1;
+            if(!MapData.FivePlayerMap(options.map))return -1;
             return options.hexMode?4:options.training?3:options.draft?1:0;
         }
 
@@ -66,7 +66,7 @@ namespace AshLan
             if(id==1)BeginRules();
             else pickSnapshot=new RuleSnapshot(options);
             options.scrim=null;
-            options.map=id==2?"prts-duel149h":"sanctuary-forest-185";
+            options.map=id==2?"prts-duel149h":SelectedFiveMap;
             SelectMode(id==1?1:id==3?2:id==4?3:0);
             Navigate(id==1?HallPage.Rules:HallPage.Pick);
         }

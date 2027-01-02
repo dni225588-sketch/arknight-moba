@@ -11,7 +11,7 @@ const code=[read('game/lan-core.cjs'),resource('Match/Draft.bytes'),resource('Ma
   resource('LocalMatch.js.txt'),spring].join('\n;\n');
 const api=new Function('module',code+'\n;return {ashCatalog,ashBeginRoom,ashBeginSolo87,ashLocalTick,ashRemoteOrder,ashUnitySeatView,ashReconnect,ashDisconnect,ashInvalidateTeamView,current:()=>battle};')({exports:{}});
 api.ashCatalog(JSON.parse(resource('Match/Config.bytes')));
-const sanctuary='sanctuary-forest-185',arena='summoners-rift-14-1';
+const sanctuary='sanctuary-forest-185',arena='ash-tide-11';
 const heroes=['mudrock','gladiia','eyja','exusiai','saria','ulpian','texas2','logos','schwarz','haruka'];
 const pool=['crownslayer','texas2','gladiia','ines','mlynar','ascln','bagpipe','zuole','chen','viviana','ray','skadi'];
 function setup({map=sanctuary,solo=false,extra={},index=1,jungler,spells,bot=false,explicit=true}={}){
@@ -114,7 +114,10 @@ test('a contested wolf pays the last hitter or Mon3tr owner and nearby ally exac
       m.damage(source,wolf,1e6,false,true,null,true);
       assert.ok(!wolf.alive);
       const paid=ledger();
-      assert.deepEqual(paid.map((n,i)=>n-before[i]),[85,59.375,1,8,59.375,0,0,0,0,5,0]);
+      const reward=map===arena?[85,30,1,8,0,0,0,0,0,5,0]:[85,59.375,1,8,59.375,0,0,0,0,5,0];
+      // Tide pays 80 camp + 80 smite + 150 first kill to the hero alone.
+      if(map===arena)assert.equal(me.level,2);
+      assert.deepEqual(paid.map((n,i)=>n-before[i]),reward);
       m.damage(foe,wolf,1e6,false,true,null,true);
       assert.deepEqual(ledger(),paid);
     }
@@ -192,7 +195,7 @@ test('old layouts, training and hex never grant a role override or accept a ward
   }
 });
 test('the final ray-projected point cannot exceed range on either map or spend a failed cast',()=>{
-  for(const [map,x,z,end] of [[sanctuary,-104,42,-120],[arena,76,-51,60]]){
+  for(const [map,x,z,end] of [[sanctuary,-104,42,-120],[arena,78,8,62]]){
     const {m,me,command}=setup({map,index:4});
     assert.ok(m.purchase(me,eye));m.t=10;
     Object.assign(me,{x,z});
@@ -271,7 +274,7 @@ test('hidden wards require positive detection even at the exact origin, and dete
 test('normal wards in brush require shared brush vision or detection to target',()=>{
   for(const [map,dir] of [[sanctuary,-1],[arena,1]])for(const kind of ['controlWard','farWard']){
     const {m,me,command,view}=setup({map,index:0});
-    const b=m.map.brushes.find(v=>v.id==='sr-grass-000');
+    const b=m.map.brushes.find(v=>v.id===(map===arena?'at-brush-00':'sr-grass-000'));
     const w={id:'ward160-1',team:'E',owner:m.players[5].id,x:b.x,z:b.z,kind,hp:3,r:12,end:100};
     m.wards160=[w]; m.t=10;
     Object.assign(me,{x:b.x+dir*5,z:b.z});

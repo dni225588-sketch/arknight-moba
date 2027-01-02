@@ -33,12 +33,14 @@ function ashSkillProfile(key) {
         previewRangeOffset:battle.baseRange149k({hero:key})-hero.range,
         previewMapSpan:2*Math.hypot(halfX,battle.map?.halfZ||halfX)});
 }
+// Imported catalogues may still contain the retired 5v5 slot.
+const tidalKey11='ash-tide-11', archivedArena11='summoners-rift-14-1';
 function ashCatalog(config) {
     settings = config;
     const pool = module.exports.Match.theresisTrialRules.humanPool(config.heroes);
     return JSON.stringify({
         heroes: pool.map(key=>ashHero(key,config.heroes[key])),
-        maps: Object.values(config.maps17).map(({map})=>({id:map.id,name:map.name,teamSize:map.teamSize})),
+        maps: Object.values(config.maps17).filter(({map})=>map.id!==archivedArena11).map(({map})=>({id:map.id,name:map.name,teamSize:map.teamSize})),
         items: config.items.filter(i=>!i.hidden160).map(({id,name,cost,category,group,unique,desc,effects160})=>
             ({id,name,cost,category,group,unique,desc,active:effects160?.active||null}))
     });
@@ -403,7 +405,7 @@ function ashFinishSolo87(reply,options) {
     // before the first view and orders. Trials and practice have separate setup.
     if (!options.trial && !options.dukeTrial && !options.training && !options.scrim?.length &&
         battle.map.id===options.map && (options.map==='sanctuary-forest-185' ||
-            options.map==='summoners-rift-14-1' || options.map==='prts-duel149h'))
+            options.map===tidalKey11 || options.map===archivedArena11 || options.map==='prts-duel149h'))
         battle.tick(.001);
     return reply;
 }
@@ -465,6 +467,276 @@ function ashSoloBalance123(config) {
     // Preserve the old first-rank cooldown projection without rewriting the text.
     const skills=hero.skills.map((sk,i)=>i<3?{...sk,cd:kit[['q','e','r'][i]].cd[0]}:sk);
     config.heroes.nearl2={...hero,skills};
+}
+// Tide only. The imported 296-unit playfield covers ~14,800 distance units.
+// Clone the affected rows before Match creates the players. Never change the
+// shared catalog, JUNGLE6, or Match.prototype (all reused across rematches).
+function ashTidePrepare11(config) {
+    const speed={
+        wisdel:325,typhon:325,cqbw:325,ray:325,dusk:325,
+        exusiai:330,schwarz:330,eyja:330,ceobe:330,gdglow:330,magallan:330,mudrock:330,
+        logos:335,amiya:335,silence2:335,kaltsit:335,wang:335,duke234:335,saria:335,hsguma:335,
+        ulpian:340,mlynar:340,dionysus:340,haruka:340,swire2:340,viviana:340,talulah:340,lee:340,
+        chen:345,theresis:345,jian:345,surtr:345,zuole:345,nearl2:345,skadi:345,qiubai:345,chongyue:345,
+        texas2:350,ascln:350,mon3tr:350,ines:350,bagpipe:350,gladiia:350,hellagur:350,crownslayer:355
+    };
+    const scale=.9405*.85*(config.world1517?.walkSpeedMultiplier??.9162636600470602);
+    config.heroes=Object.fromEntries(Object.entries(config.heroes).map(([id,h])=>
+        [id,{...h,base:{...h.base,speed:(speed[id]??340)/(50*scale)}}]));
+    config.items=config.items.map(it=>it.ms?{...it,ms:it.ms/2.75}:it);
+}
+// Track the route to the front using this map's lane points and living
+// structures. The original fountain controller still owns combat cancellation.
+function ashTideHome11(m) {
+    const stats=m.stats,update=m.fountainSpeedTick159g;
+    const towers=m.units.filter(u=>u.kind==='tower');
+    const radius=m.map.laneW+2, routes=[];
+    for(const lane of m.map.lanes){
+        const parts=[];
+        for(let i=1;i<lane.points.length;i++){
+            const a=lane.points[i-1],b=lane.points[i],dx=b.x-a.x,dz=b.z-a.z;
+            const n=dx*dx+dz*dz;
+            if(n)parts.push({a,dx,dz,n});
+        }
+        routes.push({lane:lane.id,parts});
+    }
+    function onRoute(p){
+        const home=p.team==='A'?m.map.allyBase:m.map.enemyBase;
+        const distance=u=>Math.hypot(u.x-home.x,u.z-home.z);
+        const travelled=distance(p);
+        if(travelled<=38)return true;
+        let lane,nearest=radius*radius;
+        for(const route of routes)for(const {a,dx,dz,n} of route.parts){
+            const x=p.x-a.x,z=p.z-a.z,t=Math.min(1,Math.max(0,(x*dx+z*dz)/n));
+            const d=(x-t*dx)**2+(z-t*dz)**2;
+            if(d<nearest){nearest=d;lane=route.lane;}
+        }
+        if(!lane)return false;
+        let end=52,follow=m.t>=840;
+        for(const u of towers)if(u.lane===lane){
+            if(!u.alive)follow=true;
+            else if(u.team===p.team)end=Math.max(end,distance(u)-3);
+        }
+        if(follow && travelled>end)for(const u of m.units)
+            if(u.alive && u.kind==='minion' && u.team===p.team && u.lane===lane && u.route?.length)
+                end=Math.max(end,distance(u)-40);
+        return travelled<=end;
+    }
+    m.stats=function(p){
+        const result=stats.apply(this,arguments);
+        const state=p.fountainSpeed159g;
+        if(p.alive && state?.until>this.t+1e-8 && state.tideBonus!=null){
+            const raw=50*p.speed*(1+state.tideBonus)/(1+FOUNTAIN_SPEED_RULE159G.bonus);
+            p.speed=(raw>490?230+raw*.5:raw>415?83+raw*.8:raw)/50;
+        }
+        return result;
+    };
+    m.fountainSpeedTick159g=function(p){
+        update.apply(this,arguments);
+        const state=p.fountainSpeed159g, buff=p.buffs?.fountainSpeed159g;
+        if(!state || !buff)return;
+        const home=FOUNTAIN18.contains(this.map,p.team,p);
+        if(!home && !onRoute(p)){
+            state.until=0;
+            delete p.buffs.fountainSpeed159g;
+            this.stats(p);
+            return;
+        }
+        if(home || state.exit11==null)state.exit11=this.t;
+        const ramp=Math.min(1,(this.t-state.exit11)/4);
+        const bonus=this.t<840 ? .8-.4*ramp : 1.5-.85*ramp;
+        state.until=this.t+FOUNTAIN_SPEED_RULE159G.linger;
+        buff.bonus=bonus;
+        if(state.tideBonus!==bonus){state.tideBonus=bonus;this.stats(p);}
+    };
+}
+// Tide death timer. Freeze the level and elapsed-time bonus
+// on the lethal hit. Round only the HUD, not the simulation countdown.
+const tideDeathBase11=[10,10,12,12,14,16,20,25,28,32.5,35,37.5,40,42.5,45,47.5,50,52.5];
+function ashTideDeath11(level,seconds) {
+    const base=tideDeathBase11[Math.min(18,Math.max(1,level))-1];
+    // Count started half-minutes. Ignore floating-point noise at exact boundaries.
+    const steps=Math.max(0,Math.ceil((seconds-900)/30-1e-9));
+    const extra=Math.min(steps,30)*.00425 +
+        Math.min(Math.max(steps-30,0),30)*.003 +
+        Math.max(steps-60,0)*.0145;
+    return base*(1+Math.min(.5,extra));
+}
+function ashTidePace11(m) {
+    ashTideHome11(m);
+    // The engine expires moveTo after 25s. Allow a cross-map walk while
+    // retaining normal arrival, cancellation and the 0.7s blocked-path guard.
+    const intent=m.intent;
+    m.intent=function(id,cmd){
+        const accepted=intent.apply(this,arguments);
+        if(accepted && cmd?.type==='moveTo'){
+            const p=this.players.find(h=>h.id===id);
+            if(p?.dest)p.destAt=this.t+50;
+        }
+        return accepted;
+    };
+    // Match LaneMatch.cs. Only routed lane troops get the side-lane catch-up.
+    const marches=new WeakMap(),add=m.add,minionTick=m.minionTick170;
+    function march(u,row,now){
+        const age=now-row.born;
+        if(u.target || age>=25 || now>=840)row.bonus=0;
+        u.speed=row.factor*(row.base+Math.max(0,row.bonus-15*Math.floor((age+1e-7)/7)))/50;
+        if(!row.bonus)marches.delete(u);
+    }
+    m.add=function(o){
+        const u=add.apply(this,arguments);
+        if(u?.kind==='minion' && u.lane && u.route?.length && u.speed>0 &&
+            !u.chess23 && !u.harvester171 && !u.boss23 && !u.owner){
+            const stage=Math.min(4,Math.max(0,Math.floor((this.t-660)/300)+1));
+            const bonus=u.lane==='mid'||u.firstWave93?0:Math.max(0,111-4.5*Math.max(0,(this.waveNo93||2)-2));
+            const row={born:this.t,base:350+25*stage,bonus,factor:u.speed/JUNGLE6.minionSpeed};
+            marches.set(u,row);
+            march(u,row,this.t);
+        }
+        return u;
+    };
+    // Crowded melee: core movement treats the last .42 units as contact.
+    // Use that same tolerance only after a blocked approach to a visible hero.
+    const stopped=new WeakMap(),reach=m.minionReach193;
+    m.minionReach193=function(u,target){
+        const range=reach.apply(this,arguments),s=stopped.get(u);
+        if(s && s.id===target?.id && this.t-s.at>=.4 && target.kind==='hero' &&
+            this.minionAttackDistance193(u,target)<=range+.42 && this.nav.walkLine24(u,target))
+            return range+.42;
+        return range;
+    };
+    m.minionTick170=function(u,dt){
+        const row=marches.get(u);
+        if(row)march(u,row,this.t);
+        const x=u.x,z=u.z,result=minionTick.apply(this,arguments);
+        if(u.role==='melee' && u.lane && u.target && !u.cd && !u.root23 && !u.stun &&
+            Math.hypot(u.x-x,u.z-z)<.01){
+            if(stopped.get(u)?.id!==u.target)stopped.set(u,{id:u.target,at:this.t});
+        }else stopped.delete(u);
+        return result;
+    };
+
+    // One neutral represents a full camp, including small monsters and splits.
+    // First spawns / respawns for ordinary camps and epics are already provided
+    // by neutral163. Only the river pair needs a shared respawn scheduler.
+    const baseXP={blue:95,red:95,gromp:120,wolf:80,raptor:70,golem:121,crab:100};
+    const growth=[1,1,1.25,1.30,1.35,1.40,1.45,1.50];
+    const camps=m.units.filter(u=>u.neutral163 && !u.epic163);
+    const crabs=camps.filter(u=>u.kind==='crab'),opening=new Set(crabs);
+    const firstBonus=new Set(),claims=new Map(),dormant=new Set();
+    const neutralStats=m.neutralStats163,death=m.heroDeathSource170,damage=m.damage;
+    const emit=m.emit,snapshot=m.snapshot;
+    function tune(u){
+        const base=baseXP[u.camp||u.kind];
+        if(!base || !u.neutral163 || u.epic163)return;
+        u.xp163=base*growth[Math.min(8,Math.max(1,u.level163))-1]*(opening.has(u) ? 0.2 : 1);
+    }
+    camps.forEach(tune);
+    m.neutralStats163=function(u){
+        const result=neutralStats.apply(this,arguments);
+        tune(u);
+        return result;
+    };
+    // Capture the engine's credited killer (also handles pets). Suppress only
+    // this kill's legacy shared XP and percentage bonus, keeping gold, smite,
+    // buffs, damage attribution and all other death effects in the core.
+    m.heroDeathSource170=function(source,u){
+        const killer=death.apply(this,arguments);
+        if(u.neutral163 && !u.noBounty149f && u.xp163>0 && !claims.has(u)){
+            const hero=killer?.kind==='hero'?killer:this.heroOwner170(killer);
+            if(hero && (hero.team==='A'||hero.team==='E')){
+                claims.set(u,{hero,base:u.xp163});
+                u.xp163=0;
+            }
+        }
+        return killer;
+    };
+    m.emit=function(e){
+        // The core has committed a real death here, before Schwarz and hex
+        // effects adjust the wait. Time-stop saves and neutral kills skip it.
+        if(e.type==='heroKill36'){
+            const victim=this.players.find(h=>h.id===e.to);
+            if(victim && !victim.alive && victim.respawn>0){
+                const passive=this.skadiIs210(victim)?this.c.heroes.skadi.mechanics210.passive.respawn:1;
+                victim.respawn=ashTideDeath11(victim.level,this.t)*passive;
+            }
+        }
+        if(claims.size && e.type==='xp' && e.n===0)return;
+        return emit.apply(this,arguments);
+    };
+    function grant(h,n,u){
+        h.xp+=n;
+        m.emit({type:'xp',to:h.id,team:h.team,n:Math.round(n),x:u.x,z:u.z});
+        m.levelUp(h);
+    }
+    function settle(u,{hero,base}){
+        if(u.epic163==='dragon'){
+            const allies=m.players.filter(h=>h.team===hero.team && h.alive &&
+                (h===hero||Math.hypot(h.x-u.x,h.z-u.z)<22));
+            for(const h of allies)grant(h,base/allies.length,u);
+            return;
+        }
+        const equipped=JUNGLE6.tier(hero.items)>0;
+        const extra=equipped?80+(firstBonus.has(hero.id)?0:150):0;
+        if(equipped)firstBonus.add(hero.id);
+        grant(hero,base+extra,u);
+    }
+    function river(u){
+        opening.delete(u);
+        dormant.add(u);
+        u.respawn=0;
+        if(opening.size || crabs.some(c=>c.alive))return;
+        const next=crabs[Math.floor(Math.random()*crabs.length)];
+        dormant.delete(next);
+        next.waiting163=true;
+        next.respawn=next.repop163;
+        // Transfer the current kill witnesses, not those of a previous life.
+        // The normal sight system can then discover the new timer in fog.
+        next.neutralKnown163=u.neutralKnown163 && {...u.neutralKnown163};
+    }
+    const tick=m.tick;
+    m.tick=function(dt=.05){
+        // Re-enabling the jungle normally restarts every zero timer at .001.
+        // A parked crab must stay parked until chosen by the river scheduler.
+        if(this.c.training176)
+            for(const c of dormant)if(!c.alive)c.respawn=0;
+        // The core subtracts dt and checks <= 0. Align the last partial step
+        // to exactly zero to avoid an extra tick from roundoff (e.g. 78.75s).
+        if(dt>0)for(const p of this.players)
+            if(!p.alive && p.respawn>0 && p.respawn<=dt+1e-8)p.respawn=dt;
+        return tick.apply(this,arguments);
+    };
+    m.damage=function(p,u){
+        if(!u?.neutral163 || !u.alive || claims.has(u))return damage.apply(this,arguments);
+        let result,claim;
+        try{result=damage.apply(this,arguments);}
+        finally{
+            claim=claims.get(u);
+            if(claim){u.xp163=claim.base;claims.delete(u);}
+        }
+        if(!u.alive){
+            if(claim)settle(u,claim);
+            if(crabs.includes(u))river(u);
+        }
+        return result;
+    };
+    m.snapshot=function(team){
+        const view=snapshot.apply(this,arguments);
+        for(const row of [...view.units,...(view.roster||[])]){
+            if(!row.fountainSpeed159g?.bonus)continue;
+            const state=this.players.find(h=>h.id===row.id)?.fountainSpeed159g;
+            if(state?.tideBonus==null)continue;
+            row.fountainSpeed159g.bonus=state.tideBonus;
+            if(!team || row.team===team){
+                const key='fountainSpeed159g';
+                row.statusBuffs=[...(row.statusBuffs||[]).filter(b=>b.key!==key),
+                    {key,t:0,value:Math.round(100*state.tideBonus)}];
+            }
+        }
+        // Keep the existing per-team timer visibility, including epic objectives.
+        if(view.training176?.controls?.jungle===false)view.campTimers163=[];
+        return view;
+    };
 }
 function ashBegin(options,step=.05,entry103=null) {
     tickSeconds=step;
@@ -536,13 +808,17 @@ function ashBegin(options,step=.05,entry103=null) {
         !options.training && !config.hex206.enabled && mapP0.id===options.map &&
         mapP0.teamSize===5 && mapP0.arena160 &&
         (mapP0.id==='sanctuary-forest-185' && mapP0.version==='sanctuary-forest-1.8.5' && mapP0.unityJungle===10 ||
+         mapP0.id===tidalKey11 && mapP0.version==='ash-tide-11-r1' ||
          mapP0.id==='summoners-rift-14-1' && mapP0.version==='kazimierz-arena-1.6.0'));
     if(entry103===ashContact87 || kits256)ashSoloBalance123(config);
     if(entry103===ashContact87)config.pcOffline256=true;
+    const tide11=!options.trial && config.map.id===tidalKey11;
+    if(tide11)ashTidePrepare11(config);
     const nextBattle = new module.exports.Match(config,seats,{fillAI:!options.trial});
     ashCheckRoomHeroes(options,nextBattle.players);
     battle = nextBattle;
     if(kits256)ashBindSpring125(battle);
+    if(tide11)ashTidePace11(battle);
     processedOrders=new Map();
     ashObserveItems27(battle);
     previousDelta=null;
@@ -1306,6 +1582,7 @@ function ashCreateWalkGrid(match,mapId) {
         map?.unityJungle===7?[3857485747]:map?.unityJungle===6?[3313390491]:map?.unityJungle===5?[2687752097]:map?.unityJungle===4?[242987559,3720580441]:
         map?.unityJungle===3?[2645815123]:map?.unityJungle===2?[1144363071]:
         map?.unityJungle===1?[2215239482,3422978067]:[1824941121],'sanctuary-forest-1.8.5'] :
+        mapId===tidalKey11 ? [[424336412],'ash-tide-11-r1'] :
         mapId==='summoners-rift-14-1' ? [[508878353,3639563325,1644994475],'kazimierz-arena-1.6.0'] : null;
     if (!known || !map || !nav || !(nav.arenaBins160 instanceof Map) || map.id!==mapId || map.version!==known[1] || map.teamSize!==5 || !map.arena160 ||
         nav.duel149h || !known[0].includes(nav.laneMapSignature176) || !Array.isArray(nav.arenaWalls160) ||
@@ -1857,6 +2134,7 @@ function ashStartDraft(options,soloLane110=false){
         !options.trial && !options.dukeTrial && map.id===options.map && map.teamSize===5 && map.arena160 &&
         (map.id==='sanctuary-forest-185' && map.version==='sanctuary-forest-1.8.5' &&
           (map.unityJungle===10 || options.grandSanctuary && map.unityJungle===4) ||
+         map.id===tidalKey11 && map.version==='ash-tide-11-r1' ||
          map.id==='summoners-rift-14-1' && map.version==='kazimierz-arena-1.6.0');
     const heroes=ashRoomRestricted(options)?{...settings.heroes}:settings.heroes;
     if(heroes!==settings.heroes){

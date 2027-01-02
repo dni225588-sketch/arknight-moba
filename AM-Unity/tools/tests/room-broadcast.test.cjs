@@ -38,7 +38,7 @@ test('lobby precomputation keeps map edges only and never reuses routes or RNG',
     assert.equal(warm.ashDrainReplay(),cold.ashDrainReplay());
     const different=session();
     different.ashPrimeRoom(options);
-    different.ashBeginRoom({...options,map:'summoners-rift-14-1',grandSanctuary:false});
+    different.ashBeginRoom({...options,map:'ash-tide-11',grandSanctuary:false});
     assert.ok(!different.current().nav.arenaSearch160);
 });
 

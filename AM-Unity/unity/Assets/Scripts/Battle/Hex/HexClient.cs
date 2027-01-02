@@ -79,7 +79,7 @@ namespace AshLan
             hexRetry=0;
         }
         bool DesktopHexMap=>PcSettingsSupported && !TouchInterface &&
-            (options.map=="sanctuary-forest-185" || options.map=="summoners-rift-14-1" || options.map=="prts-duel149h");
+            (MapData.FivePlayerMap(options.map) || options.map=="prts-duel149h");
 
         void LaunchHex254()
         {

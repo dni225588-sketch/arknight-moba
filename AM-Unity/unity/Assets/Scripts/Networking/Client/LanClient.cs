@@ -78,7 +78,7 @@ namespace AshLan
             Debug.Log($"ASH_CLIENT version={Application.version} platform={Application.platform} unity={Application.unityVersion}");
             Application.runInBackground = true;
             Application.targetFrameRate = 60;
-            if(sceneMap!=null){options.map=sceneMap.mapId;sceneMap.gameObject.SetActive(false);}
+            if(sceneMap!=null){options.map=AshRules.RuleCatalog.ForSelection(sceneMap.mapId);sceneMap.gameObject.SetActive(false);}
             var cam=arenaCamera!=null?arenaCamera:Camera.main;
             if(cam==null)cam=new GameObject("Battle Camera").AddComponent<Camera>();
             arenaCamera=cam;

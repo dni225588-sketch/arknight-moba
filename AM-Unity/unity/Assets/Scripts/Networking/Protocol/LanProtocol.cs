@@ -20,6 +20,10 @@ namespace AshLan
     [Serializable] public class MapSite { public float x,z;public bool inner; }
     [Serializable] public class MapData
     {
+        public const string TideId=AshRules.RuleCatalog.TideMapId, TideChart="AshTide11/Chart";
+        public const string SanctuaryId="sanctuary-forest-185";
+        internal static bool FivePlayerMap(string key) => key==TideId || key==SanctuaryId;
+        internal static bool SupportsJungle(string key) => FivePlayerMap(key) || key==AshRules.RuleCatalog.LegacyArenaId;
         public const int SanctuaryLayout=4, GrandLayout=5, ReedLayout=6, WideLayout=7, TideLayout=8, OpenLayout=9, GardenLayout=10;
         public bool GardenSanctuary=>id=="sanctuary-forest-185" && unityJungle==GardenLayout;
         public bool OpenSanctuary=>GardenSanctuary || id=="sanctuary-forest-185" && unityJungle==OpenLayout;

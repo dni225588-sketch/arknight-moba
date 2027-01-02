@@ -210,7 +210,9 @@ namespace AshLan
 
         public Battlefield(Camera camera,MapData map,Texture2D floor) : this(camera,map,floor,null) {}
 
-        internal Battlefield(Camera camera,MapData map,Texture2D floor,ArenaArt prepared,bool webRoom=false)
+        public Battlefield(Camera camera,MapData map,Texture2D floor,bool training) : this(camera,map,floor,null,false,training) {}
+
+        internal Battlefield(Camera camera,MapData map,Texture2D floor,ArenaArt prepared,bool webRoom=false,bool training=false)
         {
             this.camera=camera;artMap=map.id;
 #if UNITY_STANDALONE_WIN || UNITY_ANDROID
@@ -236,7 +238,7 @@ namespace AshLan
             float hx=map.halfX>0?map.halfX:map.half, hz=map.halfZ>0?map.halfZ:map.half;
             extent=Mathf.Max(hx,hz);
             halfX=hx;halfZ=hz;
-            if((map.id=="sanctuary-forest-185" || map.id=="summoners-rift-14-1") && map.walls23!=null)
+            if(MapData.SupportsJungle(map.id) && map.walls23!=null)
                 foreach(var wall in map.walls23)
                     if(wall.points?.Length>=3)skillWalls.Add(new SkillWall(wall));
             SpriteRenderer ground;
@@ -303,7 +305,9 @@ namespace AshLan
                 ground.transform.SetParent(scene.transform,false);
                 // The old Arenas export predates the river pit changes. Use the
                 // matching baked surface for both the ground and the minimap.
-                if(sanctuary)
+                if(map.id==MapData.TideId)
+                    floor=Resources.Load<Texture2D>(MapData.TideChart)??floor;
+                else if(sanctuary)
                 {
                     string surface=map.unityJungle==3 ? "Legacy/Ivory" :
                         map.unityJungle==2 ? "Legacy/TwinMoon" :
@@ -359,6 +363,13 @@ namespace AshLan
             fog.wrapMode=TextureWrapMode.Clamp;
             Camera.onPreRender+=PrepareHeroClearance;
             Camera.onPostRender+=ClearHeroClearance;
+            if(map.id==MapData.TideId)
+            {
+                minimapChart=floorSprite.texture;
+                defences=BindTideField(map);
+                if(training)BindTidePracticeSites();
+                return;
+            }
             if(layout!=null)
                 atmosphere=ArenaAtmosphere.Create(scene.transform,map,layout,relief,fog);
             if(relief!=null)
@@ -366,6 +377,7 @@ namespace AshLan
                 if(sanctuary && !legacySanctuary)
                     minimapChart=Resources.Load<Texture2D>((map.WideMid?map.DistrictPath:"Relief/"+map.id)+"/Minimap");
                 relief.BindFog(fog,map);
+                if(sanctuary && !training)HideSanctuarySites();
                 return;
             }
 #if UNITY_STANDALONE_WIN || UNITY_EDITOR_WIN
@@ -658,7 +670,7 @@ namespace AshLan
                 var move=sheet.clips?[1];
                 a.walkDistance=OperatorStride.ClipDistance(move?.stride??0,move?.cycles??1);
             }
-            if(layout!=null && (u.kind=="tower" || u.kind=="base"))
+            if((layout!=null || defences!=null) && (u.kind=="tower" || u.kind=="base"))
             {
                 var model=defences!=null?defences.Find(u.id):null;
                 if(model!=null)
@@ -671,7 +683,7 @@ namespace AshLan
                     a.sheet=null;
                     return a;
                 }
-                var authored=layout.Structure(u.id);
+                var authored=layout==null?null:layout.Structure(u.id);
 #if UNITY_STANDALONE_WIN
                 // The authored nexus returns before the optical offset in the fallback path.
                 // The two raised courts write depth across its pivot. Keep the same root,
@@ -732,7 +744,7 @@ namespace AshLan
                 if(u.kind=="tower")a.root.transform.localScale=Vector3.one*1.6875f;
             }
             a.root.transform.SetParent(scene.transform,false);
-            if(u.hexKnight206 || u.hexMirror206 || (layout!=null && u.kind=="hero" && sheet!=null))
+            if(u.hexKnight206 || u.hexMirror206 || ((layout!=null || tideGround!=null) && u.kind=="hero" && sheet!=null))
                 AttachVisibleSprite(a.image);
             if(sheet!=null && (neutral || u.kind=="hero" || u.hexKnight206))a.shadow=HeroShadow(a.root.transform);
             a.baseScale=a.root.transform.localScale;
@@ -1142,6 +1154,7 @@ namespace AshLan
             bool resetFog=current==null || teamChanged || view.time<current.time || view.time-current.time>.25f ||
                 fogClear!=(view.vision==null || view.vision.Length==0) || (origin-fogOrigin).sqrMagnitude>16;
             atmosphere?.SetTime(view.time);
+            if(tideGround)SetTideTime(view.time);
             if(current==null || current.time!=view.time)poseReceivedAt=Time.unscaledTime;
             float previousTime=current==null?float.NegativeInfinity:current.time;
             var previousUnits=current?.units;
@@ -1470,6 +1483,7 @@ namespace AshLan
             float poseElapsed=Mathf.Min(elapsed,.15f);
             lastAnimatedElapsed=elapsed;
             atmosphere?.SetTime(current.time+poseElapsed);
+            if(tideGround)SetTideTime(current.time+poseElapsed);
 #if UNITY_STANDALONE_WIN
             AnimateWatchmen(current.time+poseElapsed);
 #endif
@@ -2591,6 +2605,13 @@ namespace AshLan
             ReleaseWebRelief30();
 #endif
             DestroyOwned(horizonMaterial);
+            DisposeRim();
+            DisposeNight();
+            DestroyOwned(siteMesh);
+            DestroyOwned(siteMaterial);
+            DestroyOwned(tideGround);
+            DestroyOwned(tideSurface);
+            DestroyOwned(tideBuildings);
             DestroyOwned(horizonMesh);
             DestroyOwned(hoverMaterial);
             DestroyOwned(indicatorMaterial);

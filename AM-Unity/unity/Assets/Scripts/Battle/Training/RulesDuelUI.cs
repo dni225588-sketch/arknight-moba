@@ -378,7 +378,7 @@ namespace AshLan
                 return;
             }
             if (duelSetup && BattleButton(new Rect(left + back + 8, top + 268, back, 36), "三路兵线推演"))
-            { EnterLanes(LaneObservation.Sanctuary); return; }
+            { EnterLanes(options.map==LaneObservation.Arena ? LaneObservation.Arena : LaneObservation.Sanctuary); return; }
             if (LeaveButton(new Rect(left + w - back, top + 268, back, 36), "返回大厅")) RequestBattleExit();
         }
 

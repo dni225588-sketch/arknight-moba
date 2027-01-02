@@ -49,7 +49,7 @@ namespace AshLan
 
         internal IEnumerator PrepareEpics258()
         {
-            if(!offlinePresentation257 || (artMap!="sanctuary-forest-185" && artMap!="summoners-rift-14-1"))yield break;
+            if(!offlinePresentation257 || !MapData.SupportsJungle(artMap))yield break;
             InitEpicFx258();
             foreach(var art in epicArt258)
             {

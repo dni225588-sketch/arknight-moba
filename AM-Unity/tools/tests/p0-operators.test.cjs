@@ -134,7 +134,8 @@ test('Typhon E and R share the slow opener per enemy, without suppressing hits',
 test('Typhon locks a visible hero at 23, warns at a static point, and splashes with no stun',()=>{
     for(const solo of [false,true])for(const map of [sanctuary,arena]){
         const {m,p,u,skill,row,step,frame,dt}=duel('typhon',{solo,map,distance:23.1,defense:[3111]});
-        const ally=m.players.find(q=>q.id==='A1');ally.x=21;ally.z=0;
+        // At z=0 the target would be behind a Tide jungle wall.
+        const ally=m.players.find(q=>q.id==='A1');ally.x=21;ally.z=u.z=p.z=map===arena?7:0;
         assert(m.visible(p.team,u));assert(!m.skill(p,2,u));
         close(row().range,13);close(row().attackReachP0,13);u.x=23;
         skill(2);close(row().typhonShotsP0,5);u.x=26.1;step(dt);
@@ -196,7 +197,7 @@ test('P0 does not bleed into hex, training, duel or old sanctuary',()=>{
     close(m.c.heroes.nearl2.mechanics167.r.shield,.25);
 });
 test('workshop copies cannot inherit the ordinary map gate even when they use its content and version',()=>{
-    for (const base of [sanctuary,'summoners-rift-14-1']) {
+    for (const base of [sanctuary,arena]) {
         const catalog=structuredClone(config);
         g.ashCatalog(catalog);
         const draft=JSON.parse(g.ashEditMap(base));

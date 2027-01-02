@@ -28,7 +28,7 @@ namespace AshLan
             SetConnectionTab(tab);
             if(!join)
             {
-                options.map=hallRoomMode==2?"prts-duel149h":"sanctuary-forest-185";
+                options.map=hallRoomMode==2?"prts-duel149h":SelectedFiveMap;
                 options.scrim=null;
                 SelectMode(hallRoomMode==1?1:0);
             }

@@ -18,9 +18,7 @@ namespace AshLan
         {
             battlefield?.Dispose();
             battlefield = null;
-            var prefab = Resources.Load<GameObject>("Battlefields/" + map.id);
-            if (prefab != null && prefab.GetComponent<ArenaArt>() != null) arena.Clear();
-            else arena.Configure(map);
+            PrepareBattleFloor(map);
             battlefield = new Battlefield(arenaCamera, map, arena.Texture) { SmoothMovement = true, ReduceFlashes = LessFlash, MinimapMedia = media };
         }
 
@@ -142,7 +140,7 @@ namespace AshLan
             float right = width - 308;
             if (BattleButton(new Rect(151, 5, 90, 34), "圣堂遗迹", sanctuary) && !sanctuary)
             { EnterLanes(LaneObservation.Sanctuary); return; }
-            if (BattleButton(new Rect(245, 5, 104, 34), "卡西米尔", !sanctuary) && sanctuary)
+            if (BattleButton(new Rect(245, 5, 104, 34), "潮痕遗迹", !sanctuary) && sanctuary)
             { EnterLanes(LaneObservation.Arena); return; }
             BattleLabel(new Rect(353, 5, right - 356, 34), DuelTime(state.Tick), battleCenter, BattleGold);
             if (BattleButton(new Rect(right, 5, 68, 34), lanes.Finished ? "已结束" : lanesPaused ? "继续" : "暂停",

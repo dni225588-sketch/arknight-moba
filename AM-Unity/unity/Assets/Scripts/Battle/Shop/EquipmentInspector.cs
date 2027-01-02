@@ -25,8 +25,9 @@ namespace AshLan
         Page127 Item127(string id)
         {
             if(id==null||!ActiveBook127)return null;
-            if(book127==null || book127.rules!=frontRules)
-                book127=new EquipmentBook127(frontRules);
+            bool tide=activeMap?.id==MapData.TideId;
+            if(book127==null || book127.rules!=frontRules || book127.tide!=tide)
+                book127=new EquipmentBook127(frontRules,tide);
             return book127.Get(id);
         }
         void StyleBook127()

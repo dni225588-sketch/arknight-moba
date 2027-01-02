@@ -47,7 +47,7 @@ namespace AshLan
         NativeRoom nativeRoom;
         string hostAddress="127.0.0.1";
         string LocalId => room!=null?id:nativeRoom?.PlayerId??"local";
-        readonly MatchOptions options = new MatchOptions { grandSanctuary=true };
+        readonly MatchOptions options = new MatchOptions { map=MapData.TideId, grandSanctuary=true };
         Snapshot localView;
         double tickDebt;
         int roomSteps;
@@ -209,7 +209,7 @@ namespace AshLan
                 roomLoads.Add(Resources.LoadAsync<Shader>(BattleEffectPool.ShaderPath));
                 media.QueueDockIcons(roomLoads,options.hero,options.summons);
             }
-            if(roomArenaAsset==null && (map=="prts-duel149h" || map=="sanctuary-forest-185" || map=="summoners-rift-14-1"))
+            if(roomArenaAsset==null && (map=="prts-duel149h" || map==MapData.SanctuaryId))
                 roomArenaAsset=Resources.LoadAsync<GameObject>("Battlefields/"+map);
             void Queue(string hero)
             {
@@ -256,18 +256,19 @@ namespace AshLan
             battleSkills.Clear();
             activeMap=map;
             StartRecording();
-            // Authored battlefields already own their ground sprite and minimap.
-            // Keep the procedural floor for custom maps and missing art.
-            var asset=string.IsNullOrEmpty(map.id)?null:Resources.Load<GameObject>("Battlefields/"+map.id);
-            var prefab=asset==null?null:asset.GetComponent<ArenaArt>();
-            if(prefab==null)arena.Configure(map);
-            else arena.Clear();
-            OpenBattlefield(map,prepared);
+            PrepareBattleFloor(map);
+            OpenBattlefield(map,prepared,options.training);
         }
 
-        void OpenBattlefield(MapData map,ArenaArt prepared=null)
+        void PrepareBattleFloor(MapData map)
         {
-            battlefield=new Battlefield(arenaCamera,map,arena.Texture,prepared){SmoothMovement=true,ReduceFlashes=LessFlash,MinimapMedia=media};
+            if(map.id==MapData.TideId || Battlefield.AuthoredArena(map)==null)arena.Configure(map);
+            else arena.Clear();
+        }
+
+        void OpenBattlefield(MapData map,ArenaArt prepared=null,bool training=false)
+        {
+            battlefield=new Battlefield(arenaCamera,map,arena.Texture,prepared,room!=null && ReferenceEquals(map,webMap),training){SmoothMovement=true,ReduceFlashes=LessFlash,MinimapMedia=media};
             // Input runs before the first HUD repaint. Both must use the same camera.
             FitBattleViewport(Screen.height/InterfaceScale);
         }
@@ -357,7 +358,7 @@ namespace AshLan
             if(lanes!=null)yield break;
             if(localView?.roster!=null && Array.Exists(localView.roster,u=>u?.hero=="silence2"))
                 yield return "Units/medicalDrone";
-            if(activeMap?.id!="sanctuary-forest-185" && activeMap?.id!="summoners-rift-14-1")yield break;
+            if(!MapData.SupportsJungle(activeMap?.id))yield break;
             foreach(string key in new[]{"blue","red","wolf","raptor","gromp","golem"})
                 yield return "Neutrals/"+key;
         }
@@ -1773,12 +1774,7 @@ namespace AshLan
 #endif
                 battlefield?.Dispose();media.Reset();localView=null;activeMap=map;
                 var prepared=RoomArena(map);
-                bool legacy=map.id=="sanctuary-forest-185" && map.unityJungle!=MapData.SanctuaryLayout && !map.GrandSanctuary;
-                // Authored arenas supply both terrain and minimap. Only a custom
-                // or legacy map needs the CPU raster and texture upload.
-                var asset=legacy || string.IsNullOrEmpty(map.id)?null:Resources.Load<GameObject>("Battlefields/"+map.id);
-                if(asset!=null && asset.TryGetComponent<ArenaArt>(out _))arena.Clear();
-                else arena.Configure(map);
+                PrepareBattleFloor(map);
                 OpenBattlefield(map,prepared);
                 ReleaseRoomArt();
             }

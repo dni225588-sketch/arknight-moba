@@ -146,7 +146,9 @@ namespace AshLan
             {
                 // The active sanctuary layout uses the garden minimap. The old
                 // surface is still required for replays and stripped builds.
-                if(key=="sanctuary-forest-185")
+                if(key==MapData.TideId)
+                    texture=Resources.Load<Texture2D>(MapData.TideChart);
+                else if(key==MapData.SanctuaryId)
                     texture=Resources.Load<Texture2D>("Relief/GardenSanctuary/Minimap");
                 mapThumbnails[key]=texture=texture??Resources.Load<Texture2D>("Relief/"+key+"/Surface")??
                     Resources.Load<Texture2D>("Arenas/"+key);

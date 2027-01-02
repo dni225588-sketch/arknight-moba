@@ -43,7 +43,7 @@ namespace AshLan
         void RefreshGeometry()
         {
             editMap=JsonUtility.FromJson<MapData>(rawMap);
-            arena.Configure(editMap);
+            arena.Configure(editMap,useChart:false);
             handles=JsonUtility.FromJson<MapHandleList>(localMatch.MapHandles(layer)).rows;
         }
         void CloseWorkshop()

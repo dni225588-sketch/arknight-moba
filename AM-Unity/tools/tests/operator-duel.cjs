@@ -20,7 +20,7 @@ const g = new Function('module','Math',[read('game/lan-core.cjs'),draft,local('M
     .join('\n;\n'))({exports:{}},math);
 const ids = JSON.parse(g.ashCatalog(config)).heroes.map(h=>h.id);
 const unlocked = g.api.Match.theresisTrialRules.humanPool(config.heroes,[{theresisTrialUnlocked:true,dukeTrialUnlocked:true}]);
-const sanctuary='sanctuary-forest-185', arena='summoners-rift-14-1';
+const sanctuary='sanctuary-forest-185', arena='ash-tide-11';
 const close=(actual,expected,tolerance=1e-6)=>assert(Math.abs(actual-expected)<=tolerance,String(actual)+' ≠ '+expected);
 const team=(side,heroes,summons)=>[...new Set([...heroes,'chen','bagpipe','logos','typhon','haruka','ines','zuole'])]
     .slice(0,5).map((hero,i)=>({id:side==='A'&&i===0?'local':side+i,name:hero,hero,team:side,summons,

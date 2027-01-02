@@ -22,6 +22,7 @@ namespace AshRules
         readonly DuelNavigation nav;
         readonly Brush[] brushes;
         readonly double minionSense, projectileSpeed, minimumFlight, armorPen;
+        readonly bool tide;
         double time, nextWave = 7;
         int wave, sequence, eventId;
 
@@ -79,6 +80,7 @@ namespace AshRules
             internal Point[] Route;
             internal int RouteIndex, Generation;
             internal double Hp, MaxHp, Ad, Armor, Mr, Range, Interval, Speed, Radius;
+            internal double MarchStart, MarchBonus;
             internal double Cooldown, MoveUntil, PushBudget;
             internal Unit Target;
             internal Pursuit Pursuit;
@@ -103,6 +105,7 @@ namespace AshRules
             if (catalog == null) throw new ArgumentNullException(nameof(catalog));
             var pack = catalog.GetMap(mapId);
             var map = pack["map"];
+            tide = (string)map["id"] == RuleCatalog.TideMapId;
             nav = new DuelNavigation(pack, true);
             AddObjectives(map);
             foreach (var row in map["lanes"])
@@ -180,6 +183,13 @@ namespace AshRules
             if (Winner == null) Spawn(team);
         }
 
+        // Keep the independent lane simulator in step with ashTidePace11.
+        static double TideSpeed(double born, double bonus, double age)
+        {
+            var stage = Math.Min(4, Math.Max(0, Math.Floor((born - 660) / 300) + 1));
+            return (350 + 25 * stage + Math.Max(0, bonus - 15 * Math.Floor((age + 1e-7) / 7))) / 50;
+        }
+
         void Spawn(string only)
         {
             ++wave;
@@ -188,6 +198,8 @@ namespace AshRules
             foreach (string team in Teams)
             {
                 var route = team == "A" ? lane.Forward : lane.Reverse;
+                var bonus = tide && lane.Id != "mid" && wave > 1 && time < 840
+                    ? Math.Max(0, 111 - 4.5 * (wave - 2)) : 0;
                 var direction = route[1] - route[0];
                 var length = direction.Length;
                 if (length > 0) direction /= length;
@@ -202,7 +214,8 @@ namespace AshRules
                         At = route[0] + direction * (9 - j * 2), Route = route, RouteIndex = 1, Lane = lane.Id,
                         Hp = hp, MaxHp = hp, Ad = 32 * (1 + .09 * tier) * (siege ? 1.5 : 1),
                         Armor = 10 + 2.5 * tier + (siege ? 18 : 0), Mr = 10 + 2.5 * tier,
-                        Range = ranged ? 11 : 4, Interval = 1.15, Speed = 5.8, Radius = siege ? 1.85 : 1.7,
+                        Range = ranged ? 11 : 4, Interval = 1.15, Speed = tide ? TideSpeed(time, bonus, 0) : 5.8, Radius = siege ? 1.85 : 1.7,
+                        MarchStart = time, MarchBonus = bonus,
                         FirstWave = wave == 1, BeforeObjectives = Tick == 0
                     });
                 }
@@ -246,7 +259,16 @@ namespace AshRules
                 p.Stun = Math.Max(0, p.Stun - Dt);
                 p.Slow = Math.Max(0, p.Slow - Dt);
                 if (p.Stun > 0) continue;
-                if (p.Minion) MinionTurn(p);
+                if (p.Minion)
+                {
+                    if (tide && p.MarchBonus > 0)
+                    {
+                        var age = time - p.MarchStart;
+                        if (p.Target != null || age >= 25 || time >= 840) p.MarchBonus = 0;
+                        p.Speed = TideSpeed(p.MarchStart, p.MarchBonus, age);
+                    }
+                    MinionTurn(p);
+                }
                 else if (p.Structure) StructureTurn(p);
             }
             if (objectiveTurn == units.Count) AdvanceObjectives(reverse);

@@ -5,7 +5,7 @@ const read=f=>fs.readFileSync(path.join(resources,f),'utf8');
 const gameSrc=fs.readFileSync(path.join(resources,'../../../game/lan-core.cjs'),'utf8');
 const bridge=read('LocalMatch.js.txt');
 const spring=read('../Scripts/Battle/Skills/SpringRules.cs').match(/Source=@"([\s\S]*?)"; } }/)[1].replaceAll('""','"');
-const forest='sanctuary-forest-185',arena='summoners-rift-14-1';
+const forest='sanctuary-forest-185',arena='summoners-rift-14-1',tide='ash-tide-11';
 const heroes=['chen','gladiia','ceobe','exusiai','saria','ulpian','texas2','logos','schwarz','haruka'];
 const distance=(a,b)=>Math.hypot(a.x-b.x,a.z-b.z);
 const round=x=>Math.round(x*1000)/1000;
@@ -16,12 +16,15 @@ function begin(map,solo=false,training=false,record=false,lineup=heroes){
  'ashReplayFrame,ashOpenReplay,ashReadChunk,ashDrainReplay,ashFinishReplay,'+
  'live:()=>({m:battle,dt:tickSeconds,grid:walkGrid}),core:module.exports};')({exports:{}});
  const config=JSON.parse(read('Match/Config.bytes'));
+ // Historical 20/40 Hz traces depend on precise wall coordinates. Only the
+ // replay fixture needs this board. No old map is shipped in the catalogue.
+ if(map===arena)config.maps17[arena]={...structuredClone(require('./fixtures/navigation-archive.json')),solids:[]};
  api.ashCatalog(config);
  const seats=lineup.map((hero,i)=>({hero,id:i?'seat'+i:'local',team:i<5?'A':'E',bot:false,theresisTrialUnlocked:hero==='theresis'}));
  const deployed=JSON.parse((solo?api.ashBeginSolo87:api.ashBeginRoom)({map,grandSanctuary:true,hero:lineup[0],team:'A',seats,training,record})).map;
  const {m,dt,grid}=api.live();
  assert.equal(m.c.balanceP0,!training);
- assert.equal(m.nav.laneMapSignature176,map===arena?1644994475:863213069);
+ assert.equal(m.nav.laneMapSignature176,map===arena?1644994475:map===tide?424336412:863213069);
  assert.ok(grid.current());
  return {m,dt,grid,api,deployed,step:()=>api.ashLocalTick()};
 }
@@ -68,10 +71,10 @@ test('arena cover is playable, immutable at source and exported at the real inte
 });
 
 test('terrain sight clips both teams at permanent walls, including detectors, but not tower plinths',()=>{
- for(const [id,x,z] of [[forest,2,36],[arena,8,2]]){
+ for(const [id,x,z] of [[forest,2,36],[arena,8,2],[tide,26,10]]){
   const {m,api,deployed}=begin(id);
   assert.deepEqual(deployed.sightWalls,m.map.sightWalls);
-  assert.equal(deployed.sightWalls.length,id===forest?36:70);
+  assert.equal(deployed.sightWalls.length,id===forest?36:id===tide?69:70);
   for(const tower of m.units.filter(u=>u.kind==='tower')){
    const hull=api.core.Match.towerHull255(m.nav,tower);
    assert.ok(!deployed.sightWalls.includes(hull.id));
@@ -189,13 +192,23 @@ function closest(A,B){
 }
 test('the current footprint file agrees with all tower hulls and each demolished hull leaves the other colliders intact',()=>{
  const outlines=JSON.parse(read('Match/TowerFootprints254.json'));
- for(const map of [forest,arena])for(const solo of [true,false]){
+ // Tide includes all 22 hulls in its static map, already in world coordinates.
+ const baked=JSON.parse(read('Match/Config.bytes')).maps17[tide].map.walls23;
+ for(const map of [forest,tide])for(const solo of [true,false]){
   const {m,grid}=begin(map,solo),towers=m.units.filter(q=>q.kind==='tower'),hulls=new Set();
   assert.equal(towers.length,22);
   if(solo)towers.reverse();
   for(const t of towers){
    const b=m.constructor.towerHull255(m.nav,t);
    assert.ok(b && !grid.point(t.x,t.z) && !m.nav.walkClear24(t.x,t.z),t.id);
+   if(map===tide){
+    const hull=baked.find(w=>w.id==='hull254-'+t.id);
+    assert.equal(hull.kind,'towerFootprint');
+    assert.equal(b.id,hull.id);
+    assert.deepEqual(b.points,hull.points);
+    hulls.add(b);
+    continue;
+   }
    const [wall,...vertices]=outlines[map][t.id];
    assert.ok(b.id===wall||b.id==='hull254-'+t.id,t.id);
    assert.equal(b.points.length*2,vertices.length,t.id);
@@ -1376,7 +1389,7 @@ test('a harvester under attack does not bypass or retarget the enemy blocking th
 });
 
 test('all paid tiers retain cost, composition, attack and legal locations on both maps and teams',()=>{
- for(const map of [arena,forest]){
+ for(const map of [tide,forest]){
   const {m,grid}=begin(map);
   const add=m.add;
   m.add=function(o,...args){
@@ -1398,7 +1411,10 @@ test('all paid tiers retain cost, composition, attack and legal locations on bot
     assert.equal(m.pool100[team],500-t.cost);
     rows.forEach((p,i)=>{
      const stats=m.costStats147(p.role);
-     for(const key of ['ad','maxHp','armor','mr','atkCd','range','speed','gold'])assert.equal(p[key],stats[key]);
+     for(const key of ['ad','maxHp','armor','mr','atkCd','range','gold'])assert.equal(p[key],stats[key]);
+     // At 30 min or later the Tide march pace is 450/50, with each role's speed ratio preserved.
+     const expected=map===tide?9*stats.speed/5.8:stats.speed;
+     assert.ok(Math.abs(p.speed-expected)<1e-8);
      checkSlot(m,p,8+i*5);
     });
    }

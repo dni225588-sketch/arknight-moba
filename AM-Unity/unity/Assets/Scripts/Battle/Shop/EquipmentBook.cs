@@ -24,6 +24,7 @@ namespace AshLan
             internal readonly List<Part> inputs=new List<Part>(),outputs=new List<Part>();
         }
         internal readonly RuleCatalog rules;
+        internal readonly bool tide;
         internal readonly Dictionary<string,Page> pages=new Dictionary<string,Page>(StringComparer.Ordinal);
         internal Page Get(string id)=>id!=null&&pages.TryGetValue(id,out var page)?page:null;
         static void Link(Page a,Page b,string note)
@@ -50,9 +51,10 @@ namespace AshLan
             }
         }
         static string Add(string s,string piece)=>string.IsNullOrEmpty(s)?piece:s+"   /   "+piece;
-        internal EquipmentBook127(RuleCatalog source)
+        internal EquipmentBook127(RuleCatalog source,bool tide=false)
         {
             rules=source;
+            this.tide=tide;
             var items=new List<JObject>(source.ItemIds.Count);
             foreach(var id in source.ItemIds)
             {
@@ -63,6 +65,7 @@ namespace AshLan
                 string desc=(string)item["desc"]??(string)fx?["text"]??"";
 #if UNITY_STANDALONE_WIN && !UNITY_EDITOR
                 desc=Guide259.Item(id,desc);
+                if(tide)desc=ShopCatalog.TideDescription(id,desc);
 #endif
                 // The live quote consumes 2420 only, despite the older descriptions.
                 if(id=="arena_2420")desc=desc.Replace("耗尽，可继续合成","耗尽。当前配方只抵扣未使用的雕像");

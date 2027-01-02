@@ -69,7 +69,8 @@ namespace AshLan
             options.hero=Heroes[index];
             options.training=options.draft=options.trial=options.dukeTrial=false;
             options.summons=new[]{"flash",index%5==1?"smite":"heal"};
-            if(options.map!="summoners-rift-14-1")options.map="sanctuary-forest-185";
+            options.map=AshRules.RuleCatalog.ForSelection(options.map);
+            if(!MapData.FivePlayerMap(options.map))options.map=MapData.SanctuaryId;
         }
     }
 
@@ -158,6 +159,8 @@ namespace AshLan
 #endif
                     Call(null,PatriotRules.Source);
                     Catalog=JsonUtility.FromJson<MatchCatalog>(CallUtf8("ashCatalog",config,config.Length));
+                    if(Array.Exists(Catalog.maps,m=>m.id==AshRules.RuleCatalog.LegacyArenaId))
+                        Catalog.maps=Array.FindAll(Catalog.maps,m=>m.id!=AshRules.RuleCatalog.LegacyArenaId);
                     foreach(var item in Catalog.items)item.desc=ContentEntry.Currency(item.desc);
                     return true;
                 }

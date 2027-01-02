@@ -129,7 +129,7 @@ namespace AshLan
             {
                 // The host has the live walkable brush anchors. Send that
                 // same geometry on both initial join and reconnect.
-                bool deployedMap=activeMap.GrandSanctuary ||
+                bool deployedMap=activeMap.GrandSanctuary || activeMap.id==MapData.TideId ||
                     localView.balanceP0 && activeMap.id=="summoners-rift-14-1";
                 string custom=deployedMap?JsonUtility.ToJson(new Config{map=activeMap}):
                     options.map.StartsWith("custom-")?JsonUtility.ToJson(new Config{map=localMatch.Map(options.map)}):null;

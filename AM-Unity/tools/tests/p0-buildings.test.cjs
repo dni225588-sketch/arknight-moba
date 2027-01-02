@@ -16,7 +16,7 @@ const api=new Function('module',source+
   'live:()=>battle,core:module.exports};')({exports:{}});
 const catalog=JSON.parse(asset('Match/Config.bytes'));
 api.ashCatalog(catalog);
-const forest='sanctuary-forest-185',arena='summoners-rift-14-1';
+const forest='sanctuary-forest-185',arena='ash-tide-11';
 const extended=process.env.P0_BUILDINGS_EXTENDED==='1';
 function begin(map=forest,hero='typhon',solo=false,extra={}){
   const seats=[hero,'gladiia','ceobe','exusiai','saria','ulpian','texas2','logos','schwarz','haruka']
@@ -416,14 +416,15 @@ test('Mon3tr can hit a legal tower for Kaltsit without shooting through other wa
     assert.ok(inner.hp<inner.maxHp);
     assert.ok(events.some(e=>e.action==='petHit'&&e.to===inner.id));
   }
-  // The near side of sr-wall-082 is within command range of E3. Only
-  // the tower's own hull can be ignored when evaluating the order.
-  const m=begin(arena,'kaltsit'),p=m.players[0],high=tower(m,3);
-  tower(m,4).alive=tower(m,5).alive=false;
-  setup(m,p,high,10);
+  // The northern rampart clips a legal order at E9. Only the target's own hull may be ignored.
+  const m=begin(arena,'kaltsit'),p=m.players[0],high=tower(m,9);
+  tower(m,10).alive=false;
+  m.t=15;
+  Object.assign(p,{x:high.x+10.25,z:high.z});
   const command=()=>m.intent(p.id,{type:'attack',target:high.id,kaltsitPetOrder201:true});
   assert.equal(command(),true);
-  Object.assign(p,{x:high.x+10/Math.SQRT2,z:high.z+10/Math.SQRT2});
+  const angle=191*Math.PI/180;
+  Object.assign(p,{x:high.x+10.25*Math.cos(angle),z:high.z+10.25*Math.sin(angle)});
   assert.ok(m.nav.walkClear24(p.x,p.z));
   assert.equal(command(),false);
 });
@@ -442,7 +443,12 @@ test('all 12 lane ends lead to the far surviving door, then the core without rem
     Object.assign(p,last,{routeIndex,bot:true,lane,aiThink:0});
     m.ai(p,.025);
     assert.equal(p.target,null);
-    assert.deepEqual(p.goal,{x:far.x,z:far.z});
+    if(map===arena&&lane==='mid'){
+      // Tide mid ends within tower range. Without a minion pushed up, the bot has to pull back.
+      assert.ok(distance(far)<far.range);
+      assert.equal(p.aiState,'避开塔火');
+      assert.ok(Math.hypot(p.goal.x-far.x,p.goal.z-far.z)>distance(far));
+    }else assert.deepEqual(p.goal,{x:far.x,z:far.z});
     Object.assign(soldier,last,{routeIndex});
     const events=shots(m);
     const reach=t=>{

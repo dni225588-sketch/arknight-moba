@@ -13,7 +13,7 @@ public static class ArenaAtmosphereSmoke
         if(!Application.isBatchMode || SystemInfo.graphicsDeviceType==GraphicsDeviceType.Null)
             throw new InvalidOperationException("This check renders frames in an isolated batch scene.");
         Check("prts-duel149h",false);
-        Check("summoners-rift-14-1",false);
+        Check(MapData.TideId,false);
         Check("sanctuary-forest-185",true);
         Check("sanctuary-forest-185",false);
     }
@@ -43,6 +43,25 @@ public static class ArenaAtmosphereSmoke
                 camera.transform.position=-camera.transform.forward*340;
             }
             Show(2.75f);
+            if(id==MapData.TideId)
+            {
+                var coast=GameObject.Find("Battlefield/Night coast");
+                Require(coast && coast.GetComponentsInChildren<Collider>(true).Length==0,
+                    "coastal props altered collision geometry");
+                ground=Array.Find(Object.FindObjectsOfType<MeshRenderer>(),
+                    r=>r.sharedMaterial && r.sharedMaterial.shader.name=="Ash/Tide Field")?.sharedMaterial;
+                Require(ground && ground.shader.isSupported && ground.GetFloat("_Night")==1 &&
+                    ground.GetTexture("_MoonGrass") && ground.GetTexture("_Waterline"),"missing night terrain");
+                foreach(var mr in coast.GetComponentsInChildren<MeshRenderer>())
+                    Require(mr.sharedMaterial.shader.isSupported,"unsupported "+mr.name);
+                var tide=Pixels(camera);
+                Show(7);
+                Require(Different(tide,Pixels(camera))>1000,"static tide");
+                Show(2.75f);
+                Require(Different(tide,Pixels(camera))==0,"tide failed to rewind");
+                Debug.Log("MAP_FX_PASS "+id);
+                return;
+            }
             var layer=GameObject.Find("Battlefield/Map atmosphere");
             Require(layer && !layer.GetComponent<Collider>(),"missing or pickable particle layer");
             var renderer=layer.GetComponent<MeshRenderer>();

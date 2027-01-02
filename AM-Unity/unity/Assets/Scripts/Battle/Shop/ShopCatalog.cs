@@ -8,6 +8,22 @@ namespace AshLan
 {
     internal sealed partial class ShopCatalog
     {
+        // A display projection for this match only. The lobby catalog is shared.
+        internal static string TideDescription(string id,string text)
+        {
+            if(string.IsNullOrEmpty(text))return text;
+            switch(id)
+            {
+                case "arena_1101":case "arena_1102":case "arena_1103":
+                    return text.Replace("并获得25%额外经验","。击杀普通营地或河蟹额外获得80经验，首次再加150，附近队友不分摊");
+                case "arena_1001":return text.Replace("+1.38 移速","+0.5 移速");
+                case "arena_3009":return text.Replace("+3.03 移速","+1.1 移速");
+                case "arena_3006":case "arena_3008":case "arena_3020":case "arena_3047":
+                case "arena_3111":case "arena_3158":return text.Replace("+2.48 移速","+0.9 移速");
+                default:return text;
+            }
+        }
+
         internal enum Use { Passive, Instant, Unit, Ground }
 
         internal sealed class Item

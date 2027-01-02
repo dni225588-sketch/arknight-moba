@@ -8,8 +8,8 @@ namespace AshLan
     // network frame. No player, bot or jungle is added to the lane authority.
     internal sealed class LaneObservation
     {
-        internal const string Sanctuary = "sanctuary-forest-185";
-        internal const string Arena = "summoners-rift-14-1";
+        internal const string Sanctuary = MapData.SanctuaryId;
+        internal const string Arena = MapData.TideId;
         internal readonly string MapId;
         internal readonly MapData Map;
         internal LaneFrame Frame { get; private set; }
@@ -28,6 +28,7 @@ namespace AshLan
 
         internal LaneObservation(RuleCatalog catalog, string mapId)
         {
+            mapId = RuleCatalog.ForSelection(mapId);
             if (mapId != Arena && mapId != Sanctuary) throw new ArgumentException("请选择三路地图");
             MapId = mapId;
             Map = NetworkProjection.Map(catalog, mapId);

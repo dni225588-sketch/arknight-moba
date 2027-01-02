@@ -37,7 +37,7 @@ namespace AshRules
                 halfWidth = (double)map["duel149h"]["halfWidth"];
                 AddSolids(pack["solids"]);
             }
-            else if (laneMovement && (id == "summoners-rift-14-1" || id == "sanctuary-forest-185"))
+            else if (laneMovement && (id == RuleCatalog.TideMapId || id == RuleCatalog.LegacyArenaId || id == "sanctuary-forest-185"))
                 Arena = new ArenaGeometry(map);
             else throw new ArgumentException("Unsupported navigation map.", nameof(pack));
             size = (int)Math.Ceiling(half * 2 / Step) + 1;

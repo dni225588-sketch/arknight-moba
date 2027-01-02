@@ -8,7 +8,7 @@ using Object = UnityEngine.Object;
 
 public static class ReliefAuthoring
 {
-    public static readonly string[] Maps = { "summoners-rift-14-1", "sanctuary-forest-185" };
+    public static readonly string[] Maps = { "sanctuary-forest-185" };
     const string Root = "Assets/Resources/Relief/";
     const int Cells = 128, Tiles = 4, TileCells = Cells / Tiles;
 

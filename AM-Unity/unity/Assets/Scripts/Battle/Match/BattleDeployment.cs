@@ -156,7 +156,16 @@ namespace AshLan
             loadStage="正在准备战场与干员";
             // Preload the public lineup once per distinct hero. A roster seat
             // supplies an asset key only. Spawn exclusively from visible units below.
-            if (loadingArena==null && !string.IsNullOrEmpty(map.id) && !map.id.StartsWith("custom-",StringComparison.Ordinal))
+            if(map.id==MapData.TideId)
+            {
+                assets.Add(Resources.LoadAsync<Texture2D>(MapData.TideChart));
+                assets.Add(Resources.LoadAsync<Texture2D>("AshTide11/Surface"));
+                assets.Add(Resources.LoadAsync<Texture2D>("AshTide11/MoonGrass"));
+                assets.Add(Resources.LoadAsync<Texture2D>("AshTide11/Waterline"));
+                assets.Add(Resources.LoadAsync<Mesh>("AshTide11/MarineCanopy"));
+                assets.Add(Resources.LoadAsync<GameObject>("Relief/Tideworks"));
+            }
+            else if (loadingArena==null && !string.IsNullOrEmpty(map.id) && !map.id.StartsWith("custom-",StringComparison.Ordinal))
                 assets.Add(Resources.LoadAsync<GameObject>("Battlefields/"+map.id));
             var heroes=new HashSet<string>();
             void QueueHero(string hero)

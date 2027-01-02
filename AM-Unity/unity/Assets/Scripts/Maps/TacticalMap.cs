@@ -8,6 +8,7 @@ namespace AshLan
     {
         const int Size = 768;
         Texture2D terrain;
+        bool sharedChart;
         public Texture2D Texture => terrain;
         float halfX, halfZ;
         static readonly Color Ally = new Color(.25f,.74f,.88f);
@@ -18,15 +19,22 @@ namespace AshLan
 
         public void Clear()
         {
-            if (terrain != null) UnityEngine.Object.Destroy(terrain);
+            if (terrain != null && !sharedChart) UnityEngine.Object.Destroy(terrain);
             terrain = null;
+            sharedChart = false;
         }
 
-        public void Configure(MapData map)
+        public void Configure(MapData map, bool useChart=true)
         {
             Clear();
             halfX = map.halfX > 0 ? map.halfX : map.half;
             halfZ = map.halfZ > 0 ? map.halfZ : map.half;
+            if (useChart && map.id==MapData.TideId)
+            {
+                // The battle and selection cards share this imported texture. Only generated terrain is disposable.
+                terrain=Resources.Load<Texture2D>(MapData.TideChart);
+                if (terrain!=null) { sharedChart=true; return; }
+            }
             var pixels = new Color32[Size * Size];
             Color32 ground = Parse(map.theme?.groundColor,new Color32(69,94,66,255));
             Color32 road = Parse(map.theme?.roadColor,new Color32(151,138,110,255));

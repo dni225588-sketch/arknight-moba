@@ -7,6 +7,7 @@ Shader "Ash/Diffused terrain" {
         _Courses ("Lane coordinates and plaza mask", 2D) = "white" {}
         _GardenMask ("Cast shadows and water", 2D) = "black" {}
         _CourtField ("Camp inlays and canopy contact", 2D) = "black" {}
+        _HideSiteMarks ("Hide spawn inlays", Float) = 0
         _ArcadeLight ("Lantern light",2D) = "black" {}
         _Vision ("Visibility overlay", 2D) = "black" {}
         [HideInInspector] _CoverMapP0 ("Walkable cover and tower joints", 2D) = "black" {}
@@ -35,6 +36,7 @@ Shader "Ash/Diffused terrain" {
             float4 _Extent;
             sampler2D _District;
             half _Tideworks;
+            half _HideSiteMarks;
             half _FogEnabled, _Scenery;
             half _SkyLight;
             float _MapTime;
@@ -277,6 +279,7 @@ Shader "Ash/Diffused terrain" {
                 if(_Tideworks>.5)garden.g=max(garden.g,1-smoothstep(8.4,13.6,length(p-float2(106,-93))+land.b*1.8));
                 float4 courses=tex2D(_Courses,roadUV);
                 float4 detail=tex2D(_CourtField,shadeUV);
+                detail.b*=1-_HideSiteMarks;
                 float2 diagonal=float2(p.x+p.y,p.x-p.y)*.707107;
                 float sun=valueNoise(p*.028+3.36);
                 half high=smoothstep(18,96,diagonal.y);

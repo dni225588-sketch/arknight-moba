@@ -43,7 +43,7 @@ public static class UnitAppearanceSmoke
         var camera=new GameObject("Appearance test camera").AddComponent<Camera>();
         using(var match=new EmbeddedMatch())
         {
-            var map=match.Begin(new MatchOptions{map="summoners-rift-14-1",hero="chen"});
+            var map=match.Begin(new MatchOptions{map="ash-tide-11",hero="chen"});
             using(var battle=new Battlefield(camera,map,Texture2D.whiteTexture))
             {
                 Snapshot wave=null;

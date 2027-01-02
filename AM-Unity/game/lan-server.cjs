@@ -777,7 +777,7 @@ const Arena160=(()=>{
   for(const f of m.fountains28)if(!['A','E'].includes(f.team)||!Number.isFinite(f.radius)||f.radius<2||f.radius>30)throw Error('泉水参数无效');
   if(m.fountains28.length!==2||new Set(m.fountains28.map(f=>f.team)).size!==2)throw Error('须保留双方各一处泉水');
   if(m.paving28){const p=m.paving28;if(p.palette?.length>32||p.palette?.some(c=>!/^#[0-9a-f]{6}$/i.test(c)))throw Error('石板配色无效');for(const a of [p.underlay,p.tiles]){if(!Array.isArray(a)||a.length>16000)throw Error('石板数量无效');for(const t of a){if(t.p.length<3||t.p.length>2048||!Number.isInteger(t.c)||t.c<0||t.c>=p.palette.length)throw Error('石板参数无效');t.p.forEach(v=>point({x:v[0],z:v[1]}));}}}
-  m.arena160=true;const source185=(raw.sourceMapId157==='sanctuary-forest-185'||raw.id==='sanctuary-forest-185'||raw.id==='custom-sanctuary-forest-185')?'sanctuary-forest-185':id;m.id='custom-'+source185;m.sourceMapId157=source185;m.layout='ark-three-lane';m.mode='standard';m.teamSize=5;m.half=m.halfZ=h;m.view9={az:Math.PI*1.5,el:.78,north:'x',east:'z'};
+  m.arena160=true;const source185=(raw.sourceMapId157==='ash-tide-11'||raw.id==='ash-tide-11'||raw.id==='custom-ash-tide-11')?'ash-tide-11':(raw.sourceMapId157==='sanctuary-forest-185'||raw.id==='sanctuary-forest-185'||raw.id==='custom-sanctuary-forest-185')?'sanctuary-forest-185':id;m.id='custom-'+source185;m.sourceMapId157=source185;m.layout='ark-three-lane';m.mode='standard';m.teamSize=5;m.half=m.halfZ=h;m.view9={az:Math.PI*1.5,el:.78,north:'x',east:'z'};
   m.arenaDecor160=copy(base?.arenaDecor160||raw.arenaDecor160||[]);m.theme=copy(base?.theme||m.theme);if(base?.mob)m.mob=copy(base.mob);m.solids23=solids(m);m.solids149j=copy(m.solids23);return m;
  }
  function warnings(m){const messages=[];for(const q of [...m.camps,...m.objectives,...m.crabs])if(m.walls23.some(w=>w.collision!==false&&w.blocking28!==false&&inside(q,w.points)))messages.push((q.name||q.id||'营地')+'中心落在阻挡墙体内，请调整位置');for(const l of m.lanes)for(const q of l.points.slice(1,-1))if(m.walls23.some(w=>w.collision!==false&&w.blocking28!==false&&inside(q,w.points))){messages.push(l.id+'路存在墙内路点，兵线会尝试绕行');break;}return [...new Set(messages)];}
@@ -785,7 +785,7 @@ const Arena160=(()=>{
  return {id,is,copy,inside,segment,normalize,solids,warnings};
 })();
 
-const MAP_STUDIO_IDS157=['sanctuary-forest-185','summoners-rift-14-1','chernobog-crossing','chernobog-industrial','chernobog-painted','prts-duel149h'];
+const MAP_STUDIO_IDS157=['sanctuary-forest-185','ash-tide-11','chernobog-crossing','chernobog-industrial','chernobog-painted','prts-duel149h'];
 const MapStudio157=(()=>{
  const clone=o=>JSON.parse(JSON.stringify(o)),round=n=>+n.toFixed(8);
  const customId=id=>'custom-'+id;
@@ -847,7 +847,7 @@ function studioNormalize157(raw){const id=MapStudio157.source(raw);if(!id)throw 
 function studioSaved157(){return Object.fromEntries(MAP_STUDIO_IDS157.map(id=>[id,config.maps17[MapStudio157.customId(id)]?.map]).filter(([,m])=>m));}
 for(const id of MAP_STUDIO_IDS157)try{if(fs.existsSync(studioFile157(id)))studioRegister25(studioNormalize157(JSON.parse(fs.readFileSync(studioFile157(id),'utf8'))));}catch(e){lanStartupLog('地图工作稿读取失败 '+id+': '+e.message);}
 async function studioRoute157(req,res,url){
- if(req.method==='GET'&&url.pathname==='/api/editor/catalog'){json(res,200,{version:'1.7.1',maps:Object.fromEntries(Object.entries(studioCatalog157()).filter(([id])=>["sanctuary-forest-185","summoners-rift-14-1","prts-duel149h"].includes(id))),saved:studioSaved157()});return true;}
+ if(req.method==='GET'&&url.pathname==='/api/editor/catalog'){json(res,200,{version:'1.7.1',maps:Object.fromEntries(Object.entries(studioCatalog157()).filter(([id])=>["sanctuary-forest-185","ash-tide-11","prts-duel149h"].includes(id))),saved:studioSaved157()});return true;}
  if(req.method==='GET'&&url.pathname==='/editor-map.js'){res.writeHead(200,{'Content-Type':'application/javascript; charset=utf-8','Cache-Control':'no-store'});res.end('window.ARK_EDITOR_MAP25='+JSON.stringify(config.maps17['custom-editor25']?.map||null).replace(/</g,'\\u003c')+';window.ARK_EDITOR_MAPS157='+JSON.stringify(studioSaved157()).replace(/</g,'\\u003c')+';');return true;}
  if(url.pathname!=='/api/editor/map')return false;
  if(req.method==='GET'){const id=url.searchParams.get('base');json(res,200,{map:id?studioSaved157()[id]||null:config.maps17['custom-editor25']?.map||null,maps:studioSaved157()});return true;}

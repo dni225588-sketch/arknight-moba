@@ -70,12 +70,18 @@ namespace AshLan
             while (!read.IsCompleted) yield return null;
             if (read.IsFaulted) { loadFailure = read.Exception.GetBaseException().Message; yield break; }
             (frontRules, frontCatalog, matchSettings, recipes) = read.Result;
+            if (initialSelection) options.map = DefaultFiveMap;
 
             loadStage = "部署资源准备完毕";
             loadFraction = 1;
             yield return new WaitForSecondsRealtime(.30f);
             frontReady = true;
         }
+
+        string DefaultFiveMap => Array.Exists(frontCatalog.maps, m => m.id == MapData.TideId && m.teamSize == 5)
+            ? MapData.TideId : MapData.SanctuaryId;
+
+        string SelectedFiveMap => MapData.FivePlayerMap(options.map) ? options.map : DefaultFiveMap;
 
         static MatchCatalog ProjectCatalog(RuleCatalog rules, bool unlocked, bool dukeUnlocked, JObject display)
         {
@@ -86,7 +92,8 @@ namespace AshLan
             var heroIds = (display["heroes"] as JArray ?? new JArray()).Select(h => (string)h["id"])
                 .Intersect(rules.HeroIds).Union(rules.HeroIds);
             var mapIds = (display["maps"] as JArray ?? new JArray()).Values<string>()
-                .Intersect(rules.MapIds).Union(rules.MapIds);
+                .Select(RuleCatalog.ForSelection).Intersect(rules.MapIds).Union(rules.MapIds)
+                .Where(id => id != RuleCatalog.LegacyArenaId);
             var items = rules.ShopItemIds.Select(id => {
                 var item = rules.GetItem(id);
                 return new ContentEntry { id = id, name = (string)item["name"], cost = (int?)item["cost"] ?? 0,
@@ -212,7 +219,6 @@ namespace AshLan
             if (initialSelection)
             {
                 initialSelection = false;
-                options.map = "sanctuary-forest-185";
                 LoadSelection();
             }
             if (NeedsControlSetup) SaveControls("ark");

@@ -4,6 +4,7 @@ Shader "Ash/City enamel and limestone"
     {
         _District ("District wear and shade",2D) = "black" {}
         _DefenceHover ("Target highlight",Float) = 0
+        _TideDusk ("Ash Tide moonlight",Float) = 0
         _Tideworks ("Fallen cathedral",Float) = 0
         _ArcadeLight ("Lantern light",2D) = "black" {}
         _Vision ("Team visibility", 2D) = "black" {}
@@ -26,7 +27,7 @@ Shader "Ash/City enamel and limestone"
             #include "HeroClearance.cginc"
             sampler2D _Vision, _District;
             float4 _Extent;
-            half _FogEnabled,_Tideworks,_DefenceHover;
+            half _FogEnabled,_Tideworks,_DefenceHover,_TideDusk;
             struct ModelVertex {
                 float4 pos:POSITION;
                 float3 normal:NORMAL;
@@ -117,6 +118,21 @@ Shader "Ash/City enamel and limestone"
                             color=i.color.rgb*(.87+.24*light)+.18*edge*edge+.36*pow(saturate(dot(n,h)),12);
                         }
                     }
+                }
+                if(_TideDusk>.5 && abs(i.world.x+i.world.z)>137.)
+                {
+                    // Cool the pale marble, retaining the saturated gem, the
+                    // enamel and the gilded rim. Only Tide's copy opts in.
+                    half3 pigment=i.color.rgb;
+                    half chroma=max(pigment.r,max(pigment.g,pigment.b))-min(pigment.r,min(pigment.g,pigment.b));
+                    half stone=(1.-smoothstep(.09,.33,chroma))*smoothstep(.23,.74,pigment.g);
+                    half core=smoothstep(211.,223.,abs(i.world.x+i.world.z));
+                    half3 moon=lerp(half3(.76,.83,.97),half3(.56,.636,.772),core);
+                    color*=lerp(half3(.94,.947,.976),moon,stone);
+                    half foot=smoothstep(.22,3.3,i.world.y);
+                    color*=1.-stone*core*(.43-.54*foot);
+                    half3 glow=i.world.x>0.?half3(.23,.065,.042):half3(.019,.11,.256);
+                    color+=stone*core*foot*glow*(.49+.51*sky);
                 }
                 if(_DefenceHover>.5){
                     half rim=1-saturate(dot(n,normalize(_WorldSpaceCameraPos.xyz-i.world)));

@@ -137,12 +137,12 @@ Windows 房主进入「联机组队 → 公网房间」，选择 5v5 地图。�
 
 ### 地图与场景
 
-主场景是 [LanArena.unity](unity/Assets/LanArena.unity)。三张地图共用这个场景，各自的预制体都在 [Resources/Battlefields](unity/Assets/Resources/Battlefields)。在编辑器中可通过 **LAN → 地图工作台** 定位地图。
+主场景是 [LanArena.unity](unity/Assets/LanArena.unity)。三张地图共用这个场景。5v5 可选潮痕遗迹和圣堂遗迹，单挑使用机关直道。在编辑器中可通过 **LAN → 地图工作台** 定位地图。
 
-| 地图 | 预制体 | 布局与美术素材 |
+| 地图 | 场景入口 | 布局与美术素材 |
 | --- | --- | --- |
 | 机关直道 | [prts-duel149h.prefab](unity/Assets/Resources/Battlefields/prts-duel149h.prefab) | [Arenas](unity/Assets/Resources/Arenas) 内以 `prts-duel149h` 开头的贴图与数据 |
-| 卡西米尔竞技场 | [summoners-rift-14-1.prefab](unity/Assets/Resources/Battlefields/summoners-rift-14-1.prefab) | [地表与高度](unity/Assets/Resources/Relief/summoners-rift-14-1) · [布局与蒙版](art-source/terrain5v5/summoners-rift-14-1) |
+| 潮痕遗迹 | [TideField.cs](unity/Assets/Scripts/Battle/Environment/TideField.cs) | [地表、夜海、草地和小地图](unity/Assets/Resources/AshTide11) · [地图配置](game/lan-config.json) |
 | 圣堂遗迹 | [sanctuary-forest-185.prefab](unity/Assets/Resources/Battlefields/sanctuary-forest-185.prefab) | [地表与小地图](unity/Assets/Resources/Relief/sanctuary-forest-185) · [布局与蒙版](art-source/terrain5v5/sanctuary-forest-185) |
 
 - **改装饰和地标**可从 [CityLandmarks](unity/Assets/CityLandmarks)、[Blender 源模型](art-source/terrain5v5/blender/models) 和 [地图编辑器脚本](unity/Assets/Editor/Maps) 入手。圣堂手工摆放的装饰放在预制体的 `Relief/Handplaced` 下，避免重建时丢失。
