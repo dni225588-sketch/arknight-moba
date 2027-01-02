@@ -149,7 +149,11 @@ namespace AshLan
             {
                 if(!changed)return;
             }
-            else rosterPage=0;
+            else
+            {
+                rosterPage=0;
+                selectScroll=Vector2.zero;
+            }
             rosterSource = entries;
             appliedRole = rosterRole;
             appliedQuery = rosterQuery;
@@ -181,7 +185,6 @@ namespace AshLan
                     rosterMatches.Insert(first++,hero);
                 }
             }
-            selectScroll = Vector2.zero;
         }
 
         void PrepareRosterStyles()
@@ -296,20 +299,13 @@ namespace AshLan
             DrawRosterFilters(new Rect(area.x,area.y,area.width,bar));
             FilterRoster(catalog.cards??catalog.heroes);
             var view=new Rect(area.x,area.y+bar+6,area.width,Mathf.Max(1,area.height-bar-6));
-            // The same eight portraits occupy the directory and both pick screens.
-            // The seat editor retains the denser grid beside its permanent details pane.
-            float gap=view.width>=620?7:5;
-            bool tall=(view.height-34)>.59f*view.width;
-            // At the minimum width a draft has two team rails. Six columns
-            // keep six-character names readable without shrinking a label to 8px.
-            bool selection=PickOpen || draftView!=null && !editingSeat;
-            int columns=selection || gallery?4:tall || view.width<466?6:8;
-            int pageSize=selection || gallery?8:24;
-            int pages=Mathf.Max(1,(rosterMatches.Count+pageSize-1)/pageSize);
-            var pager=new Rect(view.x,view.yMax-28,view.width,28);
+            bool draft=draftView!=null && !editingSeat;
+            bool large=PickOpen || gallery;
+            int pageSize=large?8:24;
+            var tools=new Rect(view.x,view.yMax-28,view.width,28);
             view.height-=34;
-            if(gallery)DeployFill(pager,HallInk);
-            DrawRosterPager(pager,view,pages);
+            if(gallery)DeployFill(tools,HallInk);
+            DrawRosterTools(tools,view,draft?0:pageSize);
             if(rosterMatches.Count==0)
             {
                 Glass(view,Card,4);
@@ -322,6 +318,14 @@ namespace AshLan
                 return;
             }
 
+            if(draft)
+            {
+                DrawDraftGrid(view);
+                return;
+            }
+
+            float gap=view.width>=620?7:5;
+            int columns=large?4:view.height>.59f*view.width || view.width<466?6:8;
             int first=rosterPage*pageSize, end=Mathf.Min(first+pageSize,rosterMatches.Count);
             // Keep the full page stable, give smaller result sets room to show
             // faces and roles instead of leaving half the panel empty.
@@ -329,10 +333,10 @@ namespace AshLan
             bool few=count<=4;
             int rows=few?1:Mathf.Max(2,Mathf.CeilToInt((float)count/columns));
             int minimum=few?Mathf.Max(3,Mathf.CeilToInt(view.width/170)):Mathf.Max(5,Mathf.CeilToInt(view.width/116));
-            if(selection || gallery)rows=2;
+            if(large)rows=2;
             else columns=Mathf.Min(columns,Mathf.Max(minimum,Mathf.CeilToInt((float)count/rows)));
             float step=(view.width+gap)/columns;
-            float stride=selection || gallery?(view.height+gap)/rows:Mathf.Min(step*1.55f,(view.height+gap)/rows);
+            float stride=large?(view.height+gap)/rows:Mathf.Min(step*1.55f,(view.height+gap)/rows);
             for(int i=first;i<end;i++)
             {
                 var hero=rosterMatches[i];
@@ -343,8 +347,59 @@ namespace AshLan
             }
         }
 
-        // The terminal's shortlist, equipment catalogue and full operator
-        // browser share swipe, scroll wheel and keyboard navigation.
+        const int DraftColumns=8;
+        const float DraftGap=4;
+
+        static float DraftCellSize(Rect area)
+        {
+            // Keep the same eight columns when filtering. Fit the last row's caption
+            // inside the viewport when it would otherwise be cut off by a few pixels.
+            float size=(area.width-DeckScrollWidth-(DraftColumns-1)*DraftGap)/DraftColumns;
+            int rows=Mathf.Max(1,Mathf.RoundToInt((area.height+DraftGap)/(size+DraftGap)));
+            return Mathf.Min(size,(area.height+DraftGap)/rows-DraftGap);
+        }
+
+        void DrawDraftGrid(Rect area)
+        {
+            float size=DraftCellSize(area);
+            float stride=(area.width-DeckScrollWidth-size)/(DraftColumns-1);
+            float step=size+DraftGap;
+            int rows=(rosterMatches.Count+DraftColumns-1)/DraftColumns;
+            float total=rows*step-DraftGap;
+            var e=Event.current;
+            if(GUI.enabled && e.type==EventType.ScrollWheel && area.Contains(e.mousePosition))
+            {
+                selectScroll.y+=e.delta.y*step/3;
+                e.Use();
+            }
+            if(GUI.enabled && e.type==EventType.KeyDown && GUI.GetNameOfFocusedControl()!=RosterSearch &&
+                (e.keyCode==KeyCode.PageDown || e.keyCode==KeyCode.PageUp))
+            {
+                selectScroll.y+=(e.keyCode==KeyCode.PageDown?1:-1)*Mathf.Max(step,area.height-step);
+                e.Use();
+            }
+            var view=DeckScrollTrack(area,total,ref selectScroll,1,mouseDrag:true);
+            int first=Mathf.FloorToInt((selectScroll.y+DraftGap)/step)*DraftColumns;
+            int end=Mathf.Min(rosterMatches.Count,Mathf.CeilToInt((selectScroll.y+view.height)/step)*DraftColumns);
+            // Clip the artwork, but hit-test visible portions in the same coordinates as the scroll track.
+            bool draw=e.type==EventType.Repaint;
+            if(draw)GUI.BeginClip(view);
+            for(int i=first;i<end;i++)
+            {
+                var hero=rosterMatches[i];
+                var card=new Rect(i%DraftColumns*stride,i/DraftColumns*step-selectScroll.y,size,size);
+                if(draw)DrawRosterPortrait(card,hero);
+                else
+                {
+                    card.position+=view.position;
+                    card.yMin=Mathf.Max(view.yMin,card.yMin);
+                    card.yMax=Mathf.Min(view.yMax,card.yMax);
+                    if(card.height>0 && GUI.Button(card,GUIContent.none,GUIStyle.none))InspectCard(hero);
+                }
+            }
+            if(draw)GUI.EndClip();
+        }
+
         int CardPageDelta(Rect view,int pages,string searchField)
         {
             var e=Event.current;
@@ -384,9 +439,11 @@ namespace AshLan
             return delta;
         }
 
-        void DrawRosterPager(Rect bar,Rect view,int pages)
+        void DrawRosterTools(Rect bar,Rect view,int pageSize)
         {
-            int delta=CardPageDelta(view,pages,RosterSearch);
+            bool paged=pageSize>0;
+            int pages=paged?Mathf.Max(1,(rosterMatches.Count+pageSize-1)/pageSize):1;
+            int delta=paged?CardPageDelta(view,pages,RosterSearch):0;
             bool Chip(Rect r,string label,bool active,bool disabled=false)
             {
                 bool clicked=GUI.Button(r,GUIContent.none,GUIStyle.none);
@@ -400,13 +457,19 @@ namespace AshLan
                 }
                 return clicked && !disabled;
             }
-            float button=Mathf.Min(85,(bar.width-106)/5);
+            float button=paged?Mathf.Min(85,(bar.width-106)/5):85;
             if(Chip(new Rect(bar.x,bar.y,button,bar.height),"新干员",rosterNew))
             { rosterNew=!rosterNew; rosterSource=null;onlyFavorites=false;rosterQuery="";rosterRole=0; }
             if(Chip(new Rect(bar.x+button+4,bar.y,button,bar.height),"仅看可选",onlyAvailable))
             { onlyAvailable=!onlyAvailable; rosterSource=null; }
             if(Chip(new Rect(bar.x+2*button+8,bar.y,button,bar.height),"我的收藏",onlyFavorites))
             { onlyFavorites=!onlyFavorites; rosterSource=null; rosterNew=false; rosterQuery=""; rosterRole=0; }
+            if(!paged)
+            {
+                if(Event.current.type==EventType.Repaint)
+                    SkyText(new Rect(bar.xMax-100,bar.y,96,bar.height),rosterMatches.Count+" 名干员",12,Body,RightText);
+                return;
+            }
             if(Chip(new Rect(bar.xMax-2*button-54,bar.y,button,bar.height),"上一页",false,rosterPage<=0))delta=-1;
             if(Chip(new Rect(bar.xMax-button,bar.y,button,bar.height),"下一页",false,rosterPage+1>=pages))delta=1;
             rosterPage=Mathf.Clamp(rosterPage+delta,0,pages-1);
@@ -438,20 +501,22 @@ namespace AshLan
             bool hover=SkyOver(card);
             bool focused=hero.id==(draftView!=null?draftPick:ProfileId) && !chosen;
             bool highlight=chosen || hover || focused;
-            bool role=card.height>=116 && card.width>=96 && !string.IsNullOrEmpty(hero.role);
-            float h=role?35:card.height<65?17:21;
+            bool draft=draftView!=null;
+            bool role=!draft && card.height>=116 && card.width>=96 && !string.IsNullOrEmpty(hero.role);
+            float h=draft?14:role?35:card.height<65?17:21;
             var caption=new Rect(card.x,card.yMax-h,card.width,h);
-            var image=new Rect(card.x,card.y,card.width,Mathf.Min(card.height,card.height-h+9));
+            var image=draft?card:new Rect(card.x,card.y,card.width,Mathf.Min(card.height,card.height-h+9));
             bool pending=chosen && draftView!=null;
             bool selection=PickOpen || draftView!=null || BrowsingCollection;
             var frame=pending && draftView.phase=="ban"?PickRed:chosen?(selection?HallCyan:Signal):focused?Frost:Body;
             Glass(card,chosen?WarmSelection:HeaderBlue,3);
-            var portrait=selection?PortraitOf(hero):media?.Icon(hero.id);
+            var portrait=draft?(media?.Icon(hero.id)??PortraitOf(hero)):selection?PortraitOf(hero):media?.Icon(hero.id);
             if(portrait!=null)GUI.DrawTexture(image,portrait,ScaleMode.ScaleAndCrop,true,0,Color.white,0,3);
             if(block!=null)DeployFill(image,new Color32(6,15,25,(byte)(draftView!=null?161:73)));
             // The name overlays a soft shade so wide tiles retain the face.
-            float shade=Mathf.Min(card.height,h+23);
+            float shade=Mathf.Min(card.height,h+(draft?10:23));
             Fade(new Rect(card.x,card.yMax-shade,card.width,shade),new Color32(4,10,19,255),true);
+            if(draft)DeployFill(caption,new Color32(5,14,24,139));
             if(chosen)DeployFill(caption,frame);
             else if(focused)DeployFill(caption,CoolSelection);
             if(highlight)Glass(card,frame,3,chosen?2.2f:1.4f);
@@ -475,7 +540,7 @@ namespace AshLan
             }
             var style=chosen?rosterChosenName:rosterName;
             int previousSize=style.fontSize;
-            style.fontSize=Mathf.Clamp(Mathf.FloorToInt((card.width-3)/Mathf.Max(1,hero.LobbyName.Length)),9,role?14:12);
+            style.fontSize=Mathf.Clamp(Mathf.FloorToInt((card.width-3)/Mathf.Max(1,hero.LobbyName.Length)),draft?7:9,draft?11:role?14:12);
             if(role)caption.height=20;
             GUI.Label(caption,hero.LobbyName,style);
             if(role)

@@ -163,11 +163,13 @@ namespace AshLan
             SkyText(new Rect(r.x+30,r.y,r.width-34,30),TeamName(team)+(ours?"   /   我方":"   /   对方"),14,color,LeftText);
             var bans=draft.bans?.For(team)??Array.Empty<string>();
             GUI.Label(new Rect(r.x+6,r.y+32,r.width-12,20),"禁用   "+bans.Length+" / "+cap,depFine);
+            bool duel=draft.teamSize==1 && cap==1;
             float bw=(r.width-12)/cap;
+            float banSize=Mathf.Min(38,bw-4);
             for(int i=0;i<cap;i++)
             {
-                float size=Mathf.Min(36,bw-4);
-                var slot=new Rect(r.x+6+i*bw,r.y+54,cap==1?r.width-12:bw-4,34);
+                var slot=duel?new Rect(r.x+6,r.y+54,r.width-12,34):
+                    SkySquare(new Vector2(r.x+6+(i+.5f)*bw,r.y+72),banSize);
                 bool active=draft.turn?.team==team && draft.phase=="ban" && bans.Length==i;
                 DeployFill(slot,active?WarmSelection:Paper);
                 if(i>=bans.Length)
@@ -180,17 +182,22 @@ namespace AshLan
                     GUI.Label(slot,"空禁",depTab);
                     continue;
                 }
-                var pic=new Rect(slot.x,slot.y,Mathf.Min(34,size),34);
                 var icon=media.Icon(bans[i]);
-                if(icon!=null)GUI.DrawTexture(pic,icon,ScaleMode.ScaleAndCrop);
-                DeployFill(pic,new Color(.11f,.13f,.17f,.34f));
-                TerminalLine(new Vector2(pic.x,pic.yMax),new Vector2(pic.xMax,pic.y),2,BattleRed);
-                if(cap==1)GUI.Label(new Rect(pic.xMax+6,pic.y,slot.width-41,34),RosterHero(bans[i])?.name,depFine);
-                else if(slot.Contains(Event.current.mousePosition))
+                if(icon!=null && duel)
                 {
-                    DeployFill(slot,Ink);
-                    GUI.Label(slot,RosterHero(bans[i])?.name,sideLabel);
+                    // The wide duel strip shows only a slice of the portrait. Center it on the eyes.
+                    float visible=Mathf.Min(1,slot.height*icon.width/(slot.width*icon.height));
+                    var crop=new Rect(0,Mathf.Max(0,.41f-visible*.5f),1,visible);
+                    GUI.DrawTextureWithTexCoords(slot,icon,crop);
                 }
+                else if(icon!=null)GUI.DrawTexture(slot,icon,ScaleMode.ScaleAndCrop);
+                DeployFill(slot,new Color(.11f,.13f,.17f,.34f));
+                if(duel)Fade(slot,Opacity(Ink,.82f),reverse:true);
+                TerminalLine(new Vector2(slot.x,slot.yMax),new Vector2(slot.xMax,slot.y),2,BattleRed);
+                if(duel)
+                    SkyText(InsetHorizontal(slot,6),RosterHero(bans[i])?.name,12,Ivory,RightText,shadow:true);
+                else if(slot.Contains(Event.current.mousePosition))
+                    SkyText(new Rect(r.x+70,r.y+32,r.width-76,20),RosterHero(bans[i])?.name,11,Ivory,RightText);
             }
             float top=r.y+95;
             float step=(r.yMax-top-2)/Mathf.Max(1,seats.Length);

@@ -106,7 +106,7 @@ namespace AshLan
 
         void DeployScroll(Rect area, float maxOffset, ref Vector2 scroll, int pane)
         {
-            if ((!Input.touchSupported && !TouchInterface) || maxOffset <= .1f || !GUI.enabled) return;
+            if (maxOffset <= .1f || !GUI.enabled) return;
             var e = Event.current;
             if (e.type == EventType.MouseDown)
             {
@@ -316,15 +316,16 @@ namespace AshLan
 
         GUIStyle deckScrollThumb;
 
-        Rect DeckScrollTrack(Rect area,float total,ref Vector2 position,int pane)
+        const float DeckScrollWidth=9;
+        Rect DeckScrollTrack(Rect area,float total,ref Vector2 position,int pane,bool mouseDrag=false)
         {
             float max=Mathf.Max(0,total-area.height);
             position.y=Mathf.Clamp(position.y,0,max);
             var view=area;
             if(max<=.1f)return view;
-            view.width-=9;
-            DeployScroll(view,max,ref position,pane);
-            var track=new Rect(view.xMax,view.y,9,view.height);
+            view.width-=DeckScrollWidth;
+            if(mouseDrag || Input.touchSupported || TouchInterface)DeployScroll(view,max,ref position,pane);
+            var track=new Rect(view.xMax,view.y,DeckScrollWidth,view.height);
             float thumb=Mathf.Min(track.height,Mathf.Max(18,track.height*track.height/total));
             if(deckScrollThumb==null)deckScrollThumb=new GUIStyle(GUIStyle.none);
             deckScrollThumb.fixedHeight=thumb;

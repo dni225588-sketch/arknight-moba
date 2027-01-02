@@ -20,7 +20,7 @@ namespace AshLan
     {
         // Only -lobbySmoke injects input, inside this player's own OnGUI. The
         // host binds an ephemeral loopback port and never contacts a relay.
-        enum SmokeInput { None, Up, Tap, Down, Drag, Escape }
+        enum SmokeInput { None, Up, Tap, Down, Drag, Escape, WheelDown, WheelUp }
         SmokeInput smokeTap;
         Vector2 tapPosition,shopSmokePoint;
         string lobbyFolder;
@@ -59,6 +59,14 @@ namespace AshLan
             if(smokeTap==SmokeInput.Escape)
             {
                 e.type=EventType.KeyDown;e.keyCode=KeyCode.Escape;smokeTap=SmokeInput.None;
+                return;
+            }
+            if(smokeTap==SmokeInput.WheelDown || smokeTap==SmokeInput.WheelUp)
+            {
+                e.type=EventType.ScrollWheel;
+                e.mousePosition=tapPosition;
+                e.delta=new Vector2(0,smokeTap==SmokeInput.WheelDown?3:-3);
+                smokeTap=SmokeInput.None;
                 return;
             }
             e.type=smokeTap==SmokeInput.Up?EventType.MouseUp:smokeTap==SmokeInput.Drag?EventType.MouseDrag:EventType.MouseDown;
@@ -356,7 +364,7 @@ namespace AshLan
             yield return LobbyWait(()=>draftView?.phase=="ban","5v5 draft");
             yield return LobbyShot("13-draft");
             int revision=draftView.revision;
-            InspectCard(RosterHero("eyja"));
+            yield return VerifyDraftGrid(width,height,edge);
             yield return LobbyShot("14-preselect");
             LobbyCheck(draftView.revision==revision && CanConfirmDraft,"preselect submits nothing");
             yield return LobbyTap(width-edge-81,height-31);
@@ -375,6 +383,63 @@ namespace AshLan
             }
             yield return VerifyDuelRoom();
             yield return VerifyAmiyaPractice();
+        }
+
+        IEnumerator VerifyDraftGrid(float width,float height,float edge)
+        {
+            float left=edge+PickSide(width-2*edge)+9;
+            var grid=new Rect(left,103,width-2*left,height-206);
+            float size=DraftCellSize(grid),half=size*.5f;
+            float pitch=size+DraftGap;
+            float stride=(grid.width-DeckScrollWidth-size)/7;
+            Vector2 Face(int index)=>grid.position+new Vector2(index%8*stride+half,index/8*pitch+half-selectScroll.y);
+            int last=rosterMatches.Count-1;
+            float max=Mathf.Max(0,(last/8+1)*pitch-DraftGap-grid.height);
+            LobbyCheck(last>=8 && selectScroll.y==0,"draft starts at top");
+            yield return LobbyInput(SmokeInput.Tap,Face(7));
+            LobbyCheck(draftPick==rosterMatches[7].id,"eighth draft portrait, selected "+draftPick);
+            yield return LobbyInput(SmokeInput.Tap,Face(8));
+            string before=rosterMatches[8].id;
+            LobbyCheck(draftPick==before,"next draft row");
+            if(max>0)
+            {
+                yield return LobbyInput(SmokeInput.WheelDown,grid.center);
+                LobbyCheck(selectScroll.y>0 && draftPick==before,"draft wheel");
+                yield return LobbyInput(SmokeInput.WheelUp,grid.center);
+                LobbyCheck(selectScroll.y<.1f,"draft wheel up");
+                var from=new Vector2(grid.center.x+half,grid.yMax-half);
+                var to=new Vector2(from.x,grid.y+half);
+                yield return LobbyInput(SmokeInput.Down,from);
+                yield return LobbyInput(SmokeInput.Drag,to);
+                yield return LobbyInput(SmokeInput.Up,to);
+                LobbyCheck(Mathf.Abs(selectScroll.y-max)<.1f && draftPick==before,"draft scroll without picking");
+                touchLayoutSmoke=true;
+                yield return LobbyInput(SmokeInput.Down,to);
+                yield return LobbyInput(SmokeInput.Up,from);
+                LobbyCheck(selectScroll.y<.1f && draftPick==before,"draft touch swipe to top");
+                yield return LobbyInput(SmokeInput.Down,from);
+                yield return LobbyInput(SmokeInput.Up,to);
+                touchLayoutSmoke=false;
+                LobbyCheck(Mathf.Abs(selectScroll.y-max)<.1f && draftPick==before,"draft touch swipe to end");
+                yield return LobbyShot("13b-draft-scrolled");
+            }
+            int available=rosterMatches.FindLastIndex(hero=>CardBlock(hero)==null);
+            LobbyCheck(available>=0 && grid.Contains(Face(available)),"last available draft portrait visible");
+            yield return LobbyInput(SmokeInput.Tap,Face(available));
+            LobbyCheck(draftPick==rosterMatches[available].id && CanConfirmDraft,"preselect after scrolling");
+            if(available!=last)
+            {
+                // Preview-only operators can be inspected, but the room clears their preselection.
+                yield return LobbyInput(SmokeInput.Tap,Face(last));
+                LobbyCheck(inspectedHero==rosterMatches[last].id && !CanConfirmDraft,"preview at end cannot be locked");
+            }
+            rosterQuery="eyja";
+            yield return LobbyWait(()=>rosterMatches.Count==1 && selectScroll.y==0,"filter resets draft scroll");
+            yield return LobbyInput(SmokeInput.Tap,Face(0));
+            LobbyCheck(draftPick=="eyja","filtered draft pick");
+            rosterQuery="";
+            yield return LobbyWait(()=>rosterMatches.Count==last+1,"restore draft grid");
+            Debug.Log("DRAFT_GRID_PASS columns=8 count="+rosterMatches.Count+" scroll="+max);
         }
 
         IEnumerator VerifyBattleExit()
